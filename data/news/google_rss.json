@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-11-28T08:48:24.871307+00:00",
+  "fetched_at": "2026-11-28T17:19:24.852404+00:00",
   "source": "Google News Health RSS",
-  "count": 39,
+  "count": 38,
   "articles": [
     {
       "id": "b5af068bb4f7",
@@ -11,6 +11,16 @@
       "source": {
         "name": "Handelsblatt",
         "url": "https://www.handelsblatt.com"
+      }
+    },
+    {
+      "id": "ed5b2c93044e",
+      "title": "Bayer nimmt wichtiges Medikament in Deutschland vom Markt – wegen Krankenkassen-Streit - Fuldaer Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQlFTeFBwdnFKY1REVnNaRzNqczJ4Nk1aanFyZXdOLUQ1R3Y3Qmc5OWxBLUgxZ2Q2V1pmOVVHZV84cEtmYWkwbnBUaFRwa2R1UHhyV01BUnM3LVVFUVJnbDVNQ195SzM2RS1QclZyRmVyMmpHMDFLQy1UOE9fLTlhc0hpdUUtUllKZGNSZXF4VDlQVHpmSkhiN1VORG9kcE9hWWw2VWZ3U1l1bFhldldzczRQMGZvMUUwQlQ5ZVQ4TlRpM092aDl4Y2tR?oc=5",
+      "published": "2026-11-28T15:23:00+00:00",
+      "source": {
+        "name": "Fuldaer Zeitung",
+        "url": "https://www.fuldaerzeitung.de"
       }
     },
     {
@@ -34,26 +44,6 @@
       }
     },
     {
-      "id": "10de39afc01c",
-      "title": "Verbotene Arzneimittelwerbung? «Gesundheitstipp» gewinnt vor Gericht - www.bote.ch",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVnZ5cEZXaV9kQ0kyNjVKMjAxeGtyQV9kTnA1dTZVUElxRkY4ODRaalZNMGNqZkNjZnBSeW83YmJNREdsdDlTd25SQk5KUThEUElHT2ZXSlB2U1VSLUVRY0k5eFV2NWpnck9pQUgyclZOQ1FqenE5YWExR3FWeTJCV0Y5bUNqSDZrZERJTC1lZVd0NTBKMjZDMkM3TjdMM0dCLUFJZU1jQzYyRGtWV0Vfdw?oc=5",
-      "published": "2026-11-23T11:00:00+00:00",
-      "source": {
-        "name": "www.bote.ch",
-        "url": "https://www.bote.ch"
-      }
-    },
-    {
-      "id": "491b0885740a",
-      "title": "Calcium und Vitamin D: Wer die Präparate weiterhin braucht - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZlk5NXA0Z21FWkNpOGxDOEdycnVXLVF4YmVORWlfUi1xOU03dnNYWmVBSDZIenBYWk9CYktvaFZaQWxhOTJBRVpSX1BZMTlsc0t1RHBGTDlWaElnd3RHbExsMW5SZ0hFcVdROUN3MkR3VzlHVFRtMXlSTFBSNmN6V0FrNjczSXlhTHh0cmdEdjhJTU1wVXFaLUR3?oc=5",
-      "published": "2026-11-27T21:02:43+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "8f4359d41aa0",
       "title": "Demenz: Ausgerechnet ein Viagra-ähnliches Mittel weckt jetzt große Hoffnung - WELT",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcVQ4Y3BiQmJOR2Q4bVFIY191LXpmd2lhZ3M3Z0lpMkl2MzZ1ejZfdzloM0RDQVVuTGJyYjI4SldPZjBTd2JiU0VCZ1B1OWRDalFpM01SY2RWUktwTGVjSXNOXzFvWldITWlXdjRjM24zcUlOWDhfQjJ5eW9ld2hTcUNSWHZPVmk0b0FRRWFwV05PeHNoZDExc1hKOXY4dGs1MUVNMVpPc1ZyaTY5N2FnTHZVT0lWQUl6NWlHaGFERlo4TTdHdGlUY3FEQXlLVjd3eXlmdmM2RlVUWTdQ?oc=5",
@@ -64,23 +54,13 @@
       }
     },
     {
-      "id": "c2953a18a056",
-      "title": "Selbstmedikation mit Magnesium anstelle von Blutdruckmedikamenten: Dieser Fehler kann für Patienten ein Schlaganfallrisiko darstellen. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1pULWoxd1FfdVhFWl9MS2lKQlZNSk5CdDMxRTNZd0VPU19OaFo3RldjaXNlUkdTMm4xRUVhZUZiaE16MFhkZG5CazQzanBHeFBHellUa3duQzlmaHVDa1FiQTN5TkNPVGFEUEpBYkNCbnVuWm9GV1h1d3JLXzFBblNmQVBlb1FveWNFeV9FRHlQVlN4YzVHOUI1Tzh3cnpFOGJ3OXpxTFMyWjM2VnZ1TA?oc=5",
-      "published": "2026-11-28T06:12:19+00:00",
+      "id": "f31f3f02b988",
+      "title": "Traphaco unterhält 14 Anbaugebiete für Heilkräuter, die den WHO-Standards entsprechen. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02cV8yLVVUcUhJRWg2R2hKNGIyLUNnVFJtMUFiTDZEZlphWnAzUmJVTTczeWc2RHk5d2g2aXFFM1NfUUZwQm9JWFpyRGplVHpvWjFVWGZ0NXc4NEt3cnoxX2FqVnQxOWFaWm9DNEI2MFBXS3VVRy1RQWJVVk5DMlU?oc=5",
+      "published": "2026-11-28T10:39:13+00:00",
       "source": {
         "name": "Vietnam.vn",
         "url": "https://www.vietnam.vn"
-      }
-    },
-    {
-      "id": "97602f1a653f",
-      "title": "Krebsmedikament aus Tabakblättern? Wie Pflanzen Wirkstoffe herstellen könnten - Der Standard",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0swYmlBNDNxSnZySDFKR3F2d25ocVloVmNvUEhjWE5MTkpBODBuVTUzSUMtMXVYdHc1MndqSm5OUmw5ZUxpZmpjZzZ6NVRPX1U1V0gySVZBRlRscjhNMXduaFBVOUUzaU5lN1JORXdBOW1CYnNfYXR4OXNaWWEyMGlITkJUdHdDc0dJZXREZGN0bFlvTnVpNHk1UVZfeEZOcFFEenBSazIxeWdSTVozVUNIRDlQbm1pcVNoWTRHMGpUUUk?oc=5",
-      "published": "2026-11-25T08:00:00+00:00",
-      "source": {
-        "name": "Der Standard",
-        "url": "https://www.derstandard.at"
       }
     },
     {
@@ -94,6 +74,26 @@
       }
     },
     {
+      "id": "97602f1a653f",
+      "title": "Krebsmedikament aus Tabakblättern? Wie Pflanzen Wirkstoffe herstellen könnten - Der Standard",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0swYmlBNDNxSnZySDFKR3F2d25ocVloVmNvUEhjWE5MTkpBODBuVTUzSUMtMXVYdHc1MndqSm5OUmw5ZUxpZmpjZzZ6NVRPX1U1V0gySVZBRlRscjhNMXduaFBVOUUzaU5lN1JORXdBOW1CYnNfYXR4OXNaWWEyMGlITkJUdHdDc0dJZXREZGN0bFlvTnVpNHk1UVZfeEZOcFFEenBSazIxeWdSTVozVUNIRDlQbm1pcVNoWTRHMGpUUUk?oc=5",
+      "published": "2026-11-25T08:00:00+00:00",
+      "source": {
+        "name": "Der Standard",
+        "url": "https://www.derstandard.at"
+      }
+    },
+    {
+      "id": "7ab83620f961",
+      "title": "Brustkrebs: Neuer Wirkstoff könnte Rückfälle verhindern - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0FscER0aVV6WmJNSU9FdHNRZHRMR2twREFVaTUwSUNPR1FvZklTNnhZUTZhanpvd1BLa09GVjM4MUpKUkRNYkVxRmpGYUYwSTY4b3VpTWVVUXZubnp6ZVI5alRscjZOcHMzaDV6QlBCLWRXakktX3N4MFpUOFdMT3BmWFZmc29wR3VOTTdpX2c2c0hhVjM1bw?oc=5",
+      "published": "2026-11-26T14:32:42+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
       "id": "fa8fb48880d4",
       "title": "Gesundheit - EU-Reform für Arzneimittel: Beipackzettel per QR-Code und Bemühen gegen Engpässe - UNTERNEHMEN-HEUTE.de",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91QU12b2NLYW9MS1FCZmRLSnNkd3JWY3lUdXJxMUFBX1hSc3dWeS1IM2VQZnB3cjBlbEJTMFpfZDdrRFlMUi1ILTNyS3c0MlAybmpDLWNJMFJzQW04XzFRZ2Nn?oc=5",
@@ -101,16 +101,6 @@
       "source": {
         "name": "UNTERNEHMEN-HEUTE.de",
         "url": "https://unternehmen-heute.de"
-      }
-    },
-    {
-      "id": "c9f13a9222ad",
-      "title": "Streit um Bestseller-Medikament von Bayer: Pharma-Riese zieht Kassenschlager zurück - T-Online",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUR5SlptbXhjWEZ0cVQzMkhNQlVucVVhOVVJSU9TNXloR3N6OGpxQXFJQXpoazBGdWpNZ3BuMzdqaEh5OHhCUjVLNVBxVTdLLTZNOVBCQzRnODFUZFV2a3RUSDUtb2w2bTBScGNnNTBwMHFxZ2xKNkRxbzNFbWI4ekdPcjlFSzEtY2pWNVFWM2c0U1g0LVNMaGJhOEpfTFZTLTFCeTJpbFNxRS0wYTBoWFQ4QjJHZmdnZElGSVZOdy0?oc=5",
-      "published": "2026-11-24T16:02:48+00:00",
-      "source": {
-        "name": "T-Online",
-        "url": "https://www.t-online.de"
       }
     },
     {
@@ -124,13 +114,13 @@
       }
     },
     {
-      "id": "51e8c4b74840",
-      "title": "Gesundheitsgefahr durch gefälschte Arzneimittel - Gesundheit.gv.at",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlhNa1drQ3UydVU1Ti1QZWxOelZ2UDNkQTBsczZ4SzVIZGhQS3psTVQ5Zmw2Ujh2RGpDYzZ5TDdIbG5mYkFjRl9CX3JkS0FHQ2dlSGVZMlpRTmpva0xOX3hoTWhTM3VoZlB6bjJYbjRRcGp2NERXZmhoaEtyeGJhUDlSU0k0cURLRzNIc1FR?oc=5",
-      "published": "2026-03-09T07:00:00+00:00",
+      "id": "c9f13a9222ad",
+      "title": "Streit um Bestseller-Medikament von Bayer: Pharma-Riese zieht Kassenschlager zurück - T-Online",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUR5SlptbXhjWEZ0cVQzMkhNQlVucVVhOVVJSU9TNXloR3N6OGpxQXFJQXpoazBGdWpNZ3BuMzdqaEh5OHhCUjVLNVBxVTdLLTZNOVBCQzRnODFUZFV2a3RUSDUtb2w2bTBScGNnNTBwMHFxZ2xKNkRxbzNFbWI4ekdPcjlFSzEtY2pWNVFWM2c0U1g0LVNMaGJhOEpfTFZTLTFCeTJpbFNxRS0wYTBoWFQ4QjJHZmdnZElGSVZOdy0?oc=5",
+      "published": "2026-11-24T16:02:48+00:00",
       "source": {
-        "name": "Gesundheit.gv.at",
-        "url": "https://www.gesundheit.gv.at"
+        "name": "T-Online",
+        "url": "https://www.t-online.de"
       }
     },
     {
@@ -144,10 +134,50 @@
       }
     },
     {
+      "id": "305c7d1aa54c",
+      "title": "EU-Arzneimittelpaket: EU feiert, Pharma blickt nach Berlin - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa2J0Y3hQQjV4TThUN1RncXRpMEV6QVNnbkVxcVdsUVVWUWFhRV9IZ0FKWkR0NVQ2Y29nZm5TdllmUTNQRUpBQi13d2RPMDJvWkhvNmdGSmJKbVJfNnlWQkFNQThLZ2tfMnlZVGNiUkZWa2ZTWVBZU21fTmVJR0NCd3Y4UnlhZ3dGdXc?oc=5",
+      "published": "2026-11-25T15:10:09+00:00",
+      "source": {
+        "name": "Pharmazeutische Zeitung",
+        "url": "https://www.pharmazeutische-zeitung.de"
+      }
+    },
+    {
+      "id": "14409853b86a",
+      "title": "Darmflora nach Antibiotika: Zwei Experten erklären, was jetzt hilft - oekotest.de",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOFJMTG9QUkN5bHZBc0tSUmg1eTZZS2hHMWdLY0V0OXQ4a0xvOFZmUjBRb0RXSnh0SFhnODlaYVhGLTBsbnZpdF8yd1c4SVN2NnRoMloyRHF2SEoydWU4ZGZTY2tPYV9yanF3YldmMzRFcC0yZzJZTnpoN2R6Vnh6VThGUGluMDlLWWNPM01PZ05SaENOcUdDdk1pU3VRNDAwWlpVYTdVUEVXck9OV3BobnJpYVhycE5GWUdWanVnLXJleVRLSUE?oc=5",
+      "published": "2026-11-26T15:42:52+00:00",
+      "source": {
+        "name": "oekotest.de",
+        "url": "https://www.oekotest.de"
+      }
+    },
+    {
+      "id": "c2953a18a056",
+      "title": "Selbstmedikation mit Magnesium anstelle von Blutdruckmedikamenten: Dieser Fehler kann für Patienten ein Schlaganfallrisiko darstellen. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1pULWoxd1FfdVhFWl9MS2lKQlZNSk5CdDMxRTNZd0VPU19OaFo3RldjaXNlUkdTMm4xRUVhZUZiaE16MFhkZG5CazQzanBHeFBHellUa3duQzlmaHVDa1FiQTN5TkNPVGFEUEpBYkNCbnVuWm9GV1h1d3JLXzFBblNmQVBlb1FveWNFeV9FRHlQVlN4YzVHOUI1Tzh3cnpFOGJ3OXpxTFMyWjM2VnZ1TA?oc=5",
+      "published": "2026-11-28T06:12:19+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      }
+    },
+    {
       "id": "98f6dc3ba26f",
       "title": "Medikamente werden 2027 teurer: Zuzahlung steigt um 50 Prozent - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUlEQl9GcEJsZW1zUlNuNkFna1dIRVlJWDhjbXdlWWZJUXJzRFVLSDlRRk1lZXhPM3VpMWhfZUhRWUg5SUFRbjctTVJlTHVESVJKeHU3V2Z2ZnczZXVMYk1EUVBiX3BJbHVuQWliNWtiNl9WV0hFQ244cFAydnM5WGhPdElfMkNNVUZ6Q1BiQjJjamZqRFhuU2JORE55UQ?oc=5",
       "published": "2026-11-24T12:48:43+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "c976558abf7b",
+      "title": "Vitamin D: Warum die Jahreszeit bei der Blutuntersuchung wichtig ist - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSDR2SUdiYTFJcmZyZENaOG10T0NZQWEwdXFjcmxJYUNHam81aFZndlJLeklXNmM0VEZpeHpUYUpYZmY3RWpwbS1JUmtWc1RqODUtOVBMWUZ4NVJVNFZEbXlibVZWajRWamhGOURKampTRktTZDUzaDFMUXBYUFI5SmlvQmJCZUcwZE1rXzdCV2ZmR1d2V0VaRTBvNTZzQWUwSjd1ckVR?oc=5",
+      "published": "2026-11-26T09:59:00+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
@@ -164,16 +194,6 @@
       }
     },
     {
-      "id": "7ab83620f961",
-      "title": "Brustkrebs: Neuer Wirkstoff könnte Rückfälle verhindern - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0FscER0aVV6WmJNSU9FdHNRZHRMR2twREFVaTUwSUNPR1FvZklTNnhZUTZhanpvd1BLa09GVjM4MUpKUkRNYkVxRmpGYUYwSTY4b3VpTWVVUXZubnp6ZVI5alRscjZOcHMzaDV6QlBCLWRXakktX3N4MFpUOFdMT3BmWFZmc29wR3VOTTdpX2c2c0hhVjM1bw?oc=5",
-      "published": "2026-11-26T14:32:42+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "1f2a64f44fa4",
       "title": "Die Eigenverantwortung stärken und die Qualität der Gesundheitsversorgung für alle Bürger verbessern. - Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSjhuemxhV1huc0VVRldNRjlpN3cxeUNoUmRYa1FMd3RYZ005MUpNczdTcXRDaFI0RnNEblVDZmxOZEhERHZ6clpzdVFfdFloN2lOaXlLeFhYdThJM2pJRUhpZDZzOE9Pc2hITnh3aWE4YUMxUkdDUEctNWVxQTZGa1VqQUVqZndPTFRzS3pjcDN0SG8?oc=5",
@@ -181,16 +201,6 @@
       "source": {
         "name": "Vietnam.vn",
         "url": "https://www.vietnam.vn"
-      }
-    },
-    {
-      "id": "c976558abf7b",
-      "title": "Vitamin D: Warum die Jahreszeit bei der Blutuntersuchung wichtig ist - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSDR2SUdiYTFJcmZyZENaOG10T0NZQWEwdXFjcmxJYUNHam81aFZndlJLeklXNmM0VEZpeHpUYUpYZmY3RWpwbS1JUmtWc1RqODUtOVBMWUZ4NVJVNFZEbXlibVZWajRWamhGOURKampTRktTZDUzaDFMUXBYUFI5SmlvQmJCZUcwZE1rXzdCV2ZmR1d2V0VaRTBvNTZzQWUwSjd1ckVR?oc=5",
-      "published": "2026-11-26T09:59:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
       }
     },
     {
@@ -204,16 +214,6 @@
       }
     },
     {
-      "id": "305c7d1aa54c",
-      "title": "EU-Arzneimittelpaket: EU feiert, Pharma blickt nach Berlin - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa2J0Y3hQQjV4TThUN1RncXRpMEV6QVNnbkVxcVdsUVVWUWFhRV9IZ0FKWkR0NVQ2Y29nZm5TdllmUTNQRUpBQi13d2RPMDJvWkhvNmdGSmJKbVJfNnlWQkFNQThLZ2tfMnlZVGNiUkZWa2ZTWVBZU21fTmVJR0NCd3Y4UnlhZ3dGdXc?oc=5",
-      "published": "2026-11-25T15:10:09+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
       "id": "1b4cab1f2b2f",
       "title": "Abnehmspritzen Ozempic, Wegovy und Mounjaro auf Kassenkosten? Eine... - DiePresse.com",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWVFZnVpdnpYVHBGRUI1TGdMYTdCcVlsRDJwRUpmbHBfbHUwZmVCZjJwMGNFbldXTWU2ZHNDdVR3QkxvTm1xQzB6eERWelBiZnZ6dkgwTVdsV3JNeDA4VFRZOFpKV1Q5SVJ5SEdRWlNucmQtdjIxVW83am55SWxzNUJwTk4wa1lkZFY4NHZVRGo2cFJraURDQkxvM3U4d2RndjJSTEdn?oc=5",
@@ -224,13 +224,13 @@
       }
     },
     {
-      "id": "647f3daa3d4a",
-      "title": "»Wir müs­sen Voll­dampf ma­chen bei dem Thema Prä­ven­ti­on« - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOam45LUNnenBtQ0JRZVB3OXczdml3RklCYmliQkVQWWRNV2t3Z0R0LWFLZzdLbEJCUWpmcllxbkNHYW40d3paU2VPQk1SVGxjSUNCVGpCbDl3Ylc1YnhLNExaS2dUVGVmbFNlNENWclM5TnhSblpvTW5TU094OFdVNWtBZnY0UWZBRW9PemNfRXVPak5iVnUzS29UdVdaanZDNER3?oc=5",
-      "published": "2026-11-24T12:15:41+00:00",
+      "id": "c9e4ee8dd956",
+      "title": "17 von 17 fallen durch: Nahrungsergänzungsmittel schockiert bei Öko-Test - Utopia.de",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUVJtZllDRHNoZVUteTRRS3BhaUNPWGFQRU5BWFRCS013aVZIYUdxTF82TllGcVZDQmlCVUI3X2dxS0IzYnkwdjBhb0tIVEhUaWtKdW4zRGVzYnQyaXpjXy1lbkhmZXFGRVRrUmlORWFoSTRzQXNLQnl4ZTdNenF0ZzIxQlBlR1EyMEVsdDBNVVExVmR3SUtBSzNPb0lfOW9PVVZlYnkzT0FnVktuOUE?oc=5",
+      "published": "2026-11-23T12:47:32+00:00",
       "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
+        "name": "Utopia.de",
+        "url": "https://utopia.de"
       }
     },
     {
@@ -244,26 +244,6 @@
       }
     },
     {
-      "id": "ef93e82f3f49",
-      "title": "Medikamentenpreise in der Schweiz – häufige Fragen - Bundesamt für Gesundheit BAG",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2xsQUM1X3BSSDR3SG1LRG1PUnVQdHhSTTVLU2ktV2p2VFdqbmpOWUFuSGZtRnY2OFZ3TmhHTFMzYzlNbF9QZ0h4WUp6ekxiWjdpT1ZQN3A4YUFxUFRnc09kYTBJUFhOZ1NqTmZXei0ybDY5bGF0ZDl3WHpUQnFoRFhXOA?oc=5",
-      "published": "2025-08-19T08:18:53+00:00",
-      "source": {
-        "name": "Bundesamt für Gesundheit BAG",
-        "url": "https://www.bag.admin.ch"
-      }
-    },
-    {
-      "id": "f673ac91f18d",
-      "title": "ABDA-Forderung: Arzneimittelzuzahlungen sollen nicht länger von Apotheken kassiert werden! - Presseportal",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QeVdmUWxlZ3RHZmlzcmU0U3Mtd2hReEt5cGE3ak41YTNMVjZiLXI5OFA2SUpRMF9tM3JpTThva1JPQnpXOWh0a3lqWVpPQTB0OVU2M3R3?oc=5",
-      "published": "2026-11-23T11:47:56+00:00",
-      "source": {
-        "name": "Presseportal",
-        "url": "https://www.presseportal.de"
-      }
-    },
-    {
       "id": "4e6d48112005",
       "title": "Warken: Apotheken feste Säule für Gesundheitsversorgung in unserem Land - Bundesministerium für Gesundheit (BMG)",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT3NRWE1tbWNRMllaUC1GUGtRV3YxaWhZZ21nQThUT3NGbS1DbkFfRzdSd3RvUUVsTkVJdUpYRFp0ekFHV1JtTEJZZ0I5dWJvajgzZzdZZDk5S3FROHRoeVJzS3VBRTBuTldDWW52dG5kLWxpUTlMZmpLdUZZekxaOEJQYTlUbTdLRTBsR1k4TlE1ajIxYTFiZ041eFppZktLWjJZYVQyRlNOVEd1RGdIVmpBRDMteG1xdHdyUmVn?oc=5",
@@ -271,16 +251,6 @@
       "source": {
         "name": "Bundesministerium für Gesundheit (BMG)",
         "url": "https://www.bundesgesundheitsministerium.de"
-      }
-    },
-    {
-      "id": "9749605fb9c6",
-      "title": "Peptide in den USA: Longevity ohne Evidenz - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EOEpLYWw2RWNaSmpkTXJmalFZbHJsSjNRZWhTWWhGTkwxR2NnbnRLVHlHQ3Q1b19IQWp1VHNhQ0lIQmJPX3liLVF6emVQMG1SYUw0ZWJLcXFlUTFpbFA2a3JKYnV6QzJycVlEdUtBMm1faWxUUUZjMA?oc=5",
-      "published": "2026-11-23T12:30:00+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
       }
     },
     {
@@ -334,6 +304,16 @@
       }
     },
     {
+      "id": "a1cec6d3f4c0",
+      "title": "Gesundheit - Das sind die teuersten Medikamente der Schweiz - SRF",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMzRjNGcwUkRhUURBZTBXREVobDljWlI3VEJYall6NlpQbkxOcDNNa0lGS1B6TXNMUFNaRnRtZjdSYmVqSHB6bF9pRTUyWlNZRUxoNnhsOTZSejZwTlQwLW83bEd6akZJeG93ODBXeXZEY1ljRnZTRXh3OGlnY2pjWWtoVV92R2xON0FKbDVOeHN2YlJNTHpZZnRxUzFzTy1rLVJBWDJUb1JhT0k?oc=5",
+      "published": "2016-04-05T07:00:00+00:00",
+      "source": {
+        "name": "SRF",
+        "url": "https://www.srf.ch"
+      }
+    },
+    {
       "id": "eab0e4018894",
       "title": "Gesundheit - Eine Pille, zwei Preise: Dieser Pharma-Trick kostet uns Millionen - SRF",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0swYklSczRmbjVBRUFkS1ZOREp5UVhuMThvU3hfYzVNWFU0aVRDNy1wa19mV1NwZy1reVJ4VGJ6amYwekh5Y1N0OVpDOW9jTXlJdC1mdlRZZnIxdU80djBvemlsZ1ZfbVdmWUc4bGxQbFpoRkpCSmZ6NEdwNU1WNnQ4QVFPNUdKeW85dmxjUEtVMzhaNjBBZGZiMWprR3JjeVhRMXZMMzB6cDhqNUtsQjZHcU1VZ2x5d0haY05ST3RrZw?oc=5",
@@ -361,6 +341,16 @@
       "source": {
         "name": "SRF",
         "url": "https://www.srf.ch"
+      }
+    },
+    {
+      "id": "c2048312e941",
+      "title": "Versorgungsmangel bei Krebswirkstoff Daraxonrasib: Bundesgesundheitsministerium ermöglicht erleichterte Arzneimittelbeschaffung - Das Verbraucherschutzforum",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQY2J6dDFoeEhEXzRQaHlObWFfQ3NEYmw3OXRDV09XTUN3N09nSlJHUHRMZzZNM3RnODU0VklNXzdXeWllYjdSTFoyNzhGYTJsZWpKX2t6b25EY3U1SktuZGRXX1hLc1BDUGJXS2s2SGVnQ2gtR3RDVndJTkJDNHUxdm5NdllSeGE2emFOdDlWM2JVMGwyQWhnVHZrSHdIWUZ4QW96UmI3ZFJNY2pkTDg0c1Y0T25jc1lnbVlseHQta24tS3h2Mm9aZ3NBcE5rNm41QlEwLTF4T0k0MDM3U1hsYkw3S3VNWG1YQ2tIVy16TU1COWZ6WFBtd2pRQ1JfRi02bnVFYXBWZTdVU0VPa1R4OWl3?oc=5",
+      "published": "2026-11-28T12:30:56+00:00",
+      "source": {
+        "name": "Das Verbraucherschutzforum",
+        "url": "https://verbraucherschutzforum.berlin"
       }
     },
     {
