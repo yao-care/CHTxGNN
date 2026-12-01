@@ -152,3 +152,12 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 快照 `snapshots/ch_licenses.json.gz` 的 rows 依證據包（Release data-20261125-010427）與快照事實層重算：818 頁的列有變，跟「舊列只換 Kategorie 欄」逐頁比對完全相同（不一致 0 頁）；gate 照舊依快照比程式區塊。
 - 程式表改到 626 頁（只有 Kategorie 格），last_modified_at 改 2026-11-25。正文引用的複數類別字（insulinum_lisprum「als «Biotechnologika» erfasst」1 句）照決定不動。
 - 驗證：sync_license_tables --check 0、apply --check 0；checker 前後都是 P1 100（本機沒還原證據包，P1 前後相同、跟許可證無關）、--row-status 0；gate exit 0。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：新紀錄 `ch-lic-20261201s-*` 158 筆、既有紀錄同 id 重發約 1 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。Swissmedic 網站改版，license_adapter 的下載網址 404，這次本機排程沒跑成，只以 full_check 驗收；adapter 網址待用戶決定怎麼改。
+- 部分收錄頁：逐頁掃過，沒有沒保留語的全稱或寫死張數的狀態句（「至少 N」這類保留句不動）。
+- 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
