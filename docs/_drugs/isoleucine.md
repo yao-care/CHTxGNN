@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "isoleucine"
 predicted_indications: ["gastroparesis (disease)"]
-last_modified_at: 2026-11-25
-description: "Isoleucine: vorhergesagte neue Indikation Gastroparese (gastroparesis) (Evidenzstufe L5). Ursprüngliche Indikation: Parenterale Ernährung"
+last_modified_at: 2026-12-01
+description: "Isoleucine: vorhergesagte neue Indikation Gastroparese (gastroparesis) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 8"
 ---
 
 # Isoleucine
@@ -46,13 +46,19 @@ Isoleucin ist eine verzweigtkettige Aminosäure, die in der Schweiz in Infusions
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Parenterale Ernährung; Peritonealdialyselösung; Parenterale Ernährung für Erwachsene |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | Gastroparese (gastroparesis) |
 | TxGNN-Vorhersagewert | 0,9932 |
 | Evidenzniveau | L5 |
 | Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 7) |
 | Anzahl Zulassungen | mindestens 8 |
 | Empfohlene Entscheidung | Abwarten |
+
+<!-- review:begin ch-lic-20261201y-isoleucine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Parenterale Ernährung; Peritonealdialyselösung; Parenterale Ernährung für Erwachsene“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Isoleucine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-isoleucine-1 -->
 
 ---
 
@@ -61,6 +67,12 @@ Isoleucin ist eine verzweigtkettige Aminosäure, die in der Schweiz in Infusions
 Der ursprüngliche Wirkmechanismus von Isoleucin ist in den vorliegenden Daten nicht erfasst. Bekannt ist, dass es als verzweigtkettige Aminosäure Bestandteil von Ernährungslösungen ist, also einen Nährstoffbeitrag leistet.
 
 Eine denkbare, aber nicht belegte Verbindung zur Gastroparese ist die Ernährungsunterstützung: Bei verzögerter Magenentleerung ist die orale Nahrungsaufnahme oft eingeschränkt, und teilweise wird enterale oder parenterale Ernährung nötig. Dies wäre ein unterstützender Effekt und keine Behandlung der Erkrankung selbst.
+
+<!-- review:begin ch-lic-20261201y-isoleucine-3 -->
+
+> **Prüfhinweis (2026-12-01)**: Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Isoleucine nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht). Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-isoleucine-3 -->
 
 Es gibt in den vorliegenden Daten keinen Hinweis darauf, dass Isoleucin die Magenmotilität, die Vagusfunktion oder die interstitiellen Cajal-Zellen beeinflusst. Die Plausibilität stützt sich daher allein auf den hohen Modellwert.
 
@@ -113,6 +125,21 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Eine Beschreibung des Wirkmechanismus von Isoleucin
 - Präklinische oder klinische Daten, die einen Effekt auf die Gastroparese untersuchen
 - Eine Prüfung der Darreichungswege, da die vorhandenen Produkte Infusions- bzw. Dialyselösungen sind
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Ursprüngliche Indikation: «Parenterale Ernährung; Peritonealdialyse» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | note: Eine denkbare, aber nicht belegte Verbin | Hinweis ergänzt | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

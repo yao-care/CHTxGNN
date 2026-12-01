@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "glutamic acid"
 predicted_indications: ["postmenopausal osteoporosis", "pregnancy associated osteoporosis", "primary hereditary glaucoma", "gastroparesis (disease)"]
-last_modified_at: 2026-11-25
-description: "Glutamic Acid: vorhergesagte neue Indikation postmenopausale Osteoporose (postmenopausal osteoporosis) (Evidenzstufe L5). Ursprüngliche Indikation: Tonique"
+last_modified_at: 2026-12-01
+description: "Glutamic Acid: vorhergesagte neue Indikation postmenopausale Osteoporose (postmenopausal osteoporosis) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 7"
 ---
 
 # Glutamic Acid
@@ -52,13 +52,19 @@ Glutaminsäure ist eine körpereigene Aminosäure. Die Schweizer Zulassungen als
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Tonique; Parenterale Ernährung; parenterale Ernährung |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | postmenopausale Osteoporose (postmenopausal osteoporosis) |
 | TxGNN-Vorhersagewert | 0,9934 |
 | Evidenzniveau | L5 |
 | Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 6) |
 | Anzahl Zulassungen | mindestens 7 |
 | Empfohlene Entscheidung | Abwarten |
+
+<!-- review:begin ch-lic-20261201y-glutamic_acid-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Tonique; Parenterale Ernährung; parenterale Ernährung“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Nutriflex plus, Infusionslösung 1000 ml), in dem Glutamic Acid nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-glutamic_acid-1 -->
 
 ---
 
@@ -145,6 +151,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Ursprüngliche Indikation: «Tonique; Parenterale Ernährung; parenter» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | description: «Tonique» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

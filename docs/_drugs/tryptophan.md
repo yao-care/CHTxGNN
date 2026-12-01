@@ -5,8 +5,8 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 100
 evidence_level: L3
 indication_count: 8
-last_modified_at: 2026-11-25
-description: "Tryptophan: vorhergesagte neue Indikation Restless-Legs-Syndrom (Evidenzstufe L3). Ursprüngliche Indikation: Parenterale Ernährung"
+last_modified_at: 2026-12-01
+description: "Tryptophan: vorhergesagte neue Indikation Restless-Legs-Syndrom (Evidenzstufe L3). In der Schweiz, Swissmedic-Zulassungen: mindestens 8"
 monitor_inn: "tryptophan"
 predicted_indications: ["restless legs syndrome", "primary hereditary glaucoma", "open-angle glaucoma", "insomnia (disease)", "methemoglobinemia", "methemoglobinemia, alpha type", "methemoglobin reductase deficiency", "congenital prothrombin deficiency"]
 ---
@@ -48,13 +48,19 @@ Tryptophan wird in der Schweiz als Aminosäure-Bestandteil von Infusionslösunge
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Parenterale Ernährung; Peritonealdialyselösung |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | Restless-Legs-Syndrom |
 | TxGNN-Vorhersagewert | 0,9972 |
 | Evidenzniveau | L3 |
 | Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 7) |
 | Anzahl Zulassungen | mindestens 8 |
 | Empfohlene Entscheidung | Abwarten |
+
+<!-- review:begin ch-lic-20261201y-tryptophan-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Parenterale Ernährung; Peritonealdialyselösung“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Tryptophan nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-tryptophan-1 -->
 
 ---
 
@@ -136,6 +142,20 @@ Die Angaben aus der Fachinformation (Warnhinweise, Kontraindikationen) fehlen. B
 - Originalpublikationen von 1986 und 1987 beschaffen und Design, Teilnehmerzahl und Ergebnisse prüfen.
 - Kontrollierte Studien zu Tryptophan bei RLS suchen oder planen.
 - Prüfen, ob eine für RLS geeignete orale Darreichungsform nötig ist, da die zugelassenen Produkte Infusionslösungen sind.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Ursprüngliche Indikation: «Parenterale Ernährung; Peritonealdialyse» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

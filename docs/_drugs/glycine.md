@@ -5,8 +5,8 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 53
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
-description: "Glycine: vorhergesagte neue Indikation Erkrankung der Nasenhöhle (nasal cavity disease) (Evidenzstufe L5). Ursprüngliche Indikation: Parenterale Ernährung"
+last_modified_at: 2026-12-01
+description: "Glycine: vorhergesagte neue Indikation Erkrankung der Nasenhöhle (nasal cavity disease) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 8"
 monitor_inn: "glycine"
 predicted_indications: ["nasal cavity disease"]
 ---
@@ -40,17 +40,29 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 Glycin wird in der Schweiz als Bestandteil von Aminosäurelösungen für die parenterale Ernährung sowie in einer Peritonealdialyselösung eingesetzt. Ein Computermodell (TxGNN) sagt voraus, dass es bei Erkrankungen der Nasenhöhle wirksam sein könnte. Diese Vorhersage stützt sich ausschliesslich auf die Modellberechnung; es liegen keine Studien vor, die Glycin bei dieser Erkrankung untersucht haben.
 
+<!-- review:begin ch-lic-20261201y-glycine-3 -->
+
+> **Prüfhinweis (2026-12-01)**: Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Glycine nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht). Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-glycine-3 -->
+
 ## Kurzübersicht
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Parenterale Ernährung; Peritonealdialyselösung |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | Erkrankung der Nasenhöhle (nasal cavity disease) |
 | TxGNN-Vorhersagewert | 0,9985 |
 | Evidenzniveau | L5 (nur Modellvorhersage) |
 | Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 7) |
 | Anzahl Zulassungen | mindestens 8 |
 | Empfohlene Entscheidung | Abwarten |
+
+<!-- review:begin ch-lic-20261201y-glycine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Parenterale Ernährung; Peritonealdialyselösung“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Glycine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-glycine-1 -->
 
 ---
 
@@ -129,6 +141,21 @@ Bitte beachten Sie die Fachinformation für verbindliche Sicherheitsinformatione
 - Warnhinweise und Kontraindikationen aus den Swissmedic-Fachinformationen (derzeit blockierende Datenlücke für die Sicherheitsprüfung)
 - Präklinische oder klinische Studien, die Glycin bei Erkrankungen der Nasenhöhle direkt untersuchen
 - Prüfung der Anwendungsweg-Kompatibilität: Die bestehenden Produkte sind Infusionslösungen, eine nasale Anwendung ist nicht abgedeckt
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Ursprüngliche Indikation: «Parenterale Ernährung; Peritonealdialyse» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | note: Glycin wird in der Schweiz als Bestandte | Hinweis ergänzt | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

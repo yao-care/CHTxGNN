@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "histidine"
 predicted_indications: ["gastroparesis (disease)", "sclerosing cholangitis"]
-last_modified_at: 2026-11-25
-description: "Histidine: vorhergesagte neue Indikation Gastroparese (gastroparesis) (Evidenzstufe L5). Ursprüngliche Indikation: Parenterale Ernährung"
+last_modified_at: 2026-12-01
+description: "Histidine: vorhergesagte neue Indikation Gastroparese (gastroparesis) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 8"
 ---
 
 # Histidine
@@ -46,13 +46,19 @@ Histidin ist eine Aminosäure, die in der Schweiz in Infusionslösungen zur pare
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Parenterale Ernährung; Peritonealdialyselösung; Parenterale Ernährung für Erwachsene |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | Gastroparese (gastroparesis) |
 | TxGNN-Vorhersagewert | 0,9955 |
 | Evidenzniveau | L5 |
 | Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 7) |
 | Anzahl Zulassungen | mindestens 8 |
 | Empfohlene Entscheidung | Abwarten |
+
+<!-- review:begin ch-lic-20261201y-histidine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Parenterale Ernährung; Peritonealdialyselösung; Parenterale Ernährung für Erwachsene“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Histidine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-histidine-1 -->
 
 ---
 
@@ -115,6 +121,20 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Präklinische oder klinische Daten zu Histidin bei Gastroparese
 - Auswertung der Sicherheitsinformationen aus der Fachinformation (Warnungen, Kontraindikationen)
 - Prüfung der Anwendungswege, da die bestehenden Präparate Infusionslösungen sind
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Ursprüngliche Indikation: «Parenterale Ernährung; Peritonealdialyse» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

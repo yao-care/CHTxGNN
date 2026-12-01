@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "aspartic acid"
 predicted_indications: ["renal tubular acidosis"]
-last_modified_at: 2026-11-25
-description: "Aspartic Acid: vorhergesagte neue Indikation Renale tubuläre Azidose (renal tubular acidosis) (Evidenzstufe L5). Ursprüngliche Indikation: Parenterale Ernährung"
+last_modified_at: 2026-12-01
+description: "Aspartic Acid: vorhergesagte neue Indikation Renale tubuläre Azidose (renal tubular acidosis) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 6"
 ---
 
 # Aspartic Acid
@@ -46,13 +46,19 @@ Asparaginsäure ist eine nicht-essenzielle Aminosäure, die in Infusionslösunge
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Parenterale Ernährung; parenterale Ernährung |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | Renale tubuläre Azidose (renal tubular acidosis) |
 | TxGNN-Vorhersagewert | 0,9947 |
 | Evidenzniveau | L5 |
 | Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 5) |
 | Anzahl Zulassungen | mindestens 6 |
 | Empfohlene Entscheidung | Abwarten |
+
+<!-- review:begin ch-lic-20261201y-aspartic_acid-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Parenterale Ernährung; parenterale Ernährung“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Nutriflex plus, Infusionslösung 2000 ml), in dem Aspartic Acid nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-aspartic_acid-1 -->
 
 ---
 
@@ -117,6 +123,20 @@ Für die Sicherheitsinformationen beachten Sie bitte die Fachinformation. Für d
 - Klärung des Wirkmechanismus von Asparaginsäure und eines plausiblen Bezugs zur Säure-Basen-Regulation der Niere
 - Präklinische oder klinische Daten, die die Erkrankung direkt untersuchen
 - Auswertung der Fachinformation der Swissmedic zu Warnhinweisen und Kontraindikationen
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Ursprüngliche Indikation: «Parenterale Ernährung; parenterale Ernäh» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

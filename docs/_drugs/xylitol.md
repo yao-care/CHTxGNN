@@ -5,8 +5,8 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 109
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
-description: "Xylitol: vorhergesagte neue Indikation Meningokokken-Infektion (Evidenzstufe L5). Ursprüngliche Indikation: Kardioplegie-Lösung bei Herzoperationen"
+last_modified_at: 2026-12-01
+description: "Xylitol: vorhergesagte neue Indikation Meningokokken-Infektion (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: 1 (gültig: 1)"
 monitor_inn: "xylitol"
 predicted_indications: ["meningococcal infection"]
 drugbank_id: DB11195
@@ -47,13 +47,19 @@ Xylit wird in der Schweiz als Bestandteil einer kardioplegen Lösung bei Herzope
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Kardioplegie-Lösung bei Herzoperationen |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | Meningokokken-Infektion |
 | TxGNN-Vorhersagewert | 0,9966 |
 | Evidenzniveau | L5 (nur Modellvorhersage, keine tatsächlichen Studien) |
 | Marktstatus Schweiz | Im Handel (gültige Zulassungen: 1 von 1) |
 | Anzahl Zulassungen | 1 (gültig: 1) |
 | Empfohlene Entscheidung | Abwarten |
+
+<!-- review:begin ch-lic-20261201y-xylitol-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Kardioplegie-Lösung bei Herzoperationen“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Cardioplexol, Kardioplege Lösung), in dem Xylitol nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-xylitol-1 -->
 
 ---
 
@@ -113,6 +119,27 @@ Weitere Sicherheitsdaten liegen nicht vor. Bitte beachten Sie die Fachinformatio
 - Den Wirkmechanismus von Xylit aus DrugBank.
 - Präklinische oder klinische Daten zu Xylit und *Neisseria meningitidis*, zum Beispiel zur Besiedlung des Nasen-Rachen-Raums.
 - Eine Prüfung der Darreichungswege: Die Kardioplegie-Lösung ist nicht für eine Anwendung im Nasen-Rachen-Raum vorgesehen, die Eignung der Applikationswege ist noch offen.
+
+<!-- review:begin ch-lic-20261201y-xylitol-3 -->
+
+> **Prüfhinweis (2026-12-01)**: Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (Cardioplexol, Kardioplege Lösung), in dem Xylitol nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht). Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-xylitol-3 -->
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Ursprüngliche Indikation: «Kardioplegie-Lösung bei Herzoperationen» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | description: «Kardioplegie-Lösung bei Herzoperationen» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | note: - Eine Prüfung der Darreichungswege: Die | Hinweis ergänzt | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -21973,6 +21973,899 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "drug": "threonine",
+   "file": "threonine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven special EF 1012 ml, Infusionsemulsion（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-threonine-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung (auch für Erwachsene); Peritonealdialyselösung |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven special EF 1012 ml, Infusionsemulsion), in dem Threonine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "threonine",
+   "file": "threonine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven special EF 1012 ml, Infusionsemulsion（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-threonine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung (auch für Erwachsene)",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven special EF 1012 ml, Infusionsemulsion), in dem Threonine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "xylitol",
+   "file": "xylitol.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Cardioplexol, Kardioplege Lösung（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-xylitol-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Kardioplegie-Lösung bei Herzoperationen |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Kardioplegie-Lösung bei Herzoperationen» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Cardioplexol, Kardioplege Lösung), in dem Xylitol nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "xylitol",
+   "file": "xylitol.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Cardioplexol, Kardioplege Lösung（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-xylitol-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Kardioplegie-Lösung bei Herzoperationen",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Kardioplegie-Lösung bei Herzoperationen» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Cardioplexol, Kardioplege Lösung), in dem Xylitol nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "xylitol",
+   "file": "xylitol.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "ch-lic-20261201y-xylitol-3",
+   "action": "annotate",
+   "claim": "- Eine Prüfung der Darreichungswege: Die Kardioplegie-Lösung ist nicht für eine Anwendung im Nasen-Rachen-Raum vorgesehen, die Eignung der Applikationswege ist noch offen.",
+   "summary": "note: - Eine Prüfung der Darreichungswege: Die",
+   "note": "Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (Cardioplexol, Kardioplege Lösung), in dem Xylitol nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht)."
+  },
+  {
+   "drug": "thymol",
+   "file": "thymol.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Inhalant, Lösung zur Herstellung eines Dampfs zur Inhalation（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-thymol-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Leichte Kopfschmerzen (äusserlich); Erkältungen, Schnupfen und Husten (Inhalation und Einreiben); Affektionen der Atemwege |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Leichte Kopfschmerzen (äusserlich); Erkä» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Inhalant, Lösung zur Herstellung eines Dampfs zur Inhalation), in dem Thymol nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "thymol",
+   "file": "thymol.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Inhalant, Lösung zur Herstellung eines Dampfs zur Inhalation（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-thymol-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Leichte Kopfschmerzen (äusserlich)",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Leichte Kopfschmerzen (äusserlich)» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Inhalant, Lösung zur Herstellung eines Dampfs zur Inhalation), in dem Thymol nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "thymol",
+   "file": "thymol.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "ch-lic-20261201y-thymol-3",
+   "action": "annotate",
+   "claim": "Ein plausibler Zusammenhang zwischen den ursprünglichen Indikationen (Atemwegsbeschwerden, leichte Kopfschmerzen) und einem Septumaneurysma besteht nicht.",
+   "summary": "note: Ein plausibler Zusammenhang zwischen den",
+   "note": "Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (Inhalant, Lösung zur Herstellung eines Dampfs zur Inhalation), in dem Thymol nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht)."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Nutriflex plus, Infusionslösung 1000 ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-glutamic_acid-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Tonique; Parenterale Ernährung; parenterale Ernährung |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Tonique; Parenterale Ernährung; parenter» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Nutriflex plus, Infusionslösung 1000 ml), in dem Glutamic Acid nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Nutriflex plus, Infusionslösung 1000 ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-glutamic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Tonique",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Tonique» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Nutriflex plus, Infusionslösung 1000 ml), in dem Glutamic Acid nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "cysteine",
+   "file": "cysteine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Numeta Ped G16% E, Infusionslösung zur totalen parenteralen （本藥只是成分之一）",
+   "id": "ch-lic-20261201y-cysteine-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Numeta Ped G16% E, Infusionslösung zur totalen parenteralen ), in dem Cysteine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "cysteine",
+   "file": "cysteine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Numeta Ped G16% E, Infusionslösung zur totalen parenteralen （本藥只是成分之一）",
+   "id": "ch-lic-20261201y-cysteine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Numeta Ped G16% E, Infusionslösung zur totalen parenteralen ), in dem Cysteine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "isoleucine",
+   "file": "isoleucine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-isoleucine-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung; Peritonealdialyselösung; Parenterale Ernährung für Erwachsene |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung; Peritonealdialyse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Isoleucine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "isoleucine",
+   "file": "isoleucine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-isoleucine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Isoleucine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "isoleucine",
+   "file": "isoleucine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "ch-lic-20261201y-isoleucine-3",
+   "action": "annotate",
+   "claim": "Eine denkbare, aber nicht belegte Verbindung zur Gastroparese ist die Ernährungsunterstützung: Bei verzögerter Magenentleerung ist die orale Nahrungsaufnahme oft eingeschränkt, und teilweise wird enterale oder parenterale Ernährung nötig.",
+   "summary": "note: Eine denkbare, aber nicht belegte Verbin",
+   "note": "Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Isoleucine nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht)."
+  },
+  {
+   "drug": "valine",
+   "file": "valine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-valine-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung; Peritonealdialyselösung; Parenterale Ernährung für Erwachsene |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung; Peritonealdialyse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Valine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "valine",
+   "file": "valine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-valine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Valine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "nitrogen",
+   "file": "nitrogen.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Nutriflex plus, Infusionslösung 2000 ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-nitrogen-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung (auch: parenterale Ernährung für Erwachsene) |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung (auch: parenterale» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Nutriflex plus, Infusionslösung 2000 ml), in dem Nitrogen nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "nitrogen",
+   "file": "nitrogen.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Nutriflex plus, Infusionslösung 2000 ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-nitrogen-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung (auch: parenterale Ernährung für Erwachsene)",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung (auch: parenterale» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Nutriflex plus, Infusionslösung 2000 ml), in dem Nitrogen nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Nutriflex plus, Infusionslösung 2000 ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-aspartic_acid-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung; parenterale Ernährung |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung; parenterale Ernäh» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Nutriflex plus, Infusionslösung 2000 ml), in dem Aspartic Acid nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Nutriflex plus, Infusionslösung 2000 ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-aspartic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Nutriflex plus, Infusionslösung 2000 ml), in dem Aspartic Acid nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "glycine",
+   "file": "glycine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-glycine-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung; Peritonealdialyselösung |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung; Peritonealdialyse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Glycine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "glycine",
+   "file": "glycine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-glycine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Glycine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "glycine",
+   "file": "glycine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "ch-lic-20261201y-glycine-3",
+   "action": "annotate",
+   "claim": "Glycin wird in der Schweiz als Bestandteil von Aminosäurelösungen für die parenterale Ernährung sowie in einer Peritonealdialyselösung eingesetzt.",
+   "summary": "note: Glycin wird in der Schweiz als Bestandte",
+   "note": "Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Glycine nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht)."
+  },
+  {
+   "drug": "serine",
+   "file": "serine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-serine-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung; Peritonealdialyselösung |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung; Peritonealdialyse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Serine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "serine",
+   "file": "serine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-serine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Serine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-tryptophan-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung; Peritonealdialyselösung |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung; Peritonealdialyse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Tryptophan nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-tryptophan-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Tryptophan nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "pantothenic_acid",
+   "file": "pantothenic_acid.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Viant, Pulver zur Herstellung einer Infusionslösung（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-pantothenic_acid-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Vitaminzusatz zur parenteralen Ernährung |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Vitaminzusatz zur parenteralen Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Viant, Pulver zur Herstellung einer Infusionslösung), in dem Pantothenic Acid nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "pantothenic_acid",
+   "file": "pantothenic_acid.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Viant, Pulver zur Herstellung einer Infusionslösung（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-pantothenic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Vitaminzusatz zur parenteralen Ernährung",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Vitaminzusatz zur parenteralen Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Viant, Pulver zur Herstellung einer Infusionslösung), in dem Pantothenic Acid nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "phenylalanine",
+   "file": "phenylalanine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven special EF 1012 ml, Infusionsemulsion（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-phenylalanine-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung (auch für Erwachsene); Peritonealdialyselösung |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven special EF 1012 ml, Infusionsemulsion), in dem Phenylalanine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "phenylalanine",
+   "file": "phenylalanine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven special EF 1012 ml, Infusionsemulsion（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-phenylalanine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung (auch für Erwachsene)",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven special EF 1012 ml, Infusionsemulsion), in dem Phenylalanine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "histidine",
+   "file": "histidine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-histidine-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung; Peritonealdialyselösung; Parenterale Ernährung für Erwachsene |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung; Peritonealdialyse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Histidine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "histidine",
+   "file": "histidine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SmofKabiven EF, Infusionsemulsion 986  ml（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-histidine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (SmofKabiven EF, Infusionsemulsion 986  ml), in dem Histidine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "tyrosine",
+   "file": "tyrosine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 PeriOLIMEL 2,5 % mit Elektrolyte, Infusionsemulsion（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-tyrosine-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Parenterale Ernährung (auch für Erwachsene); Peritonealdialyselösung |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (PeriOLIMEL 2,5 % mit Elektrolyte, Infusionsemulsion), in dem Tyrosine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "tyrosine",
+   "file": "tyrosine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 PeriOLIMEL 2,5 % mit Elektrolyte, Infusionsemulsion（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-tyrosine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Parenterale Ernährung (auch für Erwachsene)",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (PeriOLIMEL 2,5 % mit Elektrolyte, Infusionsemulsion), in dem Tyrosine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "tyrosine",
+   "file": "tyrosine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "ch-lic-20261201y-tyrosine-3",
+   "action": "annotate",
+   "claim": "Tyrosin wird in der Schweiz als Bestandteil von Aminosäurelösungen für die parenterale Ernährung und in einer Peritonealdialyselösung eingesetzt.",
+   "summary": "note: Tyrosin wird in der Schweiz als Bestandt",
+   "note": "Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (PeriOLIMEL 2,5 % mit Elektrolyte, Infusionsemulsion), in dem Tyrosine nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht)."
+  },
+  {
+   "drug": "centella_asiatica",
+   "file": "centella_asiatica.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Dercut, Tropfen zum Einnehmen（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-centella_asiatica-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Gemäss homöopathischem Arzneimittelbild bei ekzematischen Hautausschlägen |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Gemäss homöopathischem Arzneimittelbild » → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Dercut, Tropfen zum Einnehmen), in dem Centella Asiatica nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "centella_asiatica",
+   "file": "centella_asiatica.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Dercut, Tropfen zum Einnehmen（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-centella_asiatica-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Gemäss homöopathischem Arzneimittelbild bei ekzematischen Hautausschl…",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Gemäss homöopathischem Arzneimittelbild » → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Dercut, Tropfen zum Einnehmen), in dem Centella Asiatica nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "centella_asiatica",
+   "file": "centella_asiatica.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "ch-lic-20261201y-centella_asiatica-3",
+   "action": "annotate",
+   "claim": "Die Schweizer Zulassungen von Centella asiatica als homöopathisches Arzneimittel (Dercut, Tropfen zum Einnehmen), gemäss homöopathischem Arzneimittelbild bei ekzematischen Hautausschlägen, und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen.",
+   "summary": "note: Die Schweizer Zulassungen von Centella a",
+   "note": "Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (Dercut, Tropfen zum Einnehmen), in dem Centella Asiatica nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht)."
+  },
+  {
+   "drug": "pheniramine",
+   "file": "pheniramine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 neotylol Grippe, Pulver zur Herstellung einer Lösung zum Ein（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-pheniramine-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Symptomatische Behandlung bei Erkältungskrankheiten |",
+   "replacement": "| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |",
+   "summary": "Ursprüngliche Indikation: «Symptomatische Behandlung bei Erkältungs» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (neotylol Grippe, Pulver zur Herstellung einer Lösung zum Ein), in dem Pheniramine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "pheniramine",
+   "file": "pheniramine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 neotylol Grippe, Pulver zur Herstellung einer Lösung zum Ein（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-pheniramine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Symptomatische Behandlung bei Erkältungskrankheiten",
+   "replacement": "In den lokalen Daten nicht erfasst",
+   "summary": "description: «Symptomatische Behandlung bei Erkältungs» → «In den lokalen Daten nicht erfasst»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (neotylol Grippe, Pulver zur Herstellung einer Lösung zum Ein), in dem Pheniramine nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext."
+  },
+  {
+   "drug": "benzocaine",
+   "file": "benzocaine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 True Test, Pflaster（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-benzocaine-1",
+   "action": "correct",
+   "claim": "| Ursprüngliche Indikation | Anesthésique; Diagnose von Allergien |",
+   "replacement": "| Ursprüngliche Indikation | Anesthésique |",
+   "summary": "Ursprüngliche Indikation: «Anesthésique; Diagnose von Allergien» → «Anesthésique»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (True Test, Pflaster), in dem Benzocaine nur ein Bestandteil ist; er wurde durch den Text des eigenen Präparats dieses Wirkstoffs ersetzt."
+  },
+  {
+   "drug": "benzocaine",
+   "file": "benzocaine.md",
+   "sources": [
+    {
+     "title": "Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)",
+     "url": "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 True Test, Pflaster（本藥只是成分之一）",
+   "id": "ch-lic-20261201y-benzocaine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Anesthésique",
+   "replacement": "Anesthésique",
+   "summary": "description: «Anesthésique» → «Anesthésique»",
+   "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (True Test, Pflaster), in dem Benzocaine nur ein Bestandteil ist; er wurde durch den Text des eigenen Präparats dieses Wirkstoffs ersetzt."
   }
  ]
 }

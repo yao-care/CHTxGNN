@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "benzocaine"
 predicted_indications: ["papillary conjunctivitis"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 description: "Benzocaine: vorhergesagte neue Indikation Papilläre Konjunktivitis (papillary conjunctivitis) (Evidenzstufe L5). Ursprüngliche Indikation: Anesthésique"
 ---
 
@@ -46,13 +46,19 @@ Benzocaine ist ein lokal wirkendes Anästhetikum. Die Vorhersage lautet, dass es
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Anesthésique; Diagnose von Allergien |
+| Ursprüngliche Indikation | Anesthésique |
 | Vorhergesagte neue Indikation | Papilläre Konjunktivitis (papillary conjunctivitis) |
 | TxGNN-Vorhersagewert | 0,9938 |
 | Evidenzniveau | L5 |
 | Marktstatus Schweiz | Im Handel (gültige Zulassungen: 2 von 2) |
 | Anzahl Zulassungen | 2 (gültig: 2) |
 | Empfohlene Entscheidung | Abwarten |
+
+<!-- review:begin ch-lic-20261201y-benzocaine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Anesthésique; Diagnose von Allergien“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (True Test, Pflaster), in dem Benzocaine nur ein Bestandteil ist; er wurde durch den Text des eigenen Präparats dieses Wirkstoffs ersetzt. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-benzocaine-1 -->
 
 ---
 
@@ -114,6 +120,20 @@ Die Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation fehle
 - Der gesicherte Wirkmechanismus aus DrugBank
 - Präklinische oder klinische Daten, die Benzocaine direkt bei papillärer Konjunktivitis untersuchen
 - Eine Prüfung der Eignung einer ophthalmologischen Darreichungsform und Anwendungsroute
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Ursprüngliche Indikation: «Anesthésique; Diagnose von Allergien» → «Anesthésique» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | description: «Anesthésique» → «Anesthésique» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

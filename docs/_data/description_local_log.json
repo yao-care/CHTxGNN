@@ -1,10 +1,100 @@
 {
   "_note": "藥物頁 front matter description 句尾「原適應症：本地資料未記載」換成本站許可證快照事實層品項數的紀錄（母目錄 .claude/drug_meta_description.py --apply，2026-11-19 起）。pages＝目前產生的句尾（tail）與被換掉的原字樣（original）；entries＝每次改動的前後整行（from／to，可還原：把第一筆的 from 寫回該頁 description）。本站 description 句尾多半是 Swissmedic 原適應症原文、不換；2026-11-24 第四輪只登記 phenol（原句是別的成分 Tannosynt 的適應症，查核紀錄 ch-lic-20261124d-phenol-1）。",
   "pages": {
+    "aspartic_acid": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 6",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "centella_asiatica": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: 1 (gültig: 1)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "cysteine": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: 3 (gültig: 3)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "glutamic_acid": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 7",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "glycine": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 8",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "histidine": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 8",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "isoleucine": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 8",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "nitrogen": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 7",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "pantothenic_acid": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: 2 (gültig: 2)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "pheniramine": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: 7 (gültig: 7)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
     "phenol": {
       "tail": "In der Schweiz keine Swissmedic-Zulassung in diesen Daten",
       "original": "Ursprüngliche Indikation: Entzündliche, nässende und juckende Hauterkrankungen",
       "date": "2026-11-24"
+    },
+    "phenylalanine": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 8",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "serine": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 8",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "threonine": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 8",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "thymol": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: 3 (gültig: 3)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "tryptophan": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 8",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "tyrosine": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 9",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "valine": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: mindestens 8",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
+    },
+    "xylitol": {
+      "tail": "In der Schweiz, Swissmedic-Zulassungen: 1 (gültig: 1)",
+      "original": "Ursprüngliche Indikation: In den lokalen Daten nicht erfasst",
+      "date": "2026-12-01"
     }
   },
   "entries": [
@@ -14,6 +104,132 @@
       "from": "\"Phenol: vorhergesagte neue Indikation Acrodermatitis chronica atrophicans (Evidenzstufe L5). Ursprüngliche Indikation: Entzündliche, nässende und juckende Hauterkrankungen\"",
       "to": "\"Phenol: vorhergesagte neue Indikation Acrodermatitis chronica atrophicans (Evidenzstufe L5). In der Schweiz keine Swissmedic-Zulassung in diesen Daten\"",
       "tool": "scripts/apply_drug_reviews.py（查核紀錄 ch-lic-20261124d-phenol-1）"
+    },
+    {
+      "page": "docs/_drugs/aspartic_acid.md",
+      "date": "2026-12-01",
+      "from": "\"Aspartic Acid: vorhergesagte neue Indikation Renale tubuläre Azidose (renal tubular acidosis) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Aspartic Acid: vorhergesagte neue Indikation Renale tubuläre Azidose (renal tubular acidosis) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 6\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/centella_asiatica.md",
+      "date": "2026-12-01",
+      "from": "\"Centella Asiatica: vorhergesagte neue Indikation Schlaflosigkeit (Insomnie) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Centella Asiatica: vorhergesagte neue Indikation Schlaflosigkeit (Insomnie) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cysteine.md",
+      "date": "2026-12-01",
+      "from": "\"Cysteine: vorhergesagte neue Indikation Trockenes Auge (Dry-Eye-Syndrom) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Cysteine: vorhergesagte neue Indikation Trockenes Auge (Dry-Eye-Syndrom) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: 3 (gültig: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/glutamic_acid.md",
+      "date": "2026-12-01",
+      "from": "\"Glutamic Acid: vorhergesagte neue Indikation postmenopausale Osteoporose (postmenopausal osteoporosis) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Glutamic Acid: vorhergesagte neue Indikation postmenopausale Osteoporose (postmenopausal osteoporosis) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 7\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/glycine.md",
+      "date": "2026-12-01",
+      "from": "\"Glycine: vorhergesagte neue Indikation Erkrankung der Nasenhöhle (nasal cavity disease) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Glycine: vorhergesagte neue Indikation Erkrankung der Nasenhöhle (nasal cavity disease) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 8\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/histidine.md",
+      "date": "2026-12-01",
+      "from": "\"Histidine: vorhergesagte neue Indikation Gastroparese (gastroparesis) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Histidine: vorhergesagte neue Indikation Gastroparese (gastroparesis) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 8\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/isoleucine.md",
+      "date": "2026-12-01",
+      "from": "\"Isoleucine: vorhergesagte neue Indikation Gastroparese (gastroparesis) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Isoleucine: vorhergesagte neue Indikation Gastroparese (gastroparesis) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 8\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nitrogen.md",
+      "date": "2026-12-01",
+      "from": "\"Nitrogen: vorhergesagte neue Indikation 16q24.1-Mikrodeletionssyndrom (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Nitrogen: vorhergesagte neue Indikation 16q24.1-Mikrodeletionssyndrom (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 7\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pantothenic_acid.md",
+      "date": "2026-12-01",
+      "from": "\"Pantothenic Acid: vorhergesagte neue Indikation Angeborener Prothrombinmangel (congenital prothrombin deficiency) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Pantothenic Acid: vorhergesagte neue Indikation Angeborener Prothrombinmangel (congenital prothrombin deficiency) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: 2 (gültig: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pheniramine.md",
+      "date": "2026-12-01",
+      "from": "\"Pheniramine: vorhergesagte neue Indikation Erkrankung der Nasenhöhle (nasal cavity disease) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Pheniramine: vorhergesagte neue Indikation Erkrankung der Nasenhöhle (nasal cavity disease) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: 7 (gültig: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenylalanine.md",
+      "date": "2026-12-01",
+      "from": "\"Phenylalanin: vorhergesagte neue Indikation Sklerosierende Cholangitis (Evidenzstufe L4). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Phenylalanin: vorhergesagte neue Indikation Sklerosierende Cholangitis (Evidenzstufe L4). In der Schweiz, Swissmedic-Zulassungen: mindestens 8\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/serine.md",
+      "date": "2026-12-01",
+      "from": "\"Serine: vorhergesagte neue Indikation Familiäre viszerale Myopathie (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Serine: vorhergesagte neue Indikation Familiäre viszerale Myopathie (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 8\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/threonine.md",
+      "date": "2026-12-01",
+      "from": "\"Threonin: vorhergesagte neue Indikation Gastroparese (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Threonin: vorhergesagte neue Indikation Gastroparese (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 8\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/thymol.md",
+      "date": "2026-12-01",
+      "from": "\"Thymol: vorhergesagte neue Indikation Interventrikuläres Septumaneurysma (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Thymol: vorhergesagte neue Indikation Interventrikuläres Septumaneurysma (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: 3 (gültig: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tryptophan.md",
+      "date": "2026-12-01",
+      "from": "\"Tryptophan: vorhergesagte neue Indikation Restless-Legs-Syndrom (Evidenzstufe L3). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Tryptophan: vorhergesagte neue Indikation Restless-Legs-Syndrom (Evidenzstufe L3). In der Schweiz, Swissmedic-Zulassungen: mindestens 8\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tyrosine.md",
+      "date": "2026-12-01",
+      "from": "\"Tyrosine: vorhergesagte neue Indikation Cauda-equina-Syndrom (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Tyrosine: vorhergesagte neue Indikation Cauda-equina-Syndrom (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 9\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/valine.md",
+      "date": "2026-12-01",
+      "from": "\"Valine: vorhergesagte neue Indikation Sklerosierende Cholangitis (sclerosing cholangitis) (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Valine: vorhergesagte neue Indikation Sklerosierende Cholangitis (sclerosing cholangitis) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 8\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/xylitol.md",
+      "date": "2026-12-01",
+      "from": "\"Xylitol: vorhergesagte neue Indikation Meningokokken-Infektion (Evidenzstufe L5). Ursprüngliche Indikation: In den lokalen Daten nicht erfasst\"",
+      "to": "\"Xylitol: vorhergesagte neue Indikation Meningokokken-Infektion (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: 1 (gültig: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
 }

@@ -5,8 +5,8 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 29
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-25
-description: "Centella Asiatica: vorhergesagte neue Indikation Schlaflosigkeit (Insomnie) (Evidenzstufe L5). Ursprüngliche Indikation: Gemäss homöopathischem Arzneimittelbild bei ekzematischen Hautausschl…"
+last_modified_at: 2026-12-01
+description: "Centella Asiatica: vorhergesagte neue Indikation Schlaflosigkeit (Insomnie) (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: 1 (gültig: 1)"
 monitor_inn: "CENTELLA ASIATICA"
 predicted_indications: ["insomnia (disease)", "anxiety", "sleep disorder, initiating and maintaining sleep"]
 drugbank_id: DB14256
@@ -49,19 +49,31 @@ Die Schweizer Zulassungen von Centella asiatica als homöopathisches Arzneimitte
 
 <!-- review:end ch-lic-20261201e-centella_asiatica-1 -->
 
+<!-- review:begin ch-lic-20261201y-centella_asiatica-3 -->
+
+> **Prüfhinweis (2026-12-01)**: Die hier genannte ursprüngliche Indikation ist das Anwendungsgebiet eines Mehrkomponentenpräparats (Dercut, Tropfen zum Einnehmen), in dem Centella Asiatica nur ein Bestandteil ist, und keine zugelassene Indikation des Wirkstoffs selbst (siehe Kurzübersicht). Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-centella_asiatica-3 -->
+
 ---
 
 ## Kurzübersicht
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Gemäss homöopathischem Arzneimittelbild bei ekzematischen Hautausschlägen |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | Schlaflosigkeit (Insomnie) |
 | TxGNN-Vorhersagewert | 0,9994 |
 | Evidenzniveau | L5 (nur Modellvorhersage und eine präklinische Studie, keine Studien am Menschen) |
 | Marktstatus Schweiz | Im Handel (gültige Zulassungen: 1 von 1) |
 | Anzahl Zulassungen | 1 (gültig: 1) |
 | Empfohlene Entscheidung | Abwarten |
+
+<!-- review:begin ch-lic-20261201y-centella_asiatica-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Gemäss homöopathischem Arzneimittelbild bei ekzematischen Hautausschlägen“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Dercut, Tropfen zum Einnehmen), in dem Centella Asiatica nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-centella_asiatica-1 -->
 
 ---
 
@@ -146,6 +158,9 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Ursprüngliche Indikation: «Gemäss homöopathischem Arzneimittelbild » → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | description: «Gemäss homöopathischem Arzneimittelbild » → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | note: Die Schweizer Zulassungen von Centella a | Hinweis ergänzt | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

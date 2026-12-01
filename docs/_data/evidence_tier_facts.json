@@ -284,7 +284,7 @@
   "with_current": 36,
   "none_current": 0,
   "without_data": 6,
-  "with_reviews": 33,
+  "with_reviews": 35,
   "rows": [
    {
     "t": "Acetylcysteinum",
@@ -480,8 +480,8 @@
     "i": "restless legs syndrome",
     "lt": 0,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -612,8 +612,8 @@
     "i": "sclerosing cholangitis",
     "lt": 0,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "description: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -701,7 +701,7 @@
   "with_current": 560,
   "none_current": 5,
   "without_data": 106,
-  "with_reviews": 497,
+  "with_reviews": 507,
   "rows": [
    {
     "t": "Denosumabum",
@@ -1249,8 +1249,8 @@
     "i": "Erkrankung der Nasenhöhle",
     "lt": 0,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "note: Glycin wird in der Schweiz als Bestandte",
     "x": 0
    },
    {
@@ -1260,8 +1260,8 @@
     "i": "gastroparesis (disease)",
     "lt": 0,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -1271,8 +1271,8 @@
     "i": "gastroparesis (disease)",
     "lt": 0,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "note: Eine denkbare, aber nicht belegte Verbin",
     "x": 0
    },
    {
@@ -1348,8 +1348,8 @@
     "i": "Erkrankung der Nasenhöhle",
     "lt": 7,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "description: «Symptomatische Behandlung bei Erkältungs» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -1392,8 +1392,8 @@
     "i": "familial visceral myopathy",
     "lt": 0,
     "lv": 7,
-    "r": 1,
-    "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
+    "r": 3,
+    "rs": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -1414,8 +1414,8 @@
     "i": "gastroparesis (disease)",
     "lt": 0,
     "lv": 7,
-    "r": 1,
-    "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
+    "r": 3,
+    "rs": "description: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -1447,8 +1447,8 @@
     "i": "cauda equina syndrome",
     "lt": 0,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "note: Tyrosin wird in der Schweiz als Bestandt",
     "x": 0
    },
    {
@@ -1458,8 +1458,8 @@
     "i": "Sklerosierende Cholangitis",
     "lt": 0,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -1634,8 +1634,8 @@
     "i": "postmenopausale Osteoporose",
     "lt": 0,
     "lv": 6,
-    "r": 1,
-    "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
+    "r": 3,
+    "rs": "description: «Tonique» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -1678,8 +1678,8 @@
     "i": "16q24.1 microdeletion syndrome",
     "lt": 0,
     "lv": 6,
-    "r": 1,
-    "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
+    "r": 3,
+    "rs": "description: «Parenterale Ernährung (auch: parenterale» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -1799,8 +1799,8 @@
     "i": "Renale tubuläre Azidose",
     "lt": 0,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -2976,8 +2976,8 @@
     "i": "dry eye syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "r": 3,
+    "rs": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -3405,8 +3405,8 @@
     "i": "interventricular septum aneurysm",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
+    "r": 4,
+    "rs": "note: Ein plausibler Zusammenhang zwischen den",
     "x": 0
    },
    {
@@ -3647,8 +3647,8 @@
     "i": "Papilläre Konjunktivitis",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "description: «Anesthésique» → «Anesthésique»",
     "x": 0
    },
    {
@@ -4362,8 +4362,8 @@
     "i": "Angeborener Prothrombinmangel",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "description: «Vitaminzusatz zur parenteralen Ernährung» → «In den lokalen Daten nicht erfasst»",
     "x": 0
    },
    {
@@ -5066,8 +5066,8 @@
     "i": "insomnia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
+    "r": 4,
+    "rs": "note: Die Schweizer Zulassungen von Centella a",
     "x": 0
    },
    {
@@ -6848,8 +6848,8 @@
     "i": "meningococcal infection",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "note: - Eine Prüfung der Darreichungswege: Die",
     "x": 0
    },
    {

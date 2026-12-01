@@ -5,8 +5,8 @@ parent: Nur Modellvorhersage (L5)
 nav_order: 67
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-25
-description: "Nitrogen: vorhergesagte neue Indikation 16q24.1-Mikrodeletionssyndrom (Evidenzstufe L5). Ursprüngliche Indikation: Parenterale Ernährung (auch: parenterale Ernährung für Erwachsene)"
+last_modified_at: 2026-12-01
+description: "Nitrogen: vorhergesagte neue Indikation 16q24.1-Mikrodeletionssyndrom (Evidenzstufe L5). In der Schweiz, Swissmedic-Zulassungen: mindestens 7"
 monitor_inn: "nitrogen"
 predicted_indications: ["16q24.1 microdeletion syndrome", "primary interstitial lung disease specific to childhood", "isolated pulmonary capillaritis", "congenital pulmonary lymphangiectasia"]
 ---
@@ -54,13 +54,19 @@ Die Schweizer Zulassungen von Stickstoff (DrugBank DB09152) als Bestandteil von 
 
 | Punkt | Inhalt |
 |------|------|
-| Ursprüngliche Indikation | Parenterale Ernährung (auch: parenterale Ernährung für Erwachsene) |
+| Ursprüngliche Indikation | In den lokalen Daten nicht erfasst |
 | Vorhergesagte neue Indikation | 16q24.1-Mikrodeletionssyndrom |
 | TxGNN-Vorhersagewert | 0,9973 |
 | Evidenzniveau | L5 (nur Modellvorhersage, keine tatsächlichen Studien) |
 | Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 6) |
 | Anzahl Zulassungen | mindestens 7 |
 | Empfohlene Entscheidung | Abwarten |
+
+<!-- review:begin ch-lic-20261201y-nitrogen-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursprüngliche Indikation / Parenterale Ernährung (auch: parenterale Ernährung für Erwachsene)“ Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (Nutriflex plus, Infusionslösung 2000 ml), in dem Nitrogen nur ein Bestandteil ist; in den lokalen Daten gibt es kein eigenes Präparat dieses Wirkstoffs mit Indikationstext. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201y-nitrogen-1 -->
 
 ---
 
@@ -141,6 +147,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Ursprüngliche Indikation: «Parenterale Ernährung (auch: parenterale» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | description: «Parenterale Ernährung (auch: parenterale» → «In den lokalen Daten nicht erfasst» | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

@@ -21,12 +21,12 @@
   "items_current": 1331
  },
  "reviews": {
-  "records": 889,
-  "pages": 553,
-  "public_pages_with_records": 553,
+  "records": 933,
+  "pages": 565,
+  "public_pages_with_records": 565,
   "by_action": {
-   "annotate": 2,
-   "correct": 514,
+   "annotate": 8,
+   "correct": 552,
    "mechanism": 373
   }
  },
@@ -167,6 +167,15 @@
    "i": "Polyklonales Hyperviskositätssyndrom"
   },
   {
+   "t": "Centella Asiatica",
+   "u": "/drugs/centella-asiatica/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 4,
+   "i": "insomnia (disease)"
+  },
+  {
    "t": "Formaldehyde",
    "u": "/drugs/formaldehyde/",
    "l": "L5",
@@ -201,15 +210,6 @@
    "lv": 0,
    "r": 4,
    "i": "acrodermatitis chronica atrophicans"
-  },
-  {
-   "t": "Aciclovirum",
-   "u": "/drugs/aciclovirum/",
-   "l": "L5",
-   "lt": 12,
-   "lv": 12,
-   "r": 3,
-   "i": "Punktförmige epitheliale Keratokonjunktivitis"
   }
  ],
  "example": {
@@ -223,6 +223,120 @@
  },
  "recent_reviews": [
   {
+   "t": "Xylitol",
+   "u": "/drugs/xylitol/",
+   "s": "note: - Eine Prüfung der Darreichungswege: Die",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Valine",
+   "u": "/drugs/valine/",
+   "s": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "note: Tyrosin wird in der Schweiz als Bestandt",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Thymol",
+   "u": "/drugs/thymol/",
+   "s": "note: Ein plausibler Zusammenhang zwischen den",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Threonine",
+   "u": "/drugs/threonine/",
+   "s": "description: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Phenylalanine",
+   "u": "/drugs/phenylalanine/",
+   "s": "description: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Pheniramine",
+   "u": "/drugs/pheniramine/",
+   "s": "description: «Symptomatische Behandlung bei Erkältungs» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Pantothenic Acid",
+   "u": "/drugs/pantothenic-acid/",
+   "s": "description: «Vitaminzusatz zur parenteralen Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Nitrogen",
+   "u": "/drugs/nitrogen/",
+   "s": "description: «Parenterale Ernährung (auch: parenterale» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Isoleucine",
+   "u": "/drugs/isoleucine/",
+   "s": "note: Eine denkbare, aber nicht belegte Verbin",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Histidine",
+   "u": "/drugs/histidine/",
+   "s": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "s": "note: Glycin wird in der Schweiz als Bestandte",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glutamic Acid",
+   "u": "/drugs/glutamic-acid/",
+   "s": "description: «Tonique» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Cysteine",
+   "u": "/drugs/cysteine/",
+   "s": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Centella Asiatica",
+   "u": "/drugs/centella-asiatica/",
+   "s": "note: Die Schweizer Zulassungen von Centella a",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Benzocaine",
+   "u": "/drugs/benzocaine/",
+   "s": "description: «Anesthésique» → «Anesthésique»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Aspartic Acid",
+   "u": "/drugs/aspartic-acid/",
+   "s": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
+   "d": "2026-12-01"
+  },
+  {
    "t": "Zolpidemi Tartras",
    "u": "/drugs/zolpidemi-tartras/",
    "s": "„Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle)",
@@ -250,170 +364,56 @@
    "t": "Vindesini Sulfas",
    "u": "/drugs/vindesini-sulfas/",
    "s": "„im Handel“ → entfernt",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vinblastini Sulfas",
-   "u": "/drugs/vinblastini-sulfas/",
-   "s": "„Es ist in der Schweiz im Handel.“ → entfernt",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vernakalantum",
-   "u": "/drugs/vernakalantum/",
-   "s": "„als Antiarrhythmikum im Handel“ → Antiarrhythmikum",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vandetanibum",
-   "u": "/drugs/vandetanibum/",
-   "s": "„als Caprelsa im Handel“ → Handelsname Caprelsa",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ustekinumabum",
-   "u": "/drugs/ustekinumabum/",
-   "s": "„mindestens 13; 9 gültig, 4 gelöscht“ → Anzahl und Status in der Tabelle",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tretinoinum",
-   "u": "/drugs/tretinoinum/",
-   "s": "„als Weichkapsel im Handel“ → als Weichkapsel erfasst",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Topotecanum",
-   "u": "/drugs/topotecanum/",
-   "s": "„im Handel; drei gültige Zulassungen (Sandoz, Accord)“ → Einzelpräparate (Hycamtin, Topotecan Accord); Status…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tolcaponum",
-   "u": "/drugs/tolcaponum/",
-   "s": "„zugelassen und im Handel“ → Verweis auf Kurzübersicht und Tabelle",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tipiracil",
-   "u": "/drugs/tipiracil/",
-   "s": "„Zulassung gültig; Vertrieb Servier“ → entfernt",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tiotropium",
-   "u": "/drugs/tiotropium/",
-   "s": "„Beide Zulassungen gültig“ → entfernt",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tetracyclinum",
-   "u": "/drugs/tetracyclinum/",
-   "s": "„im Handel“ → entfernt",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tetrabenazinum",
-   "u": "/drugs/tetrabenazinum/",
-   "s": "„als Tablette im Handel“ → als Tablette erfasst",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Terazosinum",
-   "u": "/drugs/terazosinum/",
-   "s": "„als Einzelwirkstoff im Handel“ → entfernt",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Teprotumumabum",
-   "u": "/drugs/teprotumumabum/",
-   "s": "„unter dem Namen Tepezza im Handel“ → Handelsname Tepezza",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tasonerminum",
-   "u": "/drugs/tasonerminum/",
-   "s": "„als Biotechnologikum im Handel“ → als Biotechnologikum erfasst",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sulfasalazinum",
-   "u": "/drugs/sulfasalazinum/",
-   "s": "„in zwei Tablettenpräparaten zugelassen“ → als Tablettenpräparat erfasst",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sulfadiazinum Argenticum",
-   "u": "/drugs/sulfadiazinum-argenticum/",
-   "s": "„als antiseptische Wundcreme im Handel“ → so erfasst",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Solriamfetolum",
-   "u": "/drugs/solriamfetolum/",
-   "s": "„im Handel“ → entfernt",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sofosbuvirum",
-   "u": "/drugs/sofosbuvirum/",
-   "s": "„im Handel; die gültige Zulassung: Sovaldi“ → Sovaldi erfasst; Status in der Tabelle",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Selenium",
-   "u": "/drugs/selenium/",
-   "s": "„als Trinklösung und Injektionslösung im Handel“ → so erfasst",
    "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Zolpidemi Tartras",
-   "u": "/drugs/zolpidemi-tartras/",
-   "s": "„Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle)",
+   "t": "Xylitol",
+   "u": "/drugs/xylitol/",
+   "s": "note: - Eine Prüfung der Darreichungswege: Die",
    "d": "2026-12-01"
   },
   {
-   "t": "Zolmitriptanum",
-   "u": "/drugs/zolmitriptanum/",
-   "s": "„sieben Zulassungen gültig“ → Einzelwirkstoff; Anzahl und Status in der Tabelle",
+   "t": "Valine",
+   "u": "/drugs/valine/",
+   "s": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
    "d": "2026-12-01"
   },
   {
-   "t": "Zanamivirum",
-   "u": "/drugs/zanamivirum/",
-   "s": "„als Pulverinhalation im Handel“ → als Pulverinhalation erfasst",
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "note: Tyrosin wird in der Schweiz als Bestandt",
    "d": "2026-12-01"
   },
   {
-   "t": "Vonicog Alfa",
-   "u": "/drugs/vonicog-alfa/",
-   "s": "„als Biotechnologie-Arzneimittel im Handel“ → Kategorie Biotechnologikum",
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
    "d": "2026-12-01"
   },
   {
-   "t": "Vindesini Sulfas",
-   "u": "/drugs/vindesini-sulfas/",
-   "s": "„im Handel“ → entfernt",
+   "t": "Thymol",
+   "u": "/drugs/thymol/",
+   "s": "note: Ein plausibler Zusammenhang zwischen den",
    "d": "2026-12-01"
   },
   {
-   "t": "Vinblastini Sulfas",
-   "u": "/drugs/vinblastini-sulfas/",
-   "s": "„Es ist in der Schweiz im Handel.“ → entfernt",
+   "t": "Threonine",
+   "u": "/drugs/threonine/",
+   "s": "description: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
    "d": "2026-12-01"
   },
   {
-   "t": "Vernakalantum",
-   "u": "/drugs/vernakalantum/",
-   "s": "„als Antiarrhythmikum im Handel“ → Antiarrhythmikum",
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "description: «Parenterale Ernährung» → «In den lokalen Daten nicht erfasst»",
    "d": "2026-12-01"
   },
   {
-   "t": "Vandetanibum",
-   "u": "/drugs/vandetanibum/",
-   "s": "„als Caprelsa im Handel“ → Handelsname Caprelsa",
+   "t": "Phenylalanine",
+   "u": "/drugs/phenylalanine/",
+   "s": "description: «Parenterale Ernährung (auch für Erwachse» → «In den lokalen Daten nicht erfasst»",
    "d": "2026-12-01"
   }
  ],
