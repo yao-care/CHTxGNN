@@ -170,3 +170,10 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
   1,073 句命中，排除程式維護的 Marktstatus 列 635、文獻與試驗句、已指向概覽表的句子後 339 句；改寫 333 句（新紀錄 `ch-lic-20261201e-*` 333 筆、322 頁；`ch-lic-20261124c-formaldehyde-1`、`ch-lic-20261124b-scopolamini_butylbromidum-1` 的更正文字同 id 重發，前版存 history）。
   寫法：「Die Schweizer Zulassungen von X (als …) und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen」，藥理分類、劑型、品名、適應症照留；待辦與說明句的「in der Schweiz zugelassenen …」改成「in den Swissmedic-Daten erfassten …」。
   照留 4 句：過去式的歷史說法（aliskiren「zugelassen war」、chloramphenicol 兩句）、tacrolimus「verzeichneten Salben sind für die atopische Dermatitis zugelassen」（講適應症）。重掃剩這 4 句；模擬 0 句；apply --check 0；gate 通過。
+
+## 搜尋索引的原適應症改讀頁面（2026-12-01）
+
+用戶 2026-12-01 決定「全部改讀頁面」（照 TwTxGNN 第七輪、JpTxGNN 51bc129）：搜尋索引 `docs/data/search-index.json` 的 drugs[].original 以前取自證據包（知識圖譜的英文已知適應症，或收錯品項的適應症），跟頁面對不上，SMART App 與站內搜尋顯示的是這個值。
+- `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
+- `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
+- 2026-12-01 套用：627 個藥中 598 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 2 個）。頁面沒有改。
