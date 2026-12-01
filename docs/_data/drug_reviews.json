@@ -3485,26 +3485,55 @@
    "file": "elvitegravir.md",
    "action": "mechanism",
    "claim": "Zum Wirkmechanismus liegen in den compilierten Daten keine Angaben vor.",
-   "replacement": "Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate (Kombinationspräparat mit Elvitegravir) (inoffizielle Übersetzung): „STRIBILD ist eine Fixdosiskombination der antiretroviralen Wirkstoffe Elvitegravir (geboostert durch den CYP3A-Inhibitor Cobicistat), Emtricitabin und TDF.“ Englischer Originalwortlaut: \"STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.\" ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee), Fassung vom 2025-02-04; abgerufen am 2026-11-19).",
-   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Laut ChEMBL (EMBL-EBI) ist für Elvitegravir folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Integrase-Inhibitor des humanen Immundefizienzvirus Typ 1“. Englischer Originalwortlaut: \"Human immunodeficiency virus type 1 integrase inhibitor\" ([ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee",
-     "accessed": "2026-11-19",
-     "excerpt": "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.",
-     "label_version": "2025-02-04",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "74ae2a93-b267-444c-8f0f-a2a6522260ee",
-     "translation": "STRIBILD ist eine Fixdosiskombination der antiretroviralen Wirkstoffe Elvitegravir (geboostert durch den CYP3A-Inhibitor Cobicistat), Emtricitabin und TDF.",
+     "title": "ChEMBL CHEMBL204656 (elvitegravir): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656",
+     "accessed": "2026-12-01",
+     "excerpt": "Human immunodeficiency virus type 1 integrase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL204656",
+     "translation": "Integrase-Inhibitor des humanen Immundefizienzvirus Typ 1",
      "translation_lang": "de",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "ch-moa-20261119-elvitegravir-1",
+     "drug": "elvitegravir",
+     "file": "elvitegravir.md",
+     "action": "mechanism",
+     "claim": "Zum Wirkmechanismus liegen in den compilierten Daten keine Angaben vor.",
+     "replacement": "Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate (Kombinationspräparat mit Elvitegravir) (inoffizielle Übersetzung): „STRIBILD ist eine Fixdosiskombination der antiretroviralen Wirkstoffe Elvitegravir (geboostert durch den CYP3A-Inhibitor Cobicistat), Emtricitabin und TDF.“ Englischer Originalwortlaut: \"STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.\" ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee), Fassung vom 2025-02-04; abgerufen am 2026-11-19).",
+     "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee",
+       "accessed": "2026-11-19",
+       "excerpt": "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.",
+       "label_version": "2025-02-04",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "74ae2a93-b267-444c-8f0f-a2a6522260ee",
+       "translation": "STRIBILD ist eine Fixdosiskombination der antiretroviralen Wirkstoffe Elvitegravir (geboostert durch den CYP3A-Inhibitor Cobicistat), Emtricitabin und TDF.",
+       "translation_lang": "de",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "ch-moa-20261119-emicizumabum-1",
@@ -4826,26 +4855,55 @@
    "file": "imiquimodum.md",
    "action": "mechanism",
    "claim": "Zum Wirkmechanismus liegen in den vorliegenden Daten keine Angaben aus der Arzneimittelzulassung vor.",
-   "replacement": "Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Imiquimodum (inoffizielle Übersetzung): „Der Wirkmechanismus von ZYCLARA bei der Behandlung von AK und EGW ist unbekannt.“ Englischer Originalwortlaut: \"The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.\" ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), Fassung vom 2025-05-23; abgerufen am 2026-11-19).",
-   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Laut ChEMBL (EMBL-EBI) ist für Imiquimodum folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Toll-like-Rezeptor-7-Agonist“. Englischer Originalwortlaut: \"Toll-like receptor 7 agonist\" ([ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.",
-     "label_version": "2025-05-23",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
-     "translation": "Der Wirkmechanismus von ZYCLARA bei der Behandlung von AK und EGW ist unbekannt.",
+     "title": "ChEMBL CHEMBL1282 (imiquimod): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282",
+     "accessed": "2026-12-01",
+     "excerpt": "Toll-like receptor 7 agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1282",
+     "translation": "Toll-like-Rezeptor-7-Agonist",
      "translation_lang": "de",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "ch-moa-20261119-imiquimodum-1",
+     "drug": "imiquimodum",
+     "file": "imiquimodum.md",
+     "action": "mechanism",
+     "claim": "Zum Wirkmechanismus liegen in den vorliegenden Daten keine Angaben aus der Arzneimittelzulassung vor.",
+     "replacement": "Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Imiquimodum (inoffizielle Übersetzung): „Der Wirkmechanismus von ZYCLARA bei der Behandlung von AK und EGW ist unbekannt.“ Englischer Originalwortlaut: \"The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.\" ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), Fassung vom 2025-05-23; abgerufen am 2026-11-19).",
+     "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.",
+       "label_version": "2025-05-23",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
+       "translation": "Der Wirkmechanismus von ZYCLARA bei der Behandlung von AK und EGW ist unbekannt.",
+       "translation_lang": "de",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "ch-moa-20261119-insulin_detemir-1",
@@ -6082,26 +6140,56 @@
    "file": "minocyclinum.md",
    "action": "mechanism",
    "claim": "Es gibt keine Studien oder Publikationen zur vorhergesagten Erkrankung, und der Wirkmechanismus sowie die Sicherheitsdaten fehlen.",
-   "replacement": "Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Minocyclinum (inoffizielle Übersetzung): „Der Wirkmechanismus von ARESTIN als Ergänzung zu Scaling- und Wurzelglättungsverfahren zur Verringerung der Taschentiefe bei Patienten mit Parodontitis im Erwachsenenalter ist unbekannt.“ Englischer Originalwortlaut: \"The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.\" ([DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb), Fassung vom 2024-05-31; abgerufen am 2026-11-19).",
-   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Laut ChEMBL (EMBL-EBI) ist für Minocyclinum folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Inhibitor des bakteriellen 70S-Ribosoms“. Englischer Originalwortlaut: \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.",
-     "label_version": "2024-05-31",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "8515df41-1936-4f3b-86ba-d2bb2a8441fb",
-     "translation": "Der Wirkmechanismus von ARESTIN als Ergänzung zu Scaling- und Wurzelglättungsverfahren zur Verringerung der Taschentiefe bei Patienten mit Parodontitis im Erwachsenenalter ist unbekannt.",
+     "title": "ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200881",
+     "note": "ChEMBL records this mechanism under the salt form (minocycline hydrochloride) of the same active substance",
+     "translation": "Inhibitor des bakteriellen 70S-Ribosoms",
      "translation_lang": "de",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "ch-moa-20261119-minocyclinum-1",
+     "drug": "minocyclinum",
+     "file": "minocyclinum.md",
+     "action": "mechanism",
+     "claim": "Es gibt keine Studien oder Publikationen zur vorhergesagten Erkrankung, und der Wirkmechanismus sowie die Sicherheitsdaten fehlen.",
+     "replacement": "Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Minocyclinum (inoffizielle Übersetzung): „Der Wirkmechanismus von ARESTIN als Ergänzung zu Scaling- und Wurzelglättungsverfahren zur Verringerung der Taschentiefe bei Patienten mit Parodontitis im Erwachsenenalter ist unbekannt.“ Englischer Originalwortlaut: \"The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.\" ([DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb), Fassung vom 2024-05-31; abgerufen am 2026-11-19).",
+     "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.",
+       "label_version": "2024-05-31",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "8515df41-1936-4f3b-86ba-d2bb2a8441fb",
+       "translation": "Der Wirkmechanismus von ARESTIN als Ergänzung zu Scaling- und Wurzelglättungsverfahren zur Verringerung der Taschentiefe bei Patienten mit Parodontitis im Erwachsenenalter ist unbekannt.",
+       "translation_lang": "de",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "ch-moa-20261119-minoxidilum-1",
@@ -10177,26 +10265,55 @@
    "file": "zinc_oxide.md",
    "action": "mechanism",
    "claim": "Zu Wirkmechanismus von Zinkoxid liegen in den zusammengestellten Daten keine Angaben vor.",
-   "replacement": "Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für miconazole nitrate, zinc oxide, white petrolatum (Kombinationspräparat mit Zinc Oxide) (inoffizielle Übersetzung): „Der Wirkmechanismus von weißem Vaselin und Zinkoxid bei der unterstützenden Behandlung der Windeldermatitis ist nicht bekannt.“ Englischer Originalwortlaut: \"The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.\" ([DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c), Fassung vom 2018-08-15; abgerufen am 2026-11-19).",
-   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Laut ChEMBL (EMBL-EBI) ist für Zinc Oxide folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Sonnenschutz-/Hautschutzmittel“. Englischer Originalwortlaut: \"Sunscreen/skin protectant\" ([ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.",
-     "label_version": "2018-08-15",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "b44b452d-3630-4cb5-8ed1-1f8edac4690c",
-     "translation": "Der Wirkmechanismus von weißem Vaselin und Zinkoxid bei der unterstützenden Behandlung der Windeldermatitis ist nicht bekannt.",
+     "title": "ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900",
+     "accessed": "2026-12-01",
+     "excerpt": "Sunscreen/skin protectant",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3988900",
+     "translation": "Sonnenschutz-/Hautschutzmittel",
      "translation_lang": "de",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "ch-moa-20261119-zinc_oxide-1",
+     "drug": "zinc_oxide",
+     "file": "zinc_oxide.md",
+     "action": "mechanism",
+     "claim": "Zu Wirkmechanismus von Zinkoxid liegen in den zusammengestellten Daten keine Angaben vor.",
+     "replacement": "Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für miconazole nitrate, zinc oxide, white petrolatum (Kombinationspräparat mit Zinc Oxide) (inoffizielle Übersetzung): „Der Wirkmechanismus von weißem Vaselin und Zinkoxid bei der unterstützenden Behandlung der Windeldermatitis ist nicht bekannt.“ Englischer Originalwortlaut: \"The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.\" ([DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c), Fassung vom 2018-08-15; abgerufen am 2026-11-19).",
+     "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.",
+       "label_version": "2018-08-15",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "b44b452d-3630-4cb5-8ed1-1f8edac4690c",
+       "translation": "Der Wirkmechanismus von weißem Vaselin und Zinkoxid bei der unterstützenden Behandlung der Windeldermatitis ist nicht bekannt.",
+       "translation_lang": "de",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "ch-moa-20261119-zolmitriptanum-1",

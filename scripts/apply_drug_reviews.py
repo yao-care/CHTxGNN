@@ -64,8 +64,8 @@ DISCLAIMER_RE = re.compile(r"^## (?:" + T["disclaimer_re"] + r")", re.M)
 
 # 作用機轉紀錄（mechanism，2026-11-19）的查核紀錄表字樣
 MOA_ACTION = 'Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt'
-MOA_INTRO_ONLY = 'Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.'
-MOA_INTRO_ADD = ' Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.'
+MOA_INTRO_ONLY = 'Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.'
+MOA_INTRO_ADD = ' Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.'
 ACTION_EN = dict(ACTION_EN, mechanism=MOA_ACTION)
 
 
