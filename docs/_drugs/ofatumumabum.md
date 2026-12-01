@@ -41,7 +41,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **4**
 
 ### Zusammenfassung
 
-Ofatumumab ist ein vollständig humaner monoklonaler Antikörper gegen CD20 und in der Schweiz im Handel. Die Modellvorhersage nennt das follikuläre Lymphom (follicular lymphoma) als neues mögliches Anwendungsgebiet. Dafür liegen mehrere Phase-2-Studien und eine Phase-3-Studie direkt zu dieser Erkrankung vor (Evidenzniveau L2), aber keine bestätigenden Phase-3-Ergebnisse in den vorliegenden Daten.
+Ofatumumab ist ein vollständig humaner monoklonaler Antikörper gegen CD20. Die Modellvorhersage nennt das follikuläre Lymphom (follicular lymphoma) als neues mögliches Anwendungsgebiet. Dafür liegen mehrere Phase-2-Studien und eine Phase-3-Studie direkt zu dieser Erkrankung vor (Evidenzniveau L2), aber keine bestätigenden Phase-3-Ergebnisse in den vorliegenden Daten.
+
+<!-- review:begin ch-lic-20261201s-ofatumumabum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ofatumumab ist ein vollständig humaner monoklonaler Antikörper gegen CD20 und in der Schweiz im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-ofatumumabum-1 -->
 
 ---
 
@@ -135,18 +141,26 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 **Um fortzufahren, wird Folgendes benötigt:**
 - Sicherheitsinformationen (Warnungen, Kontraindikationen, Wechselwirkungen) aus der aktuellen Fachinformation.
 - Auswertung der Ergebnisse der Phase-3-Studien (HOMER und NCT01077518), insbesondere zu Wirksamkeit und Verträglichkeit gegenüber Rituximab bzw. Bendamustin allein.
-- Klärung, ob die in der Schweiz im Handel befindliche Darreichungsform und Dosierung für diese Anwendung geeignet sind, und der regulatorischen Voraussetzungen für eine Anwendung ausserhalb der Zulassung.
+- Klärung, ob die in den Swissmedic-Daten erfasste Darreichungsform und Dosierung für diese Anwendung geeignet sind, und der regulatorischen Voraussetzungen für eine Anwendung ausserhalb der Zulassung.
 - Bestätigung der Wirkmechanismus-Angaben aus der Arzneimitteldatenbank.
+
+<!-- review:begin ch-lic-20261201s-ofatumumabum-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung, ob die in der Schweiz im Handel befindliche Darreichungsform und Dosierung für diese Anwendung geeignet sind, und der regulatorischen Voraussetzungen für eine Anwendung ausserhalb der Zulassung.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-ofatumumabum-2 -->
 
 <!-- review:begin log -->
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | "Die Angaben zum Wirkmechanismus in der Arzneimitteldatenbank fehlen in den zusammengestellten Daten. Die Beschreibung stützt sich deshalb auf die Mechanismusanalyse der Vorhersage" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Kesimpta (ofatumumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3) |
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „im Handel befindliche Darreichungsform“ → in den Swissmedic-Daten erfasste Darreichungsform | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 
 <!-- review:end log -->
 

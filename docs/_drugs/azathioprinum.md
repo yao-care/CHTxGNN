@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **7**
 
 ### Zusammenfassung
 
-Azathioprin ist ein Immunsuppressivum, das in der Schweiz von mehreren Herstellern vertrieben wird. Für das Kolobom-Mikrophthalmie-rhizomele-Dysplasie-Syndrom (colobomatous microphthalmia-rhizomelic dysplasia syndrome) liegt lediglich eine Modellvorhersage vor. Es gibt dazu weder klinische Studien noch Publikationen, die Evidenz ist daher minimal (Niveau L5).
+Azathioprin ist ein Immunsuppressivum. Für das Kolobom-Mikrophthalmie-rhizomele-Dysplasie-Syndrom (colobomatous microphthalmia-rhizomelic dysplasia syndrome) liegt lediglich eine Modellvorhersage vor. Es gibt dazu weder klinische Studien noch Publikationen, die Evidenz ist daher minimal (Niveau L5).
+
+<!-- review:begin ch-lic-20261201s-azathioprinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Azathioprin ist ein Immunsuppressivum, das in der Schweiz von mehreren Herstellern vertrieben wird.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-azathioprinum-1 -->
 
 ---
 
@@ -124,6 +130,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-24 | „alle drei gültig“ → 63011 nicht mehr zugelassen (Zahl und Status in der Tabelle) | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „von mehreren Herstellern vertrieben“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 
 <!-- review:end log -->
 

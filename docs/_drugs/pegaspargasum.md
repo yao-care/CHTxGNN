@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **7**
 
 ### Zusammenfassung
 
-Pegaspargase ist ein pegyliertes Enzym, das die Aminosäure Asparagin im Blut abbaut und in der Schweiz im Handel ist. Das Modell sagt eine mögliche Wirksamkeit bei der Prägerminalzentrum-chronischen lymphatischen Leukämie/dem kleinzelligen lymphozytischen Lymphom (pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma) voraus. Für diese Erkrankung liegen in den zusammengestellten Daten weder klinische Studien noch Publikationen vor, die Vorhersage beruht allein auf dem Modellwert.
+Pegaspargase ist ein pegyliertes Enzym, das die Aminosäure Asparagin im Blut abbaut. Das Modell sagt eine mögliche Wirksamkeit bei der Prägerminalzentrum-chronischen lymphatischen Leukämie/dem kleinzelligen lymphozytischen Lymphom (pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma) voraus. Für diese Erkrankung liegen in den zusammengestellten Daten weder klinische Studien noch Publikationen vor, die Vorhersage beruht allein auf dem Modellwert.
+
+<!-- review:begin ch-lic-20261201s-pegaspargasum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Pegaspargase ist ein pegyliertes Enzym, das die Aminosäure Asparagin im Blut abbaut und in der Schweiz im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-pegaspargasum-1 -->
 
 ---
 
@@ -128,6 +134,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Publizierte Fallserien oder Studien zu Asparaginase bei dieser Erkrankung.
 - Auswertung der Sicherheitsangaben (Warnhinweise, Kontraindikationen, Wechselwirkungen) aus der Schweizer Fachinformation.
 - Eine Klärung, ob die Erkrankung im Vergleich zu den bestehenden Standardtherapien einen Nutzen von Pegaspargase plausibel macht.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

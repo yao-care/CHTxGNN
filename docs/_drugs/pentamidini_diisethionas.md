@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **5**
 
 ### Zusammenfassung
 
-Pentamidindiisetionat ist in der Schweiz als Injektions-, Infusions- und Verneblerlösung im Handel. Laut den zusammengestellten Daten könnte es voraussichtlich bei der punktförmigen epithelialen Keratokonjunktivitis (punctate epithelial keratoconjunctivitis) wirksam sein. Diese Vorhersage beruht allein auf einem Rechenmodell; es liegen weder klinische Studien noch Literatur vor (Evidenzniveau L5).
+Pentamidindiisetionat (Handelsname Pentacarinat) ist in den Swissmedic-Daten als Pulver zur Herstellung einer Injektions- bzw. Infusionslösung erfasst. Laut den zusammengestellten Daten könnte es voraussichtlich bei der punktförmigen epithelialen Keratokonjunktivitis (punctate epithelial keratoconjunctivitis) wirksam sein. Diese Vorhersage beruht allein auf einem Rechenmodell; es liegen weder klinische Studien noch Literatur vor (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-pentamidini_diisethionas-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Pentamidindiisetionat ist in der Schweiz als Injektions-, Infusions- und Verneblerlösung im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-pentamidini_diisethionas-1 -->
 
 ---
 
@@ -111,6 +117,19 @@ Für eine mögliche Anwendung am Auge ist zu bedenken, dass die systemische Anwe
 - Angaben zum Wirkmechanismus aus DrugBank
 - Präklinische oder klinische Daten, die die punktförmige epitheliale Keratokonjunktivitis direkt untersuchen
 - Prüfung einer geeigneten Darreichungsform für das Auge und deren Verträglichkeit
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Injektions-, Infusions- und Verneblerlösung im Handel“ → als Pulver für Injektions-/Infusionslösung erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

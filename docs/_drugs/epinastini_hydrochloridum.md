@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Epinastin ist ein Antihistaminikum, das als Augentropfen in der Schweiz im Handel ist. Für die Rosazea-Konjunktivitis (rosacea conjunctivitis) wird es aufgrund einer Modellvorhersage als mögliche neue Anwendung genannt. Es gibt dafür weder klinische Studien noch Literatur, die Evidenz beschränkt sich auf die Modellvorhersage.
+Epinastin ist ein Antihistaminikum, das in den Swissmedic-Daten als Augentropfen erfasst ist. Für die Rosazea-Konjunktivitis (rosacea conjunctivitis) wird es aufgrund einer Modellvorhersage als mögliche neue Anwendung genannt. Es gibt dafür weder klinische Studien noch Literatur, die Evidenz beschränkt sich auf die Modellvorhersage.
+
+<!-- review:begin ch-lic-20261201s-epinastini_hydrochloridum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Epinastin ist ein Antihistaminikum, das als Augentropfen in der Schweiz im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-epinastini_hydrochloridum-1 -->
 
 ---
 
@@ -97,6 +103,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Präklinische oder klinische Daten, die einen Nutzen bei dieser Erkrankung belegen
 - Die Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation
 - Die vollständigen Angaben zum Wirkmechanismus
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Augentropfen im Handel“ → als Augentropfen erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

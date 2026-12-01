@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Prasteron (DHEA) ist in der Schweiz als Ovulum zugelassen und im Handel. Für die vorhergesagte neue Indikation, den Heparin-Cofaktor-II-Mangel (heparin cofactor 2 deficiency), liegen weder klinische Studien noch Literatur vor. Die Vorhersage beruht allein auf einem Modellwert; die Evidenz ist daher minimal (L5).
+Prasteron (DHEA) ist in den Swissmedic-Daten als Ovulum erfasst. Für die vorhergesagte neue Indikation, den Heparin-Cofaktor-II-Mangel (heparin cofactor 2 deficiency), liegen weder klinische Studien noch Literatur vor. Die Vorhersage beruht allein auf einem Modellwert; die Evidenz ist daher minimal (L5).
+
+<!-- review:begin ch-lic-20261201s-prasteronum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Prasteron (DHEA) ist in der Schweiz als Ovulum zugelassen und im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-prasteronum-1 -->
 
 ---
 
@@ -99,6 +105,19 @@ Für Wechselwirkungen wurden in den zusammengestellten Daten keine Einträge gef
 - Wirkmechanismus von Prasteron aus DrugBank ergänzen
 - Gezielte Literaturrecherche zu Prasteron/DHEA und Heparin-Cofaktor-II-Mangel
 - Sicherheitsbewertung zum thrombotischen Risiko vor jeder weiteren Wirksamkeitsprüfung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Ovulum zugelassen und im Handel“ → als Ovulum erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

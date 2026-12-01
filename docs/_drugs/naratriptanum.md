@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Naratriptan ist ein Triptan, das in der Schweiz zugelassen ist und im Handel erhältlich ist. Die Berechnungen sagen für Atrophoderma vermiculata (atrophoderma vermiculata) eine mögliche Wirksamkeit voraus. Dafür liegen keine klinischen Studien und keine Literatur vor, die Vorhersage beruht allein auf einem Rechenmodell.
+Naratriptan ist ein Triptan (Handelsname Naramig). Die Berechnungen sagen für Atrophoderma vermiculata (atrophoderma vermiculata) eine mögliche Wirksamkeit voraus. Dafür liegen keine klinischen Studien und keine Literatur vor, die Vorhersage beruht allein auf einem Rechenmodell.
+
+<!-- review:begin ch-lic-20261201s-naratriptanum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Naratriptan ist ein Triptan, das in der Schweiz zugelassen ist und im Handel erhältlich ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-naratriptanum-1 -->
 
 ---
 
@@ -99,6 +105,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Ergänzung des Wirkmechanismus aus einer verlässlichen Quelle (z. B. DrugBank)
 - Präklinische oder mechanistische Hinweise auf eine Rolle von 5-HT1B/1D-Rezeptoren bei follikulärer Atrophie
 - Prüfung der Darreichungsform und des Verabreichungswegs für eine Hauterkrankung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „zugelassen und im Handel erhältlich“ → Handelsname Naramig | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

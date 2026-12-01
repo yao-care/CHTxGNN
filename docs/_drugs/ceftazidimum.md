@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Ceftazidim ist ein Antibiotikum, das in der Schweiz im Handel ist. Für die Vorhersage „Hyperamylasämie (hyperamylasemia)" wurde ein sehr hoher TxGNN-Wert berechnet. Es liegen jedoch weder klinische Studien noch Publikationen vor, sodass die Vorhersage nicht durch Evidenz gestützt wird.
+Ceftazidim ist ein Antibiotikum. Für die Vorhersage „Hyperamylasämie (hyperamylasemia)" wurde ein sehr hoher TxGNN-Wert berechnet. Es liegen jedoch weder klinische Studien noch Publikationen vor, sodass die Vorhersage nicht durch Evidenz gestützt wird.
+
+<!-- review:begin ch-lic-20261201s-ceftazidimum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ceftazidim ist ein Antibiotikum, das in der Schweiz im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-ceftazidimum-1 -->
 
 ---
 
@@ -96,6 +102,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Belege aus klinischen Studien oder Publikationen, die Ceftazidim direkt bei Hyperamylasämie untersuchen
 - Ein nachvollziehbarer Wirkmechanismus
 - Die Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

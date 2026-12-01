@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Tolcapon ist ein Arzneimittel, das in der Schweiz zugelassen ist und im Handel ist. Für die Rasmussen-Enzephalitis (Rasmussen subacute encephalitis) liegt ein hoher TxGNN-Vorhersagewert vor. Es gibt dafür aber weder klinische Studien noch Literatur, die Evidenz beruht also allein auf der Modellvorhersage (Evidenzniveau L5).
+Tolcapon (Handelsname Tasmar) ist ein Arzneimittel; Zulassungen und deren Status in der Schweiz zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Rasmussen-Enzephalitis (Rasmussen subacute encephalitis) liegt ein hoher TxGNN-Vorhersagewert vor. Es gibt dafür aber weder klinische Studien noch Literatur, die Evidenz beruht also allein auf der Modellvorhersage (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-tolcaponum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Tolcapon ist ein Arzneimittel, das in der Schweiz zugelassen ist und im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-tolcaponum-1 -->
 
 ---
 
@@ -103,11 +109,12 @@ Die für diesen Bericht zusammengestellten Daten enthalten keine verwertbaren An
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tasmar (tolcapone) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0e47a9d-78e7-4523-983a-aa259f221736) |
+| 2026-12-01 | „zugelassen und im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 
 <!-- review:end log -->
 

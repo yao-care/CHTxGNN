@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Fluvoxamin ist ein Antidepressivum, das in der Schweiz im Handel ist. Das Modell sagt für die schizoide Persönlichkeitsstörung (schizoid personality disorder) einen sehr hohen Vorhersagewert voraus. Dafür liegen jedoch keine klinischen Studien und keine Literatur vor, die Fluvoxamin bei dieser Erkrankung untersuchen; die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5).
+Fluvoxamin ist ein Antidepressivum. Das Modell sagt für die schizoide Persönlichkeitsstörung (schizoid personality disorder) einen sehr hohen Vorhersagewert voraus. Dafür liegen jedoch keine klinischen Studien und keine Literatur vor, die Fluvoxamin bei dieser Erkrankung untersuchen; die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-fluvoxamini_maleas-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Fluvoxamin ist ein Antidepressivum, das in der Schweiz im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-fluvoxamini_maleas-1 -->
 
 ---
 
@@ -116,6 +122,19 @@ Für Warnungen, Kontraindikationen und Wechselwirkungen liegen in den für diese
 - Ergänzung des Wirkmechanismus aus einer Arzneimitteldatenbank
 - Vollständige Prüfung von Arzneimittelwechselwirkungen, insbesondere über CYP-Enzyme
 - Gezielte Literaturrecherche und gegebenenfalls kontrollierte Studien zu Fluvoxamin bei schizoider Persönlichkeitsstörung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

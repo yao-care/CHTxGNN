@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Avatrombopag ist ein oral einnehmbarer Thrombopoietin-Rezeptor-Agonist, der in der Schweiz im Handel ist. Für die Makrothrombozytopenie mit Mitralklappeninsuffizienz (marcothrombocytopenia with mitral valve insufficiency) liegt ein hoher TxGNN-Vorhersagewert vor. Es gibt jedoch weder klinische Studien noch Publikationen dazu, die Evidenz beschränkt sich daher auf die Modellvorhersage (L5).
+Avatrombopag ist ein oral einnehmbarer Thrombopoietin-Rezeptor-Agonist. Für die Makrothrombozytopenie mit Mitralklappeninsuffizienz (marcothrombocytopenia with mitral valve insufficiency) liegt ein hoher TxGNN-Vorhersagewert vor. Es gibt jedoch weder klinische Studien noch Publikationen dazu, die Evidenz beschränkt sich daher auf die Modellvorhersage (L5).
+
+<!-- review:begin ch-lic-20261201s-avatrombopagum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Avatrombopag ist ein oral einnehmbarer Thrombopoietin-Rezeptor-Agonist, der in der Schweiz im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-avatrombopagum-1 -->
 
 ---
 
@@ -114,6 +120,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Klärung der Krankheitsdefinition und der zugrunde liegenden genetischen Ursache
 - Beschreibung des Wirkmechanismus aus einer verlässlichen Quelle
 - Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation für die Sicherheitsbewertung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

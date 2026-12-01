@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ## Zusammenfassung
 
-Etelcalcetid ist ein intravenös verabreichtes Calcimimetikum, das in der Schweiz zugelassen ist und im Handel erhältlich ist. Die Vorhersage lautet, dass es bei Hyperphosphatämie (hyperphosphatemia (disease)) wirksam sein könnte. Für diese Krankheit selbst liegen keine klinischen Studien vor, die Literatur beschränkt sich auf eine präklinische Arbeit und Fallberichte. Die Evidenz entspricht daher dem Niveau L5.
+Etelcalcetid ist ein intravenös verabreichtes Calcimimetikum. Die Vorhersage lautet, dass es bei Hyperphosphatämie (hyperphosphatemia (disease)) wirksam sein könnte. Für diese Krankheit selbst liegen keine klinischen Studien vor, die Literatur beschränkt sich auf eine präklinische Arbeit und Fallberichte. Die Evidenz entspricht daher dem Niveau L5.
+
+<!-- review:begin ch-lic-20261201s-etelcalcetidum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Etelcalcetid ist ein intravenös verabreichtes Calcimimetikum, das in der Schweiz zugelassen ist und im Handel erhältlich ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-etelcalcetidum-1 -->
 
 ---
 
@@ -122,11 +128,12 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Parsabiv (etelcalcetide) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd270093-c6a8-4596-a4ab-e6aa0a2c8a0c) |
+| 2026-12-01 | „zugelassen und im Handel erhältlich“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 
 <!-- review:end log -->
 

@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Eculizumab ist ein Komplementinhibitor, der gegen das Protein C5 gerichtet ist und in der Schweiz als Soliris im Handel ist. Für die Vorhersage „zyklische Hämatopoese (cyclic hematopoiesis)“ liegen weder klinische Studien noch Literatur vor, die diese Erkrankung direkt untersuchen. Die Evidenz beruht allein auf einer Modellvorhersage (Evidenzniveau L5).
+Eculizumab ist ein Komplementinhibitor, der gegen das Protein C5 gerichtet ist (Handelsname Soliris). Für die Vorhersage „zyklische Hämatopoese (cyclic hematopoiesis)“ liegen weder klinische Studien noch Literatur vor, die diese Erkrankung direkt untersuchen. Die Evidenz beruht allein auf einer Modellvorhersage (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-eculizumabum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Eculizumab ist ein Komplementinhibitor, der gegen das Protein C5 gerichtet ist und in der Schweiz als Soliris im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-eculizumabum-1 -->
 
 ---
 
@@ -101,6 +107,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Präklinische oder klinische Daten, die diese Erkrankung direkt untersuchen
 - Die Sicherheitsangaben (Warnungen, Kontraindikationen) aus der Swissmedic-Fachinformation
 - Die Angaben zum Wirkmechanismus aus einer Arzneimitteldatenbank
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Soliris im Handel“ → Handelsname Soliris | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

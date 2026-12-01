@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Prilocain ist ein Lokalanästhetikum, das in der Schweiz in zwei zugelassenen Präparaten im Handel ist. Für die Hauptvorhersage «Papilläre Konjunktivitis (papillary conjunctivitis)» liegen keine klinischen Studien und keine Literatur vor; der hohe Vorhersagewert beruht allein auf einer Modellrechnung (Evidenzniveau L5).
+Prilocain ist ein Lokalanästhetikum. Für die Hauptvorhersage «Papilläre Konjunktivitis (papillary conjunctivitis)» liegen keine klinischen Studien und keine Literatur vor; der hohe Vorhersagewert beruht allein auf einer Modellrechnung (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-prilocaini_hydrochloridum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Prilocain ist ein Lokalanästhetikum, das in der Schweiz in zwei zugelassenen Präparaten im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-prilocaini_hydrochloridum-1 -->
 
 ---
 
@@ -113,6 +119,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Der Wirkmechanismus des Arzneimittels aus einer verlässlichen Quelle (z. B. DrugBank)
 - Präklinische oder klinische Daten zu Prilocain bei papillärer Konjunktivitis, einschliesslich einer Prüfung der Verträglichkeit am Auge
 - Klärung der Darreichungsform und des Anwendungswegs, da die bestehenden Präparate Injektionslösungen sind
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in zwei zugelassenen Präparaten im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

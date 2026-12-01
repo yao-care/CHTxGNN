@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 ### Zusammenfassung
 
-Galcanezumab ist ein monoklonaler Antikörper, der in der Schweiz unter dem Namen Emgality im Handel ist. Für den Heparin-Cofaktor-2-Mangel (heparin cofactor 2 deficiency), eine erbliche Gerinnungsstörung, sagt das Modell eine mögliche Wirksamkeit voraus. Dafür liegen weder klinische Studien noch Publikationen vor, die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5).
+Galcanezumab ist ein monoklonaler Antikörper (Handelsname Emgality). Für den Heparin-Cofaktor-2-Mangel (heparin cofactor 2 deficiency), eine erbliche Gerinnungsstörung, sagt das Modell eine mögliche Wirksamkeit voraus. Dafür liegen weder klinische Studien noch Publikationen vor, die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-galcanezumabum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Galcanezumab ist ein monoklonaler Antikörper, der in der Schweiz unter dem Namen Emgality im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-galcanezumabum-1 -->
 
 ---
 
@@ -96,6 +102,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Erfassung des Wirkmechanismus aus einer verlässlichen Quelle (z. B. DrugBank)
 - Belege aus Studien oder Publikationen, die einen Zusammenhang zwischen CGRP-Hemmung und dem Heparin-Cofaktor-2-Mangel stützen
 - Eine unabhängige fachliche Prüfung, ob die Vorhersage biologisch sinnvoll ist
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „unter dem Namen Emgality im Handel“ → Handelsname Emgality | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

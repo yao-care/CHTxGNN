@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **6**
 
 ## Zusammenfassung
 
-Durvalumab ist ein Antikörper gegen PD-L1 und in der Schweiz als Onkologikum im Handel. Die höchstbewertete Vorhersage ist das Adenokarzinom des Lig. uteri (uterine ligament adenocarcinoma). Dafür liegen weder klinische Studien noch Literatur vor, die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5).
+Durvalumab ist ein Antikörper gegen PD-L1 und wird als Onkologikum eingesetzt. Die höchstbewertete Vorhersage ist das Adenokarzinom des Lig. uteri (uterine ligament adenocarcinoma). Dafür liegen weder klinische Studien noch Literatur vor, die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-durvalumabum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Durvalumab ist ein Antikörper gegen PD-L1 und in der Schweiz als Onkologikum im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-durvalumabum-1 -->
 
 ## Kurzübersicht
 
@@ -102,6 +108,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Fachinformation von Swissmedic mit Warnungen und Kontraindikationen
 - Beschreibung des Wirkmechanismus aus einer verlässlichen Quelle
 - Klinische oder präklinische Daten, die diese Tumorart direkt untersuchen (z. B. PD-L1-Expression, Ansprechen auf Immuntherapie)
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Onkologikum im Handel“ → Onkologikum | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

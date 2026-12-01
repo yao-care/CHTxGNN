@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **7**
 
 ### Zusammenfassung
 
-Guanfacin ist ein Arzneimittel, das in der Schweiz mit einer gültigen Zulassung im Handel ist. Für das Faziodigitogenitale Syndrom (faciodigitogenital syndrome), eine seltene genetische Entwicklungsstörung, sagt das Modell eine mögliche Wirksamkeit voraus. Dafür liegen weder klinische Studien noch Literatur vor; die Vorhersage beruht allein auf dem Modellwert (Evidenzniveau L5).
+Guanfacin (Handelsname Intuniv) ist ein Arzneimittel; Zulassungen und deren Status in der Schweiz zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für das Faziodigitogenitale Syndrom (faciodigitogenital syndrome), eine seltene genetische Entwicklungsstörung, sagt das Modell eine mögliche Wirksamkeit voraus. Dafür liegen weder klinische Studien noch Literatur vor; die Vorhersage beruht allein auf dem Modellwert (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-guanfacinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Guanfacin ist ein Arzneimittel, das in der Schweiz mit einer gültigen Zulassung im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-guanfacinum-1 -->
 
 ---
 
@@ -114,11 +120,12 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Guanfacine Extended-Release (guanfacine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ec4fed6-cafc-49a0-9540-8d70ac435769) |
+| 2026-12-01 | „mit einer gültigen Zulassung im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 
 <!-- review:end log -->
 

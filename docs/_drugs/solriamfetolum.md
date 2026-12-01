@@ -39,7 +39,13 @@ Evidenzniveau: **L1** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Solriamfetol ist in der Schweiz als Wachmacher bei Schlafapnoe und Narkolepsie im Handel. Für die Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder) sagt das Modell einen möglichen Nutzen voraus. Dafür liegen abgeschlossene Phase-3- und Phase-2/3-Studien sowie eine publizierte randomisierte Pilotstudie vor. Die Ergebnisse der grossen Phase-3-Studie sind in den vorliegenden Daten nicht beschrieben.
+Solriamfetol wird als Wachmacher bei Schlafapnoe und Narkolepsie eingesetzt. Für die Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder) sagt das Modell einen möglichen Nutzen voraus. Dafür liegen abgeschlossene Phase-3- und Phase-2/3-Studien sowie eine publizierte randomisierte Pilotstudie vor. Die Ergebnisse der grossen Phase-3-Studie sind in den vorliegenden Daten nicht beschrieben.
+
+<!-- review:begin ch-lic-20261201s-solriamfetolum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Solriamfetol ist in der Schweiz als Wachmacher bei Schlafapnoe und Narkolepsie im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-solriamfetolum-1 -->
 
 ---
 
@@ -125,6 +131,19 @@ Aus den Studienbeschreibungen werden Herz-Kreislauf-Wirkungen, Schlaflosigkeit u
 - Angaben zum Wirkmechanismus aus einer Primärquelle (DrugBank)
 - Ergebnisse der laufenden Studien bei Kindern und Jugendlichen
 - Klärung, ob und für welche Altersgruppen eine Zulassungserweiterung angestrebt wird
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

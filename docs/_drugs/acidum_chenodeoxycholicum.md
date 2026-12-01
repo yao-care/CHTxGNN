@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **5**
 
 ### Zusammenfassung
 
-Chenodeoxycholsäure ist eine primäre Gallensäure, die in der Schweiz als Einzelwirkstoff im Handel ist. Für die homozygote familiäre Hypercholesterinämie (homozygous familial hypercholesterolemia) liegt ein hoher TxGNN-Vorhersagewert vor. Die Evidenz ist jedoch sehr schwach: Es gibt keine klinischen Studien, und die einzige verknüpfte Publikation behandelt eine andere Erkrankung.
+Chenodeoxycholsäure ist eine primäre Gallensäure. Für die homozygote familiäre Hypercholesterinämie (homozygous familial hypercholesterolemia) liegt ein hoher TxGNN-Vorhersagewert vor. Die Evidenz ist jedoch sehr schwach: Es gibt keine klinischen Studien, und die einzige verknüpfte Publikation behandelt eine andere Erkrankung.
+
+<!-- review:begin ch-lic-20261201s-acidum_chenodeoxycholicum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Chenodeoxycholsäure ist eine primäre Gallensäure, die in der Schweiz als Einzelwirkstoff im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-acidum_chenodeoxycholicum-1 -->
 
 ---
 
@@ -115,6 +121,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Klinische Studien oder Fallserien zur homozygoten familiären Hypercholesterinämie
 - Angaben zum Wirkmechanismus aus einer verlässlichen Arzneimittelquelle
 - Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation für die Sicherheitsbewertung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Einzelwirkstoff im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

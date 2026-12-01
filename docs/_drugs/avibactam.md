@@ -58,7 +58,13 @@ Avibactam ist ein Beta-Laktamase-Inhibitor, der in der Schweiz ausschliesslich i
 
 ### Warum ist diese Vorhersage plausibel?
 
-Avibactam gehört zu den Diazabicyclooctanen und ist ein Beta-Laktamase-Inhibitor ohne Beta-Laktam-Struktur. Es wird nur zusammen mit Ceftazidim vermarktet. Der ursprüngliche Wirkmechanismus ist in den vorliegenden Daten nicht erfasst.
+Avibactam gehört zu den Diazabicyclooctanen und ist ein Beta-Laktamase-Inhibitor ohne Beta-Laktam-Struktur. In den Swissmedic-Daten ist es nur in Kombination mit Ceftazidim (Zavicefta) erfasst. Der ursprüngliche Wirkmechanismus ist in den vorliegenden Daten nicht erfasst.
+
+<!-- review:begin ch-lic-20261201s-avibactam-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Es wird nur zusammen mit Ceftazidim vermarktet.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-avibactam-1 -->
 
 Mycobacterium tuberculosis bildet eine chromosomale Beta-Laktamase der Klasse A (BlaC). Diese wird laut veröffentlichten In-vitro-Arbeiten durch Avibactam gehemmt. Kombinationen aus einem Beta-Laktam und Avibactam könnten daher gegen M. tuberculosis wirken. Das ist ein nachvollziehbarer, aber nicht belegter Ansatz.
 
@@ -110,6 +116,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Der Wirkmechanismus von Avibactam aus einer verlässlichen Quelle
 - Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation für die Sicherheitsbewertung
 - Prüfung, ob die Darreichungsform und die Gewebeverteilung für eine Tuberkulose des Harntrakts geeignet sind
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „nur zusammen mit Ceftazidim vermarktet“ → nur als Kombination mit Ceftazidim erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

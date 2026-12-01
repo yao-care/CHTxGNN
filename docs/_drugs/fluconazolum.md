@@ -71,7 +71,13 @@ Der hohe Vorhersagewert von 0,9924 ist ein rein rechnerisches Ergebnis. Er erset
 
 ### Marktinformationen Schweiz
 
-Mindestens 5 Zulassungen sind erfasst; die Liste kann unvollständig sein. Alle aufgeführten Zulassungen sind gültig.
+Die Liste kann unvollständig sein; Anzahl und Status der erfassten Zulassungen zeigt die Tabelle.
+
+<!-- review:begin ch-lic-20261201s-fluconazolum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Mindestens 5 Zulassungen sind erfasst; die Liste kann unvollständig sein. Alle aufgeführten Zulassungen sind gültig.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-fluconazolum-1 -->
 
 <!-- licenses:begin -->
 
@@ -110,6 +116,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Vollständige Sicherheitsdaten aus der Fachinformation von Swissmedic (Warnungen, Kontraindikationen, Wechselwirkungen)
 - Geprüfte Angaben zum Wirkmechanismus
 - Prüfung, ob eine für das Auge geeignete Darreichungsform verfügbar wäre
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „mindestens N Zulassungen …; alle aufgeführten gültig“ → Liste ggf. unvollständig; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

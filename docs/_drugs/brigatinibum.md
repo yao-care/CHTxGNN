@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Brigatinib ist ein Tyrosinkinase-Hemmer aus der Krebstherapie und in der Schweiz im Handel. Das Modell sagt eine mögliche Wirksamkeit bei Gingivafibromatose (fibromatosis, gingival) voraus, einer übermässigen Wucherung des Zahnfleischgewebes. Für diese Vorhersage gibt es keine klinischen Studien und keine Literatur, sie beruht allein auf der Modellrechnung (Evidenzniveau L5).
+Brigatinib ist ein Tyrosinkinase-Hemmer aus der Krebstherapie. Das Modell sagt eine mögliche Wirksamkeit bei Gingivafibromatose (fibromatosis, gingival) voraus, einer übermässigen Wucherung des Zahnfleischgewebes. Für diese Vorhersage gibt es keine klinischen Studien und keine Literatur, sie beruht allein auf der Modellrechnung (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-brigatinibum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Brigatinib ist ein Tyrosinkinase-Hemmer aus der Krebstherapie und in der Schweiz im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-brigatinibum-1 -->
 
 ---
 
@@ -121,6 +127,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Die Beschreibung des Wirkmechanismus, zum Beispiel aus DrugBank.
 - Präklinische Daten oder Fallberichte, die einen Zusammenhang zwischen Kinase-Hemmung und Fibroblastenwucherung im Zahnfleisch belegen.
 - Eine Prüfung, ob die Darreichungsform (Filmtabletten zum Einnehmen) für eine Behandlung dieser Erkrankung geeignet wäre.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

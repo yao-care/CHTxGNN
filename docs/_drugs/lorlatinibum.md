@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Lorlatinib ist ein Tyrosinkinase-Hemmer gegen ALK und ROS1, der in der Schweiz mit Lorviqua im Handel ist. Für die vorhergesagte neue Anwendung, die gingivale Fibromatose (fibromatosis, gingival), gibt es keine klinischen Studien und keine Literatur. Die Vorhersage beruht allein auf einem Modellwert (Evidenzniveau L5).
+Lorlatinib ist ein Tyrosinkinase-Hemmer gegen ALK und ROS1 (Handelsname Lorviqua). Für die vorhergesagte neue Anwendung, die gingivale Fibromatose (fibromatosis, gingival), gibt es keine klinischen Studien und keine Literatur. Die Vorhersage beruht allein auf einem Modellwert (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-lorlatinibum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Lorlatinib ist ein Tyrosinkinase-Hemmer gegen ALK und ROS1, der in der Schweiz mit Lorviqua im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-lorlatinibum-1 -->
 
 ---
 
@@ -110,6 +116,19 @@ Die Angaben zu Warnungen und Kontraindikationen aus der Fachinformation fehlen i
 - Präklinische oder klinische Daten zu dieser Erkrankung
 - Die Sicherheitsangaben aus der aktuellen Fachinformation von Swissmedic
 - Die Angaben zum Wirkmechanismus aus DrugBank
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „mit Lorviqua im Handel“ → Handelsname Lorviqua | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

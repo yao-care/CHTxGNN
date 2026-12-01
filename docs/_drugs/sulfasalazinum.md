@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **8**
 
 ### Zusammenfassung
 
-Sulfasalazin ist in der Schweiz in zwei Tablettenpräparaten zugelassen. Für das Brachydaktylie-Syndaktylie-Syndrom (brachydactyly-syndactyly syndrome), eine seltene angeborene Fehlbildung der Gliedmassen, sagt das Modell einen möglichen Nutzen voraus. Diese Vorhersage beruht ausschliesslich auf einer Modellberechnung; es liegen weder klinische Studien noch Literatur vor.
+Sulfasalazin ist in den Swissmedic-Daten als Tablettenpräparat erfasst. Für das Brachydaktylie-Syndaktylie-Syndrom (brachydactyly-syndactyly syndrome), eine seltene angeborene Fehlbildung der Gliedmassen, sagt das Modell einen möglichen Nutzen voraus. Diese Vorhersage beruht ausschliesslich auf einer Modellberechnung; es liegen weder klinische Studien noch Literatur vor.
+
+<!-- review:begin ch-lic-20261201s-sulfasalazinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Sulfasalazin ist in der Schweiz in zwei Tablettenpräparaten zugelassen.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-sulfasalazinum-1 -->
 
 ---
 
@@ -100,6 +106,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Präklinische Daten oder Fallberichte, die die Krankheit direkt betreffen
 - Die Sicherheitsangaben aus der Fachinformation (Warnungen, Kontraindikationen, Wechselwirkungen)
 - Die Angabe des Wirkmechanismus aus einer Arzneimitteldatenbank
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in zwei Tablettenpräparaten zugelassen“ → als Tablettenpräparat erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

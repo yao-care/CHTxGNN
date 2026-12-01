@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ### Zusammenfassung
 
-Ambroxol-Hydrochlorid ist in der Schweiz als Mukolytikum im Handel. Das Modell sagt voraus, dass es bei Erkrankungen der Nasenhöhle (nasal cavity disease) wirksam sein könnte. Dafür liegt keine direkte Evidenz vor: Es gibt keine klinischen Studien, und die einzige Publikation behandelt akuten Husten, nicht die Nasenhöhle.
+Ambroxol-Hydrochlorid ist ein Mukolytikum. Das Modell sagt voraus, dass es bei Erkrankungen der Nasenhöhle (nasal cavity disease) wirksam sein könnte. Dafür liegt keine direkte Evidenz vor: Es gibt keine klinischen Studien, und die einzige Publikation behandelt akuten Husten, nicht die Nasenhöhle.
+
+<!-- review:begin ch-lic-20261201s-ambroxoli_hydrochloridum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ambroxol-Hydrochlorid ist in der Schweiz als Mukolytikum im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-ambroxoli_hydrochloridum-1 -->
 
 ---
 
@@ -106,6 +112,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Klinische oder präklinische Studien zu Ambroxol bei Erkrankungen der Nasenhöhle
 - Der Wirkmechanismus aus einer Arzneimitteldatenbank
 - Warnhinweise und Kontraindikationen aus der Fachinformation von Swissmedic, um die Sicherheit zu prüfen
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Mukolytikum im Handel“ → Mukolytikum | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -106,7 +106,13 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 
 <!-- licenses:end -->
 
-Sofosbuvir ist in der Schweiz im Handel. Die gültige Zulassung betrifft das Präparat Sovaldi 400 mg, Filmtabletten (Gilead Sciences Switzerland Sàrl). Die Zulassungsdetails ergänzt das System aus den Zulassungsdaten.
+Zu den erfassten Präparaten gehört Sovaldi 400 mg, Filmtabletten; Anzahl und Status der Zulassungen zeigt die Tabelle oben. Die Zulassungsdetails ergänzt das System aus den Zulassungsdaten.
+
+<!-- review:begin ch-lic-20261201s-sofosbuvirum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Sofosbuvir ist in der Schweiz im Handel. Die gültige Zulassung betrifft das Präparat Sovaldi 400 mg, Filmtabletten (Gilead Sciences Switzerland Sàrl).“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-sofosbuvirum-1 -->
 
 ---
 
@@ -136,11 +142,12 @@ Aus der Literatur ergibt sich ein wichtiger praktischer Punkt: Unter Sofosbuvir-
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Sovaldi (sofosbuvir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80beab2c-396e-4a37-a4dc-40fdb62859cf) |
+| 2026-12-01 | „im Handel; die gültige Zulassung: Sovaldi“ → Sovaldi erfasst; Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 
 <!-- review:end log -->
 

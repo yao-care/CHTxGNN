@@ -79,7 +79,13 @@ Derzeit keine verwandte Literatur verfügbar.
 
 ## Marktinformationen Schweiz
 
-In der Schweiz sind mindestens 6 Zulassungen von Einzelwirkstoff-Präparaten erfasst, alle gültig.
+Die erfassten Zulassungen betreffen Einzelwirkstoff-Präparate; die Liste kann unvollständig sein. Anzahl und Status zeigt die Tabelle unten.
+
+<!-- review:begin ch-lic-20261201s-pemetrexedum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „In der Schweiz sind mindestens 6 Zulassungen von Einzelwirkstoff-Präparaten erfasst, alle gültig.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-pemetrexedum-1 -->
 
 <!-- licenses:begin -->
 
@@ -126,6 +132,19 @@ Diese Einstufung beruht auf allgemeinem Fachwissen zu Pemetrexed und nicht auf d
 - Eine fachliche Klärung, ob für einen gutartigen Tumor überhaupt ein medikamentöser Therapiebedarf besteht
 - Die Sicherheitsangaben aus der Swissmedic-Fachinformation (Warnhinweise und Kontraindikationen), die in den vorliegenden Daten fehlen
 - Vollständige Angaben zum Wirkmechanismus
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „mindestens 6 Einzelwirkstoff-Zulassungen, alle gültig“ → Einzelwirkstoff; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

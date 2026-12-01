@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Tetrabenazin ist in der Schweiz als Tablette im Handel. Für die vorhergesagte neue Indikation, die polyzystische Nierenerkrankung Typ 3 mit oder ohne polyzystische Lebererkrankung (polycystic kidney disease 3 with or without polycystic liver disease), liegen weder klinische Studien noch Publikationen vor. Die Vorhersage beruht ausschliesslich auf einem Modellwert (Evidenzniveau L5).
+Tetrabenazin ist in den Swissmedic-Daten als Tablette erfasst. Für die vorhergesagte neue Indikation, die polyzystische Nierenerkrankung Typ 3 mit oder ohne polyzystische Lebererkrankung (polycystic kidney disease 3 with or without polycystic liver disease), liegen weder klinische Studien noch Publikationen vor. Die Vorhersage beruht ausschliesslich auf einem Modellwert (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-tetrabenazinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Tetrabenazin ist in der Schweiz als Tablette im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-tetrabenazinum-1 -->
 
 ---
 
@@ -98,6 +104,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Ein belegter biologischer Zusammenhang zwischen VMAT2-Hemmung und der Pathologie der polyzystischen Nierenerkrankung, etwa durch präklinische Studien
 - Die Sicherheitsinformationen (Warnhinweise, Kontraindikationen) aus der Fachinformation
 - Die Angaben zum Wirkmechanismus aus einer verlässlichen Arzneimitteldatenbank
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Tablette im Handel“ → als Tablette erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Fidaxomicin ist ein Antibiotikum, das in der Schweiz als Filmtabletten im Handel ist. Für die Hauptvorhersage, das Staphylokokken-bedingte Syndrom der verbrühten Haut (staphylococcal scalded skin syndrome), liegt ein TxGNN-Vorhersagewert von 0,9971 vor. Die Vorhersage beruht allein auf einem Modell: Es gibt weder klinische Studien noch Literatur, die diese Erkrankung direkt untersuchen.
+Fidaxomicin ist ein Antibiotikum, das in den Swissmedic-Daten als Filmtabletten erfasst ist. Für die Hauptvorhersage, das Staphylokokken-bedingte Syndrom der verbrühten Haut (staphylococcal scalded skin syndrome), liegt ein TxGNN-Vorhersagewert von 0,9971 vor. Die Vorhersage beruht allein auf einem Modell: Es gibt weder klinische Studien noch Literatur, die diese Erkrankung direkt untersuchen.
+
+<!-- review:begin ch-lic-20261201s-fidaxomicinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Fidaxomicin ist ein Antibiotikum, das in der Schweiz als Filmtabletten im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-fidaxomicinum-1 -->
 
 ---
 
@@ -99,6 +105,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen. Zu Wechsel
 - Eine Begründung, wie ausreichende Wirkstoffkonzentrationen am Infektionsort erreicht werden könnten
 - Die Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation
 - Eine Beschreibung des Wirkmechanismus aus einer verlässlichen Arzneimittelquelle
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Filmtabletten im Handel“ → als Filmtabletten erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

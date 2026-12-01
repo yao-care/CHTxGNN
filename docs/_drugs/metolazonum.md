@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ### Zusammenfassung
 
-Metolazon ist ein Diuretikum und in der Schweiz im Handel. Die höchste Vorhersage dieses Berichts betrifft die maligne hypertensive Nierenerkrankung (malignant hypertensive renal disease). Diese Vorhersage beruht allein auf einem Rechenmodell; es liegen weder klinische Studien noch Literatur vor, die sie stützen (Evidenzniveau L5).
+Metolazon ist ein Diuretikum. Die höchste Vorhersage dieses Berichts betrifft die maligne hypertensive Nierenerkrankung (malignant hypertensive renal disease). Diese Vorhersage beruht allein auf einem Rechenmodell; es liegen weder klinische Studien noch Literatur vor, die sie stützen (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-metolazonum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Metolazon ist ein Diuretikum und in der Schweiz im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-metolazonum-1 -->
 
 ---
 
@@ -99,6 +105,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Vollständige Angaben zum Wirkmechanismus aus einer verlässlichen Arzneimitteldatenbank
 - Warnhinweise und Kontraindikationen aus der Schweizer Fachinformation, um die Sicherheit zu prüfen
 - Klärung der Anwendungswege und der Eignung der Darreichungsform für diese Indikation
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

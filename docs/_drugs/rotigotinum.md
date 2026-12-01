@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Rotigotin ist ein Dopamin-Agonist, der in der Schweiz als transdermales Pflaster (Neupro) im Handel ist. Die Vorhersage lautet, dass es bei der Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder) wirksam sein könnte. Dafür gibt es bisher keine direkte Evidenz: Es liegen weder klinische Studien noch Publikationen vor, die Rotigotin bei dieser Erkrankung untersuchen, die Vorhersage beruht allein auf dem Modell.
+Rotigotin ist ein Dopamin-Agonist, der in den Swissmedic-Daten als transdermales Pflaster (Neupro) erfasst ist. Die Vorhersage lautet, dass es bei der Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder) wirksam sein könnte. Dafür gibt es bisher keine direkte Evidenz: Es liegen weder klinische Studien noch Publikationen vor, die Rotigotin bei dieser Erkrankung untersuchen, die Vorhersage beruht allein auf dem Modell.
+
+<!-- review:begin ch-lic-20261201s-rotigotinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Rotigotin ist ein Dopamin-Agonist, der in der Schweiz als transdermales Pflaster (Neupro) im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-rotigotinum-1 -->
 
 ---
 
@@ -118,6 +124,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Vollständige Angaben zum Wirkmechanismus (z. B. aus DrugBank)
 - Präklinische oder klinische Daten zu Rotigotin bei ADHS
 - Prüfung, ob die transdermale Darreichung für ADHS geeignet ist
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als transdermales Pflaster (Neupro) im Handel“ → so erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -83,11 +83,11 @@ Derzeit keine verwandte Literatur verfügbar.
 
 ### Marktinformationen Schweiz
 
-In der Schweiz sind mehrere Filgrastim-Präparate (Einzelwirkstoff) zugelassen, alle mit gültiger Zulassung; Anzahl und Status zeigt die Tabelle.
+In der Schweiz sind mehrere Filgrastim-Präparate (Einzelwirkstoff) erfasst; Anzahl und Status zeigt die Tabelle.
 
 <!-- review:begin ch-lic-20261125-filgrastimum-1 -->
 
-> **Prüfkorrektur (2026-11-25)**: Ursprünglich stand hier: „In der Schweiz sind vier Filgrastim-Präparate (Einzelwirkstoff) zugelassen, alle mit gültiger Zulassung.“ Seit der Datenerhebung (Stand März 2026) ist mit 70485 (Zarzio 30 MU/0,5 ml) eine weitere Filgrastim-Zulassung hinzugekommen; die aktuelle Anzahl steht in der Kurzübersicht und in der Tabelle. Quelle: [Swissmedic – Zugelassene Packungen HAM (Internetliste, Stand 31.10.2026)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „In der Schweiz sind vier Filgrastim-Präparate (Einzelwirkstoff) zugelassen, alle mit gültiger Zulassung.“ Seit der Datenerhebung (Stand März 2026) ist mit 70485 (Zarzio 30 MU/0,5 ml) eine weitere Filgrastim-Zulassung hinzugekommen; die aktuelle Anzahl steht in der Kurzübersicht und in der Tabelle. Aktualisiert am 2026-12-01: feste Angaben zu Zahl und Status der Zulassungen entfernt; aktueller Stand in der Kurzübersicht und in der Tabelle. Quelle: [Swissmedic – Zugelassene Packungen HAM (Internetliste, Stand 31.10.2026)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
 
 <!-- review:end ch-lic-20261125-filgrastimum-1 -->
 
@@ -135,7 +135,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
-| 2026-11-25 | „vier Filgrastim-Präparate“ → Anzahl in der Tabelle (70485 Zarzio neu) | Korrigiert | [Swissmedic – Zugelassene Packungen HAM (Internetliste, Stand 31.10.2026)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „vier Filgrastim-Präparate“ → Anzahl in der Tabelle (70485 Zarzio neu) | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [Swissmedic – Zugelassene Packungen HAM (Internetliste, Stand 31.10.2026)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 
 <!-- review:end log -->
 

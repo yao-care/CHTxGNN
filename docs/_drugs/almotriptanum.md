@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Almotriptan ist in der Schweiz als Arzneimittel zugelassen und im Handel. Die Vorhersage, dass es bei Atrophoderma vermiculata (atrophoderma vermiculata), einer seltenen atrophischen Hauterkrankung der Wangen, wirken könnte, beruht allein auf einem Modellwert. Es liegen weder klinische Studien noch Publikationen vor, die diese Erkrankung direkt untersuchen.
+Almotriptan (Handelsname Almogran) ist ein Arzneimittel zur Behandlung von Migräneanfällen; Zulassungen und deren Status in der Schweiz zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Vorhersage, dass es bei Atrophoderma vermiculata (atrophoderma vermiculata), einer seltenen atrophischen Hauterkrankung der Wangen, wirken könnte, beruht allein auf einem Modellwert. Es liegen weder klinische Studien noch Publikationen vor, die diese Erkrankung direkt untersuchen.
+
+<!-- review:begin ch-lic-20261201s-almotriptanum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Almotriptan ist in der Schweiz als Arzneimittel zugelassen und im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-almotriptanum-1 -->
 
 ---
 
@@ -95,6 +101,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Ergänzung des Wirkmechanismus aus einer verlässlichen Quelle (z. B. DrugBank)
 - Präklinische Daten oder Fallberichte, die einen Zusammenhang zwischen Almotriptan und Atrophoderma vermiculata untersuchen
 - Prüfung der Verabreichungsroute, da eine Hauterkrankung möglicherweise eine andere Anwendung als Filmtabletten erfordert
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „zugelassen und im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Defibrotidum ist in der Schweiz als Biotechnologikum im Handel (Defitelio). Für die vorhergesagte neue Indikation, das Pseudo-von-Willebrand-Syndrom (pseudo-von Willebrand disease), liegen weder klinische Studien noch Literatur vor. Die Vorhersage beruht allein auf dem Modellwert, das Evidenzniveau ist L5. Aus mechanistischer Sicht ist die Vorhersage schwer nachvollziehbar, und die gerinnungshemmende Wirkung könnte die Blutungsneigung verstärken.
+Defibrotidum (Handelsname Defitelio) ist in den Swissmedic-Daten als Biotechnologikum erfasst. Für die vorhergesagte neue Indikation, das Pseudo-von-Willebrand-Syndrom (pseudo-von Willebrand disease), liegen weder klinische Studien noch Literatur vor. Die Vorhersage beruht allein auf dem Modellwert, das Evidenzniveau ist L5. Aus mechanistischer Sicht ist die Vorhersage schwer nachvollziehbar, und die gerinnungshemmende Wirkung könnte die Blutungsneigung verstärken.
+
+<!-- review:begin ch-lic-20261201s-defibrotidum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Defibrotidum ist in der Schweiz als Biotechnologikum im Handel (Defitelio).“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-defibrotidum-1 -->
 
 ---
 
@@ -95,6 +101,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Angaben zum Wirkmechanismus aus einer verlässlichen Quelle (z. B. DrugBank)
 - Präklinische oder mechanistische Studien, die einen Zusammenhang zwischen Defibrotidum und dem Pseudo-von-Willebrand-Syndrom belegen
 - Eine Bewertung des Blutungsrisikos vor jeder weiteren Untersuchung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Biotechnologikum im Handel“ → als Biotechnologikum erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

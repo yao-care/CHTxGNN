@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ### Zusammenfassung
 
-Atazanavir ist ein HIV-Proteasehemmer, der in der Schweiz im Handel ist. Die Vorhersage betrifft das Felines erworbene Immunschwächesyndrom (feline acquired immunodeficiency syndrome), eine Erkrankung bei Katzen. Dafür liegen weder klinische Studien noch Literatur vor, die Evidenz beschränkt sich auf die Modellvorhersage (Evidenzniveau L5).
+Atazanavir ist ein HIV-Proteasehemmer. Die Vorhersage betrifft das Felines erworbene Immunschwächesyndrom (feline acquired immunodeficiency syndrome), eine Erkrankung bei Katzen. Dafür liegen weder klinische Studien noch Literatur vor, die Evidenz beschränkt sich auf die Modellvorhersage (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-atazanavirum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Atazanavir ist ein HIV-Proteasehemmer, der in der Schweiz im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-atazanavirum-1 -->
 
 ---
 
@@ -101,6 +107,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Studien zur Hemmung der FIV-Protease durch Atazanavir (Laborversuche, später tiermedizinische Untersuchungen)
 - Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation
 - Angaben zum Wirkmechanismus aus DrugBank
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

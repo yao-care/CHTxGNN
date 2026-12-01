@@ -41,7 +41,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **3**
 
 ## Zusammenfassung
 
-Pimecrolimus ist ein topischer Calcineurin-Inhibitor, der in der Schweiz als Creme im Handel ist. Es könnte bei seborrhoischer Dermatitis (seborrheic dermatitis) wirksam sein, einer chronisch-entzündlichen Hauterkrankung mit Rötung und Schuppung in talgdrüsenreichen Hautarealen. Die Evidenz ist mässig: Eine abgeschlossene randomisierte Phase-2-Studie und mehrere systematische Übersichtsarbeiten befassen sich direkt mit dieser Erkrankung (Evidenzniveau L2).
+Pimecrolimus ist ein topischer Calcineurin-Inhibitor, der in den Swissmedic-Daten als Creme erfasst ist. Es könnte bei seborrhoischer Dermatitis (seborrheic dermatitis) wirksam sein, einer chronisch-entzündlichen Hauterkrankung mit Rötung und Schuppung in talgdrüsenreichen Hautarealen. Die Evidenz ist mässig: Eine abgeschlossene randomisierte Phase-2-Studie und mehrere systematische Übersichtsarbeiten befassen sich direkt mit dieser Erkrankung (Evidenzniveau L2).
+
+<!-- review:begin ch-lic-20261201s-pimecrolimusum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Pimecrolimus ist ein topischer Calcineurin-Inhibitor, der in der Schweiz als Creme im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-pimecrolimusum-1 -->
 
 ---
 
@@ -128,6 +134,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Auswertung der Fachinformation von Swissmedic zu Warnhinweisen und Kontraindikationen, da diese Daten derzeit fehlen.
 - Ergänzung der Angaben zum Wirkmechanismus aus einer Arzneimitteldatenbank.
 - Klärung von Dosierung, Behandlungsdauer und Anwendungsort (Gesicht oder Kopfhaut) für den Einsatz bei seborrhoischer Dermatitis.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Creme im Handel“ → als Creme erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

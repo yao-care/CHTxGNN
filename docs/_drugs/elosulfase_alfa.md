@@ -40,7 +40,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **8**
 
 ### Zusammenfassung
 
-Elosulfase alfa ist ein rekombinantes Enzym, das in der Schweiz als Enzymersatztherapie im Handel ist. Die Modellvorhersage nennt als mögliche neue Anwendung das Scheie-Syndrom (Scheie syndrome), eine abgeschwächte Form der Mukopolysaccharidose Typ I. Dafür liegen weder klinische Studien noch Publikationen vor (Evidenzniveau L5). Die Vorhersage stützt sich allein auf ein Rechenmodell.
+Elosulfase alfa ist ein rekombinantes Enzym zur Enzymersatztherapie. Die Modellvorhersage nennt als mögliche neue Anwendung das Scheie-Syndrom (Scheie syndrome), eine abgeschwächte Form der Mukopolysaccharidose Typ I. Dafür liegen weder klinische Studien noch Publikationen vor (Evidenzniveau L5). Die Vorhersage stützt sich allein auf ein Rechenmodell.
+
+<!-- review:begin ch-lic-20261201s-elosulfase_alfa-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Elosulfase alfa ist ein rekombinantes Enzym, das in der Schweiz als Enzymersatztherapie im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-elosulfase_alfa-1 -->
 
 ---
 
@@ -113,6 +119,18 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Eine Literaturrecherche zu Enzymersatztherapien beim Scheie-Syndrom und zu möglichen Kreuzwirkungen
 - Die Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation
 - Vollständige Angaben zum Wirkmechanismus aus einer Arzneimitteldatenbank
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Enzymersatztherapie im Handel“ → Enzymersatztherapie | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
 
 ## Haftungsausschluss
 

@@ -105,7 +105,13 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 
 <!-- licenses:end -->
 
-Oxazepam ist in der Schweiz mit einer gültigen Einzelzulassung im Handel (Präparat Seresta, Tabletten; Viatris Pharma GmbH).
+Zu den erfassten Präparaten gehört Seresta, Tabletten; Anzahl und Status der Zulassungen zeigt die Tabelle oben.
+
+<!-- review:begin ch-lic-20261201s-oxazepamum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Oxazepam ist in der Schweiz mit einer gültigen Einzelzulassung im Handel (Präparat Seresta, Tabletten; Viatris Pharma GmbH).“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-oxazepamum-1 -->
 
 ---
 
@@ -130,6 +136,19 @@ Aus den Daten dieses Berichts ergeben sich keine verwertbaren Angaben zu Warnung
 - Ergänzung des Wirkmechanismus aus einer Arzneimitteldatenbank (z. B. DrugBank).
 - Prüfung, ob für die Indikation Insomnie bereits eine regulatorische Grundlage oder eine etablierte klinische Praxis besteht.
 - Aktuellere und grössere kontrollierte Studien zu Oxazepam bei Insomnie. Die Risiken von Abhängigkeit, Entzug und Anwendung bei älteren Patienten sind dabei besonders zu berücksichtigen.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „eine gültige Einzelzulassung im Handel (Seresta)“ → Seresta erfasst; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ## Zusammenfassung
 
-Vindesin ist ein zytostatisches Arzneimittel (Vinca-Alkaloid), das in der Schweiz im Handel ist. Für die Hauptvorhersage Gangliozytoneuroblastom (ganglioneuroblastoma) liegen weder klinische Studien noch Literatur vor; die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5). Eine biologische Plausibilität ergibt sich aus der Nähe zum Neuroblastom, ist aber nicht durch Daten belegt.
+Vindesin ist ein zytostatisches Arzneimittel (Vinca-Alkaloid). Für die Hauptvorhersage Gangliozytoneuroblastom (ganglioneuroblastoma) liegen weder klinische Studien noch Literatur vor; die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5). Eine biologische Plausibilität ergibt sich aus der Nähe zum Neuroblastom, ist aber nicht durch Daten belegt.
+
+<!-- review:begin ch-lic-20261201s-vindesini_sulfas-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Vindesin ist ein zytostatisches Arzneimittel (Vinca-Alkaloid), das in der Schweiz im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-vindesini_sulfas-1 -->
 
 ---
 
@@ -111,6 +117,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Fachinformation von Swissmedic (Warnhinweise, Kontraindikationen) auswerten
 - Wirkmechanismus aus einer verlässlichen Arzneimitteldatenbank ergänzen
 - Direkte Evidenz zum Gangliozytoneuroblastom suchen, etwa Studien oder Fallserien, und prüfen, ob Vindesin in den Behandlungsprotokollen neuroblastischer Tumoren überhaupt enthalten ist
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Baricitinib ist ein Arzneimittel, das in der Schweiz im Handel ist. Für die vorhergesagte neue Indikation, das kolobomatöse Mikrophthalmie-rhizomele Dysplasie-Syndrom (colobomatous microphthalmia-rhizomelic dysplasia syndrome), liegt ein hoher Modellwert vor, aber keine einzige klinische Studie und keine Literatur. Die Vorhersage beruht allein auf einer Modellberechnung (Evidenzniveau L5).
+Baricitinib (Handelsname Olumiant) ist ein Arzneimittel; Zulassungen und deren Status in der Schweiz zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die vorhergesagte neue Indikation, das kolobomatöse Mikrophthalmie-rhizomele Dysplasie-Syndrom (colobomatous microphthalmia-rhizomelic dysplasia syndrome), liegt ein hoher Modellwert vor, aber keine einzige klinische Studie und keine Literatur. Die Vorhersage beruht allein auf einer Modellberechnung (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-baricitinibum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Baricitinib ist ein Arzneimittel, das in der Schweiz im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-baricitinibum-1 -->
 
 ---
 
@@ -115,11 +121,12 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Olumiant (baricitinib) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=866e9f35-9035-4581-a4b1-75a621ab55cf) |
+| 2026-12-01 | „im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 
 <!-- review:end log -->
 

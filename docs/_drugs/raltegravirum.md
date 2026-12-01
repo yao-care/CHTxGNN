@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 ### Zusammenfassung
 
-Raltegravir ist in der Schweiz zugelassen und im Handel. Für das Felines erworbene Immunschwächesyndrom (feline acquired immunodeficiency syndrome) liefert das Vorhersagemodell einen sehr hohen Wert. Es gibt dafür jedoch weder registrierte klinische Studien noch Literatur. Die Vorhersage beruht daher allein auf einer Modellrechnung (Evidenzniveau L5).
+Zu Raltegravir (Handelsname Isentress) zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen die Zulassungen in der Schweiz und deren Status. Für das Felines erworbene Immunschwächesyndrom (feline acquired immunodeficiency syndrome) liefert das Vorhersagemodell einen sehr hohen Wert. Es gibt dafür jedoch weder registrierte klinische Studien noch Literatur. Die Vorhersage beruht daher allein auf einer Modellrechnung (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-raltegravirum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Raltegravir ist in der Schweiz zugelassen und im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-raltegravirum-1 -->
 
 ---
 
@@ -114,6 +120,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen. Für die A
 - Tierärztliche Daten zu Wirksamkeit, Dosierung und Verträglichkeit bei Katzen.
 - Eine vollständige Beschreibung des Wirkmechanismus, um die mechanistische Verbindung besser zu prüfen.
 - Die Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation, die bisher fehlen.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „zugelassen und im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

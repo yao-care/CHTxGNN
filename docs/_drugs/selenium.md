@@ -38,7 +38,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Selen ist ein essenzielles Spurenelement, das in der Schweiz als Trinklösung und als Injektionslösung im Handel ist. Die Vorhersage nennt als mögliche neue Anwendung die sklerosierende Cholangitis (sclerosing cholangitis). Die Evidenz ist sehr schwach: Es liegen nur Beobachtungs- und Übersichtsarbeiten sowie Tierdaten vor, aber keine klinische Studie, die Selen bei dieser Erkrankung prüft.
+Selen ist ein essenzielles Spurenelement, das in den Swissmedic-Daten als Trinklösung und als Injektionslösung erfasst ist. Die Vorhersage nennt als mögliche neue Anwendung die sklerosierende Cholangitis (sclerosing cholangitis). Die Evidenz ist sehr schwach: Es liegen nur Beobachtungs- und Übersichtsarbeiten sowie Tierdaten vor, aber keine klinische Studie, die Selen bei dieser Erkrankung prüft.
+
+<!-- review:begin ch-lic-20261201s-selenium-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Selen ist ein essenzielles Spurenelement, das in der Schweiz als Trinklösung und als Injektionslösung im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-selenium-1 -->
 
 ---
 
@@ -121,6 +127,19 @@ Weitere Sicherheitsinformationen entnehmen Sie bitte der Fachinformation.
 - Angaben zum Wirkmechanismus von Selen
 - Auswertung der Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation
 - Klärung von Dosierung und geeigneter Darreichungsform für die neue Anwendung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Trinklösung und Injektionslösung im Handel“ → so erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

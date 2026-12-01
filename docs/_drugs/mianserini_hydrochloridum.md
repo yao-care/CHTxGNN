@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ### Zusammenfassung
 
-Mianserin ist ein in der Schweiz im Handel befindliches Antidepressivum. Als neue Indikation wurde der gutartige paroxysmale Torticollis des Säuglingsalters (benign paroxysmal torticollis of infancy) vorhergesagt, eine seltene Erkrankung im Kindesalter, die zu den Migräne-Varianten zählt. Diese Vorhersage beruht ausschliesslich auf einem Rechenmodell, es gibt weder klinische Studien noch Literatur dazu (Evidenzniveau L5).
+Mianserin ist ein Antidepressivum. Als neue Indikation wurde der gutartige paroxysmale Torticollis des Säuglingsalters (benign paroxysmal torticollis of infancy) vorhergesagt, eine seltene Erkrankung im Kindesalter, die zu den Migräne-Varianten zählt. Diese Vorhersage beruht ausschliesslich auf einem Rechenmodell, es gibt weder klinische Studien noch Literatur dazu (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-mianserini_hydrochloridum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Mianserin ist ein in der Schweiz im Handel befindliches Antidepressivum.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-mianserini_hydrochloridum-1 -->
 
 ---
 
@@ -95,6 +101,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Angaben zum Wirkmechanismus von Mianserin (z. B. aus DrugBank)
 - Eine gezielte Literaturrecherche und Prüfung der pathophysiologischen Verbindung zwischen Mianserin und dieser Erkrankung
 - Eine Bewertung der Machbarkeit und Sicherheit in der Altersgruppe der Säuglinge
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel befindliches“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

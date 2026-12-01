@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Nitrazepam ist ein Benzodiazepin, das in der Schweiz als Schlafmittel im Handel ist. Für das Wernicke-Korsakoff-Syndrom (Wernicke-Korsakoff syndrome) liegt lediglich eine rechnerische Vorhersage vor. Es gibt keine klinischen Studien und keine Literatur, die diese Anwendung stützen; die Evidenz ist daher minimal (Niveau L5).
+Nitrazepam ist ein Benzodiazepin und wird als Schlafmittel eingesetzt. Für das Wernicke-Korsakoff-Syndrom (Wernicke-Korsakoff syndrome) liegt lediglich eine rechnerische Vorhersage vor. Es gibt keine klinischen Studien und keine Literatur, die diese Anwendung stützen; die Evidenz ist daher minimal (Niveau L5).
+
+<!-- review:begin ch-lic-20261201s-nitrazepamum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Nitrazepam ist ein Benzodiazepin, das in der Schweiz als Schlafmittel im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-nitrazepamum-1 -->
 
 ---
 
@@ -102,6 +108,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Ergänzung der Angaben zum Wirkmechanismus
 - Klinische oder präklinische Belege, die einen Nutzen bei Wernicke-Korsakoff-Syndrom direkt untersuchen
 - Prüfung von Wechselwirkungen und der Verträglichkeit in dieser Patientengruppe
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Schlafmittel im Handel“ → Schlafmittel | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

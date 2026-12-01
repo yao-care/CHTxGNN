@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Daunorubicin ist ein Anthracyclin-Zytostatikum, das in der Schweiz als Daunoblastin im Handel ist. Laut TxGNN-Vorhersage könnte es beim Hodgkin-Lymphom (Hodgkins lymphoma) wirksam sein. Dafür liegen keine klinischen Studien und keine Literatur vor; die Unterstützung beruht allein auf der Modellvorhersage (Evidenzniveau L5).
+Daunorubicin ist ein Anthracyclin-Zytostatikum (Handelsname Daunoblastin). Laut TxGNN-Vorhersage könnte es beim Hodgkin-Lymphom (Hodgkins lymphoma) wirksam sein. Dafür liegen keine klinischen Studien und keine Literatur vor; die Unterstützung beruht allein auf der Modellvorhersage (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201s-daunorubicini_hydrochloridum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Daunorubicin ist ein Anthracyclin-Zytostatikum, das in der Schweiz als Daunoblastin im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-daunorubicini_hydrochloridum-1 -->
 
 ---
 
@@ -125,6 +131,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation
 - Wirkmechanismus aus DrugBank
 - Vergleich mit etablierten Schemata (z. B. ABVD) zur Einordnung eines möglichen Zusatznutzens
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Daunoblastin im Handel“ → Handelsname Daunoblastin | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

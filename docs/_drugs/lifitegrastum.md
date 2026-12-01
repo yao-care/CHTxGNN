@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **6**
 
 ### Zusammenfassung
 
-Lifitegrast ist in der Schweiz als Augentropfen im Handel. Vorhergesagt wird eine mögliche Wirksamkeit bei der Penilen Fibromatose (penile fibromatosis). Dafür liegt ausschliesslich eine Modellvorhersage vor, es gibt weder klinische Studien noch Literatur zu dieser Erkrankung.
+Lifitegrast ist in den Swissmedic-Daten als Augentropfen erfasst. Vorhergesagt wird eine mögliche Wirksamkeit bei der Penilen Fibromatose (penile fibromatosis). Dafür liegt ausschliesslich eine Modellvorhersage vor, es gibt weder klinische Studien noch Literatur zu dieser Erkrankung.
+
+<!-- review:begin ch-lic-20261201s-lifitegrastum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Lifitegrast ist in der Schweiz als Augentropfen im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-lifitegrastum-1 -->
 
 ---
 
@@ -114,6 +120,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Der gesicherte Wirkmechanismus des Arzneimittels.
 - Präklinische Daten, die eine Wirkung bei fibroproliferativen Erkrankungen belegen.
 - Eine Klärung, ob ein geeigneter Verabreichungsweg für die Zielerkrankung existiert.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Augentropfen im Handel“ → als Augentropfen erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

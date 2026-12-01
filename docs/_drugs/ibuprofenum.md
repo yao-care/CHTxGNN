@@ -71,7 +71,13 @@ Ein glaubwürdiger Wirkmechanismus-Zusammenhang ist daher nicht erkennbar. Der h
 
 ### Marktinformationen Schweiz
 
-Mindestens 9 Zulassungen sind erfasst; die Liste kann unvollständig sein. Alle aufgeführten Zulassungen sind gültig.
+Die Liste kann unvollständig sein; Anzahl und Status der erfassten Zulassungen zeigt die Tabelle.
+
+<!-- review:begin ch-lic-20261201s-ibuprofenum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Mindestens 9 Zulassungen sind erfasst; die Liste kann unvollständig sein. Alle aufgeführten Zulassungen sind gültig.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-ibuprofenum-1 -->
 
 <!-- licenses:begin -->
 
@@ -106,6 +112,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Präklinische oder mechanistische Daten, die einen Zusammenhang zwischen Prostaglandin-Hemmung und dem GDF5/BMP-Signalweg belegen
 - Die Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation sowie die Angaben zum Wirkmechanismus (DrugBank)
 - Eine Prüfung, ob es überhaupt einen klinischen Nutzen über die reine Symptomlinderung hinaus gibt
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „mindestens N Zulassungen …; alle aufgeführten gültig“ → Liste ggf. unvollständig; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

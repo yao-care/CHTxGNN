@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Ravulizumab ist ein lang wirksamer Hemmer des Komplementfaktors C5 und in der Schweiz im Handel. Für die vorhergesagte neue Indikation, die autosomal-rezessive schwere kongenitale Neutropenie durch G6PC3-Mangel (autosomal recessive severe congenital neutropenia due to G6PC3 deficiency), liegen weder klinische Studien noch Publikationen vor. Die Vorhersage beruht allein auf einem Modellwert; die Evidenz ist entsprechend minimal (Niveau L5).
+Ravulizumab ist ein lang wirksamer Hemmer des Komplementfaktors C5. Für die vorhergesagte neue Indikation, die autosomal-rezessive schwere kongenitale Neutropenie durch G6PC3-Mangel (autosomal recessive severe congenital neutropenia due to G6PC3 deficiency), liegen weder klinische Studien noch Publikationen vor. Die Vorhersage beruht allein auf einem Modellwert; die Evidenz ist entsprechend minimal (Niveau L5).
+
+<!-- review:begin ch-lic-20261201s-ravulizumabum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ravulizumab ist ein lang wirksamer Hemmer des Komplementfaktors C5 und in der Schweiz im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-ravulizumabum-1 -->
 
 ---
 
@@ -112,6 +118,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Belege für eine komplementvermittelte Komponente bei G6PC3-Mangel (präklinische oder mechanistische Studien)
 - Auswertung der Schweizer Fachinformation zu Warnhinweisen und Kontraindikationen
 - Ergänzung der Angaben zum Wirkmechanismus
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

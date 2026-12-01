@@ -21,12 +21,12 @@
   "items_current": 1331
  },
  "reviews": {
-  "records": 393,
-  "pages": 361,
-  "public_pages_with_records": 361,
+  "records": 551,
+  "pages": 432,
+  "public_pages_with_records": 432,
   "by_action": {
    "annotate": 2,
-   "correct": 23,
+   "correct": 181,
    "mechanism": 368
   }
  },
@@ -95,7 +95,7 @@
    "l": "L5",
    "lt": 10,
    "lv": 10,
-   "r": 1,
+   "r": 2,
    "i": "autoimmune oophoritis"
   },
   {
@@ -115,7 +115,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "Pulmonale Hypertonie infolge Lungenerkrankung und/oder Hypoxie"
   },
   {
@@ -142,7 +142,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "Benigner paroxysmaler Torticollis des Säuglingsalters"
   },
   {
@@ -185,31 +185,31 @@
    "i": "Polyklonales Hyperviskositätssyndrom"
   },
   {
-   "t": "Bendamustinum",
-   "u": "/drugs/bendamustinum/",
-   "l": "L1",
-   "lt": 3,
-   "lv": 3,
-   "r": 2,
-   "i": "Mantelzelllymphom"
-  },
-  {
-   "t": "Bisoprololi Fumaras",
-   "u": "/drugs/bisoprololi-fumaras/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 3,
-   "r": 2,
-   "i": "Maligne hypertensive Nierenerkrankung"
-  },
-  {
    "t": "Cabozantinibum",
    "u": "/drugs/cabozantinibum/",
    "l": "L5",
    "lt": 1,
    "lv": 1,
-   "r": 2,
+   "r": 3,
    "i": "Liposarkom"
+  },
+  {
+   "t": "Diazoxidum",
+   "u": "/drugs/diazoxidum/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 3,
+   "i": "Hypotrichosis simplex der Kopfhaut"
+  },
+  {
+   "t": "Esketaminum",
+   "u": "/drugs/esketaminum/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 2,
+   "r": 3,
+   "i": "Agoraphobie"
   }
  ],
  "example": {
@@ -223,150 +223,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Filgrastimum",
-   "u": "/drugs/filgrastimum/",
-   "s": "„vier Filgrastim-Präparate“ → Anzahl in der Tabelle (70485 Zarzio neu)",
-   "d": "2026-11-25"
+   "t": "Zolpidemi Tartras",
+   "u": "/drugs/zolpidemi-tartras/",
+   "s": "„Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Phenol",
-   "u": "/drugs/phenol/",
-   "s": "Seitenbeschreibung: Anwendungsgebiet von Tannosynt (Kondensat) ersetzt",
-   "d": "2026-11-24"
+   "t": "Zolmitriptanum",
+   "u": "/drugs/zolmitriptanum/",
+   "s": "„sieben Zulassungen gültig“ → Einzelwirkstoff; Anzahl und Status in der Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Formaldehyde",
-   "u": "/drugs/formaldehyde/",
-   "s": "Seitenbeschreibung: Anwendungsgebiet von Tannosynt (Kondensat) ersetzt",
-   "d": "2026-11-24"
+   "t": "Zanamivirum",
+   "u": "/drugs/zanamivirum/",
+   "s": "„als Pulverinhalation im Handel“ → als Pulverinhalation erfasst",
+   "d": "2026-12-01"
   },
   {
-   "t": "Trastuzumabum",
-   "u": "/drugs/trastuzumabum/",
-   "s": "Ursprüngliche Indikation: Anwendungsgebiete der Konjugate Enhertu und Kadcyla entfernt",
-   "d": "2026-11-24"
+   "t": "Vonicog Alfa",
+   "u": "/drugs/vonicog-alfa/",
+   "s": "„als Biotechnologie-Arzneimittel im Handel“ → Kategorie Biotechnologikum",
+   "d": "2026-12-01"
   },
   {
-   "t": "Scopolamini Butylbromidum",
-   "u": "/drugs/scopolamini-butylbromidum/",
-   "s": "Ursprüngliche Indikation: „Mydriatikum“ (Scopolaminhydrobromid-Augentropfen) entfernt",
-   "d": "2026-11-24"
+   "t": "Vindesini Sulfas",
+   "u": "/drugs/vindesini-sulfas/",
+   "s": "„im Handel“ → entfernt",
+   "d": "2026-12-01"
   },
   {
-   "t": "Povidonum K 25",
-   "u": "/drugs/povidonum-k-25/",
-   "s": "Ursprüngliche Indikation: „Wunddesinfektion“ (Povidon-Iod-Präparat) entfernt",
-   "d": "2026-11-24"
+   "t": "Vinblastini Sulfas",
+   "u": "/drugs/vinblastini-sulfas/",
+   "s": "„Es ist in der Schweiz im Handel.“ → entfernt",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tamsulosinum",
-   "u": "/drugs/tamsulosinum/",
-   "s": "Entfernt: „davon 7 gültig“",
-   "d": "2026-11-24"
+   "t": "Vernakalantum",
+   "u": "/drugs/vernakalantum/",
+   "s": "„als Antiarrhythmikum im Handel“ → Antiarrhythmikum",
+   "d": "2026-12-01"
   },
   {
-   "t": "Docetaxelum",
-   "u": "/drugs/docetaxelum/",
-   "s": "„Mindestens sieben … gültig“ → 53262, 62120 nicht mehr aufgeführt",
-   "d": "2026-11-24"
+   "t": "Vandetanibum",
+   "u": "/drugs/vandetanibum/",
+   "s": "„als Caprelsa im Handel“ → Handelsname Caprelsa",
+   "d": "2026-12-01"
   },
   {
-   "t": "Chloramphenicol",
-   "u": "/drugs/chloramphenicol/",
-   "s": "„bereits zugelassenen Anwendung“ → „früher zugelassenen Anwendung“",
-   "d": "2026-11-24"
+   "t": "Ustekinumabum",
+   "u": "/drugs/ustekinumabum/",
+   "s": "„mindestens 13; 9 gültig, 4 gelöscht“ → Anzahl und Status in der Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ticagrelorum",
-   "u": "/drugs/ticagrelorum/",
-   "s": "„alle gültig“ → 68830 nicht mehr aufgeführt (Status in der Tabelle)",
-   "d": "2026-11-24"
+   "t": "Tretinoinum",
+   "u": "/drugs/tretinoinum/",
+   "s": "„als Weichkapsel im Handel“ → als Weichkapsel erfasst",
+   "d": "2026-12-01"
   },
   {
-   "t": "Metoprololi Tartras",
-   "u": "/drugs/metoprololi-tartras/",
-   "s": "„alle drei gültig“ → 39252 nicht mehr aufgeführt (Status in der Tabelle)",
-   "d": "2026-11-24"
+   "t": "Topotecanum",
+   "u": "/drugs/topotecanum/",
+   "s": "„im Handel; drei gültige Zulassungen (Sandoz, Accord)“ → Einzelpräparate (Hycamtin, Topotecan Accord); Status…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Bisoprololi Fumaras",
-   "u": "/drugs/bisoprololi-fumaras/",
-   "s": "„alle gültig“ → Status in der Tabelle (65034 nicht mehr aufgeführt)",
-   "d": "2026-11-24"
+   "t": "Tolcaponum",
+   "u": "/drugs/tolcaponum/",
+   "s": "„zugelassen und im Handel“ → Verweis auf Kurzübersicht und Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Azithromycinum",
-   "u": "/drugs/azithromycinum/",
-   "s": "„davon 6 gültig und 2 gelöscht“ → Status in der Tabelle (51999, 61256, 57627 erloschen)",
-   "d": "2026-11-24"
+   "t": "Tipiracil",
+   "u": "/drugs/tipiracil/",
+   "s": "„Zulassung gültig; Vertrieb Servier“ → entfernt",
+   "d": "2026-12-01"
   },
   {
-   "t": "Dextromethorphanum",
-   "u": "/drugs/dextromethorphanum/",
-   "s": "„alle 17 gültig, alle Einzelwirkstoff“ → 59309 abgelaufen; 41799 Kombinationspräparat",
-   "d": "2026-11-24"
+   "t": "Tiotropium",
+   "u": "/drugs/tiotropium/",
+   "s": "„Beide Zulassungen gültig“ → entfernt",
+   "d": "2026-12-01"
   },
   {
-   "t": "Azathioprinum",
-   "u": "/drugs/azathioprinum/",
-   "s": "„alle drei gültig“ → 63011 nicht mehr zugelassen (Zahl und Status in der Tabelle)",
-   "d": "2026-11-24"
+   "t": "Tetracyclinum",
+   "u": "/drugs/tetracyclinum/",
+   "s": "„im Handel“ → entfernt",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ritonavirum",
-   "u": "/drugs/ritonavirum/",
-   "s": "„mit gültiger Zulassung im Handel“ → Einzelpräparat nicht mehr zugelassen, Kombinationen weiterhin zugelassen",
-   "d": "2026-11-17"
+   "t": "Tetrabenazinum",
+   "u": "/drugs/tetrabenazinum/",
+   "s": "„als Tablette im Handel“ → als Tablette erfasst",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Terazosinum",
+   "u": "/drugs/terazosinum/",
+   "s": "„als Einzelwirkstoff im Handel“ → entfernt",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Teprotumumabum",
+   "u": "/drugs/teprotumumabum/",
+   "s": "„unter dem Namen Tepezza im Handel“ → Handelsname Tepezza",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tasonerminum",
+   "u": "/drugs/tasonerminum/",
+   "s": "„als Biotechnologikum im Handel“ → als Biotechnologikum erfasst",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Sulfasalazinum",
+   "u": "/drugs/sulfasalazinum/",
+   "s": "„in zwei Tablettenpräparaten zugelassen“ → als Tablettenpräparat erfasst",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Sulfadiazinum Argenticum",
+   "u": "/drugs/sulfadiazinum-argenticum/",
+   "s": "„als antiseptische Wundcreme im Handel“ → so erfasst",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Solriamfetolum",
+   "u": "/drugs/solriamfetolum/",
+   "s": "„im Handel“ → entfernt",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Sofosbuvirum",
+   "u": "/drugs/sofosbuvirum/",
+   "s": "„im Handel; die gültige Zulassung: Sovaldi“ → Sovaldi erfasst; Status in der Tabelle",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Selenium",
+   "u": "/drugs/selenium/",
+   "s": "„als Trinklösung und Injektionslösung im Handel“ → so erfasst",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Filgrastimum",
-   "u": "/drugs/filgrastimum/",
-   "s": "„vier Filgrastim-Präparate“ → Anzahl in der Tabelle (70485 Zarzio neu)",
-   "d": "2026-11-25"
+   "t": "Zolpidemi Tartras",
+   "u": "/drugs/zolpidemi-tartras/",
+   "s": "„Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Phenol",
-   "u": "/drugs/phenol/",
-   "s": "Seitenbeschreibung: Anwendungsgebiet von Tannosynt (Kondensat) ersetzt",
-   "d": "2026-11-24"
+   "t": "Zolmitriptanum",
+   "u": "/drugs/zolmitriptanum/",
+   "s": "„sieben Zulassungen gültig“ → Einzelwirkstoff; Anzahl und Status in der Tabelle",
+   "d": "2026-12-01"
   },
   {
-   "t": "Formaldehyde",
-   "u": "/drugs/formaldehyde/",
-   "s": "Seitenbeschreibung: Anwendungsgebiet von Tannosynt (Kondensat) ersetzt",
-   "d": "2026-11-24"
+   "t": "Zanamivirum",
+   "u": "/drugs/zanamivirum/",
+   "s": "„als Pulverinhalation im Handel“ → als Pulverinhalation erfasst",
+   "d": "2026-12-01"
   },
   {
-   "t": "Trastuzumabum",
-   "u": "/drugs/trastuzumabum/",
-   "s": "Ursprüngliche Indikation: Anwendungsgebiete der Konjugate Enhertu und Kadcyla entfernt",
-   "d": "2026-11-24"
+   "t": "Vonicog Alfa",
+   "u": "/drugs/vonicog-alfa/",
+   "s": "„als Biotechnologie-Arzneimittel im Handel“ → Kategorie Biotechnologikum",
+   "d": "2026-12-01"
   },
   {
-   "t": "Scopolamini Butylbromidum",
-   "u": "/drugs/scopolamini-butylbromidum/",
-   "s": "Ursprüngliche Indikation: „Mydriatikum“ (Scopolaminhydrobromid-Augentropfen) entfernt",
-   "d": "2026-11-24"
+   "t": "Vindesini Sulfas",
+   "u": "/drugs/vindesini-sulfas/",
+   "s": "„im Handel“ → entfernt",
+   "d": "2026-12-01"
   },
   {
-   "t": "Povidonum K 25",
-   "u": "/drugs/povidonum-k-25/",
-   "s": "Ursprüngliche Indikation: „Wunddesinfektion“ (Povidon-Iod-Präparat) entfernt",
-   "d": "2026-11-24"
+   "t": "Vinblastini Sulfas",
+   "u": "/drugs/vinblastini-sulfas/",
+   "s": "„Es ist in der Schweiz im Handel.“ → entfernt",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tamsulosinum",
-   "u": "/drugs/tamsulosinum/",
-   "s": "Entfernt: „davon 7 gültig“",
-   "d": "2026-11-24"
+   "t": "Vernakalantum",
+   "u": "/drugs/vernakalantum/",
+   "s": "„als Antiarrhythmikum im Handel“ → Antiarrhythmikum",
+   "d": "2026-12-01"
   },
   {
-   "t": "Docetaxelum",
-   "u": "/drugs/docetaxelum/",
-   "s": "„Mindestens sieben … gültig“ → 53262, 62120 nicht mehr aufgeführt",
-   "d": "2026-11-24"
+   "t": "Vandetanibum",
+   "u": "/drugs/vandetanibum/",
+   "s": "„als Caprelsa im Handel“ → Handelsname Caprelsa",
+   "d": "2026-12-01"
   }
  ],
  "files": {

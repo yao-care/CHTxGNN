@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **5**
 
 ### Zusammenfassung
 
-Chlorambucil ist ein Zytostatikum, das in der Schweiz im Handel ist. Für das ALK-positive grosszellige B-Zell-Lymphom (ALK-positive large B-cell lymphoma) liegt ein hoher Vorhersagewert des Modells vor (0,9961). Diese Vorhersage beruht allein auf einer Modellrechnung. Für die Krankheit gibt es in den zusammengestellten Daten weder klinische Studien noch Literatur (Evidenzniveau L5). Daher ist derzeit Abwarten angezeigt.
+Chlorambucil ist ein Zytostatikum. Für das ALK-positive grosszellige B-Zell-Lymphom (ALK-positive large B-cell lymphoma) liegt ein hoher Vorhersagewert des Modells vor (0,9961). Diese Vorhersage beruht allein auf einer Modellrechnung. Für die Krankheit gibt es in den zusammengestellten Daten weder klinische Studien noch Literatur (Evidenzniveau L5). Daher ist derzeit Abwarten angezeigt.
+
+<!-- review:begin ch-lic-20261201s-chlorambucilum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Chlorambucil ist ein Zytostatikum, das in der Schweiz im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-chlorambucilum-1 -->
 
 ---
 
@@ -133,11 +139,12 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | "Eine Beschreibung des Wirkmechanismus aus einer Arzneimitteldatenbank lag nicht vor. Die Angaben hier beruhen auf dem allgemein bekannten Wirkprinzip dieser Substanzklasse" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Leukeran (chlorambucil) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58a3c995-5ad6-465d-8437-5970c9088213) |
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 
 <!-- review:end log -->
 

@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Levocabastin ist ein Antihistaminikum, das in der Schweiz als Nasenspray und als Augentropfen im Handel ist. Für die allergische Urtikaria (allergic urticaria) gibt das Vorhersagemodell einen hohen Wert aus. Direkte Studien zu dieser Erkrankung liegen jedoch nicht vor, die Evidenz entspricht daher nur einer Modellvorhersage.
+Levocabastin ist ein Antihistaminikum, das in den Swissmedic-Daten als Nasenspray und als Augentropfen erfasst ist. Für die allergische Urtikaria (allergic urticaria) gibt das Vorhersagemodell einen hohen Wert aus. Direkte Studien zu dieser Erkrankung liegen jedoch nicht vor, die Evidenz entspricht daher nur einer Modellvorhersage.
+
+<!-- review:begin ch-lic-20261201s-levocabastinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Levocabastin ist ein Antihistaminikum, das in der Schweiz als Nasenspray und als Augentropfen im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-levocabastinum-1 -->
 
 ---
 
@@ -63,7 +69,13 @@ Levocabastin ist ein selektiver Antagonist am Histamin-H1-Rezeptor. Die Angaben 
 
 Bei der Urtikaria wirkt Histamin über H1-Rezeptoren an den kleinen Blutgefässen der Haut und an sensiblen Nerven. Das führt zu Quaddeln, Rötung (Flare) und Juckreiz. Ein H1-Blocker greift an dieser Stelle an, der Mechanismus ist daher biologisch nachvollziehbar.
 
-Der praktische Nutzen ist jedoch gering. Levocabastin ist nur als Nasenspray und als Augentropfen im Handel. Es gibt keinen Hinweis, dass damit eine ausreichende systemische Wirkstoffmenge für die Behandlung einer Urtikaria erreicht wird. Zudem sind orale H1-Antihistaminika der zweiten Generation bereits der Behandlungsstandard.
+Der praktische Nutzen ist jedoch gering. Levocabastin ist in den Swissmedic-Daten nur als Nasenspray und als Augentropfen erfasst. Es gibt keinen Hinweis, dass damit eine ausreichende systemische Wirkstoffmenge für die Behandlung einer Urtikaria erreicht wird. Zudem sind orale H1-Antihistaminika der zweiten Generation bereits der Behandlungsstandard.
+
+<!-- review:begin ch-lic-20261201s-levocabastinum-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Levocabastin ist nur als Nasenspray und als Augentropfen im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-levocabastinum-2 -->
 
 ---
 
@@ -112,6 +124,20 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Klinische Studien oder Fallserien zu Levocabastin bei Urtikaria
 - Sicherheitsangaben (Warnhinweise, Kontraindikationen) aus der Swissmedic-Fachinformation
 - Vollständige Angaben zum Wirkmechanismus
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Nasenspray und Augentropfen im Handel“ → so erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „nur als Nasenspray und Augentropfen im Handel“ → nur so erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

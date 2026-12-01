@@ -41,7 +41,13 @@ Evidenzniveau: **L4** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Vinblastinsulfat ist ein zytostatisches Vinca-Alkaloid, das die Zellteilung hemmt. Es ist in der Schweiz im Handel. Das Modell sagt eine mögliche Wirksamkeit beim Rhabdomyosarkom (rhabdomyosarcoma) voraus, einem bösartigen Weichteiltumor, der vor allem Kinder betrifft. Die Evidenz ist schwach (Evidenzniveau L4): Sie besteht aus Einzelfallberichten, kleinen Pilotstudien und präklinischen Arbeiten. Kontrollierte klinische Studien zu Vinblastin allein fehlen.
+Vinblastinsulfat ist ein zytostatisches Vinca-Alkaloid, das die Zellteilung hemmt. Das Modell sagt eine mögliche Wirksamkeit beim Rhabdomyosarkom (rhabdomyosarcoma) voraus, einem bösartigen Weichteiltumor, der vor allem Kinder betrifft. Die Evidenz ist schwach (Evidenzniveau L4): Sie besteht aus Einzelfallberichten, kleinen Pilotstudien und präklinischen Arbeiten. Kontrollierte klinische Studien zu Vinblastin allein fehlen.
+
+<!-- review:begin ch-lic-20261201s-vinblastini_sulfas-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Vinblastinsulfat ist ein zytostatisches Vinca-Alkaloid, das die Zellteilung hemmt. Es ist in der Schweiz im Handel.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-vinblastini_sulfas-1 -->
 
 ---
 
@@ -137,6 +143,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Systematische Literaturrecherche zu Vinblastin beim Rhabdomyosarkom, insbesondere zu pädiatrischen Schemata und Rückfallbehandlungen.
 - Prüfung, ob kontrollierte oder prospektive Studien zu Vinblastin beim Rhabdomyosarkom existieren oder sinnvoll geplant werden können.
 - Vergleich mit den heutigen Standardtherapien einschliesslich Vincristin.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „Es ist in der Schweiz im Handel.“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

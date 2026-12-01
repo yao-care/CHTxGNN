@@ -41,7 +41,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **1**
 
 ## Zusammenfassung
 
-Panobinostat ist ein in der Schweiz im Handel befindlicher HDAC-Inhibitor. Für die myeloische Leukämie (myeloid leukemia) wird eine mögliche Wirksamkeit vorhergesagt, der TxGNN-Vorhersagewert beträgt 0,9970. Es gibt mehrere klinische Studien der Phasen 1 bis 3 und viel präklinische Literatur, vor allem zur akuten myeloischen Leukämie (AML). Ergebnisdaten zur Wirksamkeit liegen jedoch nicht vor, und die einzige Phase-3-Studie wurde vorzeitig beendet.
+Panobinostat ist ein HDAC-Inhibitor. Für die myeloische Leukämie (myeloid leukemia) wird eine mögliche Wirksamkeit vorhergesagt, der TxGNN-Vorhersagewert beträgt 0,9970. Es gibt mehrere klinische Studien der Phasen 1 bis 3 und viel präklinische Literatur, vor allem zur akuten myeloischen Leukämie (AML). Ergebnisdaten zur Wirksamkeit liegen jedoch nicht vor, und die einzige Phase-3-Studie wurde vorzeitig beendet.
+
+<!-- review:begin ch-lic-20261201s-panobinostatum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Panobinostat ist ein in der Schweiz im Handel befindlicher HDAC-Inhibitor.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-panobinostatum-1 -->
 
 ---
 
@@ -160,6 +166,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Ergebnisse der Studien NCT00880269 und NCT00946647 sowie die Abbruchgründe von NCT04326764
 - Bestätigter Wirkmechanismus aus einer Arzneimitteldatenbank (z. B. DrugBank)
 - Klärung der Teilnehmerpopulation bei den Studien, deren Titel unvollständig sind
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel befindlicher“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

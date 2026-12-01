@@ -41,7 +41,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **6**
 
 ### Zusammenfassung
 
-Idelalisib ist ein in der Schweiz im Handel befindliches Onkologikum. Für das Mantelzelllymphom (mantle cell lymphoma) liegt ein hoher TxGNN-Vorhersagewert vor. Die Evidenz stützt sich auf eine kleine Phase-1-Studie, eine randomisierte Phase-1/2-Studie und Laborarbeiten; abgeschlossene Phase-3-Studien zu dieser Erkrankung fehlen.
+Idelalisib ist ein Onkologikum. Für das Mantelzelllymphom (mantle cell lymphoma) liegt ein hoher TxGNN-Vorhersagewert vor. Die Evidenz stützt sich auf eine kleine Phase-1-Studie, eine randomisierte Phase-1/2-Studie und Laborarbeiten; abgeschlossene Phase-3-Studien zu dieser Erkrankung fehlen.
+
+<!-- review:begin ch-lic-20261201s-idelalisibum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Idelalisib ist ein in der Schweiz im Handel befindliches Onkologikum.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-idelalisibum-1 -->
 
 ---
 
@@ -147,11 +153,12 @@ Die Fachinformation lag für diesen Bericht nicht vor. Bitte beachten Sie sie f�
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Zydelig (idelalisib) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efbdafa9-d18c-4e85-b4a2-1e620fc74e50) |
+| 2026-12-01 | „im Handel befindliches“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 
 <!-- review:end log -->
 

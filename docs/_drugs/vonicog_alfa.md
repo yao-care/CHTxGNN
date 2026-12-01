@@ -38,7 +38,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **8**
 
 ### Zusammenfassung
 
-Vonicog alfa ist ein rekombinanter von-Willebrand-Faktor (VWF), der als Biotechnologie-Arzneimittel in der Schweiz im Handel ist. Die Vorhersage, dass es bei einer primären Freisetzungsstörung der Thrombozyten (primary release disorder of platelets) wirksam sein könnte, beruht allein auf einer Modellberechnung. Es liegen weder klinische Studien noch Publikationen zu dieser Erkrankung vor, die Evidenz ist daher minimal (L5).
+Vonicog alfa ist ein rekombinanter von-Willebrand-Faktor (VWF) (Swissmedic-Kategorie: Biotechnologikum). Die Vorhersage, dass es bei einer primären Freisetzungsstörung der Thrombozyten (primary release disorder of platelets) wirksam sein könnte, beruht allein auf einer Modellberechnung. Es liegen weder klinische Studien noch Publikationen zu dieser Erkrankung vor, die Evidenz ist daher minimal (L5).
+
+<!-- review:begin ch-lic-20261201s-vonicog_alfa-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Vonicog alfa ist ein rekombinanter von-Willebrand-Faktor (VWF), der als Biotechnologie-Arzneimittel in der Schweiz im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-vonicog_alfa-1 -->
 
 ---
 
@@ -112,11 +118,12 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [ChEMBL CHEMBL2107873 (vonicog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107873) |
+| 2026-12-01 | „als Biotechnologie-Arzneimittel im Handel“ → Kategorie Biotechnologikum | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 
 <!-- review:end log -->
 

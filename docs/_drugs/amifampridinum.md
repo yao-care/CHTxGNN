@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Amifampridin ist ein Kaliumkanalblocker, der in der Schweiz im Handel ist. Für das Glaukom (glaucoma) liegt ein sehr hoher Vorhersagewert des Modells vor. Es gibt dafür jedoch keine Evidenz aus klinischen Studien oder Publikationen, die Vorhersage beruht allein auf dem Modell.
+Amifampridin ist ein Kaliumkanalblocker. Für das Glaukom (glaucoma) liegt ein sehr hoher Vorhersagewert des Modells vor. Es gibt dafür jedoch keine Evidenz aus klinischen Studien oder Publikationen, die Vorhersage beruht allein auf dem Modell.
+
+<!-- review:begin ch-lic-20261201s-amifampridinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Amifampridin ist ein Kaliumkanalblocker, der in der Schweiz im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-amifampridinum-1 -->
 
 ---
 
@@ -94,6 +100,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Überprüfter Wirkmechanismus aus einer Arzneimitteldatenbank
 - Präklinische oder klinische Daten, die einen Effekt beim Glaukom stützen
 - Prüfung der Darreichungsform und des Applikationswegs für eine Augenindikation
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

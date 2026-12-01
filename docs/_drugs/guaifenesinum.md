@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ## Zusammenfassung
 
-Guaifenesin ist ein schleimlösendes Arzneimittel (Expektorans), das in der Schweiz als Hustenmittel im Handel ist. Die Vorhersage lautet, dass es bei Erkrankungen der Nasenhöhle (nasal cavity disease) wirksam sein könnte. Dafür gibt es bisher nur sehr dünne Evidenz: keine klinischen Studien und eine einzelne, indirekte Übersichtsarbeit.
+Guaifenesin ist ein schleimlösendes Arzneimittel (Expektorans) und wird als Hustenmittel eingesetzt. Die Vorhersage lautet, dass es bei Erkrankungen der Nasenhöhle (nasal cavity disease) wirksam sein könnte. Dafür gibt es bisher nur sehr dünne Evidenz: keine klinischen Studien und eine einzelne, indirekte Übersichtsarbeit.
+
+<!-- review:begin ch-lic-20261201s-guaifenesinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Guaifenesin ist ein schleimlösendes Arzneimittel (Expektorans), das in der Schweiz als Hustenmittel im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-guaifenesinum-1 -->
 
 ---
 
@@ -112,6 +118,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Kontrollierte klinische Studien zu Guaifenesin bei Erkrankungen der Nasenhöhle, z. B. bei verstopfter Nase oder allergischer Rhinitis
 - Ergänzung des Wirkmechanismus aus einer Arzneimitteldatenbank
 - Auswertung der Fachinformation (Warnhinweise, Kontraindikationen) zur Sicherheitsbewertung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Hustenmittel im Handel“ → Hustenmittel | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

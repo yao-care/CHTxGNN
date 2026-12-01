@@ -39,7 +39,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **8**
 
 ### Zusammenfassung
 
-Regorafenib ist ein oral einnehmbarer Multikinase-Inhibitor, der in der Schweiz als Stivarga im Handel ist. Für die Vorhersage Liposarkom (liposarcoma) liegt eine abgeschlossene Phase-2-Studie mit Liposarkom-Kohorte vor. Deren Ergebnisse sprechen jedoch gegen einen Nutzen: Die Autoren empfehlen den routinemässigen Einsatz von Regorafenib bei Liposarkom nicht.
+Regorafenib ist ein oral einnehmbarer Multikinase-Inhibitor (Handelsname Stivarga). Für die Vorhersage Liposarkom (liposarcoma) liegt eine abgeschlossene Phase-2-Studie mit Liposarkom-Kohorte vor. Deren Ergebnisse sprechen jedoch gegen einen Nutzen: Die Autoren empfehlen den routinemässigen Einsatz von Regorafenib bei Liposarkom nicht.
+
+<!-- review:begin ch-lic-20261201s-regorafenibum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Regorafenib ist ein oral einnehmbarer Multikinase-Inhibitor, der in der Schweiz als Stivarga im Handel ist.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-regorafenibum-1 -->
 
 ---
 
@@ -133,6 +139,19 @@ Aus der Literatur sind für Kinasehemmer dieser Klasse Lebertoxizität, Blutdruc
 - Auswertung der Daten zu einzelnen Liposarkom-Untertypen (gut differenziert, entdifferenziert, myxoid, pleomorph) auf mögliche Untergruppen mit Ansprechen
 - Prüfung von Kombinationsansätzen, wie sie die SARC024-Autoren nahelegen
 - Fachinformation von Swissmedic (Warnungen, Kontraindikationen) und Angaben zum Wirkmechanismus ergänzen, um die Sicherheitsprüfung abzuschliessen
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „als Stivarga im Handel“ → Handelsname Stivarga | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

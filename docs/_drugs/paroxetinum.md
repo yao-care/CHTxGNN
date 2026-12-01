@@ -83,7 +83,13 @@ Derzeit keine verwandte Literatur verfügbar.
 
 ### Marktinformationen Schweiz
 
-Es sind mindestens 6 Zulassungen erfasst; die Liste kann unvollständig sein. Davon sind 4 gültig und 2 gelöscht.
+Die Liste kann unvollständig sein; Anzahl und Status der erfassten Zulassungen zeigt die Tabelle.
+
+<!-- review:begin ch-lic-20261201s-paroxetinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Es sind mindestens 6 Zulassungen erfasst; die Liste kann unvollständig sein. Davon sind 4 gültig und 2 gelöscht.“ Feste Angaben zu Zahl und Status der Zulassungen entfernt (Prüfung 2026-12-01), weil sie sich mit den wöchentlich aktualisierten Swissmedic-Daten ändern; die aktuelle Zahl und der Status stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+
+<!-- review:end ch-lic-20261201s-paroxetinum-1 -->
 
 <!-- licenses:begin -->
 
@@ -122,6 +128,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Der Wirkmechanismus von Paroxetin aus einer verlässlichen Quelle (z. B. DrugBank)
 - Präklinische oder mechanistische Studien, die einen Zusammenhang zwischen Paroxetin und den Krankheitsmechanismen des Ohdo-Syndroms (Chromatin-/epigenetische Regulation) stützen
 - Klärung der Darreichungsformen und Applikationswege für die neue Indikation
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „mindestens 6; 4 gültig, 2 gelöscht“ → Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.
