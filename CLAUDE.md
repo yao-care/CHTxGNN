@@ -177,3 +177,7 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
 - `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
 - 2026-12-01 套用：627 個藥中 598 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 2 個）。頁面沒有改。
+
+## 待查清單原適應症交叉驗證 2 項收尾（2026-12-01）
+
+用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目：alglucosidase_alfa（許可 58038「Maladie de Pompe (déficit en alpha-glucosidase)」）、metamizole（許可 56541「Analgesico」）的「Ursprüngliche Indikation」格是 Swissmedic 法文／義大利文適應症的德文翻譯，查證正確、頁面不改，2 項標 resolved。

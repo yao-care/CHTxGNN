@@ -5,23 +5,27 @@
    "source": "原適應症交叉驗證（scripts/check_original_indications.py）",
    "drug": "alglucosidase_alfa",
    "file": "alglucosidase_alfa.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "Morbus Pompe (Mangel an alpha-Glucosidase)",
    "foreign_phrases": [
     "morbus pompe"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "正確：格是 Swissmedic 許可 58038（Myozyme）適應症「Maladie de Pompe (déficit en alpha-glucosidase)」的德文翻譯；德文詞組比不到法文原文才被列待查"
   },
   {
    "source": "原適應症交叉驗證（scripts/check_original_indications.py）",
    "drug": "metamizole",
    "file": "metamizole.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "Analgetikum (Schmerzmittel)",
    "foreign_phrases": [
     "analgetikum"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "正確：格是 Swissmedic 許可 56541 適應症「Analgesico」（義大利文）的德文翻譯；德文詞組比不到原文才被列待查"
   },
   {
    "file": "acidum_chenodeoxycholicum.md",
