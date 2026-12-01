@@ -579,7 +579,7 @@
     "i": "rheumatoid arthritis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
    },
@@ -701,7 +701,7 @@
   "with_current": 560,
   "none_current": 5,
   "without_data": 106,
-  "with_reviews": 507,
+  "with_reviews": 511,
   "rows": [
    {
     "t": "Denosumabum",
@@ -1227,7 +1227,7 @@
     "i": "Rosazea-Konjunktivitis",
     "lt": 0,
     "lv": 7,
-    "r": 2,
+    "r": 3,
     "rs": "„Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle)",
     "x": 0
    },
@@ -2910,7 +2910,7 @@
     "i": "Rasmussen-Enzephalitis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
    },
@@ -3735,8 +3735,8 @@
     "i": "Ureaplasma-Urethritis",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
     "x": 0
    },
    {
@@ -5044,7 +5044,7 @@
     "i": "Ureaplasma-Urethritis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "„im Handel“ → entfernt",
     "x": 0
    },
@@ -5484,8 +5484,8 @@
     "i": "epiglottitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
     "x": 0
    },
    {
@@ -6089,8 +6089,8 @@
     "i": "Idiopathische kupferassoziierte Zirrhose",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
     "x": 0
    },
    {
@@ -6661,8 +6661,8 @@
     "i": "Trichotillomanie",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
     "x": 0
    },
    {

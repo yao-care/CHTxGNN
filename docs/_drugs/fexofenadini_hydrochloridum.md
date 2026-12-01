@@ -67,7 +67,7 @@ Fexofenadin ist ein selektiver, peripher wirkender Histamin-H1-Rezeptor-Antagoni
 
 ### Warum ist diese Vorhersage plausibel?
 
-Fexofenadin blockiert Histamin-H1-Rezeptoren ausserhalb des zentralen Nervensystems und ist der aktive Metabolit von Terfenadin. Angaben zum Wirkmechanismus aus der Arzneimitteldatenbank fehlen in den vorliegenden Daten. Die Beschreibung stützt sich daher auf die bekannte Pharmakologie der Substanz.
+Fexofenadin blockiert Histamin-H1-Rezeptoren ausserhalb des zentralen Nervensystems und ist der aktive Metabolit von Terfenadin. Die Beschreibung stützt sich daher auf die bekannte Pharmakologie der Substanz. Laut ChEMBL (EMBL-EBI) ist für Fexofenadini Hydrochloridum folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Histamin-H1-Rezeptor-Antagonist“. Englischer Originalwortlaut: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; abgerufen am 2026-12-01).
 
 Ein möglicher Zusammenhang mit der okulären Rosazea (Blepharokonjunktivitis bei Rosazea) wäre die Dämpfung histaminvermittelter Gefässerweiterung, von Juckreiz und Entzündung an der Bindehaut. Eine Wirkung könnte sich daher auf allergische oder juckreizbedingte Anteile beschränken.
 
@@ -127,12 +127,13 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle) | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 | 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
 
 <!-- review:end log -->
 

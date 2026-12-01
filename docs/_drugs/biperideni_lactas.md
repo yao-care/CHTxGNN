@@ -65,7 +65,7 @@ Biperidenlactat ist ein Anticholinergikum. Die Schweizer Zulassungen als Akineto
 
 ### Warum ist diese Vorhersage plausibel?
 
-Biperiden ist ein Anticholinergikum, das bevorzugt den muskarinischen M1-Rezeptor blockiert. Detaillierte Angaben zum Wirkmechanismus liegen in den für diesen Bericht zusammengestellten Daten nicht vor.
+Biperiden ist ein Anticholinergikum, das bevorzugt den muskarinischen M1-Rezeptor blockiert. Laut ChEMBL (EMBL-EBI) ist für Biperideni Lactas folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Antagonist des muskarinischen Acetylcholinrezeptors M1“. Englischer Originalwortlaut: "Muscarinic acetylcholine receptor M1 antagonist" ([ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035), CC BY-SA 3.0; abgerufen am 2026-12-01).
 
 Die Rasmussen-Enzephalitis ist eine T-Zell-getriebene, immunvermittelte chronische Enzephalitis mit fokaler Epilepsie. Ein klarer Zusammenhang zwischen einer M1-Blockade und den Krankheitsprozessen ist bisher nicht belegt. Der hohe Vorhersagewert ist eine rein rechnerische Aussage und stützt sich nicht auf klinische oder publizierte Befunde. Die biologische Plausibilität ist daher gering und müsste zuerst durch Mechanismusstudien untermauert werden.
 
@@ -110,11 +110,12 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035) |
 
 <!-- review:end log -->
 

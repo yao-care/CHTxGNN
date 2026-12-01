@@ -59,7 +59,7 @@ Ethambutolhydrochlorid wird als Tuberkulostatikum eingesetzt. Für die vorherges
 
 ### Warum ist diese Vorhersage plausibel?
 
-Zum Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben vor. Bekannt ist aus der Fachliteratur, dass Ethambutol die Arabinosyltransferasen (embA/B/C) hemmt und damit den Aufbau von Arabinogalaktan in der Zellwand von Mykobakterien blockiert. Das Mittel wirkt deshalb nur gegen Mykobakterien.
+Laut ChEMBL (EMBL-EBI) ist für Ethambutoli Hydrochloridum folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Arabinosyltransferase-A-Inhibitor“. Englischer Originalwortlaut: "Arabinosyltransferase A inhibitor" ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; abgerufen am 2026-12-01). Bekannt ist aus der Fachliteratur, dass Ethambutol die Arabinosyltransferasen (embA/B/C) hemmt und damit den Aufbau von Arabinogalaktan in der Zellwand von Mykobakterien blockiert. Das Mittel wirkt deshalb nur gegen Mykobakterien.
 
 Die Epiglottitis wird typischerweise durch Haemophilus influenzae Typ b, Streptokokken oder Staphylococcus aureus verursacht. Diese Erreger besitzen die von Ethambutol angegriffene Zellwandstruktur nicht, ein direkter Wirkmechanismus ist daher nicht plausibel.
 
@@ -112,6 +112,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Belege, dass ein Erreger der Epiglottitis durch Ethambutol überhaupt beeinflusst wird (z. B. In-vitro-Daten)
 - Die Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation
 - Die Angabe zum Wirkmechanismus aus einer Arzneimitteldatenbank
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

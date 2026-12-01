@@ -65,7 +65,7 @@ Die Schweizer Zulassungen von Metamizol als Analgetikum (Schmerzmittel) und dere
 
 ## Warum ist diese Vorhersage plausibel?
 
-Metamizol ist ein nicht-opioides Schmerz- und Fiebermittel mit schwacher entzündungshemmender Wirkung. Es hemmt die Prostaglandinsynthese (Cyclooxygenase) und wirkt zusätzlich zentral schmerzlindernd. Die genauen Angaben zum Wirkmechanismus lagen für diesen Bericht nicht vor.
+Metamizol ist ein nicht-opioides Schmerz- und Fiebermittel mit schwacher entzündungshemmender Wirkung. Es hemmt die Prostaglandinsynthese (Cyclooxygenase) und wirkt zusätzlich zentral schmerzlindernd. Laut ChEMBL (EMBL-EBI) ist für Metamizole folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Cyclooxygenase-Inhibitor“. Englischer Originalwortlaut: "Cyclooxygenase inhibitor" ([ChEMBL CHEMBL3989803 (dipyrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989803), CC BY-SA 3.0; abgerufen am 2026-12-01).
 
 Bei rheumatoider Arthritis stehen Schmerzen und Entzündung im Vordergrund. Metamizol könnte deshalb plausibel eine symptomatische Schmerzlinderung bieten. Hinweise auf eine krankheitsmodifizierende Wirkung, also eine Beeinflussung des Krankheitsverlaufs, gibt es nicht.
 
@@ -138,11 +138,12 @@ Aus der gefundenen Literatur ergeben sich folgende Hinweise:
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL3989803 (dipyrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989803) |
 
 <!-- review:end log -->
 

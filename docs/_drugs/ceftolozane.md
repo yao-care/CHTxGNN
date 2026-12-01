@@ -66,7 +66,7 @@ Ceftolozan ist ein Cephalosporin-Antibiotikum. Für die Vorhersage einer Wirksam
 
 ### Warum ist diese Vorhersage plausibel?
 
-Zum Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben vor. Ceftolozan gehört jedoch zu den Beta-Laktam-Cephalosporinen, die die bakterielle Zellwandsynthese hemmen. Es ist auf Pseudomonas aeruginosa und Enterobacterales ausgerichtet.
+Laut ChEMBL (EMBL-EBI) ist für Ceftolozane folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Inhibitor bakterieller Penicillin-bindender Proteine“. Englischer Originalwortlaut: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0; abgerufen am 2026-12-01). Ceftolozan gehört jedoch zu den Beta-Laktam-Cephalosporinen, die die bakterielle Zellwandsynthese hemmen. Es ist auf Pseudomonas aeruginosa und Enterobacterales ausgerichtet.
 
 Die Vorhersage ist mechanistisch **nicht plausibel**. Ureaplasma-Arten haben keine Zellwand, daher sind Beta-Laktame bei ihnen grundsätzlich unwirksam. Der hohe Vorhersagewert ist wahrscheinlich ein Artefakt der allgemeinen Zugehörigkeit zur Klasse der Antiinfektiva und kein Hinweis auf echte Wirksamkeit.
 
@@ -114,11 +114,12 @@ Für weitere Sicherheitsinformationen beachten Sie bitte die Fachinformation.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „im Handel“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250) |
 
 <!-- review:end log -->
 

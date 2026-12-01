@@ -58,7 +58,7 @@ Clavulansäure ist ein Beta-Laktamase-Inhibitor, der in der Schweiz in Kombinati
 
 ## Warum ist diese Vorhersage plausibel?
 
-Clavulansäure hemmt Beta-Laktamasen, also Enzyme, mit denen Bakterien Beta-Laktam-Antibiotika wie Amoxicillin abbauen. Allein hat sie kaum antibakterielle Wirkung; sie schützt Amoxicillin vor dem Abbau. Die Angaben zum Wirkmechanismus aus der Arzneimitteldatenbank fehlen in den für diesen Bericht zusammengestellten Daten.
+Clavulansäure hemmt Beta-Laktamasen, also Enzyme, mit denen Bakterien Beta-Laktam-Antibiotika wie Amoxicillin abbauen. Allein hat sie kaum antibakterielle Wirkung; sie schützt Amoxicillin vor dem Abbau. Laut ChEMBL (EMBL-EBI) ist für Clavulanic Acid folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Inhibitor der bakteriellen Beta-Lactamase TEM“. Englischer Originalwortlaut: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; abgerufen am 2026-12-01).
 
 Urethritis ist eine bakterielle Infektion der Harnröhre. Der hohe Vorhersagewert spiegelt wahrscheinlich die allgemeine Verbindung des Arzneimittels mit Harnröhren- und Genitalinfektionen wider, nicht einen echten Wirkmechanismus.
 
@@ -124,6 +124,19 @@ Warnungen und Kontraindikationen aus der Schweizer Fachinformation liegen in den
 - Studien oder Empfindlichkeitsdaten, die eine Wirkung gegen Ureaplasma direkt belegen
 - Die Fachinformation von Swissmedic mit Warnungen und Kontraindikationen
 - Angaben zum Wirkmechanismus aus der Arzneimitteldatenbank
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

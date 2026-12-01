@@ -61,7 +61,7 @@ Paromomycin ist ein schlecht resorbierbares Aminoglykosid-Antibiotikum, das im D
 
 ### Warum ist diese Vorhersage plausibel?
 
-Die Vorhersage ist biologisch nicht plausibel. Zum Wirkmechanismus von Paromomycin liegen in den zusammengestellten Daten keine Angaben vor. Bekannt ist, dass es als schlecht resorbiertes Aminoglykosid im Darmlumen wirkt.
+Die Vorhersage ist biologisch nicht plausibel. Laut ChEMBL (EMBL-EBI) ist für Paromomycinum folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Inhibitor des bakteriellen 70S-Ribosoms“. Englischer Originalwortlaut: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196), CC BY-SA 3.0; abgerufen am 2026-12-01). Bekannt ist, dass es als schlecht resorbiertes Aminoglykosid im Darmlumen wirkt.
 
 Für einen Einfluss auf den Kupferstoffwechsel oder die Kupfertoxizität in der Leber gibt es keinen Hinweis. Der sehr hohe Vorhersagewert von 0,9990 ist daher am ehesten ein Artefakt der Modellberechnung und kein biologisches Signal. Ein Zusammenhang mit der bisherigen Anwendung bei Darminfektionen lässt sich nicht herleiten.
 
@@ -101,6 +101,19 @@ Aus der Pharmakologie der Wirkstoffklasse ist bekannt, dass Aminoglykoside niere
 - Präklinische oder klinische Daten zur Erkrankung
 - Die Sicherheitsangaben aus der Swissmedic-Fachinformation (Warnungen und Kontraindikationen)
 - Die Angaben zum Wirkmechanismus aus einer Arzneimitteldatenbank
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

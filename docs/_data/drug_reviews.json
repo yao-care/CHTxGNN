@@ -22983,6 +22983,214 @@
    "replacement": "Anesthésique",
    "summary": "description: «Anesthésique» → «Anesthésique»",
    "note": "Der bisherige Text war das Anwendungsgebiet eines Mehrkomponentenpräparats (True Test, Pflaster), in dem Benzocaine nur ein Bestandteil ist; er wurde durch den Text des eigenen Präparats dieses Wirkstoffs ersetzt."
+  },
+  {
+   "id": "ch-moa-20261201-biperideni_lactas-1",
+   "drug": "biperideni_lactas",
+   "file": "biperideni_lactas.md",
+   "action": "mechanism",
+   "claim": "Detaillierte Angaben zum Wirkmechanismus liegen in den für diesen Bericht zusammengestellten Daten nicht vor.",
+   "replacement": "Laut ChEMBL (EMBL-EBI) ist für Biperideni Lactas folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Antagonist des muskarinischen Acetylcholinrezeptors M1“. Englischer Originalwortlaut: \"Muscarinic acetylcholine receptor M1 antagonist\" ([ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M1 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201035",
+     "note": "ChEMBL records this mechanism under the salt form (biperiden hydrochloride) of the same active substance",
+     "translation": "Antagonist des muskarinischen Acetylcholinrezeptors M1",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ch-moa-20261201-ceftolozane-1",
+   "drug": "ceftolozane",
+   "file": "ceftolozane.md",
+   "action": "mechanism",
+   "claim": "Zum Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben vor.",
+   "replacement": "Laut ChEMBL (EMBL-EBI) ist für Ceftolozane folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Inhibitor bakterieller Penicillin-bindender Proteine“. Englischer Originalwortlaut: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1213250",
+     "note": "ChEMBL records this mechanism under the salt form (ceftolozane sulfate) of the same active substance",
+     "translation": "Inhibitor bakterieller Penicillin-bindender Proteine",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ch-moa-20261201-clavulanic_acid-1",
+   "drug": "clavulanic_acid",
+   "file": "clavulanic_acid.md",
+   "action": "mechanism",
+   "claim": "Die Angaben zum Wirkmechanismus aus der Arzneimitteldatenbank fehlen in den für diesen Bericht zusammengestellten Daten.",
+   "replacement": "Laut ChEMBL (EMBL-EBI) ist für Clavulanic Acid folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Inhibitor der bakteriellen Beta-Lactamase TEM“. Englischer Originalwortlaut: \"Bacterial beta-lactamase TEM inhibitor\" ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial beta-lactamase TEM inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1003",
+     "note": "ChEMBL records this mechanism under the salt form (clavulanate potassium) of the same active substance",
+     "translation": "Inhibitor der bakteriellen Beta-Lactamase TEM",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ch-moa-20261201-ethambutoli_hydrochloridum-1",
+   "drug": "ethambutoli_hydrochloridum",
+   "file": "ethambutoli_hydrochloridum.md",
+   "action": "mechanism",
+   "claim": "Zum Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben vor.",
+   "replacement": "Laut ChEMBL (EMBL-EBI) ist für Ethambutoli Hydrochloridum folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Arabinosyltransferase-A-Inhibitor“. Englischer Originalwortlaut: \"Arabinosyltransferase A inhibitor\" ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361",
+     "accessed": "2026-12-01",
+     "excerpt": "Arabinosyltransferase A inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3140361",
+     "note": "ChEMBL records this mechanism under the salt form (ethambutol hydrochloride) of the same active substance",
+     "translation": "Arabinosyltransferase-A-Inhibitor",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ch-moa-20261201-fexofenadini_hydrochloridum-1",
+   "drug": "fexofenadini_hydrochloridum",
+   "file": "fexofenadini_hydrochloridum.md",
+   "action": "mechanism",
+   "claim": "Angaben zum Wirkmechanismus aus der Arzneimitteldatenbank fehlen in den vorliegenden Daten. Die Beschreibung stützt sich daher auf die bekannte Pharmakologie der Substanz.",
+   "replacement": "Die Beschreibung stützt sich daher auf die bekannte Pharmakologie der Substanz. Laut ChEMBL (EMBL-EBI) ist für Fexofenadini Hydrochloridum folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Histamin-H1-Rezeptor-Antagonist“. Englischer Originalwortlaut: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200618",
+     "note": "ChEMBL records this mechanism under the salt form (fexofenadine hydrochloride) of the same active substance",
+     "translation": "Histamin-H1-Rezeptor-Antagonist",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ch-moa-20261201-metamizole-1",
+   "drug": "metamizole",
+   "file": "metamizole.md",
+   "action": "mechanism",
+   "claim": "Die genauen Angaben zum Wirkmechanismus lagen für diesen Bericht nicht vor.",
+   "replacement": "Laut ChEMBL (EMBL-EBI) ist für Metamizole folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Cyclooxygenase-Inhibitor“. Englischer Originalwortlaut: \"Cyclooxygenase inhibitor\" ([ChEMBL CHEMBL3989803 (dipyrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989803), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3989803 (dipyrone): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989803",
+     "accessed": "2026-12-01",
+     "excerpt": "Cyclooxygenase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3989803",
+     "note": "ChEMBL records this mechanism under the salt form (dipyrone) of the same active substance",
+     "translation": "Cyclooxygenase-Inhibitor",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ch-moa-20261201-paromomycinum-1",
+   "drug": "paromomycinum",
+   "file": "paromomycinum.md",
+   "action": "mechanism",
+   "claim": "Zum Wirkmechanismus von Paromomycin liegen in den zusammengestellten Daten keine Angaben vor.",
+   "replacement": "Laut ChEMBL (EMBL-EBI) ist für Paromomycinum folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „Inhibitor des bakteriellen 70S-Ribosoms“. Englischer Originalwortlaut: \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2206196 (paromomycin sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2206196",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2206196",
+     "note": "ChEMBL records this mechanism under the salt form (paromomycin sulfate) of the same active substance",
+     "translation": "Inhibitor des bakteriellen 70S-Ribosoms",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ch-moa-20261201-thiopentalum-1",
+   "drug": "thiopentalum",
+   "file": "thiopentalum.md",
+   "action": "mechanism",
+   "claim": "Zum Wirkmechanismus liegen in den zusammengestellten Daten keine weiteren Angaben vor.",
+   "replacement": "Laut ChEMBL (EMBL-EBI) ist für Thiopentalum folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „GABA-A-Rezeptor (Anionenkanal): positiver allosterischer Modulator“. Englischer Originalwortlaut: \"GABA-A receptor; anion channel positive allosteric modulator\" ([ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738), CC BY-SA 3.0; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL738 (thiopental sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738",
+     "accessed": "2026-12-01",
+     "excerpt": "GABA-A receptor; anion channel positive allosteric modulator",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL738",
+     "note": "ChEMBL records this mechanism under the salt form (thiopental sodium) of the same active substance",
+     "translation": "GABA-A-Rezeptor (Anionenkanal): positiver allosterischer Modulator",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

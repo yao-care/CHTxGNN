@@ -61,7 +61,7 @@ Thiopental ist ein Barbiturat, das als Kurznarkotikum eingesetzt wird. Für die 
 
 ### Warum ist diese Vorhersage plausibel?
 
-Thiopental ist ein Barbiturat und verstärkt die Aktivität des GABA-A-Rezeptors, was das zentrale Nervensystem dämpft. Zum Wirkmechanismus liegen in den zusammengestellten Daten keine weiteren Angaben vor.
+Thiopental ist ein Barbiturat und verstärkt die Aktivität des GABA-A-Rezeptors, was das zentrale Nervensystem dämpft. Laut ChEMBL (EMBL-EBI) ist für Thiopentalum folgender Wirkmechanismus erfasst (inoffizielle Übersetzung): „GABA-A-Rezeptor (Anionenkanal): positiver allosterischer Modulator“. Englischer Originalwortlaut: "GABA-A receptor; anion channel positive allosteric modulator" ([ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738), CC BY-SA 3.0; abgerufen am 2026-12-01).
 
 Ein nachvollziehbarer Zusammenhang zwischen dieser Wirkung und den Mechanismen der Trichotillomanie (etwa Verhaltensmuster, die über Gewohnheitsumkehr behandelt werden, sowie serotonerge und glutamaterge Signalwege) ist in den vorliegenden Daten nicht belegt. Der hohe Vorhersagewert ist ein rechnerisches Ergebnis und kein Hinweis auf nachgewiesenen Nutzen. Ein Narkosemittel zur Behandlung einer chronischen Verhaltensstörung zu erwägen, ist zudem aus praktischer Sicht schwer vorstellbar.
 
@@ -94,6 +94,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Angaben zum Wirkmechanismus aus einer Arzneimitteldatenbank (z. B. DrugBank)
 - Präklinische oder klinische Belege, die Thiopental direkt mit der Trichotillomanie verbinden
 - Klärung, ob eine intravenöse Narkosesubstanz für diese chronische Erkrankung überhaupt eine praktikable Anwendungsart darstellt
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation bzw. Datenbank (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.
