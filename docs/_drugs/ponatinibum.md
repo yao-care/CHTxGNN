@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Ponatinib ist ein Krebsmedikament (antineoplastischer Wirkstoff), das in der Schweiz zugelassen ist. Die Modellvorhersage legt nahe, dass es bei gingivaler Fibromatose (fibromatosis, gingival) wirksam sein könnte. Dafür liegt ausschliesslich ein hoher TxGNN-Vorhersagewert vor; klinische Studien und Literatur fehlen vollständig.
+Ponatinib ist ein Krebsmedikament (antineoplastischer Wirkstoff). Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Modellvorhersage legt nahe, dass es bei gingivaler Fibromatose (fibromatosis, gingival) wirksam sein könnte. Dafür liegt ausschliesslich ein hoher TxGNN-Vorhersagewert vor; klinische Studien und Literatur fehlen vollständig.
+
+<!-- review:begin ch-lic-20261201e-ponatinibum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ponatinib ist ein Krebsmedikament (antineoplastischer Wirkstoff), das in der Schweiz zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-ponatinibum-1 -->
 
 ---
 
@@ -129,11 +135,12 @@ In der Bewertung der Vorhersage wird zudem darauf hingewiesen, dass Ponatinib mi
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Iclusig (ponatinib hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=16d804b6-4957-43ee-b18c-3b36ec37c5ac) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

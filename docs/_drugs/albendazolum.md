@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Albendazol ist in der Schweiz als Anthelminthikum (Mittel gegen Wurmerkrankungen) zugelassen. Für die Koenurose (coenurosis), eine Infektion mit Larven von Bandwürmern wie Taenia multiceps, sagt das Modell eine mögliche Wirksamkeit voraus. Direkte Studien zur Koenurose liegen nicht vor; die Evidenz stützt sich nur auf verwandte Erkrankungen (Neurozystizerkose) und entspricht dem Niveau L5.
+Die Schweizer Zulassungen von Albendazol als Anthelminthikum (Mittel gegen Wurmerkrankungen) und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Koenurose (coenurosis), eine Infektion mit Larven von Bandwürmern wie Taenia multiceps, sagt das Modell eine mögliche Wirksamkeit voraus. Direkte Studien zur Koenurose liegen nicht vor; die Evidenz stützt sich nur auf verwandte Erkrankungen (Neurozystizerkose) und entspricht dem Niveau L5.
+
+<!-- review:begin ch-lic-20261201e-albendazolum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Albendazol ist in der Schweiz als Anthelminthikum (Mittel gegen Wurmerkrankungen) zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-albendazolum-1 -->
 
 ---
 
@@ -136,6 +142,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Die Sicherheitsangaben aus der Swissmedic-Fachinformation (Warnhinweise, Kontraindikationen), da diese bisher fehlen
 - Der dokumentierte Wirkmechanismus aus einer Arzneimitteldatenbank
 - Eine klinische Einschätzung, ob Dosierung und Behandlungsdauer von der Neurozystizerkose auf die Koenurose übertragbar sind
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

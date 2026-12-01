@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 ### Zusammenfassung
 
-Adrenalin (Epinephrin) ist ein Sympathomimetikum, das in der Schweiz im Handel ist. Das Rechenmodell TxGNN sagt eine mögliche Wirksamkeit bei obstruktiver Lungenerkrankung (obstructive lung disease) voraus. Dafür liegen mehrere abgeschlossene Studien vor, darunter zwei Phase-3-Studien zu inhalativem Adrenalin bei Asthma. Bei Bronchiolitis, einer weiteren obstruktiven Atemwegserkrankung, ist die Evidenz uneinheitlich.
+Adrenalin (Epinephrin) ist ein Sympathomimetikum. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Rechenmodell TxGNN sagt eine mögliche Wirksamkeit bei obstruktiver Lungenerkrankung (obstructive lung disease) voraus. Dafür liegen mehrere abgeschlossene Studien vor, darunter zwei Phase-3-Studien zu inhalativem Adrenalin bei Asthma. Bei Bronchiolitis, einer weiteren obstruktiven Atemwegserkrankung, ist die Evidenz uneinheitlich.
+
+<!-- review:begin ch-lic-20261201e-adrenalinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Adrenalin (Epinephrin) ist ein Sympathomimetikum, das in der Schweiz im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-adrenalinum-1 -->
 
 ---
 
@@ -120,7 +126,13 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 
 <!-- licenses:end -->
 
-Adrenalin ist in der Schweiz im Handel. Die Details zu den einzelnen Zulassungen werden vom Programm aus den Zulassungsdaten ergänzt.
+Die Schweizer Zulassungen von Adrenalin und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Details zu den einzelnen Zulassungen werden vom Programm aus den Zulassungsdaten ergänzt.
+
+<!-- review:begin ch-lic-20261201e-adrenalinum-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Adrenalin ist in der Schweiz im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-adrenalinum-2 -->
 
 ---
 
@@ -143,6 +155,20 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Eingrenzung auf klar definierte Populationen (Asthma-Exacerbation, ausgewählte akute Bronchiolitis-Situationen) mit Dosierung und Applikationsweg gemäss Fachinformation.
 - Auswertung der Warnhinweise, Kontraindikationen und Wechselwirkungen aus der Swissmedic-Fachinformation. Diese sind in den vorliegenden Daten nicht enthalten und blockieren die Sicherheitsprüfung.
 - Ergänzung der Angaben zum Wirkmechanismus aus einer Arzneimitteldatenbank (z. B. DrugBank).
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 ## Zusammenfassung
 
-Pemetrexed ist in der Schweiz als Zytostatikum zugelassen. Die Vorhersage nennt als mögliche neue Anwendung den pleuralen adenomatoiden Tumor (pleural adenomatoid tumor). Dafür liegen weder klinische Studien noch Literatur vor, die Vorhersage beruht allein auf dem Modell.
+Die Schweizer Zulassungen von Pemetrexed als Zytostatikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Vorhersage nennt als mögliche neue Anwendung den pleuralen adenomatoiden Tumor (pleural adenomatoid tumor). Dafür liegen weder klinische Studien noch Literatur vor, die Vorhersage beruht allein auf dem Modell.
+
+<!-- review:begin ch-lic-20261201e-pemetrexedum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Pemetrexed ist in der Schweiz als Zytostatikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-pemetrexedum-1 -->
 
 ## Kurzübersicht
 
@@ -142,6 +148,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „mindestens 6 Einzelwirkstoff-Zulassungen, alle gültig“ → Einzelwirkstoff; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

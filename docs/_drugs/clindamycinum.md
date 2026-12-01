@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **6**
 
 ### Zusammenfassung
 
-Clindamycin ist ein Antibiotikum, das in der Schweiz mit mehreren Präparaten im Handel ist. Die Vorhersage nennt als mögliche neue Anwendung die punktförmige epitheliale Keratokonjunktivitis (punctate epithelial keratoconjunctivitis). Dafür liegen weder klinische Studien noch Literatur vor; die Vorhersage beruht allein auf einem Modellwert.
+Clindamycin ist ein Antibiotikum. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Vorhersage nennt als mögliche neue Anwendung die punktförmige epitheliale Keratokonjunktivitis (punctate epithelial keratoconjunctivitis). Dafür liegen weder klinische Studien noch Literatur vor; die Vorhersage beruht allein auf einem Modellwert.
+
+<!-- review:begin ch-lic-20261201e-clindamycinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Clindamycin ist ein Antibiotikum, das in der Schweiz mit mehreren Präparaten im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-clindamycinum-1 -->
 
 ---
 
@@ -103,6 +109,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Ein nachvollziehbares Wirkmodell, das erklärt, wie ein Antibiotikum bei einer überwiegend nicht bakteriellen Erkrankung nützen könnte
 - Die Prüfung einer geeigneten Darreichungsform für das Auge, da keine solche Zubereitung etabliert ist
 - Die Sicherheitsangaben aus der Fachinformation (Warnungen und Kontraindikationen), die in den vorliegenden Daten fehlen. Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

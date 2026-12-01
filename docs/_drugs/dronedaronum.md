@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ## Zusammenfassung
 
-Dronedaron ist ein in der Schweiz zugelassenes Antiarrhythmikum. Die Vorhersage lautet, dass es bei Schlaganfallerkrankung (stroke disorder) wirksam sein könnte, und zwar nur indirekt über die Behandlung von Vorhofflimmern. Die Belege betreffen Vorhofflimmern, nicht den Schlaganfall selbst; es gibt keine registrierten Studien und keine Studie mit Schlaganfall als Hauptziel. Das Evidenzniveau ist daher L5.
+Dronedaron ist ein Antiarrhythmikum. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Vorhersage lautet, dass es bei Schlaganfallerkrankung (stroke disorder) wirksam sein könnte, und zwar nur indirekt über die Behandlung von Vorhofflimmern. Die Belege betreffen Vorhofflimmern, nicht den Schlaganfall selbst; es gibt keine registrierten Studien und keine Studie mit Schlaganfall als Hauptziel. Das Evidenzniveau ist daher L5.
+
+<!-- review:begin ch-lic-20261201e-dronedaronum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Dronedaron ist ein in der Schweiz zugelassenes Antiarrhythmikum.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-dronedaronum-1 -->
 
 ---
 
@@ -132,11 +138,12 @@ Weitere Sicherheitsangaben aus der Fachinformation liegen nicht vor. Bitte beach
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Multaq (dronedarone) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bd4006a-8bad-4909-ac6d-b6d84390155c) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

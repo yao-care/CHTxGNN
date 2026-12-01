@@ -41,7 +41,13 @@ Evidenzniveau: **L3** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Oxazepam ist ein kurz wirksames Benzodiazepin, das in der Schweiz im Handel ist. Für Insomnie (insomnia (disease)) liefert das Modell einen sehr hohen Vorhersagewert von 0,9986. Die Evidenz ist begrenzt: Es gibt keine registrierten klinischen Studien, aber eine kleine randomisierte Studie zu chronischer Schlaflosigkeit sowie mehrere Übersichtsarbeiten und Beobachtungsstudien.
+Oxazepam ist ein kurz wirksames Benzodiazepin. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für Insomnie (insomnia (disease)) liefert das Modell einen sehr hohen Vorhersagewert von 0,9986. Die Evidenz ist begrenzt: Es gibt keine registrierten klinischen Studien, aber eine kleine randomisierte Studie zu chronischer Schlaflosigkeit sowie mehrere Übersichtsarbeiten und Beobachtungsstudien.
+
+<!-- review:begin ch-lic-20261201e-oxazepamum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Oxazepam ist ein kurz wirksames Benzodiazepin, das in der Schweiz im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-oxazepamum-1 -->
 
 ---
 
@@ -146,6 +152,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „eine gültige Einzelzulassung im Handel (Seresta)“ → Seresta erfasst; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

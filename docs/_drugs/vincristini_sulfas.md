@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Vincristinsulfat ist in der Schweiz als Zytostatikum zugelassen. Für die Hauptvorhersage, vertebrale Anomalien mit variabler endokriner und T-Zell-Dysfunktion (vertebral anomalies and variable endocrine and T-cell dysfunction), liegt ein hoher TxGNN-Vorhersagewert vor. Es gibt dafür jedoch weder klinische Studien noch Literatur; die Vorhersage beruht allein auf einem Rechenmodell.
+Die Schweizer Zulassungen von Vincristinsulfat als Zytostatikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Hauptvorhersage, vertebrale Anomalien mit variabler endokriner und T-Zell-Dysfunktion (vertebral anomalies and variable endocrine and T-cell dysfunction), liegt ein hoher TxGNN-Vorhersagewert vor. Es gibt dafür jedoch weder klinische Studien noch Literatur; die Vorhersage beruht allein auf einem Rechenmodell.
+
+<!-- review:begin ch-lic-20261201e-vincristini_sulfas-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Vincristinsulfat ist in der Schweiz als Zytostatikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-vincristini_sulfas-1 -->
 
 ---
 
@@ -124,6 +130,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Prüfung, ob zwischen Vincristin und dem vorhergesagten Syndrom ein biologischer Zusammenhang besteht
 - Auswertung der Fachinformation (Warnhinweise und Kontraindikationen), da die Sicherheitsdaten derzeit fehlen
 - Präklinische oder klinische Daten zur vorhergesagten Erkrankung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

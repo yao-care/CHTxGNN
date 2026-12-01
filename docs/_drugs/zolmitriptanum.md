@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Zolmitriptan ist ein Arzneimittel aus der Gruppe der Triptane, das in der Schweiz zugelassen ist und im Handel steht. Für die vorhergesagte neue Anwendung bei Atrophoderma vermiculata (atrophoderma vermiculata), einer seltenen follikulären Hauterkrankung der Wangen, liegt ausschliesslich eine Modellvorhersage vor. Es gibt weder klinische Studien noch Literatur dazu, die Evidenz ist daher sehr gering (L5).
+Zolmitriptan ist ein Arzneimittel aus der Gruppe der Triptane. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die vorhergesagte neue Anwendung bei Atrophoderma vermiculata (atrophoderma vermiculata), einer seltenen follikulären Hauterkrankung der Wangen, liegt ausschliesslich eine Modellvorhersage vor. Es gibt weder klinische Studien noch Literatur dazu, die Evidenz ist daher sehr gering (L5).
+
+<!-- review:begin ch-lic-20261201e-zolmitriptanum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zolmitriptan ist ein Arzneimittel aus der Gruppe der Triptane, das in der Schweiz zugelassen ist und im Handel steht.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-zolmitriptanum-1 -->
 
 ---
 
@@ -136,6 +142,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Zolmiptriptan (zolmitriptan) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a734b368-6008-441c-ab44-5634e46be9a4) |
 | 2026-12-01 | „sieben Zulassungen gültig“ → Einzelwirkstoff; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

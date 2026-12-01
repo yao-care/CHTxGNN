@@ -41,7 +41,13 @@ Evidenzniveau: **L3** | Vorhergesagte Indikationen: **3**
 
 ### Zusammenfassung
 
-Clonazepam ist ein Benzodiazepin, das in der Schweiz im Handel ist. Es könnte beim Restless-Legs-Syndrom (restless legs syndrome) vor allem Beschwerden wie nächtliche Missempfindungen und Schlafstörungen lindern. Die Evidenz stützt sich auf eine systematische Übersicht (Cochrane), eine kleine Crossover-Studie aus dem Jahr 1984 und mehrere Übersichtsarbeiten und Leitlinien. Aktuelle klinische Studien sind nicht registriert.
+Clonazepam ist ein Benzodiazepin. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es könnte beim Restless-Legs-Syndrom (restless legs syndrome) vor allem Beschwerden wie nächtliche Missempfindungen und Schlafstörungen lindern. Die Evidenz stützt sich auf eine systematische Übersicht (Cochrane), eine kleine Crossover-Studie aus dem Jahr 1984 und mehrere Übersichtsarbeiten und Leitlinien. Aktuelle klinische Studien sind nicht registriert.
+
+<!-- review:begin ch-lic-20261201e-clonazepamum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Clonazepam ist ein Benzodiazepin, das in der Schweiz im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-clonazepamum-1 -->
 
 ---
 
@@ -128,6 +134,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Prüfung der genauen Empfehlung zu Clonazepam in der Leitlinie der American Academy of Sleep Medicine (PMID 39324694) und der Ergebnisse der Cochrane-Übersicht (PMID 28319266)
 - Ergänzung der Angaben zum Wirkmechanismus aus DrugBank
 - Kontrollierte Studien mit grösseren Teilnehmerzahlen und Langzeitdaten zur Wirksamkeit und Verträglichkeit
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -39,7 +39,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Tacrolimus ist ein Calcineurin-Inhibitor, der in der Schweiz als Immunsuppressivum (Kapseln) und als Salbe zur Hautbehandlung im Handel ist. Für die seborrhoische Dermatitis (seborrheic dermatitis) wird er als neue Anwendung vorhergesagt. Dafür liegen eine abgeschlossene Phase-3-Studie, eine abgeschlossene Phase-4-Studie und eine randomisierte Studie in der Literatur vor, sodass die Evidenz für diese Vorhersage als moderat bis gut einzustufen ist.
+Tacrolimus ist ein Calcineurin-Inhibitor. Die Schweizer Zulassungen als Immunsuppressivum (Kapseln) und als Salbe zur Hautbehandlung und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die seborrhoische Dermatitis (seborrheic dermatitis) wird er als neue Anwendung vorhergesagt. Dafür liegen eine abgeschlossene Phase-3-Studie, eine abgeschlossene Phase-4-Studie und eine randomisierte Studie in der Literatur vor, sodass die Evidenz für diese Vorhersage als moderat bis gut einzustufen ist.
+
+<!-- review:begin ch-lic-20261201e-tacrolimusum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Tacrolimus ist ein Calcineurin-Inhibitor, der in der Schweiz als Immunsuppressivum (Kapseln) und als Salbe zur Hautbehandlung im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-tacrolimusum-1 -->
 
 ---
 
@@ -129,11 +135,12 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | "Zum ursprünglich hinterlegten Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben vor. Die Beschreibung stützt sich daher auf das bekannte Wirkprinzip der Substanz" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

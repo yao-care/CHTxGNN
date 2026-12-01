@@ -40,7 +40,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Trimethoprim ist ein antibakteriell wirkender Stoff, der in der Schweiz für Infektionskrankheiten zugelassen ist. Für die punktförmige epitheliale Keratokonjunktivitis (punctate epithelial keratoconjunctivitis) liegt ein sehr hoher Vorhersagewert vor. Es gibt jedoch weder klinische Studien noch Literatur, die dies stützen; die Evidenz beruht allein auf der Modellvorhersage.
+Trimethoprim ist ein antibakteriell wirkender Stoff. Die Schweizer Zulassungen für Infektionskrankheiten und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die punktförmige epitheliale Keratokonjunktivitis (punctate epithelial keratoconjunctivitis) liegt ein sehr hoher Vorhersagewert vor. Es gibt jedoch weder klinische Studien noch Literatur, die dies stützen; die Evidenz beruht allein auf der Modellvorhersage.
+
+<!-- review:begin ch-lic-20261201e-trimethoprim-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Trimethoprim ist ein antibakteriell wirkender Stoff, der in der Schweiz für Infektionskrankheiten zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-trimethoprim-1 -->
 
 ---
 
@@ -109,8 +115,28 @@ Für Warnhinweise und Kontraindikationen beachten Sie bitte die Fachinformation.
 **Um fortzufahren, wird Folgendes benötigt:**
 - Klinische Studien oder Publikationen, die Trimethoprim direkt bei dieser Erkrankung untersuchen
 - Eine geprüfte Beschreibung des Wirkmechanismus
-- Klärung, ob eine für das Auge geeignete Darreichungsform nötig und verfügbar ist (die in der Schweiz zugelassenen Produkte sind Tabletten, Infusionskonzentrat und Suspension zum Einnehmen)
+- Klärung, ob eine für das Auge geeignete Darreichungsform nötig und verfügbar ist (die in den Swissmedic-Daten erfassten Produkte sind Tabletten, Infusionskonzentrat und Suspension zum Einnehmen)
 - Auswertung der Fachinformation zu Warnhinweisen und Kontraindikationen für die Sicherheitsbeurteilung
+
+<!-- review:begin ch-lic-20261201e-trimethoprim-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Klärung, ob eine für das Auge geeignete Darreichungsform nötig und verfügbar ist (die in der Schweiz zugelassenen Produkte sind Tabletten, Infusionskonzentrat und Suspension zum Einnehmen)“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-trimethoprim-2 -->
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Prämisse „in der Schweiz zugelassen“ → „in den Swissmedic-Daten erfasst“ | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

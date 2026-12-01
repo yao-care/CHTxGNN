@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 ### Zusammenfassung
 
-Labetalol ist ein kombinierter Alpha- und Beta-Rezeptorenblocker, der in der Schweiz als Tablette und als Injektionslösung im Handel ist. Es wird vorhergesagt, dass es bei der malignen hypertensiven Nierenerkrankung (malignant hypertensive renal disease) wirksam sein könnte. Diese Vorhersage beruht allein auf einem Modellwert; es liegen weder klinische Studien noch Literatur zu dieser Erkrankung vor.
+Labetalol ist ein kombinierter Alpha- und Beta-Rezeptorenblocker. Die Schweizer Zulassungen als Tablette und als Injektionslösung und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es wird vorhergesagt, dass es bei der malignen hypertensiven Nierenerkrankung (malignant hypertensive renal disease) wirksam sein könnte. Diese Vorhersage beruht allein auf einem Modellwert; es liegen weder klinische Studien noch Literatur zu dieser Erkrankung vor.
+
+<!-- review:begin ch-lic-20261201e-labetaloli_hydrochloridum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Labetalol ist ein kombinierter Alpha- und Beta-Rezeptorenblocker, der in der Schweiz als Tablette und als Injektionslösung im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-labetaloli_hydrochloridum-1 -->
 
 ---
 
@@ -101,6 +107,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Die Sicherheitsangaben (Warnungen, Kontraindikationen) aus der Swissmedic-Fachinformation
 - Die Angaben zum Wirkmechanismus aus einer Arzneimitteldatenbank
 - Eine Prüfung, ob die vorhandenen Darreichungsformen (Tabletten, Injektionslösung) für die Indikation geeignet sind
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

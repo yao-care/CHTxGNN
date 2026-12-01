@@ -41,7 +41,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **6**
 
 ### Zusammenfassung
 
-Pravastatin ist ein Cholesterinsenker (Statin), der in der Schweiz mit mehreren Präparaten im Handel ist. Für die Vorhersage HIV-Infektionskrankheit (HIV infectious disease) ist nicht eine antivirale Wirkung gemeint, sondern die Behandlung der durch HIV bzw. die antiretrovirale Therapie bedingten Fettstoffwechselstörung und des damit verbundenen Herz-Kreislauf-Risikos. Die Evidenz umfasst mehrere kleine bis mittelgrosse Studien bei Menschen mit HIV, darunter randomisierte Vergleiche mit Pravastatin.
+Pravastatin ist ein Cholesterinsenker (Statin). Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Vorhersage HIV-Infektionskrankheit (HIV infectious disease) ist nicht eine antivirale Wirkung gemeint, sondern die Behandlung der durch HIV bzw. die antiretrovirale Therapie bedingten Fettstoffwechselstörung und des damit verbundenen Herz-Kreislauf-Risikos. Die Evidenz umfasst mehrere kleine bis mittelgrosse Studien bei Menschen mit HIV, darunter randomisierte Vergleiche mit Pravastatin.
+
+<!-- review:begin ch-lic-20261201e-pravastatinum_natricum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Pravastatin ist ein Cholesterinsenker (Statin), der in der Schweiz mit mehreren Präparaten im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-pravastatinum_natricum-1 -->
 
 ---
 
@@ -137,11 +143,12 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: pravastatin sodium prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be592e98-8a17-4c18-99b8-0f3a67000e2d) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

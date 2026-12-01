@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **7**
 
 ### Zusammenfassung
 
-Clopidogrel ist ein Thrombozytenaggregationshemmer, der in der Schweiz mit mehreren Generika und dem Original-Präparat im Handel ist. Vorhergesagt wird eine mögliche Wirkung bei Migräne mit Hirnstammaura (migraine with brainstem aura). Die Evidenz für diese Unterform ist dünn: Es gibt keine Studie, die genau diese Form untersucht, nur Arbeiten zu Migräne mit Aura im Allgemeinen, vor allem bei Patienten mit offenem Foramen ovale (PFO).
+Clopidogrel ist ein Thrombozytenaggregationshemmer. Die Schweizer Zulassungen mit mehreren Generika und dem Original-Präparat und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Vorhergesagt wird eine mögliche Wirkung bei Migräne mit Hirnstammaura (migraine with brainstem aura). Die Evidenz für diese Unterform ist dünn: Es gibt keine Studie, die genau diese Form untersucht, nur Arbeiten zu Migräne mit Aura im Allgemeinen, vor allem bei Patienten mit offenem Foramen ovale (PFO).
+
+<!-- review:begin ch-lic-20261201e-clopidogrelum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Clopidogrel ist ein Thrombozytenaggregationshemmer, der in der Schweiz mit mehreren Generika und dem Original-Präparat im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-clopidogrelum-1 -->
 
 ---
 
@@ -154,6 +160,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
 | 2026-12-01 | „mindestens N Zulassungen …; alle aufgeführten gültig“ → Liste ggf. unvollständig; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

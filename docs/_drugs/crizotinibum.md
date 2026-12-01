@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Crizotinib ist ein Krebsmedikament, das in der Schweiz als Onkologikum zugelassen ist. Für Gingivale Fibromatose (fibromatosis, gingival) liefert das Modell einen hohen Vorhersagewert, doch die Datenlage ist dünn: Zu dieser Erkrankung wurden weder klinische Studien noch Publikationen gefunden. Die Vorhersage beruht allein auf einer Modellrechnung (Evidenzniveau L5).
+Crizotinib ist ein Krebsmedikament. Die Schweizer Zulassungen als Onkologikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für Gingivale Fibromatose (fibromatosis, gingival) liefert das Modell einen hohen Vorhersagewert, doch die Datenlage ist dünn: Zu dieser Erkrankung wurden weder klinische Studien noch Publikationen gefunden. Die Vorhersage beruht allein auf einer Modellrechnung (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-crizotinibum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Crizotinib ist ein Krebsmedikament, das in der Schweiz als Onkologikum zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-crizotinibum-1 -->
 
 ---
 
@@ -112,6 +118,19 @@ Ergänzend zeigen Einzelfallberichte in den ausgewerteten Publikationen möglich
 - Biologische oder präklinische Hinweise, dass ALK-, ROS1- oder MET-Signalwege bei gingivaler Fibromatose eine Rolle spielen
 - Vollständige Sicherheitsangaben aus der Swissmedic-Fachinformation
 - Ergänzte Angaben zum Wirkmechanismus
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

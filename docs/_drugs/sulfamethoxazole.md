@@ -115,8 +115,14 @@ Warnhinweise und Kontraindikationen aus der Schweizer Fachinformation liegen nic
 **Entscheidung: Abwarten**
 
 **Begründung:**
-- Der Vorhersagewert ist sehr hoch, es gibt aber weder klinische Studien noch Wirksamkeitsdaten, und der Mechanismus ist nur allgemein plausibel. Zudem ist für das Auge eher eine topische Anwendung üblich, während die in der Schweiz zugelassenen Produkte systemisch sind.
+- Der Vorhersagewert ist sehr hoch, es gibt aber weder klinische Studien noch Wirksamkeitsdaten, und der Mechanismus ist nur allgemein plausibel. Zudem ist für das Auge eher eine topische Anwendung üblich, während die in den Swissmedic-Daten erfassten Produkte systemisch sind.
 - Die Sicherheitsbewertung kann nicht abgeschlossen werden, da die Angaben der Fachinformation fehlen.
+
+<!-- review:begin ch-lic-20261201e-sulfamethoxazole-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Zudem ist für das Auge eher eine topische Anwendung üblich, während die in der Schweiz zugelassenen Produkte systemisch sind.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-sulfamethoxazole-1 -->
 
 **Um fortzufahren, wird Folgendes benötigt:**
 - Fachinformation der Swissmedic (Warnhinweise und Kontraindikationen) herunterladen und auswerten
@@ -124,6 +130,19 @@ Warnhinweise und Kontraindikationen aus der Schweizer Fachinformation liegen nic
 - Prüfung der Routenkompatibilität (systemische Produkte gegenüber der für das Auge üblichen topischen Anwendung)
 - Gezielte Literaturrecherche zu Sulfamethoxazol bei bakterieller Konjunktivitis sowie zu Resistenzlage und Vergleich mit etablierten Augenantibiotika
 - Bei positiver Datenlage: Planung klinischer Studien
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Prämisse „in der Schweiz zugelassen“ → „in den Swissmedic-Daten erfasst“ | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

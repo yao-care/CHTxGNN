@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 ### Zusammenfassung
 
-Oritavancin ist ein Antibiotikum, das in der Schweiz als Tenkasi zugelassen ist. Das Modell sagt eine mögliche Wirksamkeit bei Bacteroidaceae-Infektionskrankheit (Bacteroidaceae infectious disease) voraus. Dafür liegen keine klinischen Studien und keine Literatur vor; die Vorhersage beruht allein auf dem Modell, und der bekannte Wirkmechanismus spricht eher dagegen.
+Oritavancin ist ein Antibiotikum. Die Schweizer Zulassungen als Tenkasi und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt eine mögliche Wirksamkeit bei Bacteroidaceae-Infektionskrankheit (Bacteroidaceae infectious disease) voraus. Dafür liegen keine klinischen Studien und keine Literatur vor; die Vorhersage beruht allein auf dem Modell, und der bekannte Wirkmechanismus spricht eher dagegen.
+
+<!-- review:begin ch-lic-20261201e-oritavancinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Oritavancin ist ein Antibiotikum, das in der Schweiz als Tenkasi zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-oritavancinum-1 -->
 
 ---
 
@@ -94,6 +100,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Empfindlichkeitsprüfungen im Labor (in vitro) gegen Bacteroidaceae
 - Die Fachinformation mit Warnhinweisen und Kontraindikationen (Swissmedic), da die Sicherheitsdaten fehlen
 - Eine vollständige Beschreibung des Wirkmechanismus aus einer ergänzenden Quelle
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **5**
 
 ### Zusammenfassung
 
-Treprostinil ist ein Prostacyclin-Analogon, das in der Schweiz als Infusionslösung im Handel ist. Die Modellvorhersage nennt als mögliche neue Indikation die pulmonale arteriovenöse Malformation (pulmonary arteriovenous malformation (disease)). Dafür liegen weder klinische Studien noch Literatur vor (Evidenzniveau L5), und der Wirkmechanismus könnte bei dieser Erkrankung sogar schaden.
+Treprostinil ist ein Prostacyclin-Analogon. Die Schweizer Zulassungen als Infusionslösung und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Modellvorhersage nennt als mögliche neue Indikation die pulmonale arteriovenöse Malformation (pulmonary arteriovenous malformation (disease)). Dafür liegen weder klinische Studien noch Literatur vor (Evidenzniveau L5), und der Wirkmechanismus könnte bei dieser Erkrankung sogar schaden.
+
+<!-- review:begin ch-lic-20261201e-treprostinilum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Treprostinil ist ein Prostacyclin-Analogon, das in der Schweiz als Infusionslösung im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-treprostinilum-1 -->
 
 ---
 
@@ -104,6 +110,19 @@ Zusätzlich ergibt sich aus dem Wirkprinzip für die vorhergesagte Indikation ei
 - Prüfung der Fachinformation auf Warnhinweise und Kontraindikationen (Swissmedic)
 - Vollständige Angaben zum Wirkmechanismus
 - Präklinische oder klinische Daten, die einen Nutzen bei pulmonalen arteriovenösen Malformationen belegen, einschliesslich einer Bewertung des Shunt- und Blutungsrisikos
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

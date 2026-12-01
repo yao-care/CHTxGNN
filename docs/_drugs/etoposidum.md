@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Etoposid ist in der Schweiz als Zytostatikum zugelassen. Für das gut differenzierte fetale Adenokarzinom der Lunge (well-differentiated fetal adenocarcinoma of the lung) wird eine mögliche Wirksamkeit vorhergesagt. Die Evidenz ist sehr schwach: Es liegt keine klinische Studie vor, und die einzige Publikation befasst sich mit einem verwandten, aber anderen Tumor (biphasisches Lungenblastom).
+Die Schweizer Zulassungen von Etoposid als Zytostatikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für das gut differenzierte fetale Adenokarzinom der Lunge (well-differentiated fetal adenocarcinoma of the lung) wird eine mögliche Wirksamkeit vorhergesagt. Die Evidenz ist sehr schwach: Es liegt keine klinische Studie vor, und die einzige Publikation befasst sich mit einem verwandten, aber anderen Tumor (biphasisches Lungenblastom).
+
+<!-- review:begin ch-lic-20261201e-etoposidum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Etoposid ist in der Schweiz als Zytostatikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-etoposidum-1 -->
 
 ---
 
@@ -143,6 +149,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
 | 2026-12-01 | „alle drei gültig“ → Status in der Tabelle; Einzelwirkstoff bleibt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

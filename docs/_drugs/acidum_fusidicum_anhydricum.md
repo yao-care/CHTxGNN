@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Fusidinsäure ist ein Antibiotikum, das in der Schweiz in Cremes, Salben und Augentropfgel zugelassen ist. Die Vorhersage lautet, dass es bei Expositionskeratitis (exposure keratitis) wirksam sein könnte. Die Evidenz dafür ist sehr schwach: Es liegt nur eine Fallserie zu Augeninfektionen mit einem anderen Erreger vor, die diese Erkrankung nicht direkt untersucht.
+Fusidinsäure ist ein Antibiotikum. Die Schweizer Zulassungen in Cremes, Salben und Augentropfgel und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Vorhersage lautet, dass es bei Expositionskeratitis (exposure keratitis) wirksam sein könnte. Die Evidenz dafür ist sehr schwach: Es liegt nur eine Fallserie zu Augeninfektionen mit einem anderen Erreger vor, die diese Erkrankung nicht direkt untersucht.
+
+<!-- review:begin ch-lic-20261201e-acidum_fusidicum_anhydricum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Fusidinsäure ist ein Antibiotikum, das in der Schweiz in Cremes, Salben und Augentropfgel zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-acidum_fusidicum_anhydricum-1 -->
 
 ---
 
@@ -117,6 +123,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Die Warnhinweise und Kontraindikationen aus der Schweizer Fachinformation (derzeit nicht verfügbar)
 - Eine vollständige Beschreibung des Wirkmechanismus aus einer verlässlichen Arzneimitteldatenbank
 - Eine Prüfung, ob die zugelassene Augenzubereitung (Tropfgel) für diese Anwendung geeignet ist, einschliesslich Resistenzlage
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

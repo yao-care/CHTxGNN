@@ -40,11 +40,11 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ## Zusammenfassung
 
-Formaldehyd ist in der Schweiz als Bestandteil eines Pflasters zur Allergiediagnostik zugelassen. Ein Computermodell (TxGNN) sagt für die diffuse kutane Leishmaniose eine mögliche Wirksamkeit voraus. Diese Vorhersage beruht ausschliesslich auf einer Modellrechnung: Es gibt weder klinische Studien noch Literatur dazu, und ein Wirkmechanismus ist nicht belegt.
+Die Schweizer Zulassungen von Formaldehyd als Bestandteil eines Pflasters zur Allergiediagnostik und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Ein Computermodell (TxGNN) sagt für die diffuse kutane Leishmaniose eine mögliche Wirksamkeit voraus. Diese Vorhersage beruht ausschliesslich auf einer Modellrechnung: Es gibt weder klinische Studien noch Literatur dazu, und ein Wirkmechanismus ist nicht belegt.
 
 <!-- review:begin ch-lic-20261124c-formaldehyde-1 -->
 
-> **Prüfkorrektur (2026-11-24)**: Ursprünglich stand hier: „Formaldehyd (Handelsname Tannosynt flüssig) wird in der Schweiz zur Behandlung entzündlicher, nässender und juckender Hauterkrankungen eingesetzt. Zudem ist es Bestandteil eines Pflasters zur Allergiediagnostik.“ Korrigiert: Tannosynt flüssig (32238) enthält laut Swissmedic ein Kondensat aus Phenol, Phenolsulfonsäure, Formaldehyd und Harnstoff (Natriumsalz, ein synthetischer Gerbstoff), nicht Formaldehyd; mit Formaldehyd als Wirkstoff ist das Allergie-Testpflaster True Test (56688) erfasst. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Formaldehyd (Handelsname Tannosynt flüssig) wird in der Schweiz zur Behandlung entzündlicher, nässender und juckender Hauterkrankungen eingesetzt. Zudem ist es Bestandteil eines Pflasters zur Allergiediagnostik.“ Korrigiert: Tannosynt flüssig (32238) enthält laut Swissmedic ein Kondensat aus Phenol, Phenolsulfonsäure, Formaldehyd und Harnstoff (Natriumsalz, ein synthetischer Gerbstoff), nicht Formaldehyd; mit Formaldehyd als Wirkstoff ist das Allergie-Testpflaster True Test (56688) erfasst. Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01); Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
 
 <!-- review:end ch-lic-20261124c-formaldehyde-1 -->
 
@@ -133,7 +133,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
-| 2026-11-24 | Tannosynt flüssig (32238) enthält ein Kondensat, nicht Formaldehyd | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | Tannosynt flüssig (32238) enthält ein Kondensat, nicht Formaldehyd | Korrigiert (überarbeitet am 2026-12-01; frühere Fassung im Protokoll erhalten) | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 | 2026-11-24 | Ursprüngliche Indikation: Anwendungsgebiet von Tannosynt (Kondensat) entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 | 2026-11-24 | Hinweis: Hautanwendung bezog sich auf ein Kondensat-Präparat | Hinweis ergänzt | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
 | 2026-11-24 | Seitenbeschreibung: Anwendungsgebiet von Tannosynt (Kondensat) ersetzt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |

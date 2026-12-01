@@ -40,7 +40,13 @@ Evidenzniveau: **L4** | Vorhergesagte Indikationen: **2**
 
 ## Zusammenfassung
 
-Polymyxin B ist in der Schweiz zugelassen zur Behandlung von Augeninfektionen, infizierten Augenentzündungen und Ohrentzündungen (Otitis). Das Modell sagt voraus, dass es auch bei Bronchitis wirksam sein könnte. Die Evidenz dafür ist schwach: Es liegen keine registrierten klinischen Studien vor, und die Literatur ist indirekt und zeigt zugleich ein Sicherheitsrisiko bei Inhalation.
+Die Schweizer Zulassungen von Polymyxin B zur Behandlung von Augeninfektionen, infizierten Augenentzündungen und Ohrentzündungen (Otitis) und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt voraus, dass es auch bei Bronchitis wirksam sein könnte. Die Evidenz dafür ist schwach: Es liegen keine registrierten klinischen Studien vor, und die Literatur ist indirekt und zeigt zugleich ein Sicherheitsrisiko bei Inhalation.
+
+<!-- review:begin ch-lic-20261201e-polymyxin_b-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Polymyxin B ist in der Schweiz zugelassen zur Behandlung von Augeninfektionen, infizierten Augenentzündungen und Ohrentzündungen (Otitis).“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-polymyxin_b-1 -->
 
 ---
 
@@ -139,11 +145,12 @@ Angaben zu Warnungen und Kontraindikationen aus der Fachinformation liegen nicht
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | "Zum Wirkmechanismus liegen in den für diesen Bericht zusammengestellten Daten keine weiteren Angaben vor. Das genannte Prinzip stammt aus der Literaturbewertung" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Polymyxin B (polymyxin b sulfate) prescribing information, Xellia Pharmaceuticals USA LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b56f18c0-ef5e-4ed9-a5af-f79f3cd189b6) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

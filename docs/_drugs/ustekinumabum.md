@@ -41,7 +41,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Ustekinumab ist ein Antikörper gegen die gemeinsame p40-Untereinheit von Interleukin-12 und Interleukin-23 und in der Schweiz zugelassen. Für die Neubewertung wurde Dermatitis (dermatitis) als wichtigste vorhergesagte neue Indikation identifiziert. Die Evidenz ist begrenzt: Es gibt zwei kleine randomisierte Phase-2-Studien bei atopischer Dermatitis, deren Signal bisher bescheiden oder uneinheitlich ist.
+Ustekinumab ist ein Antikörper gegen die gemeinsame p40-Untereinheit von Interleukin-12 und Interleukin-23. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Neubewertung wurde Dermatitis (dermatitis) als wichtigste vorhergesagte neue Indikation identifiziert. Die Evidenz ist begrenzt: Es gibt zwei kleine randomisierte Phase-2-Studien bei atopischer Dermatitis, deren Signal bisher bescheiden oder uneinheitlich ist.
+
+<!-- review:begin ch-lic-20261201e-ustekinumabum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ustekinumab ist ein Antikörper gegen die gemeinsame p40-Untereinheit von Interleukin-12 und Interleukin-23 und in der Schweiz zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-ustekinumabum-1 -->
 
 ---
 
@@ -163,6 +169,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
 | 2026-12-01 | „mindestens 13; 9 gültig, 4 gelöscht“ → Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

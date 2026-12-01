@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Fluconazol ist ein Antimykotikum, das in der Schweiz mehrfach zugelassen ist. Laut Vorhersage könnte es bei der punktförmigen epithelialen Keratokonjunktivitis (punctate epithelial keratoconjunctivitis) wirksam sein. Dafür liegt bisher keine Evidenz aus Studien oder Publikationen vor; die Vorhersage beruht allein auf einem Rechenmodell.
+Fluconazol ist ein Antimykotikum. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Laut Vorhersage könnte es bei der punktförmigen epithelialen Keratokonjunktivitis (punctate epithelial keratoconjunctivitis) wirksam sein. Dafür liegt bisher keine Evidenz aus Studien oder Publikationen vor; die Vorhersage beruht allein auf einem Rechenmodell.
+
+<!-- review:begin ch-lic-20261201e-fluconazolum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Fluconazol ist ein Antimykotikum, das in der Schweiz mehrfach zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-fluconazolum-1 -->
 
 ---
 
@@ -126,6 +132,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „mindestens N Zulassungen …; alle aufgeführten gültig“ → Liste ggf. unvollständig; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

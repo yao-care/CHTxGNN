@@ -41,7 +41,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Prednisoloni pivalas ist ein Glukokortikoid-Ester, der in der Schweiz bereits im Handel ist. Es wird vorhergesagt, dass er bei kreisrundem Haarausfall (alopecia areata) wirksam sein könnte. Die Evidenz stammt aus einer kleinen randomisierten, placebokontrollierten Studie mit Prednisolon, einer Netzwerk-Metaanalyse und mehreren Übersichtsarbeiten. Studien speziell zum Pivalat-Ester fehlen.
+Prednisoloni pivalas ist ein Glukokortikoid-Ester. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es wird vorhergesagt, dass er bei kreisrundem Haarausfall (alopecia areata) wirksam sein könnte. Die Evidenz stammt aus einer kleinen randomisierten, placebokontrollierten Studie mit Prednisolon, einer Netzwerk-Metaanalyse und mehreren Übersichtsarbeiten. Studien speziell zum Pivalat-Ester fehlen.
+
+<!-- review:begin ch-lic-20261201e-prednisoloni_pivalas-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Prednisoloni pivalas ist ein Glukokortikoid-Ester, der in der Schweiz bereits im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-prednisoloni_pivalas-1 -->
 
 ---
 
@@ -136,11 +142,12 @@ Aus der Literatur zu systemischen Kortikosteroiden bei kreisrundem Haarausfall s
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-20 | "Zum Wirkmechanismus des Arzneimittels selbst liegen in den vorliegenden Daten keine eigenen Angaben vor. Die obige Darstellung beruht auf dem allgemeinen Wirkprinzip der Glukokortikoide" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

@@ -39,7 +39,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **5**
 
 ### Zusammenfassung
 
-Sunitinib ist ein Zytostatikum aus der Gruppe der Tyrosinkinase-Hemmer und in der Schweiz im Handel. Für das Liposarkom (liposarcoma) liegt ein TxGNN-Vorhersagewert von 0.9987 vor. Dazu gibt es zwei abgeschlossene Phase-II-Studien bei Sarkomen ohne GIST und eine Phase-II-Publikation mit Liposarkom-Untergruppe, jedoch keine randomisierte Studie. Die Evidenz ist daher begrenzt.
+Sunitinib ist ein Zytostatikum aus der Gruppe der Tyrosinkinase-Hemmer. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für das Liposarkom (liposarcoma) liegt ein TxGNN-Vorhersagewert von 0.9987 vor. Dazu gibt es zwei abgeschlossene Phase-II-Studien bei Sarkomen ohne GIST und eine Phase-II-Publikation mit Liposarkom-Untergruppe, jedoch keine randomisierte Studie. Die Evidenz ist daher begrenzt.
+
+<!-- review:begin ch-lic-20261201e-sunitinibum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Sunitinib ist ein Zytostatikum aus der Gruppe der Tyrosinkinase-Hemmer und in der Schweiz im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-sunitinibum-1 -->
 
 ---
 
@@ -141,11 +147,12 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

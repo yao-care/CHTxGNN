@@ -40,7 +40,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ## Zusammenfassung
 
-Dexlansoprazol ist in der Schweiz als Protonenpumpenhemmer zugelassen (Dexilant 30 mg). Laut den für diesen Bericht zusammengestellten Daten könnte es auch bei der aktiven peptischen Ulkuskrankheit wirksam sein, da die Säurehemmung die Ulkusheilung fördert. Die Evidenz besteht aus grossen Phase-3-Studien zur Refluxösophagitis, die nur indirekt auf Ulkusheilung übertragbar sind. Ulkusspezifische Endpunkte sind bisher nicht bestätigt.
+Die Schweizer Zulassungen von Dexlansoprazol als Protonenpumpenhemmer (Dexilant 30 mg) und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Laut den für diesen Bericht zusammengestellten Daten könnte es auch bei der aktiven peptischen Ulkuskrankheit wirksam sein, da die Säurehemmung die Ulkusheilung fördert. Die Evidenz besteht aus grossen Phase-3-Studien zur Refluxösophagitis, die nur indirekt auf Ulkusheilung übertragbar sind. Ulkusspezifische Endpunkte sind bisher nicht bestätigt.
+
+<!-- review:begin ch-lic-20261201e-dexlansoprazole-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Dexlansoprazol ist in der Schweiz als Protonenpumpenhemmer zugelassen (Dexilant 30 mg).“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-dexlansoprazole-1 -->
 
 ---
 
@@ -139,6 +145,19 @@ Warnhinweise und Kontraindikationen aus der Schweizer Fachinformation liegen nic
 - Endpunkte der Phase-3-Studien prüfen, insbesondere ob eine Ulkusheilung erfasst wurde
 - Ergebnisse der laufenden Studie NCT07344506 abwarten bzw. prüfen, ob sie ulkusbezogene Endpunkte enthält
 - Die Kontraindikationen aus dem Wissensgraphen (Leber, Gallenblase, Knochen) klinisch einordnen
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

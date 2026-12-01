@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **5**
 
 ### Zusammenfassung
 
-Clarithromycin ist ein Makrolid-Antibiotikum, das in der Schweiz im Handel ist. Das Rechenmodell TxGNN sagt eine mögliche Wirksamkeit bei polyklonalem Hyperviskositätssyndrom (polyclonal hyperviscosity syndrome) voraus. Diese Vorhersage ist bisher durch keine klinische Studie und keine Publikation belegt, die Evidenz beschränkt sich auf die Modellvorhersage (Evidenzniveau L5).
+Clarithromycin ist ein Makrolid-Antibiotikum. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Rechenmodell TxGNN sagt eine mögliche Wirksamkeit bei polyklonalem Hyperviskositätssyndrom (polyclonal hyperviscosity syndrome) voraus. Diese Vorhersage ist bisher durch keine klinische Studie und keine Publikation belegt, die Evidenz beschränkt sich auf die Modellvorhersage (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-clarithromycinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Clarithromycin ist ein Makrolid-Antibiotikum, das in der Schweiz im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-clarithromycinum-1 -->
 
 ---
 
@@ -98,7 +104,13 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 
 <!-- licenses:end -->
 
-Clarithromycin ist in der Schweiz im Handel. Mehrere gültige Zulassungen für Einzelpräparate sind verzeichnet, die Liste ist möglicherweise unvollständig. Die detaillierte Zulassungstabelle wird vom Programm aus den lokalen Zulassungsdaten erzeugt.
+Die Schweizer Zulassungen von Clarithromycin und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Mehrere gültige Zulassungen für Einzelpräparate sind verzeichnet, die Liste ist möglicherweise unvollständig. Die detaillierte Zulassungstabelle wird vom Programm aus den lokalen Zulassungsdaten erzeugt.
+
+<!-- review:begin ch-lic-20261201e-clarithromycinum-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Clarithromycin ist in der Schweiz im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-clarithromycinum-2 -->
 
 ---
 
@@ -126,11 +138,13 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: clarithromycin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ba216276-b0bd-420a-9e0d-090bdfcc2460) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

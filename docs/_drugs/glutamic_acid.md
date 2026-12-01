@@ -38,7 +38,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ### Zusammenfassung
 
-Glutaminsäure ist eine körpereigene Aminosäure, die in der Schweiz als Tonikum und in Präparaten zur parenteralen Ernährung zugelassen ist. Die Vorhersage lautet, dass sie bei postmenopausaler Osteoporose (postmenopausal osteoporosis) wirksam sein könnte. Dafür liegt bisher nur sehr indirekte Evidenz vor: keine klinischen Studien und keine Studie, die freie Glutaminsäure bei dieser Erkrankung beim Menschen untersucht.
+Glutaminsäure ist eine körpereigene Aminosäure. Die Schweizer Zulassungen als Tonikum und in Präparaten zur parenteralen Ernährung und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Vorhersage lautet, dass sie bei postmenopausaler Osteoporose (postmenopausal osteoporosis) wirksam sein könnte. Dafür liegt bisher nur sehr indirekte Evidenz vor: keine klinischen Studien und keine Studie, die freie Glutaminsäure bei dieser Erkrankung beim Menschen untersucht.
+
+<!-- review:begin ch-lic-20261201e-glutamic_acid-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Glutaminsäure ist eine körpereigene Aminosäure, die in der Schweiz als Tonikum und in Präparaten zur parenteralen Ernährung zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-glutamic_acid-1 -->
 
 ---
 
@@ -129,6 +135,19 @@ Angaben aus der Fachinformation zu Warnungen und Kontraindikationen liegen nicht
 - Angaben zum Wirkmechanismus aus DrugBank
 - Präklinische und klinische Studien mit freier Glutaminsäure zu Knochendichte und Calciumaufnahme
 - Eine Abklärung, ob Dosierung und Darreichungsform für diese Indikation geeignet wären
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

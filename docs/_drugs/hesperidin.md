@@ -40,7 +40,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **5**
 
 ## Zusammenfassung
 
-Hesperidin ist in der Schweiz als Venenmittel zugelassen und wird bei Ödemen und anderen Symptomen der Veneninsuffizienz sowie bei Hämorrhoiden eingesetzt. Das Vorhersagemodell schlägt es nun unter anderem für myeloproliferative Neoplasien vor. Die Evidenz dafür ist sehr schwach: Es liegt lediglich eine computergestützte Docking-Studie vor, aber keine klinische Studie und keine experimentelle Bestätigung.
+Hesperidin wird als Venenmittel bei Ödemen und anderen Symptomen der Veneninsuffizienz sowie bei Hämorrhoiden eingesetzt. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Vorhersagemodell schlägt es nun unter anderem für myeloproliferative Neoplasien vor. Die Evidenz dafür ist sehr schwach: Es liegt lediglich eine computergestützte Docking-Studie vor, aber keine klinische Studie und keine experimentelle Bestätigung.
+
+<!-- review:begin ch-lic-20261201e-hesperidin-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Hesperidin ist in der Schweiz als Venenmittel zugelassen und wird bei Ödemen und anderen Symptomen der Veneninsuffizienz sowie bei Hämorrhoiden eingesetzt.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-hesperidin-1 -->
 
 ---
 
@@ -113,6 +119,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Klärung des Wirkmechanismus aus DrugBank
 - Experimentelle Bestätigung (Zelllinien, Tiermodelle) einer Wirkung auf BCR-ABL oder andere Treiberwege
 - Prüfung, ob die aktive Form (Hesperetin statt Hesperidin) relevant ist und ob bei den erforderlichen Dosen eine ausreichende Bioverfügbarkeit erreichbar ist
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

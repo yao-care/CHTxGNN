@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **7**
 
 ### Zusammenfassung
 
-Ibuprofen ist ein entzündungshemmendes und schmerzlinderndes Arzneimittel, das in der Schweiz in mehreren Präparaten im Handel ist. Das Rechenmodell TxGNN sagt eine mögliche Wirksamkeit bei der akromesomelen Dysplasie Typ Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) voraus. Diese Vorhersage beruht allein auf dem Modell: Es liegen weder klinische Studien noch Publikationen vor (Evidenzniveau L5).
+Ibuprofen ist ein entzündungshemmendes und schmerzlinderndes Arzneimittel. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Rechenmodell TxGNN sagt eine mögliche Wirksamkeit bei der akromesomelen Dysplasie Typ Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type) voraus. Diese Vorhersage beruht allein auf dem Modell: Es liegen weder klinische Studien noch Publikationen vor (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-ibuprofenum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ibuprofen ist ein entzündungshemmendes und schmerzlinderndes Arzneimittel, das in der Schweiz in mehreren Präparaten im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-ibuprofenum-1 -->
 
 ---
 
@@ -122,6 +128,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „mindestens N Zulassungen …; alle aufgeführten gültig“ → Liste ggf. unvollständig; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

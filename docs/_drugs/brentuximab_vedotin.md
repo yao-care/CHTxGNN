@@ -40,7 +40,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Brentuximab vedotin ist ein gegen CD30 gerichtetes Antikörper-Wirkstoff-Konjugat, das in der Schweiz bei mehreren CD30-positiven Lymphomen zugelassen ist. Es könnte möglicherweise beim follikulären Lymphom (follicular lymphoma) wirksam sein, allerdings voraussichtlich nur bei CD30-exprimierenden Fällen. Die Evidenz ist begrenzt: Es liegt nur eine laufende, kleine Phase-2-Studie speziell zum follikulären Lymphom vor, Ergebnisse sind noch nicht verfügbar.
+Brentuximab vedotin ist ein gegen CD30 gerichtetes Antikörper-Wirkstoff-Konjugat. Die Schweizer Zulassungen bei mehreren CD30-positiven Lymphomen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es könnte möglicherweise beim follikulären Lymphom (follicular lymphoma) wirksam sein, allerdings voraussichtlich nur bei CD30-exprimierenden Fällen. Die Evidenz ist begrenzt: Es liegt nur eine laufende, kleine Phase-2-Studie speziell zum follikulären Lymphom vor, Ergebnisse sind noch nicht verfügbar.
+
+<!-- review:begin ch-lic-20261201e-brentuximab_vedotin-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Brentuximab vedotin ist ein gegen CD30 gerichtetes Antikörper-Wirkstoff-Konjugat, das in der Schweiz bei mehreren CD30-positiven Lymphomen zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-brentuximab_vedotin-1 -->
 
 ---
 
@@ -143,6 +149,19 @@ Für Warnhinweise und Kontraindikationen bitte die Fachinformation beachten.
 - Ergebnisse der laufenden Phase-2-Studie NCT04587687
 - Daten zur CD30-Expression beim follikulären Lymphom, um geeignete Patientengruppen zu bestimmen
 - Angaben zum Wirkmechanismus und die Warnhinweise und Kontraindikationen aus der Schweizer Fachinformation (Swissmedic) für die Sicherheitsbewertung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

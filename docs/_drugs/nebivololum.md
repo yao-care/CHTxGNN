@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ### Zusammenfassung
 
-Nebivolol ist in der Schweiz als Betablocker zugelassen. Für die maligne hypertensive Nierenerkrankung (malignant hypertensive renal disease) liegt eine rein rechnerische Vorhersage vor. Dafür gibt es weder klinische Studien noch Literatur; die Evidenz entspricht daher Niveau L5.
+Die Schweizer Zulassungen von Nebivolol als Betablocker und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die maligne hypertensive Nierenerkrankung (malignant hypertensive renal disease) liegt eine rein rechnerische Vorhersage vor. Dafür gibt es weder klinische Studien noch Literatur; die Evidenz entspricht daher Niveau L5.
+
+<!-- review:begin ch-lic-20261201e-nebivololum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Nebivolol ist in der Schweiz als Betablocker zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-nebivololum-1 -->
 
 ---
 
@@ -112,6 +118,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Die Warnhinweise und Kontraindikationen aus der Fachinformation (Swissmedic), die in den lokalen Daten fehlen und für eine Sicherheitsbewertung nötig sind
 - Angaben zum Wirkmechanismus aus einer ergänzenden Quelle (z. B. DrugBank)
 - Eine Klärung, ob eine orale Therapie in diesem akuten Krankheitsbild überhaupt sinnvoll ist
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

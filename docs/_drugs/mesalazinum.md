@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **6**
 
 ## Zusammenfassung
 
-Mesalazin ist ein entzündungshemmender Wirkstoff, der in der Schweiz in mehreren Präparaten im Handel ist. Für die angeborene Hypotrichose mit juveniler Makuladystrophie (congenital hypotrichosis with juvenile macular dystrophy) liegt ein hoher TxGNN-Vorhersagewert vor. Es gibt dafür aber weder klinische Studien noch Literatur; die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5).
+Mesalazin ist ein entzündungshemmender Wirkstoff. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die angeborene Hypotrichose mit juveniler Makuladystrophie (congenital hypotrichosis with juvenile macular dystrophy) liegt ein hoher TxGNN-Vorhersagewert vor. Es gibt dafür aber weder klinische Studien noch Literatur; die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-mesalazinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Mesalazin ist ein entzündungshemmender Wirkstoff, der in der Schweiz in mehreren Präparaten im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-mesalazinum-1 -->
 
 ## Kurzübersicht
 
@@ -106,6 +112,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Eine nachvollziehbare biologische Begründung, wie Mesalazin auf den P-Cadherin-Mangel wirken könnte
 - Präklinische oder klinische Daten zur Erkrankung
 - Die Wirkmechanismus-Daten des Arzneimittels sowie die Warnhinweise und Kontraindikationen aus der Fachinformation (Swissmedic)
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

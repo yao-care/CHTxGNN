@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Enoxaparin-Natrium ist ein niedermolekulares Heparin, das in der Schweiz als Antikoagulans zugelassen ist. Es könnte voraussichtlich bei der Thrombophilie durch Protein-C-Mangel, autosomal-rezessiv (thrombophilia due to protein C deficiency, autosomal recessive), wirksam sein. Diese Vorhersage beruht ausschliesslich auf einem Modellwert; in den zusammengestellten Daten finden sich weder klinische Studien noch Literatur dazu.
+Enoxaparin-Natrium ist ein niedermolekulares Heparin. Die Schweizer Zulassungen als Antikoagulans und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es könnte voraussichtlich bei der Thrombophilie durch Protein-C-Mangel, autosomal-rezessiv (thrombophilia due to protein C deficiency, autosomal recessive), wirksam sein. Diese Vorhersage beruht ausschliesslich auf einem Modellwert; in den zusammengestellten Daten finden sich weder klinische Studien noch Literatur dazu.
+
+<!-- review:begin ch-lic-20261201e-enoxaparinum_natricum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Enoxaparin-Natrium ist ein niedermolekulares Heparin, das in der Schweiz als Antikoagulans zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-enoxaparinum_natricum-1 -->
 
 ---
 
@@ -103,6 +109,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Ergänzung der Angaben zum Wirkmechanismus
 - Recherche zu klinischen Studien und Literatur über Heparine bei angeborenem Protein-C-Mangel
 - Beurteilung der Rolle von Enoxaparin neben dem Protein-C-Ersatz, einschliesslich Blutungsrisiko und Dosierung bei eingeschränkter Nierenfunktion
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

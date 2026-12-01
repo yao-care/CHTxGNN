@@ -10,6 +10,12 @@ reviewer 在 status 空白時以 expiry_date 判定：已過期算註銷。
 preprocess 標 license_status＝cancelled 與 swissmedic_not_listed（第一次發現的日期）；之後又出現在清單就取消標記。
 兩份清單任一份下載失敗或筆數過少時不做這個判定（維持原狀態）。
 同一許可號多個包裝取最晚的期限。
+2026-12-01（用戶決定「改新網址，狀態只看藥品清單」）：Swissmedic 網站改版，舊的 /dam/swissmedic/de/dokumente/internetlisten/… 網址全部 404。
+新列表頁 LIST_PAGE（Verzeichnisse Humanarzneimittel）上的檔名帶雜湊（/dam/jcr:<uuid>/<名>.<雜湊>.xlsx），每次從列表頁解析出最新連結
+（解析不到才試舊網址）。改版時列表頁上的「Zugelassene Arzneimittel HAM」是 2026-10-31 版，「Zugelassene Packungen」只有 2026-02-28 版：
+狀態與現行許可號以藥品清單為準（藥品清單必須下載成功，否則整個 fetch 失敗、排程不改任何頁）；包裝清單的「Stand」比藥品清單舊超過
+PACK_MAX_LAG_DAYS 天就不用（不拿舊檔判定），PACK_NOTE 記原因，摘要與 add_current_licenses.py 讀得到。
+RAW_FILE 每筆另記 src（prod＝藥品清單、pack＝包裝清單）；validate 改比「不重複許可號數」（藥品清單是劑量層級、包裝清單是包裝層級，列數不能比）。
 """
 import io
 import re
@@ -19,6 +25,12 @@ import openpyxl
 import requests
 
 RAW_FILE = "raw/swissmedic_gueltigkeit.json"
+LIST_PAGE = "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html"
+SITE = "https://www.swissmedic.ch"
+# 列表頁上的檔名（不分大小寫）：包裝清單 zugelassene-packungen-ham_…；藥品清單 Zugelassene_Arzneimittel_HAM.…（排除 -oind-、homant 等其他清單）
+PACK_RE = re.compile(r'href="(/dam/[^"]*/zugelassene[-_]packungen[-_]ham[^"/]*\.xlsx)"', re.I)
+PROD_RE = re.compile(r'href="(/dam/[^"]*/zugelassene[-_]arzneimittel[-_]ham(?:[-_]de[-_]fr)?\.[0-9a-f]{8,}\.xlsx)"', re.I)
+# 舊網址（2026-11 以前；改版後 404），列表頁解析失敗時才試
 URLS = [
     "https://www.swissmedic.ch/dam/swissmedic/de/dokumente/internetlisten/zugelassene_packungen_human.xlsx.download.xlsx/zugelassene_packungen_ham.xlsx",
     "https://www.swissmedic.ch/dam/swissmedic/de/dokumente/internetlisten/zugelassene_packungen_ham.xlsx.download.xlsx/zugelassene_packungen_ham.xlsx",
@@ -26,25 +38,91 @@ URLS = [
 PRODUCT_URLS = [
     "https://www.swissmedic.ch/dam/swissmedic/de/dokumente/internetlisten/zugelassene_arzneimittel_ham_ind.xlsx.download.xlsx/Zugelassene_Arzneimittel_HAM.xlsx",
 ]
+PACK_MAX_LAG_DAYS = 45   # 包裝清單 Stand 比藥品清單舊超過這個天數＝沒有新版，不用
+PACK_NOTE = ""           # fetch()／latest_packungen() 填：包裝清單沒用上的原因（空＝有用上）
 CURRENT: set = set()   # fetch() 填：包裝清單＋藥品清單的現行許可號；空的就不做「不在清單」判定
 MIN_CURRENT = 5000     # 現行許可號少於這個數＝下載或格式有問題，不判定
 
 
-def _download(urls=None):
+def _get(url, binary=True):
     last = None
-    for url in (urls or URLS):
-        for attempt in range(3):
-            try:
-                r = requests.get(url, timeout=180, headers={"User-Agent": "Mozilla/5.0 (compatible; TxGNN/1.0; research)"})
-                r.raise_for_status()
-                if r.content[:2] == b"PK":
-                    return r.content
-                last = RuntimeError(f"{url} 回傳的不是 xlsx")
-                break
-            except Exception as e:
-                last = e
-                time.sleep(10 * (attempt + 1))
+    for attempt in range(3):
+        try:
+            r = requests.get(url, timeout=180, headers={"User-Agent": "Mozilla/5.0 (compatible; TxGNN/1.0; research)"})
+            r.raise_for_status()
+            if not binary:
+                return r.text
+            if r.content[:2] == b"PK":
+                return r.content
+            raise RuntimeError(f"{url} 回傳的不是 xlsx")
+        except Exception as e:
+            last = e
+            time.sleep(10 * (attempt + 1))
     raise last
+
+
+_LINKS = {}
+
+
+def _links():
+    """從列表頁解析包裝清單、藥品清單的現行連結（{'pack': url, 'prod': url}；解析不到的鍵不放）"""
+    if not _LINKS:
+        try:
+            html = _get(LIST_PAGE, binary=False)
+        except Exception as e:
+            print(f"Swissmedic 列表頁讀不到，改試舊網址：{e}")
+            return {}
+        for k, rx in (("pack", PACK_RE), ("prod", PROD_RE)):
+            m = rx.findall(html)
+            if m:
+                _LINKS[k] = SITE + m[0]
+    return _LINKS
+
+
+def _download(urls=None, kind="pack"):
+    """kind＝pack／prod：先用列表頁解析出的連結，失敗再試 urls（預設舊網址）"""
+    cand = ([_links()[kind]] if kind in _links() else []) + list(urls or (URLS if kind == "pack" else PRODUCT_URLS))
+    last = None
+    for url in cand:
+        try:
+            return _get(url)
+        except Exception as e:
+            last = e
+    raise last or RuntimeError(f"找不到 {kind} 清單的下載連結")
+
+
+def stand_of(ws):
+    """清單表頭上方的「Stand / Etat au: dd.mm.yyyy」→ YYYYMMDD（找不到回空字串）"""
+    for row in ws.iter_rows(values_only=True, max_row=12):
+        for x in row or ():
+            m = re.search(r"Stand\s*/\s*Etat au:\s*(\d{1,2})\.(\d{1,2})\.(\d{4})", str(x or ""))
+            if m:
+                return f"{m.group(3)}{int(m.group(2)):02d}{int(m.group(1)):02d}"
+    return ""
+
+
+def _days(a, b):
+    import datetime as dt
+    f = lambda s: dt.date(int(s[:4]), int(s[4:6]), int(s[6:8]))
+    return (f(a) - f(b)).days
+
+
+def latest_packungen(prod_stand=None):
+    """包裝清單的 (bytes, stand)；沒有新版（Stand 比藥品清單或今天舊超過 PACK_MAX_LAG_DAYS 天）或下載失敗回 (None, 原因)"""
+    global PACK_NOTE
+    try:
+        data = _download(kind="pack")
+    except Exception as e:
+        PACK_NOTE = f"包裝清單下載失敗：{e}"
+        return None, PACK_NOTE
+    st = stand_of(openpyxl.load_workbook(io.BytesIO(data), read_only=True).active)
+    ref = prod_stand or time.strftime("%Y%m%d")
+    if not st or _days(ref, st) > PACK_MAX_LAG_DAYS:
+        PACK_NOTE = (f"Swissmedic 包裝清單（Zugelassene Packungen）沒有新版：Stand {st or '不明'}，"
+                     f"比{'藥品清單 Stand ' + ref if prod_stand else '今天'}舊超過 {PACK_MAX_LAG_DAYS} 天，不用舊檔判定")
+        return None, PACK_NOTE
+    PACK_NOTE = ""
+    return data, st
 
 
 def _day(v):
@@ -62,8 +140,7 @@ def _day(v):
     return f"{m.group(1)}{m.group(2)}{m.group(3)}" if m else None
 
 
-def fetch():
-    ws = openpyxl.load_workbook(io.BytesIO(_download()), read_only=True).active
+def _rows(ws, key_cols):
     head, out = None, []
     for row in ws.iter_rows(values_only=True):
         if head is None:
@@ -71,41 +148,43 @@ def fetch():
                 head = [str(x or "").split("\n")[0].strip().rstrip("*").strip() for x in row]
             continue
         rec = dict(zip(head, row))
-        k = str(rec.get("Zulassungs-nummer") or "").strip()
-        if k:
+        k = next((str(rec.get(c) or "").strip() for c in key_cols if rec.get(c) is not None), "")
+        if k.isdigit():
             out.append({"zulassung": k, "gueltig": _day(rec.get("Gültigkeitsdauer der Zulassung"))})
     if head is None or "Gültigkeitsdauer der Zulassung" not in head:
         raise RuntimeError(f"找不到表頭或有效期限欄：{head}")
-    in_pack = {r["zulassung"] for r in out}
-    prod = _fetch_products()
-    out += [r for r in prod if r["zulassung"] not in in_pack]  # 只在藥品清單的許可號（沒有包裝列）
+    return out
+
+
+def fetch():
+    """藥品清單（必要）＋包裝清單（有新版才用）。藥品清單下載或解析失敗就丟例外（排程不改頁）"""
+    ws = openpyxl.load_workbook(io.BytesIO(_download(kind="prod")), read_only=True).active
+    prod_stand = stand_of(ws)
+    out = [dict(r, src="prod") for r in _rows(ws, ("Zulassungs-", "Zulassungs-nummer"))]
+    print(f"Zugelassene Arzneimittel HAM：Stand {prod_stand}，{len(out)} 列、{len({r['zulassung'] for r in out})} 個許可號")
+    pack, st = latest_packungen(prod_stand)
+    if pack:
+        pr = [dict(r, src="pack") for r in _rows(openpyxl.load_workbook(io.BytesIO(pack), read_only=True).active,
+                                                  ("Zulassungs-nummer", "Zulassungs-"))]
+        print(f"Zugelassene Packungen：Stand {st}，{len(pr)} 列")
+        out = pr + out
+    else:
+        print(PACK_NOTE)
+    keys = {r["zulassung"] for r in out}
     CURRENT.clear()
-    if prod and len(in_pack | {r["zulassung"] for r in prod}) >= MIN_CURRENT:
-        CURRENT.update(in_pack | {r["zulassung"] for r in prod})
+    if len(keys) >= MIN_CURRENT:
+        CURRENT.update(keys)
     return out
 
 
 def _fetch_products():
-    """藥品層級的現行許可清單；失敗回空清單（就不做「不在清單」判定，也不補藥品清單的期限）"""
+    """（舊介面，保留給其他工具）藥品清單的 [{zulassung, gueltig}]；失敗回空清單"""
     try:
-        ws = openpyxl.load_workbook(io.BytesIO(_download(PRODUCT_URLS)), read_only=True).active
+        ws = openpyxl.load_workbook(io.BytesIO(_download(kind="prod")), read_only=True).active
+        return _rows(ws, ("Zulassungs-", "Zulassungs-nummer"))
     except Exception as e:
-        print(f"Zugelassene Arzneimittel HAM 下載失敗，不判定不在清單的許可號：{e}")
+        print(f"Zugelassene Arzneimittel HAM 下載失敗：{e}")
         return []
-    head, out = None, []
-    for row in ws.iter_rows(values_only=True):
-        if head is None:
-            if row and row[0] and str(row[0]).startswith("Zulassungs"):
-                head = [str(x or "").split("\n")[0].strip().rstrip("*").strip() for x in row]
-            continue
-        rec = dict(zip(head, row))
-        k = str(rec.get("Zulassungs-") or rec.get("Zulassungs-nummer") or "").strip()
-        if k.isdigit():
-            out.append({"zulassung": k, "gueltig": _day(rec.get("Gültigkeitsdauer der Zulassung"))})
-    if head is None or "Gültigkeitsdauer der Zulassung" not in head:
-        print(f"Zugelassene Arzneimittel HAM 找不到表頭或有效期限欄：{head}")
-        return []
-    return out
 
 
 def confirmed_absent(lid):
@@ -137,13 +216,16 @@ def preprocess(bundle):
 
 def validate(new, old):
     p = []
-    if len(new) < 8000:
-        p.append(f"只解析出 {len(new)} 個包裝，疑似格式改變")
+    keys = {r["zulassung"] for r in new}
+    if len(keys) < MIN_CURRENT:
+        p.append(f"只解析出 {len(keys)} 個許可號，疑似格式改變")
     bad = sum(1 for r in new if r["gueltig"] is None)
     if bad > 0.01 * max(1, len(new)):
         p.append(f"{bad} 筆有效期限無法解析")
-    if old and len(new) < 0.9 * len(old):
-        p.append(f"筆數 {len(new)} 比上次 {len(old)} 少超過 10%")
+    if old:
+        ok = {r["zulassung"] for r in old}
+        if len(keys) < 0.9 * len(ok):
+            p.append(f"許可號 {len(keys)} 個比上次 {len(ok)} 個少超過 10%")
     return p
 
 

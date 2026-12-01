@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Clobazam ist ein Benzodiazepin, das in der Schweiz als Anxiolytikum zugelassen ist. Es könnte möglicherweise beim fieberhaften infektionsassoziierten Epilepsiesyndrom (febrile infection-related epilepsy syndrome, FIRES) helfen, einer schweren, kaum behandelbaren Epilepsieform. Die Evidenz ist sehr schwach: Es liegen nur zwei Publikationen zu anderen Wirkstoffen vor, keine davon untersucht Clobazam direkt.
+Clobazam ist ein Benzodiazepin. Die Schweizer Zulassungen als Anxiolytikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es könnte möglicherweise beim fieberhaften infektionsassoziierten Epilepsiesyndrom (febrile infection-related epilepsy syndrome, FIRES) helfen, einer schweren, kaum behandelbaren Epilepsieform. Die Evidenz ist sehr schwach: Es liegen nur zwei Publikationen zu anderen Wirkstoffen vor, keine davon untersucht Clobazam direkt.
+
+<!-- review:begin ch-lic-20261201e-clobazamum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Clobazam ist ein Benzodiazepin, das in der Schweiz als Anxiolytikum zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-clobazamum-1 -->
 
 ---
 
@@ -115,6 +121,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Wirkmechanismus aus einer verlässlichen Arzneimitteldatenbank ergänzen
 - Gezielte Literatursuche zu Clobazam bei FIRES bzw. beim neu auftretenden refraktären Status epilepticus
 - Klinische Einschätzung, ob Clobazam als Zusatztherapie neben bestehenden Behandlungen sinnvoll sein könnte
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

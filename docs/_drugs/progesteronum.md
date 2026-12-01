@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **6**
 
 ### Zusammenfassung
 
-Progesteron ist ein körpereigenes Gestagen, das in der Schweiz in mehreren Präparaten im Handel ist. Es wird für die fibrozystische Brustkrankheit (breast fibrocystic disease) als neue Anwendung vorhergesagt. Die Evidenz ist schwach: Es gibt keine registrierten klinischen Studien und keine Studie, die Progesteron bei dieser Erkrankung direkt prüft; die Literatur besteht überwiegend aus Übersichten, Beobachtungs- und Hormonstudien.
+Progesteron ist ein körpereigenes Gestagen. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es wird für die fibrozystische Brustkrankheit (breast fibrocystic disease) als neue Anwendung vorhergesagt. Die Evidenz ist schwach: Es gibt keine registrierten klinischen Studien und keine Studie, die Progesteron bei dieser Erkrankung direkt prüft; die Literatur besteht überwiegend aus Übersichten, Beobachtungs- und Hormonstudien.
+
+<!-- review:begin ch-lic-20261201e-progesteronum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Progesteron ist ein körpereigenes Gestagen, das in der Schweiz in mehreren Präparaten im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-progesteronum-1 -->
 
 ---
 
@@ -149,6 +155,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
 | 2026-12-01 | „mindestens N Zulassungen …; alle aufgeführten gültig“ → Liste ggf. unvollständig; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

@@ -38,7 +38,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **8**
 
 ## Zusammenfassung
 
-Serin ist eine Aminosäure, die in der Schweiz als Bestandteil von Infusionslösungen zur parenteralen Ernährung und in einer Peritonealdialyselösung zugelassen ist. Das Vorhersagemodell TxGNN schlägt als neue Indikation die familiäre viszerale Myopathie vor, mit einem sehr hohen Vorhersagewert. Dafür liegen jedoch weder klinische Studien noch passende Literatur vor. Die Vorhersage beruht daher allein auf dem Modell.
+Serin ist eine Aminosäure. Die Schweizer Zulassungen als Bestandteil von Infusionslösungen zur parenteralen Ernährung und in einer Peritonealdialyselösung und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Vorhersagemodell TxGNN schlägt als neue Indikation die familiäre viszerale Myopathie vor, mit einem sehr hohen Vorhersagewert. Dafür liegen jedoch weder klinische Studien noch passende Literatur vor. Die Vorhersage beruht daher allein auf dem Modell.
+
+<!-- review:begin ch-lic-20261201e-serine-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Serin ist eine Aminosäure, die in der Schweiz als Bestandteil von Infusionslösungen zur parenteralen Ernährung und in einer Peritonealdialyselösung zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-serine-1 -->
 
 ---
 
@@ -125,6 +131,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen zu Warnunge
 - Gezielte Literaturrecherche zur Aminosäure Serin bei Motilitätsstörungen des Darms, mit Ausschluss von Treffern zu Serinproteasen und Kinasen
 - Prüfung, ob ein biologisch plausibler Zusammenhang zwischen Serin-Stoffwechsel und der Funktion der glatten Darmmuskulatur besteht
 - Prüfung der Verabreichungswege, da die bestehenden Produkte nur zur Infusion oder Dialyse zugelassen sind
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

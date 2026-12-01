@@ -41,7 +41,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Bupropion ist in der Schweiz als Retardtablette im Handel. Für die vorhergesagte neue Indikation, die Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder), liegen mehrere klinische Studien vor, darunter eine abgeschlossene Phase-3-Studie mit Placebokontrolle. Hinzu kommen systematische Übersichtsarbeiten mit Netzwerk-Metaanalysen.
+Die Schweizer Zulassungen von Bupropion als Retardtablette und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die vorhergesagte neue Indikation, die Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder), liegen mehrere klinische Studien vor, darunter eine abgeschlossene Phase-3-Studie mit Placebokontrolle. Hinzu kommen systematische Übersichtsarbeiten mit Netzwerk-Metaanalysen.
+
+<!-- review:begin ch-lic-20261201e-bupropioni_hydrochloridum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Bupropion ist in der Schweiz als Retardtablette im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-bupropioni_hydrochloridum-1 -->
 
 ---
 
@@ -140,6 +146,19 @@ Aus der Fachliteratur und der Bewertung der Umwidmung ergeben sich folgende Vors
 - Ergebnisse der Phase-3-Studie NCT00048360 im Detail prüfen, einschliesslich des genauen Vergleichspräparats.
 - Wirkmechanismus aus einer Arzneimitteldatenbank ergänzen.
 - Daten für Kinder und Jugendliche separat bewerten, da dort die Evidenz begrenzt ist.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

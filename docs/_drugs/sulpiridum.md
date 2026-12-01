@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Sulpirid ist in der Schweiz als Antipsychotikum zugelassen. Für die Behandlung der retinalen Dystrophie mit oder ohne extraokuläre Anomalien (retinal dystrophy with or without extraocular anomalies) wurde es von TxGNN als mögliche neue Indikation vorhergesagt. Die Evidenz ist schwach: Es liegen nur zwei präklinische Arbeiten zu Netzhautmodellen vor, jedoch keine klinischen Studien.
+Die Schweizer Zulassungen von Sulpirid als Antipsychotikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Behandlung der retinalen Dystrophie mit oder ohne extraokuläre Anomalien (retinal dystrophy with or without extraocular anomalies) wurde es von TxGNN als mögliche neue Indikation vorhergesagt. Die Evidenz ist schwach: Es liegen nur zwei präklinische Arbeiten zu Netzhautmodellen vor, jedoch keine klinischen Studien.
+
+<!-- review:begin ch-lic-20261201e-sulpiridum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Sulpirid ist in der Schweiz als Antipsychotikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-sulpiridum-1 -->
 
 ---
 
@@ -108,6 +114,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Direkte präklinische Studien in genetisch definierten Modellen retinaler Dystrophien, die Wirkung auf Funktion und Degeneration prüfen
 - Die Warnhinweise und Kontraindikationen aus der Fachinformation von Swissmedic, bevor eine Sicherheitsbewertung möglich ist
 - Eine Klärung, welche Formen der retinalen Dystrophie für einen dopaminergen Ansatz infrage kommen
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -40,7 +40,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ## Zusammenfassung
 
-Efmoroctocog alfa ist ein rekombinanter Faktor-VIII-Fc-Fusionsproteinwirkstoff, der in der Schweiz zur Behandlung und Prophylaxe von Blutungen bei Hämophilie A zugelassen ist. Das Computermodell TxGNN sagt unter anderem eine mögliche Wirksamkeit beim Pseudo-von-Willebrand-Syndrom (Rang 1) voraus. Diese Vorhersage beruht ausschliesslich auf einem Modellwert; klinische Studien oder Literatur liegen nicht vor, und der mechanistische Zusammenhang ist schwach.
+Efmoroctocog alfa ist ein rekombinanter Faktor-VIII-Fc-Fusionsproteinwirkstoff. Die Schweizer Zulassungen zur Behandlung und Prophylaxe von Blutungen bei Hämophilie A und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Computermodell TxGNN sagt unter anderem eine mögliche Wirksamkeit beim Pseudo-von-Willebrand-Syndrom (Rang 1) voraus. Diese Vorhersage beruht ausschliesslich auf einem Modellwert; klinische Studien oder Literatur liegen nicht vor, und der mechanistische Zusammenhang ist schwach.
+
+<!-- review:begin ch-lic-20261201e-efmoroctocog_alfa-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Efmoroctocog alfa ist ein rekombinanter Faktor-VIII-Fc-Fusionsproteinwirkstoff, der in der Schweiz zur Behandlung und Prophylaxe von Blutungen bei Hämophilie A zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-efmoroctocog_alfa-1 -->
 
 ---
 
@@ -135,6 +141,19 @@ Aus mechanistischer Sicht ist bei der thrombotisch-thrombozytopenischen Purpura 
 - Eine Literatur- und Studienrecherche zu den Indikationen mit der höchsten mechanistischen Plausibilität (erworbener Faktor-VIII-Mangel, Hämophilie A mit Gefässanomalie).
 - Eine klare Krankheitsdefinition für diese beiden Indikationen, einschliesslich der Abgrenzung zu Subtypen des von-Willebrand-Syndroms.
 - Die Prüfung der Darreichungswege (Routenkompatibilität), die bisher offen ist.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **8**
 
 ### Zusammenfassung
 
-Donepezil ist in der Schweiz zugelassen und im Handel. Für die Hauptvorhersage «Psychogene Bewegungsstörungen (psychogenic movement disorders)» liegt ein hoher TxGNN-Vorhersagewert vor. Es wurden jedoch weder klinische Studien noch Publikationen gefunden, die diese Erkrankung direkt untersuchen. Die Vorhersage beruht daher allein auf einem Computermodell (Evidenzniveau L5).
+Die Schweizer Zulassungen von Donepezil und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Hauptvorhersage «Psychogene Bewegungsstörungen (psychogenic movement disorders)» liegt ein hoher TxGNN-Vorhersagewert vor. Es wurden jedoch weder klinische Studien noch Publikationen gefunden, die diese Erkrankung direkt untersuchen. Die Vorhersage beruht daher allein auf einem Computermodell (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-donepezilum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Donepezil ist in der Schweiz zugelassen und im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-donepezilum-1 -->
 
 ---
 
@@ -133,6 +139,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Aricept (donepezil hydrochloride) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e451e1-e4d7-4439-a675-c5457ba20975) |
 | 2026-12-01 | „mindestens N Zulassungen …; alle aufgeführten gültig“ → Liste ggf. unvollständig; Anzahl und Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

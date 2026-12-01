@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **7**
 
 ### Zusammenfassung
 
-Mitomycin (Mitem) ist in der Schweiz als Zytostatikum zugelassen. Die Modellvorhersage legt nahe, dass es bei einem soliden pseudopapillären Pankreaskarzinom (solid pseudopapillary carcinoma of pancreas) wirksam sein könnte. Diese Vorhersage beruht ausschliesslich auf einem Rechenmodell: Es liegen keine klinischen Studien und keine Literatur zu dieser Erkrankung vor.
+Die Schweizer Zulassungen von Mitomycin (Mitem) als Zytostatikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Modellvorhersage legt nahe, dass es bei einem soliden pseudopapillären Pankreaskarzinom (solid pseudopapillary carcinoma of pancreas) wirksam sein könnte. Diese Vorhersage beruht ausschliesslich auf einem Rechenmodell: Es liegen keine klinischen Studien und keine Literatur zu dieser Erkrankung vor.
+
+<!-- review:begin ch-lic-20261201e-mitomycinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Mitomycin (Mitem) ist in der Schweiz als Zytostatikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-mitomycinum-1 -->
 
 ---
 
@@ -123,6 +129,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Die Angaben zum Wirkmechanismus aus einer verlässlichen Arzneimittelquelle
 - Klinische oder präklinische Daten, die Mitomycin bei dieser Erkrankung direkt untersuchen
 - Eine Prüfung des Nutzens gegenüber der chirurgischen Standardbehandlung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

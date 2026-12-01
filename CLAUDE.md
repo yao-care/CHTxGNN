@@ -157,7 +157,16 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 
 用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
 - 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
-- 2026-12-01 處理：新紀錄 `ch-lic-20261201s-*` 158 筆、既有紀錄同 id 重發約 1 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。Swissmedic 網站改版，license_adapter 的下載網址 404，這次本機排程沒跑成，只以 full_check 驗收；adapter 網址待用戶決定怎麼改。
+- 2026-12-01 處理：新紀錄 `ch-lic-20261201s-*` 158 筆、既有紀錄同 id 重發約 1 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。Swissmedic 網站改版，license_adapter 的下載網址 404，當時本機排程沒跑成、只以 full_check 驗收；adapter 已於同日改新網址（見下）。
 - 部分收錄頁：逐頁掃過，沒有沒保留語的全稱或寫死張數的狀態句（「至少 N」這類保留句不動）。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+- Swissmedic 網址改版（2026-12-01 同日，用戶決定「改新網址，狀態只看藥品清單」）：舊的 /dam/swissmedic/de/dokumente/internetlisten/… 全部 404。`scripts/license_adapter.py` 改成每次從新列表頁
+  （https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html，檔名帶雜湊 /dam/jcr:<uuid>/<名>.<雜湊>.xlsx）解析最新的「Zugelassene Arzneimittel HAM」與「Zugelassene Packungen HAM」連結（解析不到才試舊網址）。
+  狀態與現行許可號以藥品清單為準（必須下載成功，否則排程不改頁）；包裝清單的 Stand 比藥品清單舊超過 45 天（PACK_MAX_LAG_DAYS）就不用、不拿舊檔判定（改版時包裝清單只有 2026-02-28 版、藥品清單是 2026-10-31 版）。
+  RAW_FILE 每筆另記 src（prod／pack），validate 改比不重複許可號數。`scripts/add_current_licenses.py --download` 沒有新版包裝清單時印出原因、exit 0 跳過（不補收、不擋排程）。
+  本機實跑每週排程：藥品清單 11,120 列、6,778 個許可號；確認已不列 70 張（跟上次相同）；狀態變動 0 筆、改頁 0、exit 0。
+- 單張許可存在句（2026-12-01 同日，用戶決定「改成指向概覽表的口徑」）：「X ist in der Schweiz (als …) zugelassen／im Handel」這類只講許可存在的句子，另寫獨立寬掃（許可／上市字樣＋Schweiz，排除程式區塊、查核框、表格列、標題）全量掃公開頁：
+  1,073 句命中，排除程式維護的 Marktstatus 列 635、文獻與試驗句、已指向概覽表的句子後 339 句；改寫 333 句（新紀錄 `ch-lic-20261201e-*` 333 筆、322 頁；`ch-lic-20261124c-formaldehyde-1`、`ch-lic-20261124b-scopolamini_butylbromidum-1` 的更正文字同 id 重發，前版存 history）。
+  寫法：「Die Schweizer Zulassungen von X (als …) und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen」，藥理分類、劑型、品名、適應症照留；待辦與說明句的「in der Schweiz zugelassenen …」改成「in den Swissmedic-Daten erfassten …」。
+  照留 4 句：過去式的歷史說法（aliskiren「zugelassen war」、chloramphenicol 兩句）、tacrolimus「verzeichneten Salben sind für die atopische Dermatitis zugelassen」（講適應症）。重掃剩這 4 句；模擬 0 句；apply --check 0；gate 通過。

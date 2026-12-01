@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Rufinamid ist ein Antiepileptikum, das in der Schweiz als Zusatztherapie bei Anfällen im Rahmen des Lennox-Gastaut-Syndroms zugelassen ist. Die Vorhersage nennt als neue Indikation den perioralen Myoklonus mit Absenzen (perioral myoclonia with absences), eine seltene genetische generalisierte Epilepsieform. Die Vorhersage stützt sich ausschliesslich auf eine Modellberechnung; für diese Erkrankung liegen weder klinische Studien noch Literatur vor.
+Rufinamid ist ein Antiepileptikum. Die Schweizer Zulassungen als Zusatztherapie bei Anfällen im Rahmen des Lennox-Gastaut-Syndroms und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Vorhersage nennt als neue Indikation den perioralen Myoklonus mit Absenzen (perioral myoclonia with absences), eine seltene genetische generalisierte Epilepsieform. Die Vorhersage stützt sich ausschliesslich auf eine Modellberechnung; für diese Erkrankung liegen weder klinische Studien noch Literatur vor.
+
+<!-- review:begin ch-lic-20261201e-rufinamidum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Rufinamid ist ein Antiepileptikum, das in der Schweiz als Zusatztherapie bei Anfällen im Rahmen des Lennox-Gastaut-Syndroms zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-rufinamidum-1 -->
 
 ---
 
@@ -101,11 +107,12 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Banzel (rufinamide) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a3fa925-1abd-458a-bd57-4ae780a1ef2d) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

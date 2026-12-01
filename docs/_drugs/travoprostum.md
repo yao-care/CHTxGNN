@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Travoprost ist ein Prostaglandin-F2α-Analogon, das als Augentropfen in der Schweiz im Handel ist. Das Modell sagt voraus, dass es bei viszeraler Kalziphylaxie (visceral calciphylaxis) wirken könnte. Dafür gibt es bisher keine Belege: Weder klinische Studien noch Publikationen untersuchen diese Erkrankung. Die Vorhersage beruht allein auf der Modellrechnung (Evidenzniveau L5).
+Travoprost ist ein Prostaglandin-F2α-Analogon. Die Schweizer Zulassungen als Augentropfen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt voraus, dass es bei viszeraler Kalziphylaxie (visceral calciphylaxis) wirken könnte. Dafür gibt es bisher keine Belege: Weder klinische Studien noch Publikationen untersuchen diese Erkrankung. Die Vorhersage beruht allein auf der Modellrechnung (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-travoprostum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Travoprost ist ein Prostaglandin-F2α-Analogon, das als Augentropfen in der Schweiz im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-travoprostum-1 -->
 
 ---
 
@@ -117,6 +123,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Die Prüfung, ob mit der vorhandenen Darreichungsform überhaupt eine therapeutisch relevante systemische Exposition erreichbar ist
 - Die Ergänzung der Wirkmechanismus-Daten (z. B. aus DrugBank)
 - Die Sicherheitsangaben aus der Swissmedic-Fachinformation (Warnhinweise und Kontraindikationen), da ohne sie keine Sicherheitsbewertung möglich ist
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ## Zusammenfassung
 
-Tolvaptan ist ein selektiver Vasopressin-V2-Rezeptor-Antagonist und in der Schweiz im Handel. Das Modell sagt eine mögliche Wirksamkeit bei der renalen-hepatischen-pankreatischen Dysplasie (renal-hepatic-pancreatic dysplasia) voraus, einer extrem seltenen Erkrankung aus dem Spektrum der Ziliopathien. Diese Vorhersage beruht allein auf dem Modell: Für diese Erkrankung gibt es weder klinische Studien noch Publikationen (Evidenzniveau L5).
+Tolvaptan ist ein selektiver Vasopressin-V2-Rezeptor-Antagonist. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt eine mögliche Wirksamkeit bei der renalen-hepatischen-pankreatischen Dysplasie (renal-hepatic-pancreatic dysplasia) voraus, einer extrem seltenen Erkrankung aus dem Spektrum der Ziliopathien. Diese Vorhersage beruht allein auf dem Modell: Für diese Erkrankung gibt es weder klinische Studien noch Publikationen (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-tolvaptanum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Tolvaptan ist ein selektiver Vasopressin-V2-Rezeptor-Antagonist und in der Schweiz im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-tolvaptanum-1 -->
 
 ---
 
@@ -117,6 +123,19 @@ Für Tolvaptan liegen in den zusammengestellten Daten keine Warnungen, Kontraind
 - Der Wirkmechanismus aus DrugBank, um die mechanistische Verbindung genauer zu analysieren.
 - Präklinische oder klinische Daten zu Tolvaptan bei renaler Ziliopathie oder zystischer Nierendysplasie.
 - Eine Machbarkeitsbeurteilung, ob bei dieser extrem seltenen Erkrankung eine Studie möglich ist, etwa über Register oder Einzelfallberichte.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

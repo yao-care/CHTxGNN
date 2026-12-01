@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Flupentixol ist in der Schweiz als Neuroleptikum im Handel. Vorhergesagt wird eine mögliche Wirksamkeit bei retinaler Dystrophie mit oder ohne extraokuläre Anomalien (retinal dystrophy with or without extraocular anomalies). Diese Vorhersage beruht allein auf einem Modellwert; es liegen weder klinische Studien noch Publikationen vor (Evidenzniveau L5).
+Die Schweizer Zulassungen von Flupentixol als Neuroleptikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Vorhergesagt wird eine mögliche Wirksamkeit bei retinaler Dystrophie mit oder ohne extraokuläre Anomalien (retinal dystrophy with or without extraocular anomalies). Diese Vorhersage beruht allein auf einem Modellwert; es liegen weder klinische Studien noch Publikationen vor (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-flupentixolum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Flupentixol ist in der Schweiz als Neuroleptikum im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-flupentixolum-1 -->
 
 ---
 
@@ -113,6 +119,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Klärung des Wirkmechanismus von Flupentixol und möglicher Bezüge zur Netzhaut
 - Präklinische oder klinische Hinweise auf eine Wirkung bei dieser Erkrankung
 - Auswertung der Fachinformation (Warnhinweise und Kontraindikationen) von Swissmedic für die Sicherheitsbewertung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

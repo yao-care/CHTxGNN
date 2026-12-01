@@ -41,7 +41,13 @@ Evidenzniveau: **L2** | Vorhergesagte Indikationen: **7**
 
 ### Zusammenfassung
 
-Docetaxel ist ein zytostatisch wirkendes Taxan, das in der Schweiz im Handel ist. Das Modell sagt für das Ewing-Sarkom (Ewing sarcoma) einen möglichen Nutzen voraus. Dafür gibt es direkte klinische Daten: mehrere Phase-II-Studien, allein und in Kombination. Sie zeigen aber höchstens eine bescheidene Wirkung.
+Docetaxel ist ein zytostatisch wirkendes Taxan. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt für das Ewing-Sarkom (Ewing sarcoma) einen möglichen Nutzen voraus. Dafür gibt es direkte klinische Daten: mehrere Phase-II-Studien, allein und in Kombination. Sie zeigen aber höchstens eine bescheidene Wirkung.
+
+<!-- review:begin ch-lic-20261201e-docetaxelum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Docetaxel ist ein zytostatisch wirkendes Taxan, das in der Schweiz im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-docetaxelum-1 -->
 
 ---
 
@@ -120,13 +126,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 
 <!-- licenses:end -->
 
-Docetaxel ist in der Schweiz im Handel. Die erfassten Zulassungen betreffen Einzelpräparate; die Zulassungen 53262 (Taxotere 20 mg) und 62120 (Helvetaxel 20 mg/1 ml) sind in den aktuellen Swissmedic-Listen nicht mehr aufgeführt. Die vorliegende Liste ist möglicherweise unvollständig.
+Die Schweizer Zulassungen von Docetaxel und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die erfassten Zulassungen betreffen Einzelpräparate; die Zulassungen 53262 (Taxotere 20 mg) und 62120 (Helvetaxel 20 mg/1 ml) sind in den aktuellen Swissmedic-Listen nicht mehr aufgeführt. Die vorliegende Liste ist möglicherweise unvollständig.
 
 <!-- review:begin ch-lic-20261124b-docetaxelum-1 -->
 
 > **Prüfkorrektur (2026-11-24)**: Ursprünglich stand hier: „Mindestens sieben Zulassungen von Einzelpräparaten sind gültig.“ Korrigiert: Die Zulassungen 53262 (Taxotere 20 mg) und 62120 (Helvetaxel 20 mg/1 ml) sind in den aktuellen Swissmedic-Listen (Stand 2026-11-17) nicht mehr aufgeführt; nicht alle erfassten Zulassungen sind gültig. Den Status aller erfassten Zulassungen zeigt die Tabelle. Quelle: [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html).
 
 <!-- review:end ch-lic-20261124b-docetaxelum-1 -->
+
+<!-- review:begin ch-lic-20261201e-docetaxelum-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Docetaxel ist in der Schweiz im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-docetaxelum-2 -->
 
 ---
 
@@ -172,6 +184,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-24 | „Mindestens sieben … gültig“ → 53262, 62120 nicht mehr aufgeführt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

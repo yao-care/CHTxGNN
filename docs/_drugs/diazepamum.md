@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Diazepam ist in der Schweiz als Arzneimittel mit mehreren gültigen Zulassungen im Handel. Für Schlaflosigkeit (insomnia (disease)) liegt ein sehr hoher TxGNN-Vorhersagewert vor, doch es wurden weder klinische Studien noch Literatur zu dieser Erkrankung gefunden. Die Evidenz beruht allein auf der Modellvorhersage (Evidenzniveau L5).
+Die Schweizer Zulassungen von Diazepam und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für Schlaflosigkeit (insomnia (disease)) liegt ein sehr hoher TxGNN-Vorhersagewert vor, doch es wurden weder klinische Studien noch Literatur zu dieser Erkrankung gefunden. Die Evidenz beruht allein auf der Modellvorhersage (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-diazepamum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Diazepam ist in der Schweiz als Arzneimittel mit mehreren gültigen Zulassungen im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-diazepamum-1 -->
 
 ---
 
@@ -116,6 +122,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Sichtung der publizierten Literatur zu Diazepam bei Schlaflosigkeit
 - Ergänzung des Wirkmechanismus aus einer Arzneimitteldatenbank
 - Bewertung von Abhängigkeitsrisiko, Beruhigung am Folgetag und der langen Wirkdauer
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

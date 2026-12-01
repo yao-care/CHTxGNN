@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ### Zusammenfassung
 
-Cabergolin ist ein Dopaminagonist, der in der Schweiz bei hyperprolaktinämischen Störungen und zur Hemmung der Milchbildung sowie früher bei der Parkinson-Therapie zugelassen ist. Die Vorhersage nennt als neue Indikation das Progerie-Kleinwuchs-pigmentierte-Nävi-Syndrom (progeria-short stature-pigmented nevi syndrome), eine äusserst seltene Erkrankung. Dafür liegen weder klinische Studien noch Publikationen vor; die Vorhersage beruht allein auf einem Modellwert.
+Cabergolin ist ein Dopaminagonist. Die Schweizer Zulassungen bei hyperprolaktinämischen Störungen und zur Hemmung der Milchbildung sowie früher bei der Parkinson-Therapie und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Vorhersage nennt als neue Indikation das Progerie-Kleinwuchs-pigmentierte-Nävi-Syndrom (progeria-short stature-pigmented nevi syndrome), eine äusserst seltene Erkrankung. Dafür liegen weder klinische Studien noch Publikationen vor; die Vorhersage beruht allein auf einem Modellwert.
+
+<!-- review:begin ch-lic-20261201e-cabergolinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Cabergolin ist ein Dopaminagonist, der in der Schweiz bei hyperprolaktinämischen Störungen und zur Hemmung der Milchbildung sowie früher bei der Parkinson-Therapie zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-cabergolinum-1 -->
 
 ---
 
@@ -110,6 +116,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Präklinische Daten oder Fallberichte zu dieser Erkrankung
 - Auswertung der Sicherheitsangaben aus der Swissmedic-Fachinformation (Warnhinweise und Kontraindikationen)
 - Ergänzung der Angaben zum Wirkmechanismus
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

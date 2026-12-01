@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Tobramycin ist ein Aminoglykosid-Antibiotikum, das in der Schweiz in mehreren Darreichungsformen zugelassen ist (Inhalation, Augentropfen, Augensalbe, Injektion). Die Datenanalyse sagt für die Expositionskeratitis (exposure keratitis) einen möglichen Nutzen voraus, vor allem zur Vorbeugung oder Behandlung bakterieller Zweitinfektionen. Die Evidenz ist sehr dünn: Es liegen keine Studien vor, die Tobramycin bei dieser Erkrankung direkt untersuchen, daher gilt Evidenzniveau L5.
+Tobramycin ist ein Aminoglykosid-Antibiotikum. Die Schweizer Zulassungen (Inhalation, Augentropfen, Augensalbe, Injektion) und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Datenanalyse sagt für die Expositionskeratitis (exposure keratitis) einen möglichen Nutzen voraus, vor allem zur Vorbeugung oder Behandlung bakterieller Zweitinfektionen. Die Evidenz ist sehr dünn: Es liegen keine Studien vor, die Tobramycin bei dieser Erkrankung direkt untersuchen, daher gilt Evidenzniveau L5.
+
+<!-- review:begin ch-lic-20261201e-tobramycinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Tobramycin ist ein Aminoglykosid-Antibiotikum, das in der Schweiz in mehreren Darreichungsformen zugelassen ist (Inhalation, Augentropfen, Augensalbe, Injektion).“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-tobramycinum-1 -->
 
 ---
 
@@ -59,7 +65,13 @@ Tobramycin ist ein Aminoglykosid-Antibiotikum, das in der Schweiz in mehreren Da
 
 ### Warum ist diese Vorhersage plausibel?
 
-Laut den Abschnitten „Mechanism of Action“ und „Microbiology“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Tobramycinum (inoffizielle Übersetzung): „Tobramycin ist ein Aminoglykosid-Antibiotikum. […] Tobramycin ist ein von Streptomyces tenebrarius produziertes Aminoglykosid-Antibiotikum. Es wirkt in erster Linie durch Störung der Proteinsynthese, was zu einer veränderten Permeabilität der Zellmembran, einer fortschreitenden Zerstörung der Zellhülle und schließlich zum Zelltod führt.“ Englischer Originalwortlaut: "Tobramycin is an aminoglycoside antibacterial. […] Tobramycin is an aminoglycoside antibacterial produced by Streptomyces tenebrarius. It acts primarily by disrupting protein synthesis leading to altered cell membrane permeability, progressive disruption of the cell envelope, and eventual cell death." ([DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a), Fassung vom 2026-04-15; abgerufen am 2026-11-19). Allgemein ist Tobramycin ein Breitspektrum-Aminoglykosid mit bekannter Wirkung gegen Pseudomonas aeruginosa und Staphylokokken, also typische Erreger von Infektionen der Augenoberfläche. In der Schweiz sind Tobramycin-Augentropfen und -Augensalbe zugelassen.
+Laut den Abschnitten „Mechanism of Action“ und „Microbiology“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Tobramycinum (inoffizielle Übersetzung): „Tobramycin ist ein Aminoglykosid-Antibiotikum. […] Tobramycin ist ein von Streptomyces tenebrarius produziertes Aminoglykosid-Antibiotikum. Es wirkt in erster Linie durch Störung der Proteinsynthese, was zu einer veränderten Permeabilität der Zellmembran, einer fortschreitenden Zerstörung der Zellhülle und schließlich zum Zelltod führt.“ Englischer Originalwortlaut: "Tobramycin is an aminoglycoside antibacterial. […] Tobramycin is an aminoglycoside antibacterial produced by Streptomyces tenebrarius. It acts primarily by disrupting protein synthesis leading to altered cell membrane permeability, progressive disruption of the cell envelope, and eventual cell death." ([DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a), Fassung vom 2026-04-15; abgerufen am 2026-11-19). Allgemein ist Tobramycin ein Breitspektrum-Aminoglykosid mit bekannter Wirkung gegen Pseudomonas aeruginosa und Staphylokokken, also typische Erreger von Infektionen der Augenoberfläche. Die Swissmedic-Daten erfassen Tobramycin-Augentropfen und -Augensalbe.
+
+<!-- review:begin ch-lic-20261201e-tobramycinum-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „In der Schweiz sind Tobramycin-Augentropfen und -Augensalbe zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-tobramycinum-2 -->
 
 Die Expositionskeratitis entsteht hauptsächlich durch Austrocknung der Hornhaut bei unvollständigem Lidschluss. Antibiotika sind hier nur relevant, um eine sekundäre bakterielle Infektion zu verhindern oder zu behandeln. Der Zusammenhang ist daher indirekt und keine Behandlung der Grunderkrankung.
 
@@ -129,11 +141,13 @@ Aus den zusammengestellten Daten ergibt sich lediglich der Hinweis, dass Aminogl
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Prämisse „in der Schweiz zugelassen“ → „in den Swissmedic-Daten erfasst“ | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

@@ -39,7 +39,13 @@ Evidenzniveau: **L4** | Vorhergesagte Indikationen: **7**
 
 ### Zusammenfassung
 
-Abatacept ist in der Schweiz als Biotechnologikum zur Behandlung rheumatischer Gelenkerkrankungen zugelassen. Für Spondylitis ankylosans (ankylosing spondylitis) liegt eine hohe Modellvorhersage vor, doch bisher gibt es nur eine kleine, unkontrollierte Pilotstudie, und Übersichtsarbeiten beschreiben Abatacept bei axialer Spondyloarthritis als nicht wirksam. Die Evidenz ist daher schwach (Niveau L4, siehe Begründung unten).
+Die Schweizer Zulassungen von Abatacept als Biotechnologikum zur Behandlung rheumatischer Gelenkerkrankungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für Spondylitis ankylosans (ankylosing spondylitis) liegt eine hohe Modellvorhersage vor, doch bisher gibt es nur eine kleine, unkontrollierte Pilotstudie, und Übersichtsarbeiten beschreiben Abatacept bei axialer Spondyloarthritis als nicht wirksam. Die Evidenz ist daher schwach (Niveau L4, siehe Begründung unten).
+
+<!-- review:begin ch-lic-20261201e-abataceptum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Abatacept ist in der Schweiz als Biotechnologikum zur Behandlung rheumatischer Gelenkerkrankungen zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-abataceptum-1 -->
 
 ---
 
@@ -125,6 +131,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Auswertung der Ergebnisse der Pilotstudien (NCT00558506 und der publizierten 24-Wochen-Studie, PMID 21415053), insbesondere zu Wirksamkeit und Sicherheit
 - Kontrollierte Daten (randomisiert, placebokontrolliert) bei Spondylitis ankylosans, falls die Pilotdaten ein Signal zeigen
 - Ergänzung der Angaben zum Wirkmechanismus sowie der Warnhinweise und Kontraindikationen aus der Schweizer Fachinformation
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

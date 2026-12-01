@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **7**
 
 ### Zusammenfassung
 
-Acetylsalicylsäure ist in der Schweiz als Schmerz- und Fiebermittel sowie als Thrombozytenaggregationshemmer zugelassen. Als neue Indikation wird atrophoderma vermiculata (atrophoderma vermiculata) vorhergesagt, eine seltene atrophische Hauterkrankung. Dafür liegen weder klinische Studien noch Publikationen vor; die Vorhersage beruht allein auf einem Computermodell (Evidenzniveau L5).
+Die Schweizer Zulassungen von Acetylsalicylsäure als Schmerz- und Fiebermittel sowie als Thrombozytenaggregationshemmer und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Als neue Indikation wird atrophoderma vermiculata (atrophoderma vermiculata) vorhergesagt, eine seltene atrophische Hauterkrankung. Dafür liegen weder klinische Studien noch Publikationen vor; die Vorhersage beruht allein auf einem Computermodell (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-acidum_acetylsalicylicum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Acetylsalicylsäure ist in der Schweiz als Schmerz- und Fiebermittel sowie als Thrombozytenaggregationshemmer zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-acidum_acetylsalicylicum-1 -->
 
 ---
 
@@ -137,6 +143,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Aspirin And Extended - Release Dipyridamole Capsules, 25 Mg / 200 Mg (aspirin and extended - release dipyridamole) prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6e652e1-b2e4-47ba-bed2-c5e902f8b8f1) |
 | 2026-12-01 | „Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle) | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

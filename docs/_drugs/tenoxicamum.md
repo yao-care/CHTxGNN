@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **8**
 
 ### Zusammenfassung
 
-Tenoxicam ist in der Schweiz als Antirheumatikum und Entzündungshemmer zugelassen. Für die Zukunft wird vom Modell als neue Indikation das Brachydaktylie-Syndaktylie-Syndrom (brachydactyly-syndactyly syndrome) vorhergesagt, eine angeborene Fehlbildung der Gliedmassen. Diese Vorhersage beruht allein auf dem Modell: Es liegen weder klinische Studien noch Publikationen vor, die diese Erkrankung untersuchen.
+Die Schweizer Zulassungen von Tenoxicam als Antirheumatikum und Entzündungshemmer und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Zukunft wird vom Modell als neue Indikation das Brachydaktylie-Syndaktylie-Syndrom (brachydactyly-syndactyly syndrome) vorhergesagt, eine angeborene Fehlbildung der Gliedmassen. Diese Vorhersage beruht allein auf dem Modell: Es liegen weder klinische Studien noch Publikationen vor, die diese Erkrankung untersuchen.
+
+<!-- review:begin ch-lic-20261201e-tenoxicamum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Tenoxicam ist in der Schweiz als Antirheumatikum und Entzündungshemmer zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-tenoxicamum-1 -->
 
 ---
 
@@ -101,6 +107,19 @@ Für die weitere Bewertung ist zudem relevant, dass bei Tenoxicam in einem Fallb
 - Ein nachvollziehbarer biologischer Zusammenhang zwischen COX-Hemmung und der Erkrankung, etwa durch präklinische Studien
 - Vollständige Angaben zum Wirkmechanismus von Tenoxicam
 - Auswertung der Fachinformation zu Warnhinweisen und Kontraindikationen
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

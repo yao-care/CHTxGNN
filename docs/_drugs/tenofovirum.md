@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 ### Zusammenfassung
 
-Tenofovir ist ein antiviraler Wirkstoff, der in der Schweiz mit mehreren gültigen Zulassungen im Handel ist. Für das feline erworbene Immunschwächesyndrom (feline acquired immunodeficiency syndrome) liegt ein sehr hoher TxGNN-Vorhersagewert vor. Die Evidenz stützt sich jedoch nur auf zwei Studien an Katzen, die zudem ein anderes Wirkstoffregime bzw. eine Kombinationstherapie untersuchten. Es gibt keine registrierten klinischen Studien.
+Tenofovir ist ein antiviraler Wirkstoff. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für das feline erworbene Immunschwächesyndrom (feline acquired immunodeficiency syndrome) liegt ein sehr hoher TxGNN-Vorhersagewert vor. Die Evidenz stützt sich jedoch nur auf zwei Studien an Katzen, die zudem ein anderes Wirkstoffregime bzw. eine Kombinationstherapie untersuchten. Es gibt keine registrierten klinischen Studien.
+
+<!-- review:begin ch-lic-20261201e-tenofovirum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Tenofovir ist ein antiviraler Wirkstoff, der in der Schweiz mit mehreren gültigen Zulassungen im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-tenofovirum-1 -->
 
 ---
 
@@ -121,6 +127,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Klärung, ob für die Fragestellung überhaupt ein humanmedizinischer Nutzen besteht, da Tenofovir bei HIV bereits eingesetzt wird
 - Ergänzung der Sicherheitsdaten aus der Fachinformation (Warnhinweise, Kontraindikationen, Wechselwirkungen)
 - Ergänzung der Angaben zum Wirkmechanismus
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

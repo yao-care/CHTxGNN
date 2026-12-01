@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Dexamethason ist ein Glucocorticoid, das in der Schweiz in mehreren Zubereitungen (Injektionslösungen, Augentropfen, intravitreales Implantat) im Handel ist. Für die Vorhersage, dass es bei Alopecia mucinosa (alopecia mucinosa) wirksam sein könnte, liegen derzeit weder klinische Studien noch Literatur vor. Die Aussage stützt sich allein auf ein Modell (Evidenzniveau L5).
+Dexamethason ist ein Glucocorticoid. Die Schweizer Zulassungen in mehreren Zubereitungen (Injektionslösungen, Augentropfen, intravitreales Implantat) und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Vorhersage, dass es bei Alopecia mucinosa (alopecia mucinosa) wirksam sein könnte, liegen derzeit weder klinische Studien noch Literatur vor. Die Aussage stützt sich allein auf ein Modell (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-dexamethasonum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Dexamethason ist ein Glucocorticoid, das in der Schweiz in mehreren Zubereitungen (Injektionslösungen, Augentropfen, intravitreales Implantat) im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-dexamethasonum-1 -->
 
 ---
 
@@ -126,7 +132,13 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Gezielte Literaturrecherche zu Kortikosteroiden (auch Dexamethason) bei Alopecia mucinosa und verwandten entzündlichen Haarfollikelerkrankungen
 - Auswertung der Fachinformationen von Swissmedic (Warnhinweise, Kontraindikationen)
 - Beschreibung des Wirkmechanismus aus einer Arzneimitteldatenbank
-- Klärung der geeigneten Darreichungsform (z. B. topisch, intraläsional oder systemisch) für die Hauterkrankung, da die in der Schweiz zugelassenen Zubereitungen vor allem Injektionslösungen und Augenpräparate sind
+- Klärung der geeigneten Darreichungsform (z. B. topisch, intraläsional oder systemisch) für die Hauterkrankung, da die in den Swissmedic-Daten erfassten Zubereitungen vor allem Injektionslösungen und Augenpräparate sind
+
+<!-- review:begin ch-lic-20261201e-dexamethasonum-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „B. topisch, intraläsional oder systemisch) für die Hauterkrankung, da die in der Schweiz zugelassenen Zubereitungen vor allem Injektionslösungen und Augenpräparate sind“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-dexamethasonum-2 -->
 
 <!-- review:begin log -->
 
@@ -137,6 +149,8 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle) | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Prämisse „in der Schweiz zugelassen“ → „in den Swissmedic-Daten erfasst“ | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Xylometazolinhydrochlorid ist ein in der Schweiz im Handel befindliches Arzneimittel zur nasalen Anwendung. Es wird für die Erkrankung der Nasenhöhle (nasal cavity disease) als neue Indikation vorhergesagt. Die Evidenz stützt sich auf einige physiologische und klinische Studien, jedoch auf keine registrierte klinische Studie und keine Studie, die die Erkrankung der Nasenhöhle als solche untersucht; das Evidenzniveau ist daher L5.
+Xylometazolinhydrochlorid ist ein Arzneimittel zur nasalen Anwendung. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es wird für die Erkrankung der Nasenhöhle (nasal cavity disease) als neue Indikation vorhergesagt. Die Evidenz stützt sich auf einige physiologische und klinische Studien, jedoch auf keine registrierte klinische Studie und keine Studie, die die Erkrankung der Nasenhöhle als solche untersucht; das Evidenzniveau ist daher L5.
+
+<!-- review:begin ch-lic-20261201e-xylometazolini_hydrochloridum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Xylometazolinhydrochlorid ist ein in der Schweiz im Handel befindliches Arzneimittel zur nasalen Anwendung.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-xylometazolini_hydrochloridum-1 -->
 
 ---
 
@@ -131,6 +137,19 @@ Aus der pharmakologischen Bewertung ergeben sich zusätzlich folgende Vorsichtsm
 - Angaben zum Wirkmechanismus aus einer pharmakologischen Datenbank (z. B. DrugBank)
 - Studien, die Xylometazolin direkt bei Erkrankungen der Nasenhöhle untersuchen
 - Klärung, ob die vorhergesagte Indikation über die bestehenden Zulassungen hinausgeht
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

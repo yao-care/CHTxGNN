@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Aciclovir ist ein antivirales Arzneimittel, das in der Schweiz in mehreren Darreichungsformen im Handel ist. Für die vorhergesagte neue Indikation, die punktförmige epitheliale Keratokonjunktivitis (punctate epithelial keratoconjunctivitis), liegt nur eine Modellvorhersage vor. Die beiden gefundenen Publikationen betreffen andere Erkrankungen (mikrosporidiale Keratokonjunktivitis, Hornhautlipidose bei AIDS); eine direkte Evidenz gibt es nicht.
+Aciclovir ist ein antivirales Arzneimittel. Die Schweizer Zulassungen in mehreren Darreichungsformen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die vorhergesagte neue Indikation, die punktförmige epitheliale Keratokonjunktivitis (punctate epithelial keratoconjunctivitis), liegt nur eine Modellvorhersage vor. Die beiden gefundenen Publikationen betreffen andere Erkrankungen (mikrosporidiale Keratokonjunktivitis, Hornhautlipidose bei AIDS); eine direkte Evidenz gibt es nicht.
+
+<!-- review:begin ch-lic-20261201e-aciclovirum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Aciclovir ist ein antivirales Arzneimittel, das in der Schweiz in mehreren Darreichungsformen im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-aciclovirum-1 -->
 
 ---
 
@@ -61,7 +67,13 @@ Aciclovir ist ein antivirales Arzneimittel, das in der Schweiz in mehreren Darre
 
 Aciclovir wird in virusinfizierten Zellen durch die virale Thymidinkinase aktiviert und hemmt anschliessend die virale DNA-Polymerase. Es wirkt deshalb vor allem gegen Herpesviren. Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Aciclovirum (inoffizielle Übersetzung): „Aciclovir ist ein synthetisches Purin-Nukleosidanalogon mit hemmender Aktivität in vitro und in vivo gegen Herpes-simplex-Virus Typ 1 (HSV-1) und Typ 2 (HSV-2) sowie gegen das Varizella-Zoster-Virus (VZV). Die hemmende Aktivität von Aciclovir ist aufgrund seiner Affinität zu dem von HSV und VZV kodierten Enzym Thymidinkinase (TK) hochselektiv.“ Englischer Originalwortlaut: "Acyclovir is a synthetic purine nucleoside analogue with in vitro and in vivo inhibitory activity against herpes simplex virus types 1 (HSV-1), 2 (HSV-2), and varicella-zoster virus (VZV). The inhibitory activity of acyclovir is highly selective due to its affinity for the enzyme thymidine kinase (TK) encoded by HSV and VZV." ([DailyMed: acyclovir prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=499c6a98-0614-4ded-8526-909942bae8a4), Fassung vom 2026-06-26; abgerufen am 2026-11-19).
 
-Eine Verbindung zur vorhergesagten Erkrankung wäre nur denkbar, wenn die Keratokonjunktivitis durch Herpesviren verursacht wird. Aciclovir-Augensalben sind in der Schweiz bereits für Herpesinfektionen des Auges zugelassen. Das allein belegt aber keinen Nutzen bei der punktförmigen epithelialen Keratokonjunktivitis.
+Eine Verbindung zur vorhergesagten Erkrankung wäre nur denkbar, wenn die Keratokonjunktivitis durch Herpesviren verursacht wird. Aciclovir-Augensalben sind in den Swissmedic-Daten für Herpesinfektionen des Auges erfasst; deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das allein belegt aber keinen Nutzen bei der punktförmigen epithelialen Keratokonjunktivitis.
+
+<!-- review:begin ch-lic-20261201e-aciclovirum-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Aciclovir-Augensalben sind in der Schweiz bereits für Herpesinfektionen des Auges zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-aciclovirum-2 -->
 
 Die gefundene Literatur stützt diesen Zusammenhang nicht. Sie betrifft Mikrosporidien (Parasiten) und eine arzneimittelbedingte Hornhautveränderung bei AIDS-Patienten, nicht herpesbedingte Erkrankungen und nicht die Wirkung von Aciclovir. Ein direkter mechanistischer Zusammenhang ist daher nicht belegt.
 
@@ -125,11 +137,13 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: acyclovir prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=499c6a98-0614-4ded-8526-909942bae8a4) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

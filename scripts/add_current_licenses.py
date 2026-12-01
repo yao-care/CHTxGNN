@@ -149,8 +149,18 @@ def map_new(new_rows, gens):
 
 
 def _download():
+    """現行包裝清單；沒有新版（Stand 比藥品清單舊太多）或下載失敗回 None，LA.PACK_NOTE 記原因（2026-12-01）"""
     import license_adapter as LA
-    return LA._download()
+    prod_stand = ""
+    try:
+        import openpyxl
+        prod_stand = LA.stand_of(openpyxl.load_workbook(io.BytesIO(LA._download(kind="prod")), read_only=True).active)
+    except Exception as e:
+        print(f"藥品清單讀不到（改以今天判斷包裝清單是否太舊）：{e}")
+    data, _ = LA.latest_packungen(prod_stand or None)
+    if data is None:
+        print(f"跳過新許可補收：{LA.PACK_NOTE}")
+    return data
 
 
 def run(xlsx_bytes, dry=False, report=None):
@@ -262,6 +272,8 @@ def main():
         data = Path(a.xlsx).read_bytes()
     elif a.download:
         data = _download()
+        if data is None:
+            sys.exit(0)   # 沒有新版包裝清單：不補收、不擋排程（2026-12-01 用戶決定不用舊檔）
         if not a.dry_run:
             CUR_COPY.write_bytes(data)
     elif CUR_COPY.exists():

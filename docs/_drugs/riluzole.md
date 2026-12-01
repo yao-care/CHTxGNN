@@ -40,7 +40,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **8**
 
 ### Zusammenfassung
 
-Riluzol ist in der Schweiz als Arzneimittel zur Behandlung der amyotrophen Lateralsklerose zugelassen. Das Modell sagt eine mögliche Wirksamkeit bei der bilateralen parasagittalen parieto-okzipitalen Polymikrogyrie (bilateral parasagittal parieto-occipital polymicrogyria) voraus. Dafür liegen keine klinischen Studien und keine Literatur vor; die Vorhersage beruht allein auf einer Modellrechnung.
+Die Schweizer Zulassungen von Riluzol als Arzneimittel zur Behandlung der amyotrophen Lateralsklerose und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt eine mögliche Wirksamkeit bei der bilateralen parasagittalen parieto-okzipitalen Polymikrogyrie (bilateral parasagittal parieto-occipital polymicrogyria) voraus. Dafür liegen keine klinischen Studien und keine Literatur vor; die Vorhersage beruht allein auf einer Modellrechnung.
+
+<!-- review:begin ch-lic-20261201e-riluzole-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Riluzol ist in der Schweiz als Arzneimittel zur Behandlung der amyotrophen Lateralsklerose zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-riluzole-1 -->
 
 ---
 
@@ -116,6 +122,18 @@ Die Fachinformation enthält die vollständigen Angaben zu Warnungen und Kontrai
 - Ergänzung des Wirkmechanismus aus einer Arzneimitteldatenbank
 - Auswertung der Fachinformation der Swissmedic zu Warnungen und Kontraindikationen
 - Bewertung der Sicherheit bei dieser meist früh betroffenen Patientengruppe
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
 
 ## Haftungsausschluss
 

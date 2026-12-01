@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 ## Zusammenfassung
 
-Centella asiatica ist in der Schweiz als homöopathisches Arzneimittel (Dercut, Tropfen zum Einnehmen) zugelassen, und zwar gemäss homöopathischem Arzneimittelbild bei ekzematischen Hautausschlägen. Das Modell sagt für Schlaflosigkeit eine mögliche Wirksamkeit voraus, ebenso für Angststörungen und Ein- und Durchschlafstörungen. Die Evidenz ist sehr gering: Für Schlaflosigkeit liegt nur eine einzige Studie an Zebrafischlarven vor, und es gibt keine registrierten klinischen Studien.
+Die Schweizer Zulassungen von Centella asiatica als homöopathisches Arzneimittel (Dercut, Tropfen zum Einnehmen), gemäss homöopathischem Arzneimittelbild bei ekzematischen Hautausschlägen, und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt für Schlaflosigkeit eine mögliche Wirksamkeit voraus, ebenso für Angststörungen und Ein- und Durchschlafstörungen. Die Evidenz ist sehr gering: Für Schlaflosigkeit liegt nur eine einzige Studie an Zebrafischlarven vor, und es gibt keine registrierten klinischen Studien.
+
+<!-- review:begin ch-lic-20261201e-centella_asiatica-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Centella asiatica ist in der Schweiz als homöopathisches Arzneimittel (Dercut, Tropfen zum Einnehmen) zugelassen, und zwar gemäss homöopathischem Arzneimittelbild bei ekzematischen Hautausschlägen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-centella_asiatica-1 -->
 
 ---
 
@@ -130,6 +136,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Prüfen, ob eine homöopathische Zubereitung (Tropfen) mit Extrakten aus den Tierstudien überhaupt vergleichbar ist, da Dosis und Standardisierung unklar sind
 - Kontrollierte klinische Studien am Menschen zu Schlaflosigkeit oder Schlafstörungen
 - Für die Nebenindikation Angst: Die vorhandene kleine Studie (2010) und die Übersichtsarbeiten kritisch bewerten, bevor eine Weiterverfolgung erwogen wird
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

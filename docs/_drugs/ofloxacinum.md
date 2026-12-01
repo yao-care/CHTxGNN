@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Ofloxacin ist ein Fluorchinolon-Antibiotikum, das in der Schweiz als Augenpräparat im Handel ist. Für die Hyperamylasämie (hyperamylasemia) liegt ein hoher TxGNN-Vorhersagewert vor, doch es gibt weder klinische Studien noch Literatur dazu. Die Vorhersage beruht damit allein auf einem Modell (Evidenzniveau L5).
+Ofloxacin ist ein Fluorchinolon-Antibiotikum. Die Schweizer Zulassungen als Augenpräparat und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Hyperamylasämie (hyperamylasemia) liegt ein hoher TxGNN-Vorhersagewert vor, doch es gibt weder klinische Studien noch Literatur dazu. Die Vorhersage beruht damit allein auf einem Modell (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-ofloxacinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ofloxacin ist ein Fluorchinolon-Antibiotikum, das in der Schweiz als Augenpräparat im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-ofloxacinum-1 -->
 
 ---
 
@@ -95,6 +101,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Ein nachvollziehbarer biologischer Wirkmechanismus
 - Sicherheitsinformationen aus der Fachinformation (Warnhinweise und Kontraindikationen fehlen in den vorliegenden Daten)
 - Prüfung der Verabreichungswege, da die zugelassenen Präparate ausschliesslich am Auge angewendet werden
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

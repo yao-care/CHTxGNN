@@ -40,7 +40,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ## Zusammenfassung
 
-Sulthiame (Ospolot) ist in der Schweiz als Antiepileptikum zugelassen. Das Modell TxGNN sagt als neue Indikation mit dem höchsten Rang das Cauda-equina-Syndrom voraus. Diese Vorhersage beruht ausschliesslich auf einer Computerberechnung: Für die vorhergesagte Indikation liegen keine klinischen Studien und keine Literatur vor (Evidenzniveau L5).
+Die Schweizer Zulassungen von Sulthiame (Ospolot) als Antiepileptikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell TxGNN sagt als neue Indikation mit dem höchsten Rang das Cauda-equina-Syndrom voraus. Diese Vorhersage beruht ausschliesslich auf einer Computerberechnung: Für die vorhergesagte Indikation liegen keine klinischen Studien und keine Literatur vor (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-sulthiame-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Sulthiame (Ospolot) ist in der Schweiz als Antiepileptikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-sulthiame-1 -->
 
 ---
 
@@ -118,6 +124,19 @@ Für die Wechselwirkungsabfrage wurden keine Einträge gefunden. Das bedeutet ni
 - Eine systematische Recherche zu klinischen Studien und Literatur zu Sulthiame beim Cauda-equina-Syndrom durchführen.
 - Die Vorhersagen mit Blick auf Duplikate (drei Einträge zum Mitralklappenprolaps) und den veralteten Begriff «neurogene Blase» bereinigen.
 - Die Kompatibilität der Darreichungswege prüfen, die derzeit offen ist.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

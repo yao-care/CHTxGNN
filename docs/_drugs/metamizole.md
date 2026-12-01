@@ -39,7 +39,13 @@ Evidenzniveau: **L4** | Vorhergesagte Indikationen: **9**
 
 ## Zusammenfassung
 
-Metamizol ist in der Schweiz als Analgetikum (Schmerzmittel) zugelassen. Das Modell sagt eine mögliche Wirksamkeit bei rheumatoider Arthritis voraus, mit einem sehr hohen Vorhersagewert. Die Vorhersage stützt sich jedoch nur auf das Modell: Es gibt keine registrierten klinischen Studien, und die gefundene Literatur befasst sich mit Sicherheit und Verschreibungsmustern, nicht mit Wirksamkeit.
+Die Schweizer Zulassungen von Metamizol als Analgetikum (Schmerzmittel) und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt eine mögliche Wirksamkeit bei rheumatoider Arthritis voraus, mit einem sehr hohen Vorhersagewert. Die Vorhersage stützt sich jedoch nur auf das Modell: Es gibt keine registrierten klinischen Studien, und die gefundene Literatur befasst sich mit Sicherheit und Verschreibungsmustern, nicht mit Wirksamkeit.
+
+<!-- review:begin ch-lic-20261201e-metamizole-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Metamizol ist in der Schweiz als Analgetikum (Schmerzmittel) zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-metamizole-1 -->
 
 ---
 
@@ -127,6 +133,19 @@ Aus der gefundenen Literatur ergeben sich folgende Hinweise:
 - Eine Bewertung des Agranulozytose-Risikos bei gleichzeitiger Methotrexat-Therapie
 
 **Hinweis zu weiteren Vorhersagen:** Unter den weiteren Vorhersagen ist die Migräne (Rang 2) mit der besten Datenlage (Evidenzniveau L3). Dazu liegen eine randomisierte Vergleichsstudie (Lysinclonixinat vs. Metamizol) und Übersichtsarbeiten vor. Sie verdient eine eigene Bewertung, auch im Hinblick auf das in einer präklinischen Studie beschriebene Risiko eines Medikamentenübergebrauchs-Kopfschmerzes.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

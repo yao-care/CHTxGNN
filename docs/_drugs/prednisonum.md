@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Prednison ist ein Glukokortikoid, das in der Schweiz als Tablette, Tablette mit veränderter Wirkstofffreisetzung und Zäpfchen im Handel ist. Es könnte voraussichtlich bei Alopecia areata (alopecia areata), einer T-Zell-vermittelten Autoimmunerkrankung des Haarfollikels, wirksam sein. Für diese Vorhersage liegen in den zusammengestellten Daten weder klinische Studien noch Publikationen vor; sie beruht allein auf der Modellvorhersage (Evidenzniveau L5).
+Prednison ist ein Glukokortikoid. Die Schweizer Zulassungen als Tablette, Tablette mit veränderter Wirkstofffreisetzung und Zäpfchen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es könnte voraussichtlich bei Alopecia areata (alopecia areata), einer T-Zell-vermittelten Autoimmunerkrankung des Haarfollikels, wirksam sein. Für diese Vorhersage liegen in den zusammengestellten Daten weder klinische Studien noch Publikationen vor; sie beruht allein auf der Modellvorhersage (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-prednisonum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Prednison ist ein Glukokortikoid, das in der Schweiz als Tablette, Tablette mit veränderter Wirkstofffreisetzung und Zäpfchen im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-prednisonum-1 -->
 
 ---
 
@@ -128,6 +134,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
 | 2026-12-01 | „Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle) | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

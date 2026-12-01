@@ -40,7 +40,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Enfortumab Vedotin (Padcev) ist ein Antikörper-Wirkstoff-Konjugat, das in der Schweiz zur Behandlung des Urothelkarzinoms zugelassen ist. Das Vorhersagemodell TxGNN schlägt Lepra als neue Indikation vor, mit einem sehr hohen Vorhersagewert. Diese Vorhersage beruht jedoch ausschliesslich auf einer Modellberechnung: Es liegen weder klinische Studien noch Literatur vor, und ein plausibler Wirkmechanismus ist nicht erkennbar.
+Enfortumab Vedotin (Padcev) ist ein Antikörper-Wirkstoff-Konjugat. Die Schweizer Zulassungen zur Behandlung des Urothelkarzinoms und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Vorhersagemodell TxGNN schlägt Lepra als neue Indikation vor, mit einem sehr hohen Vorhersagewert. Diese Vorhersage beruht jedoch ausschliesslich auf einer Modellberechnung: Es liegen weder klinische Studien noch Literatur vor, und ein plausibler Wirkmechanismus ist nicht erkennbar.
+
+<!-- review:begin ch-lic-20261201e-enfortumab_vedotin-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Enfortumab Vedotin (Padcev) ist ein Antikörper-Wirkstoff-Konjugat, das in der Schweiz zur Behandlung des Urothelkarzinoms zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-enfortumab_vedotin-1 -->
 
 ---
 
@@ -126,6 +132,19 @@ Für Warnhinweise und Kontraindikationen liegen keine verwertbaren Daten vor. Bi
 - Wirkmechanismus aus DrugBank ergänzen
 - Präklinische oder mechanistische Hinweise, die einen Zusammenhang zwischen Nectin-4-gerichteter MMAE-Abgabe und Lepra belegen
 - Prüfung, ob andere vorhergesagte Indikationen biologisch sinnvoller sind (aktuell keine mit Evidenz über Niveau L4 hinaus)
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

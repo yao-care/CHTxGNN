@@ -38,7 +38,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ## Zusammenfassung
 
-Isavuconazonium ist in der Schweiz als Antimykotikum zugelassen. Das Modell TxGNN (Deep Learning) sagt als neue Indikation Pneumocystose voraus (Vorhersagewert 0,9956). Dafür liegen weder klinische Studien noch Literatur vor, und der bekannte Wirkmechanismus spricht gegen die biologische Plausibilität. Die Vorhersage beruht allein auf einem Modell (Evidenzniveau L5).
+Die Schweizer Zulassungen von Isavuconazonium als Antimykotikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell TxGNN (Deep Learning) sagt als neue Indikation Pneumocystose voraus (Vorhersagewert 0,9956). Dafür liegen weder klinische Studien noch Literatur vor, und der bekannte Wirkmechanismus spricht gegen die biologische Plausibilität. Die Vorhersage beruht allein auf einem Modell (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-isavuconazonium-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Isavuconazonium ist in der Schweiz als Antimykotikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-isavuconazonium-1 -->
 
 Hinweis: Die zweite Vorhersage, Myzetom (Rang 2), ist plausibler und wird im Fazit als alternative Forschungsfrage genannt.
 
@@ -127,6 +133,19 @@ Warnhinweise und Kontraindikationen aus der Fachinformation liegen nicht vor. Bi
 - Ergänzung des Wirkmechanismus aus DrugBank.
 - Für das Myzetom: In-vitro-Empfindlichkeitsdaten von Madurella mycetomatis gegenüber Isavuconazol und anschliessend frühe klinische Studien.
 - Für Pneumocystose: Nur bei neuen experimentellen Hinweisen auf eine Wirksamkeit erneut prüfen.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ### Zusammenfassung
 
-Bisoprolol ist ein selektiver Beta-1-Rezeptorenblocker, der in der Schweiz in mehreren Präparaten im Handel ist. Das Modell sagt voraus, dass er bei maligner hypertensiver Nierenerkrankung (malignant hypertensive renal disease) wirksam sein könnte. Diese Vorhersage stützt sich allein auf die Modellrechnung; für diese Erkrankung liegen keine klinischen Studien und keine Literatur vor.
+Bisoprolol ist ein selektiver Beta-1-Rezeptorenblocker. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt voraus, dass er bei maligner hypertensiver Nierenerkrankung (malignant hypertensive renal disease) wirksam sein könnte. Diese Vorhersage stützt sich allein auf die Modellrechnung; für diese Erkrankung liegen keine klinischen Studien und keine Literatur vor.
+
+<!-- review:begin ch-lic-20261201e-bisoprololi_fumaras-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Bisoprolol ist ein selektiver Beta-1-Rezeptorenblocker, der in der Schweiz in mehreren Präparaten im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-bisoprololi_fumaras-1 -->
 
 ---
 
@@ -124,6 +130,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: bisoprolol fumarate prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e) |
 | 2026-11-24 | „alle gültig“ → Status in der Tabelle (65034 nicht mehr aufgeführt) | Korrigiert (überarbeitet am 2026-11-24; frühere Fassung im Protokoll erhalten) | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

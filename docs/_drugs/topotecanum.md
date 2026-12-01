@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Topotecan ist ein in der Schweiz im Handel befindliches Zytostatikum, das die Topoisomerase I hemmt. Es wird voraussichtlich auch beim weiblichen Mammakarzinom (female breast carcinoma) wirken, mit einem TxGNN-Vorhersagewert von 0,9992. Die Evidenz ist begrenzt: Es liegen nur kleine, nicht randomisierte und teils veraltete Studien vor, darunter eine Phase-II-Studie und eine Pilotstudie.
+Topotecan ist ein Zytostatikum, das die Topoisomerase I hemmt. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es wird voraussichtlich auch beim weiblichen Mammakarzinom (female breast carcinoma) wirken, mit einem TxGNN-Vorhersagewert von 0,9992. Die Evidenz ist begrenzt: Es liegen nur kleine, nicht randomisierte und teils veraltete Studien vor, darunter eine Phase-II-Studie und eine Pilotstudie.
+
+<!-- review:begin ch-lic-20261201e-topotecanum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Topotecan ist ein in der Schweiz im Handel befindliches Zytostatikum, das die Topoisomerase I hemmt.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-topotecanum-1 -->
 
 ---
 
@@ -159,6 +165,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-20 | "Für den Wirkmechanismus liegen in den zusammengestellten Daten keine eigenen Angaben vor. Die Beschreibung stützt sich auf die Fachliteratur" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Hycamtin (topotecan) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b23b46f5-c276-47f5-8bbd-940680b3f579) |
 | 2026-12-01 | „im Handel; drei gültige Zulassungen (Sandoz, Accord)“ → Einzelpräparate (Hycamtin, Topotecan Accord); Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

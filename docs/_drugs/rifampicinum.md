@@ -122,8 +122,27 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 **Um fortzufahren, wird Folgendes benötigt:**
 - Aktuelle kontrollierte Studien zu Rifampicin (z. B. als Augensalbe) bei bakterieller oder chlamydialer Bindehautentzündung.
 - Auswertung der Fachinformation auf Warnhinweise und Kontraindikationen (diese liegen derzeit nicht vor).
-- Prüfung einer geeigneten Darreichungsform für das Auge, da die in der Schweiz zugelassenen Produkte oral oder intravenös angewendet werden.
+- Prüfung einer geeigneten Darreichungsform für das Auge, da die in den Swissmedic-Daten erfassten Produkte oral oder intravenös angewendet werden.
 - Bewertung der Augenverträglichkeit.
+
+<!-- review:begin ch-lic-20261201e-rifampicinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Prüfung einer geeigneten Darreichungsform für das Auge, da die in der Schweiz zugelassenen Produkte oral oder intravenös angewendet werden.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-rifampicinum-1 -->
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Prämisse „in der Schweiz zugelassen“ → „in den Swissmedic-Daten erfasst“ | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

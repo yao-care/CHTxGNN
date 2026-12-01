@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Paliperidon ist in der Schweiz im Handel und gehört zu den Neuroleptika. Die Zulassungsangaben stehen in der Kurzübersicht. Das Modell sagt als mögliche neue Anwendung die Retinadystrophie mit oder ohne extraokulare Anomalien (retinal dystrophy with or without extraocular anomalies) voraus. Diese Vorhersage beruht allein auf dem Modell: Es gibt weder klinische Studien noch Literatur dazu (Evidenzniveau L5).
+Paliperidon gehört zu den Neuroleptika. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Zulassungsangaben stehen in der Kurzübersicht. Das Modell sagt als mögliche neue Anwendung die Retinadystrophie mit oder ohne extraokulare Anomalien (retinal dystrophy with or without extraocular anomalies) voraus. Diese Vorhersage beruht allein auf dem Modell: Es gibt weder klinische Studien noch Literatur dazu (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-paliperidonum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Paliperidon ist in der Schweiz im Handel und gehört zu den Neuroleptika.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-paliperidonum-1 -->
 
 ---
 
@@ -117,6 +123,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Präklinische oder mechanistische Hinweise, dass D2-/5-HT2A-Antagonismus für diese Netzhautdystrophie relevant ist
 - Vollständige Angaben zum Wirkmechanismus aus einer verlässlichen Arzneimittelquelle
 - Die Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation für eine Sicherheitsprüfung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ## Zusammenfassung
 
-Imiquimod ist als Creme zur Anwendung auf der Haut in der Schweiz im Handel. Vorhergesagt wird eine mögliche Wirksamkeit bei prämalignen Neoplasien (pre-malignant neoplasm). Die Evidenz besteht aus zwei klinischen Studien (eine kleine abgeschlossene Phase-3-Studie bei aktinischer Keratose, eine vorzeitig abgebrochene Phase-3-Studie bei hochgradiger zervikaler intraepithelialer Neoplasie) sowie aus Übersichtsarbeiten und Fallberichten.
+Die Schweizer Zulassungen von Imiquimod als Creme zur Anwendung auf der Haut und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Vorhergesagt wird eine mögliche Wirksamkeit bei prämalignen Neoplasien (pre-malignant neoplasm). Die Evidenz besteht aus zwei klinischen Studien (eine kleine abgeschlossene Phase-3-Studie bei aktinischer Keratose, eine vorzeitig abgebrochene Phase-3-Studie bei hochgradiger zervikaler intraepithelialer Neoplasie) sowie aus Übersichtsarbeiten und Fallberichten.
+
+<!-- review:begin ch-lic-20261201e-imiquimodum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Imiquimod ist als Creme zur Anwendung auf der Haut in der Schweiz im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-imiquimodum-1 -->
 
 ---
 
@@ -132,11 +138,12 @@ Aus der Literatur ergeben sich zusätzlich folgende Hinweise: Bei der Anwendung 
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

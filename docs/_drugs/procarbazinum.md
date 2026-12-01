@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **5**
 
 ### Zusammenfassung
 
-Procarbazin ist ein oral eingenommenes, DNA-alkylierendes Zytostatikum, das in der Schweiz zur Kombinationstherapie bei Lymphomen zugelassen ist. Für das follikuläre Lymphom (follicular lymphoma) sagt das Modell eine mögliche Wirksamkeit voraus. Die Evidenz dafür ist schwach: Es gibt nur einen Fallbericht mit zwei Patienten und indirekte Studien, daher bleibt es bei einer reinen Modellvorhersage.
+Procarbazin ist ein oral eingenommenes, DNA-alkylierendes Zytostatikum. Die Schweizer Zulassungen zur Kombinationstherapie bei Lymphomen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für das follikuläre Lymphom (follicular lymphoma) sagt das Modell eine mögliche Wirksamkeit voraus. Die Evidenz dafür ist schwach: Es gibt nur einen Fallbericht mit zwei Patienten und indirekte Studien, daher bleibt es bei einer reinen Modellvorhersage.
+
+<!-- review:begin ch-lic-20261201e-procarbazinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Procarbazin ist ein oral eingenommenes, DNA-alkylierendes Zytostatikum, das in der Schweiz zur Kombinationstherapie bei Lymphomen zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-procarbazinum-1 -->
 
 ---
 
@@ -146,11 +152,12 @@ Aus der Literatur ergeben sich zusätzliche Hinweise: Procarbazin war in Tierver
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Matulane (procarbazine hydrochloride) prescribing information, Leadiant Biosciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1aa75a3a-18c9-49e1-91a6-293d0b7da756) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

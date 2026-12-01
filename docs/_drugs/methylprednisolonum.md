@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **8**
 
 ### Zusammenfassung
 
-Methylprednisolon ist ein Glukokortikoid, das in der Schweiz in mehreren Präparaten für Injektion, Tabletten und Hautanwendung zugelassen ist. Die Vorhersage lautet, dass es bei Alopecia mucinosa (alopecia mucinosa) wirksam sein könnte. Dafür liegen keine klinischen Studien und keine Literatur vor; die Aussage beruht ausschliesslich auf einer Modellvorhersage.
+Methylprednisolon ist ein Glukokortikoid. Die Schweizer Zulassungen für Injektion, Tabletten und Hautanwendung und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Vorhersage lautet, dass es bei Alopecia mucinosa (alopecia mucinosa) wirksam sein könnte. Dafür liegen keine klinischen Studien und keine Literatur vor; die Aussage beruht ausschliesslich auf einer Modellvorhersage.
+
+<!-- review:begin ch-lic-20261201e-methylprednisolonum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Methylprednisolon ist ein Glukokortikoid, das in der Schweiz in mehreren Präparaten für Injektion, Tabletten und Hautanwendung zugelassen ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-methylprednisolonum-1 -->
 
 ---
 
@@ -103,6 +109,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Auswertung der Fachinformationen von Swissmedic (Warnhinweise und Kontraindikationen) für die Sicherheitsbewertung
 - Ergänzung des Wirkmechanismus aus einer Arzneimitteldatenbank
 - Prüfung, welche Darreichungsform (systemisch oder topisch) für diese Indikation infrage käme
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

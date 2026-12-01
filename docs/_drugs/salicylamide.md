@@ -40,7 +40,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ## Zusammenfassung
 
-Salicylamid wird in der Schweiz als Zahngel (Osa Gel dentaire) zur Behandlung von Schmerzen beim Zahnen zugelassen eingesetzt. Das Modell sagt voraus, dass es bei Rachenentzündung (Pharyngitis) wirksam sein könnte. Die Evidenz ist sehr schwach: Es gibt keine registrierten klinischen Studien, und der einzige Literaturbeleg ist ein Fallbericht aus dem Jahr 1953.
+Salicylamid wird als Zahngel (Osa Gel dentaire) zur Behandlung von Schmerzen beim Zahnen eingesetzt. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt voraus, dass es bei Rachenentzündung (Pharyngitis) wirksam sein könnte. Die Evidenz ist sehr schwach: Es gibt keine registrierten klinischen Studien, und der einzige Literaturbeleg ist ein Fallbericht aus dem Jahr 1953.
+
+<!-- review:begin ch-lic-20261201e-salicylamide-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Salicylamid wird in der Schweiz als Zahngel (Osa Gel dentaire) zur Behandlung von Schmerzen beim Zahnen zugelassen eingesetzt.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-salicylamide-1 -->
 
 ---
 
@@ -131,6 +137,19 @@ Für verbindliche Sicherheitsinformationen beachten Sie bitte die Fachinformatio
 - Es sind kontrollierte klinische Daten zur Wirksamkeit bei Halsschmerzen nötig.
 - Die Eignung der Darreichungsform (Zahngel) für eine Anwendung im Rachenraum muss geklärt werden.
 - Die Sicherheit bei Kindern muss gesondert bewertet werden.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

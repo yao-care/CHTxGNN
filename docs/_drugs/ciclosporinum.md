@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **7**
 
 ### Zusammenfassung
 
-Ciclosporin ist ein in der Schweiz im Handel befindliches Immunsuppressivum. Die vorhergesagte neue Indikation ist die chronische Granulomatose, autosomal-rezessiv (granulomatous disease, chronic, autosomal recessive). Die Evidenz ist sehr dünn: Es liegt nur eine Kohortenpublikation zur Stammzelltransplantation vor, die Ciclosporin nicht als eigenständige Therapie untersucht.
+Ciclosporin ist ein Immunsuppressivum. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die vorhergesagte neue Indikation ist die chronische Granulomatose, autosomal-rezessiv (granulomatous disease, chronic, autosomal recessive). Die Evidenz ist sehr dünn: Es liegt nur eine Kohortenpublikation zur Stammzelltransplantation vor, die Ciclosporin nicht als eigenständige Therapie untersucht.
+
+<!-- review:begin ch-lic-20261201e-ciclosporinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ciclosporin ist ein in der Schweiz im Handel befindliches Immunsuppressivum.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-ciclosporinum-1 -->
 
 ---
 
@@ -108,17 +114,25 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 **Um fortzufahren, wird Folgendes benötigt:**
 - Daten zum Wirkmechanismus und zur Sicherheit aus der Fachinformation (Warnhinweise, Kontraindikationen)
 - Studien, die Ciclosporin direkt bei chronischer Granulomatose untersuchen, oder eine Analyse, ob Ciclosporin über die GVHD-Prophylaxe hinaus einen Beitrag leistet
-- Eine Prüfung der Anwendbarkeit der in der Schweiz zugelassenen Darreichungsformen (Augentropfen, Kapseln, Trinklösung, Infusion) für diese Indikation
+- Eine Prüfung der Anwendbarkeit der in den Swissmedic-Daten erfassten Darreichungsformen (Augentropfen, Kapseln, Trinklösung, Infusion) für diese Indikation
+
+<!-- review:begin ch-lic-20261201e-ciclosporinum-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Eine Prüfung der Anwendbarkeit der in der Schweiz zugelassenen Darreichungsformen (Augentropfen, Kapseln, Trinklösung, Infusion) für diese Indikation“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-ciclosporinum-2 -->
 
 <!-- review:begin log -->
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Prämisse „in der Schweiz zugelassen“ → „in den Swissmedic-Daten erfasst“ | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

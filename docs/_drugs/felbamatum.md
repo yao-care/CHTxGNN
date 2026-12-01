@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Felbamat ist in der Schweiz als Antiepileptikum zugelassen. Für die Trigeminusnerven-Neoplasie (trigeminal nerve neoplasm) wird es als mögliche neue Anwendung vorhergesagt, doch dazu liegen weder klinische Studien noch Literatur vor. Die Vorhersage beruht allein auf einem Modellwert (Evidenzniveau L5).
+Die Schweizer Zulassungen von Felbamat als Antiepileptikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Trigeminusnerven-Neoplasie (trigeminal nerve neoplasm) wird es als mögliche neue Anwendung vorhergesagt, doch dazu liegen weder klinische Studien noch Literatur vor. Die Vorhersage beruht allein auf einem Modellwert (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-felbamatum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Felbamat ist in der Schweiz als Antiepileptikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-felbamatum-1 -->
 
 ---
 
@@ -115,6 +121,19 @@ Hinweis aus der mechanistischen Bewertung: Felbamat ist bekannt für eine Boxed 
 - Vollständige Sicherheitsangaben aus der Swissmedic-Fachinformation (Warnungen, Kontraindikationen)
 - Dokumentierter Wirkmechanismus aus einer verlässlichen Arzneimitteldatenbank
 - Klärung, ob eher ein symptomatischer Nutzen (Gesichtsschmerz) als eine Tumorwirkung gemeint ist
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

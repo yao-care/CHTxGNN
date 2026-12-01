@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Lurasidon ist in der Schweiz als Neuroleptikum zugelassen. Für die Vorhersage einer retinalen Dystrophie mit oder ohne extraokulare Anomalien (retinal dystrophy with or without extraocular anomalies) liegt ausschliesslich ein rechnerischer Modellwert vor. Es gibt weder klinische Studien noch Publikationen, die diese Erkrankung untersuchen; die Evidenz ist daher sehr schwach (Niveau L5).
+Die Schweizer Zulassungen von Lurasidon als Neuroleptikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Vorhersage einer retinalen Dystrophie mit oder ohne extraokulare Anomalien (retinal dystrophy with or without extraocular anomalies) liegt ausschliesslich ein rechnerischer Modellwert vor. Es gibt weder klinische Studien noch Publikationen, die diese Erkrankung untersuchen; die Evidenz ist daher sehr schwach (Niveau L5).
+
+<!-- review:begin ch-lic-20261201e-lurasidonum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Lurasidon ist in der Schweiz als Neuroleptikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-lurasidonum-1 -->
 
 ---
 
@@ -109,6 +115,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Ergänzung des Wirkmechanismus aus einer Arzneimitteldatenbank
 - Präklinische Daten oder Literatur, die einen Zusammenhang zwischen Lurasidon und Netzhautdystrophien belegen
 - Prüfung der Verabreichungswege und der Ähnlichkeit zur ursprünglichen Anwendung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

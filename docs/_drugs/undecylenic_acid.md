@@ -38,7 +38,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 ## Zusammenfassung
 
-Undecylensäure ist in der Schweiz als Badezusatz zur schonenden Hautreinigung zugelassen. Die Modellvorhersage legt nahe, dass sie bei der ektotrix-Infektionskrankheit (ectothrix infectious disease) wirksam sein könnte, einer Pilzinfektion des Haarschafts. Dafür liegen bislang weder klinische Studien noch Publikationen vor; die Evidenz beschränkt sich auf die Modellvorhersage.
+Die Schweizer Zulassungen von Undecylensäure als Badezusatz zur schonenden Hautreinigung und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Modellvorhersage legt nahe, dass sie bei der ektotrix-Infektionskrankheit (ectothrix infectious disease) wirksam sein könnte, einer Pilzinfektion des Haarschafts. Dafür liegen bislang weder klinische Studien noch Publikationen vor; die Evidenz beschränkt sich auf die Modellvorhersage.
+
+<!-- review:begin ch-lic-20261201e-undecylenic_acid-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Undecylensäure ist in der Schweiz als Badezusatz zur schonenden Hautreinigung zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-undecylenic_acid-1 -->
 
 ---
 
@@ -99,6 +105,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen. Zu Wechsel
 - Laborstudien (in vitro) zur Wirksamkeit gegen die relevanten Dermatophyten
 - Klärung, ob eine geeignete Darreichungsform den Haarfollikel erreichen kann
 - Klinische Studien zur Wirksamkeit und Verträglichkeit bei dieser Erkrankung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

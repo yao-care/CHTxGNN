@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **4**
 
 ### Zusammenfassung
 
-Erythromycin ist ein Makrolid-Antibiotikum, das in der Schweiz als Salbe, Gel und Lösung sowie als Infusion im Handel ist. Für die punktförmige epitheliale Keratokonjunktivitis (punctate epithelial keratoconjunctivitis) wird eine mögliche Wirksamkeit vorhergesagt. Dafür gibt es bisher keine direkte Evidenz: Es liegt nur eine Übersichtsarbeit zu einer verwandten Erkrankung vor, die Vorhersage beruht also im Wesentlichen auf dem Modell.
+Erythromycin ist ein Makrolid-Antibiotikum. Die Schweizer Zulassungen als Salbe, Gel und Lösung sowie als Infusion und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die punktförmige epitheliale Keratokonjunktivitis (punctate epithelial keratoconjunctivitis) wird eine mögliche Wirksamkeit vorhergesagt. Dafür gibt es bisher keine direkte Evidenz: Es liegt nur eine Übersichtsarbeit zu einer verwandten Erkrankung vor, die Vorhersage beruht also im Wesentlichen auf dem Modell.
+
+<!-- review:begin ch-lic-20261201e-erythromycinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Erythromycin ist ein Makrolid-Antibiotikum, das in der Schweiz als Salbe, Gel und Lösung sowie als Infusion im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-erythromycinum-1 -->
 
 ---
 
@@ -105,13 +111,33 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 **Begründung:**
 - Keine klinische Studie und keine Publikation untersucht die punktförmige epitheliale Keratokonjunktivitis direkt. Die einzige Quelle betrifft eine verwandte Erkrankung, daher gilt Evidenzniveau L5.
-- Die zugelassenen Schweizer Produkte sind für andere Anwendungen (Haut, systemische Infektionen) bestimmt, nicht für das Auge.
+- Die Schweizer Produkte in den Swissmedic-Daten sind für andere Anwendungen (Haut, systemische Infektionen) bestimmt, nicht für das Auge.
+
+<!-- review:begin ch-lic-20261201e-erythromycinum-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Die zugelassenen Schweizer Produkte sind für andere Anwendungen (Haut, systemische Infektionen) bestimmt, nicht für das Auge.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-erythromycinum-2 -->
 
 **Um fortzufahren, wird Folgendes benötigt:**
 - Klinische Daten oder Studien zu Erythromycin bei punktförmiger epithelialer Keratokonjunktivitis, mit Abgrenzung von der adenoviralen Form
 - Klärung der Darreichungsform und des Anwendungswegs für eine Augenanwendung
 - Sicherheitsangaben aus der Swissmedic-Fachinformation (Warnungen, Kontraindikationen)
 - Angaben zum Wirkmechanismus aus einer verlässlichen Quelle
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Prämisse „in der Schweiz zugelassen“ → „in den Swissmedic-Daten erfasst“ | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

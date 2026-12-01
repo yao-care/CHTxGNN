@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **5**
 
 ## Zusammenfassung
 
-Carfilzomib ist in der Schweiz als Onkologikum zugelassen. Die Vorhersage nennt als neue mögliche Anwendung CMM7 (CMM7), eine unklare Krankheitsbezeichnung, deren Zuordnung zuerst überprüft werden muss. Es gibt dafür keine klinischen Studien und keine Literatur; die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5).
+Die Schweizer Zulassungen von Carfilzomib als Onkologikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Vorhersage nennt als neue mögliche Anwendung CMM7 (CMM7), eine unklare Krankheitsbezeichnung, deren Zuordnung zuerst überprüft werden muss. Es gibt dafür keine klinischen Studien und keine Literatur; die Vorhersage beruht allein auf dem Modell (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-carfilzomibum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Carfilzomib ist in der Schweiz als Onkologikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-carfilzomibum-1 -->
 
 ---
 
@@ -115,6 +121,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Direkte präklinische oder klinische Daten zu dieser Erkrankung.
 - Sicherheitsinformationen aus der Fachinformation von Swissmedic (Warnungen und Kontraindikationen liegen nicht vor).
 - Daten zum Wirkmechanismus aus einer weiteren Quelle zur Absicherung.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

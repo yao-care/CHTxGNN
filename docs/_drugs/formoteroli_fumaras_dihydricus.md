@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Formoterol ist ein langwirksamer Beta-2-Agonist, der die Bronchien erweitert und in der Schweiz als Inhalationspräparat im Handel ist. Das Modell sagt eine mögliche Wirksamkeit bei Atemwegsfehlbildung (respiratory malformation) voraus. Diese Vorhersage beruht nur auf einer Modellberechnung (Evidenzniveau L5), denn keine der gefundenen Publikationen untersucht diese Erkrankung direkt.
+Formoterol ist ein langwirksamer Beta-2-Agonist, der die Bronchien erweitert. Die Schweizer Zulassungen als Inhalationspräparat und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt eine mögliche Wirksamkeit bei Atemwegsfehlbildung (respiratory malformation) voraus. Diese Vorhersage beruht nur auf einer Modellberechnung (Evidenzniveau L5), denn keine der gefundenen Publikationen untersucht diese Erkrankung direkt.
+
+<!-- review:begin ch-lic-20261201e-formoteroli_fumaras_dihydricus-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Formoterol ist ein langwirksamer Beta-2-Agonist, der die Bronchien erweitert und in der Schweiz als Inhalationspräparat im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-formoteroli_fumaras_dihydricus-1 -->
 
 ---
 
@@ -144,6 +150,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-20 | "Angaben zum Wirkmechanismus aus einer Arzneimitteldatenbank liegen in den Daten nicht vor. Die Einordnung stützt sich daher auf das bekannte Wirkprinzip dieser Wirkstoffklasse" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79) |
 | 2026-12-01 | „im Handel, beide gültig“ → Einzelwirkstoff-Präparate zur Inhalation; Status in der Tabelle | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

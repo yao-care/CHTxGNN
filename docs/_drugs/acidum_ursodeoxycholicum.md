@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Ursodeoxycholsäure ist eine hydrophile Gallensäure, die in der Schweiz in mehreren Präparaten im Handel ist. Das Modell sagt voraus, dass sie bei homozygoter familiärer Hypercholesterinämie (homozygous familial hypercholesterolemia) wirksam sein könnte. Dafür liegt nur ein Modellwert vor; klinische Studien oder Literatur zu dieser Erkrankung fehlen, die Evidenz ist daher sehr schwach (L5).
+Ursodeoxycholsäure ist eine hydrophile Gallensäure. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt voraus, dass sie bei homozygoter familiärer Hypercholesterinämie (homozygous familial hypercholesterolemia) wirksam sein könnte. Dafür liegt nur ein Modellwert vor; klinische Studien oder Literatur zu dieser Erkrankung fehlen, die Evidenz ist daher sehr schwach (L5).
+
+<!-- review:begin ch-lic-20261201e-acidum_ursodeoxycholicum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ursodeoxycholsäure ist eine hydrophile Gallensäure, die in der Schweiz in mehreren Präparaten im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-acidum_ursodeoxycholicum-1 -->
 
 ---
 
@@ -102,6 +108,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Ergänzung der Angaben zum Wirkmechanismus aus einer Arzneimitteldatenbank
 - Prüfung präklinischer und klinischer Daten zu Ursodeoxycholsäure bei Hypercholesterinämie
 - Bewertung, ob ein möglicher Effekt im Vergleich zu bestehenden Therapien der homozygoten familiären Hypercholesterinämie klinisch relevant wäre
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

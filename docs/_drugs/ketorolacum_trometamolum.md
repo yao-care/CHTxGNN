@@ -138,9 +138,28 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 **Um fortzufahren, wird Folgendes benötigt:**
 - Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation beschaffen und auswerten.
 - Den Wirkmechanismus aus einer Arzneimitteldatenbank bestätigen.
-- Prüfen, ob eine in der Schweiz zugelassene Darreichungsform und Verabreichungsweise für diese Anwendung geeignet ist. Eine Prüfung der Anwendungswege steht noch aus.
+- Prüfen, ob eine in den Swissmedic-Daten erfasste Darreichungsform und Verabreichungsweise für diese Anwendung geeignet ist. Eine Prüfung der Anwendungswege steht noch aus.
 - Die Studien zu Ketorolac allein im Kopfschmerzbereich vertieft auswerten, vor allem die noch nicht bewerteten Studien und Publikationen.
 - Beim Einsatz Anwendungsdauer begrenzen und die üblichen NSAID-Vorsichtsmassnahmen beachten (Nierenfunktionsstörung, Blutungsrisiko im Magen-Darm-Trakt, Herz-Kreislauf-Risiko, Schwangerschaft, gleichzeitige Blutverdünner). Bei Kindern und älteren Menschen ist die Dosis besonders sorgfältig zu wählen.
+
+<!-- review:begin ch-lic-20261201e-ketorolacum_trometamolum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Prüfen, ob eine in der Schweiz zugelassene Darreichungsform und Verabreichungsweise für diese Anwendung geeignet ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-ketorolacum_trometamolum-1 -->
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Prämisse „in der Schweiz zugelassen“ → „in den Swissmedic-Daten erfasst“ | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

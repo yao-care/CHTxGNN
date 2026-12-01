@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Acetazolamid ist in der Schweiz als Carboanhydrase-Hemmer zugelassen. Für die belastungsinduzierte maligne Hyperthermie (exercise-induced malignant hyperthermia) liegt eine rein rechnerische Vorhersage vor. Dafür gibt es weder klinische Studien noch Literatur; die Evidenz beschränkt sich auf die Modellvorhersage.
+Die Schweizer Zulassungen von Acetazolamid als Carboanhydrase-Hemmer und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die belastungsinduzierte maligne Hyperthermie (exercise-induced malignant hyperthermia) liegt eine rein rechnerische Vorhersage vor. Dafür gibt es weder klinische Studien noch Literatur; die Evidenz beschränkt sich auf die Modellvorhersage.
+
+<!-- review:begin ch-lic-20261201e-acetazolamidum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Acetazolamid ist in der Schweiz als Carboanhydrase-Hemmer zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-acetazolamidum-1 -->
 
 ---
 
@@ -112,6 +118,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Daten zum Wirkmechanismus von Acetazolamid
 - Hinweise aus präklinischen oder klinischen Studien zur belastungsinduzierten malignen Hyperthermie
 - Auswertung der Fachinformation (Warnhinweise und Kontraindikationen) für die Sicherheitsbewertung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **2**
 
 ### Zusammenfassung
 
-Econazolnitrat ist ein in der Schweiz im Handel befindliches Antimykotikum zur Anwendung auf Haut und Schleimhaut. Vorhergesagt wird eine mögliche Wirksamkeit bei der Ektothrix-Infektionskrankheit (ectothrix infectious disease), einer Pilzinfektion, bei der die Sporen die Haarschaft-Oberfläche befallen. Für diese Vorhersage liegen keine klinischen Studien und keine Literatur vor; sie stützt sich allein auf ein Rechenmodell.
+Econazolnitrat ist ein Antimykotikum zur Anwendung auf Haut und Schleimhaut. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Vorhergesagt wird eine mögliche Wirksamkeit bei der Ektothrix-Infektionskrankheit (ectothrix infectious disease), einer Pilzinfektion, bei der die Sporen die Haarschaft-Oberfläche befallen. Für diese Vorhersage liegen keine klinischen Studien und keine Literatur vor; sie stützt sich allein auf ein Rechenmodell.
+
+<!-- review:begin ch-lic-20261201e-econazoli_nitras-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Econazolnitrat ist ein in der Schweiz im Handel befindliches Antimykotikum zur Anwendung auf Haut und Schleimhaut.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-econazoli_nitras-1 -->
 
 ---
 
@@ -99,6 +105,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Die Beschreibung des Wirkmechanismus aus einer Arzneimitteldatenbank.
 - Klinische oder präklinische Daten zur Wirksamkeit bei Ektothrix-Infektionen, insbesondere zur Eindringtiefe in den Haarschaft.
 - Eine Prüfung, ob die vorhandenen Darreichungsformen für diese Indikation geeignet sind.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

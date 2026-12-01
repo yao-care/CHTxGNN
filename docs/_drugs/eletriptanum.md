@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **3**
 
 ### Zusammenfassung
 
-Eletriptan ist ein Triptan, das in der Schweiz zur Akutbehandlung von Migräneanfällen im Handel ist. Für die Vorhersage Atrophoderma vermiculata (atrophoderma vermiculata) liegt ein sehr hoher TxGNN-Wert vor, jedoch keine einzige klinische Studie und keine Publikation. Die Evidenz beschränkt sich damit auf eine reine Modellvorhersage (Evidenzniveau L5).
+Eletriptan ist ein Triptan. Die Schweizer Zulassungen zur Akutbehandlung von Migräneanfällen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Vorhersage Atrophoderma vermiculata (atrophoderma vermiculata) liegt ein sehr hoher TxGNN-Wert vor, jedoch keine einzige klinische Studie und keine Publikation. Die Evidenz beschränkt sich damit auf eine reine Modellvorhersage (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-eletriptanum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Eletriptan ist ein Triptan, das in der Schweiz zur Akutbehandlung von Migräneanfällen im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-eletriptanum-1 -->
 
 ---
 
@@ -120,6 +126,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Die Angaben zum Wirkmechanismus aus DrugBank
 - Präklinische oder klinische Daten, die eine Wirkung von Eletriptan bei Atrophoderma vermiculata direkt untersuchen
 - Eine Prüfung der Verträglichkeit von Eletriptan bei Patientinnen und Patienten mit Gefässerkrankungen, da die gefässverengende Wirkung ein Sicherheitsrisiko darstellen kann
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

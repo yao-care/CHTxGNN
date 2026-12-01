@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Ethosuximid ist in der Schweiz als Antiepileptikum zugelassen. Die Modellvorhersage nennt als mögliche neue Indikation das nephrogene Syndrom der inadäquaten Antidiurese (nephrogenic syndrome of inappropriate antidiuresis). Diese Vorhersage stützt sich ausschliesslich auf ein Rechenmodell; es liegen weder klinische Studien noch Publikationen vor.
+Die Schweizer Zulassungen von Ethosuximid als Antiepileptikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Modellvorhersage nennt als mögliche neue Indikation das nephrogene Syndrom der inadäquaten Antidiurese (nephrogenic syndrome of inappropriate antidiuresis). Diese Vorhersage stützt sich ausschliesslich auf ein Rechenmodell; es liegen weder klinische Studien noch Publikationen vor.
+
+<!-- review:begin ch-lic-20261201e-ethosuximidum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Ethosuximid ist in der Schweiz als Antiepileptikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-ethosuximidum-1 -->
 
 ---
 
@@ -96,6 +102,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Wirkmechanismus aus DrugBank
 - Literaturrecherche und präklinische Daten zu Ethosuximid und dem nephrogenen Syndrom der inadäquaten Antidiurese
 - Sicherheitsbewertung zum Risiko einer Hyponatriämie bzw. SIADH-ähnlicher Effekte
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

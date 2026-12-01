@@ -41,7 +41,13 @@ Evidenzniveau: **L3** | Vorhergesagte Indikationen: **8**
 
 ## Zusammenfassung
 
-Mercaptopurin ist ein zytostatisch wirkender Purin-Antimetabolit und in der Schweiz im Handel. Es könnte auch bei myeloischer Leukämie (myeloid leukemia) wirksam sein, was ein hoher TxGNN-Vorhersagewert nahelegt. Die Evidenz ist begrenzt (Evidenzniveau L3): Die meisten Studien betreffen die akute Promyelozytenleukämie, in der Mercaptopurin nur Teil einer Kombination ist, und direkte Daten zur akuten myeloischen Leukämie stammen aus kleinen Frühphasenstudien und älteren Berichten.
+Mercaptopurin ist ein zytostatisch wirkender Purin-Antimetabolit. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Es könnte auch bei myeloischer Leukämie (myeloid leukemia) wirksam sein, was ein hoher TxGNN-Vorhersagewert nahelegt. Die Evidenz ist begrenzt (Evidenzniveau L3): Die meisten Studien betreffen die akute Promyelozytenleukämie, in der Mercaptopurin nur Teil einer Kombination ist, und direkte Daten zur akuten myeloischen Leukämie stammen aus kleinen Frühphasenstudien und älteren Berichten.
+
+<!-- review:begin ch-lic-20261201e-mercaptopurinum_monohydricum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Mercaptopurin ist ein zytostatisch wirkender Purin-Antimetabolit und in der Schweiz im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-mercaptopurinum_monohydricum-1 -->
 
 ---
 
@@ -169,6 +175,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-20 | "Die Daten enthalten keine Angabe zum Wirkmechanismus aus einer Arzneimitteldatenbank. Die Beschreibung stützt sich auf die Mechanismusanalyse zur Vorhersage" replaced with a sourced mechanism-of-action statement | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt (überarbeitet am 2026-11-20; frühere Fassung im Protokoll erhalten) | [DailyMed: mercaptopurine prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a366cf3-91f0-4aa4-8f34-a7a27cad8f15) |
 | 2026-12-01 | „Beide Zulassungen gültig“ → entfernt | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

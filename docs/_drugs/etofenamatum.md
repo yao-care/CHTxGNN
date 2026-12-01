@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **9**
 
 ### Zusammenfassung
 
-Etofenamat ist ein Wirkstoff zur äusserlichen Anwendung (Gel, Spray, Pflaster), der in der Schweiz in mehreren Produkten im Handel ist. Für die Vorhersage von TxGNN, dass er bei Spondylitis ankylosans (ankylosing spondylitis) wirksam sein könnte, gibt es bisher nur eine Pharmakokinetik-Studie und keine Studie zur Wirksamkeit bei dieser Erkrankung. Die Vorhersage beruht damit praktisch allein auf dem Modell.
+Etofenamat ist ein Wirkstoff zur äusserlichen Anwendung (Gel, Spray, Pflaster). Die Schweizer Zulassungen in mehreren Produkten und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Vorhersage von TxGNN, dass er bei Spondylitis ankylosans (ankylosing spondylitis) wirksam sein könnte, gibt es bisher nur eine Pharmakokinetik-Studie und keine Studie zur Wirksamkeit bei dieser Erkrankung. Die Vorhersage beruht damit praktisch allein auf dem Modell.
+
+<!-- review:begin ch-lic-20261201e-etofenamatum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Etofenamat ist ein Wirkstoff zur äusserlichen Anwendung (Gel, Spray, Pflaster), der in der Schweiz in mehreren Produkten im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-etofenamatum-1 -->
 
 ---
 
@@ -118,6 +124,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Angaben zum Wirkmechanismus des Arzneimittels
 - Klinische Daten zur Wirksamkeit bei Spondylitis ankylosans, zum Beispiel aus kontrollierten Studien
 - Klärung, ob eine äusserlich angewendete Form bei dieser Erkrankung überhaupt ausreichend wirkt, da sie vor allem die Wirbelsäule und Kreuz-Darmbein-Gelenke betrifft
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

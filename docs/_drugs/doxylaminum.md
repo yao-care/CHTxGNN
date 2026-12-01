@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Doxylamin ist ein Antihistaminikum der ersten Generation, das in der Schweiz als Arzneimittel im Handel ist. Für die Vorhersage einer Erkrankung der Nasenhöhle (nasal cavity disease) liegt ein hoher Modellwert vor. Es gibt jedoch keine klinischen Studien und keine Literatur dazu, die Evidenz beschränkt sich daher auf die reine Modellvorhersage (Evidenzniveau L5).
+Doxylamin ist ein Antihistaminikum der ersten Generation. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Vorhersage einer Erkrankung der Nasenhöhle (nasal cavity disease) liegt ein hoher Modellwert vor. Es gibt jedoch keine klinischen Studien und keine Literatur dazu, die Evidenz beschränkt sich daher auf die reine Modellvorhersage (Evidenzniveau L5).
+
+<!-- review:begin ch-lic-20261201e-doxylaminum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Doxylamin ist ein Antihistaminikum der ersten Generation, das in der Schweiz als Arzneimittel im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-doxylaminum-1 -->
 
 ---
 
@@ -106,6 +112,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Wirkmechanismus aus einer Arzneimitteldatenbank (z. B. DrugBank) ergänzen
 - Konkretisierung der Zielindikation (z. B. allergische Rhinitis) und Suche nach klinischen Studien oder Publikationen, die diese Erkrankung direkt untersuchen
 - Prüfung der Darreichungsform und Applikationsweise für die vorgesehene Anwendung
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

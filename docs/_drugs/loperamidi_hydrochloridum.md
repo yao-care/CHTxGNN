@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Loperamid ist in der Schweiz als Mittel gegen Durchfall im Handel. Das Modell sagt für die akute ansteckende Bindehautentzündung (acute contagious conjunctivitis) einen hohen Vorhersagewert voraus. Dafür liegen weder klinische Studien noch Literatur vor, und es ist kein plausibler Wirkmechanismus erkennbar; die Evidenz beschränkt sich auf die Modellvorhersage (L5).
+Die Schweizer Zulassungen von Loperamid als Mittel gegen Durchfall und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt für die akute ansteckende Bindehautentzündung (acute contagious conjunctivitis) einen hohen Vorhersagewert voraus. Dafür liegen weder klinische Studien noch Literatur vor, und es ist kein plausibler Wirkmechanismus erkennbar; die Evidenz beschränkt sich auf die Modellvorhersage (L5).
+
+<!-- review:begin ch-lic-20261201e-loperamidi_hydrochloridum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Loperamid ist in der Schweiz als Mittel gegen Durchfall im Handel.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-loperamidi_hydrochloridum-1 -->
 
 ---
 
@@ -130,6 +136,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: loperamide hydrochloride prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74b9893a-18c3-4117-85c2-edab8e7b3b3b) |
 | 2026-12-01 | „Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle) | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

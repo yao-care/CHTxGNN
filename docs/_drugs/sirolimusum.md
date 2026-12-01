@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **6**
 
 ## Zusammenfassung
 
-Sirolimus ist in der Schweiz als Immunsuppressivum zugelassen. Für das Liposarkom (liposarcoma) sagt das Modell einen möglichen Nutzen voraus, gestützt auf die Hemmung des mTOR-Signalwegs, der in Weichteilsarkomen häufig aktiv ist. Die Evidenz ist gering: Es liegt keine Studie vor, die Sirolimus direkt bei Liposarkom belegt, daher gilt Evidenzniveau L5.
+Die Schweizer Zulassungen von Sirolimus als Immunsuppressivum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für das Liposarkom (liposarcoma) sagt das Modell einen möglichen Nutzen voraus, gestützt auf die Hemmung des mTOR-Signalwegs, der in Weichteilsarkomen häufig aktiv ist. Die Evidenz ist gering: Es liegt keine Studie vor, die Sirolimus direkt bei Liposarkom belegt, daher gilt Evidenzniveau L5.
+
+<!-- review:begin ch-lic-20261201e-sirolimusum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Sirolimus ist in der Schweiz als Immunsuppressivum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-sirolimusum-1 -->
 
 ---
 
@@ -104,7 +110,13 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 
 ## Zytotoxizität
 
-Sirolimus ist in der Schweiz als Immunsuppressivum zugelassen und wird hier nicht als klassisches antineoplastisches Arzneimittel eingestuft. Für eine mögliche onkologische Anwendung sind Überwachung von Blutbild sowie Leber- und Nierenfunktion sinnvoll. Weitere Angaben zur Zytotoxizität liegen nicht vor.
+Sirolimus wird als Immunsuppressivum und nicht als klassisches antineoplastisches Arzneimittel eingestuft. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für eine mögliche onkologische Anwendung sind Überwachung von Blutbild sowie Leber- und Nierenfunktion sinnvoll. Weitere Angaben zur Zytotoxizität liegen nicht vor.
+
+<!-- review:begin ch-lic-20261201e-sirolimusum-2 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Sirolimus ist in der Schweiz als Immunsuppressivum zugelassen und wird hier nicht als klassisches antineoplastisches Arzneimittel eingestuft.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-sirolimusum-2 -->
 
 ---
 
@@ -127,6 +139,20 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Fachinformation von Swissmedic mit Warnungen und Kontraindikationen
 - Angaben zum Wirkmechanismus aus einer pharmakologischen Referenzquelle
 - Idealerweise kontrollierte Studien zu Sirolimus allein bei Liposarkom
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

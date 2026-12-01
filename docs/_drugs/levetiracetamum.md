@@ -41,7 +41,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Levetiracetam ist in der Schweiz als Antiepileptikum zugelassen. Die Vorhersage lautet, dass es beim Beta-Ketothiolase-Mangel (beta-ketothiolase deficiency) wirksam sein könnte. Diese Vorhersage beruht allein auf einem Modellwert; klinische Studien oder Literatur dazu liegen nicht vor.
+Die Schweizer Zulassungen von Levetiracetam als Antiepileptikum und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Die Vorhersage lautet, dass es beim Beta-Ketothiolase-Mangel (beta-ketothiolase deficiency) wirksam sein könnte. Diese Vorhersage beruht allein auf einem Modellwert; klinische Studien oder Literatur dazu liegen nicht vor.
+
+<!-- review:begin ch-lic-20261201e-levetiracetamum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Levetiracetam ist in der Schweiz als Antiepileptikum zugelassen.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-levetiracetamum-1 -->
 
 ---
 
@@ -106,6 +112,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Eine Mechanismusanalyse, die SV2A-Wirkung und Ketolyse- bzw. Isoleucinstoffwechsel verbindet
 - Die Sicherheitsangaben aus den Fachinformationen von Swissmedic (Warnungen, Kontraindikationen)
 - Den Wirkmechanismus aus einer Arzneimitteldatenbank (z. B. DrugBank)
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

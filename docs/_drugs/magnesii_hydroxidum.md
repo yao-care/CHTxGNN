@@ -41,7 +41,13 @@ Evidenzniveau: **L3** | Vorhergesagte Indikationen: **1**
 
 ### Zusammenfassung
 
-Magnesiumhydroxid ist ein Arzneimittel, das in der Schweiz im Handel ist. Vorhergesagt wird eine mögliche Wirksamkeit bei Magenerkrankungen (stomach disease). Die Evidenz ist begrenzt (Niveau L3): Es gibt keine registrierten klinischen Studien, und die Literatur besteht überwiegend aus älteren Übersichten und Studien zu Kombinationspräparaten mit Aluminiumhydroxid. Magnesiumhydroxid allein wird kaum untersucht.
+Magnesiumhydroxid ist ein Arzneimittel. Die Schweizer Zulassungen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Vorhergesagt wird eine mögliche Wirksamkeit bei Magenerkrankungen (stomach disease). Die Evidenz ist begrenzt (Niveau L3): Es gibt keine registrierten klinischen Studien, und die Literatur besteht überwiegend aus älteren Übersichten und Studien zu Kombinationspräparaten mit Aluminiumhydroxid. Magnesiumhydroxid allein wird kaum untersucht.
+
+<!-- review:begin ch-lic-20261201e-magnesii_hydroxidum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Magnesiumhydroxid ist ein Arzneimittel, das in der Schweiz im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-magnesii_hydroxidum-1 -->
 
 ---
 
@@ -125,6 +131,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Der Wirkmechanismus von Magnesiumhydroxid aus einer zuverlässigen Quelle (z. B. DrugBank)
 - Studien, die Magnesiumhydroxid allein bei Magenerkrankungen untersuchen
 - Eine Klärung, ob die Vorhersage einen echten neuen Nutzen beschreibt oder nur eine bekannte Anwendung bestätigt
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

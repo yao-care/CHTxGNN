@@ -39,7 +39,13 @@ Evidenzniveau: **L4** | Vorhergesagte Indikationen: **7**
 
 ### Zusammenfassung
 
-Betamethason ist ein Glukokortikosteroid mit entzündungshemmender und immunsuppressiver Wirkung, das in der Schweiz in mehreren Darreichungsformen im Handel ist. Für die Behandlung der Alopecia mucinosa (alopecia mucinosa) liegt eine Vorhersage vor. Die Evidenz dafür ist sehr dünn: Es gibt keine klinischen Studien und nur eine Fallserie von 1964 mit Therapieübersicht.
+Betamethason ist ein Glukokortikosteroid mit entzündungshemmender und immunsuppressiver Wirkung. Die Schweizer Zulassungen in mehreren Darreichungsformen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für die Behandlung der Alopecia mucinosa (alopecia mucinosa) liegt eine Vorhersage vor. Die Evidenz dafür ist sehr dünn: Es gibt keine klinischen Studien und nur eine Fallserie von 1964 mit Therapieübersicht.
+
+<!-- review:begin ch-lic-20261201e-betamethasonum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Betamethason ist ein Glukokortikosteroid mit entzündungshemmender und immunsuppressiver Wirkung, das in der Schweiz in mehreren Darreichungsformen im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-betamethasonum-1 -->
 
 ---
 
@@ -113,11 +119,12 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-11-19 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66) |
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
 
 <!-- review:end log -->
 

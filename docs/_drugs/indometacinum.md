@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Indometacin ist ein nichtsteroidaler Entzündungshemmer, der in der Schweiz als Augentropfen, Kapsel und Lösung zur Anwendung auf der Haut im Handel ist. Das Modell sagt eine mögliche Wirksamkeit beim Brachydaktylie-Syndaktylie-Syndrom (brachydactyly-syndactyly syndrome) voraus, einer seltenen angeborenen Fehlbildung der Gliedmassen. Diese Vorhersage beruht allein auf dem Modell: Es gibt weder klinische Studien noch Literatur dazu, die Evidenz ist daher minimal (L5).
+Indometacin ist ein nichtsteroidaler Entzündungshemmer. Die Schweizer Zulassungen als Augentropfen, Kapsel und Lösung zur Anwendung auf der Haut und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Das Modell sagt eine mögliche Wirksamkeit beim Brachydaktylie-Syndaktylie-Syndrom (brachydactyly-syndactyly syndrome) voraus, einer seltenen angeborenen Fehlbildung der Gliedmassen. Diese Vorhersage beruht allein auf dem Modell: Es gibt weder klinische Studien noch Literatur dazu, die Evidenz ist daher minimal (L5).
+
+<!-- review:begin ch-lic-20261201e-indometacinum-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Indometacin ist ein nichtsteroidaler Entzündungshemmer, der in der Schweiz als Augentropfen, Kapsel und Lösung zur Anwendung auf der Haut im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-indometacinum-1 -->
 
 ---
 
@@ -95,6 +101,19 @@ Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Human
 - Ein nachvollziehbarer biologischer Zusammenhang zwischen COX-Hemmung und der Entstehung dieses Syndroms, etwa durch präklinische Untersuchungen.
 - Die Sicherheitsangaben aus der Fachinformation (Warnhinweise und Kontraindikationen), die in den vorliegenden Daten fehlen und vor jeder weiteren Bewertung ergänzt werden müssen.
 - Die Ergänzung des Wirkmechanismus aus einer Arzneimitteldatenbank.
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

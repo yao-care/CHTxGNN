@@ -39,7 +39,13 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **10**
 
 ### Zusammenfassung
 
-Retinolpalmitat ist eine Vitamin-A-Form, die in der Schweiz in Augensalben, Nasenölen, Multivitaminpräparaten und Infusionszusätzen im Handel ist. Für den angeborenen Prothrombinmangel (congenital prothrombin deficiency) wurde ein sehr hoher TxGNN-Vorhersagewert berechnet. Es gibt dafür jedoch weder klinische Studien noch Literatur, und ein biologischer Zusammenhang ist nicht erkennbar. Die Vorhersage beruht allein auf dem Modell.
+Retinolpalmitat ist eine Vitamin-A-Form. Die Schweizer Zulassungen in Augensalben, Nasenölen, Multivitaminpräparaten und Infusionszusätzen und deren Status zeigen die Kurzübersicht und die Tabelle bei den Marktinformationen. Für den angeborenen Prothrombinmangel (congenital prothrombin deficiency) wurde ein sehr hoher TxGNN-Vorhersagewert berechnet. Es gibt dafür jedoch weder klinische Studien noch Literatur, und ein biologischer Zusammenhang ist nicht erkennbar. Die Vorhersage beruht allein auf dem Modell.
+
+<!-- review:begin ch-lic-20261201e-retinoli_palmitas-1 -->
+
+> **Prüfkorrektur (2026-12-01)**: Ursprünglich stand hier: „Retinolpalmitat ist eine Vitamin-A-Form, die in der Schweiz in Augensalben, Nasenölen, Multivitaminpräparaten und Infusionszusätzen im Handel ist.“ Feste Angabe, dass das Arzneimittel in der Schweiz zugelassen bzw. im Handel ist, entfernt (Prüfung 2026-12-01), weil sich der Zulassungsstatus mit den wöchentlich aktualisierten Swissmedic-Daten ändern kann; Zahl und Status der Zulassungen stehen in der Kurzübersicht und in der Tabelle bei den Marktinformationen. Die übrigen Angaben des Satzes bleiben unverändert. Quelle: [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html).
+
+<!-- review:end ch-lic-20261201e-retinoli_palmitas-1 -->
 
 ---
 
@@ -107,6 +113,19 @@ Für Warnungen, Kontraindikationen und Wechselwirkungen liegen in den zusammenge
 - Präklinische oder klinische Daten, die diese Indikation direkt untersuchen
 - Die Sicherheitsangaben aus der Swissmedic-Fachinformation (Warnungen und Kontraindikationen)
 - Angaben zum Wirkmechanismus von Retinolpalmitat
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.
