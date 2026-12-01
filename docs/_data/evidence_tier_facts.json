@@ -304,7 +304,7 @@
     "i": "seborrheic keratosis",
     "lt": 9,
     "lv": 9,
-    "r": 1,
+    "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
    },
@@ -701,7 +701,7 @@
   "with_current": 560,
   "none_current": 5,
   "without_data": 106,
-  "with_reviews": 496,
+  "with_reviews": 497,
   "rows": [
    {
     "t": "Denosumabum",
@@ -1403,7 +1403,7 @@
     "i": "Felines erworbenes Immunschwächesyndrom",
     "lt": 7,
     "lv": 7,
-    "r": 1,
+    "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
    },
@@ -2591,7 +2591,7 @@
     "i": "Maligne hypertensive Nierenerkrankung",
     "lt": 4,
     "lv": 4,
-    "r": 1,
+    "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 4
    },
@@ -3086,8 +3086,8 @@
     "i": "Renale tubuläre Azidose",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 1
    },
    {
@@ -6111,7 +6111,7 @@
     "i": "Punktförmige epitheliale Keratokonjunktivitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "„als Injektions-, Infusions- und Verneblerlösung im Handel“ → als Pulver für Injektions-/Infusionslösung…",
     "x": 5
    },

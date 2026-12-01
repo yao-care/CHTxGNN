@@ -5,7 +5,7 @@ parent: Mittlere Evidenz (L3-L4)
 nav_order: 26
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 description: "Calcipotriol: vorhergesagte neue Indikation Seborrhoische Keratose (Evidenzstufe L3). Ursprüngliche Indikation: Psoriasis vulgaris / Psoriasis"
 monitor_inn: "calcipotriol"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -64,7 +64,7 @@ Calcipotriol ist ein topisch angewendetes Vitamin-D3-Analogon. Die Schweizer Zul
 
 ## Warum ist diese Vorhersage plausibel?
 
-Für den Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben aus der Arzneimitteldatenbank vor. Aus der Literatur ist jedoch bekannt: Calcipotriol ist ein Vitamin-D3-Analogon, das über den Vitamin-D-Rezeptor wirkt. Es hemmt die Vermehrung von Keratinozyten, fördert deren Ausreifung und kann Apoptose (programmierten Zelltod) auslösen.
+Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Calcipotriol (inoffizielle Übersetzung): „Calcipotriol ist ein synthetisches Vitamin-D3-Analogon, das eine ähnliche Rezeptorbindungsaffinität wie natürliches Vitamin D3 aufweist. Der genaue Wirkmechanismus, der zur klinischen Wirksamkeit bei der Behandlung der Psoriasis beiträgt, ist jedoch nicht bekannt.“ Englischer Originalwortlaut: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), Fassung vom 2024-05-09; abgerufen am 2026-12-01). Aus der Literatur ist jedoch bekannt: Calcipotriol ist ein Vitamin-D3-Analogon, das über den Vitamin-D-Rezeptor wirkt. Es hemmt die Vermehrung von Keratinozyten, fördert deren Ausreifung und kann Apoptose (programmierten Zelltod) auslösen.
 
 Psoriasis und seborrhoische Keratose haben eine Gemeinsamkeit: In beiden Fällen kommt es zu einer übermässigen Vermehrung der Zellen der Oberhaut. Deshalb ist es plausibel, dass die antiproliferative Wirkung von Calcipotriol auch bei dieser gutartigen Wucherung greift. Hinweise darauf liefern eine Fallserie von 2023 (Gesichtsläsionen) sowie eine Untersuchung von 2005, die eine Apoptose-Induktion bei sogenannten Alterswarzen beschreibt.
 
@@ -138,11 +138,12 @@ Warnhinweise und Kontraindikationen aus der Swissmedic-Fachinformation lagen nic
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00761
 monitor_inn: "Potassium chloride"
 predicted_indications: ["renal tubular acidosis"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 description: "Kalii Chloridum: vorhergesagte neue Indikation Renale tubuläre Azidose (renal tubular acidosis) (Evidenzstufe L5). Ursprüngliche Indikation: Kaliumpräparat"
 ---
 
@@ -55,7 +55,7 @@ Kaliumchlorid ist ein Kaliumpräparat zur Kaliumzufuhr. Die Vorhersage lautet, d
 
 ## Warum ist diese Vorhersage plausibel?
 
-Zum Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben vor. Kaliumchlorid ist ein bekanntes Kaliumpräparat, das einen Kaliummangel ausgleicht.
+Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Kalii Chloridum (inoffizielle Übersetzung): „Das Kaliumion (K + ) ist das wichtigste intrazelluläre Kation der meisten Körpergewebe. Kaliumionen sind an einer Reihe essenzieller physiologischer Prozesse beteiligt, darunter die Aufrechterhaltung der intrazellulären Tonizität, die Übertragung von Nervenimpulsen, die Kontraktion der Herz-, Skelett- und glatten Muskulatur sowie die Aufrechterhaltung einer normalen Nierenfunktion.“ Englischer Originalwortlaut: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), Fassung vom 2026-11-03; abgerufen am 2026-12-01). Kaliumchlorid ist ein bekanntes Kaliumpräparat, das einen Kaliummangel ausgleicht.
 
 Bei der distalen (Typ 1) renalen tubulären Azidose ist die Protonenausscheidung im distalen Nephron gestört. Dadurch geht über den Urin vermehrt Kalium verloren, und es entsteht eine Hypokaliämie. Diese kann zu Muskelschwäche, periodischer Lähmung und Tetraplegie führen. Mehrere Fallberichte in der Literatur beschreiben genau diese Verläufe, besonders im Zusammenhang mit dem Sjögren-Syndrom, und die Behandlung mit Kaliumchlorid.
 
@@ -112,6 +112,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Die Sicherheitsangaben (Warnungen, Kontraindikationen) aus der Swissmedic-Fachinformation
 - Angaben zum Wirkmechanismus aus DrugBank
 - Eine Klärung, ob die Hypokaliämie-Behandlung bei dieser Erkrankung bereits durch die bestehende Zulassung zur Kaliumzufuhr abgedeckt ist
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.

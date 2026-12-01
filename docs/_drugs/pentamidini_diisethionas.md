@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00738
 monitor_inn: "Pentamidine"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "neurotrophic keratopathy", "exposure keratitis", "non-human animal disease", "congenital analbuminemia"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 description: "Pentamidini Diisethionas: vorhergesagte neue Indikation Punktförmige epitheliale Keratokonjunktivitis (punctate epithelial keratoconjunctivitis) (Evidenzstufe L5)."
 ---
 
@@ -65,7 +65,7 @@ Pentamidindiisetionat (Handelsname Pentacarinat) ist in den Swissmedic-Daten als
 
 ### Warum ist diese Vorhersage plausibel?
 
-Zum Wirkmechanismus von Pentamidin liegen in den zusammengestellten Daten keine Angaben vor. Eine mechanistische Begründung lässt sich daher nicht belegen.
+Laut dem Abschnitt „Clinical Pharmacology“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Pentamidini Diisethionas (inoffizielle Übersetzung): „Pentamidinisetionat, ein aromatisches Diamidin, besitzt bekanntermaßen Aktivität gegen Pneumocystis carinii. Die Wirkungsweise von Pentamidin ist nicht vollständig geklärt.“ Englischer Originalwortlaut: "Pentamidine isethionate, an aromatic diamidine, is known to have activity against Pneumocystis carinii. The mode of action of pentamidine is not fully understood." ([DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8), Fassung vom 2022-09-13; abgerufen am 2026-12-01). Eine mechanistische Begründung lässt sich daher nicht belegen.
 
 Pentamidin gilt als Mittel gegen Protozoen und Pilze. Über Wirkung gegen Acanthamoeba wurde teilweise berichtet, was entfernt mit infektiösen Hornhautentzündungen zusammenhängen könnte. Die punktförmige epitheliale Keratokonjunktivitis ist jedoch meist viral (adenoviral) oder durch die Augenoberfläche bedingt. Der Zusammenhang bleibt deshalb spekulativ. Der hohe Vorhersagewert ist ein rein rechnerisches Ergebnis.
 
@@ -122,11 +122,12 @@ Für eine mögliche Anwendung am Auge ist zu bedenken, dass die systemische Anwe
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „als Injektions-, Infusions- und Verneblerlösung im Handel“ → als Pulver für Injektions-/Infusionslösung erfasst | Korrigiert | [Swissmedic – Zugelassene Packungen HAM / Zugelassene Arzneimittel HAM (Internetlisten)](https://www.swissmedic.ch/swissmedic/de/home/services/listen_neu.html) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8) |
 
 <!-- review:end log -->
 

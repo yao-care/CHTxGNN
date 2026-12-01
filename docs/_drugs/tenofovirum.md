@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB14126
 monitor_inn: "Tenofovir"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 description: "Tenofovirum: vorhergesagte neue Indikation Felines erworbenes Immunschwächesyndrom (feline acquired immunodeficiency syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: HIV-Infektion, Hepatitis B"
 ---
 
@@ -65,7 +65,7 @@ Tenofovir ist ein antiviraler Wirkstoff. Die Schweizer Zulassungen und deren Sta
 
 ### Warum ist diese Vorhersage plausibel?
 
-Zum Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben vor. Bekannt ist jedoch, dass Tenofovir als Nukleotid-Analogon die Reverse Transkriptase von Retroviren hemmt und so die Virusvermehrung blockiert.
+Laut den Abschnitten „Mechanism of Action“ und „Microbiology“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Tenofovirum (inoffizielle Übersetzung): „Tenofoviralafenamid ist ein antivirales Arzneimittel gegen das Hepatitis-B-Virus. […] Tenofoviralafenamid ist ein Phosphonamidat-Prodrug von Tenofovir (2'-Desoxyadenosinmonophosphat-Analogon). Tenofoviralafenamid gelangt als lipophile, zellgängige Verbindung durch passive Diffusion sowie über die hepatischen Aufnahmetransporter OATP1B1 und OATP1B3 in primäre Hepatozyten.“ Englischer Originalwortlaut: "Tenofovir alafenamide is an antiviral drug against the hepatitis B virus. […] Tenofovir alafenamide is a phosphonamidate prodrug of tenofovir (2'-deoxyadenosine monophosphate analog). Tenofovir alafenamide as a lipophilic cell-permeant compound enters primary hepatocytes by passive diffusion and by the hepatic uptake transporters OATP1B1 and OATP1B3." ([DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2), Fassung vom 2025-07-14; abgerufen am 2026-12-01). Bekannt ist jedoch, dass Tenofovir als Nukleotid-Analogon die Reverse Transkriptase von Retroviren hemmt und so die Virusvermehrung blockiert.
 
 Das Feline Immunschwächevirus (FIV) ist ein Lentivirus und vermehrt sich ebenfalls über eine Reverse Transkriptase. Es löst bei Katzen eine fortschreitende Immunschwäche aus, die der HIV-Infektion beim Menschen ähnelt. Ein direkter antiviraler Effekt ist daher mechanistisch plausibel.
 
@@ -132,11 +132,12 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 
 ## Prüfprotokoll
 
-Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben. Die Aussage, dass keine Daten zum Wirkmechanismus vorliegen, wurde durch einen Auszug aus der angegebenen amtlichen Fachinformation (mit inoffizieller Übersetzung) ersetzt.
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
 | 2026-12-01 | „in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle | Korrigiert | [Swissmedic – Zugelassene Arzneimittel HAM / Zugelassene Packungen HAM (Verzeichnisse Humanarzneimittel)](https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html) |
+| 2026-12-01 | Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt | Aussage, dass keine Daten zum Wirkmechanismus vorliegen, durch einen belegten Auszug ersetzt | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
 
 <!-- review:end log -->
 

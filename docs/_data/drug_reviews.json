@@ -21838,6 +21838,141 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 單張許可存在句改寫（用戶 2026-12-01 決定：「X ist in der Schweiz zugelassen／im Handel」這類只講許可存在的句子改成指向概覽表與程式許可證表的口徑）：獨立寬掃公開頁（許可／上市字樣＋Schweiz，排除程式區塊、查核框、表格列、標題），逐句改寫；待辦與理由只拿掉前提"
+  },
+  {
+   "id": "ch-moa-20261201-calcipotriol-1",
+   "drug": "calcipotriol",
+   "file": "calcipotriol.md",
+   "action": "mechanism",
+   "claim": "Für den Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben aus der Arzneimitteldatenbank vor.",
+   "replacement": "Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Calcipotriol (inoffizielle Übersetzung): „Calcipotriol ist ein synthetisches Vitamin-D3-Analogon, das eine ähnliche Rezeptorbindungsaffinität wie natürliches Vitamin D3 aufweist. Der genaue Wirkmechanismus, der zur klinischen Wirksamkeit bei der Behandlung der Psoriasis beiträgt, ist jedoch nicht bekannt.“ Englischer Originalwortlaut: \"Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown.\" ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), Fassung vom 2024-05-09; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe",
+     "accessed": "2026-12-01",
+     "excerpt": "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown.",
+     "label_version": "2024-05-09",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe",
+     "translation": "Calcipotriol ist ein synthetisches Vitamin-D3-Analogon, das eine ähnliche Rezeptorbindungsaffinität wie natürliches Vitamin D3 aufweist. Der genaue Wirkmechanismus, der zur klinischen Wirksamkeit bei der Behandlung der Psoriasis beiträgt, ist jedoch nicht bekannt.",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ch-moa-20261201-kalii_chloridum-1",
+   "drug": "kalii_chloridum",
+   "file": "kalii_chloridum.md",
+   "action": "mechanism",
+   "claim": "Zum Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben vor.",
+   "replacement": "Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Kalii Chloridum (inoffizielle Übersetzung): „Das Kaliumion (K + ) ist das wichtigste intrazelluläre Kation der meisten Körpergewebe. Kaliumionen sind an einer Reihe essenzieller physiologischer Prozesse beteiligt, darunter die Aufrechterhaltung der intrazellulären Tonizität, die Übertragung von Nervenimpulsen, die Kontraktion der Herz-, Skelett- und glatten Muskulatur sowie die Aufrechterhaltung einer normalen Nierenfunktion.“ Englischer Originalwortlaut: \"The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function.\" ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), Fassung vom 2026-11-03; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514",
+     "accessed": "2026-12-01",
+     "excerpt": "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function.",
+     "label_version": "2026-11-03",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "8bae6f0f-58ca-490f-a725-8ec4bc6ba514",
+     "translation": "Das Kaliumion (K + ) ist das wichtigste intrazelluläre Kation der meisten Körpergewebe. Kaliumionen sind an einer Reihe essenzieller physiologischer Prozesse beteiligt, darunter die Aufrechterhaltung der intrazellulären Tonizität, die Übertragung von Nervenimpulsen, die Kontraktion der Herz-, Skelett- und glatten Muskulatur sowie die Aufrechterhaltung einer normalen Nierenfunktion.",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ch-moa-20261201-pentamidini_diisethionas-1",
+   "drug": "pentamidini_diisethionas",
+   "file": "pentamidini_diisethionas.md",
+   "action": "mechanism",
+   "claim": "Zum Wirkmechanismus von Pentamidin liegen in den zusammengestellten Daten keine Angaben vor.",
+   "replacement": "Laut dem Abschnitt „Clinical Pharmacology“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Pentamidini Diisethionas (inoffizielle Übersetzung): „Pentamidinisetionat, ein aromatisches Diamidin, besitzt bekanntermaßen Aktivität gegen Pneumocystis carinii. Die Wirkungsweise von Pentamidin ist nicht vollständig geklärt.“ Englischer Originalwortlaut: \"Pentamidine isethionate, an aromatic diamidine, is known to have activity against Pneumocystis carinii. The mode of action of pentamidine is not fully understood.\" ([DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8), Fassung vom 2022-09-13; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8",
+     "accessed": "2026-12-01",
+     "excerpt": "Pentamidine isethionate, an aromatic diamidine, is known to have activity against Pneumocystis carinii. The mode of action of pentamidine is not fully understood.",
+     "label_version": "2022-09-13",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "cc2b635e-4840-4dc3-a177-5484371680e8",
+     "translation": "Pentamidinisetionat, ein aromatisches Diamidin, besitzt bekanntermaßen Aktivität gegen Pneumocystis carinii. Die Wirkungsweise von Pentamidin ist nicht vollständig geklärt.",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ch-moa-20261201-perindoprilum-1",
+   "drug": "perindoprilum",
+   "file": "perindoprilum.md",
+   "action": "mechanism",
+   "claim": "Zum Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben vor.",
+   "replacement": "Laut dem Abschnitt „Mechanism of Action“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Perindoprilum (inoffizielle Übersetzung): „Perindopril-Erbumin ist ein Prodrug von Perindoprilat, das bei Menschen und Tieren das ACE hemmt. Es wird angenommen, dass der Mechanismus, über den Perindoprilat den Blutdruck senkt, in erster Linie auf der Hemmung der ACE-Aktivität beruht.“ Englischer Originalwortlaut: \"Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity.\" ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef), Fassung vom 2024-03-13; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef",
+     "accessed": "2026-12-01",
+     "excerpt": "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity.",
+     "label_version": "2024-03-13",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "87768fbf-7c63-47da-8925-0316f343d6ef",
+     "translation": "Perindopril-Erbumin ist ein Prodrug von Perindoprilat, das bei Menschen und Tieren das ACE hemmt. Es wird angenommen, dass der Mechanismus, über den Perindoprilat den Blutdruck senkt, in erster Linie auf der Hemmung der ACE-Aktivität beruht.",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "ch-moa-20261201-tenofovirum-1",
+   "drug": "tenofovirum",
+   "file": "tenofovirum.md",
+   "action": "mechanism",
+   "claim": "Zum Wirkmechanismus liegen in den zusammengestellten Daten keine Angaben vor.",
+   "replacement": "Laut den Abschnitten „Mechanism of Action“ und „Microbiology“ der von der US-amerikanischen FDA genehmigten Fachinformation (Prescribing Information) für Tenofovirum (inoffizielle Übersetzung): „Tenofoviralafenamid ist ein antivirales Arzneimittel gegen das Hepatitis-B-Virus. […] Tenofoviralafenamid ist ein Phosphonamidat-Prodrug von Tenofovir (2'-Desoxyadenosinmonophosphat-Analogon). Tenofoviralafenamid gelangt als lipophile, zellgängige Verbindung durch passive Diffusion sowie über die hepatischen Aufnahmetransporter OATP1B1 und OATP1B3 in primäre Hepatozyten.“ Englischer Originalwortlaut: \"Tenofovir alafenamide is an antiviral drug against the hepatitis B virus. […] Tenofovir alafenamide is a phosphonamidate prodrug of tenofovir (2'-deoxyadenosine monophosphate analog). Tenofovir alafenamide as a lipophilic cell-permeant compound enters primary hepatocytes by passive diffusion and by the hepatic uptake transporters OATP1B1 and OATP1B3.\" ([DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2), Fassung vom 2025-07-14; abgerufen am 2026-12-01).",
+   "summary": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2",
+     "accessed": "2026-12-01",
+     "excerpt": "Tenofovir alafenamide is an antiviral drug against the hepatitis B virus. […] Tenofovir alafenamide is a phosphonamidate prodrug of tenofovir (2'-deoxyadenosine monophosphate analog). Tenofovir alafenamide as a lipophilic cell-permeant compound enters primary hepatocytes by passive diffusion and by the hepatic uptake transporters OATP1B1 and OATP1B3.",
+     "label_version": "2025-07-14",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "72e6b33c-0351-4070-9172-eeaa186c01d2",
+     "translation": "Tenofoviralafenamid ist ein antivirales Arzneimittel gegen das Hepatitis-B-Virus. […] Tenofoviralafenamid ist ein Phosphonamidat-Prodrug von Tenofovir (2'-Desoxyadenosinmonophosphat-Analogon). Tenofoviralafenamid gelangt als lipophile, zellgängige Verbindung durch passive Diffusion sowie über die hepatischen Aufnahmetransporter OATP1B1 und OATP1B3 in primäre Hepatozyten.",
+     "translation_lang": "de",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }
