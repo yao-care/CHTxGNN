@@ -1,6 +1,6 @@
 {
   "total": 625,
-  "generated_at": "2026-12-01T01:32:11.722962",
+  "generated_at": "2026-12-02T10:29:40.240714",
   "drugs": [
     {
       "name": "Abacavirum",
@@ -14,7 +14,7 @@
         "feline acquired immunodeficiency syndrome",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektionen"
     },
     {
       "name": "Abataceptum",
@@ -32,7 +32,7 @@
         "brachydactyly-syndactyly syndrome",
         "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Rheumatoide Arthritis; Rheumatoide Arthritis, Poly"
     },
     {
       "name": "Acenocoumarolum",
@@ -46,7 +46,7 @@
         "factor 5 excess with spontaneous thrombosis",
         "antithrombin deficiency type 2"
       ],
-      "approved_indication": ""
+      "approved_indication": "Anticoagulans"
     },
     {
       "name": "Acetazolamidum",
@@ -67,7 +67,7 @@
         "glycogen storage disease due to acid maltase deficiency, late-onset",
         "unclassified intestinal pseudoobstruction"
       ],
-      "approved_indication": ""
+      "approved_indication": "Glaukom; Carboanhydrase-Hemmer"
     },
     {
       "name": "Acetylcysteinum",
@@ -88,7 +88,7 @@
         "laryngotracheitis",
         "angle-closure glaucoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Mucolitico; Mukolytikum; mucolitico"
     },
     {
       "name": "Aciclovirum",
@@ -109,7 +109,7 @@
         "disease of orbital region",
         "epidemic keratoconjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Herpes labialis und Herpes genitalis; Herpes-Infek"
     },
     {
       "name": "Acidum Acetylsalicylicum",
@@ -127,7 +127,7 @@
         "trigeminal autonomic cephalalgia",
         "thrombophilia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Analgetikum, Antipyretikum; Thrombozytenaggregatio"
     },
     {
       "name": "Acidum Ascorbicum",
@@ -147,7 +147,7 @@
         "florid cemento-osseous dysplasia",
         "disease by subcellular system affected"
       ],
-      "approved_indication": ""
+      "approved_indication": "Vitamin-C-Präparat; Vitamin C Präparat; Vitamin C-"
     },
     {
       "name": "Acidum Chenodeoxycholicum",
@@ -163,7 +163,7 @@
         "obsolete familial combined hyperlipidemia",
         "obsolete hyperuricemia (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Trattamento di errori congeniti della sintesi degl"
     },
     {
       "name": "Acidum Citricum D200",
@@ -182,7 +182,7 @@
         "blepharoconjunctivitis",
         "rhinitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Gemäss homöopathischem Arzneimittelbild bei Zahnfl"
     },
     {
       "name": "Acidum Folicum",
@@ -194,7 +194,7 @@
       "predicted_indications": [
         "biotin metabolic disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Durch Folsäure-Mangel verursachte megaloblastische"
     },
     {
       "name": "Acidum Fusidicum Anhydricum",
@@ -215,7 +215,7 @@
         "infection-related hemolytic uremic syndrome",
         "parasitic eyelid infestation"
       ],
-      "approved_indication": ""
+      "approved_indication": "Bakterielle Hautinfektionen; Augeninfektionen; Ent"
     },
     {
       "name": "Acidum Salicylicum",
@@ -235,7 +235,7 @@
         "myosclerosis",
         "brachyolmia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Umschlagpaste bei Entzündungen, Verstauchungen"
     },
     {
       "name": "Acidum Tranexamicum",
@@ -247,7 +247,7 @@
       "predicted_indications": [
         "amenorrhea (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antifibrinolytikum, Haemostatikum; Antifibrinolyti"
     },
     {
       "name": "Acidum Ursodeoxycholicum",
@@ -259,7 +259,7 @@
       "predicted_indications": [
         "homozygous familial hypercholesterolemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Auflösung von Gallensteinen; Behandlung von Gallen"
     },
     {
       "name": "Acidum Valproicum",
@@ -272,7 +272,7 @@
         "trigeminal nerve neoplasm",
         "trigeminal neuralgia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepilepticum; Antiépileptique"
     },
     {
       "name": "Adalimumabum",
@@ -286,7 +286,7 @@
         "Kummell disease",
         "vertebral disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Rheumatoide Arthritis, Polyartikuläre juvenile idi"
     },
     {
       "name": "Adapalenum",
@@ -298,7 +298,7 @@
       "predicted_indications": [
         "zinc, elevated plasma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Akne vulgaris"
     },
     {
       "name": "Adenosinum",
@@ -310,7 +310,7 @@
       "predicted_indications": [
         "obsolete bundle branch block"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiarythmique"
     },
     {
       "name": "Adrenalinum",
@@ -324,7 +324,7 @@
         "Rienhoff syndrome",
         "respiratory malformation"
       ],
-      "approved_indication": ""
+      "approved_indication": "Simpatomimetico; Notfallmässige Behandlung von All"
     },
     {
       "name": "Afliberceptum",
@@ -336,7 +336,7 @@
       "predicted_indications": [
         "esotropia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Exsudative (feuchte) altersbezogenen Makuladegener"
     },
     {
       "name": "Agomelatinum",
@@ -354,7 +354,7 @@
         "blepharophimosis - intellectual disability syndrome, Ohdo type",
         "Keppen-Lubinsky syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivum; Traitement des épisodes dépressif"
     },
     {
       "name": "Alanine",
@@ -366,7 +366,7 @@
       "predicted_indications": [
         "gastroparesis (disease)"
       ],
-      "approved_indication": "Peritonealdialyselösung; Parenterale Ernährung"
+      "approved_indication": "Parenterale Ernährung; Peritonealdialyselösung"
     },
     {
       "name": "Albendazolum",
@@ -378,7 +378,7 @@
       "predicted_indications": [
         "coenurosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Anthelminticum"
     },
     {
       "name": "Albutrepenonacog Alfa",
@@ -395,7 +395,7 @@
         "bleeding diathesis due to a collagen receptor defect",
         "hemorrhagic disorder due to a constitutional thrombocytopenia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung und Blutungsprophylaxe bei Patienten mi"
     },
     {
       "name": "Alectinibum",
@@ -415,7 +415,7 @@
         "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia",
         "junctional epidermolysis bullosa"
       ],
-      "approved_indication": ""
+      "approved_indication": "nicht-kleinzelliges Lungenkarzinom (NSCLC)"
     },
     {
       "name": "Alfuzosini Hydrochloridum",
@@ -436,7 +436,7 @@
         "hypotrichosis simplex of the scalp",
         "congenital hypotrichosis milia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Benigne Prostatahyperplasie; hyperplasie bénigne d"
     },
     {
       "name": "Alglucosidase Alfa",
@@ -455,7 +455,7 @@
         "epiblepharon",
         "ptosis-strabismus-ectopic pupils syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbus Pompe (Mangel an alpha-Glucosidase)"
     },
     {
       "name": "Alirocumabum",
@@ -476,7 +476,7 @@
         "3-hydroxyacyl-CoA dehydrogenase deficiency",
         "spastic paraplegia-optic atrophy-neuropathy and spastic paraplegia-optic atrophy-neuropathy-related disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hypolipémiants"
     },
     {
       "name": "Aliskirenum",
@@ -493,7 +493,7 @@
         "chronic pulmonary heart disease",
         "cerebrovascular disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Allantoin",
@@ -512,7 +512,7 @@
         "hydroa vacciniforme, familial",
         "exanthem (disease)"
       ],
-      "approved_indication": "Narbenbehandlung; Narben und Keloide; Bei stumpfen Traumen"
+      "approved_indication": "Narbenbehandlung; Narben und Keloide; bei stumpfen"
     },
     {
       "name": "Allopurinolum",
@@ -533,7 +533,7 @@
         "antisynthetase syndrome",
         "idiopathic eosinophilic myositis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Uricostaticum; Uricostatikum; Urikostatikum"
     },
     {
       "name": "Almotriptanum",
@@ -546,7 +546,7 @@
         "atrophoderma vermiculata",
         "ulerythema ophryogenesis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Akutbehandlung von Migräneanfällen mit oder ohne A"
     },
     {
       "name": "Alprazolamum",
@@ -559,7 +559,7 @@
         "insomnia (disease)",
         "benign paroxysmal torticollis of infancy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Anxiolytikum"
     },
     {
       "name": "Alprostadilum",
@@ -579,7 +579,7 @@
         "heart septal defect",
         "endemic goiter"
       ],
-      "approved_indication": ""
+      "approved_indication": "Erektile Dysfunktion; Zur temporären Oeffnung des"
     },
     {
       "name": "Alteplasum Adnr",
@@ -596,7 +596,7 @@
         "thrombophilia",
         "coronary stenosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Thrombolytische Therapie bei akutem Herzinfarkt, a"
     },
     {
       "name": "Amantadini Hydrochloridum",
@@ -611,7 +611,7 @@
         "myelitis",
         "PLA2G6-associated neurodegeneration"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbus Parkinson, Grippeprophylaxe; Morbus Parkins"
     },
     {
       "name": "Ambrisentanum",
@@ -627,7 +627,7 @@
         "hypertrichosis (disease)",
         "syndrome with a Dandy-Walker malformation as major feature"
       ],
-      "approved_indication": ""
+      "approved_indication": "Pulmonale arterielle Hypertonie (PAH); Pulmonale a"
     },
     {
       "name": "Ambroxoli Hydrochloridum",
@@ -642,7 +642,7 @@
         "faucial diphtheria",
         "cervical disc degenerative disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Mukolytikum"
     },
     {
       "name": "Amifampridinum",
@@ -655,7 +655,7 @@
         "glaucoma",
         "acute intermittent porphyria"
       ],
-      "approved_indication": ""
+      "approved_indication": "Symptomatische Behandlung des Lambert-Eaton-Myasth"
     },
     {
       "name": "Amikacinum",
@@ -676,7 +676,7 @@
         "hyperamylasemia",
         "meningococcemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten"
     },
     {
       "name": "Amiodaroni Hydrochloridum",
@@ -696,7 +696,7 @@
         "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
         "gout"
       ],
-      "approved_indication": ""
+      "approved_indication": "Farmaco antiaritmico; Antiarrhythmikum; Antiarythm"
     },
     {
       "name": "Amlodipinum",
@@ -716,7 +716,7 @@
         "ABri amyloidosis",
         "intracerebral hemorrhage"
       ],
-      "approved_indication": ""
+      "approved_indication": "Calciumantagonist"
     },
     {
       "name": "Amoxicillinum Anhydricum",
@@ -735,7 +735,7 @@
         "hematological disease associated with an acquired peripheral neuropathy",
         "septicemic plague"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten"
     },
     {
       "name": "Amylmetacresol",
@@ -769,7 +769,7 @@
         "reactive thrombocytosis",
         "inverse Klippel-Trenaunay syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung der essentiellen Thrombozythämie"
     },
     {
       "name": "Andexanet Alfa",
@@ -784,7 +784,7 @@
         "pseudo-von Willebrand disease",
         "hemophilia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidot gegen Faktor-Xa-Inhibitoren"
     },
     {
       "name": "Apomorphini Hydrochloridum Hemihydricum",
@@ -805,7 +805,7 @@
         "syndromic myopia",
         "hydranencephaly (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbus Parkinson; Antiparkinson"
     },
     {
       "name": "Aripiprazolum",
@@ -824,7 +824,7 @@
         "retinal dystrophy with or without extraocular anomalies",
         "hydranencephaly (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neuroleptikum; Neuroleptica"
     },
     {
       "name": "Artemether",
@@ -843,7 +843,7 @@
         "conjunctivitis",
         "renin-angiotensin-aldosterone system-blocker-induced angioedema"
       ],
-      "approved_indication": "Malaria; Behandlung von akuter, unkomplizierter Malaria von Säuglingen mit einem Körpergewicht zwischen 2 kg und unter 5 kg"
+      "approved_indication": "Malaria; Behandlung von akuter, unkomplizierter Ma"
     },
     {
       "name": "Asenapinum",
@@ -863,7 +863,7 @@
         "myopia 26, X-linked, female-limited",
         "atypical glycine encephalopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neuroleptikum"
     },
     {
       "name": "Asfotase Alfa",
@@ -884,7 +884,7 @@
         "esophageal varices without bleeding",
         "cystinosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung der Hypophosphatasie"
     },
     {
       "name": "Aspartic Acid",
@@ -896,7 +896,7 @@
       "predicted_indications": [
         "renal tubular acidosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Atazanavirum",
@@ -911,7 +911,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "obsolete familial combined hyperlipidemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektionen"
     },
     {
       "name": "Atenololum",
@@ -927,7 +927,7 @@
         "Braddock syndrome",
         "chronic pulmonary heart disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Beta-Rezeptorenblocker; ipertensione"
     },
     {
       "name": "Atezolizumabum",
@@ -944,7 +944,7 @@
         "signet ring cell variant cervical mucinous adenocarcinoma",
         "intestinal variant cervical mucinous adenocarcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum"
     },
     {
       "name": "Atomoxetinum",
@@ -965,7 +965,7 @@
         "cerebellar ataxia",
         "autosomal dominant cerebellar ataxia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zentral wirksames Sympathomimetikum, nicht stimuli"
     },
     {
       "name": "Atorvastatinum",
@@ -980,7 +980,7 @@
         "cholesterol-ester transfer protein deficiency",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "Reduktion der Serumcholesterinkonzentration"
     },
     {
       "name": "Avapritinibum",
@@ -1000,7 +1000,7 @@
         "monomelic amyotrophy",
         "Mills syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Gastrointestinaler Stromatumor (GIST) und Fortgesc"
     },
     {
       "name": "Avatrombopagum",
@@ -1020,7 +1020,7 @@
         "Mills syndrome",
         "monomelic amyotrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Schwere Thrombozytopenie bei Erwachsenen mit chron"
     },
     {
       "name": "Avelumabum",
@@ -1040,7 +1040,7 @@
         "non-severe combined immunodeficiency",
         "kidney pelvis sarcomatoid transitional cell carcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Merkelzellkarzinom, Urothelkarzinom"
     },
     {
       "name": "Avibactam",
@@ -1070,7 +1070,7 @@
         "angiolipoma",
         "familial spontaneous pneumothorax"
       ],
-      "approved_indication": ""
+      "approved_indication": "Nierenzellkarzinom"
     },
     {
       "name": "Azathioprinum",
@@ -1088,7 +1088,7 @@
         "granulomatous disease with defect in neutrophil chemotaxis",
         "acromesomelic dysplasia, Hunter-Thompson type"
       ],
-      "approved_indication": ""
+      "approved_indication": "Immunsuppressivum"
     },
     {
       "name": "Azithromycinum",
@@ -1109,7 +1109,7 @@
         "septicemic plague",
         "congenital hematological disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten; pour le traitement curatif"
     },
     {
       "name": "Aztreonamum",
@@ -1130,7 +1130,7 @@
         "monoclonal gammopathy",
         "xanthogranulomatous pyelonephritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Suppressive Behandlung chronischer Lungeninfektion"
     },
     {
       "name": "Bacitracin",
@@ -1164,7 +1164,7 @@
         "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
         "brachydactyly-syndactyly syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Polyarthrite rhumatoïde / Dermatite atopique / Cov"
     },
     {
       "name": "Belimumabum",
@@ -1181,7 +1181,7 @@
         "severe nonproliferative diabetic retinopathy",
         "autosomal dominant macrothrombocytopenia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Systemischer Lupus erythematodes (SLE)"
     },
     {
       "name": "Bendamustinum",
@@ -1202,7 +1202,7 @@
         "MALT lymphoma",
         "relapsing-remitting multiple sclerosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Benralizumabum",
@@ -1218,7 +1218,7 @@
         "neonatal dermatomyositis",
         "amyopathic dermatomyositis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Schweres eosinophiles Asthma, EGPA"
     },
     {
       "name": "Benzocaine",
@@ -1230,7 +1230,7 @@
       "predicted_indications": [
         "papillary conjunctivitis"
       ],
-      "approved_indication": "Anesthésique; Diagnose von Allergien"
+      "approved_indication": "Anesthésique"
     },
     {
       "name": "Benzoyl Peroxide",
@@ -1245,7 +1245,7 @@
         "acrodermatitis chronica atrophicans",
         "acne keloid"
       ],
-      "approved_indication": ""
+      "approved_indication": "Acne vulgaris; Akne vulgaris; Traitment cutané de"
     },
     {
       "name": "Benzylpenicillinum",
@@ -1263,7 +1263,7 @@
         "denture stomatitis",
         "leukoplakia of gingiva"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten; Maladies infectieuses"
     },
     {
       "name": "Betamethasonum",
@@ -1281,7 +1281,7 @@
         "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome",
         "atrichia with papular lesions"
       ],
-      "approved_indication": ""
+      "approved_indication": "Glukokortikosteroid-Therapie; Entzündliche, nicht"
     },
     {
       "name": "Bevacizumabum",
@@ -1302,7 +1302,7 @@
         "mesenchymoma",
         "schwannoma of jugular foramen"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum; Cancer métastatique du côlon ou du re"
     },
     {
       "name": "Bezlotoxumabum",
@@ -1323,7 +1323,7 @@
         "celiac trunk compression syndrome",
         "pelvic varices"
       ],
-      "approved_indication": ""
+      "approved_indication": "Prävention eines Rezidivs einer Clostridium diffic"
     },
     {
       "name": "Bictegravir",
@@ -1358,7 +1358,7 @@
         "genetic alopecia",
         "pulmonary arteriovenous malformation (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Glaucome à angle ouvert, hypertension oculaire; Gl"
     },
     {
       "name": "Biotinum",
@@ -1371,7 +1371,7 @@
         "dyspepsia",
         "gastroparesis (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Prophylaxe und Therapie von Biotin-Mangelzuständen"
     },
     {
       "name": "Biperideni Lactas",
@@ -1392,7 +1392,7 @@
         "attention deficit-hyperactivity disorder",
         "X-linked intellectual disability-ataxia-apraxia syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbo di Parkinson"
     },
     {
       "name": "Bisoprololi Fumaras",
@@ -1407,7 +1407,7 @@
         "pulmonary hypertension with unclear multifactorial mechanism",
         "Braddock syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hypertonie; Betarezeptorenblocker"
     },
     {
       "name": "Bleomycinum",
@@ -1423,7 +1423,7 @@
         "pulmonary blastoma",
         "well-differentiated fetal adenocarcinoma of the lung"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Bosentanum",
@@ -1442,7 +1442,7 @@
         "gout",
         "hypertrichosis (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Pulmonale arterielle Hypertonie (PAH) bei Patiente"
     },
     {
       "name": "Brentuximab Vedotin",
@@ -1463,7 +1463,7 @@
         "ganglioneuroblastoma (disease)",
         "vertebral anomalies and variable endocrine and T-cell dysfunction"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung des Hodgkin-Lymphoms; Behandlung des an"
     },
     {
       "name": "Brigatinibum",
@@ -1483,7 +1483,7 @@
         "junctional epidermolysis bullosa",
         "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "nicht-kleinzelliges Lungenkarzinom (NSCLC)"
     },
     {
       "name": "Brivaracetamum",
@@ -1495,7 +1495,7 @@
       "predicted_indications": [
         "beta-ketothiolase deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "antiépileptique; antiépiléptique"
     },
     {
       "name": "Brolucizumabum",
@@ -1510,7 +1510,7 @@
         "esophageal varices without bleeding",
         "exocrine pancreatic insufficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "altersbedingte Makuladegeneration (AMD) und diabet"
     },
     {
       "name": "Bromocriptinum",
@@ -1531,7 +1531,7 @@
         "schizophrenia",
         "syndromic myopia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hyperprolaktinämie, Prolaktinom, Akromegalie, medi"
     },
     {
       "name": "Budesonidum",
@@ -1552,7 +1552,7 @@
         "polyp of frontal sinus",
         "polyp of external auditory canal"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbus Crohn, mikroskopische Kolitis; Behandlung d"
     },
     {
       "name": "Buprenorphinum",
@@ -1569,7 +1569,7 @@
         "extrapyramidal and movement disease",
         "benign shuddering attacks"
       ],
-      "approved_indication": ""
+      "approved_indication": "Analgeticum; Analgetikum; Substitutionsbehandlung"
     },
     {
       "name": "Bupropioni Hydrochloridum",
@@ -1590,7 +1590,7 @@
         "trigeminal nerve neoplasm",
         "obsolete hypertelorism (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivum; Raucherentwöhnung"
     },
     {
       "name": "Cabergolinum",
@@ -1605,7 +1605,7 @@
         "cerebral palsy, spastic quadriplegic",
         "glaucoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hyperprolaktinämische Störungen, medizinisch indiz"
     },
     {
       "name": "Cabozantinibum",
@@ -1621,7 +1621,7 @@
         "bilateral parasagittal parieto-occipital polymicrogyria",
         "angiolipoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Nierenzellkarzinom, Leberzellkarzinom, Schilddrüse"
     },
     {
       "name": "Calcifediolum",
@@ -1633,7 +1633,7 @@
       "predicted_indications": [
         "renal tubular acidosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Rayaldee ist zur Behandlung von sekundärem Hyperpa"
     },
     {
       "name": "Calcipotriol",
@@ -1654,7 +1654,7 @@
         "bone Paget disease",
         "breast fibrocystic disease"
       ],
-      "approved_indication": "Psoriasis vulgaris; Psoriasis; psoriasis"
+      "approved_indication": "Psoriasis vulgaris / Psoriasis"
     },
     {
       "name": "Calcitriolum",
@@ -1670,7 +1670,7 @@
         "craniofacial conodysplasia",
         "hereditary hypophosphatemic rickets"
       ],
-      "approved_indication": ""
+      "approved_indication": "Renale Osteodystrophie, Hypoparathyreoidismus, Rac"
     },
     {
       "name": "Camphor",
@@ -1690,7 +1690,7 @@
         "atrophoderma vermiculata",
         "Tourette syndrome"
       ],
-      "approved_indication": "Gemäss homöopathischem Arzneimittelbild zur Besserung des Befindens bei Herz-Kreislauf-Störungen"
+      "approved_indication": "Gemäss homöopathischem Arzneimittelbild zur Besser"
     },
     {
       "name": "Canakinumabum",
@@ -1710,7 +1710,7 @@
         "monosomy X",
         "liver angiosarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Cryopyrin-assoziierte Periodische Syndrome (CAPS)"
     },
     {
       "name": "Capecitabinum",
@@ -1722,7 +1722,7 @@
       "predicted_indications": [
         "gastric adenocarcinoma and proximal polyposis of the stomach"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Caplacizumabum",
@@ -1742,7 +1742,7 @@
         "hemophilia",
         "platelet-type bleeding disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Traitement d'un épisode de purpura thrombotique th"
     },
     {
       "name": "Carbamazepinum",
@@ -1756,7 +1756,7 @@
         "beta-ketothiolase deficiency",
         "Rett syndrome, congenital variant"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepilepticum"
     },
     {
       "name": "Carbetocinum",
@@ -1769,7 +1769,7 @@
         "isotretinoin-like syndrome",
         "Goodman syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Prävention uteriner Blutungen aufgrund einer postp"
     },
     {
       "name": "Carbimazolum",
@@ -1782,7 +1782,7 @@
         "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
         "hyperthyroxinemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Thyreostaticum"
     },
     {
       "name": "Carboplatinum",
@@ -1802,7 +1802,7 @@
         "villoglandular endometrial endometrioid adenocarcinoma",
         "extrahepatic bile duct mucinous adenocarcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum; Cytostatique"
     },
     {
       "name": "Carfilzomibum",
@@ -1818,7 +1818,7 @@
         "vulvar melanoma (disease)",
         "melanoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum"
     },
     {
       "name": "Carvedilolum",
@@ -1833,7 +1833,7 @@
         "pulmonary hypertension with unclear multifactorial mechanism",
         "Braddock syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Alpha- und Beta-Rezeptorenblocker"
     },
     {
       "name": "Caspofunginum",
@@ -1845,7 +1845,7 @@
       "predicted_indications": [
         "gastrin secretion abnormality"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antimycotique; Antimykotikum"
     },
     {
       "name": "Cefazolinum",
@@ -1864,7 +1864,7 @@
         "non-suppurative otitis media",
         "allergic otitis media"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten; Maladies infectieuses"
     },
     {
       "name": "Ceftazidimum",
@@ -1884,7 +1884,7 @@
         "infectious otitis media",
         "Peptostreptococcus infectious disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten"
     },
     {
       "name": "Ceftolozane",
@@ -1921,7 +1921,7 @@
         "blood group incompatibility",
         "chronic otitis media"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten; Maladies infectieuses; Mala"
     },
     {
       "name": "Cefuroximum",
@@ -1940,7 +1940,7 @@
         "monoclonal gammopathy",
         "hematological disease associated with an acquired peripheral neuropathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten; maladies infectieuses; Prop"
     },
     {
       "name": "Celecoxibum",
@@ -1958,7 +1958,7 @@
         "rheumatoid nodulosis",
         "WHIM syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "selektiver COX-2 Hemmer; selektiver COX-2-Hemmer;"
     },
     {
       "name": "Cemiplimabum",
@@ -1974,7 +1974,7 @@
         "urethral verrucous carcinoma",
         "pancreatic adenosquamous carcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum"
     },
     {
       "name": "Centella Asiatica",
@@ -1988,7 +1988,7 @@
         "anxiety",
         "sleep disorder, initiating and maintaining sleep"
       ],
-      "approved_indication": ""
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Ceritinibum",
@@ -2008,7 +2008,7 @@
         "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome",
         "junctional epidermolysis bullosa"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum"
     },
     {
       "name": "Certolizumab Pegol",
@@ -2022,7 +2022,7 @@
         "Kummell disease",
         "vertebral disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbus Crohn, Polyarthrite rhumatoïde, Arthrite ps"
     },
     {
       "name": "Cetirizini Dihydrochloridum",
@@ -2036,7 +2036,7 @@
         "rosacea conjunctivitis",
         "recalcitrant atopic dermatitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiallergikum; Antiallergique"
     },
     {
       "name": "Cetuximabum",
@@ -2057,7 +2057,7 @@
         "cystic neoplasm",
         "pre-malignant neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Kolorektalkarzinom, Plattenepithelkarzinom im Kopf"
     },
     {
       "name": "Chlorambucilum",
@@ -2073,7 +2073,7 @@
         "pulmonary blastoma",
         "small cell lung carcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Chloramphenicol",
@@ -2134,7 +2134,7 @@
         "syndromic myopia",
         "manic bipolar affective disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neurolepticum"
     },
     {
       "name": "Chlorthalidone",
@@ -2154,7 +2154,7 @@
         "acute pulmonary heart disease",
         "congenital hypotrichosis milia"
       ],
-      "approved_indication": "Diureticum; Antihypertensivum; Hypertonie; Hypertension"
+      "approved_indication": "Diuretikum, Antihypertensivum, Hypertonie"
     },
     {
       "name": "Cholecalciferolum",
@@ -2169,7 +2169,7 @@
         "renal osteodystrophy",
         "renal tubular acidosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Vitamin D-Präparat; Initialbehandlung eines sympto"
     },
     {
       "name": "Ciclesonidum",
@@ -2185,7 +2185,7 @@
         "bronchitis",
         "contact dermatitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "zur antientzündlichen Dauerbehandlung von Asthma b"
     },
     {
       "name": "Ciclosporinum",
@@ -2203,7 +2203,7 @@
         "brachydactyly-syndactyly syndrome",
         "prolapse of lacrimal gland"
       ],
-      "approved_indication": ""
+      "approved_indication": "traitement de la kératoconjonctivite vernale sévèr"
     },
     {
       "name": "Cilazaprilum Anhydricum",
@@ -2217,7 +2217,7 @@
         "pulmonary hypertension owing to lung disease and/or hypoxia",
         "malignant hypertensive renal disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "ACE-Hemmer; Antihypertensivum"
     },
     {
       "name": "Ciprofloxacinum",
@@ -2237,7 +2237,7 @@
         "monoclonal gammopathy",
         "hematological disease associated with an acquired peripheral neuropathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten; Bakterielle Infektionen am"
     },
     {
       "name": "Cisatracurium",
@@ -2274,7 +2274,7 @@
         "schizoid personality disorder",
         "schizotypal personality disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Selektiver Serotonin-Wiederaufnahme-Hemmer; Selekt"
     },
     {
       "name": "Cladribinum",
@@ -2292,7 +2292,7 @@
         "rhabdomyosarcoma (disease)",
         "liver sarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Multiple Sklerose; Zytostatikum"
     },
     {
       "name": "Clarithromycinum",
@@ -2308,7 +2308,7 @@
         "punctate epithelial keratoconjunctivitis",
         "blood group incompatibility"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten"
     },
     {
       "name": "Clavulanic Acid",
@@ -2329,7 +2329,7 @@
         "lymph node palisaded myofibroblastoma",
         "disease of uterine broad ligament"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten"
     },
     {
       "name": "Clemastinum",
@@ -2343,7 +2343,7 @@
         "recalcitrant atopic dermatitis",
         "IgE responsiveness, atopic"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antihistaminikum"
     },
     {
       "name": "Clindamycinum",
@@ -2360,7 +2360,7 @@
         "epidemic keratoconjunctivitis",
         "postmenopausal atrophic vaginitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten; Akne vulgaris"
     },
     {
       "name": "Clioquinol",
@@ -2394,7 +2394,7 @@
         "restless legs syndrome",
         "polymicrogyria with optic nerve hypoplasia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Anxiolytikum"
     },
     {
       "name": "Clomipramini Hydrochloridum",
@@ -2413,7 +2413,7 @@
         "agoraphobia",
         "attention deficit-hyperactivity disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivi"
     },
     {
       "name": "Clonazepamum",
@@ -2427,7 +2427,7 @@
         "insomnia (disease)",
         "trigeminal nerve neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepilettico; Antiepileptikum"
     },
     {
       "name": "Clonidini Hydrochloridum",
@@ -2448,7 +2448,7 @@
         "migraine disorder",
         "manic bipolar affective disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antihypertensivum"
     },
     {
       "name": "Clopidogrelum",
@@ -2466,7 +2466,7 @@
         "idiopathic granulomatous myositis",
         "rheumatoid arthritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Thrombozytenaggregationshemmer"
     },
     {
       "name": "Clothiapine",
@@ -2491,7 +2491,7 @@
         "acne (disease)",
         "postmenopausal atrophic vaginitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "antimycosique; Antimykotikum; Durch Clotrimazol-em"
     },
     {
       "name": "Cobicistat",
@@ -2505,7 +2505,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "HIV-Infektionen; HIV-Infektion"
+      "approved_indication": "HIV-Infektion; HIV-Infektionen"
     },
     {
       "name": "Cobimetinibum",
@@ -2525,7 +2525,7 @@
         "amyotrohpic lateral sclerosis type 22",
         "monomelic amyotrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum"
     },
     {
       "name": "Codeini Phosphas Hemihydricus",
@@ -2539,7 +2539,7 @@
         "trigeminal autonomic cephalalgia",
         "allergic urticaria"
       ],
-      "approved_indication": ""
+      "approved_indication": "Husten; Reizhusten bei Erkältungen; Husten, insbes"
     },
     {
       "name": "Colchicinum",
@@ -2552,7 +2552,7 @@
         "Plasmodium falciparum malaria",
         "dermatofibrosarcoma protuberans"
       ],
-      "approved_indication": ""
+      "approved_indication": "Gichtarthtritis, Perikarditis, familiäres Mittelme"
     },
     {
       "name": "Crizotinibum",
@@ -2572,7 +2572,7 @@
         "junctional epidermolysis bullosa",
         "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum"
     },
     {
       "name": "Cyanocobalaminum",
@@ -2584,7 +2584,7 @@
       "predicted_indications": [
         "biotin metabolic disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Perniziöse Anämie; nachgewiesener Mangel an Cyanoc"
     },
     {
       "name": "Cyclopentolati Hydrochloridum",
@@ -2598,7 +2598,7 @@
         "obsolete neurogenic bladder (disease)",
         "irritable bowel syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Mydriatikum"
     },
     {
       "name": "Cyclophosphamidum Anhydricum",
@@ -2611,7 +2611,7 @@
         "vertebral anomalies and variable endocrine and T-cell dysfunction",
         "retroperitoneal neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Cysteine",
@@ -2629,7 +2629,7 @@
         "exercise-induced malignant hyperthermia",
         "angle-closure glaucoma"
       ],
-      "approved_indication": "Parenterale Ernährung"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Cytarabinum",
@@ -2649,7 +2649,7 @@
         "retroperitoneal neoplasm",
         "neuroblastoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Dacarbazinum",
@@ -2661,7 +2661,7 @@
       "predicted_indications": [
         "upper aerodigestive tract neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Dalteparinum Natricum",
@@ -2677,7 +2677,7 @@
         "atypical hemolytic-uremic syndrome with thrombomodulin anomaly",
         "neuropathy, painful"
       ],
-      "approved_indication": ""
+      "approved_indication": "Anticoagulans"
     },
     {
       "name": "Dantrolenum Natricum Hemiheptahydricum",
@@ -2695,7 +2695,7 @@
         "thyrotoxic periodic paralysis",
         "myopathy, centronuclear"
       ],
-      "approved_indication": ""
+      "approved_indication": "Myotonolyticum; Maligne Hyperthermie; Myotonolytic"
     },
     {
       "name": "Dapoxetinum",
@@ -2709,7 +2709,7 @@
         "dysthymic disorder",
         "migraine with brainstem aura"
       ],
-      "approved_indication": ""
+      "approved_indication": "Ejaculatio praecox"
     },
     {
       "name": "Darunavirum",
@@ -2724,7 +2724,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "obsolete familial combined hyperlipidemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektion; HIV-Infektionen"
     },
     {
       "name": "Dasatinibum",
@@ -2744,7 +2744,7 @@
         "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia",
         "hamartoma of lung"
       ],
-      "approved_indication": ""
+      "approved_indication": "Philadelphiachromosom-positive chronische myeloisc"
     },
     {
       "name": "Daunorubicini Hydrochloridum",
@@ -2765,7 +2765,7 @@
         "primary pulmonary lymphoma",
         "pulmonary blastoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Remissionsinduktion bei akuten lymphoblastischen b"
     },
     {
       "name": "Decitabinum",
@@ -2777,7 +2777,7 @@
       "predicted_indications": [
         "refractory cytopenia of childhood"
       ],
-      "approved_indication": ""
+      "approved_indication": "Akute myeloische Leukämie (AML); Zytostatikum"
     },
     {
       "name": "Deferasiroxum",
@@ -2793,7 +2793,7 @@
         "obsolete familial combined hyperlipidemia",
         "dermatofibrosarcoma protuberans"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung der transfusionsbedingten Hämosiderose."
     },
     {
       "name": "Deferipronum",
@@ -2812,7 +2812,7 @@
         "pyruvate kinase deficiency of red cells",
         "pyropoikilocytosis, hereditary"
       ],
-      "approved_indication": ""
+      "approved_indication": "Traitement de la surcharge en fer chez les patient"
     },
     {
       "name": "Defibrotidum",
@@ -2833,7 +2833,7 @@
         "fetal and neonatal alloimmune thrombocytopenia",
         "thrombocytopenic purpura"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung von schwerer hepatischer venooklusiver"
     },
     {
       "name": "Denosumabum",
@@ -2846,7 +2846,7 @@
         "severe nonproliferative diabetic retinopathy",
         "diabetic retinopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Knochenmetastasen solider Tumoren; Riesenzelltumor"
     },
     {
       "name": "Desloratadinum",
@@ -2861,7 +2861,7 @@
         "IgE responsiveness, atopic",
         "rosacea conjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antihistaminikum; Antihistaminika - H1 Antagonist"
     },
     {
       "name": "Desmopressinum",
@@ -2878,7 +2878,7 @@
         "Scott syndrome",
         "flood factor deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diabetes insipidus centralis, Polyurie, Polydipsie"
     },
     {
       "name": "Desvenlafaxinum",
@@ -2897,7 +2897,7 @@
         "benign paroxysmal torticollis of infancy",
         "agoraphobia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung der Major Depression bei Erwachsenen"
     },
     {
       "name": "Dexamethasonum",
@@ -2917,7 +2917,7 @@
         "alopecia universalis onychodystrophy vitiligo",
         "prolapse of lacrimal gland"
       ],
-      "approved_indication": ""
+      "approved_indication": "Glucocorticoid-Therapie; Traitement des états infl"
     },
     {
       "name": "Dexibuprofenum",
@@ -2936,7 +2936,7 @@
         "pseudoachondroplasia",
         "WHIM syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antirheumatikum, Antiphlogistikum"
     },
     {
       "name": "Dexlansoprazole",
@@ -2972,7 +2972,7 @@
         "autosomal dominant cerebellar ataxia",
         "postural orthostatic tachycardia syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zentral wirksames Sympathomimetikum"
     },
     {
       "name": "Dexpanthenolum",
@@ -2990,7 +2990,7 @@
         "exanthem (disease)",
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Pantothensäure-Therapie; Kleinere, nicht infiziert"
     },
     {
       "name": "Dextromethorphanum",
@@ -3006,7 +3006,7 @@
         "cervical disc degenerative disorder",
         "allergic urticaria"
       ],
-      "approved_indication": ""
+      "approved_indication": "Husten; Toux, particulièrement la toux irritative;"
     },
     {
       "name": "Diazepamum",
@@ -3027,7 +3027,7 @@
         "attention deficit-hyperactivity disorder",
         "obsolete neurogenic bladder (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung von Krampfzuständen; Anxiolytikum"
     },
     {
       "name": "Diazoxidum",
@@ -3047,7 +3047,7 @@
         "syndrome with a Dandy-Walker malformation as major feature",
         "isolated genetic hair shaft abnormality"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hypoglykämie"
     },
     {
       "name": "Dibotermin Alfa",
@@ -3067,7 +3067,7 @@
         "multifocal choroiditis",
         "atypical coarctation of aorta"
       ],
-      "approved_indication": ""
+      "approved_indication": "Osteosynthese: Behandlung von Tibiafrakturen und d"
     },
     {
       "name": "Diclofenacum Natricum",
@@ -3088,7 +3088,7 @@
         "juvenile idiopathic arthritis",
         "WHIM syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antirheumatikum; Perkutanes Antiphlogistikum; Anti"
     },
     {
       "name": "Dihydrocodeini Thiocyanas",
@@ -3107,7 +3107,7 @@
         "cold urticaria",
         "trigeminal autonomic cephalalgia"
       ],
-      "approved_indication": ""
+      "approved_indication": "tosse; Husten, Reizhusten"
     },
     {
       "name": "Dimenhydrinatum",
@@ -3120,7 +3120,7 @@
         "allergic urticaria",
         "cold urticaria"
       ],
-      "approved_indication": ""
+      "approved_indication": "maux de voyage"
     },
     {
       "name": "Dinutuximabum Beta",
@@ -3134,7 +3134,7 @@
         "retroperitoneal neoplasm",
         "chronic myelogenous leukemia, BCR-ABL1 positive"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neuroblastoma"
     },
     {
       "name": "Diphenhydramini Hydrochloridum",
@@ -3146,7 +3146,7 @@
       "predicted_indications": [
         "rosacea conjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Schlafmittel; Hypnoticum; allergischer Schnupfen"
     },
     {
       "name": "Docetaxelum",
@@ -3164,7 +3164,7 @@
         "embryonal extrahepatic bile duct rhabdomyosarcoma",
         "parameningeal embryonal rhabdomyosarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum; Cytostatique"
     },
     {
       "name": "Dolutegravirum",
@@ -3178,7 +3178,7 @@
         "feline acquired immunodeficiency syndrome",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-1-Infektionen"
     },
     {
       "name": "Donepezilum",
@@ -3197,7 +3197,7 @@
         "benign paroxysmal tonic upgaze of childhood with ataxia",
         "lingual-facial-buccal dyskinesia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Symptomatische Behandlung der leichten bis mittels"
     },
     {
       "name": "Doravirinum",
@@ -3211,7 +3211,7 @@
         "feline acquired immunodeficiency syndrome",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektion"
     },
     {
       "name": "Dorzolamidum",
@@ -3229,7 +3229,7 @@
         "acute pulmonary heart disease",
         "respiratory failure"
       ],
-      "approved_indication": ""
+      "approved_indication": "glaucome; Glaukom"
     },
     {
       "name": "Doxazosinum",
@@ -3242,7 +3242,7 @@
         "migraine disorder",
         "migraine with brainstem aura"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hypertonie"
     },
     {
       "name": "Doxorubicini Hydrochloridum",
@@ -3261,7 +3261,7 @@
         "parameningeal embryonal rhabdomyosarcoma",
         "rhabdomyosarcoma (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Doxycyclinum",
@@ -3282,7 +3282,7 @@
         "exposure keratitis",
         "chronic gingivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Rosazea; Infektionskrankheiten; Malattie infettive"
     },
     {
       "name": "Doxylaminum",
@@ -3294,7 +3294,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Beruhigungsmittel; symptomatischen Behandlung von"
     },
     {
       "name": "Dronedaronum",
@@ -3314,7 +3314,7 @@
         "sarcoglycanopathy",
         "Wildervanck syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiarythmique"
     },
     {
       "name": "Duloxetinum",
@@ -3335,7 +3335,7 @@
         "ligneous conjunctivitis",
         "blepharophimosis - intellectual disability syndrome, Ohdo type"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivum, Schmerzen bei diabetischer Neurop"
     },
     {
       "name": "Dupilumabum",
@@ -3355,7 +3355,7 @@
         "hydroa vacciniforme, familial",
         "severe nonproliferative diabetic retinopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Dermatite atopique modérée à sévère, asthme, polyp"
     },
     {
       "name": "Durvalumabum",
@@ -3372,7 +3372,7 @@
         "signet ring cell variant cervical mucinous adenocarcinoma",
         "intestinal variant cervical mucinous adenocarcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum"
     },
     {
       "name": "Dutasteridum",
@@ -3393,7 +3393,7 @@
         "migraine with brainstem aura",
         "familial isolated trichomegaly"
       ],
-      "approved_indication": ""
+      "approved_indication": "Benigne Prostatahyperplasie"
     },
     {
       "name": "Echinacea",
@@ -3407,7 +3407,7 @@
         "candidiasis",
         "pneumocystosis"
       ],
-      "approved_indication": "Gemäss homöopathischem Arzneimittelbild zur Steigerung der Abwehrkräfte bei Neigung zu Erkältungen, Grippe, Erkältungen und Entzündungen der Mundschleimhäute; Gemäss homöopathischem Arzneimittelbild zur Steigerung der Abwehrkräfte bei Neigung zu Erkältungskrankheiten, leichten Allgemeininfektionen, fiebrigen Erkältungskrankheiten. Ferner als unterstützende Massnahme bei schleppend verlaufenden Infektionskrankheiten."
+      "approved_indication": "Homöopathisch zur Steigerung der Abwehrkräfte bei"
     },
     {
       "name": "Econazoli Nitras",
@@ -3420,7 +3420,7 @@
         "ectothrix infectious disease",
         "endothrix infectious disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Dermatomykosen; Vulvovaginale Mykosen; Entzündlich"
     },
     {
       "name": "Eculizumabum",
@@ -3441,7 +3441,7 @@
         "severe congenital neutropenia",
         "primary release disorder of platelets"
       ],
-      "approved_indication": ""
+      "approved_indication": "Paroxysmale nächtliche Hämoglobinurie. Atypisches"
     },
     {
       "name": "Edaravonum",
@@ -3454,7 +3454,7 @@
         "heparin cofactor 2 deficiency",
         "factor 5 excess with spontaneous thrombosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung der amyotrophen Lateralsklerose (ALS)"
     },
     {
       "name": "Efavirenzum",
@@ -3468,7 +3468,7 @@
         "feline acquired immunodeficiency syndrome",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektionen"
     },
     {
       "name": "Eflornithinum",
@@ -3481,7 +3481,7 @@
         "esotropia",
         "neurotrophic keratopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Monotherapie zur Behandlung von pädiatrischen Pati"
     },
     {
       "name": "Efmoroctocog Alfa",
@@ -3501,7 +3501,7 @@
         "fetal and neonatal alloimmune thrombocytopenia",
         "thrombotic thrombocytopenic purpura"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung und Prophylaxe von Blutungen bei Patien"
     },
     {
       "name": "Eftrenonacog Alfa",
@@ -3515,7 +3515,7 @@
         "primary release disorder of platelets",
         "Glanzmann thrombasthenia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung und Prophylaxe von Blutungen bei Hämoph"
     },
     {
       "name": "Eletriptanum",
@@ -3529,7 +3529,7 @@
         "ulerythema ophryogenesis",
         "sciatic neuropathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Akutbehandlung von Migräneanfällen mit oder ohne A"
     },
     {
       "name": "Elosulfase Alfa",
@@ -3548,7 +3548,7 @@
         "ptosis-upper ocular movement limitation-absence of lacrimal punctum syndrome",
         "congenital Horner syndrome (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung der Mucopolysaccharidose Typ IVA"
     },
     {
       "name": "Eltrombopagum",
@@ -3560,7 +3560,7 @@
       "predicted_indications": [
         "HIV infectious disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Chronische (idiopathische) thrombozytopenische Pur"
     },
     {
       "name": "Elvitegravir",
@@ -3574,7 +3574,7 @@
         "feline acquired immunodeficiency syndrome",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "HIV-Infektionen; HIV-Infektion"
+      "approved_indication": "HIV-Infektion; HIV-Infektionen"
     },
     {
       "name": "Emicizumabum",
@@ -3595,7 +3595,7 @@
         "fetal and neonatal alloimmune thrombocytopenia",
         "flood factor deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hämophilie A"
     },
     {
       "name": "Empagliflozinum",
@@ -3609,7 +3609,7 @@
         "classic stiff person syndrome",
         "opsismodysplasia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diabetes Typ 2, Prävention kardiovaskuläre Ereigni"
     },
     {
       "name": "Emtricitabinum",
@@ -3623,7 +3623,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektion"
     },
     {
       "name": "Enfortumab Vedotin",
@@ -3643,7 +3643,7 @@
         "malignant catarrh",
         "infectious bovine rhinotracheitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Urothelkarzinom"
     },
     {
       "name": "Enoxaparinum Natricum",
@@ -3655,7 +3655,7 @@
       "predicted_indications": [
         "thrombophilia due to protein C deficiency, autosomal recessive"
       ],
-      "approved_indication": ""
+      "approved_indication": "Anticoagulant"
     },
     {
       "name": "Entacaponum",
@@ -3676,7 +3676,7 @@
         "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
         "progressive supranuclear palsy-corticobasal syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbus Parkinson"
     },
     {
       "name": "Entecavirum",
@@ -3696,7 +3696,7 @@
         "hepatitis E virus infection",
         "hepatitis A virus infection"
       ],
-      "approved_indication": ""
+      "approved_indication": "Chronische Hepatitis B"
     },
     {
       "name": "Enzalutamidum",
@@ -3712,7 +3712,7 @@
         "benign reproductive system neoplasm",
         "benign prostate phyllodes tumor"
       ],
-      "approved_indication": ""
+      "approved_indication": "Prostatakarzinom"
     },
     {
       "name": "Epinastini Hydrochloridum",
@@ -3725,7 +3725,7 @@
         "rosacea conjunctivitis",
         "allergic urticaria"
       ],
-      "approved_indication": ""
+      "approved_indication": "Saisonale allergische Konjunktivitis"
     },
     {
       "name": "Epirubicini Hydrochloridum",
@@ -3743,7 +3743,7 @@
         "myeloid leukemia",
         "upper aerodigestive tract neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Eplerenonum",
@@ -3758,7 +3758,7 @@
         "malignant hypertensive renal disease",
         "Braddock syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diuretikum"
     },
     {
       "name": "Eribulini Mesilas",
@@ -3778,7 +3778,7 @@
         "pleural epithelioid mesothelioma",
         "heart fibrosarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Mammakarzinom, inoperables Liposarkom"
     },
     {
       "name": "Ertapenemum",
@@ -3790,7 +3790,7 @@
       "predicted_indications": [
         "bacterial arthritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten"
     },
     {
       "name": "Erythromycinum",
@@ -3805,7 +3805,7 @@
         "lymphogranuloma venereum",
         "necrotizing ulcerative gingivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Akne vulgaris; Infektionskrankheiten"
     },
     {
       "name": "Esketaminum",
@@ -3818,7 +3818,7 @@
         "agoraphobia",
         "benign paroxysmal torticollis of infancy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivum; Anestetico a breve durata d'azion"
     },
     {
       "name": "Esomeprazolum",
@@ -3830,7 +3830,7 @@
       "predicted_indications": [
         "duodenal obstruction"
       ],
-      "approved_indication": ""
+      "approved_indication": "Protonenpumpenblocker"
     },
     {
       "name": "Etanerceptum",
@@ -3844,7 +3844,7 @@
         "Kummell disease",
         "vertebral disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Rheumatoide Arthritis, aktive juvenile idiopatisch"
     },
     {
       "name": "Etelcalcetidum",
@@ -3859,7 +3859,7 @@
         "esophageal varices with bleeding",
         "varicose disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "sekundärer Hyperparathyreoidismus (SHPT) bei erwac"
     },
     {
       "name": "Ethambutoli Hydrochloridum",
@@ -3875,7 +3875,7 @@
         "peritonitis",
         "infectious otitis media"
       ],
-      "approved_indication": ""
+      "approved_indication": "Tuberculostatique"
     },
     {
       "name": "Ethinylestradiol",
@@ -3887,7 +3887,7 @@
       "predicted_indications": [
         "zinc, elevated plasma"
       ],
-      "approved_indication": "Hormonales Kontrazeptivum; Hormonale Kontrazeption; Orale Kontrazeption; Androgenisierungserscheinungen; Contraceptif hormonal; Contraception hormonale à usage vaginal"
+      "approved_indication": "Hormonale Kontrazeption (orale und vaginale Anwend"
     },
     {
       "name": "Ethosuximidum",
@@ -3899,7 +3899,7 @@
       "predicted_indications": [
         "nephrogenic syndrome of inappropriate antidiuresis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepilepticum"
     },
     {
       "name": "Etodolacum",
@@ -3916,7 +3916,7 @@
         "pseudoachondroplasia",
         "hypermobility of coccyx"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antirheumatikum"
     },
     {
       "name": "Etofenamatum",
@@ -3936,7 +3936,7 @@
         "polyarticular juvenile rheumatoid arthritis",
         "Kummell disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Kutanes Antiphlogistikum; Kutanes Antirheumatikum"
     },
     {
       "name": "Etoposidum",
@@ -3957,7 +3957,7 @@
         "extrahepatic bile duct rhabdomyosarcoma",
         "prostate embryonal rhabdomyosarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Etravirinum",
@@ -3976,7 +3976,7 @@
         "benign prostate phyllodes tumor",
         "obsolete familial combined hyperlipidemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektionen"
     },
     {
       "name": "Everolimusum",
@@ -3995,7 +3995,7 @@
         "rhabdomyosarcoma (disease)",
         "prostate embryonal rhabdomyosarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Brustkrebs, neuroendokrine Tumoren pankreatischen"
     },
     {
       "name": "Evolocumabum",
@@ -4012,7 +4012,7 @@
         "hemophilia A with vascular abnormality",
         "disease of catalytic activity"
       ],
-      "approved_indication": ""
+      "approved_indication": "Blutlipidsenkende Mittel"
     },
     {
       "name": "Ezetimibum",
@@ -4024,7 +4024,7 @@
       "predicted_indications": [
         "cholesterol-ester transfer protein deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Reduktion der Serum Cholesterin Konzentration"
     },
     {
       "name": "Famciclovirum",
@@ -4044,7 +4044,7 @@
         "sarcomatoid mesothelioma",
         "malignant visceral pleura tumor"
       ],
-      "approved_indication": ""
+      "approved_indication": "Herpesinfektionen"
     },
     {
       "name": "Febuxostatum",
@@ -4058,7 +4058,7 @@
         "hypoxanthine guanine phosphoribosyltransferase partial deficiency",
         "Lesch-Nyhan syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Urikostatikum"
     },
     {
       "name": "Felbamatum",
@@ -4071,7 +4071,7 @@
         "trigeminal nerve neoplasm",
         "trigeminal neuralgia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepileptikum"
     },
     {
       "name": "Felodipinum",
@@ -4087,7 +4087,7 @@
         "Braddock syndrome",
         "chronic pulmonary heart disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Calciumantagonist"
     },
     {
       "name": "Fenfluraminum",
@@ -4102,7 +4102,7 @@
         "obsolete hypertelorism (disease)",
         "frontorhiny"
       ],
-      "approved_indication": ""
+      "approved_indication": "Traitement adjuvant des crises d'épilepsie associé"
     },
     {
       "name": "Fenofibratum",
@@ -4114,7 +4114,7 @@
       "predicted_indications": [
         "cholesterol-ester transfer protein deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hyperlipidämie"
     },
     {
       "name": "Fexofenadini Hydrochloridum",
@@ -4126,7 +4126,7 @@
       "predicted_indications": [
         "rosacea conjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiallergikum"
     },
     {
       "name": "Fibrinogen Human",
@@ -4138,7 +4138,7 @@
       "predicted_indications": [
         "hemoglobinopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Angeborene Hypo- oder Afibrinogenämie mit Blutungs"
     },
     {
       "name": "Fidaxomicinum",
@@ -4158,7 +4158,7 @@
         "staphylococcus aureus pneumonia",
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Clostridium-difficile-assozierte Diarrhoe CDAD"
     },
     {
       "name": "Filgrastimum",
@@ -4179,7 +4179,7 @@
         "fetal and neonatal alloimmune thrombocytopenia",
         "platelet-type bleeding disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neutropenie"
     },
     {
       "name": "Finasteridum",
@@ -4196,7 +4196,7 @@
         "isolated genetic hair shaft abnormality",
         "familial isolated trichomegaly"
       ],
-      "approved_indication": ""
+      "approved_indication": "Benigne Prostatahyperplasie; Alopecia androgenetic"
     },
     {
       "name": "Flecainidi Acetas",
@@ -4216,7 +4216,7 @@
         "cerebrovascular disorder",
         "nephrogenic syndrome of inappropriate antidiuresis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiarrhythmikum"
     },
     {
       "name": "Fluconazolum",
@@ -4228,7 +4228,7 @@
       "predicted_indications": [
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antimycotique; Antimykotikum"
     },
     {
       "name": "Fluocinoloni Acetonidum Neomycinum",
@@ -4240,7 +4240,7 @@
       "predicted_indications": [
         "lichen planus pemphigoides"
       ],
-      "approved_indication": ""
+      "approved_indication": "Dermatoses inflammatoires ou allergiques, surinfec"
     },
     {
       "name": "Fluocinonidum",
@@ -4258,7 +4258,7 @@
         "alopecia antibody deficiency",
         "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Dermatosi noninfette di origine allergica e infiam"
     },
     {
       "name": "Fluorometholonum",
@@ -4278,7 +4278,7 @@
         "Chagas cardiomyopathy",
         "glaucomatocyclitic crisis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Nicht infizierte Augenentzündungen"
     },
     {
       "name": "Fluorouracilum",
@@ -4299,7 +4299,7 @@
         "sickle cell-hemoglobin E disease syndrome",
         "sickle cell-hemoglobin c disease syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Kératoses solaires et séniles, maladie de Bowen; T"
     },
     {
       "name": "Fluoxetinum",
@@ -4318,7 +4318,7 @@
         "phobic disorder",
         "Ohdo syndrome and variants"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivum; Antidépresseur"
     },
     {
       "name": "Flupentixolum",
@@ -4338,7 +4338,7 @@
         "myopia 26, X-linked, female-limited",
         "atypical glycine encephalopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neuroleptikum; Neurolepticum"
     },
     {
       "name": "Flurbiprofenum",
@@ -4357,7 +4357,7 @@
         "pseudoachondroplasia",
         "hypermobility of coccyx"
       ],
-      "approved_indication": ""
+      "approved_indication": "Schmerzhafte Entzündungen der Rachenschleimhaut; k"
     },
     {
       "name": "Fluvastatinum",
@@ -4374,7 +4374,7 @@
         "simian immunodeficiency virus infection",
         "fibroma of prostate"
       ],
-      "approved_indication": ""
+      "approved_indication": "Reduktion der Serumcholesterinkonzentration, primä"
     },
     {
       "name": "Fluvoxamini Maleas",
@@ -4394,7 +4394,7 @@
         "dependent personality disorder",
         "narcissistic personality disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivum"
     },
     {
       "name": "Formaldehyde",
@@ -4428,7 +4428,7 @@
         "respiratory malformation",
         "Rienhoff syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Bronchospasmolytikum"
     },
     {
       "name": "Fosfomycinum",
@@ -4447,7 +4447,7 @@
         "hyperamylasemia",
         "pyelitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten; Malattie infettive"
     },
     {
       "name": "Fremanezumabum",
@@ -4459,7 +4459,7 @@
       "predicted_indications": [
         "atrophoderma vermiculata"
       ],
-      "approved_indication": ""
+      "approved_indication": "Migräneprophylaxe"
     },
     {
       "name": "Galantaminum",
@@ -4479,7 +4479,7 @@
         "benign paroxysmal tonic upgaze of childhood with ataxia",
         "acute intermittent porphyria"
       ],
-      "approved_indication": ""
+      "approved_indication": "Leichte bis mittelschwere Demenz vom Alzheimer Typ"
     },
     {
       "name": "Galcanezumabum",
@@ -4493,7 +4493,7 @@
         "antithrombin deficiency type 2",
         "factor 5 excess with spontaneous thrombosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Traitement prophylactique de la migraine"
     },
     {
       "name": "Gefitinibum",
@@ -4513,7 +4513,7 @@
         "lung germ cell tumor",
         "junctional epidermolysis bullosa"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Gemcitabinum",
@@ -4532,7 +4532,7 @@
         "gallbladder mucinous adenocarcinoma",
         "secretory uterine corpus endometrioid adenocarcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Gilteritinibum",
@@ -4544,7 +4544,7 @@
       "predicted_indications": [
         "bulbar polio"
       ],
-      "approved_indication": ""
+      "approved_indication": "Akute myeloide Leukämie (AML)"
     },
     {
       "name": "Givosiranum",
@@ -4564,7 +4564,7 @@
         "chronic hepatitis B virus infection",
         "disorder of phenylalanine metabolism"
       ],
-      "approved_indication": ""
+      "approved_indication": "Givlaari ist indiziert für die Behandlung einer ak"
     },
     {
       "name": "Glecaprevir",
@@ -4605,7 +4605,7 @@
         "idiopathic localized lipodystrophy",
         "pancreatic agenesis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Nicht Insulin-abhängiger Diabetes mellitus (Typ 2)"
     },
     {
       "name": "Glutamic Acid",
@@ -4620,7 +4620,7 @@
         "primary hereditary glaucoma",
         "gastroparesis (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Glycine",
@@ -4632,7 +4632,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": "Peritonealdialyselösung; Parenterale Ernährung; Parenterale Ernährung für Erwachsene"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Golimumabum",
@@ -4645,7 +4645,7 @@
         "hypermobility of coccyx",
         "Kummell disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Rheumatoide Arthritis, Psoriasis Arthritis, axiale"
     },
     {
       "name": "Goserelinum",
@@ -4659,7 +4659,7 @@
         "renal hypoplasia (disease)",
         "renal hypoplasia, bilateral"
       ],
-      "approved_indication": ""
+      "approved_indication": "Prostatakarzinom,Endometriose,Präop.Behand.v.Uteru"
     },
     {
       "name": "Guaifenesinum",
@@ -4674,7 +4674,7 @@
         "cervical disc degenerative disorder",
         "papillary conjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Husten"
     },
     {
       "name": "Guanfacinum",
@@ -4692,7 +4692,7 @@
         "restless legs syndrome",
         "Tourette syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "ADHS bei Kindern und Jugendlichen (6-17 Jahre)"
     },
     {
       "name": "Haloperidolum",
@@ -4712,7 +4712,7 @@
         "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
         "atypical glycine encephalopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neurolepticum"
     },
     {
       "name": "Heparinum Natricum",
@@ -4725,7 +4725,7 @@
         "thrombophilia due to protein C deficiency, autosomal recessive",
         "primary release disorder of platelets"
       ],
-      "approved_indication": ""
+      "approved_indication": "Stumpfe Verletzungen, oberflächliche Venenentzündu"
     },
     {
       "name": "Hesperidin",
@@ -4741,7 +4741,7 @@
         "tubular variant testicular seminoma",
         "gestational trophoblastic neoplasm"
       ],
-      "approved_indication": "Venenmittel; oedèmes et autres symptômes de l’insuffisance veineuse; Ödeme und andere Symptome der Veneninsuffizienz, Hämorrhoiden; Insuffisance veineuse et maladie hémorroïdaire"
+      "approved_indication": "Venenmittel; Ödeme und andere Symptome der Venenin"
     },
     {
       "name": "Hexaminolevulinate",
@@ -4766,7 +4766,7 @@
         "gastroparesis (disease)",
         "sclerosing cholangitis"
       ],
-      "approved_indication": "Peritonealdialyselösung; Parenterale Ernährung; Parenterale Ernährung für Erwachsene"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Hydrocortisonum",
@@ -4786,7 +4786,7 @@
         "atrichia with papular lesions",
         "alopecia universalis onychodystrophy vitiligo"
       ],
-      "approved_indication": ""
+      "approved_indication": "Pour le traitement de la conjonctivite allergique"
     },
     {
       "name": "Hydromorphoni Hydrochloridum",
@@ -4803,7 +4803,7 @@
         "headache disorder",
         "trigeminal autonomic cephalalgia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Narkotisches Analgetikum mit Langzeitwirkung; Nark"
     },
     {
       "name": "Hydroxocobalamini Acetas",
@@ -4816,7 +4816,7 @@
         "esophageal varices without bleeding",
         "esophageal varices with bleeding"
       ],
-      "approved_indication": ""
+      "approved_indication": "Perniziöse Anämie; nachgewiesener Mangel an Vitami"
     },
     {
       "name": "Hydroxyzini Hydrochloridum",
@@ -4828,7 +4828,7 @@
       "predicted_indications": [
         "rosacea conjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "sédatif, antihistaminique; Sedativum, Antihistamin"
     },
     {
       "name": "Ibuprofenum",
@@ -4846,7 +4846,7 @@
         "pseudoachondroplasia",
         "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Analgetikum; Antirheumatikum, Antiphlogistikum; An"
     },
     {
       "name": "Icatibantum",
@@ -4863,7 +4863,7 @@
         "antisynthetase syndrome",
         "Glanzmann thrombasthenia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung von Angioödem (Treatment of Angioedema)"
     },
     {
       "name": "Idebenonum",
@@ -4884,7 +4884,7 @@
         "antisynthetase syndrome",
         "focal myositis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neuropathie optique héréditaire de Leber"
     },
     {
       "name": "Idelalisibum",
@@ -4901,7 +4901,7 @@
         "small intestinal Burkitt lymphoma",
         "colon adenocarcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum"
     },
     {
       "name": "Iloprostum",
@@ -4916,7 +4916,7 @@
         "pulmonary arteriovenous malformation (disease)",
         "diffuse alopecia areata"
       ],
-      "approved_indication": ""
+      "approved_indication": "Prostacyclinanalogon; Primäre pulmonale Hypertonie"
     },
     {
       "name": "Imatinibum",
@@ -4937,7 +4937,7 @@
         "ovarian myxoid liposarcoma",
         "familial rhabdoid tumor"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum; Zytostatikum; Zytostatikum Ph+ chroni"
     },
     {
       "name": "Imiglucerasum",
@@ -4953,7 +4953,7 @@
         "autosomal ichthyosis syndrome with fatal disease course",
         "cholesteryl ester storage disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "maladie de Gaucher type I et type III"
     },
     {
       "name": "Imiquimodum",
@@ -4974,7 +4974,7 @@
         "neoplasm of major salivary gland",
         "schwannoma of jugular foramen"
       ],
-      "approved_indication": ""
+      "approved_indication": "Immunomodulateur; Aktinische Keratose (nicht hyper"
     },
     {
       "name": "Indometacinum",
@@ -4995,7 +4995,7 @@
         "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
         "rheumatoid nodulosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Nicht-steroidaler Entzündungshemmer zur lokalen An"
     },
     {
       "name": "Insulin Detemir",
@@ -5015,7 +5015,7 @@
         "centrifugal lipodystrophy",
         "pressure-induced localized lipoatrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diabetes mellitus"
     },
     {
       "name": "Insulin Glulisine",
@@ -5035,7 +5035,7 @@
         "centrifugal lipodystrophy",
         "pressure-induced localized lipoatrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diabetes mellitus beim Erwachsenen"
     },
     {
       "name": "Insulinum Aspartum",
@@ -5054,7 +5054,7 @@
         "drug-induced localized lipodystrophy",
         "centrifugal lipodystrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diabetes mellitus"
     },
     {
       "name": "Insulinum Degludecum",
@@ -5070,7 +5070,7 @@
         "focal stiff limb syndrome",
         "classic stiff person syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diabetes mellitus"
     },
     {
       "name": "Insulinum Glarginum",
@@ -5091,7 +5091,7 @@
         "pressure-induced localized lipoatrophy",
         "idiopathic localized lipodystrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diabète sucré"
     },
     {
       "name": "Insulinum Lisprum",
@@ -5111,7 +5111,7 @@
         "centrifugal lipodystrophy",
         "pressure-induced localized lipoatrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diabète sucré"
     },
     {
       "name": "Ipilimumabum",
@@ -5123,7 +5123,7 @@
       "predicted_indications": [
         "choroideremia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Melanom, Nierenzellkarzinom, kolorektales Karzinom"
     },
     {
       "name": "Irbesartanum",
@@ -5137,7 +5137,7 @@
         "pulmonary hypertension owing to lung disease and/or hypoxia",
         "pulmonary hypertension with unclear multifactorial mechanism"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antihypertensivum; Hypertonie; Hypertension"
     },
     {
       "name": "Irinotecani Hydrochloridum Trihydricum",
@@ -5149,7 +5149,7 @@
       "predicted_indications": [
         "female breast carcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum; Cytostatique; Adénocarcinomes du pan"
     },
     {
       "name": "Isavuconazonium",
@@ -5174,7 +5174,7 @@
       "predicted_indications": [
         "gastroparesis (disease)"
       ],
-      "approved_indication": "Peritonealdialyselösung; Parenterale Ernährung; Parenterale Ernährung für Erwachsene"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Isoniazidum",
@@ -5186,7 +5186,7 @@
       "predicted_indications": [
         "conjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "tuberculose"
     },
     {
       "name": "Isoprenalini Hydrochloridum",
@@ -5207,7 +5207,7 @@
         "endobronchial lipoma",
         "bronchus adenoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Sympathomimetikum"
     },
     {
       "name": "Isotretinoinum",
@@ -5219,7 +5219,7 @@
       "predicted_indications": [
         "malignant hypertensive renal disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Schwere therapieresistente Formen von Akne; Akneth"
     },
     {
       "name": "Itraconazolum",
@@ -5231,7 +5231,7 @@
       "predicted_indications": [
         "pneumocystosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antimykotikum; Vulvovaginalcandiosis"
     },
     {
       "name": "Ivermectinum",
@@ -5251,7 +5251,7 @@
         "postmenopausal atrophic vaginitis",
         "candidiasis, invasive"
       ],
-      "approved_indication": ""
+      "approved_indication": "Traitement de la strongyloïdose gastro-intestinale"
     },
     {
       "name": "Ivosidenibum",
@@ -5263,7 +5263,7 @@
       "predicted_indications": [
         "bulbar polio"
       ],
-      "approved_indication": ""
+      "approved_indication": "Leucémie myéloïde aiguë (LMA) / Cholangiocarcinome"
     },
     {
       "name": "Kalii Chloridum",
@@ -5275,7 +5275,7 @@
       "predicted_indications": [
         "renal tubular acidosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Kaliumpräparat; Apport potassique; Terapia potassi"
     },
     {
       "name": "Ketoconazolum",
@@ -5287,7 +5287,7 @@
       "predicted_indications": [
         "acne (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antimykotikum; Hautmykosen; Antimykotikum/Antisebo"
     },
     {
       "name": "Ketoprofenum",
@@ -5307,7 +5307,7 @@
         "WHIM syndrome",
         "juvenile arthritis due to defect in LACC1"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiphlogistikum, Antirheumatikum"
     },
     {
       "name": "Ketorolacum Trometamolum",
@@ -5321,7 +5321,7 @@
         "rosacea conjunctivitis",
         "trigeminal autonomic cephalalgia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Nicht steroidaler Entzündungshemmer zur lokalen Ap"
     },
     {
       "name": "Labetaloli Hydrochloridum",
@@ -5335,7 +5335,7 @@
         "pulmonary hypertension owing to lung disease and/or hypoxia",
         "pulmonary hypertension with unclear multifactorial mechanism"
       ],
-      "approved_indication": ""
+      "approved_indication": "Alpha- und Beta-Rezeptorenblocker"
     },
     {
       "name": "Lactulosum Liquidum",
@@ -5354,7 +5354,7 @@
         "exercise-induced malignant hyperthermia",
         "bile duct neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Darmregulans; Laxans; laxatif"
     },
     {
       "name": "Lamivudinum",
@@ -5370,7 +5370,7 @@
         "obsolete familial combined hyperlipidemia",
         "chronic hepatitis C virus infection"
       ],
-      "approved_indication": ""
+      "approved_indication": "Chronische Hepatitis B; HIV-Infektionen"
     },
     {
       "name": "Lamotriginum",
@@ -5383,7 +5383,7 @@
         "trigeminal nerve neoplasm",
         "trigeminal neuralgia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepilepticum, Prävention von depressiven Episod"
     },
     {
       "name": "Lanadelumabum",
@@ -5403,7 +5403,7 @@
         "focal myositis",
         "Scott syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Langzeitprophylaxe von Attacken des hereditären An"
     },
     {
       "name": "Lanreotidum",
@@ -5419,7 +5419,7 @@
         "isolated genetic hair shaft abnormality",
         "Ambras type hypertrichosis universalis congenita"
       ],
-      "approved_indication": ""
+      "approved_indication": "Somatostatin-Analogon, Behandlung von Akromegalie"
     },
     {
       "name": "Lansoprazolum",
@@ -5431,7 +5431,7 @@
       "predicted_indications": [
         "duodenal obstruction"
       ],
-      "approved_indication": ""
+      "approved_indication": "Protonenpumpenhemmer; peptisches Ulcus, gastroösop"
     },
     {
       "name": "Lapatinibum",
@@ -5443,7 +5443,7 @@
       "predicted_indications": [
         "dermatofibrosarcoma protuberans"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Latanoprostum",
@@ -5463,7 +5463,7 @@
         "blue toe syndrome",
         "lymphangiectasis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Glaukom; glaucome; Glaucome; le glaucome"
     },
     {
       "name": "Leflunomidum",
@@ -5476,7 +5476,7 @@
         "brachydactyly-syndactyly syndrome",
         "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Polyarthrite rhumatoïde active; Aktive rheumatoide"
     },
     {
       "name": "Lenalidomidum",
@@ -5491,7 +5491,7 @@
         "aregenerative anemia",
         "severe congenital hypochromic anemia with ringed sideroblasts"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum"
     },
     {
       "name": "Lenvatinibum",
@@ -5507,7 +5507,7 @@
         "familial spontaneous pneumothorax",
         "endocrine-cerebro-osteodysplasia syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung von fortgeschrittenem Nierenzellkarzino"
     },
     {
       "name": "Letermovirum",
@@ -5519,7 +5519,7 @@
       "predicted_indications": [
         "vulvovaginal candidiasis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Cytomegalovirus-(CMV) Prophylaxe; Cytomegalovirus-"
     },
     {
       "name": "Levetiracetamum",
@@ -5531,7 +5531,7 @@
       "predicted_indications": [
         "beta-ketothiolase deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiépileptique; Antiepileptikum; Antiepilettico"
     },
     {
       "name": "Levocabastinum",
@@ -5544,7 +5544,7 @@
         "allergic urticaria",
         "rosacea conjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Allergische Rhinitis; Allergische Konjunktivitis"
     },
     {
       "name": "Levocetirizini Dihydrochloridum",
@@ -5558,7 +5558,7 @@
         "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
         "brachydactyly-syndactyly syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antihistaminikum; Antiallergikum, Antihistaminikum"
     },
     {
       "name": "Levodopa",
@@ -5570,7 +5570,7 @@
       "predicted_indications": [
         "Rasmussen subacute encephalitis"
       ],
-      "approved_indication": "Morbus Parkinson, Restless Legs-Syndrom; Behandlung der fortgeschrittenen, Levodopa-reaktiven Parkinson-Krankheit mit schweren motorischen Fluktuationen und Hyper-/Dyskinesie, wenn verfügbare Kombinationen von Antiparkinsonmitteln nicht zu zufriedenstellenden Ergebnissen geführt haben. Ein positiver Test der klinischen Reaktion auf Duodopa, verabreicht über eine temporäre Nasoduodenalsonde, ist erforderlich, bevor eine Dauersonde gelegt wird.; Morbus Parkinson"
+      "approved_indication": "Morbus Parkinson, Restless-Legs-Syndrom; fortgesch"
     },
     {
       "name": "Levofloxacinum",
@@ -5590,7 +5590,7 @@
         "hematological disease associated with an acquired peripheral neuropathy",
         "congenital hematological disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "malattie infettive; Infektionskrankheiten"
     },
     {
       "name": "Levonorgestrelum",
@@ -5606,7 +5606,7 @@
         "apocrine adenosis of breast",
         "blunt duct adenosis of breast"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hormonales Kontrazeptivum zur Schwangerschaftsverh"
     },
     {
       "name": "Levothyroxinum Natricum Anhydricum",
@@ -5621,7 +5621,7 @@
         "Potter sequence",
         "Carney complex"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hypothyreose; Ipotiroidismo"
     },
     {
       "name": "Lifitegrastum",
@@ -5638,7 +5638,7 @@
         "severe nonproliferative diabetic retinopathy",
         "diabetic retinopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Syndrom des trockenen Auges"
     },
     {
       "name": "Linaclotidum",
@@ -5652,7 +5652,7 @@
         "obsolete neurogenic bladder (disease)",
         "insomnia (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Symptomatische Behandlung von moderatem bis schwer"
     },
     {
       "name": "Lisdexamfetamini Dimesilas",
@@ -5672,7 +5672,7 @@
         "transient tic disorder",
         "narcolepsy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (ADH"
     },
     {
       "name": "Lisinoprilum",
@@ -5689,7 +5689,7 @@
         "chronic pulmonary heart disease",
         "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "ACE-Hemmer"
     },
     {
       "name": "Lithium",
@@ -5701,7 +5701,7 @@
       "predicted_indications": [
         "Malan overgrowth syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Messung des Herzzeitvolumens mit dem LiDCOplus Sys"
     },
     {
       "name": "Lonoctocog Alfa",
@@ -5716,7 +5716,7 @@
         "Glanzmann thrombasthenia",
         "Scott syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung und Prophylaxe von Blutungen bei vorbeh"
     },
     {
       "name": "Loperamidi Hydrochloridum",
@@ -5737,7 +5737,7 @@
         "chronic follicular conjunctivitis",
         "Angelucci syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diarrhö; Antidiarrhoikum; Diarrhöe; Symptomatische"
     },
     {
       "name": "Lopinavir",
@@ -5763,7 +5763,7 @@
       "predicted_indications": [
         "trigeminal nerve neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Anxiolyticum; Anxiolytikum; Ansiolitico"
     },
     {
       "name": "Lorlatinibum",
@@ -5783,7 +5783,7 @@
         "junctional epidermolysis bullosa",
         "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Nicht kleinzelliges Lungenkarzinom (non small cell"
     },
     {
       "name": "Losartanum Kalicum",
@@ -5801,7 +5801,7 @@
         "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
         "brain small vessel disease 1 with or without ocular anomalies"
       ],
-      "approved_indication": ""
+      "approved_indication": "Angiotensin-II-Rezeptor-Antagonist"
     },
     {
       "name": "Lumacaftor",
@@ -5833,7 +5833,7 @@
         "myopia 26, X-linked, female-limited",
         "atypical glycine encephalopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neuroleptikum"
     },
     {
       "name": "Magnesii Hydroxidum",
@@ -5845,7 +5845,7 @@
       "predicted_indications": [
         "stomach disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Laxativum und Antazidum"
     },
     {
       "name": "Mannitolum",
@@ -5865,7 +5865,7 @@
         "nephrogenic diabetes insipidus",
         "central core myopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diureticum bei Niereninsuffizienz"
     },
     {
       "name": "Mebendazolum",
@@ -5877,7 +5877,7 @@
       "predicted_indications": [
         "acne (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Anthelmintikum"
     },
     {
       "name": "Medroxyprogesteroni Acetas",
@@ -5894,7 +5894,7 @@
         "apocrine adenosis of breast",
         "blunt duct adenosis of breast"
       ],
-      "approved_indication": ""
+      "approved_indication": "Parenterales Kontrazeptivum (Dreimonatsspritze); G"
     },
     {
       "name": "Melphalanum",
@@ -5911,7 +5911,7 @@
         "cervical mucinous adenocarcinoma",
         "endometrial mucinous adenocarcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum; Citostatico"
     },
     {
       "name": "Mepolizumabum",
@@ -5927,7 +5927,7 @@
         "autoimmune thrombocytopenic",
         "Glanzmann thrombasthenia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Eosinophiles Asthma, EGPA, CRSwNP, HES, COPD"
     },
     {
       "name": "Mercaptopurinum Monohydricum",
@@ -5946,7 +5946,7 @@
         "small cell lung carcinoma",
         "well-differentiated fetal adenocarcinoma of the lung"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Meropenemum",
@@ -5964,7 +5964,7 @@
         "Ureaplasma urethritis",
         "gonococcal urethritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "maladies infectieuses; Infektionskrankheiten"
     },
     {
       "name": "Mesalazinum",
@@ -5981,7 +5981,7 @@
         "vulvar inverted follicular keratosis",
         "pseudoachondroplasia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Colitis ulcerosa; Proktitis ulcerosa"
     },
     {
       "name": "Metamizole",
@@ -6001,7 +6001,7 @@
         "tendinitis",
         "factor 5 excess with spontaneous thrombosis"
       ],
-      "approved_indication": "Analgesico"
+      "approved_indication": "Analgetikum (Schmerzmittel)"
     },
     {
       "name": "Metforminum",
@@ -6017,7 +6017,7 @@
         "thiamine-responsive dysfunction syndrome",
         "drug-induced localized lipodystrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Orales Antidiabetikum; orales Antidiabetikum"
     },
     {
       "name": "Methenaminum",
@@ -6032,7 +6032,7 @@
         "uterine inflammatory disease",
         "xanthogranulomatous pyelonephritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antihydroticum"
     },
     {
       "name": "Methotrexatum",
@@ -6050,7 +6050,7 @@
         "parameningeal embryonal rhabdomyosarcoma",
         "botryoid-type embryonal rhabdomyosarcoma of the vagina"
       ],
-      "approved_indication": ""
+      "approved_indication": "Arthritis und Psoriasis; Arthritis, Psoriasis, Mor"
     },
     {
       "name": "Methylphenidati Hydrochloridum",
@@ -6065,7 +6065,7 @@
         "specific developmental disorder",
         "dysthymic disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Psychotonikum; Zentral wirkendes Sympathomimetikum"
     },
     {
       "name": "Methylprednisolonum",
@@ -6084,7 +6084,7 @@
         "atrichia with papular lesions",
         "alopecia universalis onychodystrophy vitiligo"
       ],
-      "approved_indication": ""
+      "approved_indication": "Glucocorticoid-Therapie; Parenterale und lokale Gl"
     },
     {
       "name": "Metoclopramidum",
@@ -6097,7 +6097,7 @@
         "gastroduodenitis",
         "peptic ulcer perforation"
       ],
-      "approved_indication": ""
+      "approved_indication": "Übelkeit und Erbrechen; nausées et vomissements"
     },
     {
       "name": "Metolazonum",
@@ -6112,7 +6112,7 @@
         "pulmonary hypertension owing to lung disease and/or hypoxia",
         "Braddock syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diureticum"
     },
     {
       "name": "Metoprololi Tartras",
@@ -6129,7 +6129,7 @@
         "chronic pulmonary heart disease",
         "trichotillomania"
       ],
-      "approved_indication": ""
+      "approved_indication": "Beta-Rezeptorenblocker"
     },
     {
       "name": "Metronidazolum",
@@ -6150,7 +6150,7 @@
         "cap polyposis",
         "ulceration of vulva"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infezioni da batteri anaerobici; Infektionskrankhe"
     },
     {
       "name": "Mianserini Hydrochloridum",
@@ -6165,7 +6165,7 @@
         "Ohdo syndrome and variants",
         "neurotic disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivum"
     },
     {
       "name": "Micafunginum",
@@ -6177,7 +6177,7 @@
       "predicted_indications": [
         "urinary tract infection (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antimykotikum; Antimycosique"
     },
     {
       "name": "Miconazoli Nitras",
@@ -6189,7 +6189,7 @@
       "predicted_indications": [
         "acne (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antimykotikum; seborrhoische Dermatitis"
     },
     {
       "name": "Midazolamum",
@@ -6201,7 +6201,7 @@
       "predicted_indications": [
         "insomnia (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Notfallbehandlung länger anhaltender, akuter Kramp"
     },
     {
       "name": "Midodrini Hydrochloridum",
@@ -6222,7 +6222,7 @@
         "obsolete hypertelorism (disease)",
         "sinoatrial block"
       ],
-      "approved_indication": ""
+      "approved_indication": "Funktionelle, asympathotone und iatrogene orthosta"
     },
     {
       "name": "Miglustatum",
@@ -6243,7 +6243,7 @@
         "recessive X-linked ichthyosis",
         "fatty acid hydroxylase-associated neurodegeneration"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung des Morbus Gaucher Typ 1, Behandlung pr"
     },
     {
       "name": "Minocyclinum",
@@ -6256,7 +6256,7 @@
         "punctate epithelial keratoconjunctivitis",
         "exposure keratitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Akne vulgaris"
     },
     {
       "name": "Minoxidilum",
@@ -6277,7 +6277,7 @@
         "pulmonary arterial hypertension associated with connective tissue disease",
         "pulmonary arterial hypertension associated with HIV infection"
       ],
-      "approved_indication": ""
+      "approved_indication": "Alopecia androgenetica; Alopecia androgenetica, al"
     },
     {
       "name": "Mirtazapinum",
@@ -6291,7 +6291,7 @@
         "blepharophimosis - intellectual disability syndrome, Ohdo type",
         "benign paroxysmal torticollis of infancy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivum"
     },
     {
       "name": "Mitomycinum",
@@ -6309,7 +6309,7 @@
         "pancreatic intraductal papillary-mucinous neoplasm",
         "pancreatic acinar cell cystadenocarcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "cytostatique"
     },
     {
       "name": "Moclobemidum",
@@ -6322,7 +6322,7 @@
         "agoraphobia",
         "benign paroxysmal torticollis of infancy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Depressive Syndrome, soziale Phobie"
     },
     {
       "name": "Modafinilum",
@@ -6334,7 +6334,7 @@
       "predicted_indications": [
         "insomnia (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Narkolepsie"
     },
     {
       "name": "Mogamulizumabum",
@@ -6352,7 +6352,7 @@
         "ectomesenchymoma",
         "malignant cutaneous granular cell skin tumor"
       ],
-      "approved_indication": ""
+      "approved_indication": "Poteligeo ist indiziert für die Behandlung von erw"
     },
     {
       "name": "Montelukastum",
@@ -6365,7 +6365,7 @@
         "bronchitis",
         "atopic eczema"
       ],
-      "approved_indication": ""
+      "approved_indication": "Asthma bronchiale, allergische Rhinitis"
     },
     {
       "name": "Morphinum",
@@ -6386,7 +6386,7 @@
         "migraine with brainstem aura",
         "specific developmental disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Analgesico stupefacente; Analgetikum; Opioides Ana"
     },
     {
       "name": "Moxifloxacinum",
@@ -6406,7 +6406,7 @@
         "congenital hematological disorder",
         "hematopoietic and lymphoid system neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten; Bakterielle Infektionen des"
     },
     {
       "name": "Moxonidinum",
@@ -6426,7 +6426,7 @@
         "Braddock syndrome",
         "primary hereditary glaucoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antihypertonicum"
     },
     {
       "name": "Mupirocinum",
@@ -6439,7 +6439,7 @@
         "pleural empyema (disease)",
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Sekundär infizierte traumatische Läsionen der Haut"
     },
     {
       "name": "Naproxenum",
@@ -6454,7 +6454,7 @@
         "acromesomelic dysplasia, Hunter-Thompson type",
         "brachyolmia-amelogenesis imperfecta syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antirheumatikum; Antiphlogisticum; Antirheumaticum"
     },
     {
       "name": "Naratriptanum",
@@ -6467,7 +6467,7 @@
         "atrophoderma vermiculata",
         "ulerythema ophryogenesis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Akutbehandlung von Migräneanfällen mit oder ohne A"
     },
     {
       "name": "Natalizumabum",
@@ -6483,7 +6483,7 @@
         "severe nonproliferative diabetic retinopathy",
         "acute lichenoid pityriasis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Multiple Sklerose"
     },
     {
       "name": "Nebivololum",
@@ -6498,7 +6498,7 @@
         "pulmonary hypertension owing to lung disease and/or hypoxia",
         "Braddock syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Beta-Rezeptorenblocker"
     },
     {
       "name": "Nelarabinum",
@@ -6510,7 +6510,7 @@
       "predicted_indications": [
         "relapsing-remitting multiple sclerosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung von akuter lymphoblastischer T-Zell-Leu"
     },
     {
       "name": "Nevirapinum",
@@ -6524,7 +6524,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektion; HIV-Infektionen"
     },
     {
       "name": "Nicardipini Hydrochloridum",
@@ -6539,7 +6539,7 @@
         "malignant hypertensive renal disease",
         "Braddock syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Urgence hypertensive"
     },
     {
       "name": "Nilotinibum",
@@ -6551,7 +6551,7 @@
       "predicted_indications": [
         "dermatofibrosarcoma protuberans"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum, Tyrosin-Kinase-Hemmer zur Behandlung"
     },
     {
       "name": "Nimodipinum",
@@ -6564,7 +6564,7 @@
         "homozygous familial hypercholesterolemia",
         "nephrogenic syndrome of inappropriate antidiuresis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Calciumantagonist"
     },
     {
       "name": "Nintedanibum",
@@ -6578,7 +6578,7 @@
         "liposarcoma",
         "ovarian myxoid liposarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Idiopathische Lungenfibrose, interstitielle Lungen"
     },
     {
       "name": "Niraparibum",
@@ -6599,7 +6599,7 @@
         "inner ear neoplasm",
         "schwannoma of jugular foramen"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum"
     },
     {
       "name": "Nitisinonum",
@@ -6620,7 +6620,7 @@
         "granulomatous disease, chronic, X-linked",
         "ermine phenotype"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hereditäre Tyrosinämie Typ 1 (HT-1)"
     },
     {
       "name": "Nitrazepamum",
@@ -6632,7 +6632,7 @@
       "predicted_indications": [
         "Wernicke-Korsakoff syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Schlafmittel"
     },
     {
       "name": "Nitrogen",
@@ -6647,7 +6647,7 @@
         "isolated pulmonary capillaritis",
         "congenital pulmonary lymphangiectasia"
       ],
-      "approved_indication": "parenterale Ernährung; Parenterale Ernährung; Parenterale Ernährung für Erwachsene"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Noradrenalinum",
@@ -6661,7 +6661,7 @@
         "respiratory malformation",
         "Rienhoff syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Restauro e mantenimento della pressione arteriosa"
     },
     {
       "name": "Norelgestromin",
@@ -6694,7 +6694,7 @@
         "hematological disease associated with an acquired peripheral neuropathy",
         "septicemic plague"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten"
     },
     {
       "name": "Norgestimate",
@@ -6719,7 +6719,7 @@
         "attention deficit-hyperactivity disorder",
         "attention deficit hyperactivity disorder, inattentive type"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivum"
     },
     {
       "name": "Nystatinum",
@@ -6739,7 +6739,7 @@
         "commissural lip fistula",
         "osteoradionecrosis of the mandible"
       ],
-      "approved_indication": ""
+      "approved_indication": "Mycoses; Behandlung von vulvovaginalen Candida-Inf"
     },
     {
       "name": "Ocrelizumabum",
@@ -6755,7 +6755,7 @@
         "breast tumor luminal A or B",
         "progesterone-receptor negative breast cancer"
       ],
-      "approved_indication": ""
+      "approved_indication": "Multiple Sklerose"
     },
     {
       "name": "Octreotidum",
@@ -6768,7 +6768,7 @@
         "vulvar inverted follicular keratosis",
         "seborrheic keratosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Somatostatin-Analogon; Analoque de somatostatine"
     },
     {
       "name": "Ofatumumabum",
@@ -6783,7 +6783,7 @@
         "malignant spiradenoma",
         "Langerhans cell histiocytosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Multiple Sklerose"
     },
     {
       "name": "Ofloxacinum",
@@ -6804,7 +6804,7 @@
         "congenital hematological disorder",
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Bakterielle Infektionen am Auge"
     },
     {
       "name": "Olanzapinum",
@@ -6817,7 +6817,7 @@
         "benign paroxysmal torticollis of infancy",
         "agoraphobia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neuroleptica; Neuroleptikum"
     },
     {
       "name": "Olopatadinum",
@@ -6829,7 +6829,7 @@
       "predicted_indications": [
         "rosacea conjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Allergische Konjunktivitis"
     },
     {
       "name": "Omalizumabum",
@@ -6849,7 +6849,7 @@
         "neonatal dermatomyositis",
         "secondary interstitial lung disease specific to childhood associated with a connective tissue disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Asthme allergique, Urticaire chronique spontanée ("
     },
     {
       "name": "Omeprazolum",
@@ -6861,7 +6861,7 @@
       "predicted_indications": [
         "duodenal obstruction"
       ],
-      "approved_indication": ""
+      "approved_indication": "Ulcustherapie, Zollinger-Ellison-Syndrom"
     },
     {
       "name": "Oritavancinum",
@@ -6875,7 +6875,7 @@
         "ophthalmic herpes zoster",
         "Mycoplasma pneumoniae pneumonia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten"
     },
     {
       "name": "Orlistatum",
@@ -6887,7 +6887,7 @@
       "predicted_indications": [
         "hypervitaminosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidiapositum; Antiadipositum; Antiadipositum, Li"
     },
     {
       "name": "Oxaliplatinum",
@@ -6902,7 +6902,7 @@
         "sarcomatoid mesothelioma",
         "malignant visceral pleura tumor"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Oxazepamum",
@@ -6914,7 +6914,7 @@
       "predicted_indications": [
         "insomnia (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Sedativum"
     },
     {
       "name": "Oxcarbazepinum",
@@ -6926,7 +6926,7 @@
       "predicted_indications": [
         "restless legs syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepilepticum; Antiepileptikum"
     },
     {
       "name": "Oxybutyninum",
@@ -6940,7 +6940,7 @@
         "gastroduodenitis",
         "peptic ulcer disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zur Unterdrückung einer neurogenen Detrusorüberakt"
     },
     {
       "name": "Oxymetazolini Hydrochloridum",
@@ -6953,7 +6953,7 @@
         "nasal cavity disease",
         "headache disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Rhume; Rhumes"
     },
     {
       "name": "Paclitaxelum",
@@ -6966,7 +6966,7 @@
         "parameningeal embryonal rhabdomyosarcoma",
         "botryoid-type embryonal rhabdomyosarcoma of the vagina"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum; Mammakarzinom, Adenokarzinom des Pan"
     },
     {
       "name": "Paliperidonum",
@@ -6986,7 +6986,7 @@
         "Charcot-Marie-Tooth disease, demyelinating, type 1G",
         "atypical glycine encephalopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neuroleptikum"
     },
     {
       "name": "Palivizumabum",
@@ -7007,7 +7007,7 @@
         "mesenchymoma",
         "thyroglossal duct cyst"
       ],
-      "approved_indication": ""
+      "approved_indication": "RSV-Prophylaxe"
     },
     {
       "name": "Panitumumabum",
@@ -7020,7 +7020,7 @@
         "drug-induced osteoporosis",
         "severe nonproliferative diabetic retinopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Metastasierendes kolorektales Karzinom"
     },
     {
       "name": "Panobinostatum",
@@ -7032,7 +7032,7 @@
       "predicted_indications": [
         "myeloid leukemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung des Multiplen Myeloms"
     },
     {
       "name": "Pantoprazolum",
@@ -7044,7 +7044,7 @@
       "predicted_indications": [
         "duodenal obstruction"
       ],
-      "approved_indication": ""
+      "approved_indication": "Ulcustherapie, Refluxoesophagitis, Zollinger-Ellis"
     },
     {
       "name": "Pantothenic Acid",
@@ -7064,7 +7064,7 @@
         "gonococcal urethritis",
         "Ureaplasma urethritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Paromomycinum",
@@ -7083,7 +7083,7 @@
         "acute urate nephropathy",
         "peritonitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionen des Darmes"
     },
     {
       "name": "Paroxetinum",
@@ -7095,7 +7095,7 @@
       "predicted_indications": [
         "Ohdo syndrome and variants"
       ],
-      "approved_indication": ""
+      "approved_indication": "Selektiver Serotonin-Wiederaufnahmehemmer"
     },
     {
       "name": "Pazopanibum",
@@ -7112,7 +7112,7 @@
         "kidney fibrosarcoma",
         "dermatofibrosarcoma protuberans"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung des Nierenzellkarzinoms Behandlung des"
     },
     {
       "name": "Pegaspargasum",
@@ -7130,7 +7130,7 @@
         "Hodgkins lymphoma",
         "blast phase chronic myelogenous leukemia, BCR-ABL1 positive"
       ],
-      "approved_indication": ""
+      "approved_indication": "Oncaspar est indiqué en association à d'autres age"
     },
     {
       "name": "Pembrolizumabum",
@@ -7150,7 +7150,7 @@
         "lung germ cell tumor",
         "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Melanom, Nicht-kleinzelliges Lungenkarzinom, Malig"
     },
     {
       "name": "Pemetrexedum",
@@ -7164,7 +7164,7 @@
         "pericardium cancer",
         "iminoglycinuria"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum; Cytostatique"
     },
     {
       "name": "Penciclovirum",
@@ -7176,7 +7176,7 @@
       "predicted_indications": [
         "fascioliasis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Herpes labialis"
     },
     {
       "name": "Pentamidini Diisethionas",
@@ -7192,7 +7192,7 @@
         "non-human animal disease",
         "congenital analbuminemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Pneumocystis-jirovecii-Pneumonie"
     },
     {
       "name": "Pentoxyverinum",
@@ -7204,7 +7204,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Symptomatische Behandlung von unproduktivem (trock"
     },
     {
       "name": "Perampanelum",
@@ -7216,7 +7216,7 @@
       "predicted_indications": [
         "beta-ketothiolase deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepileptikum"
     },
     {
       "name": "Perindoprilum",
@@ -7231,7 +7231,7 @@
         "pulmonary hypertension owing to lung disease and/or hypoxia",
         "Braddock syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "ACE Inhibitor; ACE-Hemmer; Inhibiteur de l'enzyme"
     },
     {
       "name": "Pertuzumabum",
@@ -7248,7 +7248,7 @@
         "prostatic urethra urothelial carcinoma",
         "kidney pelvis sarcomatoid transitional cell carcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Mammakarzinom"
     },
     {
       "name": "Pheniramine",
@@ -7260,7 +7260,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": "Symptomatische Behandlung bei Erkältungskrankheiten"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Phenobarbitalum",
@@ -7274,7 +7274,7 @@
         "trigeminal neuralgia",
         "beta-ketothiolase deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepilepticum, Sedativum"
     },
     {
       "name": "Phenol",
@@ -7293,7 +7293,7 @@
         "severe nonproliferative diabetic retinopathy",
         "dry eye syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "In den ausgewerteten Swissmedic-Daten keine Zulass"
     },
     {
       "name": "Phenoxymethylpenicillinum Kalicum",
@@ -7306,7 +7306,7 @@
         "epiglottitis",
         "laryngitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten"
     },
     {
       "name": "Phenprocoumonum",
@@ -7324,7 +7324,7 @@
         "thrombophilia",
         "coronary stenosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Anticoagulans"
     },
     {
       "name": "Phenylalanine",
@@ -7337,7 +7337,7 @@
         "sclerosing cholangitis",
         "congenital prothrombin deficiency"
       ],
-      "approved_indication": "Peritonealdialyselösung; Parenterale Ernährung; Parenterale Ernährung für Erwachsene"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Phenytoinum",
@@ -7351,7 +7351,7 @@
         "trigeminal neuralgia",
         "beta-ketothiolase deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepilepticum"
     },
     {
       "name": "Pibrentasvir",
@@ -7386,7 +7386,7 @@
         "exanthem (disease)",
         "acrodermatitis chronica atrophicans"
       ],
-      "approved_indication": ""
+      "approved_indication": "Atopische Dermatitis"
     },
     {
       "name": "Pioglitazonum",
@@ -7406,7 +7406,7 @@
         "idiopathic localized lipodystrophy",
         "pancreatic agenesis"
       ],
-      "approved_indication": ""
+      "approved_indication": "orales Antidiabetikum"
     },
     {
       "name": "Piperacillin",
@@ -7425,7 +7425,7 @@
         "diabetic nephropathy",
         "WHIM syndrome"
       ],
-      "approved_indication": "maladies infectieuses; Infektionskrankheiten"
+      "approved_indication": "Infektionskrankheiten"
     },
     {
       "name": "Pirfenidonum",
@@ -7446,7 +7446,7 @@
         "fibroblastic neoplasm",
         "low grade fibromyxoid sarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung idiopathischer pulmonaler Fibrose (IPF)"
     },
     {
       "name": "Piroxicamum",
@@ -7467,7 +7467,7 @@
         "rheumatoid nodulosis",
         "juvenile idiopathic arthritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antirheumatikum, Antiphlogistikum"
     },
     {
       "name": "Pitavastatinum",
@@ -7482,7 +7482,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "feline acquired immunodeficiency syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Reduktion der Serumcholesterinkonzentration"
     },
     {
       "name": "Pitolisantum",
@@ -7496,7 +7496,7 @@
         "attention deficit-hyperactivity disorder",
         "faciodigitogenital syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung der Narkolepsie mit oder ohne Kataplexi"
     },
     {
       "name": "Plerixaforum",
@@ -7513,7 +7513,7 @@
         "vulvar melanoma (disease)",
         "myeloid leukemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Mobilisation des cellules souches hématopoïétiques"
     },
     {
       "name": "Polatuzumab Vedotin",
@@ -7525,7 +7525,7 @@
       "predicted_indications": [
         "HER2 positive breast carcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologikum"
     },
     {
       "name": "Polymyxin B",
@@ -7538,7 +7538,7 @@
         "bronchitis",
         "laryngotracheitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Augeninfektionen, infizierte Augenentzündungen, Ot"
     },
     {
       "name": "Ponatinibum",
@@ -7551,7 +7551,7 @@
         "fibromatosis, gingival",
         "liposarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "agent antinéoplasique"
     },
     {
       "name": "Posaconazolum",
@@ -7563,7 +7563,7 @@
       "predicted_indications": [
         "pneumocystosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Pilzinfektionen; Antimykotikum"
     },
     {
       "name": "Povidonum K 25",
@@ -7575,7 +7575,7 @@
       "predicted_indications": [
         "congenital ichthyosiform erythroderma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Tränenflüssigkeitsersatz; Künstliche Tränen; Träne"
     },
     {
       "name": "Pralatrexatum",
@@ -7596,7 +7596,7 @@
         "well differentiated papillary mesothelioma",
         "pleural mesothelioma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Pramipexolum",
@@ -7617,7 +7617,7 @@
         "schizophrenia",
         "atypical glycine encephalopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbus Parkinson, symptomatische Behandlung des id"
     },
     {
       "name": "Prasteronum",
@@ -7638,7 +7638,7 @@
         "pseudo-von Willebrand disease",
         "primary release disorder of platelets"
       ],
-      "approved_indication": ""
+      "approved_indication": "Traitement de l’atrophie vulvo-vaginale"
     },
     {
       "name": "Prasugrelum",
@@ -7658,7 +7658,7 @@
         "brachydactyly-syndactyly syndrome",
         "leprosy"
       ],
-      "approved_indication": ""
+      "approved_indication": "In Kombination mit Acetylsalicylsäure (ASS) zur Pr"
     },
     {
       "name": "Pravastatinum Natricum",
@@ -7675,7 +7675,7 @@
         "hypoalphalipoproteinemia",
         "cholesterol-ester transfer protein deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Reduktion des Serumcholesterinspiegels"
     },
     {
       "name": "Prednicarbatum",
@@ -7693,7 +7693,7 @@
         "2-hydroxyethyl methacrylate sensitization",
         "primary cutaneous B-cell lymphoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Nicht infizierte entzündliche Dermatosen; Nicht in"
     },
     {
       "name": "Prednisoloni Pivalas",
@@ -7713,7 +7713,7 @@
         "atrichia with papular lesions",
         "prolapse of lacrimal gland"
       ],
-      "approved_indication": ""
+      "approved_indication": "Augenentzündungen; nicht-infektiöse Augenentzündun"
     },
     {
       "name": "Prednisonum",
@@ -7733,7 +7733,7 @@
         "atrichia with papular lesions",
         "prolapse of lacrimal gland"
       ],
-      "approved_indication": ""
+      "approved_indication": "Glukokortikosteroid-Therapie; Ergänzende Behandlun"
     },
     {
       "name": "Pregabalinum",
@@ -7750,7 +7750,7 @@
         "migraine disorder",
         "migraine with brainstem aura"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepilepticum, neuropathische Schmerzen, general"
     },
     {
       "name": "Prilocaini Hydrochloridum",
@@ -7771,7 +7771,7 @@
         "rhinitis",
         "rosacea conjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Anestesia intratecale; Anestetico locale"
     },
     {
       "name": "Primidonum",
@@ -7785,7 +7785,7 @@
         "trigeminal neuralgia",
         "beta-ketothiolase deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepilepticum"
     },
     {
       "name": "Probenecidum",
@@ -7799,7 +7799,7 @@
         "Lesch-Nyhan syndrome",
         "hypoxanthine guanine phosphoribosyltransferase partial deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Urikosurikum"
     },
     {
       "name": "Procarbazinum",
@@ -7815,7 +7815,7 @@
         "retroperitoneal neoplasm",
         "vertebral anomalies and variable endocrine and T-cell dysfunction"
       ],
-      "approved_indication": ""
+      "approved_indication": "Terapia in combinazione del linfoma di Hodgkin e d"
     },
     {
       "name": "Procyclidini Hydrochloridum",
@@ -7836,7 +7836,7 @@
         "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
         "fructose-1,6-bisphosphatase deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbus Parkinson"
     },
     {
       "name": "Progesteronum",
@@ -7853,7 +7853,7 @@
         "apocrine adenosis of breast",
         "blunt duct adenosis of breast"
       ],
-      "approved_indication": ""
+      "approved_indication": "Menstruationsstörungen, prämenstruelles Syndrom, a"
     },
     {
       "name": "Propranololi Hydrochloridum",
@@ -7868,7 +7868,7 @@
         "chondroma",
         "cirrhotic cardiomyopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Beta-Rezeptorenblocker; Behandlung von proliferier"
     },
     {
       "name": "Propylthiouracilum",
@@ -7881,7 +7881,7 @@
         "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
         "hyperthyroxinemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Thyreostatikum"
     },
     {
       "name": "Prucalopridum",
@@ -7902,7 +7902,7 @@
         "primary amyloidosis",
         "acquired amyloid peripheral neuropathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "idiopathische chronische Obstipation bei Erwachsen"
     },
     {
       "name": "Pyrazinamidum",
@@ -7923,7 +7923,7 @@
         "Lyme disease",
         "infectious otitis interna"
       ],
-      "approved_indication": ""
+      "approved_indication": "Tuberculose"
     },
     {
       "name": "Pyridostigmini Bromidum",
@@ -7938,7 +7938,7 @@
         "hypersplenism (disease)",
         "atypical hemolytic-uremic syndrome with B factor anomaly"
       ],
-      "approved_indication": ""
+      "approved_indication": "Vagotonicum, Antimyasthenicum"
     },
     {
       "name": "Quetiapinum",
@@ -7959,7 +7959,7 @@
         "syndromic myopia",
         "myopia 26, X-linked, female-limited"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neuroleptikum"
     },
     {
       "name": "Raloxifenum",
@@ -7974,7 +7974,7 @@
         "duodenal obstruction",
         "duodenogastric reflux"
       ],
-      "approved_indication": ""
+      "approved_indication": "Traitement et prévention de l’ostéoporose chez les"
     },
     {
       "name": "Raltegravirum",
@@ -7988,7 +7988,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektionen"
     },
     {
       "name": "Ramiprilum",
@@ -8008,7 +8008,7 @@
         "ABri amyloidosis",
         "cerebral artery occlusion"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antihypertensivum; Hypertonie"
     },
     {
       "name": "Ramucirumabum",
@@ -8029,7 +8029,7 @@
         "uterine ligament mucinous adenocarcinoma",
         "intestinal variant cervical mucinous adenocarcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "agent antinéoplasique"
     },
     {
       "name": "Ranibizumabum",
@@ -8049,7 +8049,7 @@
         "senile cataract",
         "hemorrhagic disease of newborn"
       ],
-      "approved_indication": ""
+      "approved_indication": "exsudative altersbezogene Makuladegeneration, Visu"
     },
     {
       "name": "Rasagilinum",
@@ -8066,7 +8066,7 @@
         "transaldolase deficiency",
         "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbus Parkinson"
     },
     {
       "name": "Rasburicasum",
@@ -8087,7 +8087,7 @@
         "renal tubular acidosis",
         "disorder of phenylalanine metabolism"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hyperuricémie"
     },
     {
       "name": "Ravulizumabum",
@@ -8108,7 +8108,7 @@
         "primary release disorder of platelets",
         "megaloblastic anemia (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "paroxysmale nächtliche Hämoglobinurie (PNH); atypi"
     },
     {
       "name": "Reboxetinum",
@@ -8126,7 +8126,7 @@
         "Keppen-Lubinsky syndrome",
         "ligneous conjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Regorafenibum",
@@ -8145,7 +8145,7 @@
         "childhood kidney cell carcinoma",
         "vulva sarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "metastasiertes Kolorektalkarzinom, gastrointestina"
     },
     {
       "name": "Reslizumabum",
@@ -8158,7 +8158,7 @@
         "thrombocytopenia due to immune destruction",
         "primary release disorder of platelets"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zusatztherapie bei schwerem eosinophilem Asthma be"
     },
     {
       "name": "Retinoli Palmitas",
@@ -8179,7 +8179,7 @@
         "disease by subcellular system affected",
         "radiation or chemically induced disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Binde- und Hornhautläsionen; Befeuchtung trockener"
     },
     {
       "name": "Rifampicinum",
@@ -8200,7 +8200,7 @@
         "simian immunodeficiency virus infection",
         "feline acquired immunodeficiency syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Tuberkulose und andere Infektionskrankheiten; Tube"
     },
     {
       "name": "Rifaximinum",
@@ -8217,7 +8217,7 @@
         "burning mouth syndrome",
         "candidiasis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zur Verminderung des Wiederauftretens von Episoden"
     },
     {
       "name": "Rilpivirinum",
@@ -8231,7 +8231,7 @@
         "feline acquired immunodeficiency syndrome",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektionen; HIV-Infektion"
     },
     {
       "name": "Riluzole",
@@ -8250,7 +8250,7 @@
         "Mills syndrome",
         "autosomal dominant mitochondrial myopathy with exercise intolerance"
       ],
-      "approved_indication": "Sclerosi laterale amiotrofica (SLA); Sclérose latérale amyotrophique (SLA)"
+      "approved_indication": "Sclérose latérale amyotrophique (SLA); Sclerosi la"
     },
     {
       "name": "Rimegepantum",
@@ -8266,7 +8266,7 @@
         "antithrombin deficiency type 2",
         "factor 5 excess with spontaneous thrombosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Migränemittel"
     },
     {
       "name": "Risankizumabum",
@@ -8287,7 +8287,7 @@
         "pityriasis lichenoides",
         "acute lichenoid pityriasis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Plaque-Psoriasis und Psoriasis-Arthritis bei Erwac"
     },
     {
       "name": "Risperidonum",
@@ -8302,7 +8302,7 @@
         "Phelan-McDermid syndrome",
         "trichotillomania"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neurolepticum; Erhaltungstherapie für psychotische"
     },
     {
       "name": "Ritonavirum",
@@ -8316,7 +8316,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektionen"
     },
     {
       "name": "Rivastigminum",
@@ -8328,7 +8328,7 @@
       "predicted_indications": [
         "glaucoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Demenza di tipo Alzheimer; Demenz vom Alzheimer-Ty"
     },
     {
       "name": "Rizatriptanum",
@@ -8340,7 +8340,7 @@
       "predicted_indications": [
         "atrophoderma vermiculata"
       ],
-      "approved_indication": ""
+      "approved_indication": "Akutbehandlung von Migräneanfällen mit oder ohne A"
     },
     {
       "name": "Romiplostimum",
@@ -8361,7 +8361,7 @@
         "autosomal dominant macrothrombocytopenia",
         "Ehlers-Danlos syndrome, fibronectinemic type"
       ],
-      "approved_indication": ""
+      "approved_indication": "Chronische (idiopathische) immunthrombozytopenisch"
     },
     {
       "name": "Ropinirolum",
@@ -8382,7 +8382,7 @@
         "myopia 26, X-linked, female-limited",
         "Charcot-Marie-Tooth disease, demyelinating, type 1G"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbus Parkinson; Behandlung des idiopathischen Re"
     },
     {
       "name": "Rosuvastatinum",
@@ -8399,7 +8399,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "ABri amyloidosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Reduktion der Serumcholesterinkonzentration. Vorbe"
     },
     {
       "name": "Rotigotinum",
@@ -8420,7 +8420,7 @@
         "Charcot-Marie-Tooth disease, demyelinating, type 1G",
         "myopia 26, X-linked, female-limited"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neupro est utilisé seul au stade précoce, ou en co"
     },
     {
       "name": "Rufinamidum",
@@ -8432,7 +8432,7 @@
       "predicted_indications": [
         "perioral myoclonia with absences"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zusatztherapie zur Behandlung von Anfällen bei Len"
     },
     {
       "name": "Ruxolitinibum",
@@ -8453,7 +8453,7 @@
         "acquired hemophagocytic lymphohistiocytosis associated with malignant disease",
         "hemophagocytic syndrome associated with an infection"
       ],
-      "approved_indication": ""
+      "approved_indication": "akute Graft-versus-Host-Krankheit; Myelofibrose, P"
     },
     {
       "name": "Sacituzumab Govitecan",
@@ -8468,7 +8468,7 @@
         "diabetic retinopathy",
         "diabetic cataract"
       ],
-      "approved_indication": ""
+      "approved_indication": "Mammakarzinom"
     },
     {
       "name": "Sacubitril",
@@ -8484,7 +8484,7 @@
         "rheumatoid arthritis",
         "hemoglobinopathy"
       ],
-      "approved_indication": "Reduktion des Risikos der kardiovaskulären Mortalität und Morbidität bei systolischer Herzinsuffizienz; Behandlung der chronischen Herzinsuffizienz mit reduzierter Ejektionsfraktion."
+      "approved_indication": "Behandlung der chronischen Herzinsuffizienz mit re"
     },
     {
       "name": "Safinamidum",
@@ -8498,7 +8498,7 @@
         "myelitis",
         "PLA2G6-associated neurodegeneration"
       ],
-      "approved_indication": ""
+      "approved_indication": "Malattia di Parkinson idiopatica"
     },
     {
       "name": "Salbutamolum",
@@ -8517,7 +8517,7 @@
         "atopic conjunctivitis",
         "anorectal stricture"
       ],
-      "approved_indication": ""
+      "approved_indication": "Bronchospasmolytikum; Bronchospasmolyticum; Bronch"
     },
     {
       "name": "Salicylamide",
@@ -8537,7 +8537,7 @@
         "respiratory syncytial virus bronchiolitis",
         "hantavirus infectious disease"
       ],
-      "approved_indication": "Traitement de la douleur de la poussée dentaire"
+      "approved_indication": "Behandlung der Schmerzen beim Zahnen (Zahnungsschm"
     },
     {
       "name": "Salmeterolum",
@@ -8551,7 +8551,7 @@
         "Rienhoff syndrome",
         "atopic eczema"
       ],
-      "approved_indication": ""
+      "approved_indication": "Bronchospasmolytikum"
     },
     {
       "name": "Sapropterini Dihydrochloridum",
@@ -8565,7 +8565,7 @@
         "teratogenic Pierre Robin syndrome",
         "hyperphenylalaninemia due to tetrahydrobiopterin deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung der Hyperphenylalaninämie; trattamento"
     },
     {
       "name": "Scopolamini Butylbromidum",
@@ -8582,7 +8582,7 @@
         "rosacea conjunctivitis",
         "vernal conjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Spasmolyticum"
     },
     {
       "name": "Sebelipase Alfa",
@@ -8601,7 +8601,7 @@
         "Tay-Sachs disease",
         "benign neoplasm of adrenal gland"
       ],
-      "approved_indication": ""
+      "approved_indication": "langfristige Enzymersatztherapie bei Patienten all"
     },
     {
       "name": "Selenium",
@@ -8634,7 +8634,7 @@
         "peripheral nerve schwannoma",
         "microcystic/reticular schwannoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neurofibromatose Typ 1 (NF+) und plexiforme Neurof"
     },
     {
       "name": "Serine",
@@ -8653,7 +8653,7 @@
         "exercise-induced malignant hyperthermia",
         "aqueous misdirection"
       ],
-      "approved_indication": "Peritonealdialyselösung; Parenterale Ernährung; Parenterale Ernährung für Erwachsene"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Sertralinum",
@@ -8671,7 +8671,7 @@
         "dependent personality disorder",
         "narcissistic personality disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Selektiver Serotonin-Wiederaufnahmehemmer"
     },
     {
       "name": "Silodosinum",
@@ -8688,7 +8688,7 @@
         "isolated genetic hair shaft abnormality",
         "familial isolated trichomegaly"
       ],
-      "approved_indication": ""
+      "approved_indication": "Symptomatische Behandlung der funktionellen Störun"
     },
     {
       "name": "Siltuximabum",
@@ -8707,7 +8707,7 @@
         "aggressive systemic mastocytosis",
         "autosomal dominant familial periodic fever"
       ],
-      "approved_indication": ""
+      "approved_indication": "Castleman-Krankheit"
     },
     {
       "name": "Simoctocog Alfa",
@@ -8727,7 +8727,7 @@
         "fetal and neonatal alloimmune thrombocytopenia",
         "thrombotic thrombocytopenic purpura"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung und Prophylaxe von Blutungen bei Patien"
     },
     {
       "name": "Simvastatinum",
@@ -8743,7 +8743,7 @@
         "ABri amyloidosis",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "Reduktion der Serumcholesterinkonzentration; Reduk"
     },
     {
       "name": "Sirolimusum",
@@ -8760,7 +8760,7 @@
         "lung PEComa",
         "vulva sarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Immunsuppressivum"
     },
     {
       "name": "Sofosbuvirum",
@@ -8779,7 +8779,7 @@
         "Kyasanur forest disease",
         "HIV infectious disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Chronische Hepatitis C"
     },
     {
       "name": "Solriamfetolum",
@@ -8800,7 +8800,7 @@
         "postural orthostatic tachycardia syndrome",
         "disorder of peroxisomal alpha-, beta- and omega-oxidation"
       ],
-      "approved_indication": ""
+      "approved_indication": "Verbesserung des Wachzustandes und zur Reduktion ü"
     },
     {
       "name": "Sonidegibum",
@@ -8820,7 +8820,7 @@
         "eccrine carcinoma",
         "obsolete cataract, microcephaly, failure to thrive, kyphoscoliosis syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Basalzellkarzinom"
     },
     {
       "name": "Sorafenibum",
@@ -8837,7 +8837,7 @@
         "vulva sarcoma",
         "dermatofibrosarcoma protuberans"
       ],
-      "approved_indication": ""
+      "approved_indication": "Leberzellkarzinom, Nierenzellkarzinom, Schilddrüse"
     },
     {
       "name": "Sorbitol",
@@ -8866,7 +8866,7 @@
         "manic bipolar affective disorder",
         "macrocephaly, dysmorphic facies, and psychomotor retardation"
       ],
-      "approved_indication": ""
+      "approved_indication": "Betarezeptorenblocker"
     },
     {
       "name": "Spironolactonum",
@@ -8879,7 +8879,7 @@
         "hypotrichosis simplex of the scalp",
         "congenital hypotrichosis milia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Diuretikum"
     },
     {
       "name": "Sulfadiazinum Argenticum",
@@ -8892,7 +8892,7 @@
         "pneumocystosis",
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiseptische Wundcreme"
     },
     {
       "name": "Sulfamethoxazole",
@@ -8923,7 +8923,7 @@
         "brachyolmia-amelogenesis imperfecta syndrome",
         "myosclerosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Colitis ulcerosa, Morbus Crohn; Colitis ulcerosa,"
     },
     {
       "name": "Sulpiridum",
@@ -8943,7 +8943,7 @@
         "syndromic myopia",
         "atypical glycine encephalopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antipsychotikum"
     },
     {
       "name": "Sulthiame",
@@ -8980,7 +8980,7 @@
         "angiolipoma",
         "heart fibrosarcoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum; Behandlung von gastrointestinalen St"
     },
     {
       "name": "Tacrolimusum",
@@ -8993,7 +8993,7 @@
         "seborrheic dermatitis",
         "parapsoriasis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Atopische Dermatitis; Immunsuppressivum"
     },
     {
       "name": "Tadalafilum",
@@ -9012,7 +9012,7 @@
         "kyphoscoliotic heart disease",
         "migraine with brainstem aura"
       ],
-      "approved_indication": ""
+      "approved_indication": "Erektile Dysfunktion; Pulmonale arterielle Hyperto"
     },
     {
       "name": "Tagraxofuspum",
@@ -9033,7 +9033,7 @@
         "cystic neoplasm",
         "thyroglossal duct cyst"
       ],
-      "approved_indication": ""
+      "approved_indication": "Blastische plasmazytoide dendritische Zellneoplasi"
     },
     {
       "name": "Talimogene Laherparepvec",
@@ -9048,7 +9048,7 @@
         "rectal cloacogenic carcinoma",
         "gallbladder adenosquamous carcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Imlygic ist zur Behandlung von Melanomen mit regio"
     },
     {
       "name": "Tamoxifenum",
@@ -9062,7 +9062,7 @@
         "Ehrlich tumor carcinoma",
         "botryoid-type embryonal rhabdomyosarcoma of the vagina"
       ],
-      "approved_indication": ""
+      "approved_indication": "Oncologicum"
     },
     {
       "name": "Tamsulosinum",
@@ -9083,7 +9083,7 @@
         "alopecia",
         "migraine with brainstem aura"
       ],
-      "approved_indication": ""
+      "approved_indication": "benigne Prostatahyperplasie; Benigne Prostatahyper"
     },
     {
       "name": "Tasonerminum",
@@ -9104,7 +9104,7 @@
         "adenoid cystic carcinoma of the cervix uteri",
         "uterine ligament clear cell adenocarcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Weichteil-Sarkom"
     },
     {
       "name": "Telbivudinum",
@@ -9124,7 +9124,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "tetrahydrobiopterin-responsive hyperphenylalaninemia/phenylketonuria"
       ],
-      "approved_indication": ""
+      "approved_indication": "Chronische Hepatitis B"
     },
     {
       "name": "Telmisartanum",
@@ -9144,7 +9144,7 @@
         "intracerebral hemorrhage",
         "Braddock syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antihypertensivum; Hypertonie"
     },
     {
       "name": "Temozolomidum",
@@ -9156,7 +9156,7 @@
       "predicted_indications": [
         "cauda equina neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Tenecteplasum",
@@ -9174,7 +9174,7 @@
         "pyropoikilocytosis, hereditary",
         "pyruvate kinase deficiency of red cells"
       ],
-      "approved_indication": ""
+      "approved_indication": "Thrombolytische Therapie bei akutem ischämischem S"
     },
     {
       "name": "Tenofovir Alafenamide",
@@ -9188,7 +9188,7 @@
         "feline acquired immunodeficiency syndrome",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektion"
     },
     {
       "name": "Tenofovir Disoproxil",
@@ -9203,7 +9203,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "obsolete familial combined hyperlipidemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektion; HIV-Infektion, HIV-Prä-Expositionsp"
     },
     {
       "name": "Tenofovirum",
@@ -9217,7 +9217,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektion, Hepatitis B; Chronische Hepatitis B"
     },
     {
       "name": "Tenoxicamum",
@@ -9236,7 +9236,7 @@
         "trigeminal autonomic cephalalgia",
         "alopecia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antirheumaticum, Antiphlogisticum"
     },
     {
       "name": "Teprotumumabum",
@@ -9257,7 +9257,7 @@
         "varicose disease",
         "X chromosome number anomaly"
       ],
-      "approved_indication": ""
+      "approved_indication": "Behandlung von Erwachsenen mit mittelschwerer bis"
     },
     {
       "name": "Terazosinum",
@@ -9278,7 +9278,7 @@
         "manic bipolar affective disorder",
         "kyphoscoliotic heart disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Benigne Prostatahyperplasie"
     },
     {
       "name": "Terbutalini Sulfas",
@@ -9291,7 +9291,7 @@
         "respiratory malformation",
         "Rienhoff syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Bronchospasmolytikum"
     },
     {
       "name": "Teriparatidum Adnr",
@@ -9311,7 +9311,7 @@
         "succinyl-CoA:3-ketoacid CoA transferase deficiency",
         "amenorrhea (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Postmenopausale Osteoporose bei Frauen; primäre un"
     },
     {
       "name": "Tetrabenazinum",
@@ -9332,7 +9332,7 @@
         "atypical glycine encephalopathy",
         "congenital disorder of glycosylation with defective fucosylation"
       ],
-      "approved_indication": ""
+      "approved_indication": "Mit Huntington-Chorea assoziierte hyperkinetische"
     },
     {
       "name": "Tetracaini Hydrochloridum",
@@ -9352,7 +9352,7 @@
         "cauda equina syndrome",
         "irritable bowel syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Anesthésique local"
     },
     {
       "name": "Tetracyclinum",
@@ -9367,7 +9367,7 @@
         "chronic rhinosinusitis",
         "paranasal sinus neoplasm (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Acne vulgaris"
     },
     {
       "name": "Tetryzolini Hydrochloridum",
@@ -9379,7 +9379,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Konjunktivale Irritationen"
     },
     {
       "name": "Tezacaftor",
@@ -9393,7 +9393,7 @@
         "leprosy",
         "multiple endocrine neoplasia"
       ],
-      "approved_indication": "zystische Fibrose bei Kindern von 2 bis <6 Jahren; Zystische Fibrose; Behandlung zystischer Fibrose; Mukoviszidose"
+      "approved_indication": "Zystische Fibrose (Mukoviszidose), auch bei Kinder"
     },
     {
       "name": "Thiopentalum",
@@ -9412,7 +9412,7 @@
         "substance abuse/dependence",
         "nephrogenic syndrome of inappropriate antidiuresis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Kurznarkotikum"
     },
     {
       "name": "Threonine",
@@ -9424,7 +9424,7 @@
       "predicted_indications": [
         "gastroparesis (disease)"
       ],
-      "approved_indication": "Peritonealdialyselösung; Parenterale Ernährung; Parenterale Ernährung für Erwachsene"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Thymol",
@@ -9445,7 +9445,7 @@
         "partial deletion of the long arm of chromosome 7",
         "Jeune syndrome situs inversus"
       ],
-      "approved_indication": "Zur äusserlichen Anwendung bei leichten Kopfschmerzen; Zur Inhalation und Einreiben bei Erkältungen, Schnupfen und Husten; En cas d'affections des voies respiratoires"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Ticagrelorum",
@@ -9465,7 +9465,7 @@
         "angiodysplasia",
         "venous thromboembolism"
       ],
-      "approved_indication": ""
+      "approved_indication": "Thrombozytenaggregationshemmer (in Kombination mit"
     },
     {
       "name": "Tiotropium",
@@ -9500,7 +9500,7 @@
         "cavernous hemangioma of colon",
         "colorectal gastrointestinal stromal tumor"
       ],
-      "approved_indication": "cancer colorectal métastatique, cancer gastrique métastatique"
+      "approved_indication": "cancer colorectal métastatique, cancer gastrique m"
     },
     {
       "name": "Tobramycinum",
@@ -9521,7 +9521,7 @@
         "infection-related hemolytic uremic syndrome",
         "epidemic keratoconjunctivitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten; Therapie der Lungeninfektio"
     },
     {
       "name": "Tocilizumabum",
@@ -9537,7 +9537,7 @@
         "Kummell disease",
         "vertebral disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Rheumatoide Arthritis, Riesenzellarteriitis, polya"
     },
     {
       "name": "Tolcaponum",
@@ -9558,7 +9558,7 @@
         "X-linked intellectual disability-cerebellar hypoplasia syndrome",
         "paralysis agitans, juvenile, of Hunt"
       ],
-      "approved_indication": ""
+      "approved_indication": "Morbus Parkinson"
     },
     {
       "name": "Tolvaptanum",
@@ -9578,7 +9578,7 @@
         "malformation syndrome with odontal and/or periodontal component",
         "syndrome with a Dandy-Walker malformation as major feature"
       ],
-      "approved_indication": ""
+      "approved_indication": "Verlangsamung der Progression der Zystenentwicklun"
     },
     {
       "name": "Topiramatum",
@@ -9590,7 +9590,7 @@
       "predicted_indications": [
         "trigeminal nerve neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiepileptikum, Migräneprophylaxe"
     },
     {
       "name": "Topotecanum",
@@ -9603,7 +9603,7 @@
         "female breast carcinoma",
         "adult germ cell tumor"
       ],
-      "approved_indication": ""
+      "approved_indication": "Ovarialkarzinom, kleinzelliges Bronchialkarzinom,"
     },
     {
       "name": "Trabectedinum",
@@ -9615,7 +9615,7 @@
       "predicted_indications": [
         "female breast carcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Onkologie; Behandlung von Patienten mit Liposarkom"
     },
     {
       "name": "Tramadoli Hydrochloridum",
@@ -9635,7 +9635,7 @@
         "rheumatoid nodulosis",
         "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Analgetikum"
     },
     {
       "name": "Trametinibum",
@@ -9647,7 +9647,7 @@
       "predicted_indications": [
         "choroideremia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Melanom, nicht-kleinzelliges Lungenkarzinom"
     },
     {
       "name": "Trandolapril",
@@ -9680,7 +9680,7 @@
         "kidney pelvis sarcomatoid transitional cell carcinoma",
         "prostatic urethra urothelial carcinoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Mammakarzinom, Magenkarzinom oder Karzinom des gas"
     },
     {
       "name": "Travoprostum",
@@ -9701,7 +9701,7 @@
         "idiopathic spontaneous coronary artery dissection",
         "hemangioendothelioma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Glaukom"
     },
     {
       "name": "Trazodonum",
@@ -9721,7 +9721,7 @@
         "phobic disorder",
         "Ohdo syndrome and variants"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivum; Antidépresseur"
     },
     {
       "name": "Treprostinilum",
@@ -9737,7 +9737,7 @@
         "malformation syndrome with odontal and/or periodontal component",
         "Ambras type hypertrichosis universalis congenita"
       ],
-      "approved_indication": ""
+      "approved_indication": "Primäre und sekundäre pulmonale Hypertonie; chroni"
     },
     {
       "name": "Tretinoinum",
@@ -9757,7 +9757,7 @@
         "acromesomelic dysplasia, Hunter-Thompson type",
         "Quinquaud's folliculitis decalvans"
       ],
-      "approved_indication": ""
+      "approved_indication": "akute Promyelozytenleukämie"
     },
     {
       "name": "Triamcinolonum",
@@ -9776,7 +9776,7 @@
         "atrichia with papular lesions",
         "alopecia universalis onychodystrophy vitiligo"
       ],
-      "approved_indication": ""
+      "approved_indication": "Rhinite; Glucocorticoid-Therapie; Entzündliche Erk"
     },
     {
       "name": "Trifarotenum",
@@ -9789,7 +9789,7 @@
         "zinc, elevated plasma",
         "pyogenic arthritis-pyoderma gangrenosum-acne syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "topische Behandlung mittelschwerer Akne"
     },
     {
       "name": "Trimethoprim",
@@ -9815,7 +9815,7 @@
         "obsolete neurogenic bladder (disease)",
         "irritable bowel syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Mydriatique; Zur diagnostischen und praeoperativen"
     },
     {
       "name": "Tryptophan",
@@ -9834,7 +9834,7 @@
         "methemoglobin reductase deficiency",
         "congenital prothrombin deficiency"
       ],
-      "approved_indication": "Peritonealdialyselösung; Parenterale Ernährung; Parenterale Ernährung für Erwachsene"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Turoctocog Alfa Pegol",
@@ -9855,7 +9855,7 @@
         "hereditary thrombocytosis with transverse limb defect",
         "fetal and neonatal alloimmune thrombocytopenia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hämophilie A"
     },
     {
       "name": "Tyrosine",
@@ -9876,7 +9876,7 @@
         "aqueous misdirection",
         "neovascular glaucoma"
       ],
-      "approved_indication": "Peritonealdialyselösung; Parenterale Ernährung; Parenterale Ernährung für Erwachsene"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Undecylenic Acid",
@@ -9890,7 +9890,7 @@
         "endothrix infectious disease",
         "pityriasis versicolor"
       ],
-      "approved_indication": ""
+      "approved_indication": "Lavage en douceur de la peau avec restitution des"
     },
     {
       "name": "Upadacitinibum",
@@ -9903,7 +9903,7 @@
         "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
         "brachydactyly-syndactyly syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Rheumatoide Arthritis, Psoriasis-Arthritis, Ankylo"
     },
     {
       "name": "Ustekinumabum",
@@ -9924,7 +9924,7 @@
         "pityriasis lichenoides",
         "acute lichenoid pityriasis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Plaque-Psoriasis ab 6 Jahren, Psoriasis-Arthritis,"
     },
     {
       "name": "Valine",
@@ -9945,7 +9945,7 @@
         "obsolete bundle branch block",
         "hyperthyroxinemia"
       ],
-      "approved_indication": "Peritonealdialyselösung; Parenterale Ernährung; Parenterale Ernährung für Erwachsene"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Valsartanum",
@@ -9962,7 +9962,7 @@
         "chronic pulmonary heart disease",
         "Prinzmetal angina"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antihypertensivum, Angiotensin-II-Rezeptor-Antagon"
     },
     {
       "name": "Vancomycinum",
@@ -9983,7 +9983,7 @@
         "streptococcal pneumonia",
         "premalignant hematological system disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Infektionskrankheiten; Infektionen durch Clostridi"
     },
     {
       "name": "Vandetanibum",
@@ -10004,7 +10004,7 @@
         "angiolipoma",
         "familial spontaneous pneumothorax"
       ],
-      "approved_indication": ""
+      "approved_indication": "Cancer médullaire de la thyroïde"
     },
     {
       "name": "Velpatasvir",
@@ -10042,7 +10042,7 @@
         "metastatic neoplasm",
         "malignant spiradenoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Chronisch lymphatische Leukämie (CLL), Akute myelo"
     },
     {
       "name": "Verapamili Hydrochloridum",
@@ -10059,7 +10059,7 @@
         "Braddock syndrome",
         "periodic paralysis with transient compartment-like syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Calciumantagonist; Hypertonie"
     },
     {
       "name": "Vernakalantum",
@@ -10075,7 +10075,7 @@
         "Wildervanck syndrome",
         "ABri amyloidosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antiarrhythmikum"
     },
     {
       "name": "Verteporfinum",
@@ -10087,7 +10087,7 @@
       "predicted_indications": [
         "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies"
       ],
-      "approved_indication": ""
+      "approved_indication": "Subfoveale chorioidale Neovaskularisationen am Aug"
     },
     {
       "name": "Vilanterol",
@@ -10124,7 +10124,7 @@
         "idiopathic localized lipodystrophy",
         "pancreatic agenesis"
       ],
-      "approved_indication": ""
+      "approved_indication": "orales Antidiabetikum; Orales Antidiabetikum; Diab"
     },
     {
       "name": "Vinblastini Sulfas",
@@ -10145,7 +10145,7 @@
         "neuroblastoma",
         "ganglioneuroblastoma (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Vincristini Sulfas",
@@ -10158,7 +10158,7 @@
         "vertebral anomalies and variable endocrine and T-cell dysfunction",
         "retroperitoneal neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Vindesini Sulfas",
@@ -10173,7 +10173,7 @@
         "neuroblastoma",
         "retroperitoneal neoplasm"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Vinorelbinum",
@@ -10192,7 +10192,7 @@
         "lung benign neoplasm",
         "pulmonary blastoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Vismodegibum",
@@ -10211,7 +10211,7 @@
         "prostate leiomyoma",
         "benign neoplasm of sweat gland"
       ],
-      "approved_indication": ""
+      "approved_indication": "Zytostatikum"
     },
     {
       "name": "Vonicog Alfa",
@@ -10230,7 +10230,7 @@
         "hemorrhagic disorder due to a constitutional thrombocytopenia",
         "flood factor deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Von-Willebrand-Krankheit"
     },
     {
       "name": "Vortioxetinum",
@@ -10243,7 +10243,7 @@
         "neurotic disorder",
         "benign paroxysmal torticollis of infancy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Antidepressivum"
     },
     {
       "name": "Voxilaprevir",
@@ -10276,7 +10276,7 @@
       "predicted_indications": [
         "meningococcal infection"
       ],
-      "approved_indication": "Kardioplegie-Lösung bei Herzoperationen"
+      "approved_indication": "In den lokalen Daten nicht erfasst"
     },
     {
       "name": "Xylometazolini Hydrochloridum",
@@ -10288,7 +10288,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Rhume; Schnupfen; Nasenschleimhautentzündung"
     },
     {
       "name": "Zanamivirum",
@@ -10301,7 +10301,7 @@
         "pyelonephritis",
         "disorder of tyrosine metabolism"
       ],
-      "approved_indication": ""
+      "approved_indication": "Influenza A und B"
     },
     {
       "name": "Zanubrutinibum",
@@ -10318,7 +10318,7 @@
         "Ewing sarcoma",
         "neuroblastoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "B-Zell Lymphome; Morbus Waldenström, chronisch-lym"
     },
     {
       "name": "Zidovudinum",
@@ -10333,7 +10333,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "obsolete familial combined hyperlipidemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV-Infektionen"
     },
     {
       "name": "Zinc Oxide",
@@ -10349,7 +10349,7 @@
         "papillary conjunctivitis",
         "postinfectious vasculitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Leichte, nicht infektionsbedingte Hautentzündungen"
     },
     {
       "name": "Zolmitriptanum",
@@ -10362,7 +10362,7 @@
         "atrophoderma vermiculata",
         "ulerythema ophryogenesis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Akutbehandlung von Migräneanfällen mit oder ohne A"
     },
     {
       "name": "Zolpidemi Tartras",
@@ -10375,7 +10375,7 @@
         "benign paroxysmal torticollis of infancy",
         "agoraphobia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Hypnoticum; Hypnotikum; Hypnotique"
     },
     {
       "name": "Zuclopenthixoli Decanoas",
@@ -10395,7 +10395,7 @@
         "myopia 26, X-linked, female-limited",
         "atypical glycine encephalopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Neurolepticum"
     }
   ]
 }
