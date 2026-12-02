@@ -1,5 +1,106 @@
 {
-  "generated": "2026-12-02T01:02:21.709650+00:00",
-  "count": 0,
-  "news": []
+  "generated": "2026-12-02T23:46:57.205239+00:00",
+  "count": 4,
+  "news": [
+    {
+      "id": "b6a454062565",
+      "title": "Adjuvantes Giredestrant, S3-Leitlinie Vulvakarzinom, Kinder-CT",
+      "published": "2026-12-01T13:00:35+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFRLSWNVdDBZUlNBeE0zYUk0cWdyQWxyRW5qTmdKZk1jY1czQ2prUEFWdTI2M1Vta2IwY3IwWTZMQ1FHQVdESzktN1R0elgxZHFWSF91VDdZei00VWR3WHFxS0w5dzlweU9hRjI3dHhYdkdINkJyTDNwejdUei12UnU5TjN6UThyQ2hyb2tOYlhwWl9GSUVRZmhONWt6eTJCUjF1a2dzUUV0bDV0TzV0SFdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vulvar neoplasm",
+          "keyword": "Vulvakarzinom",
+          "related_drugs": [
+            {
+              "slug": "calcipotriol",
+              "name": "Calcipotriol",
+              "url": "/drugs/calcipotriol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d7d6fa3ac94",
+      "title": "Erste S3-Leitlinie zum Vulvakarzinom",
+      "published": "2026-12-01T11:37:00+00:00",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzNadUZtT3BiLWpIQnhPNjZhN0NWZWVMc3VlV1VNR1dsMlJsd2kzNk8xSGVtV1c5RGp1VDRQbDdGanZ4dXZzVzEzZ2c3cGZhYmZ0UTktek9FaGRnYWlLX1JjM1IyRGtfLVhwQUt0WnVFbnUycW5nZUJVY3RlNDhTVHFfTkJyZ3psU2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vulvar neoplasm",
+          "keyword": "Vulvakarzinom",
+          "related_drugs": [
+            {
+              "slug": "calcipotriol",
+              "name": "Calcipotriol",
+              "url": "/drugs/calcipotriol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c016fe1ec66",
+      "title": "Schwedische Studie zu Vitamin-D-Mangel: Der Zeitpunkt der Blutabnahme ist entscheidend",
+      "published": "2026-11-30T12:10:00+00:00",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOS1ENGhsckdRVDhDc3FLNmhtaktYN3ZHTnVXZzVnajQxQnd4NnlxalR0UUt3Yi1IWmpqY0c1LUtKYUdFNllWdUM1MFhncm9fVWwyYkwtSHM1aWREZjI4MXRoRExNQXg4dEtZQUF0a0hLV0Q0dVZGUGJ3NUxWWWRvY19xVEhLbWl6X2kwdU5nVWZhRkViV2VVYVFvLU1oazBFWVY3YWpGZERNbkZ2S0ZDeEJOQ0I0dFZtRUJkWDVpRzdhTDVUaUxTeWZNeVh0ZFUxU0R5aFhxQ240aktHNFpXLXlsYmtKWjZBV1BQQ0lwM2FJblRrQ2V6bXg5QzRySWpD?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "Vitamin-D-Mangel",
+          "related_drugs": [
+            {
+              "slug": "calcitriolum",
+              "name": "Calcitriolum",
+              "url": "/drugs/calcitriolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db4dc819b6b7",
+      "title": "Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht",
+      "published": "2026-11-30T09:39:53+00:00",
+      "sources": [
+        {
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TTVBHblhjM2FMbnR1MTR1bDNldENndHlEVVFZanV1OXh5czZxb3pmZWhtS1NNNEZTc2ZidklIMUFWNHRDdl9UbDEwaDluX09ueXMwVzIxNHF5WW5IZlFadUh3WkY2UVhjNmdrWG1TXzUzSnZWYnZscHVpVmg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vulvar neoplasm",
+          "keyword": "Vulvakarzinom",
+          "related_drugs": [
+            {
+              "slug": "calcipotriol",
+              "name": "Calcipotriol",
+              "url": "/drugs/calcipotriol/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

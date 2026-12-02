@@ -1,1 +1,26 @@
-{}
+{
+  "/drugs/calcipotriol/": [
+    {
+      "url": "/news/calcipotriol/",
+      "title": "Nachrichten zu Calcipotriol",
+      "count": 3
+    },
+    {
+      "url": "/news/vulvar-neoplasm/",
+      "title": "Nachrichten zu Vulvakarzinom (vulvar neoplasm)",
+      "count": 3
+    }
+  ],
+  "/drugs/calcitriolum/": [
+    {
+      "url": "/news/calcitriolum/",
+      "title": "Nachrichten zu Calcitriolum",
+      "count": 1
+    },
+    {
+      "url": "/news/obsolete-vitamin-d-deficiency/",
+      "title": "Nachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency)",
+      "count": 1
+    }
+  ]
+}
