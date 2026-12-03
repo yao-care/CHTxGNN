@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-02T10:35:18.783862",
+  "last_check": "2026-12-03T14:54:57.884856",
   "seen_trials": {
     "CARBOPLATINUM": [
       "NCT07504588",
@@ -319,7 +319,8 @@
     ],
     "Daunorubicini Hydrochloridum": [
       "NCT07278856",
-      "NCT06172296"
+      "NCT06172296",
+      "NCT06164275"
     ],
     "Doxorubicini Hydrochloridum": [
       "NCT02306161",
@@ -368,6 +369,12 @@
     ],
     "Zanubrutinibum": [
       "NCT07966803"
+    ],
+    "Regorafenibum": [
+      "NCT06047379"
+    ],
+    "Rifampicinum": [
+      "NCT07970521"
     ]
   }
 }
