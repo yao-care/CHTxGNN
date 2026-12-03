@@ -1,4 +1,28 @@
 {
+  "/drugs/bendamustinum/": [
+    {
+      "url": "/news/bendamustinum/",
+      "title": "Nachrichten zu Bendamustinum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/bezlotoxumabum/": [
+    {
+      "url": "/news/bezlotoxumabum/",
+      "title": "Nachrichten zu Bezlotoxumabum",
+      "count": 1
+    },
+    {
+      "url": "/news/tubal-pregnancy/",
+      "title": "Nachrichten zu Eileiterschwangerschaft (tubal pregnancy)",
+      "count": 1
+    }
+  ],
   "/drugs/calcipotriol/": [
     {
       "url": "/news/calcipotriol/",
@@ -20,6 +44,294 @@
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
       "title": "Nachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency)",
+      "count": 1
+    }
+  ],
+  "/drugs/cytarabinum/": [
+    {
+      "url": "/news/cytarabinum/",
+      "title": "Nachrichten zu Cytarabinum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/diazepamum/": [
+    {
+      "url": "/news/diazepamum/",
+      "title": "Nachrichten zu Diazepamum",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/docetaxelum/": [
+    {
+      "url": "/news/docetaxelum/",
+      "title": "Nachrichten zu Docetaxelum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/everolimusum/": [
+    {
+      "url": "/news/everolimusum/",
+      "title": "Nachrichten zu Everolimusum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/galantaminum/": [
+    {
+      "url": "/news/galantaminum/",
+      "title": "Nachrichten zu Galantaminum",
+      "count": 1
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "Nachrichten zu Alzheimer (alzheimer disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/guanfacinum/": [
+    {
+      "url": "/news/guanfacinum/",
+      "title": "Nachrichten zu Guanfacinum",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/idelalisibum/": [
+    {
+      "url": "/news/idelalisibum/",
+      "title": "Nachrichten zu Idelalisibum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/lenalidomidum/": [
+    {
+      "url": "/news/lenalidomidum/",
+      "title": "Nachrichten zu Lenalidomidum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/lenvatinibum/": [
+    {
+      "url": "/news/lenvatinibum/",
+      "title": "Nachrichten zu Lenvatinibum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/nortriptylinum/": [
+    {
+      "url": "/news/nortriptylinum/",
+      "title": "Nachrichten zu Nortriptylinum",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/ofatumumabum/": [
+    {
+      "url": "/news/ofatumumabum/",
+      "title": "Nachrichten zu Ofatumumabum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/oxaliplatinum/": [
+    {
+      "url": "/news/oxaliplatinum/",
+      "title": "Nachrichten zu Oxaliplatinum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/panobinostatum/": [
+    {
+      "url": "/news/panobinostatum/",
+      "title": "Nachrichten zu Panobinostatum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/pazopanibum/": [
+    {
+      "url": "/news/pazopanibum/",
+      "title": "Nachrichten zu Pazopanibum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/pitolisantum/": [
+    {
+      "url": "/news/pitolisantum/",
+      "title": "Nachrichten zu Pitolisantum",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/pramipexolum/": [
+    {
+      "url": "/news/pramipexolum/",
+      "title": "Nachrichten zu Pramipexolum",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/regorafenibum/": [
+    {
+      "url": "/news/regorafenibum/",
+      "title": "Nachrichten zu Regorafenibum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/rivastigminum/": [
+    {
+      "url": "/news/rivastigminum/",
+      "title": "Nachrichten zu Rivastigminum",
+      "count": 1
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "Nachrichten zu Alzheimer (alzheimer disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/ropinirolum/": [
+    {
+      "url": "/news/ropinirolum/",
+      "title": "Nachrichten zu Ropinirolum",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/rotigotinum/": [
+    {
+      "url": "/news/rotigotinum/",
+      "title": "Nachrichten zu Rotigotinum",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/solriamfetolum/": [
+    {
+      "url": "/news/solriamfetolum/",
+      "title": "Nachrichten zu Solriamfetolum",
+      "count": 1
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/sunitinibum/": [
+    {
+      "url": "/news/sunitinibum/",
+      "title": "Nachrichten zu Sunitinibum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/thiopentalum/": [
+    {
+      "url": "/news/thiopentalum/",
+      "title": "Nachrichten zu Thiopentalum",
+      "count": 2
+    },
+    {
+      "url": "/news/substance-abusedependence/",
+      "title": "Nachrichten zu Drogenmissbrauch (substance abuse/dependence)",
+      "count": 2
+    }
+  ],
+  "/drugs/vandetanibum/": [
+    {
+      "url": "/news/vandetanibum/",
+      "title": "Nachrichten zu Vandetanibum",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 1
     }
   ]
