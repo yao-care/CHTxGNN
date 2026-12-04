@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/aciclovirum/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Aciclovirum"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Aciclovirum. 10 vorhergesagte Indikationen."
+permalink: /news/aciclovirum/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/aciclovirum/">
-<meta http-equiv="refresh" content="0; url=/drugs/aciclovirum/">
-<script>location="/drugs/aciclovirum/"</script>
-<a href="/drugs/aciclovirum/">/drugs/aciclovirum/</a>
-</html>
+
+# Nachrichten zu Aciclovirum
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Aciclovirum?">
+<strong>Aciclovirum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Aciclovirum mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (10)</strong>:<ul>
+<li>Punktförmige epitheliale Keratokonjunktivitis (punctate epithelial keratoconjunctivitis)</li>
+<li>common wart</li>
+<li>post-infectious neuralgia</li>
+<li>hepatitis C induced liver cirrhosis</li>
+<li>eosinophilic pustular folliculitis</li>
+<li>sequela of COVID-19</li>
+<li>vulvovaginal candidiasis</li>
+<li>papular urticaria</li>
+<li>disease of orbital region</li>
+<li>epidemic keratoconjunctivitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/aciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (1)
+
+### [Post-Covid und ME/CFS: Warum Betroffene in Marburg lange Wege zur Hilfe haben](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVy1hS1lWTDhTSzJSX01pSGluamJKSllRblNBZm5lanN1Y3ZlYWFBalhUYzVPUWhKNWtuUk5MOXlnYmJ0b0xaNkVodDFGTnJ2MjJPMHFBWjlKN0g0NFFYa0FmaVgzLUpHNmhYbC1IdHVwZERNdkxRTEkySDZ4T00xQmZXZ3RDODFCVEY2NHZXLXhmcXBLR2RLRFlUMFg2SUNBMjNSQi00Y3B2eTJYZXB0NXVHelRSVjNONE1RdXJzMVNwVVpCaHYyaEZTVW1ENmNIbXJGRTVkVUVWLWVseGprbTF5VzhFSXJl?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Post-Covid</span>
+
+<span class="news-basis">Bezug: “Post-Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Mittelhessen](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVy1hS1lWTDhTSzJSX01pSGluamJKSllRblNBZm5lanN1Y3ZlYWFBalhUYzVPUWhKNWtuUk5MOXlnYmJ0b0xaNkVodDFGTnJ2MjJPMHFBWjlKN0g0NFFYa0FmaVgzLUpHNmhYbC1IdHVwZERNdkxRTEkySDZ4T00xQmZXZ3RDODFCVEY2NHZXLXhmcXBLR2RLRFlUMFg2SUNBMjNSQi00Y3B2eTJYZXB0NXVHelRSVjNONE1RdXJzMVNwVVpCaHYyaEZTVW1ENmNIbXJGRTVkVUVWLWVseGprbTF5VzhFSXJl?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

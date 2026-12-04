@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/ustekinumabum/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Ustekinumabum"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Ustekinumabum. 10 vorhergesagte Indikationen."
+permalink: /news/ustekinumabum/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ustekinumabum/">
-<meta http-equiv="refresh" content="0; url=/drugs/ustekinumabum/">
-<script>location="/drugs/ustekinumabum/"</script>
-<a href="/drugs/ustekinumabum/">/drugs/ustekinumabum/</a>
-</html>
+
+# Nachrichten zu Ustekinumabum
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Ustekinumabum?">
+<strong>Ustekinumabum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Ustekinumabum mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L2</li>
+<li><strong>Vorhergesagte Indikationen (10)</strong>:<ul>
+<li>Dermatitis</li>
+<li>neonatal dermatomyositis</li>
+<li>acne keloid</li>
+<li>acrodermatitis chronica atrophicans</li>
+<li>amyopathic dermatomyositis</li>
+<li>secondary interstitial lung disease specific to childhood associated with a connective tissue disease</li>
+<li>hydroa vacciniforme, familial</li>
+<li>severe nonproliferative diabetic retinopathy</li>
+<li>pityriasis lichenoides</li>
+<li>acute lichenoid pityriasis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ustekinumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (1)
+
+### [Lepra ist nicht vollständig "verschwunden" und wird leicht mit Dermatitis verwechselt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
+
+2026-12-03 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Bezug: “dermatitis” → vorhergesagte Indikation „Dermatitis“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bezlotoxumabum. 10 vorhergesagte Indikationen."
 permalink: /news/bezlotoxumabum/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Nachrichten zu Bezlotoxumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bezlotoxumabum?">
-<strong>Bezlotoxumabum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bezlotoxumabum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,34 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bezlotoxumabum mit
 <li>lumbar spinal stenosis</li>
 <li>abdominal ectopic pregnancy</li>
 <li>abdominal cystic lymphangioma</li>
-<li>celiac trunk compression syndrome</li>
+<li class="indication-matched">celiac trunk compression syndrome<span class="indication-tag">📰 MALS</span></li>
 <li>pelvic varices</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/bezlotoxumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (3)
+
+### [Linie 811: Busverbindung Mals-Müstair gesichert 2027](https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2dudDZjZW8wYUVBVnlWeEpiaGVlSk52QndoUExhQTIxQnY1RmtySkVhaXVGMFBPZGJyRW9nLWx0U3QyTDI5QzFRcUE0emVBSFpfbUJ1dXp4YnlmZGhfZFhTNFVKTllYTG01RWZ3c0ZFMVVMNkwtMnhoX1Z5bTIwaW9GdnBDUkN5QUpGeXpDQ0pQWnVy?oc=5)
+
+2026-12-04 <span class="news-indication-tag">MALS</span>
+
+<span class="news-basis">Bezug: “MALS” → vorhergesagte Indikation „celiac trunk compression syndrome“ (L5)</span>
+
+Quelle: [italien.news](https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2dudDZjZW8wYUVBVnlWeEpiaGVlSk52QndoUExhQTIxQnY1RmtySkVhaXVGMFBPZGJyRW9nLWx0U3QyTDI5QzFRcUE0emVBSFpfbUJ1dXp4YnlmZGhfZFhTNFVKTllYTG01RWZ3c0ZFMVVMNkwtMnhoX1Z5bTIwaW9GdnBDUkN5QUpGeXpDQ0pQWnVy?oc=5)
+
+---
+
+### [Linie 811: Busverbindung Mals–Müstair auch 2027 gesichert - Südtirol News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3FwRW1ZRkRnejFwcUpqaHpuQThETVg0ZUpvSVk2eVJMNjZ6cVF3em5sOVNoMGxpU2s5WmpTM2hpZ1dNT0pfbzhibGRxSlJUUy1wcl9qcjY1YmhRbVhvNERNVVZhSGFQVERrbDBMbXlmcTJXUWVMSDdESXZkRzlMbzRMNGdCaVFVUWtGZ0hnSE52N1cxRzVZNF9B?oc=5)
+
+2026-12-04 <span class="news-indication-tag">MALS</span>
+
+<span class="news-basis">Bezug: “MALS” → vorhergesagte Indikation „celiac trunk compression syndrome“ (L5)</span>
+
+Quelle: [Südtirol News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3FwRW1ZRkRnejFwcUpqaHpuQThETVg0ZUpvSVk2eVJMNjZ6cVF3em5sOVNoMGxpU2s5WmpTM2hpZ1dNT0pfbzhibGRxSlJUUy1wcl9qcjY1YmhRbVhvNERNVVZhSGFQVERrbDBMbXlmcTJXUWVMSDdESXZkRzlMbzRMNGdCaVFVUWtGZ0hnSE52N1cxRzVZNF9B?oc=5)
+
+---
 
 ### [Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
 

@@ -1,7 +1,811 @@
 {
-  "generated": "2026-12-04T13:45:08.603245+00:00",
-  "count": 12,
+  "generated": "2026-12-04T21:40:43.696704+00:00",
+  "count": 32,
   "news": [
+    {
+      "id": "1b9d5bc7a61c",
+      "title": "Krebs: Erste Mutationen entstehen schon in jungen Jahren – diese Entdeckung gibt Forschern Hoffnung",
+      "published": "2026-12-04T21:25:35+00:00",
+      "sources": [
+        {
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTXlIeU9NVkJRN2Q4Sks3djN4Ym1Genp3QUZtTDFLY1BBd29zcW5McWV3Mm4yNWl0Y19TT1J3YTVmR05qUF9sSGRFSnVPQzI1aUl3bllLZDJURUh0eTlxeW91eS1VeFFFdDBfWEhMYXpwdUdvNUFHeFZQcEhmVWxWOW9YRlJ3Y3pnbmwxQUdwRzQxbzFVTmJvNE91RkxUVjM3T3JGS3ltenA2bUVYVnhvY25LQmg0MVVoZFpwcWVEcTRsR2xEbEZiX0c3czlWVG11QVI3SFJBTmNqM2VFYjhlSWhkdjFiNkJjWHZTNUdUeC14Y29tZ2VuaWhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c635263ad2c",
+      "title": "Prostatakrebs: „Ich wollte nicht mit Krebs herumlaufen“ – drei Gründe für seine OP",
+      "published": "2026-12-04T20:46:14+00:00",
+      "sources": [
+        {
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEpycXNaXy1vRDlKaWxSdlEwRGt5WUhlelMtSXNfWEhyNjNYMTYxYmZ1MlEwYW9Rd2xLYlU0cU5CMGdHOXUtV2RmM2NNYU8tNE81VG5YYmxzbWFxVlF5dzIyemRTYVlSaGJyZXV0TXZtc1lLOUk3WTE2ZWFjS2VYcjBQbUhzMnJLdHNuUmhYcGxVb3B2bmZqckcxVmFRZFhfWXBESldnR0dTVEYwVl9TeGcyOENobmFQN294UzR2c2s4d0dqVHlMZXJKVjJjbTdHakFjd2Y0TS1GdmpV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5f436a8cbfa",
+      "title": "Cannabisrauchen verursacht wahrscheinlich Krebs, sagt die Weltgesundheitsorganisation",
+      "published": "2026-12-04T20:33:24+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFNFenI4ZFVEc0VpTjduZ256SkViVDlkYk9QcjdabERmVklUUFhXS1BscVRkUWs2ZGg4NUpKcl84RUhqRW92dUotMl9xeGhhUmZUTkxKRUp0LWFQMjV6SUdKS0RRVldYSlAzM1d2NTN3MGpfT2JSeVhpQ3dIaEM5VEY5cnZqUDd2bnppbjA5SDNOSHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5505fc853eb8",
+      "title": "Sarah Kuttner: Moderatorin rechnet im April mit Krebs-OP",
+      "published": "2026-12-04T18:59:00+00:00",
+      "sources": [
+        {
+          "name": "GALA.de",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d62b1898b2a",
+      "title": "Krebs-Doku: Prinzessin Kate spricht über Krankheit und Familie",
+      "published": "2026-12-04T18:12:34+00:00",
+      "sources": [
+        {
+          "name": "VOL.AT",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXhGMFJhb3VlUHhYQ2RlODJNd2o3SDMweHAtTklVYk5pX2xuMVBZM0RfU1VSNy1KZ21TVGowVHcyT1pyTFZteXpSUTZQSDM2TWZ2VHhRb2xYc1MwbExRcFBpZ2FQR2RGOU1XMnhvRzJNcXpacGwxaUw5eEZiZVdsbmEtZzR3SlJ6Yjk2UDhQMzBhZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e67332a0a35d",
+      "title": "Giro-Etappensieger ist an Krebs erkrankt",
+      "published": "2026-12-04T18:06:32+00:00",
+      "sources": [
+        {
+          "name": "Blick",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTZ6NWNQZ3FGZmRhOTVpREJiV0RHdTBicWpIUTJEVzR1c2J5S0U0UVZVaWdZMEYxMGRMbEI0LWV5QnVISk9IUE0wMWhHMjFzUEU3Zk1YSUtLcFlGdHlWUmNZREhGMW5JTDFUa2RvTWdMUm9UZDlQRVRDbVJNSFRJT1JhSXlabUFIZ1EtTzZNY3RQaVpiUXpMMTdBQVZVX28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37ea3835393c",
+      "title": "Cannabisrauchen verursacht wahrscheinlich Krebs, sagt Krebsforschungsagentur der WHO - MarketScreener Schweiz",
+      "published": "2026-12-04T17:37:29+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPazNZNTdFMHFiNGxvRUFUaXEwVnRQV3U1MlNzMTNkRDVpa1hIWGFGeFdUVGZpY2ZCS1NiUnNRaVZxMWZfbEJTeUJEaDNONVlhTjVLVnR2Qy1WM1FaVEUtcDVoUkxySlhFSDNycnV1RFh1TGtCazA2UHNqNzgzdkIyODBWVzBMZG1ZYUlXS2ZtcEpjY1hLYmRXX2dWVGt2UWRVSGc3Smg4NFY1WjJnb2hQRVYxRlNtQXVmdGdlZnRSYVJqSDBqRGhReW56ZmRXb2E2Q2NNdTJNbFhJR1pxUVpYRDUxNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1cb160fd863c",
+      "title": "Das Rauchen von Cannabis verursacht wahrscheinlich Krebs, so die Forschungsagentur der WHO",
+      "published": "2026-12-04T17:36:37+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GQ1VCRURaZ0l1M2JsSFlicm1ScnhrWC1Xa3JkMlVqZGlSS2lsQmdUNDRDOWVWM2dpNUFDOGhTVkp0RXJmRlQzaHBUR21MaEY0eWpDMWszODhhQUhLYUluZjJDdFdFRUlKWVlHOUJuVlR4Z2lXWElr?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2YkhIaXl1VHR2NEFUQ1BfbnBqdTQwQTBLenJDSnJScVhGQnZYejV3cElVVzlfWGd4TVRXeGpsWWNONFliSkpJc3BWbzdiVzhBOGh2QWlaUkk1OTQ1WjREdmQ3Y3lNdzhpLTA5QlluT3BqeERfZFBWSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "906c68e4a742",
+      "title": "Linie 811: Busverbindung Mals-Müstair gesichert 2027",
+      "published": "2026-12-04T13:31:38+00:00",
+      "sources": [
+        {
+          "name": "italien.news",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2dudDZjZW8wYUVBVnlWeEpiaGVlSk52QndoUExhQTIxQnY1RmtySkVhaXVGMFBPZGJyRW9nLWx0U3QyTDI5QzFRcUE0emVBSFpfbUJ1dXp4YnlmZGhfZFhTNFVKTllYTG01RWZ3c0ZFMVVMNkwtMnhoX1Z5bTIwaW9GdnBDUkN5QUpGeXpDQ0pQWnVy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "MALS",
+          "related_drugs": [
+            {
+              "slug": "bezlotoxumabum",
+              "name": "Bezlotoxumabum",
+              "url": "/drugs/bezlotoxumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "064e5323b8e9",
+      "title": "Linie 811: Busverbindung Mals–Müstair auch 2027 gesichert - Südtirol News",
+      "published": "2026-12-04T13:19:30+00:00",
+      "sources": [
+        {
+          "name": "Südtirol News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3FwRW1ZRkRnejFwcUpqaHpuQThETVg0ZUpvSVk2eVJMNjZ6cVF3em5sOVNoMGxpU2s5WmpTM2hpZ1dNT0pfbzhibGRxSlJUUy1wcl9qcjY1YmhRbVhvNERNVVZhSGFQVERrbDBMbXlmcTJXUWVMSDdESXZkRzlMbzRMNGdCaVFVUWtGZ0hnSE52N1cxRzVZNF9B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "MALS",
+          "related_drugs": [
+            {
+              "slug": "bezlotoxumabum",
+              "name": "Bezlotoxumabum",
+              "url": "/drugs/bezlotoxumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "81219cb01e16",
+      "title": "Post-Covid und ME/CFS: Warum Betroffene in Marburg lange Wege zur Hilfe haben",
+      "published": "2026-12-04T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mittelhessen",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVy1hS1lWTDhTSzJSX01pSGluamJKSllRblNBZm5lanN1Y3ZlYWFBalhUYzVPUWhKNWtuUk5MOXlnYmJ0b0xaNkVodDFGTnJ2MjJPMHFBWjlKN0g0NFFYa0FmaVgzLUpHNmhYbC1IdHVwZERNdkxRTEkySDZ4T00xQmZXZ3RDODFCVEY2NHZXLXhmcXBLR2RLRFlUMFg2SUNBMjNSQi00Y3B2eTJYZXB0NXVHelRSVjNONE1RdXJzMVNwVVpCaHYyaEZTVW1ENmNIbXJGRTVkVUVWLWVseGprbTF5VzhFSXJl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Post-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "71ece9b07ed0",
       "title": "Holunder bei Erkältung: Wie gut das alte Hausmittel wirkt - Frankfurter Rundschau",
@@ -28,6 +832,248 @@
       ]
     },
     {
+      "id": "40a08c0a2a5e",
+      "title": "„Angst, gesehen zu werden“: Anthony Carrigan über seine Alopezie, sein Versteckspiel und Metamorpho",
+      "published": "2026-12-04T06:05:52+00:00",
+      "sources": [
+        {
+          "name": "SciFiScene",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "Alopezie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprostum",
+              "name": "Bimatoprostum",
+              "url": "/drugs/bimatoprostum/"
+            },
+            {
+              "slug": "diazoxidum",
+              "name": "Diazoxidum",
+              "url": "/drugs/diazoxidum/"
+            },
+            {
+              "slug": "dorzolamidum",
+              "name": "Dorzolamidum",
+              "url": "/drugs/dorzolamidum/"
+            },
+            {
+              "slug": "moxonidinum",
+              "name": "Moxonidinum",
+              "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "tamsulosinum",
+              "name": "Tamsulosinum",
+              "url": "/drugs/tamsulosinum/"
+            },
+            {
+              "slug": "tenoxicamum",
+              "name": "Tenoxicamum",
+              "url": "/drugs/tenoxicamum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c214275b0fe",
+      "title": "Seien Sie im Umgang mit Lepra nicht selbstzufrieden, auch wenn die Zahl der Neuerkrankungen stark zurückgegangen ist.",
+      "published": "2026-12-04T05:20:37+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS2k5TmhlUFdYaUlPX1hieU1LU1FLUlZ5QVJqMVJSamxHd0JOZ0kya2E0TTBILWM0dFp2c1RTemlyUHBldS1VYVZBSjhicW9oR0FTMGVnd0R4N1U1XzVJNDl1YzZIX1FsdjJiZWs3WmpDclpYY2dnajJVLWFnVWJQVy0tbC1EbGR3SVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "echinacea",
+              "name": "ECHINACEA",
+              "url": "/drugs/echinacea/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c57f8cd579c6",
+      "title": "Der Mann erkrankte an Lepra, nachdem er fast zwei Jahre lang anhaltende Hautläsionen hatte.",
+      "published": "2026-12-04T04:29:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2NHU2JjdFRDVGlibklTZklWMjJHSU1xaGF5b2hzcmg0T1hWbHEwX1pmZDl5emV2WE5FdHVEX2Y0ejJEWS1JUElkUktPYnZsRTVtU1VicU94aTMza2VVUVh5UmtLWkV1VE1SVG1KREJJMk45R21IQUZHMUVCQjVIRjJiWDQ0bm9fa0tfZjNiTU5qR3NPX3lkVU5Ucw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "echinacea",
+              "name": "ECHINACEA",
+              "url": "/drugs/echinacea/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c398ac343704",
+      "title": "Ein Mann, der seit zwei Jahren einen Hautausschlag hatte, wurde nach zahlreichen Arztbesuchen mit Lepra diagnostiziert.",
+      "published": "2026-12-04T02:33:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHByeDVUUDN6MjhoVG5SQVhwbF9LX2xKZzhuZzBQX0Z1ZFB0VC1rNXhTZlBZMXRCUVhDaHVZYXhoNWhBRUg5bVRGLWt5QVVpbUlHRkhrOW5wclpmRV9uM2VteEprLWhLSzhlZmxWZHpieTgwaE5DT2NjWnUyWjhlWUkycWF6cFlha0RUZHpScE5aLTdTdnpnRjZaZDRvajdy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "echinacea",
+              "name": "ECHINACEA",
+              "url": "/drugs/echinacea/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc9bfd0c14e1",
+      "title": "Lepra ist nicht vollständig \"verschwunden\" und wird leicht mit Dermatitis verwechselt.",
+      "published": "2026-12-03T08:51:31+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumabum",
+              "name": "Benralizumabum",
+              "url": "/drugs/benralizumabum/"
+            },
+            {
+              "slug": "omalizumabum",
+              "name": "Omalizumabum",
+              "url": "/drugs/omalizumabum/"
+            },
+            {
+              "slug": "risankizumabum",
+              "name": "Risankizumabum",
+              "url": "/drugs/risankizumabum/"
+            },
+            {
+              "slug": "ustekinumabum",
+              "name": "Ustekinumabum",
+              "url": "/drugs/ustekinumabum/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "echinacea",
+              "name": "ECHINACEA",
+              "url": "/drugs/echinacea/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "98d10899ce9f",
       "title": "Lithium: Das vergessene Medikament, das als Hype zurückkommt",
       "published": "2026-12-03T04:25:00+00:00",
@@ -44,6 +1090,101 @@
           "name": "LITHIUM",
           "slug": "lithium",
           "url": "/drugs/lithium/"
+        }
+      ]
+    },
+    {
+      "id": "38eac381422f",
+      "title": "Gesundheit: Landesfachstelle für Demenz soll 2027 in Regelbetrieb gehen",
+      "published": "2026-12-03T03:00:08+00:00",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXFuTUVyNHlucWpBMmVyWTkyQ24zNjlpdDM1aGNZSkNRcEVGN2NVQnNPNVplX3c3RzdyLV9lYUhndlNNalZxMkJZaEx4MjRoc2JZYnd4cHdIVnlFanlmNkNRZHVteExBR3ZEc2RGX1ZuVGZtQTR4N1c4TG1vc0pFQ1I2cG5Ham50a3Jxc0VmZTZuM3ZRUy10R1RiRHo1MkVxMGpma0lqM2cxMV9EUEphbkdRZ1JFN3hkQy04RUJTcEJxT3M2elQwa05YUnJSOXM3NGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3ec037333433",
+      "title": "Die Lepra wurde zwei Jahre nach dem Auftreten roter Flecken auf der Haut diagnostiziert.",
+      "published": "2026-12-03T02:45:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjZrTkpxSEJGVDNNNGNROENzYWdOeUFqMXZ4Um1PcnZIWGE5NkRxSWtwT0g1RV93TW53Q3U4REU1czk5QXFJZUY3LVdLcDhuYkpBSkdrLWs3YlNVNmlPVU9oampfZUxhTWNzdWo5c0s5bGNkOEI3c1kyY1FNX3lVbDJzbkFVdmVHOEtsQw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "echinacea",
+              "name": "ECHINACEA",
+              "url": "/drugs/echinacea/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfb884ea3aca",
+      "title": "Alzheimer-Biomarker könnten Krankheitsverlauf bei Lewy-Körperchen-Demenz erklären - Biermann Medizin",
+      "published": "2026-12-02T16:02:08+00:00",
+      "sources": [
+        {
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0NBaWpvU3J2RFJEVXI3Qm1FS18zTll3ZHVwZkhobFNidjYwWElyU0ZZNk9zYm5ZNGs2ckdrUjloU1NMNkt2em4xTGFNZV9mdjVDZjVtNVlCeWZnYk1VVXZ4M1lEdVdJNENpd3Rrc25tSUU0Vnl5U0ZBdGxlQ1VBNkZ6ekhsYk9sM1FqWFJMYnd3SUc5bXhCQzZLYjdmTTQ1YjUxWV9YT1dKeVpRYjBZLVpLbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "Lewy-Körperchen-Demenz",
+          "related_drugs": [
+            {
+              "slug": "entacaponum",
+              "name": "Entacaponum",
+              "url": "/drugs/entacaponum/"
+            },
+            {
+              "slug": "tolcaponum",
+              "name": "Tolcaponum",
+              "url": "/drugs/tolcaponum/"
+            }
+          ]
         }
       ]
     },
@@ -97,6 +1238,31 @@
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f90d66befbd",
+      "title": "AL-Amyloidose: Neue Immuntherapie auf dem Prüfstand",
+      "published": "2026-12-01T13:08:38+00:00",
+      "sources": [
+        {
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oRHZOQk1HOVd6YnNPc2NTT2ZEWjZndEVNT25ZMGtqaXlDUXkxc2ZJTVR6VnZkU0tQZDBrbW9WUXdvZVY0TWp0SUxDM3R1TmlnelhJTTllU2ZNNmJyYURxSndzWWNxOWFmQkRKRC1MMFdEdmg3SFFtX3BidzQxQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary amyloidosis",
+          "keyword": "AL-Amyloidose",
+          "related_drugs": [
+            {
+              "slug": "prucalopridum",
+              "name": "Prucalopridum",
+              "url": "/drugs/prucalopridum/"
             }
           ]
         }

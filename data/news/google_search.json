@@ -1,239 +1,720 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-04T13:44:16.768459+00:00",
-  "count": 13,
+  "fetched_at": "2026-12-04T21:39:48.932159+00:00",
+  "count": 50,
   "queries": [
-    "obsolete hypertelorism",
-    "obsolete hyperuricemia",
-    "obsolete neurogenic bladder",
-    "obstruktiver Ikterus",
-    "odontogene Zyste",
-    "orale Mukositis",
-    "orthostatischer Tremor",
-    "panuveitis",
-    "paranasal sinus neoplasm",
-    "paranoide Persönlichkeitsstörung",
-    "peptisches Ulkus",
-    "perforiertes Magengeschwür",
-    "periodische Lähmung",
-    "persistierende fetale Zirkulation",
-    "persistierende pulmonale Hypertonie des Neugeborenen",
-    "phobische Störung",
-    "plantare Fibromatose",
-    "polyartikuläre juvenile idiopathische Arthritis",
-    "postinfektiöses Syndrom",
-    "postmenopausale Osteoporose",
-    "posturales Tachykardiesyndrom",
-    "posturales orthostatisches Tachykardiesyndrom",
-    "primäre Amyloidose",
-    "primäre Hyperoxalurie",
-    "primäres kutanes B-Zell-Lymphom",
-    "primäres pulmonales Lymphom",
-    "pulmonary arteriovenous malformation",
-    "reifer Star",
-    "renal hypoplasia",
-    "renaler Diabetes insipidus",
-    "respiratorische Insuffizienz",
-    "rheumatoide Vaskulitis",
-    "sarkomatoides Mesotheliom",
-    "schmerzhafte Neuropathie",
-    "schmerzhafte Polyneuropathie",
-    "schubförmige MS",
-    "schwangerschaftsassoziierte Osteoporose",
-    "schwarzer Hautkrebs",
-    "schwere Präeklampsie",
-    "scleroderma",
-    "septikämische Pest",
-    "septische Pest",
-    "seröse Otitis media",
-    "sinoatrialer Block",
-    "sinuatrialer Block",
-    "sinusoidales Obstruktionssyndrom",
-    "solid-pseudopapilläre Neoplasie",
-    "spastische Tetraparese",
-    "spastische Tetraplegie",
-    "spermatozytisches Seminom",
-    "spermatozytärer Tumor",
-    "spinozerebelläre Ataxie",
-    "spontane Koronararteriendissektion",
-    "stiller Hirninfarkt",
-    "telogenes Effluvium",
-    "thrombotisch-thrombozytopenische Purpura",
-    "thrombozytopenische Purpura",
-    "thyreotoxische periodische Paralyse",
-    "transient ischemic attack",
-    "transiente Ticstörung"
+    "Konjunktivitis",
+    "Kontaktdermatitis",
+    "Kontaktekzem",
+    "Kopfschmerzerkrankung",
+    "Koronaranomalie",
+    "Koronarstenose",
+    "Korsakow-Syndrom",
+    "Kortison-Osteoporose",
+    "Kostmann-Syndrom",
+    "Krabbe-Krankheit",
+    "Krampfadern",
+    "Krebs",
+    "Kreisrunder Haarausfall",
+    "Kryptokokken-Meningitis",
+    "Kryptokokkenmeningitis",
+    "Kyasanur-Wald-Fieber",
+    "Kyasanur-Waldkrankheit",
+    "Kälteallergie",
+    "Kälteurtikaria",
+    "Kümmell-Krankheit",
+    "Labyrinthitis",
+    "Langerhans-Zell-Histiozytose",
+    "Langerhanszell-Histiozytose",
+    "Laubry-Pezzi-Syndrom",
+    "Leberangiosarkom",
+    "Leberegelbefall",
+    "Leberinfarkt",
+    "Lebersarkom",
+    "Ledderhose-Krankheit",
+    "Leichtketten-Amyloidose",
+    "Lepra",
+    "Lesch-Nyhan-Syndrom",
+    "Leukoödem",
+    "Lewy-Body-Demenz",
+    "Lewy-Körper-Demenz",
+    "Lewy-Körperchen-Demenz",
+    "Linitis plastica",
+    "Linksschenkelblock",
+    "Liposarkom",
+    "Loch im Herzen",
+    "Long Covid",
+    "Long-Covid",
+    "Luftröhrenerkrankung",
+    "Luftröhrenverengung",
+    "Luminal-A-Brustkrebs",
+    "Luminal-B-Brustkrebs",
+    "Lungen-AV-Malformation",
+    "Lungenhamartom",
+    "Lungenversagen",
+    "Lyme-Borreliose",
+    "Lyme-Krankheit",
+    "Lymphangiektasie",
+    "Lymphangioleiomyomatose",
+    "Lymphangiomyom",
+    "Lymphogranuloma inguinale",
+    "MALS",
+    "MALT-Lymphom",
+    "MEN-Syndrom",
+    "MGUS",
+    "MPS I"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "9c1af0f8bbcc",
-      "title": "Gefährlicher Straftäter nach Ausbruch aus Psychiatrie gefasst - Ausbrecher soll verlegt werden - NDR.de",
-      "published": "2026-11-28T09:16:00+00:00",
-      "summary": "Gefährlicher Straftäter nach Ausbruch aus Psychiatrie gefasst - Ausbrecher soll verlegt werden&nbsp;&nbsp;NDR.de",
+      "id": "b136e2b86f9d",
+      "title": "Mondkalender für den - woman.at",
+      "published": "2026-12-02T08:24:50+00:00",
+      "summary": "Mondkalender für den&nbsp;&nbsp;woman.at",
       "sources": [
         {
-          "name": "NDR.de",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSC1ucEdCNEFsLVk5czB4cjRKalllSHVrVmw4WkM0SWF6WWJXVzRUT2NuNGs1aGl0QUxIZlNaZW41V3BKOGdVNVVXRE5qUGFIc0c0bm5iVG5USjlkdHRMVEpyWm5OMmxnMF9oUWNEc19GeEtnS282ZGNZN2NWMUh0Yk9scHVuV0FuUGdoeXB0aE04WEZKeVV0ODUxb3UzSlpnWWxFUTdjRFNWd21XRFUtY2JiZDdCSmNSVExpbWZfS19fRVlmOEFBOXFWb1Uxdy1vWDY0b0FfZUhEaUZHT3ZQX3p3?oc=5"
+          "name": "woman.at",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zUU8wd2FpRVg3bWRDbTVsSlJmUTJYNFlCZl9uUDZRdEl6aUxESFhCSmNPbzhzcEFuSWJWU09LbkR1TnNneS1UcnVUWU1yZVlVd0VjdWVnRQ?oc=5"
         }
       ],
-      "query": "paranoide Persönlichkeitsstörung"
+      "query": "Krampfadern"
     },
     {
-      "id": "9d7dab9f7a0c",
-      "title": "Straftäter aus Bremen: \"Fahnder jagten ihn über Ländergrenzen hinweg\" - buten un binnen",
-      "published": "2026-11-27T13:48:39+00:00",
-      "summary": "Straftäter aus Bremen: \"Fahnder jagten ihn über Ländergrenzen hinweg\"&nbsp;&nbsp;buten un binnen",
+      "id": "b4dd69a34d7f",
+      "title": "Mondkalender für den - woman.at",
+      "published": "2026-12-02T07:01:21+00:00",
+      "summary": "Mondkalender für den&nbsp;&nbsp;woman.at",
       "sources": [
         {
-          "name": "buten un binnen",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOGVPMnp0dGtzV1VkUUVyOHZxX2NSTmgwM1BpQXJPOGRuZzVIWkhZLXVzVWpXUlM4emt6QTZCYjRDTExfTG9Ya19TM09ZWkNQTWNKWUJvZm9ndEdXa1NHMmdNN2RiSFktUTdadXlaYzJ0UTlicVBXeDR2RHhqS3F0MlJJdW5lMmpRa2p2MlZZa2Y?oc=5"
+          "name": "woman.at",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBScS1NdlNqeXJaNmc2dXJOa0hPV3ZiUzFkazhhM0s1ZzlFMXJyN3pXZGlMNWlyZDF1cXFLb2V4RWpPYnhZQ0xOYk5HTm1wMWdwcERpT2x6WQ?oc=5"
         }
       ],
-      "query": "paranoide Persönlichkeitsstörung"
+      "query": "Krampfadern"
     },
     {
-      "id": "e8c7bd37e15f",
-      "title": "Plötzliche Atemnot, Zyanose, Rechtsherzinsuffizienz: Vorsicht vor Lungenembolie. - Vietnam.vn",
-      "published": "2026-12-02T08:52:08+00:00",
-      "summary": "Plötzliche Atemnot, Zyanose, Rechtsherzinsuffizienz: Vorsicht vor Lungenembolie.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0656f9c6776a",
+      "title": "Mondkalender für den - woman.at",
+      "published": "2026-12-01T12:52:36+00:00",
+      "summary": "Mondkalender für den&nbsp;&nbsp;woman.at",
+      "sources": [
+        {
+          "name": "woman.at",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXZnNYcml3Smp6cDBaQWpSR05SRjBhdUVrUWhYcVFBUEcxWUFsQXk3YkwtX0dYRnNacF84azUtTHRLbHJDLV9fdkhsMjdZVkp0Mk1XOXdZZw?oc=5"
+        }
+      ],
+      "query": "Krampfadern"
+    },
+    {
+      "id": "929249a92d58",
+      "title": "Kräutergarten: Brennnessel im TV Programm: 12.12. - 06:25 - BonGusto - HÖRZU",
+      "published": "2026-11-29T15:58:40+00:00",
+      "summary": "Kräutergarten: Brennnessel im TV Programm: 12.12. - 06:25 - BonGusto&nbsp;&nbsp;HÖRZU",
+      "sources": [
+        {
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdDJiUXN5OWFRdGhYZTVtZzhlUnNuZmk0b1MyR3V3SUNBYXpyQzZQclZ2bEZkaTVZQUs2X1RfY3l3SVktTFNQdU9SeC13eWFlcmhNVGl6T2xLX29iR3BOZEhuTjFaNjM2bEMxNzhreEtvbi1jdzNVOVdKRk1GeUZGMg?oc=5"
+        }
+      ],
+      "query": "Krampfadern"
+    },
+    {
+      "id": "1b9d5bc7a61c",
+      "title": "Krebs: Erste Mutationen entstehen schon in jungen Jahren – diese Entdeckung gibt Forschern Hoffnung - WELT",
+      "published": "2026-12-04T21:25:35+00:00",
+      "summary": "Krebs: Erste Mutationen entstehen schon in jungen Jahren – diese Entdeckung gibt Forschern Hoffnung&nbsp;&nbsp;WELT",
+      "sources": [
+        {
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTXlIeU9NVkJRN2Q4Sks3djN4Ym1Genp3QUZtTDFLY1BBd29zcW5McWV3Mm4yNWl0Y19TT1J3YTVmR05qUF9sSGRFSnVPQzI1aUl3bllLZDJURUh0eTlxeW91eS1VeFFFdDBfWEhMYXpwdUdvNUFHeFZQcEhmVWxWOW9YRlJ3Y3pnbmwxQUdwRzQxbzFVTmJvNE91RkxUVjM3T3JGS3ltenA2bUVYVnhvY25LQmg0MVVoZFpwcWVEcTRsR2xEbEZiX0c3czlWVG11QVI3SFJBTmNqM2VFYjhlSWhkdjFiNkJjWHZTNUdUeC14Y29tZ2VuaWhR?oc=5"
+        }
+      ],
+      "query": "Krebs"
+    },
+    {
+      "id": "1c635263ad2c",
+      "title": "Prostatakrebs: „Ich wollte nicht mit Krebs herumlaufen“ – drei Gründe für seine OP - WELT",
+      "published": "2026-12-04T20:46:14+00:00",
+      "summary": "Prostatakrebs: „Ich wollte nicht mit Krebs herumlaufen“ – drei Gründe für seine OP&nbsp;&nbsp;WELT",
+      "sources": [
+        {
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEpycXNaXy1vRDlKaWxSdlEwRGt5WUhlelMtSXNfWEhyNjNYMTYxYmZ1MlEwYW9Rd2xLYlU0cU5CMGdHOXUtV2RmM2NNYU8tNE81VG5YYmxzbWFxVlF5dzIyemRTYVlSaGJyZXV0TXZtc1lLOUk3WTE2ZWFjS2VYcjBQbUhzMnJLdHNuUmhYcGxVb3B2bmZqckcxVmFRZFhfWXBESldnR0dTVEYwVl9TeGcyOENobmFQN294UzR2c2s4d0dqVHlMZXJKVjJjbTdHakFjd2Y0TS1GdmpV?oc=5"
+        }
+      ],
+      "query": "Krebs"
+    },
+    {
+      "id": "d5f436a8cbfa",
+      "title": "Cannabisrauchen verursacht wahrscheinlich Krebs, sagt die Weltgesundheitsorganisation - Nacionale",
+      "published": "2026-12-04T20:33:24+00:00",
+      "summary": "Cannabisrauchen verursacht wahrscheinlich Krebs, sagt die Weltgesundheitsorganisation&nbsp;&nbsp;Nacionale",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFNFenI4ZFVEc0VpTjduZ256SkViVDlkYk9QcjdabERmVklUUFhXS1BscVRkUWs2ZGg4NUpKcl84RUhqRW92dUotMl9xeGhhUmZUTkxKRUp0LWFQMjV6SUdKS0RRVldYSlAzM1d2NTN3MGpfT2JSeVhpQ3dIaEM5VEY5cnZqUDd2bnppbjA5SDNOSHc?oc=5"
+        }
+      ],
+      "query": "Krebs"
+    },
+    {
+      "id": "5505fc853eb8",
+      "title": "Sarah Kuttner: Moderatorin rechnet im April mit Krebs-OP - GALA.de",
+      "published": "2026-12-04T18:59:00+00:00",
+      "summary": "Sarah Kuttner: Moderatorin rechnet im April mit Krebs-OP&nbsp;&nbsp;GALA.de",
+      "sources": [
+        {
+          "name": "GALA.de",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5"
+        }
+      ],
+      "query": "Krebs"
+    },
+    {
+      "id": "6d62b1898b2a",
+      "title": "Krebs-Doku: Prinzessin Kate spricht über Krankheit und Familie - VOL.AT",
+      "published": "2026-12-04T18:12:34+00:00",
+      "summary": "Krebs-Doku: Prinzessin Kate spricht über Krankheit und Familie&nbsp;&nbsp;VOL.AT",
+      "sources": [
+        {
+          "name": "VOL.AT",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXhGMFJhb3VlUHhYQ2RlODJNd2o3SDMweHAtTklVYk5pX2xuMVBZM0RfU1VSNy1KZ21TVGowVHcyT1pyTFZteXpSUTZQSDM2TWZ2VHhRb2xYc1MwbExRcFBpZ2FQR2RGOU1XMnhvRzJNcXpacGwxaUw5eEZiZVdsbmEtZzR3SlJ6Yjk2UDhQMzBhZw?oc=5"
+        }
+      ],
+      "query": "Krebs"
+    },
+    {
+      "id": "e67332a0a35d",
+      "title": "Giro-Etappensieger ist an Krebs erkrankt - Blick",
+      "published": "2026-12-04T18:06:32+00:00",
+      "summary": "Giro-Etappensieger ist an Krebs erkrankt&nbsp;&nbsp;Blick",
+      "sources": [
+        {
+          "name": "Blick",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTZ6NWNQZ3FGZmRhOTVpREJiV0RHdTBicWpIUTJEVzR1c2J5S0U0UVZVaWdZMEYxMGRMbEI0LWV5QnVISk9IUE0wMWhHMjFzUEU3Zk1YSUtLcFlGdHlWUmNZREhGMW5JTDFUa2RvTWdMUm9UZDlQRVRDbVJNSFRJT1JhSXlabUFIZ1EtTzZNY3RQaVpiUXpMMTdBQVZVX28?oc=5"
+        }
+      ],
+      "query": "Krebs"
+    },
+    {
+      "id": "37ea3835393c",
+      "title": "Cannabisrauchen verursacht wahrscheinlich Krebs, sagt Krebsforschungsagentur der WHO - MarketScreener Schweiz",
+      "published": "2026-12-04T17:37:29+00:00",
+      "summary": "Cannabisrauchen verursacht wahrscheinlich Krebs, sagt Krebsforschungsagentur der WHO&nbsp;&nbsp;MarketScreener Schweiz",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPazNZNTdFMHFiNGxvRUFUaXEwVnRQV3U1MlNzMTNkRDVpa1hIWGFGeFdUVGZpY2ZCS1NiUnNRaVZxMWZfbEJTeUJEaDNONVlhTjVLVnR2Qy1WM1FaVEUtcDVoUkxySlhFSDNycnV1RFh1TGtCazA2UHNqNzgzdkIyODBWVzBMZG1ZYUlXS2ZtcEpjY1hLYmRXX2dWVGt2UWRVSGc3Smg4NFY1WjJnb2hQRVYxRlNtQXVmdGdlZnRSYVJqSDBqRGhReW56ZmRXb2E2Q2NNdTJNbFhJR1pxUVpYRDUxNA?oc=5"
+        }
+      ],
+      "query": "Krebs"
+    },
+    {
+      "id": "1cb160fd863c",
+      "title": "Das Rauchen von Cannabis verursacht wahrscheinlich Krebs, so die Forschungsagentur der WHO - TradingView",
+      "published": "2026-12-04T17:36:37+00:00",
+      "summary": "Das Rauchen von Cannabis verursacht wahrscheinlich Krebs, so die Forschungsagentur der WHO&nbsp;&nbsp;TradingView",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GQ1VCRURaZ0l1M2JsSFlicm1ScnhrWC1Xa3JkMlVqZGlSS2lsQmdUNDRDOWVWM2dpNUFDOGhTVkp0RXJmRlQzaHBUR21MaEY0eWpDMWszODhhQUhLYUluZjJDdFdFRUlKWVlHOUJuVlR4Z2lXWElr?oc=5"
+        }
+      ],
+      "query": "Krebs"
+    },
+    {
+      "id": "24a77212b553",
+      "title": "Das Rauchen von Cannabis verursacht wahrscheinlich Krebs, so die Forschungsagentur der WHO - TradingView",
+      "published": "2026-12-04T17:36:37+00:00",
+      "summary": "Das Rauchen von Cannabis verursacht wahrscheinlich Krebs, so die Forschungsagentur der WHO&nbsp;&nbsp;TradingView",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2YkhIaXl1VHR2NEFUQ1BfbnBqdTQwQTBLenJDSnJScVhGQnZYejV3cElVVzlfWGd4TVRXeGpsWWNONFliSkpJc3BWbzdiVzhBOGh2QWlaUkk1OTQ1WjREdmQ3Y3lNdzhpLTA5QlluT3BqeERfZFBWSQ?oc=5"
+        }
+      ],
+      "query": "Krebs"
+    },
+    {
+      "id": "381367d764bf",
+      "title": "Krebsstatistik: Wo in Deutschland Nachholbedarf besteht - FAZ",
+      "published": "2026-12-04T17:03:46+00:00",
+      "summary": "Krebsstatistik: Wo in Deutschland Nachholbedarf besteht&nbsp;&nbsp;FAZ",
+      "sources": [
+        {
+          "name": "FAZ",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjYwU1p3ZHBUTG55TDdydHpZUHZQMmhobDI4ck5jdDg4UURKWUZzLUl4OVNoZnpsaWoxcVdlZzV0eEJWTHZGdHlnMkgwcm9seUUxNUFrZFFnSUMyckhsQmtac1VSczNWa0VNUFEwYUpDYm16aGU4Q1h1N29WcjJfcC1NUV9ZMndIOUJhSHltRUxsNmlCeTlMRkZTeTd0LWlpakxiS2FlWXVZNi1HSWN5MGR4ckYzQQ?oc=5"
+        }
+      ],
+      "query": "Krebs"
+    },
+    {
+      "id": "40a08c0a2a5e",
+      "title": "„Angst, gesehen zu werden“: Anthony Carrigan über seine Alopezie, sein Versteckspiel und Metamorpho - SciFiScene",
+      "published": "2026-12-04T06:05:52+00:00",
+      "summary": "„Angst, gesehen zu werden“: Anthony Carrigan über seine Alopezie, sein Versteckspiel und Metamorpho&nbsp;&nbsp;SciFiScene",
+      "sources": [
+        {
+          "name": "SciFiScene",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5"
+        }
+      ],
+      "query": "Kreisrunder Haarausfall"
+    },
+    {
+      "id": "b8b0119e4ba3",
+      "title": "Allergien im Winter: Wenn es kalt wird, juckt’s? - Stuttgarter Nachrichten",
+      "published": "2026-12-02T14:13:26+00:00",
+      "summary": "Allergien im Winter: Wenn es kalt wird, juckt’s?&nbsp;&nbsp;Stuttgarter Nachrichten",
+      "sources": [
+        {
+          "name": "Stuttgarter Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTERGbnJWeDJLMFRJNVB1dDZxUTRwc25ybjlOMFRBNkVwM3NLeldyZzVhaHA0bUE3TTFEei02YkRJYWx4T2I2bEVNUDJTNUZtT28xRnFlQ0t0XzItVWkxdVlEU1NJSEdxMG5fOUhLaUNFcTFhRGdKdS1NQmIzSllqLUhxUDd3MTJla1pxd3Z2OVlRTmRqZnU1OXNqN3o1dVhUV2VvQW1DYw?oc=5"
+        }
+      ],
+      "query": "Kälteallergie"
+    },
+    {
+      "id": "1f90d66befbd",
+      "title": "AL-Amyloidose: Neue Immuntherapie auf dem Prüfstand - healthcare-in-europe.com",
+      "published": "2026-12-01T13:08:38+00:00",
+      "summary": "AL-Amyloidose: Neue Immuntherapie auf dem Prüfstand&nbsp;&nbsp;healthcare-in-europe.com",
+      "sources": [
+        {
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oRHZOQk1HOVd6YnNPc2NTT2ZEWjZndEVNT25ZMGtqaXlDUXkxc2ZJTVR6VnZkU0tQZDBrbW9WUXdvZVY0TWp0SUxDM3R1TmlnelhJTTllU2ZNNmJyYURxSndzWWNxOWFmQkRKRC1MMFdEdmg3SFFtX3BidzQxQQ?oc=5"
+        }
+      ],
+      "query": "Leichtketten-Amyloidose"
+    },
+    {
+      "id": "7d4332047cb3",
+      "title": "Reisen mit Kreta.de im TV Programm: 04.12. - 19:00 - Anixe+ - HÖRZU",
+      "published": "2026-12-04T07:37:18+00:00",
+      "summary": "Reisen mit Kreta.de im TV Programm: 04.12. - 19:00 - Anixe+&nbsp;&nbsp;HÖRZU",
+      "sources": [
+        {
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSldHbjNjTkNZTUl6XzB3dTBjWDJQRzl1OVlLM29SME9kUTkzU09qc3VVZExFTnVSdDRxa2t6ZWhMTHVTUnRzTWZOQjZncEVORlg0RGtqSEFqRjVDWnJpbGQ0U2NZS1ZGa084QVdsSU5kbVBFQVBPLXN0RHNvS2NwVDc3Y3NaelFHdkxyVUtZNEVvbzItUW1tLV9ReTh1Uk9MX1M3dFhlUnJ6MUFqWEtJ?oc=5"
+        }
+      ],
+      "query": "Lepra"
+    },
+    {
+      "id": "9c214275b0fe",
+      "title": "Seien Sie im Umgang mit Lepra nicht selbstzufrieden, auch wenn die Zahl der Neuerkrankungen stark zurückgegangen ist. - Vietnam.vn",
+      "published": "2026-12-04T05:20:37+00:00",
+      "summary": "Seien Sie im Umgang mit Lepra nicht selbstzufrieden, auch wenn die Zahl der Neuerkrankungen stark zurückgegangen ist.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVJ0Mmc0LURWdUNDdkNaLTE2UldWTDd0S1NuSGlvVV9ENEJEbUswbjhrU1JOODZPalFua2dRckM4YVpBXzJVLWp2c3p6b2V6SHhPMzU2ZkNfY1UzaHZmaURacS16TmxFUll6REJ1bGpNNXFoeFVxYS03S0d6R0hwQzVTOVoyeHlZSnNqWFRkdVgwMmN4N0NoTjdZSDdfeUpQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS2k5TmhlUFdYaUlPX1hieU1LU1FLUlZ5QVJqMVJSamxHd0JOZ0kya2E0TTBILWM0dFp2c1RTemlyUHBldS1VYVZBSjhicW9oR0FTMGVnd0R4N1U1XzVJNDl1YzZIX1FsdjJiZWs3WmpDclpYY2dnajJVLWFnVWJQVy0tbC1EbGR3SVE?oc=5"
         }
       ],
-      "query": "respiratorische Insuffizienz"
+      "query": "Lepra"
     },
     {
-      "id": "74b6326d5bbc",
-      "title": "Rettung von Neugeborenen mit Lungenblutung und hypoxisch bedingter Enzephalopathie nach der Geburt. - Vietnam.vn",
-      "published": "2026-11-30T11:10:34+00:00",
-      "summary": "Rettung von Neugeborenen mit Lungenblutung und hypoxisch bedingter Enzephalopathie nach der Geburt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c57f8cd579c6",
+      "title": "Der Mann erkrankte an Lepra, nachdem er fast zwei Jahre lang anhaltende Hautläsionen hatte. - Vietnam.vn",
+      "published": "2026-12-04T04:29:51+00:00",
+      "summary": "Der Mann erkrankte an Lepra, nachdem er fast zwei Jahre lang anhaltende Hautläsionen hatte.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNHRzdWZFYkR1NDBjOExfYk54d1J6NG84RzQ5c0tfRzA1YW4xajdtQUp2VHVzOUIwek5CQkJEanVFd0ZiSlU2UWVuZmg5ZmdleENLVE9qeHZteERWdmxCeHAwS1pnWmZHZHJxVkhJWnAxamYwemYzbjBtTXdoanFBZ25TOWxJNVZHRHB1WlJKTXRvZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2NHU2JjdFRDVGlibklTZklWMjJHSU1xaGF5b2hzcmg0T1hWbHEwX1pmZDl5emV2WE5FdHVEX2Y0ejJEWS1JUElkUktPYnZsRTVtU1VicU94aTMza2VVUVh5UmtLWkV1VE1SVG1KREJJMk45R21IQUZHMUVCQjVIRjJiWDQ0bm9fa0tfZjNiTU5qR3NPX3lkVU5Ucw?oc=5"
         }
       ],
-      "query": "respiratorische Insuffizienz"
+      "query": "Lepra"
     },
     {
-      "id": "08af80e72b0e",
-      "title": "Ein berührender, handgeschriebener Brief eines Vaters, dessen neugeborenes Kind von Ärzten gerettet wurde. - Vietnam.vn",
-      "published": "2026-11-30T08:13:45+00:00",
-      "summary": "Ein berührender, handgeschriebener Brief eines Vaters, dessen neugeborenes Kind von Ärzten gerettet wurde.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c398ac343704",
+      "title": "Ein Mann, der seit zwei Jahren einen Hautausschlag hatte, wurde nach zahlreichen Arztbesuchen mit Lepra diagnostiziert. - Vietnam.vn",
+      "published": "2026-12-04T02:33:25+00:00",
+      "summary": "Ein Mann, der seit zwei Jahren einen Hautausschlag hatte, wurde nach zahlreichen Arztbesuchen mit Lepra diagnostiziert.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1pvaFFxR09wRFNFSVZ0SlMwQVBvcWNrYWcyMVFrcElIRjVYUG9ra2tZclRhR3RFS2RqSU52N3VucWtRek9YdkIteUZYUXp3V1Vra09TWW01ZDBLNHMzaHdOWWFuZWpZOGJpVzE0bWtXbUV0VU1nSFZZdU9yc2xGRk5CaXdTeXdDVElzMU5tRmk1ZVhva3FvclA3dw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHByeDVUUDN6MjhoVG5SQVhwbF9LX2xKZzhuZzBQX0Z1ZFB0VC1rNXhTZlBZMXRCUVhDaHVZYXhoNWhBRUg5bVRGLWt5QVVpbUlHRkhrOW5wclpmRV9uM2VteEprLWhLSzhlZmxWZHpieTgwaE5DT2NjWnUyWjhlWUkycWF6cFlha0RUZHpScE5aLTdTdnpnRjZaZDRvajdy?oc=5"
         }
       ],
-      "query": "respiratorische Insuffizienz"
+      "query": "Lepra"
     },
     {
-      "id": "189e52493dae",
-      "title": "Den \"Tapferkeitsmantel\" ablegen: Ehemalige Krebspatientin setzt sich für andere Patienten ein - SWR",
-      "published": "2026-12-03T19:00:00+00:00",
-      "summary": "Den \"Tapferkeitsmantel\" ablegen: Ehemalige Krebspatientin setzt sich für andere Patienten ein&nbsp;&nbsp;SWR",
+      "id": "fc9bfd0c14e1",
+      "title": "Lepra ist nicht vollständig \"verschwunden\" und wird leicht mit Dermatitis verwechselt. - Vietnam.vn",
+      "published": "2026-12-03T08:51:31+00:00",
+      "summary": "Lepra ist nicht vollständig \"verschwunden\" und wird leicht mit Dermatitis verwechselt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM21QS1VCU2xsbXFCMjY1cExxbmtsOGFHYWdIeUhlR003RGhndDZoR0dHV2RZTlpnUmlsU2Q2RTV1eWs5VkR5VW4tZW9XS2t0VWlpVS13M1lBQmxldGREU01kRUx2Q0VRMDVQLTFpRWYyN1dXa3JRSDl1SEJETzdiRUhGQWlOVnVOYnozOE96RUo3VVdPNjhOS05waS1ZdFgtMkh5M3RLbmhrR0Y2R3VZcENHVXZhZGo1NXVIdTBkR1JVWG4t?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5"
         }
       ],
-      "query": "schwarzer Hautkrebs"
+      "query": "Lepra"
     },
     {
-      "id": "cf5bde69def5",
-      "title": "Überraschung bei Promi-Tischtennis-WM: ProSieben holt Karl Lauterbach an die Platte - Berliner Morgenpost",
-      "published": "2026-12-02T15:13:42+00:00",
-      "summary": "Überraschung bei Promi-Tischtennis-WM: ProSieben holt Karl Lauterbach an die Platte&nbsp;&nbsp;Berliner Morgenpost",
+      "id": "67862e5c3354",
+      "title": "Diese scheinbar harmlosen roten Flecken oder Beulen sind Zeichen der Angst, vergessen zu werden. - Vietnam.vn",
+      "published": "2026-12-03T04:42:17+00:00",
+      "summary": "Diese scheinbar harmlosen roten Flecken oder Beulen sind Zeichen der Angst, vergessen zu werden.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQmtrUWxHUkRSZlNUcmVKRHA0V194MVVwMC1lMUhBLUozM3NkRTgyLVB4VEtOZXJjQTA5Z013Ti1nZ18teWo5a0RteWo2T2xabFc0TktHMThzYUFrZXBMMXp3cW5PNXd0b2thR1VEX0ZNZHhDOFNQN2JmVC0zbkZlWV94bzJGemRoN1pUUzVWVVRPRzVCWU84MjhJWEhEamdPOTk4WGZWX1NDS19LT1JicHNtVmxkcGk2eWpPQ1B3Wm1NblZoOWR2Qy14NVl2UndkZWp4OTdFVQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2E4UkV4aXNiQU50eUs2ZFg5UzFSSzk5c0VoQnZVYUZJNWM3QmpleTR5UkYxUWlWdFFFSVV6RWFjbWQ1V1drU0NTd3JYWHROMjFiMnFqMnZGTlBPcW9QcVNReWcxSFhCZVc5aURZTFRIcncyQTU4VDBhLUhvUVR4dWNCdEx5a0F4VHVPRmpTWmRZWEpDTU4yWTdpQm5SamtNODNxQV93?oc=5"
         }
       ],
-      "query": "schwarzer Hautkrebs"
+      "query": "Lepra"
     },
     {
-      "id": "3e6de6e21806",
-      "title": "Jeanette Hain und Sohn Jonas über gemeinsame Auftritte: „Es gibt ein paar Ideen“ - Berliner Morgenpost",
-      "published": "2026-12-01T16:00:00+00:00",
-      "summary": "Jeanette Hain und Sohn Jonas über gemeinsame Auftritte: „Es gibt ein paar Ideen“&nbsp;&nbsp;Berliner Morgenpost",
+      "id": "3ec037333433",
+      "title": "Die Lepra wurde zwei Jahre nach dem Auftreten roter Flecken auf der Haut diagnostiziert. - Vietnam.vn",
+      "published": "2026-12-03T02:45:13+00:00",
+      "summary": "Die Lepra wurde zwei Jahre nach dem Auftreten roter Flecken auf der Haut diagnostiziert.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVZ1RGJhc0V5VDRjT2tqUXdoeVFNX21fRW12Tmg3bTV5MkotTklGT090RHlZRHFiNXFJVmExZW9wRXZ3cnFPRTc4ZTJxT2RNTk1KQzlDZnNxUHFIeGtyX3Q0cl9qbEIzd1AyTmF3SmhtdDNrOE44OEI1Vmx4eXVRTnBHRmNXNnpSWktDNDUxdFBwdGxhZ1Z5dW1YZWxEcThzSTB3M0dB?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjZrTkpxSEJGVDNNNGNROENzYWdOeUFqMXZ4Um1PcnZIWGE5NkRxSWtwT0g1RV93TW53Q3U4REU1czk5QXFJZUY3LVdLcDhuYkpBSkdrLWs3YlNVNmlPVU9oampfZUxhTWNzdWo5c0s5bGNkOEI3c1kyY1FNX3lVbDJzbkFVdmVHOEtsQw?oc=5"
         }
       ],
-      "query": "schwarzer Hautkrebs"
+      "query": "Lepra"
     },
     {
-      "id": "44f6e22ad34f",
-      "title": "Jonas Deichmann startet Weltumrundung: „Alle Zutaten eines großen Abenteuers“ - Berliner Morgenpost",
-      "published": "2026-11-30T15:00:00+00:00",
-      "summary": "Jonas Deichmann startet Weltumrundung: „Alle Zutaten eines großen Abenteuers“&nbsp;&nbsp;Berliner Morgenpost",
+      "id": "38eac381422f",
+      "title": "Gesundheit: Landesfachstelle für Demenz soll 2027 in Regelbetrieb gehen - STERN.de",
+      "published": "2026-12-03T03:00:08+00:00",
+      "summary": "Gesundheit: Landesfachstelle für Demenz soll 2027 in Regelbetrieb gehen&nbsp;&nbsp;STERN.de",
       "sources": [
         {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSURqclAxUjVXU1F5SVNOYVc5RnoyZU8xSm5oazRaYzdmX3BWSkFzcU5ZZ0luVkJXdFRHYVdhcDUxY2d5Q1BaTTFNRjJydEx2bUxaRFJzeFBWWXpfaWYxNXBUcTJ6bEZUWktuSGNxS0ZRaTR3UUtXZHhfVzVfdWVIeTNJc3h4SmZqckpVWWNOQ3E3UFAxbE1DLXU1T3lwRVpGcGZmakdib1VuSkd3UGF0N0VTN1RRYnA1T0Z3b1JubFd3bkt3YXFoZWxR?oc=5"
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXFuTUVyNHlucWpBMmVyWTkyQ24zNjlpdDM1aGNZSkNRcEVGN2NVQnNPNVplX3c3RzdyLV9lYUhndlNNalZxMkJZaEx4MjRoc2JZYnd4cHdIVnlFanlmNkNRZHVteExBR3ZEc2RGX1ZuVGZtQTR4N1c4TG1vc0pFQ1I2cG5Ham50a3Jxc0VmZTZuM3ZRUy10R1RiRHo1MkVxMGpma0lqM2cxMV9EUEphbkdRZ1JFN3hkQy04RUJTcEJxT3M2elQwa05YUnJSOXM3NGc?oc=5"
         }
       ],
-      "query": "schwarzer Hautkrebs"
+      "query": "Lewy-Körperchen-Demenz"
     },
     {
-      "id": "14d96a78c779",
-      "title": "Eckart von Hirschhausen: „Demenz-Risiko lässt sich fast um die Hälfte reduzieren“ - Berliner Morgenpost",
-      "published": "2026-11-29T12:00:00+00:00",
-      "summary": "Eckart von Hirschhausen: „Demenz-Risiko lässt sich fast um die Hälfte reduzieren“&nbsp;&nbsp;Berliner Morgenpost",
+      "id": "dfb884ea3aca",
+      "title": "Alzheimer-Biomarker könnten Krankheitsverlauf bei Lewy-Körperchen-Demenz erklären - Biermann Medizin",
+      "published": "2026-12-02T16:02:08+00:00",
+      "summary": "Alzheimer-Biomarker könnten Krankheitsverlauf bei Lewy-Körperchen-Demenz erklären&nbsp;&nbsp;Biermann Medizin",
       "sources": [
         {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJIMk1JU2ZUOFhNN2VXeDlhaEE1Nk5MTGZ5OGhEVVZPMkgyd0E2ck5Pa1pFQVRiUGJvU2Zrem4xbzhqR1lmRVFsMXBjR2ZhWFpxNUx2SnFiSVFxME56S2p1cmZEbzExcWcwNzVjOGFyOUIwSEpqTUxRaS1Vc0xxNUtYWGxUX3FvR0tFdlkyaEZENU8tQWxJWVY2bS1UTUR1OXFjV0FidnRTSFNsdEZkLVhqaHAyZDdQbTNzSA?oc=5"
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0NBaWpvU3J2RFJEVXI3Qm1FS18zTll3ZHVwZkhobFNidjYwWElyU0ZZNk9zYm5ZNGs2ckdrUjloU1NMNkt2em4xTGFNZV9mdjVDZjVtNVlCeWZnYk1VVXZ4M1lEdVdJNENpd3Rrc25tSUU0Vnl5U0ZBdGxlQ1VBNkZ6ekhsYk9sM1FqWFJMYnd3SUc5bXhCQzZLYjdmTTQ1YjUxWV9YT1dKeVpRYjBZLVpLbw?oc=5"
         }
       ],
-      "query": "schwarzer Hautkrebs"
+      "query": "Lewy-Körperchen-Demenz"
     },
     {
-      "id": "77f6ec8229a7",
-      "title": "Heino Ferch über das Altern: „Ich versuche, die Zeit bestmöglich zu nutzen“ - Berliner Morgenpost",
-      "published": "2026-11-28T12:00:00+00:00",
-      "summary": "Heino Ferch über das Altern: „Ich versuche, die Zeit bestmöglich zu nutzen“&nbsp;&nbsp;Berliner Morgenpost",
+      "id": "66eec17425f7",
+      "title": "US-Radiomoderatorin Diane Rehm macht seltene Krebsdiagnose öffentlich und erwägt einen assistierten Tod - KarloBag.eu",
+      "published": "2026-12-03T07:06:36+00:00",
+      "summary": "US-Radiomoderatorin Diane Rehm macht seltene Krebsdiagnose öffentlich und erwägt einen assistierten Tod&nbsp;&nbsp;KarloBag.eu",
       "sources": [
         {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMkd0T2l6X3prc0VlVklEa2JKek5ZcU44YVdCbzNLd051T2FtcVBSdDBFSEJlb1BNN0dGaGN3dW9VMDBBOEpVU0dfT2pmMFFuWTQwSmNPLWxvSXpOUzhDdUhkbHZTRWtENXhueGl5aWdCQjAxUmN4aHJZcEZPM1VNYzRrNkNHNExrS2Jhb2MzbHdWRW1VYnBlVk5HMmVZUURwRjJ2c2VfY2VVVVdjZEJPa1FnejgzZkNLeTQtYWpSbnFIQ2I4ZDNsUWVORQ?oc=5"
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkxNdmFCTHRtWlU5b2oyZ3ozVWN0dHFicHd4YUl0WHpkU0FISGx5Z2ppNWVBWDJSZHNvSnNVSzRwVHNJOEpITkxGOElTVXB1XzNQak5OMWpwSGZzZXpzb09KNTRuUTA1cEMzS1JUcDMtQloxWDI1LVRiU0NhYmp4TDlZMUJUMDJNbEtpb3lPcDlKSjN3QnE5QUtZN0lGOTY1Y0xLaHRiRXFoaG5UWjYyZU9zcmRfYTlPazNLOWRWX2w?oc=5"
         }
       ],
-      "query": "schwarzer Hautkrebs"
+      "query": "Liposarkom"
     },
     {
-      "id": "d66095c952b5",
-      "title": "Moritz Bleibtreu über die Liebe: „Am Ende möglicherweise die Lösung für alles“ - Berliner Morgenpost",
-      "published": "2026-11-27T16:00:00+00:00",
-      "summary": "Moritz Bleibtreu über die Liebe: „Am Ende möglicherweise die Lösung für alles“&nbsp;&nbsp;Berliner Morgenpost",
+      "id": "9752763a95cd",
+      "title": "Medical Detectives på Vox Germany inatt 02:00 - TV.nu",
+      "published": "2026-12-04T10:38:15+00:00",
+      "summary": "Medical Detectives på Vox Germany inatt 02:00&nbsp;&nbsp;TV.nu",
       "sources": [
         {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2c1eS11ZWdCc1E4bndzUGt4ZG1oM2ZzVjd4dTZxY0xfRnpTMjgxZDdqdUZtOTVRT2tSNTQxMTZDcEFscTBXbGJSbncydEhYcGpKclVGLUVvWndfUHBhNmdGaldrVzJkLXA0MEl1NVhrOVBrckZtc1N5NkFBc1dmX3JoM0dSRnlYNG5uMzkxUm1teHJEWFVOMTBIclZoV2RCN3JrUXA0cmVDWGZhV3pyNy1INmJaQWM?oc=5"
+          "name": "TV.nu",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ESVZKUnZDVTJteGR2Nm5lMjJEaDVwdGZZV0tvMTlDNlU4UWpYQmo1d0xINmg1TXlXRWprVUNwZEVId3dYUTN2RE5GSQ?oc=5"
         }
       ],
-      "query": "schwarzer Hautkrebs"
+      "query": "Loch im Herzen"
     },
     {
-      "id": "faceedbf401a",
-      "title": "Stammzellen - Liv Hospital",
-      "published": "2026-12-04T09:23:44+00:00",
-      "summary": "Stammzellen&nbsp;&nbsp;Liv Hospital",
+      "id": "cd9fd6cbbda4",
+      "title": "Medical Detectives - Geheimnisse der Gerichtsmedizin - Heute",
+      "published": "2026-12-01T05:22:17+00:00",
+      "summary": "Medical Detectives - Geheimnisse der Gerichtsmedizin&nbsp;&nbsp;Heute",
       "sources": [
         {
-          "name": "Liv Hospital",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80NnktNzhXNkdpSUhEeGFhejB2QlZHcXJfYmI4enhjYldOQjNXQVVHRW1TakdPMVFjaVp3bFI3b0VFX1lDNGtRMk01ZklGZWd4czh6bA?oc=5"
+          "name": "Heute",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZDhmTnZDQnQxbVFMOU1aQ1ktRHZ4Qng1Ti1HRWM5bndiWW9SMjFLZ0lTUm9ZaE44OFpDTXlJc2dTS0labkVld1MtYVQ5bmMwcnRzUnU0MWhBdzZBSXA4MGFsMS14LTkzWFBzOGdDNU5KYnU5WmV0cjNMTFc0dWRxUGlfMG94STEzSDVoSk1tVTZ5cHlJc1h0Rw?oc=5"
         }
       ],
-      "query": "spinozerebelläre Ataxie"
+      "query": "Loch im Herzen"
+    },
+    {
+      "id": "09cb89bd096a",
+      "title": "Postakute Infektionssyndrome sind unabhängig vom Erreger - medonline",
+      "published": "2026-12-04T17:03:00+00:00",
+      "summary": "Postakute Infektionssyndrome sind unabhängig vom Erreger&nbsp;&nbsp;medonline",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODdITEtJaGF1RU1CbWsyVGtPeVoyQVFhbldPTEhPWkFHT1FjMEd0N3hCRWppNWsyYVlpcFh2R21TSGV2TW1nTlQ1U25fOXdnNzdmTHJKbnZiMDNYMzNFalZjRExDUEFUUmd4RmJLc18zMVM1ZFh1OVdjM1VDd3lzZWxXcnB3ZEIwd0Q4UFVhQVZlbmEyTUtkeW13WTB0SUl4NERoWG93?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "e0ffca033b9a",
+      "title": "DGN One | Artikel Details - DGN One",
+      "published": "2026-12-04T17:00:38+00:00",
+      "summary": "DGN One | Artikel Details&nbsp;&nbsp;DGN One",
+      "sources": [
+        {
+          "name": "DGN One",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNblYyWDBhMVFfbHVNeHZiSk9VaXBCUTd3TjFXT0RJMVRkOUNRTGNuaHV1dDRaNkZXNFdvVTVoZ2hBSVZyWWlwSEhWOExmZGFGbm5IaEVCcW5GLWtlWTNDNnZ5eDcwNGpGN19kdEU5dmgxMTBUSEU3WnV4TzgzNFkxSHdIWndYbmlncE44M08wLTBlUHVsU1Z1dWk3UzVXcnRXVWVCcTlSMXZrMDh3X0NnUFZuZGpwWXdVYVdrdy1JMUN3b0pGNlF0emdadw?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "db1c6e0af504",
+      "title": "COVID-Booster enthalten kein HIV – das Gerücht kursiert seit 2021 - Mimikama",
+      "published": "2026-12-04T16:49:18+00:00",
+      "summary": "COVID-Booster enthalten kein HIV – das Gerücht kursiert seit 2021&nbsp;&nbsp;Mimikama",
+      "sources": [
+        {
+          "name": "Mimikama",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJZTNhQV9yb0VpRjJob1NmVnYyQkc0S0Zib0todjBvY3I4OTlHRHlqZWl3TWhYSElVTkh0SDRnYklSeGhZbkstRVFteVlCc2g0a2R2TlFJUW42LW5Danlrd3dxdkItNk81MVJ5ZzJ6ckx1WDBvQ2NXMQ?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "6a3f9db59aeb",
+      "title": "In nur einer Woche: RSV-Fälle in Luxemburg mehr als verdoppelt - Luxemburger Wort",
+      "published": "2026-12-04T11:00:00+00:00",
+      "summary": "In nur einer Woche: RSV-Fälle in Luxemburg mehr als verdoppelt&nbsp;&nbsp;Luxemburger Wort",
+      "sources": [
+        {
+          "name": "Luxemburger Wort",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOGFrYnhjWDJVTWxtX1NQVVJVVk5qSWE3MmpWc2tXb0xYMEwyU3pkYWZWYmRfX2hEbWYxelZWM0FVQVdRUGFvWVZ3Vk4tWU5Ub1FNX2FqcHJNN2x2ZGMybmpfMF9ZWmpCX3lhM09ONE5zU1BSQUxTWkduVnpEWE1oQW9zc0ZzVjZyVGxBTnFzUVBlNXNFVDl2WFRaRFhTb3ZIX29KY01EekFKcU4tQzRuVENuVXQ0UlJiSXA1WQ?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "e575205be20b",
+      "title": "Bild \"Luxusproblem…\" - Fotoblog Wizany auf SN.at - Salzburger Nachrichten",
+      "published": "2026-12-04T10:37:04+00:00",
+      "summary": "Bild \"Luxusproblem…\" - Fotoblog Wizany auf SN.at&nbsp;&nbsp;Salzburger Nachrichten",
+      "sources": [
+        {
+          "name": "Salzburger Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsLVljZG5Kb0ZhbzJvWDhFRkdadHAtZXluYWNrN25VdmJjMGpkdnNkVExNaTdpNWcwVFl0VWFJaU55VFd5MjZqNXc1cmwwbjl1OHNJeHJwVkZMVUEwTFdCM2ZQNnRIN3BSYzVR?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "81219cb01e16",
+      "title": "Post-Covid und ME/CFS: Warum Betroffene in Marburg lange Wege zur Hilfe haben - Mittelhessen",
+      "published": "2026-12-04T10:00:00+00:00",
+      "summary": "Post-Covid und ME/CFS: Warum Betroffene in Marburg lange Wege zur Hilfe haben&nbsp;&nbsp;Mittelhessen",
+      "sources": [
+        {
+          "name": "Mittelhessen",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVy1hS1lWTDhTSzJSX01pSGluamJKSllRblNBZm5lanN1Y3ZlYWFBalhUYzVPUWhKNWtuUk5MOXlnYmJ0b0xaNkVodDFGTnJ2MjJPMHFBWjlKN0g0NFFYa0FmaVgzLUpHNmhYbC1IdHVwZERNdkxRTEkySDZ4T00xQmZXZ3RDODFCVEY2NHZXLXhmcXBLR2RLRFlUMFg2SUNBMjNSQi00Y3B2eTJYZXB0NXVHelRSVjNONE1RdXJzMVNwVVpCaHYyaEZTVW1ENmNIbXJGRTVkVUVWLWVseGprbTF5VzhFSXJl?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "791b1b19d4fe",
+      "title": "Hospital at Home – Lieber zu Hause krank als im Spital? - SRF",
+      "published": "2026-12-04T09:56:42+00:00",
+      "summary": "Hospital at Home – Lieber zu Hause krank als im Spital?&nbsp;&nbsp;SRF",
+      "sources": [
+        {
+          "name": "SRF",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZ3J1eWhiRUY3VmZSSEtRUjlXN054RzJ5RHpUbVFRellzeC1vQ0taRW1zZ2hZVGRNRXh4NlpIWXF2SmxjcHRxc2R4SEstSXk3eTJ5cm1CUHN0Sjg3d1FGY2ZuTktmVVhPUDRmVHZVQklVdU8zT0lKQXgwelpZSl9WWE1kYjVJRDVHcW8wVkNycXdrSkUtMWtjZ1RMQmEtQWV4NjZ5MHEtdm1La1hST2x3R0RaazhXT0xGSG5IaW5WcVZOejd0eENNNDJ2Wl9pRW04ZWxJQVpHWWdCSlVueUJkYk05NGJwMWRTNGQ1MFFPbHB0eXd1Wk1VOHptaw?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "8b09f0c92303",
+      "title": "Neues Album: Helene Fischer zeigt mit „Wir“ eine neue Weiblichkeit - General-Anzeiger Bonn",
+      "published": "2026-12-04T08:30:00+00:00",
+      "summary": "Neues Album: Helene Fischer zeigt mit „Wir“ eine neue Weiblichkeit&nbsp;&nbsp;General-Anzeiger Bonn",
+      "sources": [
+        {
+          "name": "General-Anzeiger Bonn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWUY2QUNMRWRidkFoZE1kUGEtT0ZTS1FsaFJWQ0RHX2I2TDJUR2hOY3RqS0JfY0d2bDdtMnRpUW0wY2VtMllSNldVdWRwaHdMUkFrNmtlb2NRRWNjTGRNdXlmNzF0ekVtUmhVZGxTSExObTQ3ZXpTOUlxVXNpUWRCbUhZQmVra2FELTd3dV94MTJrWVlwdTVjQg?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "6c0d54c429e5",
+      "title": "Gelöschte Bewertungen werden angezeigt – und bei kleinen Profilen wird das zum Problem - Anwalt.de",
+      "published": "2026-12-04T06:45:22+00:00",
+      "summary": "Gelöschte Bewertungen werden angezeigt – und bei kleinen Profilen wird das zum Problem&nbsp;&nbsp;Anwalt.de",
+      "sources": [
+        {
+          "name": "Anwalt.de",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRkR3Q19CZ1QxR01JemNfeUZoUlAtVzNCVE5JaTdCLXBjZ3RhclZjWHlhS1FWLUpQdHVtWW5RQ0tSTS1Zcjk5RndEWlZnZHYtU013S0FaSnFpcXY1d2FKZV9hLXo3Rko3ai1aQnVrWUlxWV9lSE4yTWI0VGdHTll2VVpMUkFhRWlNYWZPUFJVYU9ORmRTaFZmVWhxRFl2d1d5OWUyalVEOW85cF95QmY5cktWdmtLSGNKdHVoR3d1c0dENkNWUmd0WmJabw?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "5daf95849ebf",
+      "title": "COVID-19-Impfpflicht: Ein Urteil mit Signalwirkung - Medscape",
+      "published": "2026-12-04T05:28:54+00:00",
+      "summary": "COVID-19-Impfpflicht: Ein Urteil mit Signalwirkung&nbsp;&nbsp;Medscape",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3lxcExhTHJ5NkZaaGJRX3VMVUVPWEdkZXFMRklVa2E0Vy1rN0c5RFc0aHdDYXllMWxrclVkMC1yY25IZDhaZE5GaVFKYlJRbGFOaUk3c1NKNVFUREZfQ1FPY2ZCU29kLTA0dWlsN0hQQWxuNlpyTUJOcUp0WTNEWVlIM2FNZE1tUHUyaklocmtHeEJqUG9hdlhfcTVkM01hUmtxcHJOWG1fV3FTRDNmaVZaaw?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "6b15272d05c4",
+      "title": "Zoetis Aktie: Erster Lyme-Impfstoff für Pferde lizenziert - Börse Express",
+      "published": "2026-12-01T03:57:09+00:00",
+      "summary": "Zoetis Aktie: Erster Lyme-Impfstoff für Pferde lizenziert&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWt3TFNZY2RrMmZDVXJkRHNpblcyZ3Q2blB5ZllVOFhhbDBFUXdwYVZEYkVtdDdmSFNkai1oYlQ2Mjhnc3dncGV3N243VXZmd1R1Y0pzOGJ3SEdSclBRUDhsbVNmd0JYVHhiRE45b1dYQ1o2TzlDQm83cm9NUFR1NlQybFdKSkhEZHBRQlQySXJELU82ci1KWThWOHVXZmMwc3lNRTNXTzAxUEtIVWc?oc=5"
+        }
+      ],
+      "query": "Lyme-Borreliose"
+    },
+    {
+      "id": "fac2c0b1ede0",
+      "title": "Vom Zeckenstich zur Fleischallergie: Wissenschaftler erforschen den rätselhaften Zusammenhang - Frankfurter Rundschau",
+      "published": "2026-11-30T20:00:38+00:00",
+      "summary": "Vom Zeckenstich zur Fleischallergie: Wissenschaftler erforschen den rätselhaften Zusammenhang&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZVhqdFVwR0hHS29uOVpWcDI2QXZNNGpfWWpPbGhtWHFWMS13RWNsQjNES3JRWnMtaTBZWmNtY0xVemlFXzl0VWU3NkNfQUJiRTNMWWwxNkY0aC1oQ3BHaW4zM0hicE5naFV1Vm90MEsxUWp2S3hCMzVrMjdySlFiWWd4cXpmZy0za1h3azlyS292dmpjSFZKWEg2Sm1kOTd4TDNZSFc4NUR1SXRpZlFQWEVzZkNwczNqX2RMNkpJTmstM1AzTk1naHJMdXZLM2t5?oc=5"
+        }
+      ],
+      "query": "Lyme-Borreliose"
+    },
+    {
+      "id": "db4ca7daad5e",
+      "title": "Vertrag von Valneva mit dem Pentagon beseitigt eine Unsicherheit - MarketScreener Schweiz",
+      "published": "2026-11-30T09:30:22+00:00",
+      "summary": "Vertrag von Valneva mit dem Pentagon beseitigt eine Unsicherheit&nbsp;&nbsp;MarketScreener Schweiz",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdXk2ZzFwSUJRRXZoaWplNm9KcG02c1dveHN2RzM1bm5WTmNZdVRiVjFGMFZzYUNJWS1RMHhQZ2wzY2NJVTBaNFA4STRGMWUxMGhVQkJjOHotcHl4dVRFMkxlU1RvTUV1LVA1eUlYYmhpYzUxSm80LXd5ZndYNnAxLWg0TVFHTkd3aDlVT0RPcUV2NFlza0g0ZU5ZeHV4aFJiNnNfUWkxWkpMMFllMkhFOEZVMkkyUzB4bXVUemJDbVhEYV9HT3UtN1JB?oc=5"
+        }
+      ],
+      "query": "Lyme-Borreliose"
+    },
+    {
+      "id": "2449034daff8",
+      "title": "Bella Hadid spricht über den Druck, dem Modeln ausgesetzt ist, und über ihre gesundheitlichen Probleme nach ihrem Cover-Fotoshooting für Harper's Bazaar. - Vietnam.vn",
+      "published": "2026-11-29T09:55:06+00:00",
+      "summary": "Bella Hadid spricht über den Druck, dem Modeln ausgesetzt ist, und über ihre gesundheitlichen Probleme nach ihrem Cover-Fotoshooting für Harper's Bazaar.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUThhdzRTbXZaRGlHNDJndGlCdXJCaEZpeXhkLTQwcW1xb2tlamhXQzNDMmFtSHk4X1JyYldock9TdjdRdF9LUHJDZi1Fb3FUV2pfTWloeHdFZkItNEFSUDEwY3VtcHFLblpoOEtHWU5lbE1odVF3VjZtTTM3cUluSWFWV1liRGV2bkhlUWdUS2V6RmcwQldPVlJhZm9mc3AzdGw4WmxSekZqdmZQLV9WRkdXUDlGTTFwc2c?oc=5"
+        }
+      ],
+      "query": "Lyme-Borreliose"
+    },
+    {
+      "id": "906c68e4a742",
+      "title": "Linie 811: Busverbindung Mals-Müstair gesichert 2027 - italien.news",
+      "published": "2026-12-04T13:31:38+00:00",
+      "summary": "Linie 811: Busverbindung Mals-Müstair gesichert 2027&nbsp;&nbsp;italien.news",
+      "sources": [
+        {
+          "name": "italien.news",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2dudDZjZW8wYUVBVnlWeEpiaGVlSk52QndoUExhQTIxQnY1RmtySkVhaXVGMFBPZGJyRW9nLWx0U3QyTDI5QzFRcUE0emVBSFpfbUJ1dXp4YnlmZGhfZFhTNFVKTllYTG01RWZ3c0ZFMVVMNkwtMnhoX1Z5bTIwaW9GdnBDUkN5QUpGeXpDQ0pQWnVy?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "064e5323b8e9",
+      "title": "Linie 811: Busverbindung Mals–Müstair auch 2027 gesichert - Südtirol News",
+      "published": "2026-12-04T13:19:30+00:00",
+      "summary": "Linie 811: Busverbindung Mals–Müstair auch 2027 gesichert&nbsp;&nbsp;Südtirol News",
+      "sources": [
+        {
+          "name": "Südtirol News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3FwRW1ZRkRnejFwcUpqaHpuQThETVg0ZUpvSVk2eVJMNjZ6cVF3em5sOVNoMGxpU2s5WmpTM2hpZ1dNT0pfbzhibGRxSlJUUy1wcl9qcjY1YmhRbVhvNERNVVZhSGFQVERrbDBMbXlmcTJXUWVMSDdESXZkRzlMbzRMNGdCaVFVUWtGZ0hnSE52N1cxRzVZNF9B?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "35f374cdbddd",
+      "title": "50 Jahre inklusive Bildung: “Ich bin einzigartig. So wie du.” - Südtirol News",
+      "published": "2026-12-03T12:01:25+00:00",
+      "summary": "50 Jahre inklusive Bildung: “Ich bin einzigartig. So wie du.”&nbsp;&nbsp;Südtirol News",
+      "sources": [
+        {
+          "name": "Südtirol News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemllNzlZY2o2NHlOV09BeUJlSXgtN0docW9Uam5FNThfSHItby1lNGFHaXZ1YUN1a0xzYU9IdlVBWkIySWQ1cWhQLWg5VmR0VEdFTF9JTnlObXphbVhwaTBwdTl5ZFh6LXliQmpfWXpXd0NXbEtPNFhKc2Y1WmJSNi1jcFAtVlplS1hCNWk4bENiTnZRTFR3NDZWNWlXMG5GZ0hoOUtVMFo?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "70bf9eeb4aad",
+      "title": "Kultur - Eine besondere Erinnerung an Karl Plattner - der Vinschger",
+      "published": "2026-12-01T11:20:00+00:00",
+      "summary": "Kultur - Eine besondere Erinnerung an Karl Plattner&nbsp;&nbsp;der Vinschger",
+      "sources": [
+        {
+          "name": "der Vinschger",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFBlY25NbUxRSkw5NkJicmVFa1dlemNYOXVuOW40QjFaaHZPb2tUblo0WVZ1MmFydV9VODZld0ZUQ0d4SXVmYVNpcmxnVTRTS25SUm5hekMtSjhWdk1iRUV0bnlKTUV0a3BHNC1oLWoyZkJWZmI1aWlrazhFUHd0YnZPZkhTVGZrcG9SZjlSQQ?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "60394c0643c9",
+      "title": "Sport - Bezirkspräsidentin besucht Sportoberschule - der Vinschger",
+      "published": "2026-12-01T11:20:00+00:00",
+      "summary": "Sport - Bezirkspräsidentin besucht Sportoberschule&nbsp;&nbsp;der Vinschger",
+      "sources": [
+        {
+          "name": "der Vinschger",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHVwbVJXNnNzQkhsUFZQS0NvT2x4aEFEdUtRT1Y0M3MzbGZXRXVESTBSSFF5VTU4bE5WZktVY1RnMnVfT2xnS0g4aXFMZHJEcVdJZ2cwUjh6azVJR0lCblNmS2taSmZDUzA5Zm9obFNabDBqMksweE1Qb25fNjl0Q1ZQTVFSWUgtYWYtZk1Vcw?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "04f6364a937e",
+      "title": "Die Schau \"Hexenwahn – Glaube. Macht. Angst.“ beleuchtet vom 5. Dezember bis 28. Februar anhand von über 100 Exponaten die historischen, sozialen und theologischen Hintergründe. - HAZ",
+      "published": "2026-11-30T16:23:55+00:00",
+      "summary": "Die Schau \"Hexenwahn – Glaube. Macht. Angst.“ beleuchtet vom 5. Dezember bis 28. Februar anhand von über 100 Exponaten die historischen, sozialen und theologischen Hintergründe.&nbsp;&nbsp;HAZ",
+      "sources": [
+        {
+          "name": "HAZ",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOaU9mYUh6eFM4VDJNTHkzTk55NHdhYTdwWVlCMFIydnRqLWFMdkRzcVBCRDNEdFQtYmtBVHJXR19haVJSVDJyTmVqeENYUERJd0JuYnMtaDVFRmswb0RQeEFwUTVGVENDT2pDVnBGNVNrc1ZYRF92UnhuVC11QzZTN2lqSEt2VDgtQTUzeGY2anRHNWtFTkZ1Q1NmSWNZUlBodDQ3OHNWWEZYUHBnMFlfSTdQb0NFdFFxTjFPVnZ5YUpPNFZvaDV6c2QwbUNfWGQ0RFpoM3pacmEzUGdxNTJWaUk3QXJMaFdzNUdpa1BTVWtoTkZ0U2lj?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "45339084f553",
+      "title": "24-Stunden-Streik im Zugverkehr: Auch Südtirol betroffen - Unsertirol24",
+      "published": "2026-11-30T12:37:00+00:00",
+      "summary": "24-Stunden-Streik im Zugverkehr: Auch Südtirol betroffen&nbsp;&nbsp;Unsertirol24",
+      "sources": [
+        {
+          "name": "Unsertirol24",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPczRGejZDcURmV0s4b3dIM2xTSjhoM1NMRkU5TFN4aG1Ybm96WGpiaVpqTkU5U1kzSTFOWEhaSlNBTk96Z0VzNUl6NEE4MlpXR2NHODRBdmdRQnVNMGwxNVBIZFdOal90aGE0UnE4bGpCU2Y0Qm1LOHpkbFlpNUxLdTZPbm9fQzNhMmZoU1NwTFFsZWZhZGE2SW45UXAwZw?oc=5"
+        }
+      ],
+      "query": "MALS"
     }
   ]
 }
