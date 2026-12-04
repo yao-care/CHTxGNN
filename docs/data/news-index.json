@@ -1,7 +1,126 @@
 {
-  "generated": "2026-12-03T23:29:05.120027+00:00",
-  "count": 9,
+  "generated": "2026-12-04T13:45:08.603245+00:00",
+  "count": 12,
   "news": [
+    {
+      "id": "71ece9b07ed0",
+      "title": "Holunder bei Erkältung: Wie gut das alte Hausmittel wirkt - Frankfurter Rundschau",
+      "published": "2026-12-04T08:56:00+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "Erkältung",
+          "related_drugs": [
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "98d10899ce9f",
+      "title": "Lithium: Das vergessene Medikament, das als Hype zurückkommt",
+      "published": "2026-12-03T04:25:00+00:00",
+      "sources": [
+        {
+          "name": "NZZ",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2JTblRSTWRxWFRTX1JPaUpCVTBXT196NG1icUp4OFp3c0ZtMUczc1lkQ0JrYnNXdlFsZWgzNFZweTdGOEo2ZV8yQUNxcElCLUVJa0VqVFI0X2NFUE4wRE9VZHdIeXlGYzVpeG8xTlZPSmRFcEVaQkJKYUM3SjhKOGt1WXBFbnNnS3g5b0RKSzVMZEFWTmlJcC05dTk1b2R3WHFPQ0tOQnJlVUxqVGNzOGkyUC1CWkFjN2pXUk5WQ2dnSmd4ZlpCaWZtSjUzLWFkWFdv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "lithium",
+          "name": "LITHIUM",
+          "slug": "lithium",
+          "url": "/drugs/lithium/"
+        }
+      ]
+    },
+    {
+      "id": "a318d58b9fce",
+      "title": "ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-02T01:00:00+00:00",
+      "sources": [
+        {
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14d96a78c779",
+      "title": "Eckart von Hirschhausen: „Demenz-Risiko lässt sich fast um die Hälfte reduzieren“ - Berliner Morgenpost",
+      "published": "2026-11-29T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJIMk1JU2ZUOFhNN2VXeDlhaEE1Nk5MTGZ5OGhEVVZPMkgyd0E2ck5Pa1pFQVRiUGJvU2Zrem4xbzhqR1lmRVFsMXBjR2ZhWFpxNUx2SnFiSVFxME56S2p1cmZEbzExcWcwNzVjOGFyOUIwSEpqTUxRaS1Vc0xxNUtYWGxUX3FvR0tFdlkyaEZENU8tQWxJWVY2bS1UTUR1OXFjV0FidnRTSFNsdEZkLVhqaHAyZDdQbTNzSA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "caed3ba0334e",
       "title": "Alzheimer vor 65: Hörprobleme fallen schon Jahre vor der Diagnose auf",
@@ -168,61 +287,6 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a318d58b9fce",
-      "title": "ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ",
-      "published": "2026-12-02T01:00:00+00:00",
-      "sources": [
-        {
-          "name": "Deutsche Apotheker Zeitung, DAZ",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }

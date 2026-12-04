@@ -99,12 +99,12 @@
     {
       "url": "/news/galantaminum/",
       "title": "Nachrichten zu Galantaminum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/guanfacinum/": [
@@ -152,6 +152,13 @@
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/lithium/": [
+    {
+      "url": "/news/lithium/",
+      "title": "Nachrichten zu LITHIUM",
       "count": 1
     }
   ],
@@ -255,12 +262,12 @@
     {
       "url": "/news/rivastigminum/",
       "title": "Nachrichten zu Rivastigminum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ropinirolum/": [
@@ -284,6 +291,18 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/salbutamolum/": [
+    {
+      "url": "/news/salbutamolum/",
+      "title": "Nachrichten zu Salbutamolum",
+      "count": 1
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Nachrichten zu Erkältung (common cold)",
       "count": 1
     }
   ],
