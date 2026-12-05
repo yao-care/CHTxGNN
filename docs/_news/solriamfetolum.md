@@ -54,13 +54,13 @@ Quelle: [Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/C
 
 ---
 
-### [ADHS und Abhängigkeit: Neue Onlinegruppe bietet Betroffenen in Witten Austausch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmNMNlpkblI3X3gtbFZkSlJTdTFfTFhIVkp0YW43YU8ySERMdlc0cWVEM0xUSU1jd3VNVUFJdnlwSm5IUVY5NUI0aHA2dTlnRkJ5UjVObXNySS1UMVJYM0p4RXZ4X0hoVXVFWng3Y19FQ3czS055V0o4SmgzOEgwRXVIV0h2T004VWptZE1JQ1duTEZHX2t1a29EeVh1VFVuWEp1eGdrWEJWelZqYm5ERFY5REw4SVBLSE4wSlE0M1htYnloQ1hLOFlGNDU0blRj?oc=5)
+### [ADHS und Abhängigkeit: Neue Onlinegruppe bietet Betroffenen in Witten Austausch - WAZ | Westdeutsche Allgemeine Zeitung](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmNMNlpkblI3X3gtbFZkSlJTdTFfTFhIVkp0YW43YU8ySERMdlc0cWVEM0xUSU1jd3VNVUFJdnlwSm5IUVY5NUI0aHA2dTlnRkJ5UjVObXNySS1UMVJYM0p4RXZ4X0hoVXVFWng3Y19FQ3czS055V0o4SmgzOEgwRXVIV0h2T004VWptZE1JQ1duTEZHX2t1a29EeVh1VFVuWEp1eGdrWEJWelZqYm5ERFY5REw4SVBLSE4wSlE0M1htYnloQ1hLOFlGNDU0blRj?oc=5)
 
 2026-11-29 <span class="news-indication-tag">ADHS</span>
 
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L1)</span>
 
-Quelle: [WAZ](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmNMNlpkblI3X3gtbFZkSlJTdTFfTFhIVkp0YW43YU8ySERMdlc0cWVEM0xUSU1jd3VNVUFJdnlwSm5IUVY5NUI0aHA2dTlnRkJ5UjVObXNySS1UMVJYM0p4RXZ4X0hoVXVFWng3Y19FQ3czS055V0o4SmgzOEgwRXVIV0h2T004VWptZE1JQ1duTEZHX2t1a29EeVh1VFVuWEp1eGdrWEJWelZqYm5ERFY5REw4SVBLSE4wSlE0M1htYnloQ1hLOFlGNDU0blRj?oc=5)
+Quelle: [WAZ | Westdeutsche Allgemeine Zeitung](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmNMNlpkblI3X3gtbFZkSlJTdTFfTFhIVkp0YW43YU8ySERMdlc0cWVEM0xUSU1jd3VNVUFJdnlwSm5IUVY5NUI0aHA2dTlnRkJ5UjVObXNySS1UMVJYM0p4RXZ4X0hoVXVFWng3Y19FQ3czS055V0o4SmgzOEgwRXVIV0h2T004VWptZE1JQ1duTEZHX2t1a29EeVh1VFVuWEp1eGdrWEJWelZqYm5ERFY5REw4SVBLSE4wSlE0M1htYnloQ1hLOFlGNDU0blRj?oc=5)
 
 ---
 
