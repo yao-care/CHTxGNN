@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Minoxidilum. 10 vorhergesagte Indikationen."
 permalink: /news/minoxidilum/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Nachrichten zu Minoxidilum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Minoxidilum?">
-<strong>Minoxidilum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Minoxidilum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Minoxidilum mit de
 <p><a href="{{ '/drugs/minoxidilum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (5)
+
+### [Haare: Das Einzige, was wirklich gegen Haarausfall hilft, ist die Kastration](https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHFfd2s0OUswZ29saHVmczFMY3BuZ3dHOUdXQ2cxbUUyU0JnQXo0ZzRySWJFQVZvbm50UUs4WHRndkpycExYam53a2FwR002X0xoenpqVkVaSHljWTNjZ2FkbVBkQ3hsOUlpLXoyVU56T1FsRVNzb2NQUnJlNjRjcV85TDh4OU9ILXNmMzhlcGZDbEk0b2RQUTQ5cWdqb2ZEMDdYWmVlQ2JQT0hzUFpvM0t4Uk5xNDVFTUY3RFI0bks3N0drcUFjYnR6Uk5RSW8?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → ursprüngliche Indikation</span>
+
+Quelle: [WELT](https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHFfd2s0OUswZ29saHVmczFMY3BuZ3dHOUdXQ2cxbUUyU0JnQXo0ZzRySWJFQVZvbm50UUs4WHRndkpycExYam53a2FwR002X0xoenpqVkVaSHljWTNjZ2FkbVBkQ3hsOUlpLXoyVU56T1FsRVNzb2NQUnJlNjRjcV85TDh4OU9ILXNmMzhlcGZDbEk0b2RQUTQ5cWdqb2ZEMDdYWmVlQ2JQT0hzUFpvM0t4Uk5xNDVFTUY3RFI0bks3N0drcUFjYnR6Uk5RSW8?oc=5)
+
+---
+
+### [Woran erkennt man saisonalen Haarausfall? – Weltnachrichten - Bota Sot](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2dhM3dKbXpaZnplYzZCT0hrVGVwOF80dUxjczVzeml0RnJXb1lVYzRITUdNN04zZF9XSDcxMG4zeEFvVUIxaUlhUENaWmVXUUJfMEozRzhiV2xienNmd2FiN3VDN1JDamhQd1d0bEJfbFdKUE1wcW1Dc0xGTWRMZVg5Z2ZHeE8xVEstVkc0WmZ3dkxCZWd4WURkNE96S0dVQVBjMVFXeXo?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → ursprüngliche Indikation</span>
+
+Quelle: [Bota Sot](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2dhM3dKbXpaZnplYzZCT0hrVGVwOF80dUxjczVzeml0RnJXb1lVYzRITUdNN04zZF9XSDcxMG4zeEFvVUIxaUlhUENaWmVXUUJfMEozRzhiV2xienNmd2FiN3VDN1JDamhQd1d0bEJfbFdKUE1wcW1Dc0xGTWRMZVg5Z2ZHeE8xVEstVkc0WmZ3dkxCZWd4WURkNE96S0dVQVBjMVFXeXo?oc=5)
+
+---
+
+### [Shampoo gegen Haarausfall: Die 5 besten Produkte - GRAZIA Deutschland](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVFwemJRWTNWRHh0a3BlUHh4X0RxLWI4OFNDMGpRNEZsdW5SWkhPa0pZQW4zMmFxYy1FbkFKcjVNXzcyOGY0VEJXNXF6M3NvUVpNMDA0aHpEOTVlSlRtdUswQWJrX2ZrellJR3BIR3p3Zm5LU0ptbm0waWQyTHl4Wl9MS1Rna2ZrNkhZZnRBcWxGWl9XR25EcGZfSUJkYXRZWjRrVE1R?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → ursprüngliche Indikation</span>
+
+Quelle: [GRAZIA Deutschland](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVFwemJRWTNWRHh0a3BlUHh4X0RxLWI4OFNDMGpRNEZsdW5SWkhPa0pZQW4zMmFxYy1FbkFKcjVNXzcyOGY0VEJXNXF6M3NvUVpNMDA0aHpEOTVlSlRtdUswQWJrX2ZrellJR3BIR3p3Zm5LU0ptbm0waWQyTHl4Wl9MS1Rna2ZrNkhZZnRBcWxGWl9XR25EcGZfSUJkYXRZWjRrVE1R?oc=5)
+
+---
 
 ### [„Angst, gesehen zu werden“: Anthony Carrigan über seine Alopezie, sein Versteckspiel und Metamorpho](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5)
 
@@ -51,6 +81,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Minoxidilum mit de
 <span class="news-basis">Bezug: “Alopezie” → ursprüngliche Indikation</span>
 
 Quelle: [SciFiScene](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5)
+
+---
+
+### [Absci auf der Evercore ISI HealthCONx: KI-Offensive trifft auf Härtetest bei Haarausfall - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUy15Q0dPblR0RFl6bnh3SXEyWEV1RVVUS3IzRXZJSEVCOUNGOFFUdHFuWkRLUy1OQkcycEZfM3VnZGlzSlduWW9zaURWRFVYY2l3OEZYZkgtVWtubzJleVVoeHJ4UkR0LVNWblBTZUhpUmk1SWJvQ19oSFo4eVpEMUd4VEtWdjdIUkctREluSVY1aEQ5NEdHRXMyYjlhakkxcTlmd1YtOU4xSHl4X2E2R0x5bGcxenptSHc3dDFYMFZ3UWVMaXF4MGE2SmdUaHQ5LXI4SFhjMmg?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → ursprüngliche Indikation</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUy15Q0dPblR0RFl6bnh3SXEyWEV1RVVUS3IzRXZJSEVCOUNGOFFUdHFuWkRLUy1OQkcycEZfM3VnZGlzSlduWW9zaURWRFVYY2l3OEZYZkgtVWtubzJleVVoeHJ4UkR0LVNWblBTZUhpUmk1SWJvQ19oSFo4eVpEMUd4VEtWdjdIUkctREluSVY1aEQ5NEdHRXMyYjlhakkxcTlmd1YtOU4xSHl4X2E2R0x5bGcxenptSHc3dDFYMFZ3UWVMaXF4MGE2SmdUaHQ5LXI4SFhjMmg?oc=5)
 
 ---
 

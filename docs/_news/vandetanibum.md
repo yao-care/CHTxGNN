@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vandetanibum?">
-<strong>Vandetanibum</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Vandetanibum</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanibum mit d
 <p><a href="{{ '/drugs/vandetanibum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (15)
+## Verwandte Nachrichten (16)
 
 ### [Sprecher nennt Details: Tumor-OP bei Bundeskanzler Friedrich Merz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0F2RVpFcUJ5YTdxVFRFMUcwclJoQ3dBbnRmZ2NuYkI0M2xzQ2xBeEFQTEVzVGotMXpDSURlang2dEhOa1ZtQjZWSi15Z0E4Wl9tRDdPQUdrNFFCS1IxSWNFU0tvVXBPRnNxU05hVWs5MkhLcW1OSWFjcmlKX24xRlNMcGdNcU8xc3JFNnl0TjY1Z1VjQzEyRm82OE5PanNwekQ4NTFkS0k?oc=5)
 
@@ -181,6 +181,16 @@ Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtY
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5) · [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BZWhwOHcxSGI1eC1zYXlhaFE2bVRJNkRxcFVLNVFFSkc4U2gxWkpzM3N6eGpBeW4wamlKcThqSlNfZw?oc=5)
+
+---
+
+### [Gute Nachrichten von Sarah Kuttner: Ihr Tumor ist geschrumpft](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
 
 ---
 

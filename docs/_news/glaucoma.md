@@ -1,0 +1,59 @@
+---
+layout: default
+title: "Nachrichten zu Glaukom (glaucoma)"
+parent: Gesundheitsnachrichten
+nav_exclude: true
+description: "Gesundheitsnachrichten zu Glaukom (glaucoma). 1 Beiträge, 7 verwandte Arzneimittel."
+permalink: /news/glaucoma/
+last_modified_at: 2026-12-05
+---
+
+# Nachrichten zu Glaukom (glaucoma)
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Glaukom (glaucoma)?">
+<strong>Glaukom (glaucoma)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+</p>
+
+<div class="key-takeaway">
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Glaukom“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+</div>
+
+<div class="related-drugs-card">
+<strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
+<p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
+<ul>
+<li><a href="{{ '/drugs/amifampridinum/' | relative_url }}">Amifampridinum</a></li>
+<li><a href="{{ '/drugs/cabergolinum/' | relative_url }}">Cabergolinum</a></li>
+<li><a href="{{ '/drugs/rivastigminum/' | relative_url }}">Rivastigminum</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Arzneimittel, deren ursprüngliche Indikation diese Krankheit nennt</strong>
+<p>Der Text der ursprünglichen Indikation der folgenden Arzneimittel nennt diese Krankheit. Das ist eine bestehende Anwendung, keine Vorhersage:</p>
+<ul>
+<li><a href="{{ '/drugs/acetazolamidum/' | relative_url }}">Acetazolamidum</a></li>
+<li><a href="{{ '/drugs/dorzolamidum/' | relative_url }}">Dorzolamidum</a></li>
+<li><a href="{{ '/drugs/latanoprostum/' | relative_url }}">Latanoprostum</a></li>
+<li><a href="{{ '/drugs/travoprostum/' | relative_url }}">Travoprostum</a></li>
+</ul>
+</div>
+
+## Verwandte Nachrichten (1)
+
+### [SpyGlass Pharma auf der Citi Jährlich Global Healthcare Conference 2026: Milliardenmarkt für Glaukom- und Katarakttherapie im Visier - Investing.com Deutsch](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVjNtcXJEU3RoUHdYaExCWHVCUUdkT0dSNTE3X2sxLS0xZ0didnVYalBUcDVQOEhOUlhOYUJlUG1ReFhSWFlwUjk5ZkwwWGZYRmM4TFp2RHZaYURWTTVnV3pJSk1YdVVzc3d4eUZaZnRQOGdXU0EtT0I3d0czWktEV0pBSTlPbWdEM3N6emFMdWdCNXROSUZSSDJTVzVfQUpfVVVGcUNxcEl4cUJZbGM0Rkd1RXluQTVrX1c0UEM3NTI0R0t3eXMxTlVTOEZiWWZOZlFja3pWcEVheEllTGR1Y21NQXBxaG1xdy11R1pMZ28xNzk5WjV4MmprOS05SnRQdnRaWFcySEdyTHM4bHZLcEJNQQ?oc=5)
+
+2026-12-03
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVjNtcXJEU3RoUHdYaExCWHVCUUdkT0dSNTE3X2sxLS0xZ0didnVYalBUcDVQOEhOUlhOYUJlUG1ReFhSWFlwUjk5ZkwwWGZYRmM4TFp2RHZaYURWTTVnV3pJSk1YdVVzc3d4eUZaZnRQOGdXU0EtT0I3d0czWktEV0pBSTlPbWdEM3N6emFMdWdCNXROSUZSSDJTVzVfQUpfVVVGcUNxcEl4cUJZbGM0Rkd1RXluQTVrX1c0UEM3NTI0R0t3eXMxTlVTOEZiWWZOZlFja3pWcEVheEllTGR1Y21NQXBxaG1xdy11R1pMZ28xNzk5WjV4MmprOS05SnRQdnRaWFcySEdyTHM4bHZLcEJNQQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>

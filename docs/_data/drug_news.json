@@ -1,4 +1,28 @@
 {
+  "/drugs/abataceptum/": [
+    {
+      "url": "/news/abataceptum/",
+      "title": "Nachrichten zu Abataceptum",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/acetazolamidum/": [
+    {
+      "url": "/news/acetazolamidum/",
+      "title": "Nachrichten zu Acetazolamidum",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 1
+    }
+  ],
   "/drugs/aciclovirum/": [
     {
       "url": "/news/aciclovirum/",
@@ -8,6 +32,30 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nachrichten zu Post-Covid (sequela of covid-19)",
+      "count": 1
+    }
+  ],
+  "/drugs/adalimumabum/": [
+    {
+      "url": "/news/adalimumabum/",
+      "title": "Nachrichten zu Adalimumabum",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/amifampridinum/": [
+    {
+      "url": "/news/amifampridinum/",
+      "title": "Nachrichten zu Amifampridinum",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
       "count": 1
     }
   ],
@@ -27,12 +75,12 @@
     {
       "url": "/news/bendamustinum/",
       "title": "Nachrichten zu Bendamustinum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/benralizumabum/": [
@@ -68,11 +116,23 @@
     {
       "url": "/news/bimatoprostum/",
       "title": "Nachrichten zu Bimatoprostum",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
-      "title": "Nachrichten zu Alopezie (alopecia)",
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 5
+    }
+  ],
+  "/drugs/cabergolinum/": [
+    {
+      "url": "/news/cabergolinum/",
+      "title": "Nachrichten zu Cabergolinum",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
       "count": 1
     }
   ],
@@ -128,12 +188,12 @@
     {
       "url": "/news/cytarabinum/",
       "title": "Nachrichten zu Cytarabinum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/diazepamum/": [
@@ -152,35 +212,40 @@
     {
       "url": "/news/diazoxidum/",
       "title": "Nachrichten zu Diazoxidum",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
-      "title": "Nachrichten zu Alopezie (alopecia)",
-      "count": 1
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 5
     }
   ],
   "/drugs/docetaxelum/": [
     {
       "url": "/news/docetaxelum/",
       "title": "Nachrichten zu Docetaxelum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/dorzolamidum/": [
     {
       "url": "/news/dorzolamidum/",
       "title": "Nachrichten zu Dorzolamidum",
-      "count": 1
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
-      "title": "Nachrichten zu Alopezie (alopecia)",
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 5
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
       "count": 1
     }
   ],
@@ -208,16 +273,28 @@
       "count": 1
     }
   ],
+  "/drugs/etanerceptum/": [
+    {
+      "url": "/news/etanerceptum/",
+      "title": "Nachrichten zu Etanerceptum",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 1
+    }
+  ],
   "/drugs/everolimusum/": [
     {
       "url": "/news/everolimusum/",
       "title": "Nachrichten zu Everolimusum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/famciclovirum/": [
@@ -236,12 +313,12 @@
     {
       "url": "/news/finasteridum/",
       "title": "Nachrichten zu Finasteridum",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
-      "title": "Nachrichten zu Alopezie (alopecia)",
-      "count": 1
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 5
     }
   ],
   "/drugs/galantaminum/": [
@@ -254,6 +331,18 @@
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
       "count": 4
+    }
+  ],
+  "/drugs/golimumabum/": [
+    {
+      "url": "/news/golimumabum/",
+      "title": "Nachrichten zu Golimumabum",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 1
     }
   ],
   "/drugs/guanfacinum/": [
@@ -277,36 +366,48 @@
     {
       "url": "/news/idelalisibum/",
       "title": "Nachrichten zu Idelalisibum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
+    }
+  ],
+  "/drugs/latanoprostum/": [
+    {
+      "url": "/news/latanoprostum/",
+      "title": "Nachrichten zu Latanoprostum",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 1
     }
   ],
   "/drugs/lenalidomidum/": [
     {
       "url": "/news/lenalidomidum/",
       "title": "Nachrichten zu Lenalidomidum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/lenvatinibum/": [
     {
       "url": "/news/lenvatinibum/",
       "title": "Nachrichten zu Lenvatinibum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/levodopa/": [
@@ -340,16 +441,28 @@
       "count": 5
     }
   ],
+  "/drugs/methotrexatum/": [
+    {
+      "url": "/news/methotrexatum/",
+      "title": "Nachrichten zu Methotrexatum",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 1
+    }
+  ],
   "/drugs/minoxidilum/": [
     {
       "url": "/news/minoxidilum/",
       "title": "Nachrichten zu Minoxidilum",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
-      "title": "Nachrichten zu Alopezie (alopecia)",
-      "count": 1
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 5
     }
   ],
   "/drugs/morphinum/": [
@@ -368,12 +481,12 @@
     {
       "url": "/news/moxonidinum/",
       "title": "Nachrichten zu Moxonidinum",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
-      "title": "Nachrichten zu Alopezie (alopecia)",
-      "count": 1
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 5
     }
   ],
   "/drugs/nortriptylinum/": [
@@ -392,12 +505,12 @@
     {
       "url": "/news/ofatumumabum/",
       "title": "Nachrichten zu Ofatumumabum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/omalizumabum/": [
@@ -416,12 +529,12 @@
     {
       "url": "/news/oxaliplatinum/",
       "title": "Nachrichten zu Oxaliplatinum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/oxcarbazepinum/": [
@@ -452,24 +565,24 @@
     {
       "url": "/news/panobinostatum/",
       "title": "Nachrichten zu Panobinostatum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/pazopanibum/": [
     {
       "url": "/news/pazopanibum/",
       "title": "Nachrichten zu Pazopanibum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/pimecrolimusum/": [
@@ -536,18 +649,23 @@
     {
       "url": "/news/regorafenibum/",
       "title": "Nachrichten zu Regorafenibum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/risankizumabum/": [
     {
       "url": "/news/risankizumabum/",
       "title": "Nachrichten zu Risankizumabum",
+      "count": 2
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 1
     },
     {
@@ -560,12 +678,17 @@
     {
       "url": "/news/rivastigminum/",
       "title": "Nachrichten zu Rivastigminum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
       "count": 4
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 1
     }
   ],
   "/drugs/ropinirolum/": [
@@ -620,12 +743,12 @@
     {
       "url": "/news/sunitinibum/",
       "title": "Nachrichten zu Sunitinibum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/tacrolimusum/": [
@@ -644,36 +767,36 @@
     {
       "url": "/news/tamsulosinum/",
       "title": "Nachrichten zu Tamsulosinum",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
-      "title": "Nachrichten zu Alopezie (alopecia)",
-      "count": 1
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 5
     }
   ],
   "/drugs/tenoxicamum/": [
     {
       "url": "/news/tenoxicamum/",
       "title": "Nachrichten zu Tenoxicamum",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
-      "title": "Nachrichten zu Alopezie (alopecia)",
-      "count": 1
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 5
     }
   ],
   "/drugs/terazosinum/": [
     {
       "url": "/news/terazosinum/",
       "title": "Nachrichten zu Terazosinum",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
-      "title": "Nachrichten zu Alopezie (alopecia)",
-      "count": 1
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 5
     }
   ],
   "/drugs/tezacaftor/": [
@@ -700,6 +823,18 @@
       "count": 2
     }
   ],
+  "/drugs/tocilizumabum/": [
+    {
+      "url": "/news/tocilizumabum/",
+      "title": "Nachrichten zu Tocilizumabum",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 1
+    }
+  ],
   "/drugs/tolcaponum/": [
     {
       "url": "/news/tolcaponum/",
@@ -709,6 +844,18 @@
     {
       "url": "/news/lewy-body-dementia/",
       "title": "Nachrichten zu Lewy-Körperchen-Demenz (lewy body dementia)",
+      "count": 1
+    }
+  ],
+  "/drugs/travoprostum/": [
+    {
+      "url": "/news/travoprostum/",
+      "title": "Nachrichten zu Travoprostum",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Nachrichten zu Glaukom (glaucoma)",
       "count": 1
     }
   ],
@@ -724,10 +871,27 @@
       "count": 1
     }
   ],
+  "/drugs/upadacitinibum/": [
+    {
+      "url": "/news/upadacitinibum/",
+      "title": "Nachrichten zu Upadacitinibum",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 1
+    }
+  ],
   "/drugs/ustekinumabum/": [
     {
       "url": "/news/ustekinumabum/",
       "title": "Nachrichten zu Ustekinumabum",
+      "count": 2
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 1
     },
     {
@@ -740,12 +904,12 @@
     {
       "url": "/news/vandetanibum/",
       "title": "Nachrichten zu Vandetanibum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 15
+      "count": 16
     }
   ]
 }
