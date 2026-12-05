@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 1 Beiträge, 14 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 2 Beiträge, 14 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Nachrichten zu ADHS (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -44,13 +44,21 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
 
 ### [ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
 
 2026-12-02
 
 Quelle: [Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
+
+---
+
+### [ADHS und Abhängigkeit: Neue Onlinegruppe bietet Betroffenen in Witten Austausch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmNMNlpkblI3X3gtbFZkSlJTdTFfTFhIVkp0YW43YU8ySERMdlc0cWVEM0xUSU1jd3VNVUFJdnlwSm5IUVY5NUI0aHA2dTlnRkJ5UjVObXNySS1UMVJYM0p4RXZ4X0hoVXVFWng3Y19FQ3czS055V0o4SmgzOEgwRXVIV0h2T004VWptZE1JQ1duTEZHX2t1a29EeVh1VFVuWEp1eGdrWEJWelZqYm5ERFY5REw4SVBLSE4wSlE0M1htYnloQ1hLOFlGNDU0blRj?oc=5)
+
+2026-11-29
+
+Quelle: [WAZ](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmNMNlpkblI3X3gtbFZkSlJTdTFfTFhIVkp0YW43YU8ySERMdlc0cWVEM0xUSU1jd3VNVUFJdnlwSm5IUVY5NUI0aHA2dTlnRkJ5UjVObXNySS1UMVJYM0p4RXZ4X0hoVXVFWng3Y19FQ3czS055V0o4SmgzOEgwRXVIV0h2T004VWptZE1JQ1duTEZHX2t1a29EeVh1VFVuWEp1eGdrWEJWelZqYm5ERFY5REw4SVBLSE4wSlE0M1htYnloQ1hLOFlGNDU0blRj?oc=5)
 
 ---
 

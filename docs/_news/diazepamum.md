@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Diazepamum. 10 vorhergesagte Indikationen."
 permalink: /news/diazepamum/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Nachrichten zu Diazepamum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Diazepamum?">
-<strong>Diazepamum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Diazepamum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Diazepamum mit den
 <p><a href="{{ '/drugs/diazepamum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
 
 ### [ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Diazepamum mit den
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
 
 Quelle: [Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
+
+---
+
+### [ADHS und Abhängigkeit: Neue Onlinegruppe bietet Betroffenen in Witten Austausch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmNMNlpkblI3X3gtbFZkSlJTdTFfTFhIVkp0YW43YU8ySERMdlc0cWVEM0xUSU1jd3VNVUFJdnlwSm5IUVY5NUI0aHA2dTlnRkJ5UjVObXNySS1UMVJYM0p4RXZ4X0hoVXVFWng3Y19FQ3czS055V0o4SmgzOEgwRXVIV0h2T004VWptZE1JQ1duTEZHX2t1a29EeVh1VFVuWEp1eGdrWEJWelZqYm5ERFY5REw4SVBLSE4wSlE0M1htYnloQ1hLOFlGNDU0blRj?oc=5)
+
+2026-11-29 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [WAZ](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmNMNlpkblI3X3gtbFZkSlJTdTFfTFhIVkp0YW43YU8ySERMdlc0cWVEM0xUSU1jd3VNVUFJdnlwSm5IUVY5NUI0aHA2dTlnRkJ5UjVObXNySS1UMVJYM0p4RXZ4X0hoVXVFWng3Y19FQ3czS055V0o4SmgzOEgwRXVIV0h2T004VWptZE1JQ1duTEZHX2t1a29EeVh1VFVuWEp1eGdrWEJWelZqYm5ERFY5REw4SVBLSE4wSlE0M1htYnloQ1hLOFlGNDU0blRj?oc=5)
 
 ---
 

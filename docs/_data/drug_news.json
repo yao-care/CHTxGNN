@@ -11,16 +11,28 @@
       "count": 1
     }
   ],
+  "/drugs/atomoxetinum/": [
+    {
+      "url": "/news/atomoxetinum/",
+      "title": "Nachrichten zu Atomoxetinum",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/bendamustinum/": [
     {
       "url": "/news/bendamustinum/",
       "title": "Nachrichten zu Bendamustinum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ],
   "/drugs/benralizumabum/": [
@@ -88,28 +100,52 @@
       "count": 1
     }
   ],
+  "/drugs/clobazamum/": [
+    {
+      "url": "/news/clobazamum/",
+      "title": "Nachrichten zu Clobazamum",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/clonazepamum/": [
+    {
+      "url": "/news/clonazepamum/",
+      "title": "Nachrichten zu Clonazepamum",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/cytarabinum/": [
     {
       "url": "/news/cytarabinum/",
       "title": "Nachrichten zu Cytarabinum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ],
   "/drugs/diazepamum/": [
     {
       "url": "/news/diazepamum/",
       "title": "Nachrichten zu Diazepamum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/diazoxidum/": [
@@ -128,12 +164,12 @@
     {
       "url": "/news/docetaxelum/",
       "title": "Nachrichten zu Docetaxelum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ],
   "/drugs/dorzolamidum/": [
@@ -176,12 +212,12 @@
     {
       "url": "/news/everolimusum/",
       "title": "Nachrichten zu Everolimusum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ],
   "/drugs/famciclovirum/": [
@@ -224,11 +260,16 @@
     {
       "url": "/news/guanfacinum/",
       "title": "Nachrichten zu Guanfacinum",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 1
     }
   ],
@@ -236,36 +277,48 @@
     {
       "url": "/news/idelalisibum/",
       "title": "Nachrichten zu Idelalisibum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ],
   "/drugs/lenalidomidum/": [
     {
       "url": "/news/lenalidomidum/",
       "title": "Nachrichten zu Lenalidomidum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ],
   "/drugs/lenvatinibum/": [
     {
       "url": "/news/lenvatinibum/",
       "title": "Nachrichten zu Lenvatinibum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
+    }
+  ],
+  "/drugs/levodopa/": [
+    {
+      "url": "/news/levodopa/",
+      "title": "Nachrichten zu Levodopa",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
+      "count": 1
     }
   ],
   "/drugs/lithium/": [
@@ -299,6 +352,18 @@
       "count": 1
     }
   ],
+  "/drugs/morphinum/": [
+    {
+      "url": "/news/morphinum/",
+      "title": "Nachrichten zu Morphinum",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/moxonidinum/": [
     {
       "url": "/news/moxonidinum/",
@@ -315,24 +380,24 @@
     {
       "url": "/news/nortriptylinum/",
       "title": "Nachrichten zu Nortriptylinum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ofatumumabum/": [
     {
       "url": "/news/ofatumumabum/",
       "title": "Nachrichten zu Ofatumumabum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ],
   "/drugs/omalizumabum/": [
@@ -351,36 +416,60 @@
     {
       "url": "/news/oxaliplatinum/",
       "title": "Nachrichten zu Oxaliplatinum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
+    }
+  ],
+  "/drugs/oxcarbazepinum/": [
+    {
+      "url": "/news/oxcarbazepinum/",
+      "title": "Nachrichten zu Oxcarbazepinum",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/oxybutyninum/": [
+    {
+      "url": "/news/oxybutyninum/",
+      "title": "Nachrichten zu Oxybutyninum",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
+      "count": 1
     }
   ],
   "/drugs/panobinostatum/": [
     {
       "url": "/news/panobinostatum/",
       "title": "Nachrichten zu Panobinostatum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ],
   "/drugs/pazopanibum/": [
     {
       "url": "/news/pazopanibum/",
       "title": "Nachrichten zu Pazopanibum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ],
   "/drugs/pimecrolimusum/": [
@@ -399,24 +488,24 @@
     {
       "url": "/news/pitolisantum/",
       "title": "Nachrichten zu Pitolisantum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/pramipexolum/": [
     {
       "url": "/news/pramipexolum/",
       "title": "Nachrichten zu Pramipexolum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/prasugrelum/": [
@@ -447,12 +536,12 @@
     {
       "url": "/news/regorafenibum/",
       "title": "Nachrichten zu Regorafenibum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ],
   "/drugs/risankizumabum/": [
@@ -483,24 +572,24 @@
     {
       "url": "/news/ropinirolum/",
       "title": "Nachrichten zu Ropinirolum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/rotigotinum/": [
     {
       "url": "/news/rotigotinum/",
       "title": "Nachrichten zu Rotigotinum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/salbutamolum/": [
@@ -519,24 +608,24 @@
     {
       "url": "/news/solriamfetolum/",
       "title": "Nachrichten zu Solriamfetolum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/sunitinibum/": [
     {
       "url": "/news/sunitinibum/",
       "title": "Nachrichten zu Sunitinibum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ],
   "/drugs/tacrolimusum/": [
@@ -623,6 +712,18 @@
       "count": 1
     }
   ],
+  "/drugs/tryptophan/": [
+    {
+      "url": "/news/tryptophan/",
+      "title": "Nachrichten zu Tryptophan",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/ustekinumabum/": [
     {
       "url": "/news/ustekinumabum/",
@@ -639,12 +740,12 @@
     {
       "url": "/news/vandetanibum/",
       "title": "Nachrichten zu Vandetanibum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 9
+      "title": "Nachrichten zu Tumor (cancer)",
+      "count": 15
     }
   ]
 }
