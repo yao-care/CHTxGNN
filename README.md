@@ -156,7 +156,7 @@ flowchart TD
 | node.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144482) |
 | kg.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144484) |
 | edges.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144483) |
-| model_ckpt.zip | [Google Drive](https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj) |
+| TwTxGNN-model_ckpt.tar.gz.part-* | [GitHub Release (TwTxGNN data-20261016)](https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016) |
 
 ### Schritt 2: Abhaengigkeiten installieren
 
@@ -232,7 +232,7 @@ PYTHONPATH=src python -m chtxgnn.predict.txgnn_model
 
 | Datei | Download | Hinweis |
 |------|------|------|
-| Vortrainiertes Modell | [Google Drive](https://drive.google.com/uc?id=1fxTFkjo2jvmz9k6vesDbCeucQjGRojLj) | model_ckpt.zip |
+| Vortrainiertes Modell | [GitHub Release (TwTxGNN data-20261016)](https://github.com/yao-care/TwTxGNN/releases/tag/data-20261016) | TwTxGNN-model_ckpt.tar.gz.part-* |
 | node.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144482) | Knotendaten |
 | kg.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144484) | Wissensgraph-Daten |
 | edges.csv | [Harvard Dataverse](https://dataverse.harvard.edu/api/access/datafile/7144483) | Kantendaten (DL) |
