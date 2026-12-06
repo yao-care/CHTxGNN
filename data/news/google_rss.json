@@ -1,8 +1,18 @@
 {
-  "fetched_at": "2026-12-06T02:45:30.653440+00:00",
+  "fetched_at": "2026-12-06T10:55:40.681153+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
+    {
+      "id": "fa51709b73b9",
+      "title": "Medikamentenpreise: Was dürfen sechs Monate Leben kosten? - www.bote.ch",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUVZMTnlMMVBGSG9TYmFFZjl6SUY0MjQ1RGlJSTdTRWZpa0RCS01lb0FwNk4tbVFaTWNUbnJUZTQwdjRySmR5NkNNaHVrQ01pRzVmbVdDRmtiUUxLV1ZBc2d1dy1jTTFtZURsRnVMNFRVQi01cVZRbmdZamZ0bUh1MnNsanhoWnpnVWcwcGhHSEktU04xaVRIaVRPMVdGVDZwTGx4N3gtT1dnMU9FdWMzVHU5SGs3aFFvM0Jz?oc=5",
+      "published": "2026-12-06T04:00:00+00:00",
+      "source": {
+        "name": "www.bote.ch",
+        "url": "https://www.bote.ch"
+      }
+    },
     {
       "id": "2f277f551e82",
       "title": "Die Hälfte setzt Abnehmspritzen im ersten Jahr wieder ab. Werden die Falschen behandelt? - Tages-Anzeiger",
@@ -114,16 +124,6 @@
       }
     },
     {
-      "id": "b5af068bb4f7",
-      "title": "Gesundheit: Pharmaverband befürchtet „Therapieroulette“ durch Rabattverträge - Handelsblatt",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckUyclJJX3VZR2lheWFqZW1sYThLaG0xdE16UWRMNjFkRXBUQnNJNHJfbG9HdkQxUUwyX0Y0X0xVbEhidmk5bFVpLUpvT2RsQkR3SDFZZTREbDJWWWV1M2Z5cGZQSkN3S21ramswa2pyZDNwMzFPYk9TX0llaDNjWVM4REFBTURZLVBNMWpkYUpnaVctZl9vRERGekZJREg1U2hmY2R4dXNTQXdGV3JLM3FFQXlCalNialZseWlpXzgtWThCNVdiVDJsMndQZW43TDl4SThR?oc=5",
-      "published": "2026-11-26T16:20:49+00:00",
-      "source": {
-        "name": "Handelsblatt",
-        "url": "https://www.handelsblatt.com"
-      }
-    },
-    {
       "id": "8e87ed6701ec",
       "title": "Medikamente über Weihnachten: Was für Patienten dieses Jahr neu ist - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2RqX1FyMHdWZ0VpXzR6WnRYb0xHcFdjQm5xUzBYVm5jSVAyUXlUdXJ4YnBCWU9ZLXE4UGlXbmxGUTRWSmprb1JKNjhFcXlGY0lzRkppVnB2aU8xWkkwcFJVYWJIWEhaLUlTVFVjbnYxMHB2VkV6MThqVDlEWUhrcWJzSkdFY1JTdHh1UVBlSDl4bGlsR1ZPdGt0REJUY21TNlRWcUxyTQ?oc=5",
@@ -144,20 +144,20 @@
       }
     },
     {
-      "id": "e4af2d60140a",
-      "title": "Mandeln ganz oder teilweise entfernen? Was eine neue Studie zeigt - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazU0SkdseW1GUEFMOXpUUUprQllLYjE3UDQzZDN0cy1yTmtxc3pILWxsUDVBeVRSdDhpZnp0VlVEeTN4LVI2QlBQR1lvWnlidkJqYlJyMkVBVkE3N2xtbGIycGtFTFZsMXd4cm9DY0p4QWFiTHhRS1lCTlVuenotdlQ1a0pjaUNLWExaOE13NldJVks1dFRZc2R3YTBZcC1wT2c?oc=5",
-      "published": "2026-12-05T07:55:00+00:00",
+      "id": "588e92e88d97",
+      "title": "Wenn Medikamente im Alter mehr schaden als nutzen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzlNYm13eW9mS01oby1LRk0wUEwxRVQ0eHNBeHI1cTcxR3ZNSjlQVUNiekJidVNQYXZ2U1pMM1c3TEFnOUFqQy1LWGpYeHJhb3RnMmVjSVZMUmltMEZDUEZSRFMxZzk5YVNlbmRCOGZWTW05ZjdVRzJ3cm1veUdMdnllWGxuZUs4SUJCenZn?oc=5",
+      "published": "2026-12-01T08:28:15+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
       }
     },
     {
-      "id": "588e92e88d97",
-      "title": "Wenn Medikamente im Alter mehr schaden als nutzen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzlNYm13eW9mS01oby1LRk0wUEwxRVQ0eHNBeHI1cTcxR3ZNSjlQVUNiekJidVNQYXZ2U1pMM1c3TEFnOUFqQy1LWGpYeHJhb3RnMmVjSVZMUmltMEZDUEZSRFMxZzk5YVNlbmRCOGZWTW05ZjdVRzJ3cm1veUdMdnllWGxuZUs4SUJCenZn?oc=5",
-      "published": "2026-12-01T08:28:15+00:00",
+      "id": "cde7bbcda4ed",
+      "title": "Süßstoff kann Darmbakterien beeinflussen: Ein Antidepressivum verstärkte den Effekt - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYUdKMXdYQm9oelNyc0xiVEZ0UERia1FIS1dzLTlqUDBKbndwSGFaVWpiYVo2TFVUbFNxX3NOUFlsZjdXZ2hjdVhXVnYycmR0eTNJeG85MF9iUTVXNFhrV2VyNDhVSDMyU0JHZmFLN01OWlN0aXJsdDFhb2xVRFpNT1hwZ3F6eXgwUkFmNlVXZklmS191Q0ZKMzFIOTdkS0RsUkttNHBiVlR5Q1FYNHJFY2QzSG9QMlpIRGxGODF3?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
@@ -184,23 +184,23 @@
       }
     },
     {
-      "id": "cde7bbcda4ed",
-      "title": "Süßstoff kann Darmbakterien beeinflussen: Ein Antidepressivum verstärkte den Effekt - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYUdKMXdYQm9oelNyc0xiVEZ0UERia1FIS1dzLTlqUDBKbndwSGFaVWpiYVo2TFVUbFNxX3NOUFlsZjdXZ2hjdVhXVnYycmR0eTNJeG85MF9iUTVXNFhrV2VyNDhVSDMyU0JHZmFLN01OWlN0aXJsdDFhb2xVRFpNT1hwZ3F6eXgwUkFmNlVXZklmS191Q0ZKMzFIOTdkS0RsUkttNHBiVlR5Q1FYNHJFY2QzSG9QMlpIRGxGODF3?oc=5",
-      "published": "2026-12-04T08:00:00+00:00",
+      "id": "e4af2d60140a",
+      "title": "Mandeln ganz oder teilweise entfernen? Was eine neue Studie zeigt - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOazU0SkdseW1GUEFMOXpUUUprQllLYjE3UDQzZDN0cy1yTmtxc3pILWxsUDVBeVRSdDhpZnp0VlVEeTN4LVI2QlBQR1lvWnlidkJqYlJyMkVBVkE3N2xtbGIycGtFTFZsMXd4cm9DY0p4QWFiTHhRS1lCTlVuenotdlQ1a0pjaUNLWExaOE13NldJVks1dFRZc2R3YTBZcC1wT2c?oc=5",
+      "published": "2026-12-05T07:55:00+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
       }
     },
     {
-      "id": "2d36b7611c12",
-      "title": "Wie kann man die Gesundheitsfunktionen von VNeID effektiv nutzen? - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX2RLM0pCTmtFdXlFSEdYMEQ4Tm40TktyX1pNMS1ic29DeDFZRVh2dGp3MjhGWFlTLXhjeS1XRmlub054T2pxZU9hVnVjN3JFcmFQeUZGRUo4UlBDY0hNbGh3ZUdhcXpWOWtfb3J4dGYxTmoxRl9RLVdSLUdUc2JONw?oc=5",
-      "published": "2026-12-05T14:41:09+00:00",
+      "id": "b5af068bb4f7",
+      "title": "Gesundheit: Pharmaverband befürchtet „Therapieroulette“ durch Rabattverträge - Handelsblatt",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckUyclJJX3VZR2lheWFqZW1sYThLaG0xdE16UWRMNjFkRXBUQnNJNHJfbG9HdkQxUUwyX0Y0X0xVbEhidmk5bFVpLUpvT2RsQkR3SDFZZTREbDJWWWV1M2Z5cGZQSkN3S21ramswa2pyZDNwMzFPYk9TX0llaDNjWVM4REFBTURZLVBNMWpkYUpnaVctZl9vRERGekZJREg1U2hmY2R4dXNTQXdGV3JLM3FFQXlCalNialZseWlpXzgtWThCNVdiVDJsMndQZW43TDl4SThR?oc=5",
+      "published": "2026-11-26T08:00:00+00:00",
       "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com"
       }
     },
     {
@@ -254,16 +254,6 @@
       }
     },
     {
-      "id": "e4796848de2d",
-      "title": "L-Tyrosin: Kann die Aminosäure das Leben verkürzen? - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUWlZZ1VHZDJTNGZ1YVA2WmxOY19DN2hGV2hsWGEzVWlmWHQ4Z0pOVEVvN2lONE1taGJwYXdjMnZwSlRLTVZNa0JScWoyMDJaRHUwYWdjWXEwNVVmX3gwOEJ3VkhJN1JTdVR6UnR3eTdqWUc1ZFkwaGxNUm1WSS1ubzltYjJYNXc2a1pOV1MwdFE?oc=5",
-      "published": "2026-12-03T14:17:33+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "a09b3e771b2a",
       "title": "Schweizer Bevölkerung zahlte zu viel für Medikamente – der Fall in 8 Punkten - Watson",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUZYaDBGUVlsVU53U2h6WWlndHhfNVUzYlVwbkNzVjE0bHB2SEVQVWF6Z0tBTWJCWXp1dkZjTGczbF9SdFlBZXJJaEhaWm4wNUluN0tDV202X0xvU1J0ZEZVOVFrT245ajR4LUlGUDJ6Umd1R1IwRTVfUU5TWFphejI4R3NudjZiTnl2bjlHOTlXUzFhdU1WU1ZDbGNTRVRWeGRSUXc3U3doSmg2c203R0NzWHlQYmE1amNPenN6V0c?oc=5",
@@ -274,23 +264,33 @@
       }
     },
     {
-      "id": "0ab7934490e7",
-      "title": "Lungenkrebs: Rund jeder achte Erkrankte hatte nie geraucht - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVNTdDFMNmd1RXg2djM3OVdjSUxXMmdpbGJEeDE0U2xoWjM0UWc2UGpjZU1SZUtsVTNVa2ExdnpwRUdDZW5ibk1ZUTRLdU5qdk83QTZkdVdNVnV5QW1UUTVZRTFJWEV3UDZLUWdOX3NZRlFrOXVMSm1aSTI1N3Rpb04xTkFJcGVwY1l3NUhpVkFOczZpMG11RA?oc=5",
-      "published": "2026-12-03T12:39:52+00:00",
+      "id": "e4796848de2d",
+      "title": "L-Tyrosin: Kann die Aminosäure das Leben verkürzen? - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUWlZZ1VHZDJTNGZ1YVA2WmxOY19DN2hGV2hsWGEzVWlmWHQ4Z0pOVEVvN2lONE1taGJwYXdjMnZwSlRLTVZNa0JScWoyMDJaRHUwYWdjWXEwNVVmX3gwOEJ3VkhJN1JTdVR6UnR3eTdqWUc1ZFkwaGxNUm1WSS1ubzltYjJYNXc2a1pOV1MwdFE?oc=5",
+      "published": "2026-12-03T14:17:33+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
       }
     },
     {
-      "id": "904eeb83c470",
-      "title": "Wie viele Schritte am Tag lohnen sich im Alter? - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcDc0bW5FbzRPckZCNGZPQ2tYZUhlNHd6SUpSQnRHanoxc054OE5DTkpGNTNKOHJwS1dRVHE5ZktqekJmaUhkMF9KWFpFSk9xTHpaUFg2RkkzRTdMTU9MTkRDT0drdFk3QWEwX1Z3bm9qZDRwNDhLMzN3LU5UMXVhOXdxeThCbWw1eWc?oc=5",
-      "published": "2026-12-01T07:46:15+00:00",
+      "id": "2d36b7611c12",
+      "title": "Wie kann man die Gesundheitsfunktionen von VNeID effektiv nutzen? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX2RLM0pCTmtFdXlFSEdYMEQ4Tm40TktyX1pNMS1ic29DeDFZRVh2dGp3MjhGWFlTLXhjeS1XRmlub054T2pxZU9hVnVjN3JFcmFQeUZGRUo4UlBDY0hNbGh3ZUdhcXpWOWtfb3J4dGYxTmoxRl9RLVdSLUdUc2JONw?oc=5",
+      "published": "2026-12-05T14:41:09+00:00",
       "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      }
+    },
+    {
+      "id": "af287c654a3c",
+      "title": "Prämien: Die Pharma-Lobby hat die Schweiz im Griff - Beobachter",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEpQM2o2NkNkZVZNTFVEYmZpWU44Wkk4OGtSTjl1bXp0Tk5fNVEzblVGanRNcmx0cXVydXN3NGhaM2VlMzJzTjN1Z3h1bXVFby1FeWt4eVhIZmQ5VXJDOC1UdlYzXzVEbVNKeXdlclBNWDBRdVNZeFMyZ2cyWFY3eGtHRW1wRGhVUzMwQ1ZDNFhLN0Ju?oc=5",
+      "published": "2026-08-12T07:00:00+00:00",
+      "source": {
+        "name": "Beobachter",
+        "url": "https://www.beobachter.ch"
       }
     },
     {
@@ -304,13 +304,13 @@
       }
     },
     {
-      "id": "af287c654a3c",
-      "title": "Prämien: Die Pharma-Lobby hat die Schweiz im Griff - Beobachter",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEpQM2o2NkNkZVZNTFVEYmZpWU44Wkk4OGtSTjl1bXp0Tk5fNVEzblVGanRNcmx0cXVydXN3NGhaM2VlMzJzTjN1Z3h1bXVFby1FeWt4eVhIZmQ5VXJDOC1UdlYzXzVEbVNKeXdlclBNWDBRdVNZeFMyZ2cyWFY3eGtHRW1wRGhVUzMwQ1ZDNFhLN0Ju?oc=5",
-      "published": "2026-08-12T07:00:00+00:00",
+      "id": "904eeb83c470",
+      "title": "Wie viele Schritte am Tag lohnen sich im Alter? - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcDc0bW5FbzRPckZCNGZPQ2tYZUhlNHd6SUpSQnRHanoxc054OE5DTkpGNTNKOHJwS1dRVHE5ZktqekJmaUhkMF9KWFpFSk9xTHpaUFg2RkkzRTdMTU9MTkRDT0drdFk3QWEwX1Z3bm9qZDRwNDhLMzN3LU5UMXVhOXdxeThCbWw1eWc?oc=5",
+      "published": "2026-12-01T07:46:15+00:00",
       "source": {
-        "name": "Beobachter",
-        "url": "https://www.beobachter.ch"
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -344,16 +344,6 @@
       }
     },
     {
-      "id": "a620e539ca0e",
-      "title": "Singen und neue Medikamente gegen Alzheimer - GESUNDHEITHEUTE - SRF",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQajVWOUJaNk94VXAtdHZQdnhVTHNIdnQ1VWd3NEo5RU4tNjRMbHFrQWo2d0pDU3hQaTRVWjlXeWwydUUxQ21SMWVoVXJCRWs5by03QTRMbjI1cDFnRWRPdUpLcloxV1dxN09WRnpBOUlCQV8tSGZadF95bDdkYkRodXYxaWJtdmFMdHhWeHFZMXlsMGc0VXUwRHhuanBwV3JCMjNGYUo3WlFoaVJmeHQ0MDVLbjh4ZDhCT0RxNnN2aUd0cFhzSll0ejJ1RnVSQmNPUG9IRW1xNThLdElXcjM3Zg?oc=5",
-      "published": "2026-02-07T08:00:00+00:00",
-      "source": {
-        "name": "SRF",
-        "url": "https://www.srf.ch"
-      }
-    },
-    {
       "id": "38b8b0aa9188",
       "title": "Vom Wissen zum Handeln: Verbesserung der Bezahlbarkeit von Arzneimitteln in den Ländern des Westbalkans - World Health Organization (WHO)",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZlNmcEdYcXZxdDBYazhiVjRCWHVtbms0ZG5JUWlXb0lJWXVFYjV1ak1MR05oZW5FbHFMTGpyNjJxS1ZuQWk4Nl9Wc2NHdHE3YnhrQzc1VHJNbm1QRFdMVF9WVGw2NHdVeDBHajRYX1hfZkFEMTU2Z09kcU04T1c1V3dKZ09nUUlMc3dnLVdvQ3RTYUZqSDA3d1djVXpxbU9fSFUtSGlHbHNOdFJRb29RQlpTRHEzd2pCQzd5Y3VRNmcza2dzTVVlYUp5Y1U5b01kMGpQUzZvNGctWE0tSmJRSEk5TQ?oc=5",
@@ -361,6 +351,16 @@
       "source": {
         "name": "World Health Organization (WHO)",
         "url": "https://www.who.int"
+      }
+    },
+    {
+      "id": "a620e539ca0e",
+      "title": "Singen und neue Medikamente gegen Alzheimer - GESUNDHEITHEUTE - SRF",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQajVWOUJaNk94VXAtdHZQdnhVTHNIdnQ1VWd3NEo5RU4tNjRMbHFrQWo2d0pDU3hQaTRVWjlXeWwydUUxQ21SMWVoVXJCRWs5by03QTRMbjI1cDFnRWRPdUpLcloxV1dxN09WRnpBOUlCQV8tSGZadF95bDdkYkRodXYxaWJtdmFMdHhWeHFZMXlsMGc0VXUwRHhuanBwV3JCMjNGYUo3WlFoaVJmeHQ0MDVLbjh4ZDhCT0RxNnN2aUd0cFhzSll0ejJ1RnVSQmNPUG9IRW1xNThLdElXcjM3Zg?oc=5",
+      "published": "2026-02-07T08:00:00+00:00",
+      "source": {
+        "name": "SRF",
+        "url": "https://www.srf.ch"
       }
     },
     {
@@ -391,16 +391,6 @@
       "source": {
         "name": "T-Online",
         "url": "https://www.t-online.de"
-      }
-    },
-    {
-      "id": "828c06e3dfb4",
-      "title": "Warum bei E-Zigaretten nicht nur das Nikotin bedenklich ist - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUdEVkpJWEJpR0NYMkpQY3k0ZzV2V2lxa01yY0l4LW5ma25CTWtHd3c5cEZqaGF4Q3FKdTBsQ3NTVW5hdHNFZXQtVV9UZE1pVzJyX3EtUVRwNThtMklIWmFsblBLUG5vcmxjMXIyMXluTUlmZFlBR0Q3QldxTTFYRlh6UGs0dS1zYy1mMA?oc=5",
-      "published": "2026-12-01T08:38:56+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
       }
     },
     {
@@ -461,6 +451,16 @@
       "source": {
         "name": "Blick",
         "url": "https://www.blick.ch"
+      }
+    },
+    {
+      "id": "8d1b44d7ba3c",
+      "title": "Nach fast zwei Jahren Bemühungen gelangt ein lebenswichtiges Medikament für schwangere Frauen nach Rumänien / Jährlich könnten etwa 1,2 Millionen Labetalol-Tabletten importiert werden - Informat.ro",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDBLX0NqaTZWZzBkaDFIclJsOWlrNnJEWnRsTVB4NWltRm51emVXTm1QdlZFUXQ1UzAwMUdYdXZvQXdMOWdDMXpsMVVJa05ZSHVXS0dsbkpHSGVsblEtbUl0NEZjTHYxNV9YZDJwZ2VTRE5xRXVPVDZtUTJCRVUxaFJ2b2NKNU9ITUFTWVZmUndZbElqanRXWG1JN1phY1J2RkJyTnJpN2pzS085LXA3NWppcw?oc=5",
+      "published": "2026-12-06T10:07:48+00:00",
+      "source": {
+        "name": "Informat.ro",
+        "url": "https://informat.ro"
       }
     },
     {
@@ -584,6 +584,16 @@
       }
     },
     {
+      "id": "cc2df3f3417e",
+      "title": "Lektion 2: Traditionelle Medizin näher an die Bevölkerung bringen und die Behandlungsqualität verbessern. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNellFRkhjNklwTWNWbzZQQmhZVnhCWEI0LXBlZ295RjhPbG5CXzg0YThDRFZCcGctSmxPSHVybHROWHhGZVRQOGllaWxqMmdZNHpLU3J1bnZJMllES2MtU2tZN2huUlBBZURGclNDVWhoSlpQTFhNemFNMHEzTVNvWlRITEdyeURVaDIwVzVJUVdRTERPdTg5em5qejZHRFU?oc=5",
+      "published": "2026-12-03T02:45:15+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      }
+    },
+    {
       "id": "ae3d250cee54",
       "title": "Todesfälle mit Tavneos: Swissmedic wartet ab - Watson",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHNPLXpycS1URHYwNXkxYXppM2pnV2pPc2ZBRVR6cmxxZkZhU2ZjYUdRYXBqNUJpa3FwcWVnTkRfcV9IVlZ4WmFZV3hHNGxXUmdoU1MtRTFWdjBNTUZXNnY4WnBpYkVQV2lZRUJuang4dGlwejZwU1l3RE5FT2JQRHhDQ1o3OTNJS1BTZXgtRkpjVzJ1WWxfazdOVXdaWWxQQVpxOHJ6Z1BWQVhT?oc=5",
@@ -624,16 +634,6 @@
       }
     },
     {
-      "id": "aa6ba7bc2e7c",
-      "title": "BMG-Abteilungsleiter Müller: Weitere Einsparungen bei Arzneimitteln möglich - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmNQaURqS2pETWxhb2dpRHRQMFBXRGE4b3dNOTRoVUktSGFHNVlvSnU2eXRkdVpqNzFLalN2amdQYk1MM1dZaS1NcGFqaGNCeHdldFZWRXdScVppN3NlZXoyZjZwdmZ2MTZxOTNjY0hROVZMNDdEcUNkdlQwb2tvMWMwdWkxNksxLTZPU1JDUTlCM19ZN0pENVNB?oc=5",
-      "published": "2026-11-05T08:00:00+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
       "id": "5a3253a84222",
       "title": "Zuzahlung für Medikamente steigt 2027 auf 7,50 bis 15 Euro - Apotheken Umschau",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVkx4Si1tRnNsZGFsVXhUWXg3azRpX3pxb3JGYWt4dEcwYk9BdVp2Qm8xZml6YWdSSFFWWVF5cWpJTWJ2eUJJVjZKckFJU2pfa3ROR0pFVGZOb0lvRnVkV3ZvUEhDZnk0MngxdUlHdzlGelNEem1zSldLSnlkdmNnajNPT0xMYlREdmFjc0hVQ2Y2N1BrSVpXbmM0VzMtaUlmZWgzMU1YUzIySk5FclRCUEFiSQ?oc=5",
@@ -641,6 +641,16 @@
       "source": {
         "name": "Apotheken Umschau",
         "url": "https://www.apotheken-umschau.de"
+      }
+    },
+    {
+      "id": "aa6ba7bc2e7c",
+      "title": "BMG-Abteilungsleiter Müller: Weitere Einsparungen bei Arzneimitteln möglich - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmNQaURqS2pETWxhb2dpRHRQMFBXRGE4b3dNOTRoVUktSGFHNVlvSnU2eXRkdVpqNzFLalN2amdQYk1MM1dZaS1NcGFqaGNCeHdldFZWRXdScVppN3NlZXoyZjZwdmZ2MTZxOTNjY0hROVZMNDdEcUNkdlQwb2tvMWMwdWkxNksxLTZPU1JDUTlCM19ZN0pENVNB?oc=5",
+      "published": "2026-11-05T08:00:00+00:00",
+      "source": {
+        "name": "Pharmazeutische Zeitung",
+        "url": "https://www.pharmazeutische-zeitung.de"
       }
     },
     {
@@ -991,16 +1001,6 @@
       "source": {
         "name": "Watson",
         "url": "https://www.watson.ch"
-      }
-    },
-    {
-      "id": "2ae0768acb65",
-      "title": "Medikamente nicht lieferbar – was können Sie tun? - Beobachter",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMEZEVEx1N3g0WUZPYTFnNlNfRUQ1OVhIY3JHR1FOYlJORGFQQnVGUHJLV2FMemxyQm9JZmp0dm9SNUhudDYyaV9QdXVsNjFKdGU0WGwxUkN6bTFJWllFT1pWWGhUemIxUTViNFlrNlFHTjh5cmpZTEVYdjhTMHRHdlF5T2Q?oc=5",
-      "published": "2024-08-22T07:00:00+00:00",
-      "source": {
-        "name": "Beobachter",
-        "url": "https://www.beobachter.ch"
       }
     }
   ]

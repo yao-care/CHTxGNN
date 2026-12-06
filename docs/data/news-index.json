@@ -1,7 +1,600 @@
 {
-  "generated": "2026-12-06T02:46:30.615084+00:00",
-  "count": 56,
+  "generated": "2026-12-06T10:56:53.701948+00:00",
+  "count": 66,
   "news": [
+    {
+      "id": "de33d5e5872a",
+      "title": "Pankreas: Zuerst die Läsion, dann der Krebs?",
+      "published": "2026-12-06T05:23:00+00:00",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVRhUzRqM3VTeXRqMUlVYVktTFNhSzFLVnhjTHgtU3RwcWhWcG1leHkyMldmSVQ0ZjZvNlY5NmhheWdJZERzY25qSnd3VmR1V1NaTlBFV0tlMFRvUVg1SnRiVGJTU2hRQ3J6eTR2dWhaWmE1enRkbHZrV25hWndiRW9malpqRllpYW9nWUpGYmpadw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a6b5795f912",
+      "title": "Vergrößerte Lymphknoten erwiesen sich als Symptom einer fortgeschrittenen Krebserkrankung. Der 2-jährige Leon kämpft gegen ein Neuroblastom im IV. Stadium - Cancer Fighters",
+      "published": "2026-12-04T18:13:02+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "neuroblastoma",
+          "keyword": "Neuroblastom",
+          "related_drugs": [
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "procarbazinum",
+              "name": "Procarbazinum",
+              "url": "/drugs/procarbazinum/"
+            },
+            {
+              "slug": "zanubrutinibum",
+              "name": "Zanubrutinibum",
+              "url": "/drugs/zanubrutinibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4326b6740e1",
+      "title": "Phase-I/II-Studie: Imdatifan bei Nierenkrebs vielversprechend - Pharmazeutische Zeitung",
+      "published": "2026-12-04T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1RrN2M3WFNDSnZnNVRYN1ljX09iWmU4VTE3dFk3UFA5VXVyX2FzZGJWS25adGxDV2pTbDEyaUpNVmlxczBWLVpKTE5vcFJiclV1NC1uZlhwVHlwMEc0eVdlNllraWhJQ1lsWmlZamlJRW5UdmFzX3hmU1gyemM0LVRZQXlRVEQxSVg5UWpZQ3FHaUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs",
+          "related_drugs": [
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68d7dfbe3ac9",
+      "title": "Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?",
+      "published": "2026-12-04T00:21:24+00:00",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRl9PcHJrUkNVdnQyU2ZnbFR6MV9wamp4bXRqalllQ3ZoZXljNl9ONE8yTHhtc2Njd1VhcjhRWGNTb2t1UGZadmFsLTBfYnlPUllmajAxQlhlald1MjJKdTBuOEJ4SndmNF93OHpyQlF1RGlDdm9wYms1ekx2RWdIaF81bjdYVVQ2ZVRtalNOVUowX3p2b3drdG4wWGF0aHBVYzVUd1pFcGY1MHJRZWNOYXE0SlhuVjlpZXVPWkFQQVQwdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba4009993e60",
+      "title": "Neuroblastom: Studie zeigt neuen Ansatz im Kampf gegen Krebs - 5 Minuten",
+      "published": "2026-12-02T17:44:13+00:00",
+      "sources": [
+        {
+          "name": "5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZqc0l4UG5kaXlrUldheTE3QV92WUIyWUVIVWtpQ3Zzd1pzZkRHbzlrUUVKVHZkQmpHYy1abkJqenhhTThOVlBIZnB4M01mNVFXbk1sNjhqSHR2amEwWjcySzJzN0NhaDdKaEx5RjJ1WWMyWXdHNDJJbjJnQVNGM18zRlVBYTExSHRReW9CMjNLZ182cER0UWRZenB3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "neuroblastoma",
+          "keyword": "Neuroblastom",
+          "related_drugs": [
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "procarbazinum",
+              "name": "Procarbazinum",
+              "url": "/drugs/procarbazinum/"
+            },
+            {
+              "slug": "zanubrutinibum",
+              "name": "Zanubrutinibum",
+              "url": "/drugs/zanubrutinibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2dcd7e16a1f6",
+      "title": "Reaktivierte Immunzellen im Kampf gegen Neuroblastom-Metastasen",
+      "published": "2026-12-02T13:12:00+00:00",
+      "sources": [
+        {
+          "name": "News.at",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzBFbWJMYVYxZ3RfUjBGT09Xb0xvanRtMnBNTDJtMHpXRWZmaHZ0RWRIa3NOR2dma096cDd4S0N1UUVjNGhscWRHNTJLcUY0TURpSHhJalc2Y3k2dHU5X25EUVZVUUw2V2dCRnRCWW5ncVpXaW8tTDdyOV9FbWlpd1JpY0t6WTFZY0tqQjNKdGdXbnh1UWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuroblastoma",
+          "keyword": "Neuroblastom",
+          "related_drugs": [
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "procarbazinum",
+              "name": "Procarbazinum",
+              "url": "/drugs/procarbazinum/"
+            },
+            {
+              "slug": "zanubrutinibum",
+              "name": "Zanubrutinibum",
+              "url": "/drugs/zanubrutinibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2ff9c45c690",
+      "title": "Video: Der Fall Schroeder: Anti-Rechts-Neurose im ZDF - Apollo News",
+      "published": "2026-12-01T11:30:00+00:00",
+      "sources": [
+        {
+          "name": "Apollo News",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zdm5xVmpRUUw0Rm9YaWhydXNtdnRoOTdOR1JWVktwelRxQjBEN3NzMkdVNFgwUkVCVXV2c2lweEt5cm9oMUVOWWx4d0FnR20wRGp4NHROQ2w0TTVLRXNWT3JlbVJQb1dheXg0Vmlfak1yczZZYW1BNEJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neurotic disorder",
+          "keyword": "Neurose",
+          "related_drugs": [
+            {
+              "slug": "agomelatinum",
+              "name": "Agomelatinum",
+              "url": "/drugs/agomelatinum/"
+            },
+            {
+              "slug": "reboxetinum",
+              "name": "Reboxetinum",
+              "url": "/drugs/reboxetinum/"
+            },
+            {
+              "slug": "vortioxetinum",
+              "name": "Vortioxetinum",
+              "url": "/drugs/vortioxetinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24e48f277b9d",
+      "title": "Narkolepsie: Übermüdet, überfordert und übersehen - DocCheck News",
+      "published": "2026-11-30T14:34:57+00:00",
+      "sources": [
+        {
+          "name": "DocCheck News",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzRmalgzZ3M5bmtzclpaUVoyc0laS3RvZXljeDlCaW9nWW1nb2pZX0VoRWd0SUpVdEJaM21ab0R2RnNlUFBkd1hFU1hsRlMxbU1iMVkxMTdraHFiSDlCdFk1WjNvZTE4ajY0blVhakVFcURJblowend6ZGx2Z3Q1ZjlQczItdlc0bWZMMzIyS3J0ZU5XV2twV3FWaWVYaEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcolepsy",
+          "keyword": "Narkolepsie",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "77bdfcff9d1f",
+      "title": "Med Uni Graz: Licht gegen Mundsoor – Projekt mit Äthiopien",
+      "published": "2026-11-30T11:55:16+00:00",
+      "sources": [
+        {
+          "name": "austria.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcFFSY3dNcjQxNzFfM19TUThUN1duS0lUSWp2UHhkWk5ZVXRGZXpXSERVMUd1d0tEV09xZmx4RGpCRFR6OXZnam8wbFpHaVYtWkhTU1JLUk9kd2w0WHpfdDdRbEU1bTcxamEwanRtbTlkaV9SMVpsYks2X1hJTDlqRzFXejVQYjNPOXlNNExoNmxWZGppS281RFdMTHBQZTJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "oral candidiasis",
+          "keyword": "Mundsoor",
+          "related_drugs": [
+            {
+              "slug": "prucalopridum",
+              "name": "Prucalopridum",
+              "url": "/drugs/prucalopridum/"
+            },
+            {
+              "slug": "rifaximinum",
+              "name": "Rifaximinum",
+              "url": "/drugs/rifaximinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50d64d0c30d4",
+      "title": "Seltene Krebserkrankung: Dieter Nuhr hat das Hodgkin-Lymphom – was man wissen sollte - RP Online",
+      "published": "2026-11-29T14:50:00+00:00",
+      "sources": [
+        {
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hodgkins lymphoma",
+          "keyword": "Hodgkin-Lymphom",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "methotrexatum",
+              "name": "Methotrexatum",
+              "url": "/drugs/methotrexatum/"
+            },
+            {
+              "slug": "pegaspargasum",
+              "name": "Pegaspargasum",
+              "url": "/drugs/pegaspargasum/"
+            },
+            {
+              "slug": "venetoclaxum",
+              "name": "Venetoclaxum",
+              "url": "/drugs/venetoclaxum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "0df9ebaa968a",
       "title": "Statt der ersehnten Fahrradtour mit Papa – Krankenhaus und der Kampf gegen Leukämie. Der 6-jährige Olek braucht eine Knochenmarktransplantation - Cancer Fighters",

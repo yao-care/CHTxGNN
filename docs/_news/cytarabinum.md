@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Cytarabinum?">
-<strong>Cytarabinum</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Cytarabinum</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,23 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cytarabinum mit de
 <li>ganglioneuroblastoma (disease)</li>
 <li>vertebral anomalies and variable endocrine and T-cell dysfunction</li>
 <li>retroperitoneal neoplasm</li>
-<li>neuroblastoma</li>
+<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 Neuroblastom</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cytarabinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (27)
+
+### [Pankreas: Zuerst die Läsion, dann der Krebs?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVRhUzRqM3VTeXRqMUlVYVktTFNhSzFLVnhjTHgtU3RwcWhWcG1leHkyMldmSVQ0ZjZvNlY5NmhheWdJZERzY25qSnd3VmR1V1NaTlBFV0tlMFRvUVg1SnRiVGJTU2hRQ3J6eTR2dWhaWmE1enRkbHZrV25hWndiRW9malpqRllpYW9nWUpGYmpadw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Kleinzelliges Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
+
+Quelle: [medonline](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVRhUzRqM3VTeXRqMUlVYVktTFNhSzFLVnhjTHgtU3RwcWhWcG1leHkyMldmSVQ0ZjZvNlY5NmhheWdJZERzY25qSnd3VmR1V1NaTlBFV0tlMFRvUVg1SnRiVGJTU2hRQ3J6eTR2dWhaWmE1enRkbHZrV25hWndiRW9malpqRllpYW9nWUpGYmpadw?oc=5)
+
+---
 
 ### [Sprecher nennt Details: Tumor-OP bei Bundeskanzler Friedrich Merz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0F2RVpFcUJ5YTdxVFRFMUcwclJoQ3dBbnRmZ2NuYkI0M2xzQ2xBeEFQTEVzVGotMXpDSURlang2dEhOa1ZtQjZWSi15Z0E4Wl9tRDdPQUdrNFFCS1IxSWNFU0tvVXBPRnNxU05hVWs5MkhLcW1OSWFjcmlKX24xRlNMcGdNcU8xc3JFNnl0TjY1Z1VjQzEyRm82OE5PanNwekQ4NTFkS0k?oc=5)
 
@@ -100,6 +110,16 @@ Quelle: [Kreiszeitung Wesermarsch](https://news.google.com/rss/articles/CBMixwFB
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Kleinzelliges Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
 
 Quelle: [GALA.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5)
+
+---
+
+### [Vergrößerte Lymphknoten erwiesen sich als Symptom einer fortgeschrittenen Krebserkrankung. Der 2-jährige Leon kämpft gegen ein Neuroblastom im IV. Stadium - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Neuroblastom</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Kleinzelliges Lungenkarzinom (small cell lung carcinoma)“ (L3); “Neuroblastom” → vorhergesagte Indikation „neuroblastoma“ (L5)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5)
 
 ---
 
@@ -193,6 +213,16 @@ Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxN
 
 ---
 
+### [Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRl9PcHJrUkNVdnQyU2ZnbFR6MV9wamp4bXRqalllQ3ZoZXljNl9ONE8yTHhtc2Njd1VhcjhRWGNTb2t1UGZadmFsLTBfYnlPUllmajAxQlhlald1MjJKdTBuOEJ4SndmNF93OHpyQlF1RGlDdm9wYms1ekx2RWdIaF81bjdYVVQ2ZVRtalNOVUowX3p2b3drdG4wWGF0aHBVYzVUd1pFcGY1MHJRZWNOYXE0SlhuVjlpZXVPWkFQQVQwdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Kleinzelliges Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
+
+Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRl9PcHJrUkNVdnQyU2ZnbFR6MV9wamp4bXRqalllQ3ZoZXljNl9ONE8yTHhtc2Njd1VhcjhRWGNTb2t1UGZadmFsLTBfYnlPUllmajAxQlhlald1MjJKdTBuOEJ4SndmNF93OHpyQlF1RGlDdm9wYms1ekx2RWdIaF81bjdYVVQ2ZVRtalNOVUowX3p2b3drdG4wWGF0aHBVYzVUd1pFcGY1MHJRZWNOYXE0SlhuVjlpZXVPWkFQQVQwdw?oc=5)
+
+---
+
 ### [Die Leukämie ist zurück und hat ihm erneut seine unbeschwerte Kindheit genommen. Der 12-jährige Kuba braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUzVTZnRpU1dUOE56RW5EbWRRRVBqMWNhNmZPWktnbjRBc2MtdXpuWUVtMWhRdFZ6XzYyWGNDSURFbFVqUXBKWXZCT1FOSXZON1ViWEU1ZkRpX0pDNkJkeFE5S3dkLUFRemdn?oc=5)
 
 2026-12-03 <span class="news-indication-tag">cancer</span>
@@ -223,6 +253,16 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pd
 
 ---
 
+### [Neuroblastom: Studie zeigt neuen Ansatz im Kampf gegen Krebs - 5 Minuten](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZqc0l4UG5kaXlrUldheTE3QV92WUIyWUVIVWtpQ3Zzd1pzZkRHbzlrUUVKVHZkQmpHYy1abkJqenhhTThOVlBIZnB4M01mNVFXbk1sNjhqSHR2amEwWjcySzJzN0NhaDdKaEx5RjJ1WWMyWXdHNDJJbjJnQVNGM18zRlVBYTExSHRReW9CMjNLZ182cER0UWRZenB3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Krebs</span> <span class="news-indication-tag">Neuroblastom</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Kleinzelliges Lungenkarzinom (small cell lung carcinoma)“ (L3); “Neuroblastom” → vorhergesagte Indikation „neuroblastoma“ (L5)</span>
+
+Quelle: [5 Minuten](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZqc0l4UG5kaXlrUldheTE3QV92WUIyWUVIVWtpQ3Zzd1pzZkRHbzlrUUVKVHZkQmpHYy1abkJqenhhTThOVlBIZnB4M01mNVFXbk1sNjhqSHR2amEwWjcySzJzN0NhaDdKaEx5RjJ1WWMyWXdHNDJJbjJnQVNGM18zRlVBYTExSHRReW9CMjNLZ182cER0UWRZenB3?oc=5)
+
+---
+
 ### [Gute Nachrichten von Sarah Kuttner: Ihr Tumor ist geschrumpft](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">Tumor</span>
@@ -250,6 +290,16 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qT
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Kleinzelliges Lungenkarzinom (small cell lung carcinoma)“ (L3)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMid0FVX3lxTE9SRGJjQW5CelVpWnB5VTRwRWxGNHRCelEtWFVxb1o1RHpmbmtCUDRQMzU3ZUU1Mk52eDY2U1YyaGVCTWdqSkpteTBqRzBtSlVsZDVmeGwwc3Y4a0o2d3NkbmZjUVlfU1EyMjRqc1NMRUZ5QUhQNEVB?oc=5)
+
+---
+
+### [Reaktivierte Immunzellen im Kampf gegen Neuroblastom-Metastasen](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzBFbWJMYVYxZ3RfUjBGT09Xb0xvanRtMnBNTDJtMHpXRWZmaHZ0RWRIa3NOR2dma096cDd4S0N1UUVjNGhscWRHNTJLcUY0TURpSHhJalc2Y3k2dHU5X25EUVZVUUw2V2dCRnRCWW5ncVpXaW8tTDdyOV9FbWlpd1JpY0t6WTFZY0tqQjNKdGdXbnh1UWc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Neuroblastom</span>
+
+<span class="news-basis">Bezug: “Neuroblastom” → vorhergesagte Indikation „neuroblastoma“ (L5)</span>
+
+Quelle: [News.at](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzBFbWJMYVYxZ3RfUjBGT09Xb0xvanRtMnBNTDJtMHpXRWZmaHZ0RWRIa3NOR2dma096cDd4S0N1UUVjNGhscWRHNTJLcUY0TURpSHhJalc2Y3k2dHU5X25EUVZVUUw2V2dCRnRCWW5ncVpXaW8tTDdyOV9FbWlpd1JpY0t6WTFZY0tqQjNKdGdXbnh1UWc?oc=5)
 
 ---
 

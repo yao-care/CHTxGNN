@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pitolisantum. 3 vorhergesagte Indikationen."
 permalink: /news/pitolisantum/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nachrichten zu Pitolisantum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pitolisantum?">
-<strong>Pitolisantum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Pitolisantum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pitolisantum mit d
 <p><a href="{{ '/drugs/pitolisantum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
 
 ### [ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
 
@@ -44,6 +44,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pitolisantum mit d
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
 
 Quelle: [Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
+
+---
+
+### [Narkolepsie: Übermüdet, überfordert und übersehen - DocCheck News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzRmalgzZ3M5bmtzclpaUVoyc0laS3RvZXljeDlCaW9nWW1nb2pZX0VoRWd0SUpVdEJaM21ab0R2RnNlUFBkd1hFU1hsRlMxbU1iMVkxMTdraHFiSDlCdFk1WjNvZTE4ajY0blVhakVFcURJblowend6ZGx2Z3Q1ZjlQczItdlc0bWZMMzIyS3J0ZU5XV2twV3FWaWVYaEE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Narkolepsie</span>
+
+<span class="news-basis">Bezug: “Narkolepsie” → ursprüngliche Indikation</span>
+
+Quelle: [DocCheck News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzRmalgzZ3M5bmtzclpaUVoyc0laS3RvZXljeDlCaW9nWW1nb2pZX0VoRWd0SUpVdEJaM21ab0R2RnNlUFBkd1hFU1hsRlMxbU1iMVkxMTdraHFiSDlCdFk1WjNvZTE4ajY0blVhakVFcURJblowend6ZGx2Z3Q1ZjlQczItdlc0bWZMMzIyS3J0ZU5XV2twV3FWaWVYaEE?oc=5)
 
 ---
 

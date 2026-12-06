@@ -59,6 +59,18 @@
       "count": 2
     }
   ],
+  "/drugs/agomelatinum/": [
+    {
+      "url": "/news/agomelatinum/",
+      "title": "Nachrichten zu Agomelatinum",
+      "count": 1
+    },
+    {
+      "url": "/news/neurotic-disorder/",
+      "title": "Nachrichten zu Neurose (neurotic disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/amifampridinum/": [
     {
       "url": "/news/amifampridinum/",
@@ -87,12 +99,17 @@
     {
       "url": "/news/bendamustinum/",
       "title": "Nachrichten zu Bendamustinum",
-      "count": 22
+      "count": 27
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/benralizumabum/": [
@@ -224,12 +241,17 @@
     {
       "url": "/news/cytarabinum/",
       "title": "Nachrichten zu Cytarabinum",
-      "count": 22
+      "count": 27
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
+      "count": 3
     }
   ],
   "/drugs/diazepamum/": [
@@ -260,12 +282,12 @@
     {
       "url": "/news/docetaxelum/",
       "title": "Nachrichten zu Docetaxelum",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
     }
   ],
   "/drugs/dorzolamidum/": [
@@ -337,12 +359,12 @@
     {
       "url": "/news/everolimusum/",
       "title": "Nachrichten zu Everolimusum",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
     }
   ],
   "/drugs/famciclovirum/": [
@@ -414,12 +436,17 @@
     {
       "url": "/news/idelalisibum/",
       "title": "Nachrichten zu Idelalisibum",
-      "count": 22
+      "count": 27
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/isotretinoinum/": [
@@ -462,24 +489,24 @@
     {
       "url": "/news/lenalidomidum/",
       "title": "Nachrichten zu Lenalidomidum",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
     }
   ],
   "/drugs/lenvatinibum/": [
     {
       "url": "/news/lenvatinibum/",
       "title": "Nachrichten zu Lenvatinibum",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
     }
   ],
   "/drugs/levodopa/": [
@@ -541,6 +568,11 @@
     {
       "url": "/news/methotrexatum/",
       "title": "Nachrichten zu Methotrexatum",
+      "count": 2
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 1
     },
     {
@@ -571,6 +603,18 @@
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 5
+    }
+  ],
+  "/drugs/modafinilum/": [
+    {
+      "url": "/news/modafinilum/",
+      "title": "Nachrichten zu Modafinilum",
+      "count": 1
+    },
+    {
+      "url": "/news/narcolepsy/",
+      "title": "Nachrichten zu Narkolepsie (narcolepsy)",
+      "count": 1
     }
   ],
   "/drugs/morphinum/": [
@@ -613,12 +657,12 @@
     {
       "url": "/news/ofatumumabum/",
       "title": "Nachrichten zu Ofatumumabum",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
     }
   ],
   "/drugs/omalizumabum/": [
@@ -637,12 +681,12 @@
     {
       "url": "/news/oxaliplatinum/",
       "title": "Nachrichten zu Oxaliplatinum",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
     }
   ],
   "/drugs/oxcarbazepinum/": [
@@ -673,24 +717,36 @@
     {
       "url": "/news/panobinostatum/",
       "title": "Nachrichten zu Panobinostatum",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
     }
   ],
   "/drugs/pazopanibum/": [
     {
       "url": "/news/pazopanibum/",
       "title": "Nachrichten zu Pazopanibum",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
+    }
+  ],
+  "/drugs/pegaspargasum/": [
+    {
+      "url": "/news/pegaspargasum/",
+      "title": "Nachrichten zu Pegaspargasum",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
+      "count": 1
     }
   ],
   "/drugs/pimecrolimusum/": [
@@ -709,12 +765,17 @@
     {
       "url": "/news/pitolisantum/",
       "title": "Nachrichten zu Pitolisantum",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/narcolepsy/",
+      "title": "Nachrichten zu Narkolepsie (narcolepsy)",
+      "count": 1
     }
   ],
   "/drugs/pramipexolum/": [
@@ -741,10 +802,27 @@
       "count": 5
     }
   ],
+  "/drugs/procarbazinum/": [
+    {
+      "url": "/news/procarbazinum/",
+      "title": "Nachrichten zu Procarbazinum",
+      "count": 3
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
+      "count": 3
+    }
+  ],
   "/drugs/prucalopridum/": [
     {
       "url": "/news/prucalopridum/",
       "title": "Nachrichten zu Prucalopridum",
+      "count": 2
+    },
+    {
+      "url": "/news/oral-candidiasis/",
+      "title": "Nachrichten zu Mundsoor (oral candidiasis)",
       "count": 1
     },
     {
@@ -753,16 +831,40 @@
       "count": 1
     }
   ],
+  "/drugs/reboxetinum/": [
+    {
+      "url": "/news/reboxetinum/",
+      "title": "Nachrichten zu Reboxetinum",
+      "count": 1
+    },
+    {
+      "url": "/news/neurotic-disorder/",
+      "title": "Nachrichten zu Neurose (neurotic disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/regorafenibum/": [
     {
       "url": "/news/regorafenibum/",
       "title": "Nachrichten zu Regorafenibum",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
+    }
+  ],
+  "/drugs/rifaximinum/": [
+    {
+      "url": "/news/rifaximinum/",
+      "title": "Nachrichten zu Rifaximinum",
+      "count": 1
+    },
+    {
+      "url": "/news/oral-candidiasis/",
+      "title": "Nachrichten zu Mundsoor (oral candidiasis)",
+      "count": 1
     }
   ],
   "/drugs/risankizumabum/": [
@@ -868,12 +970,12 @@
     {
       "url": "/news/sunitinibum/",
       "title": "Nachrichten zu Sunitinibum",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
     }
   ],
   "/drugs/tacrolimusum/": [
@@ -1053,12 +1155,53 @@
     {
       "url": "/news/vandetanibum/",
       "title": "Nachrichten zu Vandetanibum",
-      "count": 22
+      "count": 27
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Tumor (cancer)",
-      "count": 22
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 26
+    },
+    {
+      "url": "/news/renal-carcinoma/",
+      "title": "Nachrichten zu Nierenkrebs (renal carcinoma)",
+      "count": 1
+    }
+  ],
+  "/drugs/venetoclaxum/": [
+    {
+      "url": "/news/venetoclaxum/",
+      "title": "Nachrichten zu Venetoclaxum",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
+      "count": 1
+    }
+  ],
+  "/drugs/vortioxetinum/": [
+    {
+      "url": "/news/vortioxetinum/",
+      "title": "Nachrichten zu Vortioxetinum",
+      "count": 1
+    },
+    {
+      "url": "/news/neurotic-disorder/",
+      "title": "Nachrichten zu Neurose (neurotic disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/zanubrutinibum/": [
+    {
+      "url": "/news/zanubrutinibum/",
+      "title": "Nachrichten zu Zanubrutinibum",
+      "count": 3
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
+      "count": 3
     }
   ]
 }

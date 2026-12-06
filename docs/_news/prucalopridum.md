@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Prucalopridum. 10 vorhergesagte Indikationen."
 permalink: /news/prucalopridum/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Nachrichten zu Prucalopridum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Prucalopridum?">
-<strong>Prucalopridum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Prucalopridum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Prucalopridum mit 
 <li>Hypoalphalipoproteinämie (hypoalphalipoproteinemia)</li>
 <li>homozygous familial hypercholesterolemia</li>
 <li>duodenal ulcer (disease)</li>
-<li>oral candidiasis</li>
+<li class="indication-matched">oral candidiasis<span class="indication-tag">📰 Mundsoor</span></li>
 <li>obsolete familial combined hyperlipidemia</li>
 <li>amyloidosis (disease)</li>
 <li>strongyloidiasis</li>
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Prucalopridum mit 
 <p><a href="{{ '/drugs/prucalopridum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
 
 ### [AL-Amyloidose: Neue Immuntherapie auf dem Prüfstand](https://news.google.com/rss/articles/CBMifkFVX3lxTE9oRHZOQk1HOVd6YnNPc2NTT2ZEWjZndEVNT25ZMGtqaXlDUXkxc2ZJTVR6VnZkU0tQZDBrbW9WUXdvZVY0TWp0SUxDM3R1TmlnelhJTTllU2ZNNmJyYURxSndzWWNxOWFmQkRKRC1MMFdEdmg3SFFtX3BidzQxQQ?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Prucalopridum mit 
 <span class="news-basis">Bezug: “AL-Amyloidose” → vorhergesagte Indikation „primary amyloidosis“ (L5)</span>
 
 Quelle: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE9oRHZOQk1HOVd6YnNPc2NTT2ZEWjZndEVNT25ZMGtqaXlDUXkxc2ZJTVR6VnZkU0tQZDBrbW9WUXdvZVY0TWp0SUxDM3R1TmlnelhJTTllU2ZNNmJyYURxSndzWWNxOWFmQkRKRC1MMFdEdmg3SFFtX3BidzQxQQ?oc=5)
+
+---
+
+### [Med Uni Graz: Licht gegen Mundsoor – Projekt mit Äthiopien](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcFFSY3dNcjQxNzFfM19TUThUN1duS0lUSWp2UHhkWk5ZVXRGZXpXSERVMUd1d0tEV09xZmx4RGpCRFR6OXZnam8wbFpHaVYtWkhTU1JLUk9kd2w0WHpfdDdRbEU1bTcxamEwanRtbTlkaV9SMVpsYks2X1hJTDlqRzFXejVQYjNPOXlNNExoNmxWZGppS281RFdMTHBQZTJR?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Mundsoor</span>
+
+<span class="news-basis">Bezug: “Mundsoor” → vorhergesagte Indikation „oral candidiasis“ (L5)</span>
+
+Quelle: [austria.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcFFSY3dNcjQxNzFfM19TUThUN1duS0lUSWp2UHhkWk5ZVXRGZXpXSERVMUd1d0tEV09xZmx4RGpCRFR6OXZnam8wbFpHaVYtWkhTU1JLUk9kd2w0WHpfdDdRbEU1bTcxamEwanRtbTlkaV9SMVpsYks2X1hJTDlqRzFXejVQYjNPOXlNNExoNmxWZGppS281RFdMTHBQZTJR?oc=5)
 
 ---
 

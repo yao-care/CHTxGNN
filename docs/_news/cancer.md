@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Tumor (cancer)"
+title: "Nachrichten zu Krebs (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Tumor (cancer). 22 Beiträge, 17 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Krebs (cancer). 26 Beiträge, 17 verwandte Arzneimittel."
 permalink: /news/cancer/
 last_modified_at: 2026-12-06
 ---
 
-# Nachrichten zu Tumor (cancer)
+# Nachrichten zu Krebs (cancer)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Tumor (cancer)?">
-<strong>Tumor (cancer)</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Krebs (cancer)?">
+<strong>Krebs (cancer)</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Tumor“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -43,7 +43,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Tumor“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (26)
+
+### [Pankreas: Zuerst die Läsion, dann der Krebs?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVRhUzRqM3VTeXRqMUlVYVktTFNhSzFLVnhjTHgtU3RwcWhWcG1leHkyMldmSVQ0ZjZvNlY5NmhheWdJZERzY25qSnd3VmR1V1NaTlBFV0tlMFRvUVg1SnRiVGJTU2hRQ3J6eTR2dWhaWmE1enRkbHZrV25hWndiRW9malpqRllpYW9nWUpGYmpadw?oc=5)
+
+2026-12-06
+
+Quelle: [medonline](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVRhUzRqM3VTeXRqMUlVYVktTFNhSzFLVnhjTHgtU3RwcWhWcG1leHkyMldmSVQ0ZjZvNlY5NmhheWdJZERzY25qSnd3VmR1V1NaTlBFV0tlMFRvUVg1SnRiVGJTU2hRQ3J6eTR2dWhaWmE1enRkbHZrV25hWndiRW9malpqRllpYW9nWUpGYmpadw?oc=5)
+
+---
 
 ### [Sprecher nennt Details: Tumor-OP bei Bundeskanzler Friedrich Merz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0F2RVpFcUJ5YTdxVFRFMUcwclJoQ3dBbnRmZ2NuYkI0M2xzQ2xBeEFQTEVzVGotMXpDSURlang2dEhOa1ZtQjZWSi15Z0E4Wl9tRDdPQUdrNFFCS1IxSWNFU0tvVXBPRnNxU05hVWs5MkhLcW1OSWFjcmlKX24xRlNMcGdNcU8xc3JFNnl0TjY1Z1VjQzEyRm82OE5PanNwekQ4NTFkS0k?oc=5)
 
@@ -90,6 +98,14 @@ Quelle: [Kreiszeitung Wesermarsch](https://news.google.com/rss/articles/CBMixwFB
 2026-12-04
 
 Quelle: [GALA.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5)
+
+---
+
+### [Vergrößerte Lymphknoten erwiesen sich als Symptom einer fortgeschrittenen Krebserkrankung. Der 2-jährige Leon kämpft gegen ein Neuroblastom im IV. Stadium - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5)
+
+2026-12-04
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5)
 
 ---
 
@@ -165,6 +181,14 @@ Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxN
 
 ---
 
+### [Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRl9PcHJrUkNVdnQyU2ZnbFR6MV9wamp4bXRqalllQ3ZoZXljNl9ONE8yTHhtc2Njd1VhcjhRWGNTb2t1UGZadmFsLTBfYnlPUllmajAxQlhlald1MjJKdTBuOEJ4SndmNF93OHpyQlF1RGlDdm9wYms1ekx2RWdIaF81bjdYVVQ2ZVRtalNOVUowX3p2b3drdG4wWGF0aHBVYzVUd1pFcGY1MHJRZWNOYXE0SlhuVjlpZXVPWkFQQVQwdw?oc=5)
+
+2026-12-04
+
+Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRl9PcHJrUkNVdnQyU2ZnbFR6MV9wamp4bXRqalllQ3ZoZXljNl9ONE8yTHhtc2Njd1VhcjhRWGNTb2t1UGZadmFsLTBfYnlPUllmajAxQlhlald1MjJKdTBuOEJ4SndmNF93OHpyQlF1RGlDdm9wYms1ekx2RWdIaF81bjdYVVQ2ZVRtalNOVUowX3p2b3drdG4wWGF0aHBVYzVUd1pFcGY1MHJRZWNOYXE0SlhuVjlpZXVPWkFQQVQwdw?oc=5)
+
+---
+
 ### [Die Leukämie ist zurück und hat ihm erneut seine unbeschwerte Kindheit genommen. Der 12-jährige Kuba braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUzVTZnRpU1dUOE56RW5EbWRRRVBqMWNhNmZPWktnbjRBc2MtdXpuWUVtMWhRdFZ6XzYyWGNDSURFbFVqUXBKWXZCT1FOSXZON1ViWEU1ZkRpX0pDNkJkeFE5S3dkLUFRemdn?oc=5)
 
 2026-12-03
@@ -186,6 +210,14 @@ Quelle: [Ostsee Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWV
 2026-12-02
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
+
+---
+
+### [Neuroblastom: Studie zeigt neuen Ansatz im Kampf gegen Krebs - 5 Minuten](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZqc0l4UG5kaXlrUldheTE3QV92WUIyWUVIVWtpQ3Zzd1pzZkRHbzlrUUVKVHZkQmpHYy1abkJqenhhTThOVlBIZnB4M01mNVFXbk1sNjhqSHR2amEwWjcySzJzN0NhaDdKaEx5RjJ1WWMyWXdHNDJJbjJnQVNGM18zRlVBYTExSHRReW9CMjNLZ182cER0UWRZenB3?oc=5)
+
+2026-12-02
+
+Quelle: [5 Minuten](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZqc0l4UG5kaXlrUldheTE3QV92WUIyWUVIVWtpQ3Zzd1pzZkRHbzlrUUVKVHZkQmpHYy1abkJqenhhTThOVlBIZnB4M01mNVFXbk1sNjhqSHR2amEwWjcySzJzN0NhaDdKaEx5RjJ1WWMyWXdHNDJJbjJnQVNGM18zRlVBYTExSHRReW9CMjNLZ182cER0UWRZenB3?oc=5)
 
 ---
 
