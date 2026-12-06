@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Clindamycinum?">
-<strong>Clindamycinum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Clindamycinum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Clindamycinum mit 
 <p><a href="{{ '/drugs/clindamycinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Pflege für fettige, zu Akne neigende und empfindliche Haut: Was zeichnet dieses Trioderma-Duo aus?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2ZpOTVZcllrR0xvTlZCWllTQjNqRWljT2VlM1NOb2RpNVpFX3pDU2lGMzNfYkNkUnVrYUcyU1FqakVBZUNBdGhCUWd6TGoyVTEtaXNWMk5HR3NlUmhfUFcwRVJOZzNmLXNkb3NfSm1wLXlaOWNNczZHV05DdWdHTG1NTW91QnloRzNlOGFpRWFUdw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Akne</span>
+
+<span class="news-basis">Bezug: “Akne” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2ZpOTVZcllrR0xvTlZCWllTQjNqRWljT2VlM1NOb2RpNVpFX3pDU2lGMzNfYkNkUnVrYUcyU1FqakVBZUNBdGhCUWd6TGoyVTEtaXNWMk5HR3NlUmhfUFcwRVJOZzNmLXNkb3NfSm1wLXlaOWNNczZHV05DdWdHTG1NTW91QnloRzNlOGFpRWFUdw?oc=5)
+
+---
 
 ### [Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
 
