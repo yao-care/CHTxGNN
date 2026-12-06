@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Salbutamolum. 8 vorhergesagte Indikationen."
 permalink: /news/salbutamolum/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Nachrichten zu Salbutamolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Salbutamolum?">
-<strong>Salbutamolum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Salbutamolum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <li>nasal cavity disease</li>
 <li>pharyngitis</li>
 <li>acute laryngopharyngitis</li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 Anaphylaxie</span></li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 Erkältung</span></li>
 <li>atopic conjunctivitis</li>
 <li>anorectal stricture</li>
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <p><a href="{{ '/drugs/salbutamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
 
 ### [Holunder bei Erkältung: Wie gut das alte Hausmittel wirkt - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5)
 
@@ -49,6 +49,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5)
+
+---
+
+### [Orexo hat zulassungsrelevante Studie zu OX640 gegen Anaphylaxie gestartet - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Bezug: “Anaphylaxie” → vorhergesagte Indikation „anaphylaxis“ (L5)</span>
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5)
 
 ---
 

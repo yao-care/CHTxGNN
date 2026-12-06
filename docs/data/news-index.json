@@ -1,7 +1,712 @@
 {
-  "generated": "2026-12-05T20:54:11.508203+00:00",
-  "count": 47,
+  "generated": "2026-12-06T02:46:30.615084+00:00",
+  "count": 56,
   "news": [
+    {
+      "id": "0df9ebaa968a",
+      "title": "Statt der ersehnten Fahrradtour mit Papa – Krankenhaus und der Kampf gegen Leukämie. Der 6-jährige Olek braucht eine Knochenmarktransplantation - Cancer Fighters",
+      "published": "2026-12-04T18:13:01+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04RDdOWWtZblZmNnpQNHQ0Q2R3MTctM1JwUkZkZjlXTnpMZTNMQkd5aDIwNkN2STJpY0FiaHNSRGtPX0FBeXdZeFRLWWtuYno0bVJHcHBDLU9hVGtrcy13em56ZHRwbVg3VGY0MExwNzdRa3hH?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40a08c0a2a5e",
+      "title": "„Angst, gesehen zu werden“: Anthony Carrigan über seine Alopezie, sein Versteckspiel und Metamorpho",
+      "published": "2026-12-04T06:05:52+00:00",
+      "sources": [
+        {
+          "name": "SciFiScene",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "Alopezie",
+          "related_drugs": [
+            {
+              "slug": "bimatoprostum",
+              "name": "Bimatoprostum",
+              "url": "/drugs/bimatoprostum/"
+            },
+            {
+              "slug": "diazoxidum",
+              "name": "Diazoxidum",
+              "url": "/drugs/diazoxidum/"
+            },
+            {
+              "slug": "dorzolamidum",
+              "name": "Dorzolamidum",
+              "url": "/drugs/dorzolamidum/"
+            },
+            {
+              "slug": "moxonidinum",
+              "name": "Moxonidinum",
+              "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "tamsulosinum",
+              "name": "Tamsulosinum",
+              "url": "/drugs/tamsulosinum/"
+            },
+            {
+              "slug": "tenoxicamum",
+              "name": "Tenoxicamum",
+              "url": "/drugs/tenoxicamum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83cdde6ea25f",
+      "title": "Die Leukämie ist zurück und hat ihm erneut seine unbeschwerte Kindheit genommen. Der 12-jährige Kuba braucht unsere Hilfe - Cancer Fighters",
+      "published": "2026-12-03T18:04:15+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUzVTZnRpU1dUOE56RW5EbWRRRVBqMWNhNmZPWktnbjRBc2MtdXpuWUVtMWhRdFZ6XzYyWGNDSURFbFVqUXBKWXZCT1FOSXZON1ViWEU1ZkRpX0pDNkJkeFE5S3dkLUFRemdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34c951cb8753",
+      "title": "Krebs-Schock mit 19: Mecklenburger Azubi kämpft in Schwerin um sein Leben - Ostsee Zeitung",
+      "published": "2026-12-03T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "Ostsee Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVNZWjE1Y0YyUWt3VjMwMDRqNHRRRVgzb19NcHFOZU1mTmJuajRnLXJmSDNUY0gxVnA2SHBUMXpGZVBkVFc3alVOLUhhNVFESUpaWDhEblRDb2wtUDhIcXpjZXEyWDZiUExMdk53dlVGRVVkY2RueExCZ0x2Uk5nSnA0TVluM1FfVE8zdjNBekR6aDFJVEJIc0tJVnR4QW5OZlN1aHFOSlYySENURjRmTFc4eDZKRUoxNHEwZWtHejdSMVRSZFVQNjRQN1dHcURzQU10ZjlacTlTb0s5MXVHZFFfZDlxNk3SAYMCQVVfeXFMUG53UVRxUnNiQUwtYWFhMGRlVXdVRmVEN2hhTHBBUUU1T1JjLWwzUDZuRGRSUzBCQXEtY3lrYm1peWc0QXhOMFdfQmhCUzdOb1BQd1kyeWpkLWctUUFPZDVuaXBCU0pENm1qbWoweWFuUFhjWFB0Si0zZmNfZnl0RHZvRlZKOE1mQnNDd3hiTWZ0dlJUOE9KYVlmMS11TktuUnBYR1NpcGF6Uk5XaFRyZVBwX3ZkNTdFYTFfT0U2cjFNYW9NR000VTZMRWt6TVlvRnlWUWpvWHFIMWR2QlVtVzNjbkktT1JXRmtYQ0ZVZUZVci0wQkJ1WHVrbktKRldxTC0tYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "191bb48ef6c6",
+      "title": "Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters",
+      "published": "2026-12-02T18:01:17+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a35e2eb9ec5f",
+      "title": "Apathie und blaue Flecken erwiesen sich als Symptome einer Leukämie. Der 6-jährige Filip braucht unsere Hilfe - Cancer Fighters",
+      "published": "2026-12-02T13:51:04+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTGhVZWlDdW1rQzdRQU1pc1ByZll4MkxNSF9ER2FXbmt1d0o1SkJvTmFmY3hNdFdmdXNRZ0JIWDNqYVNPWkhUVWZWcnNOYlZHQUFKaFdXN0VnaElSTDl0ZFMtOW1PQXJrMFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3035761e9b56",
+      "title": "Der vierjährige Natan kämpft gegen akute Leukämie. Die Erkrankung des jüngsten Sohnes stellt die ganze Familie vor eine enorme Herausforderung - Cancer Fighters",
+      "published": "2026-12-02T13:51:04+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SRGJjQW5CelVpWnB5VTRwRWxGNHRCelEtWFVxb1o1RHpmbmtCUDRQMzU3ZUU1Mk52eDY2U1YyaGVCTWdqSkpteTBqRzBtSlVsZDVmeGwwc3Y4a0o2d3NkbmZjUVlfU1EyMjRqc1NMRUZ5QUhQNEVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8142343d311a",
+      "title": "Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.",
+      "published": "2026-12-01T11:36:26+00:00",
+      "sources": [
+        {
+          "name": "Heute",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Akne",
+          "related_drugs": [
+            {
+              "slug": "clotrimazolum",
+              "name": "Clotrimazolum",
+              "url": "/drugs/clotrimazolum/"
+            },
+            {
+              "slug": "ketoconazolum",
+              "name": "Ketoconazolum",
+              "url": "/drugs/ketoconazolum/"
+            },
+            {
+              "slug": "levonorgestrelum",
+              "name": "Levonorgestrelum",
+              "url": "/drugs/levonorgestrelum/"
+            },
+            {
+              "slug": "mebendazolum",
+              "name": "Mebendazolum",
+              "url": "/drugs/mebendazolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a50f079e52ce",
+      "title": "Orexo hat zulassungsrelevante Studie zu OX640 gegen Anaphylaxie gestartet - MarketScreener Deutschland",
+      "published": "2026-11-30T08:06:17+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "Anaphylaxie",
+          "related_drugs": [
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e3dc97ccf78",
+      "title": "Medizinrecht: Komplikationen anlässlich IAight-Therapie bei Akne inversa, Landgericht München I, Az. 9 O 10292/24",
+      "published": "2026-11-29T12:31:06+00:00",
+      "sources": [
+        {
+          "name": "Anwalt.de",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0xsYy14U1BHQkxwZ1RUd1B1azREWmppNWpDYkI3RzY3bDZvRVhMdzgyM1YwMG1HNEE2Z3pQUmpRbGIzaXdDTGdpUURmMmlINFV4WDJ5QXUxUlAxSDJXd0NnVF9maDJjVmh2VG50THEyY2VnSjVPcVAwdWlEbmM1Z3N6LVp2eW9HQml4ZlBaVm5EMF8xRTk1bUZ0TjYyX0pxZm1HWTBtRjJacU50dEQ5c1ozRjUtZXVpQWxKRklvN3dJLVgzdHZBcWxfRXVSdmJHenVJZWhiam1JNi1VUWtZVFphWGVEODRnU3pGRHVB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Akne",
+          "related_drugs": [
+            {
+              "slug": "clotrimazolum",
+              "name": "Clotrimazolum",
+              "url": "/drugs/clotrimazolum/"
+            },
+            {
+              "slug": "ketoconazolum",
+              "name": "Ketoconazolum",
+              "url": "/drugs/ketoconazolum/"
+            },
+            {
+              "slug": "levonorgestrelum",
+              "name": "Levonorgestrelum",
+              "url": "/drugs/levonorgestrelum/"
+            },
+            {
+              "slug": "mebendazolum",
+              "name": "Mebendazolum",
+              "url": "/drugs/mebendazolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "77c0e1d553fe",
       "title": "Bluttest für Restless Legs: Ferritin- & Eisen-Hinweise - Kantesti - AI Blood Test Analyzer",
@@ -267,61 +972,6 @@
           "type": "indication",
           "name": "alopecia",
           "keyword": "Haarausfall",
-          "related_drugs": [
-            {
-              "slug": "bimatoprostum",
-              "name": "Bimatoprostum",
-              "url": "/drugs/bimatoprostum/"
-            },
-            {
-              "slug": "diazoxidum",
-              "name": "Diazoxidum",
-              "url": "/drugs/diazoxidum/"
-            },
-            {
-              "slug": "dorzolamidum",
-              "name": "Dorzolamidum",
-              "url": "/drugs/dorzolamidum/"
-            },
-            {
-              "slug": "moxonidinum",
-              "name": "Moxonidinum",
-              "url": "/drugs/moxonidinum/"
-            },
-            {
-              "slug": "tamsulosinum",
-              "name": "Tamsulosinum",
-              "url": "/drugs/tamsulosinum/"
-            },
-            {
-              "slug": "tenoxicamum",
-              "name": "Tenoxicamum",
-              "url": "/drugs/tenoxicamum/"
-            },
-            {
-              "slug": "terazosinum",
-              "name": "Terazosinum",
-              "url": "/drugs/terazosinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "40a08c0a2a5e",
-      "title": "„Angst, gesehen zu werden“: Anthony Carrigan über seine Alopezie, sein Versteckspiel und Metamorpho",
-      "published": "2026-12-04T06:05:52+00:00",
-      "sources": [
-        {
-          "name": "SciFiScene",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "Alopezie",
           "related_drugs": [
             {
               "slug": "bimatoprostum",

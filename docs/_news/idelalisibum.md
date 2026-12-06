@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Idelalisibum. 6 vorhergesagte Indikationen."
 permalink: /news/idelalisibum/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nachrichten zu Idelalisibum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Idelalisibum?">
-<strong>Idelalisibum</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Idelalisibum</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Idelalisibum mit d
 <p><a href="{{ '/drugs/idelalisibum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (16)
+## Verwandte Nachrichten (22)
 
 ### [Sprecher nennt Details: Tumor-OP bei Bundeskanzler Friedrich Merz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0F2RVpFcUJ5YTdxVFRFMUcwclJoQ3dBbnRmZ2NuYkI0M2xzQ2xBeEFQTEVzVGotMXpDSURlang2dEhOa1ZtQjZWSi15Z0E4Wl9tRDdPQUdrNFFCS1IxSWNFU0tvVXBPRnNxU05hVWs5MkhLcW1OSWFjcmlKX24xRlNMcGdNcU8xc3JFNnl0TjY1Z1VjQzEyRm82OE5PanNwekQ4NTFkS0k?oc=5)
 
@@ -97,6 +97,16 @@ Quelle: [Kreiszeitung Wesermarsch](https://news.google.com/rss/articles/CBMixwFB
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [GALA.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5)
+
+---
+
+### [Statt der ersehnten Fahrradtour mit Papa – Krankenhaus und der Kampf gegen Leukämie. Der 6-jährige Olek braucht eine Knochenmarktransplantation - Cancer Fighters](https://news.google.com/rss/articles/CBMidEFVX3lxTE04RDdOWWtZblZmNnpQNHQ0Q2R3MTctM1JwUkZkZjlXTnpMZTNMQkd5aDIwNkN2STJpY0FiaHNSRGtPX0FBeXdZeFRLWWtuYno0bVJHcHBDLU9hVGtrcy13em56ZHRwbVg3VGY0MExwNzdRa3hH?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMidEFVX3lxTE04RDdOWWtZblZmNnpQNHQ0Q2R3MTctM1JwUkZkZjlXTnpMZTNMQkd5aDIwNkN2STJpY0FiaHNSRGtPX0FBeXdZeFRLWWtuYno0bVJHcHBDLU9hVGtrcy13em56ZHRwbVg3VGY0MExwNzdRa3hH?oc=5)
 
 ---
 
@@ -180,6 +190,36 @@ Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxN
 
 ---
 
+### [Die Leukämie ist zurück und hat ihm erneut seine unbeschwerte Kindheit genommen. Der 12-jährige Kuba braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUzVTZnRpU1dUOE56RW5EbWRRRVBqMWNhNmZPWktnbjRBc2MtdXpuWUVtMWhRdFZ6XzYyWGNDSURFbFVqUXBKWXZCT1FOSXZON1ViWEU1ZkRpX0pDNkJkeFE5S3dkLUFRemdn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUzVTZnRpU1dUOE56RW5EbWRRRVBqMWNhNmZPWktnbjRBc2MtdXpuWUVtMWhRdFZ6XzYyWGNDSURFbFVqUXBKWXZCT1FOSXZON1ViWEU1ZkRpX0pDNkJkeFE5S3dkLUFRemdn?oc=5)
+
+---
+
+### [Krebs-Schock mit 19: Mecklenburger Azubi kämpft in Schwerin um sein Leben - Ostsee Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVNZWjE1Y0YyUWt3VjMwMDRqNHRRRVgzb19NcHFOZU1mTmJuajRnLXJmSDNUY0gxVnA2SHBUMXpGZVBkVFc3alVOLUhhNVFESUpaWDhEblRDb2wtUDhIcXpjZXEyWDZiUExMdk53dlVGRVVkY2RueExCZ0x2Uk5nSnA0TVluM1FfVE8zdjNBekR6aDFJVEJIc0tJVnR4QW5OZlN1aHFOSlYySENURjRmTFc4eDZKRUoxNHEwZWtHejdSMVRSZFVQNjRQN1dHcURzQU10ZjlacTlTb0s5MXVHZFFfZDlxNk3SAYMCQVVfeXFMUG53UVRxUnNiQUwtYWFhMGRlVXdVRmVEN2hhTHBBUUU1T1JjLWwzUDZuRGRSUzBCQXEtY3lrYm1peWc0QXhOMFdfQmhCUzdOb1BQd1kyeWpkLWctUUFPZDVuaXBCU0pENm1qbWoweWFuUFhjWFB0Si0zZmNfZnl0RHZvRlZKOE1mQnNDd3hiTWZ0dlJUOE9KYVlmMS11TktuUnBYR1NpcGF6Uk5XaFRyZVBwX3ZkNTdFYTFfT0U2cjFNYW9NR000VTZMRWt6TVlvRnlWUWpvWHFIMWR2QlVtVzNjbkktT1JXRmtYQ0ZVZUZVci0wQkJ1WHVrbktKRldxTC0tYw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Ostsee Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVNZWjE1Y0YyUWt3VjMwMDRqNHRRRVgzb19NcHFOZU1mTmJuajRnLXJmSDNUY0gxVnA2SHBUMXpGZVBkVFc3alVOLUhhNVFESUpaWDhEblRDb2wtUDhIcXpjZXEyWDZiUExMdk53dlVGRVVkY2RueExCZ0x2Uk5nSnA0TVluM1FfVE8zdjNBekR6aDFJVEJIc0tJVnR4QW5OZlN1aHFOSlYySENURjRmTFc4eDZKRUoxNHEwZWtHejdSMVRSZFVQNjRQN1dHcURzQU10ZjlacTlTb0s5MXVHZFFfZDlxNk3SAYMCQVVfeXFMUG53UVRxUnNiQUwtYWFhMGRlVXdVRmVEN2hhTHBBUUU1T1JjLWwzUDZuRGRSUzBCQXEtY3lrYm1peWc0QXhOMFdfQmhCUzdOb1BQd1kyeWpkLWctUUFPZDVuaXBCU0pENm1qbWoweWFuUFhjWFB0Si0zZmNfZnl0RHZvRlZKOE1mQnNDd3hiTWZ0dlJUOE9KYVlmMS11TktuUnBYR1NpcGF6Uk5XaFRyZVBwX3ZkNTdFYTFfT0U2cjFNYW9NR000VTZMRWt6TVlvRnlWUWpvWHFIMWR2QlVtVzNjbkktT1JXRmtYQ0ZVZUZVci0wQkJ1WHVrbktKRldxTC0tYw?oc=5)
+
+---
+
+### [Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
+
+---
+
 ### [Gute Nachrichten von Sarah Kuttner: Ihr Tumor ist geschrumpft](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">Tumor</span>
@@ -187,6 +227,26 @@ Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxN
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
+
+---
+
+### [Apathie und blaue Flecken erwiesen sich als Symptome einer Leukämie. Der 6-jährige Filip braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTGhVZWlDdW1rQzdRQU1pc1ByZll4MkxNSF9ER2FXbmt1d0o1SkJvTmFmY3hNdFdmdXNRZ0JIWDNqYVNPWkhUVWZWcnNOYlZHQUFKaFdXN0VnaElSTDl0ZFMtOW1PQXJrMFE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTGhVZWlDdW1rQzdRQU1pc1ByZll4MkxNSF9ER2FXbmt1d0o1SkJvTmFmY3hNdFdmdXNRZ0JIWDNqYVNPWkhUVWZWcnNOYlZHQUFKaFdXN0VnaElSTDl0ZFMtOW1PQXJrMFE?oc=5)
+
+---
+
+### [Der vierjährige Natan kämpft gegen akute Leukämie. Die Erkrankung des jüngsten Sohnes stellt die ganze Familie vor eine enorme Herausforderung - Cancer Fighters](https://news.google.com/rss/articles/CBMid0FVX3lxTE9SRGJjQW5CelVpWnB5VTRwRWxGNHRCelEtWFVxb1o1RHpmbmtCUDRQMzU3ZUU1Mk52eDY2U1YyaGVCTWdqSkpteTBqRzBtSlVsZDVmeGwwc3Y4a0o2d3NkbmZjUVlfU1EyMjRqc1NMRUZ5QUhQNEVB?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMid0FVX3lxTE9SRGJjQW5CelVpWnB5VTRwRWxGNHRCelEtWFVxb1o1RHpmbmtCUDRQMzU3ZUU1Mk52eDY2U1YyaGVCTWdqSkpteTBqRzBtSlVsZDVmeGwwc3Y4a0o2d3NkbmZjUVlfU1EyMjRqc1NMRUZ5QUhQNEVB?oc=5)
 
 ---
 

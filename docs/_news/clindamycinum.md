@@ -1,16 +1,107 @@
 ---
-layout: id_redirect
-permalink: /news/clindamycinum/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Clindamycinum"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Clindamycinum. 6 vorhergesagte Indikationen."
+permalink: /news/clindamycinum/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/clindamycinum/">
-<meta http-equiv="refresh" content="0; url=/drugs/clindamycinum/">
-<script>location="/drugs/clindamycinum/"</script>
-<a href="/drugs/clindamycinum/">/drugs/clindamycinum/</a>
-</html>
+
+# Nachrichten zu Clindamycinum
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Clindamycinum?">
+<strong>Clindamycinum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Clindamycinum mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (6)</strong>:<ul>
+<li>Punktförmige epitheliale Keratokonjunktivitis (punctate epithelial keratoconjunctivitis)</li>
+<li>exposure keratitis</li>
+<li>non-human animal disease</li>
+<li>neurotrophic keratopathy</li>
+<li>epidemic keratoconjunctivitis</li>
+<li>postmenopausal atrophic vaginitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/clindamycinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (2)
+
+### [Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Akne</span>
+
+<span class="news-basis">Bezug: “Akne” → ursprüngliche Indikation</span>
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
+
+---
+
+### [Medizinrecht: Komplikationen anlässlich IAight-Therapie bei Akne inversa, Landgericht München I, Az. 9 O 10292/24](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0xsYy14U1BHQkxwZ1RUd1B1azREWmppNWpDYkI3RzY3bDZvRVhMdzgyM1YwMG1HNEE2Z3pQUmpRbGIzaXdDTGdpUURmMmlINFV4WDJ5QXUxUlAxSDJXd0NnVF9maDJjVmh2VG50THEyY2VnSjVPcVAwdWlEbmM1Z3N6LVp2eW9HQml4ZlBaVm5EMF8xRTk1bUZ0TjYyX0pxZm1HWTBtRjJacU50dEQ5c1ozRjUtZXVpQWxKRklvN3dJLVgzdHZBcWxfRXVSdmJHenVJZWhiam1JNi1VUWtZVFphWGVEODRnU3pGRHVB?oc=5)
+
+2026-11-29 <span class="news-indication-tag">Akne</span>
+
+<span class="news-basis">Bezug: “Akne” → ursprüngliche Indikation</span>
+
+Quelle: [Anwalt.de](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0xsYy14U1BHQkxwZ1RUd1B1azREWmppNWpDYkI3RzY3bDZvRVhMdzgyM1YwMG1HNEE2Z3pQUmpRbGIzaXdDTGdpUURmMmlINFV4WDJ5QXUxUlAxSDJXd0NnVF9maDJjVmh2VG50THEyY2VnSjVPcVAwdWlEbmM1Z3N6LVp2eW9HQml4ZlBaVm5EMF8xRTk1bUZ0TjYyX0pxZm1HWTBtRjJacU50dEQ5c1ozRjUtZXVpQWxKRklvN3dJLVgzdHZBcWxfRXVSdmJHenVJZWhiam1JNi1VUWtZVFphWGVEODRnU3pGRHVB?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

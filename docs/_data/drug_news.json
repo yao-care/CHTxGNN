@@ -47,6 +47,18 @@
       "count": 1
     }
   ],
+  "/drugs/adapalenum/": [
+    {
+      "url": "/news/adapalenum/",
+      "title": "Nachrichten zu Adapalenum",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 2
+    }
+  ],
   "/drugs/amifampridinum/": [
     {
       "url": "/news/amifampridinum/",
@@ -75,12 +87,12 @@
     {
       "url": "/news/bendamustinum/",
       "title": "Nachrichten zu Bendamustinum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/benralizumabum/": [
@@ -160,6 +172,18 @@
       "count": 1
     }
   ],
+  "/drugs/clindamycinum/": [
+    {
+      "url": "/news/clindamycinum/",
+      "title": "Nachrichten zu Clindamycinum",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 2
+    }
+  ],
   "/drugs/clobazamum/": [
     {
       "url": "/news/clobazamum/",
@@ -184,16 +208,28 @@
       "count": 1
     }
   ],
+  "/drugs/clotrimazolum/": [
+    {
+      "url": "/news/clotrimazolum/",
+      "title": "Nachrichten zu Clotrimazolum",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 2
+    }
+  ],
   "/drugs/cytarabinum/": [
     {
       "url": "/news/cytarabinum/",
       "title": "Nachrichten zu Cytarabinum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/diazepamum/": [
@@ -224,12 +260,12 @@
     {
       "url": "/news/docetaxelum/",
       "title": "Nachrichten zu Docetaxelum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/dorzolamidum/": [
@@ -273,6 +309,18 @@
       "count": 1
     }
   ],
+  "/drugs/erythromycinum/": [
+    {
+      "url": "/news/erythromycinum/",
+      "title": "Nachrichten zu Erythromycinum",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 2
+    }
+  ],
   "/drugs/etanerceptum/": [
     {
       "url": "/news/etanerceptum/",
@@ -289,12 +337,12 @@
     {
       "url": "/news/everolimusum/",
       "title": "Nachrichten zu Everolimusum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/famciclovirum/": [
@@ -366,12 +414,36 @@
     {
       "url": "/news/idelalisibum/",
       "title": "Nachrichten zu Idelalisibum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
+    }
+  ],
+  "/drugs/isotretinoinum/": [
+    {
+      "url": "/news/isotretinoinum/",
+      "title": "Nachrichten zu Isotretinoinum",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 2
+    }
+  ],
+  "/drugs/ketoconazolum/": [
+    {
+      "url": "/news/ketoconazolum/",
+      "title": "Nachrichten zu Ketoconazolum",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 2
     }
   ],
   "/drugs/latanoprostum/": [
@@ -390,24 +462,24 @@
     {
       "url": "/news/lenalidomidum/",
       "title": "Nachrichten zu Lenalidomidum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/lenvatinibum/": [
     {
       "url": "/news/lenvatinibum/",
       "title": "Nachrichten zu Lenvatinibum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/levodopa/": [
@@ -420,6 +492,18 @@
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 1
+    }
+  ],
+  "/drugs/levonorgestrelum/": [
+    {
+      "url": "/news/levonorgestrelum/",
+      "title": "Nachrichten zu Levonorgestrelum",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 2
     }
   ],
   "/drugs/lithium/": [
@@ -441,6 +525,18 @@
       "count": 5
     }
   ],
+  "/drugs/mebendazolum/": [
+    {
+      "url": "/news/mebendazolum/",
+      "title": "Nachrichten zu Mebendazolum",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 2
+    }
+  ],
   "/drugs/methotrexatum/": [
     {
       "url": "/news/methotrexatum/",
@@ -451,6 +547,18 @@
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 1
+    }
+  ],
+  "/drugs/minocyclinum/": [
+    {
+      "url": "/news/minocyclinum/",
+      "title": "Nachrichten zu Minocyclinum",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 2
     }
   ],
   "/drugs/minoxidilum/": [
@@ -505,12 +613,12 @@
     {
       "url": "/news/ofatumumabum/",
       "title": "Nachrichten zu Ofatumumabum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/omalizumabum/": [
@@ -529,12 +637,12 @@
     {
       "url": "/news/oxaliplatinum/",
       "title": "Nachrichten zu Oxaliplatinum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/oxcarbazepinum/": [
@@ -565,24 +673,24 @@
     {
       "url": "/news/panobinostatum/",
       "title": "Nachrichten zu Panobinostatum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/pazopanibum/": [
     {
       "url": "/news/pazopanibum/",
       "title": "Nachrichten zu Pazopanibum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/pimecrolimusum/": [
@@ -649,12 +757,12 @@
     {
       "url": "/news/regorafenibum/",
       "title": "Nachrichten zu Regorafenibum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/risankizumabum/": [
@@ -719,6 +827,11 @@
     {
       "url": "/news/salbutamolum/",
       "title": "Nachrichten zu Salbutamolum",
+      "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
       "count": 1
     },
     {
@@ -739,16 +852,28 @@
       "count": 2
     }
   ],
+  "/drugs/sulthiame/": [
+    {
+      "url": "/news/sulthiame/",
+      "title": "Nachrichten zu Sulthiame",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
+      "count": 1
+    }
+  ],
   "/drugs/sunitinibum/": [
     {
       "url": "/news/sunitinibum/",
       "title": "Nachrichten zu Sunitinibum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ],
   "/drugs/tacrolimusum/": [
@@ -797,6 +922,18 @@
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 5
+    }
+  ],
+  "/drugs/tetracyclinum/": [
+    {
+      "url": "/news/tetracyclinum/",
+      "title": "Nachrichten zu Tetracyclinum",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 2
     }
   ],
   "/drugs/tezacaftor/": [
@@ -859,6 +996,18 @@
       "count": 1
     }
   ],
+  "/drugs/trifarotenum/": [
+    {
+      "url": "/news/trifarotenum/",
+      "title": "Nachrichten zu Trifarotenum",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 2
+    }
+  ],
   "/drugs/tryptophan/": [
     {
       "url": "/news/tryptophan/",
@@ -904,12 +1053,12 @@
     {
       "url": "/news/vandetanibum/",
       "title": "Nachrichten zu Vandetanibum",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Tumor (cancer)",
-      "count": 16
+      "count": 22
     }
   ]
 }
