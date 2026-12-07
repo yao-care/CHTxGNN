@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sunitinibum. 5 vorhergesagte Indikationen."
 permalink: /news/sunitinibum/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Nachrichten zu Sunitinibum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sunitinibum?">
-<strong>Sunitinibum</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Sunitinibum</strong> hat derzeit <strong>28 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sunitinibum mit de
 <p><a href="{{ '/drugs/sunitinibum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (26)
+## Verwandte Nachrichten (28)
 
 ### [Pankreas: Zuerst die Läsion, dann der Krebs?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVRhUzRqM3VTeXRqMUlVYVktTFNhSzFLVnhjTHgtU3RwcWhWcG1leHkyMldmSVQ0ZjZvNlY5NmhheWdJZERzY25qSnd3VmR1V1NaTlBFV0tlMFRvUVg1SnRiVGJTU2hRQ3J6eTR2dWhaWmE1enRkbHZrV25hWndiRW9malpqRllpYW9nWUpGYmpadw?oc=5)
 
@@ -219,6 +219,16 @@ Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRl9PcHJr
 
 ---
 
+### [Studien-Highlights vom ESMO 2026 - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
+
+---
+
 ### [Die Leukämie ist zurück und hat ihm erneut seine unbeschwerte Kindheit genommen. Der 12-jährige Kuba braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUzVTZnRpU1dUOE56RW5EbWRRRVBqMWNhNmZPWktnbjRBc2MtdXpuWUVtMWhRdFZ6XzYyWGNDSURFbFVqUXBKWXZCT1FOSXZON1ViWEU1ZkRpX0pDNkJkeFE5S3dkLUFRemdn?oc=5)
 
 2026-12-03 <span class="news-indication-tag">cancer</span>
@@ -296,6 +306,16 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMid0FVX3lxTE9SR
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
+
+---
+
+### [Petosemtamab: hohes Ansprechren bei metastasiertem Darmkrebs - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTJkdnpXcnhLekRJTlBsbkdMdk8ybDhwN2JQQkdpdEhfbDY5UDY0NTlTY0JQODhRY2twcUItUnNyWW9IYjM3M09hRThva3pvSDN2bmtQVUVtc253ejhFc2dKd1BfcUVvbFNROHBrZUdvb3pUa2FhOHdIVTVqUnRFbTJ0c0hTVHdMQTI0LWN5NXhSalVOOXBzREliNkU?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTJkdnpXcnhLekRJTlBsbkdMdk8ybDhwN2JQQkdpdEhfbDY5UDY0NTlTY0JQODhRY2twcUItUnNyWW9IYjM3M09hRThva3pvSDN2bmtQVUVtc253ejhFc2dKd1BfcUVvbFNROHBrZUdvb3pUa2FhOHdIVTVqUnRFbTJ0c0hTVHdMQTI0LWN5NXhSalVOOXBzREliNkU?oc=5)
 
 ---
 

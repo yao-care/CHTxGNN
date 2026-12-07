@@ -99,12 +99,12 @@
     {
       "url": "/news/bendamustinum/",
       "title": "Nachrichten zu Bendamustinum",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -189,6 +189,18 @@
       "count": 1
     }
   ],
+  "/drugs/caplacizumabum/": [
+    {
+      "url": "/news/caplacizumabum/",
+      "title": "Nachrichten zu Caplacizumabum",
+      "count": 1
+    },
+    {
+      "url": "/news/hemophilia/",
+      "title": "Nachrichten zu Hämophilie (hemophilia)",
+      "count": 1
+    }
+  ],
   "/drugs/clindamycinum/": [
     {
       "url": "/news/clindamycinum/",
@@ -241,12 +253,12 @@
     {
       "url": "/news/cytarabinum/",
       "title": "Nachrichten zu Cytarabinum",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/neuroblastoma/",
@@ -282,12 +294,12 @@
     {
       "url": "/news/docetaxelum/",
       "title": "Nachrichten zu Docetaxelum",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/dorzolamidum/": [
@@ -317,6 +329,18 @@
       "url": "/news/leprosy/",
       "title": "Nachrichten zu Lepra (leprosy)",
       "count": 5
+    }
+  ],
+  "/drugs/emicizumabum/": [
+    {
+      "url": "/news/emicizumabum/",
+      "title": "Nachrichten zu Emicizumabum",
+      "count": 1
+    },
+    {
+      "url": "/news/hemophilia/",
+      "title": "Nachrichten zu Hämophilie (hemophilia)",
+      "count": 1
     }
   ],
   "/drugs/entacaponum/": [
@@ -359,12 +383,12 @@
     {
       "url": "/news/everolimusum/",
       "title": "Nachrichten zu Everolimusum",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/famciclovirum/": [
@@ -436,12 +460,12 @@
     {
       "url": "/news/idelalisibum/",
       "title": "Nachrichten zu Idelalisibum",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -489,24 +513,24 @@
     {
       "url": "/news/lenalidomidum/",
       "title": "Nachrichten zu Lenalidomidum",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/lenvatinibum/": [
     {
       "url": "/news/lenvatinibum/",
       "title": "Nachrichten zu Lenvatinibum",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/levodopa/": [
@@ -657,12 +681,12 @@
     {
       "url": "/news/ofatumumabum/",
       "title": "Nachrichten zu Ofatumumabum",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/omalizumabum/": [
@@ -681,12 +705,12 @@
     {
       "url": "/news/oxaliplatinum/",
       "title": "Nachrichten zu Oxaliplatinum",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/oxcarbazepinum/": [
@@ -717,24 +741,24 @@
     {
       "url": "/news/panobinostatum/",
       "title": "Nachrichten zu Panobinostatum",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/pazopanibum/": [
     {
       "url": "/news/pazopanibum/",
       "title": "Nachrichten zu Pazopanibum",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/pegaspargasum/": [
@@ -847,12 +871,12 @@
     {
       "url": "/news/regorafenibum/",
       "title": "Nachrichten zu Regorafenibum",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/rifaximinum/": [
@@ -970,12 +994,12 @@
     {
       "url": "/news/sunitinibum/",
       "title": "Nachrichten zu Sunitinibum",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     }
   ],
   "/drugs/tacrolimusum/": [
@@ -1155,12 +1179,12 @@
     {
       "url": "/news/vandetanibum/",
       "title": "Nachrichten zu Vandetanibum",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/renal-carcinoma/",
