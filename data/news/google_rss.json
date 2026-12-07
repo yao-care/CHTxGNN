@@ -1,16 +1,26 @@
 {
-  "fetched_at": "2026-12-07T01:29:24.470422+00:00",
+  "fetched_at": "2026-12-07T10:31:37.795726+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
     {
-      "id": "84dd144d37fb",
-      "title": "Medikamentenpreise: Was darf ein halbes Jahr mehr Leben kosten? - Obwaldner Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdEx3RnBxdEpUTjdHS2JFNXhudUZSQ0o2Qm9zZkh3ZVdiUzRZTlBPOV91WHJGN2ZiTUpxT0JLdTdUMnhtOUdwZWxfeGR0QmZxb01ZMHBSa3hYZDNTc2Q2QlRia0xBQjdsQlp4UEFKeXQxUTRWQUV5UVk3M0lTUWQzZExqM21yamNZdDN6ZW9lUkpZRW1wbF9lTVhrSzd1MC1qNnhvdWN2VS1sWUo4cG1Rbw?oc=5",
+      "id": "1484495f1480",
+      "title": "Medikamentenpreise: Was darf ein halbes Jahr mehr Leben kosten? - Schweiz heute",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEdPWWRNeGtoTldMVVBwX3pMT3NNZ2drWC11V1hvcVkzLS1rUkFSWlpJajZuVDRmb1dpWkNXU0tJUUl6UW4wZFJtMkRnMG5Ec3VZTEZRcHJMQURkQmRPeGdtR1NzNENGNnRlYjJMRm1MSU5uUXdadkw0anMtSkdSaEFrdEMtUEYwdFk4WTBWekZ0MWx5ZnRnempmY2pIWjE1X1d0OXNFZDhBY2s?oc=5",
       "published": "2026-12-06T04:00:00+00:00",
       "source": {
-        "name": "Obwaldner Zeitung",
-        "url": "https://www.obwaldnerzeitung.ch"
+        "name": "Schweiz heute",
+        "url": "https://www.schweizheute.ch"
+      }
+    },
+    {
+      "id": "9957e174a3f5",
+      "title": "Bauchspeicheldrüsenkrebs: Diese 6 Warnzeichen sollte man kennen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeExIZGE4QzR5Sl9DZE9lZHBpelBVTEEwZG9mTDI3NjNUdnByYmM2RHQ3bXZxYUdyRmppNGVNUy15VnpRRTlONXZmcDhrX2Vsd1BvcE9IR3lsSVVHejhWMTJMSlFiMDBvRnRZUGc4djV1UWprUFpoYzRENzB4ek9FSDN3NThnX29RNzlLOWNBUFFnOHZXVmtuajZ0OUdLMEs0?oc=5",
+      "published": "2026-12-07T08:43:18+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -34,6 +44,16 @@
       }
     },
     {
+      "id": "b183eced5728",
+      "title": "„Die Pille ist nur noch bedingt zeitgemäß“ - SZ.de",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakZucG5oeVB0Zms5a2Z4ckpSTHRPZ1FrZGZ0SUF0b2tfdEl1Z0pMMVhOdzA4WGNYeHROQy1GSkptYWxQMUtZcEhRR1k2UmNKeUFQdHVscFpEX0lTNHZNdmJ3SE4yb1JwT3VzNGN4RzdwOTZJWUo4ZFlxS2NXWEdaUzJXYzEwTkJqSXJ0UXFkblhpbGRlX0Vuc2dReEEtZTJRcktHTndTNlFLNkdhMzQ0dE1NM3R2dw?oc=5",
+      "published": "2026-12-07T08:09:34+00:00",
+      "source": {
+        "name": "SZ.de",
+        "url": "https://www.sueddeutsche.de"
+      }
+    },
+    {
       "id": "0f394ab5f1d2",
       "title": "Verhinderung von gefälschten Arzneimitteln und Nahrungsergänzungsmitteln auf digitalen Plattformen. - Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbU1iX3VKUW1aNUZfdk5YRjVTM1UzbjcwdEFTVklpbjc2Tl91Qm9ZSmVsZmZQdkFUR21ramNIWUFaZFJFZ2ZQOVVkZVJVR1Y3NGVkajQ2YTNEQ3hNdy1SWHUyTXktSE92QjFTejFlQjkwYWRyUTNFdkE3d1Qzd203NXRHSEwxeEwxbHYyWnNRR1ZWUmh0a29n?oc=5",
@@ -41,16 +61,6 @@
       "source": {
         "name": "Vietnam.vn",
         "url": "https://www.vietnam.vn"
-      }
-    },
-    {
-      "id": "4e58c9f80e13",
-      "title": "Medizinische Grundversorgung sichern statt kaputtsparen - Presseportal.ch",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BY0JZaHRIaG8wSEFOVUJLT1lPR1RDQVQ4TjBOMUplbnpPR0R4Y3hfSVFXQVNrcUdULW1ZTmN3bXVNOW5iZWhEbU42YXJnWUxHYWNuMFY0eTQxc2N0TXFYUnIzcw?oc=5",
-      "published": "2026-12-03T07:00:03+00:00",
-      "source": {
-        "name": "Presseportal.ch",
-        "url": "https://www.presseportal.ch"
       }
     },
     {
@@ -71,16 +81,6 @@
       "source": {
         "name": "Beobachter",
         "url": "https://www.beobachter.ch"
-      }
-    },
-    {
-      "id": "8e87ed6701ec",
-      "title": "Medikamente über Weihnachten: Was für Patienten dieses Jahr neu ist - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2RqX1FyMHdWZ0VpXzR6WnRYb0xHcFdjQm5xUzBYVm5jSVAyUXlUdXJ4YnBCWU9ZLXE4UGlXbmxGUTRWSmprb1JKNjhFcXlGY0lzRkppVnB2aU8xWkkwcFJVYWJIWEhaLUlTVFVjbnYxMHB2VkV6MThqVDlEWUhrcWJzSkdFY1JTdHh1UVBlSDl4bGlsR1ZPdGt0REJUY21TNlRWcUxyTQ?oc=5",
-      "published": "2026-12-04T08:00:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
       }
     },
     {
@@ -124,26 +124,6 @@
       }
     },
     {
-      "id": "98f7226e9e93",
-      "title": "Arzneimittel - EU lässt neues Medikament gegen Bauchspeicheldrüsenkrebs zu - Gesundheit - SZ.de - SZ.de",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRmp1WkNSQ0ZIMUpvb2xKcGVIS2VJRHRNTklKVHU3VmpXZEh1RFZrZFYzYkF5Q1pIMDN4NmI0ZEdFRm4zVFl4Q1ctYmc1aTBhaFBLeFZfRDF5c3Q3aU8wYmdodkVlaGgyZlVxMlRPSktXVjVJQjdVRW9kc0dNakYwbFZSQjhkQUlwYlpqcHJfYXh1b0VWZmNaSVBsWXdyVUxENDlNNHJsSU1XX2ZMMTNwR3Q0Z3hwYXEyazk3RWl5V0RwRTN6YlVWYm9sV0hjbkRja0Q1VlJURTJFMDFMVFZpU21PVTVrOWJmaV9Xal9sSVYxQUE?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "source": {
-        "name": "SZ.de",
-        "url": "https://www.sueddeutsche.de"
-      }
-    },
-    {
-      "id": "b5af068bb4f7",
-      "title": "Gesundheit: Pharmaverband befürchtet „Therapieroulette“ durch Rabattverträge - Handelsblatt",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckUyclJJX3VZR2lheWFqZW1sYThLaG0xdE16UWRMNjFkRXBUQnNJNHJfbG9HdkQxUUwyX0Y0X0xVbEhidmk5bFVpLUpvT2RsQkR3SDFZZTREbDJWWWV1M2Z5cGZQSkN3S21ramswa2pyZDNwMzFPYk9TX0llaDNjWVM4REFBTURZLVBNMWpkYUpnaVctZl9vRERGekZJREg1U2hmY2R4dXNTQXdGV3JLM3FFQXlCalNialZseWlpXzgtWThCNVdiVDJsMndQZW43TDl4SThR?oc=5",
-      "published": "2026-11-26T08:00:00+00:00",
-      "source": {
-        "name": "Handelsblatt",
-        "url": "https://www.handelsblatt.com"
-      }
-    },
-    {
       "id": "8c241dbc3ada",
       "title": "Pflanzliche Arzneimittel – im Licht der Wissenschaft - GESUNDHEITHEUTE - SRF",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUHVQVzFrZzVhLUljRzk2bktXazYwVEkwS2c1c09Ud1BkR0NSVDVETzJCcjlXU1E2TEVRelJuc3UyYUlzY19zSEU4U2Ntd1VneFZOcDhpT3FOc3Y2VGNtclN2bS14VTJ1RXdTbFJYYXlYS0RLejRRVkdqeVhxX1VpYjMzNmdNZmY4TS1EaTdpWk1SVEowc1NFeFhxLWtDdVNWbEh5RU9pX2hwc0lwbTRzUDVrSzFwMXQ1NjliU044bnJUdXgwNk9iWWdTMUhYdVMwRzgyeXB1NERiMWZvTE93NXJFdXVLNU54Nzg4NA?oc=5",
@@ -151,6 +131,36 @@
       "source": {
         "name": "SRF",
         "url": "https://www.srf.ch"
+      }
+    },
+    {
+      "id": "8e87ed6701ec",
+      "title": "Medikamente über Weihnachten: Was für Patienten dieses Jahr neu ist - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2RqX1FyMHdWZ0VpXzR6WnRYb0xHcFdjQm5xUzBYVm5jSVAyUXlUdXJ4YnBCWU9ZLXE4UGlXbmxGUTRWSmprb1JKNjhFcXlGY0lzRkppVnB2aU8xWkkwcFJVYWJIWEhaLUlTVFVjbnYxMHB2VkV6MThqVDlEWUhrcWJzSkdFY1JTdHh1UVBlSDl4bGlsR1ZPdGt0REJUY21TNlRWcUxyTQ?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "480a797caa47",
+      "title": "Abgeordneter der Nationalversammlung: Bequemlichkeit beim Medikamentenkauf muss mit Sicherheit, korrekter Verschreibung und Verantwortlichkeit einhergehen. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZXNkb0hFQnplZXRTdnVnbFdnOGFtV3R3T2lBa0VtTXRzbFZBSXgzQnR5NWF0cXZoNXlPbXhTWTd6bFh6dERjd3BZNW1ZR0pHWm1ucmlGaUh6UlkyeTdEcG8weVJmQnp6WFVQV3pVeXpDM0l0TXJCUUpVQ0lsVG1qSUEtSzRKd3loa0NOenJLYzhNaEpaNmZRNmpvcGloclZuYjRSZE9mdzJObkFsdEo3VW1yNmxkMThf?oc=5",
+      "published": "2026-12-07T02:40:55+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      }
+    },
+    {
+      "id": "98f7226e9e93",
+      "title": "Arzneimittel - EU lässt neues Medikament gegen Bauchspeicheldrüsenkrebs zu - Gesundheit - SZ.de - SZ.de",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRmp1WkNSQ0ZIMUpvb2xKcGVIS2VJRHRNTklKVHU3VmpXZEh1RFZrZFYzYkF5Q1pIMDN4NmI0ZEdFRm4zVFl4Q1ctYmc1aTBhaFBLeFZfRDF5c3Q3aU8wYmdodkVlaGgyZlVxMlRPSktXVjVJQjdVRW9kc0dNakYwbFZSQjhkQUlwYlpqcHJfYXh1b0VWZmNaSVBsWXdyVUxENDlNNHJsSU1XX2ZMMTNwR3Q0Z3hwYXEyazk3RWl5V0RwRTN6YlVWYm9sV0hjbkRja0Q1VlJURTJFMDFMVFZpU21PVTVrOWJmaV9Xal9sSVYxQUE?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
+      "source": {
+        "name": "SZ.de",
+        "url": "https://www.sueddeutsche.de"
       }
     },
     {
@@ -164,6 +174,16 @@
       }
     },
     {
+      "id": "6b55981323de",
+      "title": "Bluthochdruck: Nebenwirkungen durch Medikamente - GESUNDHEITHEUTE - SRF",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVmdyQTFNQzJxVXlQXzhmNnJ1REkyOVNld19fT1pYZmtmcHJlSmQ1UVJlYzk0cW9DRVpmb1RoampIOGVvWUJDS0N2Smowem55S1VLRUU3dEZJQjR4aUdBOThJXy1HN0ZrM3JxUFNSdE5mdVJFVHhySFRtNjllUENkbnJVRXhCZ2RqeWJIOVhGcG5GMGJMaW5ieTJ6WktaU3lkNXppT0FaLWtWRmNQWTAxS0JSMjBZRlBSWGxEelZxSzNQalJmcm1pUXpJMFNXMFdlQ012QXVYZzh0WUF4SGpOcmtJbTc?oc=5",
+      "published": "2026-10-31T07:00:00+00:00",
+      "source": {
+        "name": "SRF",
+        "url": "https://www.srf.ch"
+      }
+    },
+    {
       "id": "588e92e88d97",
       "title": "Wenn Medikamente im Alter mehr schaden als nutzen - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzlNYm13eW9mS01oby1LRk0wUEwxRVQ0eHNBeHI1cTcxR3ZNSjlQVUNiekJidVNQYXZ2U1pMM1c3TEFnOUFqQy1LWGpYeHJhb3RnMmVjSVZMUmltMEZDUEZSRFMxZzk5YVNlbmRCOGZWTW05ZjdVRzJ3cm1veUdMdnllWGxuZUs4SUJCenZn?oc=5",
@@ -174,13 +194,13 @@
       }
     },
     {
-      "id": "6b55981323de",
-      "title": "Bluthochdruck: Nebenwirkungen durch Medikamente - GESUNDHEITHEUTE - SRF",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVmdyQTFNQzJxVXlQXzhmNnJ1REkyOVNld19fT1pYZmtmcHJlSmQ1UVJlYzk0cW9DRVpmb1RoampIOGVvWUJDS0N2Smowem55S1VLRUU3dEZJQjR4aUdBOThJXy1HN0ZrM3JxUFNSdE5mdVJFVHhySFRtNjllUENkbnJVRXhCZ2RqeWJIOVhGcG5GMGJMaW5ieTJ6WktaU3lkNXppT0FaLWtWRmNQWTAxS0JSMjBZRlBSWGxEelZxSzNQalJmcm1pUXpJMFNXMFdlQ012QXVYZzh0WUF4SGpOcmtJbTc?oc=5",
-      "published": "2026-10-31T07:00:00+00:00",
+      "id": "b5af068bb4f7",
+      "title": "Gesundheit: Pharmaverband befürchtet „Therapieroulette“ durch Rabattverträge - Handelsblatt",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckUyclJJX3VZR2lheWFqZW1sYThLaG0xdE16UWRMNjFkRXBUQnNJNHJfbG9HdkQxUUwyX0Y0X0xVbEhidmk5bFVpLUpvT2RsQkR3SDFZZTREbDJWWWV1M2Z5cGZQSkN3S21ramswa2pyZDNwMzFPYk9TX0llaDNjWVM4REFBTURZLVBNMWpkYUpnaVctZl9vRERGekZJREg1U2hmY2R4dXNTQXdGV3JLM3FFQXlCalNialZseWlpXzgtWThCNVdiVDJsMndQZW43TDl4SThR?oc=5",
+      "published": "2026-11-26T08:00:00+00:00",
       "source": {
-        "name": "SRF",
-        "url": "https://www.srf.ch"
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com"
       }
     },
     {
@@ -244,16 +264,6 @@
       }
     },
     {
-      "id": "0ab7934490e7",
-      "title": "Lungenkrebs: Rund jeder achte Erkrankte hatte nie geraucht - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVNTdDFMNmd1RXg2djM3OVdjSUxXMmdpbGJEeDE0U2xoWjM0UWc2UGpjZU1SZUtsVTNVa2ExdnpwRUdDZW5ibk1ZUTRLdU5qdk83QTZkdVdNVnV5QW1UUTVZRTFJWEV3UDZLUWdOX3NZRlFrOXVMSm1aSTI1N3Rpb04xTkFJcGVwY1l3NUhpVkFOczZpMG11RA?oc=5",
-      "published": "2026-12-03T12:39:52+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "af287c654a3c",
       "title": "Prämien: Die Pharma-Lobby hat die Schweiz im Griff - Beobachter",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaEpQM2o2NkNkZVZNTFVEYmZpWU44Wkk4OGtSTjl1bXp0Tk5fNVEzblVGanRNcmx0cXVydXN3NGhaM2VlMzJzTjN1Z3h1bXVFby1FeWt4eVhIZmQ5VXJDOC1UdlYzXzVEbVNKeXdlclBNWDBRdVNZeFMyZ2cyWFY3eGtHRW1wRGhVUzMwQ1ZDNFhLN0Ju?oc=5",
@@ -264,16 +274,6 @@
       }
     },
     {
-      "id": "e4796848de2d",
-      "title": "L-Tyrosin: Kann die Aminosäure das Leben verkürzen? - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUWlZZ1VHZDJTNGZ1YVA2WmxOY19DN2hGV2hsWGEzVWlmWHQ4Z0pOVEVvN2lONE1taGJwYXdjMnZwSlRLTVZNa0JScWoyMDJaRHUwYWdjWXEwNVVmX3gwOEJ3VkhJN1JTdVR6UnR3eTdqWUc1ZFkwaGxNUm1WSS1ubzltYjJYNXc2a1pOV1MwdFE?oc=5",
-      "published": "2026-12-03T14:17:33+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "a09b3e771b2a",
       "title": "Schweizer Bevölkerung zahlte zu viel für Medikamente – der Fall in 8 Punkten - Watson",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUZYaDBGUVlsVU53U2h6WWlndHhfNVUzYlVwbkNzVjE0bHB2SEVQVWF6Z0tBTWJCWXp1dkZjTGczbF9SdFlBZXJJaEhaWm4wNUluN0tDV202X0xvU1J0ZEZVOVFrT245ajR4LUlGUDJ6Umd1R1IwRTVfUU5TWFphejI4R3NudjZiTnl2bjlHOTlXUzFhdU1WU1ZDbGNTRVRWeGRSUXc3U3doSmg2c203R0NzWHlQYmE1amNPenN6V0c?oc=5",
@@ -281,6 +281,26 @@
       "source": {
         "name": "Watson",
         "url": "https://www.watson.ch"
+      }
+    },
+    {
+      "id": "0ab7934490e7",
+      "title": "Lungenkrebs: Rund jeder achte Erkrankte hatte nie geraucht - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVNTdDFMNmd1RXg2djM3OVdjSUxXMmdpbGJEeDE0U2xoWjM0UWc2UGpjZU1SZUtsVTNVa2ExdnpwRUdDZW5ibk1ZUTRLdU5qdk83QTZkdVdNVnV5QW1UUTVZRTFJWEV3UDZLUWdOX3NZRlFrOXVMSm1aSTI1N3Rpb04xTkFJcGVwY1l3NUhpVkFOczZpMG11RA?oc=5",
+      "published": "2026-12-03T12:39:52+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
+      "id": "e4796848de2d",
+      "title": "L-Tyrosin: Kann die Aminosäure das Leben verkürzen? - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUWlZZ1VHZDJTNGZ1YVA2WmxOY19DN2hGV2hsWGEzVWlmWHQ4Z0pOVEVvN2lONE1taGJwYXdjMnZwSlRLTVZNa0JScWoyMDJaRHUwYWdjWXEwNVVmX3gwOEJ3VkhJN1JTdVR6UnR3eTdqWUc1ZFkwaGxNUm1WSS1ubzltYjJYNXc2a1pOV1MwdFE?oc=5",
+      "published": "2026-12-03T14:17:33+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -344,23 +364,13 @@
       }
     },
     {
-      "id": "705dfb43dd25",
-      "title": "Bürokratieabbau: ABDA erklärt CSU die Probleme der Apotheken - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSE80bWxrLU02SjQ3bHQ5STRYaE1ZYUxkY3RLQVNfa3UtVDI5b05RbThCeXljeWUwRWVJMFRFa3A0cEJEcXJrQk51cUtyVk1LUmhXazdVcTJCckFubTRrNWZlTl91eHVLMlRLT0N6Z1VpY2JBRlFaTmtzeHNSb2txbWF1Z2FxU3VnSU56MGZpSmt2cjdtbHc?oc=5",
-      "published": "2026-12-01T15:15:00+00:00",
+      "id": "00b128a4f365",
+      "title": "Revolutionäres Krebsmedikament bald in Europa verfügbar - Gesundheit - SZ.de - SZ.de",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNSU1BNSU55UFpTMy12ZmhUVFo4S3JoZTA1WmNrRXJMdlFhMzFrZ0dkMDZBS3pib05aOEpIamxlSUZvMlhDdVphNGdGRGk4dUU5SnlZV3hjQVZfOUotSV9YN1g1OFJOQjE4WjBKTFRqVVUtalJDbmhFamlWVXRLdGhURHg3ZnRlbmpqMmtMcXp0VDZ5UXU4aUZrN0U3SVJGQk1TY3FBV3JxNzhXSWJLdjBxUWdLdw?oc=5",
+      "published": "2026-10-15T07:00:00+00:00",
       "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
-      "id": "904eeb83c470",
-      "title": "Wie viele Schritte am Tag lohnen sich im Alter? - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcDc0bW5FbzRPckZCNGZPQ2tYZUhlNHd6SUpSQnRHanoxc054OE5DTkpGNTNKOHJwS1dRVHE5ZktqekJmaUhkMF9KWFpFSk9xTHpaUFg2RkkzRTdMTU9MTkRDT0drdFk3QWEwX1Z3bm9qZDRwNDhLMzN3LU5UMXVhOXdxeThCbWw1eWc?oc=5",
-      "published": "2026-12-01T07:46:15+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
+        "name": "SZ.de",
+        "url": "https://www.sueddeutsche.de"
       }
     },
     {
@@ -371,16 +381,6 @@
       "source": {
         "name": "T-Online",
         "url": "https://www.t-online.de"
-      }
-    },
-    {
-      "id": "00b128a4f365",
-      "title": "Revolutionäres Krebsmedikament bald in Europa verfügbar - Gesundheit - SZ.de - SZ.de",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNSU1BNSU55UFpTMy12ZmhUVFo4S3JoZTA1WmNrRXJMdlFhMzFrZ0dkMDZBS3pib05aOEpIamxlSUZvMlhDdVphNGdGRGk4dUU5SnlZV3hjQVZfOUotSV9YN1g1OFJOQjE4WjBKTFRqVVUtalJDbmhFamlWVXRLdGhURHg3ZnRlbmpqMmtMcXp0VDZ5UXU4aUZrN0U3SVJGQk1TY3FBV3JxNzhXSWJLdjBxUWdLdw?oc=5",
-      "published": "2026-10-15T07:00:00+00:00",
-      "source": {
-        "name": "SZ.de",
-        "url": "https://www.sueddeutsche.de"
       }
     },
     {
@@ -401,6 +401,16 @@
       "source": {
         "name": "DW.com",
         "url": "https://www.dw.com"
+      }
+    },
+    {
+      "id": "2d36b7611c12",
+      "title": "Wie kann man die Gesundheitsfunktionen von VNeID effektiv nutzen? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX2RLM0pCTmtFdXlFSEdYMEQ4Tm40TktyX1pNMS1ic29DeDFZRVh2dGp3MjhGWFlTLXhjeS1XRmlub054T2pxZU9hVnVjN3JFcmFQeUZGRUo4UlBDY0hNbGh3ZUdhcXpWOWtfb3J4dGYxTmoxRl9RLVdSLUdUc2JONw?oc=5",
+      "published": "2026-12-05T14:41:09+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -464,16 +474,6 @@
       }
     },
     {
-      "id": "da9244502f14",
-      "title": "Überhöhte Medikamentenpreise – das wollen die Parteien - Beobachter",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdXNUSmw1VU0zS19TZ3JqTWcwSVBMSExkMkIwUzVWNXpFX1Nuck5iU3NmRUJWS09PREZrcXd5U1Zva24wTHVDYU9fZzhaNXNBWFZzWnNfczRIOUxsR2k0WW9QdXBuX3VNbWR1REVkSTBaRWtkOXcxVWFpT3RKNzBDYy05dWx3TzhaNmVZSmdxc0VUWXAzUTFOdHVkdFg0RUVM?oc=5",
-      "published": "2025-12-19T08:00:00+00:00",
-      "source": {
-        "name": "Beobachter",
-        "url": "https://www.beobachter.ch"
-      }
-    },
-    {
       "id": "888d7d553972",
       "title": "Gesundheit: Tabletten aus dem 3D-Drucker - Wie funktioniert das? - DIE ZEIT",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQUU0aE82REdQd1J5MTdaX2xoUVRCYllLMVRaWFY4YXVQR1FMdWp0YVBSUW1BSlFxN1pnb29TeEQyNUdKZWtCdWFoZEgtNTZEREh6QklCd1lrZHFKVXRyR0tEV3BTWWExOW1lMEFqUlBXaDVwS0FKYmFhOHZfdWg3R0EwZzdnTlVQY2x3Mlp3?oc=5",
@@ -481,6 +481,16 @@
       "source": {
         "name": "DIE ZEIT",
         "url": "https://www.zeit.de"
+      }
+    },
+    {
+      "id": "da9244502f14",
+      "title": "Überhöhte Medikamentenpreise – das wollen die Parteien - Beobachter",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdXNUSmw1VU0zS19TZ3JqTWcwSVBMSExkMkIwUzVWNXpFX1Nuck5iU3NmRUJWS09PREZrcXd5U1Zva24wTHVDYU9fZzhaNXNBWFZzWnNfczRIOUxsR2k0WW9QdXBuX3VNbWR1REVkSTBaRWtkOXcxVWFpT3RKNzBDYy05dWx3TzhaNmVZSmdxc0VUWXAzUTFOdHVkdFg0RUVM?oc=5",
+      "published": "2025-12-19T08:00:00+00:00",
+      "source": {
+        "name": "Beobachter",
+        "url": "https://www.beobachter.ch"
       }
     },
     {
@@ -534,16 +544,6 @@
       }
     },
     {
-      "id": "303744464daf",
-      "title": "Krankenkasse 2027: Medikamente, Klinik und Zahnersatz werden teurer - Apotheken Umschau",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaUZ3OVNtdGtTNDc1V1hGTHd1dTZCRVFwQzIyYktZNVBIcmQzYmFvNXVkZ1NLTm14Q3dkSjRwTWpJb011anZtSjZzTnIxaWphYUdvWE85bkdCbXNkMkNENURhS2V2ZnpIMzlBY0dwc19xNlhFYjNqaGJMeVl5SmpJcF9XbUx4UWFiUHN1S21yNzNfckxWdlM2dDJrQ1lXWnBDcU9YQnlPWlZoV3NzVDMxYmpjTkNGQVFlaXY5Y3F3VUFuMjR2WElMX05FQ0FUdktsWm5PUkw3azhZOHpaMmlPSzFCNmw?oc=5",
-      "published": "2026-12-01T11:30:59+00:00",
-      "source": {
-        "name": "Apotheken Umschau",
-        "url": "https://www.apotheken-umschau.de"
-      }
-    },
-    {
       "id": "ccebc3ee497c",
       "title": "Gesundheitsdaten als Schlüssel für Innovation – jetzt die Rahmenbedingungen verbessern - Novartis",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNExQbk0waHh3VUF1QzlOQno3UDFnN09lUlp3X1ZNcGRwVUp5b3FKU3ltUF9zSkg5ZGZiZ1dJbGpUYnlMUS1oMjRIZVlJT1JRQkdySzlKQTYzWjJ1di1NSmZ3UlhmSFhZWFh6WDhKemhvU2JkSktaZy1HUzVmRTc3Nk1BRWRyclkybnJOMXBOQ3lJSElPTTViM2MyQXV6QU4wN2kzUm5BaW9lR0hLSm1tUkpyRkp0RjdFZzVuUThNeS1kbWtteXd3Tm8zbGNrSFRTalUwUzBIQk9uNU0wWWVwQ1ZjeVpHd3MzZEpTeU1SSTVjdVE3UFdlcmNjcm5RbTNra3hLUUhB?oc=5",
@@ -551,6 +551,16 @@
       "source": {
         "name": "Novartis",
         "url": "https://www.novartis.com"
+      }
+    },
+    {
+      "id": "303744464daf",
+      "title": "Krankenkasse 2027: Medikamente, Klinik und Zahnersatz werden teurer - Apotheken Umschau",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaUZ3OVNtdGtTNDc1V1hGTHd1dTZCRVFwQzIyYktZNVBIcmQzYmFvNXVkZ1NLTm14Q3dkSjRwTWpJb011anZtSjZzTnIxaWphYUdvWE85bkdCbXNkMkNENURhS2V2ZnpIMzlBY0dwc19xNlhFYjNqaGJMeVl5SmpJcF9XbUx4UWFiUHN1S21yNzNfckxWdlM2dDJrQ1lXWnBDcU9YQnlPWlZoV3NzVDMxYmpjTkNGQVFlaXY5Y3F3VUFuMjR2WElMX05FQ0FUdktsWm5PUkw3azhZOHpaMmlPSzFCNmw?oc=5",
+      "published": "2026-12-01T11:30:59+00:00",
+      "source": {
+        "name": "Apotheken Umschau",
+        "url": "https://www.apotheken-umschau.de"
       }
     },
     {
@@ -604,16 +614,6 @@
       }
     },
     {
-      "id": "5a3253a84222",
-      "title": "Zuzahlung für Medikamente steigt 2027 auf 7,50 bis 15 Euro - Apotheken Umschau",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVkx4Si1tRnNsZGFsVXhUWXg3azRpX3pxb3JGYWt4dEcwYk9BdVp2Qm8xZml6YWdSSFFWWVF5cWpJTWJ2eUJJVjZKckFJU2pfa3ROR0pFVGZOb0lvRnVkV3ZvUEhDZnk0MngxdUlHdzlGelNEem1zSldLSnlkdmNnajNPT0xMYlREdmFjc0hVQ2Y2N1BrSVpXbmM0VzMtaUlmZWgzMU1YUzIySk5FclRCUEFiSQ?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "source": {
-        "name": "Apotheken Umschau",
-        "url": "https://www.apotheken-umschau.de"
-      }
-    },
-    {
       "id": "694d77df4a76",
       "title": "Medikamente und Hitze: Für wen eine Beratung in der Apotheke wichtig ist - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUHhORjJULWVzYW5ZenJ1S1B3SzdBZTRHbzBwNmhBcmpNYkNoZFM5SUJRQXhhOUhCZFlMUDlTQ2JlQjZ3QXp6LXJMLUxyTGM0SVFhN3BhU2ZWMER4ejhmeGR1LVlyNEpiaGNaa0NucjlLMG5EYWpDRGVvYzg3QWh6OEhhRldwUU9NLUVHMmtITzVfYTc4WW9weQ?oc=5",
@@ -624,6 +624,16 @@
       }
     },
     {
+      "id": "5a3253a84222",
+      "title": "Zuzahlung für Medikamente steigt 2027 auf 7,50 bis 15 Euro - Apotheken Umschau",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVkx4Si1tRnNsZGFsVXhUWXg3azRpX3pxb3JGYWt4dEcwYk9BdVp2Qm8xZml6YWdSSFFWWVF5cWpJTWJ2eUJJVjZKckFJU2pfa3ROR0pFVGZOb0lvRnVkV3ZvUEhDZnk0MngxdUlHdzlGelNEem1zSldLSnlkdmNnajNPT0xMYlREdmFjc0hVQ2Y2N1BrSVpXbmM0VzMtaUlmZWgzMU1YUzIySk5FclRCUEFiSQ?oc=5",
+      "published": "2026-11-18T08:00:00+00:00",
+      "source": {
+        "name": "Apotheken Umschau",
+        "url": "https://www.apotheken-umschau.de"
+      }
+    },
+    {
       "id": "e3239e061b44",
       "title": "Arzneimittel-Versorgung: Mehr als 4 Millionen Menschen haben weite Wege zur nächsten Apotheke - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWW1RQnJQVDNJc3lBczlKM19KMVdqRlNLbFFuTjJQZmNEbjh6MnBhM3Q2TThJclVYaEJ0Y1h5a1dvVU9ZVFk3RDJaV0JrSnFydmx6OVJkZlRicWkwYWtRQ3EzcGtGUXU5YlBMYVdzZXRBbjNKNTFKeDA2eGdpbU1tc2RTOHlIMF9yNEVJY0hpNG5WWk04V3lTQnBpWWNmMV9tN1hBdm5JYmU4WE5lRXNNUXVoMzJWV3J0WjNpaDFkaWNZVHZWOTVpYg?oc=5",
@@ -631,16 +641,6 @@
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "8d1b44d7ba3c",
-      "title": "Nach fast zwei Jahren Bemühungen gelangt ein lebenswichtiges Medikament für schwangere Frauen nach Rumänien / Jährlich könnten etwa 1,2 Millionen Labetalol-Tabletten importiert werden - Informat.ro",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDBLX0NqaTZWZzBkaDFIclJsOWlrNnJEWnRsTVB4NWltRm51emVXTm1QdlZFUXQ1UzAwMUdYdXZvQXdMOWdDMXpsMVVJa05ZSHVXS0dsbkpHSGVsblEtbUl0NEZjTHYxNV9YZDJwZ2VTRE5xRXVPVDZtUTJCRVUxaFJ2b2NKNU9ITUFTWVZmUndZbElqanRXWG1JN1phY1J2RkJyTnJpN2pzS085LXA3NWppcw?oc=5",
-      "published": "2026-12-06T10:07:48+00:00",
-      "source": {
-        "name": "Informat.ro",
-        "url": "https://informat.ro"
       }
     },
     {
@@ -714,16 +714,6 @@
       }
     },
     {
-      "id": "566dd4d9d4e6",
-      "title": "Gesundheit: Medikamente mit Wechselwirkung? Vor diesen Fehlern schützt die ePA - Berliner Morgenpost",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQnJXQjdvZFhaOHdKUjFfTHRXcU9oTF9vc21mN2U2bmNqOXF3M2o3RWIxU2R1bkx5eGRIYWJIWnF5Ty1yM0pMcW1DcG5LR2JiYlRPdFBXbUdFYmhaeVh5enZDdmY2YWlFdkQtNjVRalZKdzV0alNFbGlLWmM1c1BpcTlXcC01blFGM0dMVV83ZlpQN19kVGx3WVVKNTlXS0t0R1U2dmY0R1MwdGNzOC12MUJzcEh2M2lWendsZFphd1JxanR6elNEalAwSlRBSlczTk5jLVpvYjVQN0kyaGd3Ug?oc=5",
-      "published": "2026-04-28T07:00:00+00:00",
-      "source": {
-        "name": "Berliner Morgenpost",
-        "url": "https://www.morgenpost.de"
-      }
-    },
-    {
       "id": "b224df61319b",
       "title": "Der Herstellerabschlag im Reformstress - Verband der Ersatzkassen e. V.",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeXdkMXpjQVBJRzhyd1dCOVloSFpjc1cyNkczZjlHYl9QMlR4aFUwN1JLc3laQ0JWd0cwTWY4cmRnMGhDbE1vTzl3ODBNR2pQR0VLM0pJa2luTURVNGZOOXJlWlFGNG5ybFZkamI2WTlpOEZ1WjNTd19lcWJDdy1vU3V1RVI0TnRUSmNJVEphZkJYbnc?oc=5",
@@ -731,6 +721,16 @@
       "source": {
         "name": "Verband der Ersatzkassen e. V.",
         "url": "https://www.vdek.com"
+      }
+    },
+    {
+      "id": "566dd4d9d4e6",
+      "title": "Gesundheit: Medikamente mit Wechselwirkung? Vor diesen Fehlern schützt die ePA - Berliner Morgenpost",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQnJXQjdvZFhaOHdKUjFfTHRXcU9oTF9vc21mN2U2bmNqOXF3M2o3RWIxU2R1bkx5eGRIYWJIWnF5Ty1yM0pMcW1DcG5LR2JiYlRPdFBXbUdFYmhaeVh5enZDdmY2YWlFdkQtNjVRalZKdzV0alNFbGlLWmM1c1BpcTlXcC01blFGM0dMVV83ZlpQN19kVGx3WVVKNTlXS0t0R1U2dmY0R1MwdGNzOC12MUJzcEh2M2lWendsZFphd1JxanR6elNEalAwSlRBSlczTk5jLVpvYjVQN0kyaGd3Ug?oc=5",
+      "published": "2026-04-28T07:00:00+00:00",
+      "source": {
+        "name": "Berliner Morgenpost",
+        "url": "https://www.morgenpost.de"
       }
     },
     {
@@ -864,13 +864,13 @@
       }
     },
     {
-      "id": "8facb188a23e",
-      "title": "Erfassung von Medikationsfehlern in Deutschland – ein Workshopbericht - Springer Nature Link",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fWTFuNXg0ZS1CUjEteG1YbXJrLUI2TXRBR0djZ0VqUWZLRjdYUTJ0WFQ1Qy1DYzJRbHB1UXlvbzZTWWlKckRjcmZGRVp4MFJvdk5Wa1ZoWlVsXzF0WElONTFFbm9zUTZlQ1Q5TA?oc=5",
-      "published": "2025-12-17T08:00:00+00:00",
+      "id": "cfbba86d0f21",
+      "title": "Anteil der Medikamente an Gesundheitskosten ist tiefer als angenommen - www.interpharma.ch",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzhuakg5S0hSODJWWW1PYldITEtDMGdIeC1wUUdXYzNtQl9SSzB4clNXbzdzTWVfMDJFUUVLSVlBREZuQWFGNHRydlhQaDQwUC1JblNfSHN0aElRYzlrVldxdmRsVlotaDhpU3JSTUdNS1E5ZnlaVGp5aW5SbDRONFRKcFN3U1pYQ19yemp0bHpNS1c3dTlfb0pNSHV0UW1MSkR2TQ?oc=5",
+      "published": "2023-05-24T07:00:00+00:00",
       "source": {
-        "name": "Springer Nature Link",
-        "url": "https://link.springer.com"
+        "name": "www.interpharma.ch",
+        "url": "https://www.interpharma.ch"
       }
     },
     {
@@ -884,13 +884,13 @@
       }
     },
     {
-      "id": "cfbba86d0f21",
-      "title": "Anteil der Medikamente an Gesundheitskosten ist tiefer als angenommen - www.interpharma.ch",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzhuakg5S0hSODJWWW1PYldITEtDMGdIeC1wUUdXYzNtQl9SSzB4clNXbzdzTWVfMDJFUUVLSVlBREZuQWFGNHRydlhQaDQwUC1JblNfSHN0aElRYzlrVldxdmRsVlotaDhpU3JSTUdNS1E5ZnlaVGp5aW5SbDRONFRKcFN3U1pYQ19yemp0bHpNS1c3dTlfb0pNSHV0UW1MSkR2TQ?oc=5",
-      "published": "2023-05-24T07:00:00+00:00",
+      "id": "8facb188a23e",
+      "title": "Erfassung von Medikationsfehlern in Deutschland – ein Workshopbericht - Springer Nature Link",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fWTFuNXg0ZS1CUjEteG1YbXJrLUI2TXRBR0djZ0VqUWZLRjdYUTJ0WFQ1Qy1DYzJRbHB1UXlvbzZTWWlKckRjcmZGRVp4MFJvdk5Wa1ZoWlVsXzF0WElONTFFbm9zUTZlQ1Q5TA?oc=5",
+      "published": "2025-12-17T08:00:00+00:00",
       "source": {
-        "name": "www.interpharma.ch",
-        "url": "https://www.interpharma.ch"
+        "name": "Springer Nature Link",
+        "url": "https://link.springer.com"
       }
     },
     {
@@ -984,6 +984,16 @@
       }
     },
     {
+      "id": "02ce2ab45ee6",
+      "title": "Warum gefälschte Medikamente die Gesundheit schädigen und doch ertragreich sind - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNUFJaWQ2QlJYdFE2aTV6MnE5WTB5MFA3WTd5MTJta2MtUHVMUWlQRUFzQmNMUi1VYlVUMWNDUnlKOVBoT0lBWGZBMFY3QjZCMHVVZ0phYUZUajhRbF9WcjRWV04wM1E0dWoyallrU3BNd3gxY0I2UUw3aWFhb2ljME5mN2NyZUN2THVqWGt0OHQ5dHc5YkN2UndLMHBfc2FEYnQ1bHN1cTVkeXFOX2VESUtBSUlOZXlITnVFRzk5ZDBYTWxPY0VvX05tWmZiNzMySE9fcDJWdkJEMkZGT2xSeXRLVQ?oc=5",
+      "published": "2023-06-02T07:00:00+00:00",
+      "source": {
+        "name": "FAZ",
+        "url": "https://www.faz.net"
+      }
+    },
+    {
       "id": "5041122093e4",
       "title": "Bund ordnet für knapp 300 Arzneimittel tiefere Preise an - Watson",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdXVfMHNTcTZWamZNREdRSUJaRVlxRHpPdThBdXVMdEF4c2o5RFFMak1xN1llTGc5eF8waTdZZVNDSk5FZW1RVlRSOV9GTm9PWGpGaDF2NF9SNGZoYllnX3VRYlMxUVpha3N6VmJveGVsV19mUVBBcnQtUVUzRGhVaElDZ0EtRkUwVm1Sa0h4TDF0Zk9mdnhjbFhFU3JRd3p3cnJtaWYzajdHeVBj?oc=5",
@@ -991,16 +1001,6 @@
       "source": {
         "name": "Watson",
         "url": "https://www.watson.ch"
-      }
-    },
-    {
-      "id": "2ae0768acb65",
-      "title": "Medikamente nicht lieferbar – was können Sie tun? - Beobachter",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMEZEVEx1N3g0WUZPYTFnNlNfRUQ1OVhIY3JHR1FOYlJORGFQQnVGUHJLV2FMemxyQm9JZmp0dm9SNUhudDYyaV9QdXVsNjFKdGU0WGwxUkN6bTFJWllFT1pWWGhUemIxUTViNFlrNlFHTjh5cmpZTEVYdjhTMHRHdlF5T2Q?oc=5",
-      "published": "2024-08-22T07:00:00+00:00",
-      "source": {
-        "name": "Beobachter",
-        "url": "https://www.beobachter.ch"
       }
     }
   ]

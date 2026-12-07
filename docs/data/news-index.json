@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-07T01:30:26.860756+00:00",
-  "count": 75,
+  "generated": "2026-12-07T10:32:38.485020+00:00",
+  "count": 78,
   "news": [
     {
-      "id": "6feeec13d556",
-      "title": "Roche-Aktie: ACE910 für Hämophilie A mit Inhibitoren erreicht primären Endpunkt in Phase-III-Studie - Aktienanalyse",
-      "published": "2026-12-06T19:15:15+00:00",
+      "id": "165d1e4a5349",
+      "title": "Husten nach Erkältung? Arzt warnt vor „kalter“ Lungenentzündung - Hamburger Abendblatt",
+      "published": "2026-12-04T11:40:00+00:00",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVUJsazBGRHhMdDNOQm5DUmNpdnpPbU9Ha3NZcVgyRTV5TFZOSW9iVWhPQTl0Z0U4WnY2cXctVlA1Z1owUFRoOTNCX0NCN2tydndCZzNhMnN4SDVRWVZSYVdIdDlNX2lpUGFwWXRhUDg2aEdNbk5Ta2xGWll2cVlncWdWUWxyRVRfQVA2WWN4NHV5VmFwYjhlS0lWU0NNcmNRQTA3ZTFDN3hraFhTbk9QbVJNNVJESDlHZk85bk11T2pPWjhyTjFfZDhTejEzb0pSVTA2UEpGS2laZnVRSE5mSW1McFJfU0NpSnNBYg?oc=5"
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOekVvNXczQ2hRQU5OSG9rNnI0N0NyUnAwbDE5dmdtTmVMbHp1aTV4cWJEdF9idUVKa2xLVXhocHJhdzJ0SzhuYTNzWS1oMzhyTzRrLU84dUp1Y2lIVDlqREpBdklLVU04aHM0Y1FYVE50NV9aZlBKeGhPRVMxazg0TlJiMkFMX0NGUGl2Y0RxMGFDY2k0X1F3ZFQyaFptdjBrQUtwdVptSGlTSnlBOVdMdUVpSmZScXI4MTBmNnFkNFpUVUZyQTV1bHdrZWc?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "hemophilia",
-          "keyword": "Hämophilie",
+          "name": "common cold",
+          "keyword": "Erkältung",
           "related_drugs": [
             {
-              "slug": "caplacizumabum",
-              "name": "Caplacizumabum",
-              "url": "/drugs/caplacizumabum/"
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
             }
           ]
         }
@@ -47,6 +47,86 @@
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14d16fea1ec0",
+      "title": "Erkältung, Grippe oder COVID-19?",
+      "published": "2026-12-02T12:59:18+00:00",
+      "sources": [
+        {
+          "name": "Gesundheitskasse",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZmd5ZF9Ubmo3YkNRVEJlMGtnVzhDZnhYSEVmeG1hRWRFR3BqR2JrdzRtNjFMMk13YVJhb2wwUjJpVThzTkprYnBBNVRYMkw4MlFQQzR3UUh0NTVZdlhSTnRBUnJhMDVGLUwzb0V1ZG9jVlVLSU1SQzVON3g?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "Erkältung",
+          "related_drugs": [
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7a58ee17fb0",
+      "title": "Eine frühzeitige Untersuchung auf diabetische Retinopathie schützt Ihr Augenlicht.",
+      "published": "2026-12-01T07:37:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWVFdHFtUWZyTWZOUWpwdWN5VWZZQjJDU0xQemFhY1JkWHFfMWlRMDE0TmMxRThnRFd5OU54VjJVOVE3WkNRQnhoU2o4Ny1UcG5WNjc1bl9Nc2dMRC0tX2RBb3E3ZUt6SURrOUh1VVJMa3dZT2ZLU21ydlRTZWpjbUR0NWpKZ3l4NEg0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetische Retinopathie",
+          "related_drugs": [
+            {
+              "slug": "denosumabum",
+              "name": "Denosumabum",
+              "url": "/drugs/denosumabum/"
+            },
+            {
+              "slug": "lifitegrastum",
+              "name": "Lifitegrastum",
+              "url": "/drugs/lifitegrastum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6feeec13d556",
+      "title": "Roche-Aktie: ACE910 für Hämophilie A mit Inhibitoren erreicht primären Endpunkt in Phase-III-Studie - Aktienanalyse",
+      "published": "2026-12-06T19:15:15+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVUJsazBGRHhMdDNOQm5DUmNpdnpPbU9Ha3NZcVgyRTV5TFZOSW9iVWhPQTl0Z0U4WnY2cXctVlA1Z1owUFRoOTNCX0NCN2tydndCZzNhMnN4SDVRWVZSYVdIdDlNX2lpUGFwWXRhUDg2aEdNbk5Ta2xGWll2cVlncWdWUWxyRVRfQVA2WWN4NHV5VmFwYjhlS0lWU0NNcmNRQTA3ZTFDN3hraFhTbk9QbVJNNVJESDlHZk85bk11T2pPWjhyTjFfZDhTejEzb0pSVTA2UEpGS2laZnVRSE5mSW1McFJfU0NpSnNBYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "Hämophilie",
+          "related_drugs": [
+            {
+              "slug": "caplacizumabum",
+              "name": "Caplacizumabum",
+              "url": "/drugs/caplacizumabum/"
             }
           ]
         }

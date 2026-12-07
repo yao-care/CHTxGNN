@@ -266,6 +266,18 @@
       "count": 3
     }
   ],
+  "/drugs/denosumabum/": [
+    {
+      "url": "/news/denosumabum/",
+      "title": "Nachrichten zu Denosumabum",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/diazepamum/": [
     {
       "url": "/news/diazepamum/",
@@ -555,6 +567,18 @@
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
       "count": 3
+    }
+  ],
+  "/drugs/lifitegrastum/": [
+    {
+      "url": "/news/lifitegrastum/",
+      "title": "Nachrichten zu Lifitegrastum",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
+      "count": 1
     }
   ],
   "/drugs/lithium/": [
@@ -953,12 +977,12 @@
     {
       "url": "/news/salbutamolum/",
       "title": "Nachrichten zu Salbutamolum",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/common-cold/",
       "title": "Nachrichten zu Erkältung (common cold)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/anaphylaxis/",

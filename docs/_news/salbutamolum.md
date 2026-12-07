@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Salbutamolum. 8 vorhergesagte Indikationen."
 permalink: /news/salbutamolum/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Nachrichten zu Salbutamolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Salbutamolum?">
-<strong>Salbutamolum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Salbutamolum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <p><a href="{{ '/drugs/salbutamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (4)
+
+### [Husten nach Erkältung? Arzt warnt vor „kalter“ Lungenentzündung - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMizAFBVV95cUxOekVvNXczQ2hRQU5OSG9rNnI0N0NyUnAwbDE5dmdtTmVMbHp1aTV4cWJEdF9idUVKa2xLVXhocHJhdzJ0SzhuYTNzWS1oMzhyTzRrLU84dUp1Y2lIVDlqREpBdklLVU04aHM0Y1FYVE50NV9aZlBKeGhPRVMxazg0TlJiMkFMX0NGUGl2Y0RxMGFDY2k0X1F3ZFQyaFptdjBrQUtwdVptSGlTSnlBOVdMdUVpSmZScXI4MTBmNnFkNFpUVUZyQTV1bHdrZWc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMizAFBVV95cUxOekVvNXczQ2hRQU5OSG9rNnI0N0NyUnAwbDE5dmdtTmVMbHp1aTV4cWJEdF9idUVKa2xLVXhocHJhdzJ0SzhuYTNzWS1oMzhyTzRrLU84dUp1Y2lIVDlqREpBdklLVU04aHM0Y1FYVE50NV9aZlBKeGhPRVMxazg0TlJiMkFMX0NGUGl2Y0RxMGFDY2k0X1F3ZFQyaFptdjBrQUtwdVptSGlTSnlBOVdMdUVpSmZScXI4MTBmNnFkNFpUVUZyQTV1bHdrZWc?oc=5)
+
+---
 
 ### [Holunder bei Erkältung: Wie gut das alte Hausmittel wirkt - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5)
 
@@ -49,6 +59,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5)
+
+---
+
+### [Erkältung, Grippe oder COVID-19?](https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZmd5ZF9Ubmo3YkNRVEJlMGtnVzhDZnhYSEVmeG1hRWRFR3BqR2JrdzRtNjFMMk13YVJhb2wwUjJpVThzTkprYnBBNVRYMkw4MlFQQzR3UUh0NTVZdlhSTnRBUnJhMDVGLUwzb0V1ZG9jVlVLSU1SQzVON3g?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [Gesundheitskasse](https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZmd5ZF9Ubmo3YkNRVEJlMGtnVzhDZnhYSEVmeG1hRWRFR3BqR2JrdzRtNjFMMk13YVJhb2wwUjJpVThzTkprYnBBNVRYMkw4MlFQQzR3UUh0NTVZdlhSTnRBUnJhMDVGLUwzb0V1ZG9jVlVLSU1SQzVON3g?oc=5)
 
 ---
 
