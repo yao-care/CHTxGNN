@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00514
 monitor_inn: "Dextromethorphan"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-09
 description: "Dextromethorphanum: vorhergesagte neue Indikation Erkrankung der Nasenhöhle (nasal cavity disease) (Evidenzstufe L5). Ursprüngliche Indikation: Husten"
 ---
 
@@ -57,8 +57,8 @@ Die Schweizer Zulassungen von Dextromethorphan als Hustenmittel und deren Status
 | Vorhergesagte neue Indikation | Erkrankung der Nasenhöhle (nasal cavity disease) |
 | TxGNN-Vorhersagewert | 0.9998 |
 | Evidenzniveau | L5 |
-| Marktstatus Schweiz | Im Handel (gültige Zulassungen: 16 von 17) |
-| Anzahl Zulassungen | 17 (gültig: 16) |
+| Marktstatus Schweiz | Im Handel (gültige Zulassungen: 12 von 17) |
+| Anzahl Zulassungen | 17 (gültig: 12) |
 | Empfohlene Entscheidung | Abwarten |
 
 ---
@@ -105,15 +105,15 @@ Die Zulassung 59309 (Irotussin Antitussivum) ist abgelaufen; Zahl und Status all
 | 48869 | Bexin Hustentabletten, Filmtabletten | Synthetikum | Husten | Gültig |
 | 49926 | Pulmofor retard, capsules | Synthetikum | Toux, particulièrement la toux irritative | Gültig |
 | 53260 | Emedrin N, Sirup | Synthetikum | Husten, insbesondere trockener Reizhusten | Gültig |
-| 53863 | Calmesin-Mepha, Sirup | Synthetikum | Husten | Gültig |
 | 53979 | Pulmofor, sirop | Synthetikum | Toux, particulièrement la toux sèche irritative | Gültig |
 | 61441 | Bisolvon Dextromethorphan, Sirup | Synthetikum | trockener Reizhusten | Gültig |
 | 66985 | Coop Vitality Dextromethorphan Hustentabletten, Filmtabletten | Synthetikum | Husten | Gültig |
-| 66988 | Coop Vitality Dextromethorphan-N, Hustensirup | Synthetikum | Husten | Gültig |
 | 67013 | Amavita Dextromethorphan Hustentabletten, Filmtabletten | Synthetikum | Husten | Gültig |
-| 67031 | Amavita Dextromethorphan-N, Hustensirup | Synthetikum | Husten | Gültig |
-| 67192 | SUN STORE Dextromethorphan, Hustensirup | Synthetikum | Husten | Gültig |
+| 53863 | Calmesin-Mepha, Sirup | Synthetikum | Husten | Erloschen |
 | 59309 | Irotussin Antitussivum, Sirup | Synthetikum | Husten | Erloschen |
+| 66988 | Coop Vitality Dextromethorphan-N, Hustensirup | Synthetikum | Husten | Erloschen |
+| 67031 | Amavita Dextromethorphan-N, Hustensirup | Synthetikum | Husten | Erloschen |
+| 67192 | SUN STORE Dextromethorphan, Hustensirup | Synthetikum | Husten | Erloschen |
 
 Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Humanarzneimittel); Produktname, Kategorie und Anwendungsgebiet im Wortlaut der Swissmedic-Listen. „Erloschen“: Gültigkeitsdauer der Zulassung abgelaufen oder in den aktuellen Swissmedic-Listen nicht mehr aufgeführt.
 

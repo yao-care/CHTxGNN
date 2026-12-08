@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00642
 monitor_inn: "Pemetrexed"
 predicted_indications: ["pleural adenomatoid tumor", "pericardium cancer", "iminoglycinuria"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-09
 description: "Pemetrexedum: vorhergesagte neue Indikation Pleurales adenomatoides Tumor (pleural adenomatoid tumor) (Evidenzstufe L5). Ursprüngliche Indikation: Zytostatikum"
 ---
 
@@ -55,7 +55,7 @@ Die Schweizer Zulassungen von Pemetrexed als Zytostatikum und deren Status zeige
 | Vorhergesagte neue Indikation | Pleurales adenomatoides Tumor (pleural adenomatoid tumor) |
 | TxGNN-Vorhersagewert | 0.9999 |
 | Evidenzniveau | L5 |
-| Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 6) |
+| Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 5) |
 | Anzahl Zulassungen | mindestens 6 |
 | Empfohlene Entscheidung | Abwarten |
 
@@ -102,7 +102,7 @@ Die erfassten Zulassungen betreffen Einzelwirkstoff-Präparate; die Liste kann u
 | 67811 | Pemetrexed Accord liquid 100 mg, Konzentrat zur Herstellung einer Inf… (+2 weitere Bezeichnungen) | Synthetikum | Zytostatikum | Gültig |
 | 68040 | Pemetrexed Viatris 100 mg, Konzentrat zur Herstellung einer Infusions… (+2 weitere Bezeichnungen) | Synthetikum | Zytostatikum | Gültig |
 | 68404 | Pemetrexed Zentiva 100 mg/4 ml, Konzentrat zur Herstellung einer Infu… (+2 weitere Bezeichnungen) | Synthetikum | Zytostatikum | Gültig |
-| 69034 | Pemetrexed liquid Zentiva 100 mg/10 ml, Infusionslösung (+2 weitere Bezeichnungen) | Synthetikum | Zytostatikum | Gültig |
+| 69034 | Pemetrexed liquid Zentiva 100 mg/10 ml, Infusionslösung (+2 weitere Bezeichnungen) | Synthetikum | Zytostatikum | Erloschen |
 
 Die ausgewerteten Daten enthalten nur einen Teil der Packungen dieses Wirkstoffs; die Liste kann unvollständig sein.
 

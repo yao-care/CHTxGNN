@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00222
 monitor_inn: "Glimepiride"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-09
 description: "Glimepiridum: vorhergesagte neue Indikation Klassisches Stiff-Person-Syndrom (classic stiff person syndrome) (Evidenzstufe L5)."
 ---
 
@@ -57,8 +57,8 @@ Glimepirid ist ein Sulfonylharnstoff, der in den Swissmedic-Daten als Tablette e
 | Vorhergesagte neue Indikation | Klassisches Stiff-Person-Syndrom (classic stiff person syndrome) |
 | TxGNN-Vorhersagewert | 0.9975 |
 | Evidenzniveau | L5 |
-| Marktstatus Schweiz | Im Handel (gültige Zulassungen: 1 von 1) |
-| Anzahl Zulassungen | 1 (gültig: 1) |
+| Marktstatus Schweiz | Nicht im Handel (erloschene Zulassungen: 1 von 1) |
+| Anzahl Zulassungen | 1 (gültig: 0) |
 | Empfohlene Entscheidung | Abwarten |
 
 ---
@@ -91,7 +91,7 @@ Derzeit keine verwandte Literatur verfügbar.
 
 | Zulassungsnummer | Produktname | Kategorie (Heilmittelcode) | Anwendungsgebiet (Swissmedic) | Status |
 |------|------|------|------|------|
-| 57611 | Glimeryl-Mepha 1 mg, Tabletten (+3 weitere Bezeichnungen) | Synthetikum | Nicht Insulin-abhängiger Diabetes mellitus (Typ 2) | Gültig |
+| 57611 | Glimeryl-Mepha 1 mg, Tabletten (+3 weitere Bezeichnungen) | Synthetikum | Nicht Insulin-abhängiger Diabetes mellitus (Typ 2) | Erloschen |
 
 Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Humanarzneimittel); Produktname, Kategorie und Anwendungsgebiet im Wortlaut der Swissmedic-Listen. „Erloschen“: Gültigkeitsdauer der Zulassung abgelaufen oder in den aktuellen Swissmedic-Listen nicht mehr aufgeführt.
 

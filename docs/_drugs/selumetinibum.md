@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB11689
 monitor_inn: "Selumetinib"
 predicted_indications: ["familial generalized lentiginosis", "gastrocutaneous syndrome", "rhabdoid tumor", "acromelanosis", "congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome", "Moynahan syndrome", "leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome", "osteopathia striata-pigmentary dermopathy-white forelock syndrome", "peripheral nerve schwannoma", "microcystic/reticular schwannoma"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-09
 description: "Selumetinibum: vorhergesagte neue Indikation Familiäre generalisierte Lentiginose (familial generalized lentiginosis) (Evidenzstufe L5)."
 ---
 
@@ -57,8 +57,8 @@ Die Schweizer Zulassungen von Selumetinib als Kapsel (Koselugo) und deren Status
 | Vorhergesagte neue Indikation | Familiäre generalisierte Lentiginose (familial generalized lentiginosis) |
 | TxGNN-Vorhersagewert | 0.9996 |
 | Evidenzniveau | L5 |
-| Marktstatus Schweiz | Im Handel (gültige Zulassungen: 1 von 1) |
-| Anzahl Zulassungen | 1 (gültig: 1) |
+| Marktstatus Schweiz | Im Handel (gültige Zulassungen: 2 von 2) |
+| Anzahl Zulassungen | 2 (gültig: 2) |
 | Empfohlene Entscheidung | Abwarten |
 
 ---
@@ -78,6 +78,7 @@ Die vorhergesagte Erkrankung ist eine Pigmentstörung mit Lentigines (kleinen, f
 | Zulassungsnummer | Produktname | Kategorie (Heilmittelcode) | Anwendungsgebiet (Swissmedic) | Status |
 |------|------|------|------|------|
 | 67410 | Koselugo 10 mg, Hartkapseln (+1 weitere Bezeichnung) | Synthetikum | Neurofibromatose Typ 1 (NF+) und plexiforme Neurofibrome (PN) | Gültig |
+| 70482 | Koselugo 5 mg, Granulat zur Entnahme aus einer Kapsel (+1 weitere Bezeichnung) | Synthetikum | Neurofibromatose Typ 1 (NF1) und plexiforme Neurofibrome (PN) | Gültig |
 
 Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Humanarzneimittel); Produktname, Kategorie und Anwendungsgebiet im Wortlaut der Swissmedic-Listen. „Erloschen“: Gültigkeitsdauer der Zulassung abgelaufen oder in den aktuellen Swissmedic-Listen nicht mehr aufgeführt.
 

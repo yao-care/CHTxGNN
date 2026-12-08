@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00736
 monitor_inn: "Esomeprazole"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-09
 description: "Esomeprazolum: vorhergesagte neue Indikation Duodenalobstruktion (duodenal obstruction) (Evidenzstufe L5). Ursprüngliche Indikation: Protonenpumpenblocker"
 ---
 
@@ -51,7 +51,7 @@ Esomeprazol ist ein Protonenpumpenblocker, der die Magensäureproduktion hemmt. 
 | Vorhergesagte neue Indikation | Duodenalobstruktion (duodenal obstruction) |
 | TxGNN-Vorhersagewert | 0.9945 |
 | Evidenzniveau | L5 |
-| Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 3) |
+| Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 2) |
 | Anzahl Zulassungen | mindestens 3 |
 | Empfohlene Entscheidung | Abwarten |
 
@@ -95,7 +95,7 @@ Die Liste kann unvollständig sein; Anzahl und Status der erfassten Zulassungen 
 |------|------|------|------|------|
 | 60576 | Esomep i.v., Pulver zur Herstellung einer Injektions-/Infusionslösung | Synthetikum | Protonenpumpenblocker | Gültig |
 | 62581 | Esomeprazol-Mepha 20 mg, magensaftresistente Tabletten (+1 weitere Bezeichnung) | Synthetikum | Protonenpumpenblocker | Gültig |
-| 66321 | Esoprax 20 mg, magensaftresistente Tabletten (+1 weitere Bezeichnung) | Synthetikum | Protonenpumpenblocker | Gültig |
+| 66321 | Esoprax 20 mg, magensaftresistente Tabletten (+1 weitere Bezeichnung) | Synthetikum | Protonenpumpenblocker | Erloschen |
 
 Die ausgewerteten Daten enthalten nur einen Teil der Packungen dieses Wirkstoffs; die Liste kann unvollständig sein.
 

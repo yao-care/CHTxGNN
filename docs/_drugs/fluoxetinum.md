@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB00472
 monitor_inn: "Fluoxetine"
 predicted_indications: ["schizotypal personality disorder", "paranoid personality disorder", "schizoid personality disorder", "histrionic personality disorder (disease)", "benign paroxysmal torticollis of infancy", "manic bipolar affective disorder", "phobic disorder", "Ohdo syndrome and variants"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-09
 description: "Fluoxetinum: vorhergesagte neue Indikation Schizotypische Persönlichkeitsstörung (schizotypal personality disorder) (Evidenzstufe L5). Ursprüngliche Indikation: Antidepressivum"
 ---
 
@@ -53,7 +53,7 @@ Fluoxetin ist ein Antidepressivum aus der Gruppe der selektiven Serotonin-Wieder
 | Vorhergesagte neue Indikation | Schizotypische Persönlichkeitsstörung (schizotypal personality disorder) |
 | TxGNN-Vorhersagewert | 0.9992 |
 | Evidenzniveau | L5 |
-| Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 6) |
+| Marktstatus Schweiz | Im Handel (gültige Zulassungen: mindestens 5) |
 | Anzahl Zulassungen | mindestens 8 |
 | Empfohlene Entscheidung | Abwarten |
 
@@ -97,12 +97,12 @@ In der Schweiz sind mindestens 8 Zulassungen für Fluoxetin-Einzelpräparate erf
 
 | Zulassungsnummer | Produktname | Kategorie (Heilmittelcode) | Anwendungsgebiet (Swissmedic) | Status |
 |------|------|------|------|------|
-| 46347 | Fluctine 20 mg, gélule | Synthetikum | Antidépresseur | Gültig |
 | 54049 | Fluoxetin-Mepha, Hartkapseln | Synthetikum | Antidepressivum | Gültig |
 | 54469 | Fluoxetin Sandoz eco, Kapseln | Synthetikum | Antidepressivum | Gültig |
 | 57235 | Fluoxetin-Mepha Dispersible 20 mg, Tabletten zur Herstellung einer Su… | Synthetikum | Antidepressivum | Gültig |
 | 57925 | Fluoxetin Zentiva, Tabletten zur Herstellung einer Suspension zum Ein… | Synthetikum | Antidepressivum | Gültig |
 | 60485 | Fluoxetin Spirig HC, Kapseln | Synthetikum | Antidepressivum | Gültig |
+| 46347 | Fluctine 20 mg, gélule | Synthetikum | Antidépresseur | Erloschen |
 | 57175 | Fluoxetin Sandoz 20, dispergierbare Tabletten | Synthetikum | Antidepressivum | Erloschen |
 | 59410 | Fluoxetin Axapharm, Kapseln | Synthetikum | Antidepressivum | Erloschen |
 

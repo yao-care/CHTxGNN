@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00238
 monitor_inn: "Nevirapine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-09
 description: "Nevirapinum: vorhergesagte neue Indikation Felines erworbenes Immunschwächesyndrom (feline acquired immunodeficiency syndrome) (Evidenzstufe L5). Ursprüngliche Indikation: HIV-Infektion"
 ---
 
@@ -57,8 +57,8 @@ Nevirapin ist ein Arzneimittel; Zulassungen und deren Status in der Schweiz zeig
 | Vorhergesagte neue Indikation | Felines erworbenes Immunschwächesyndrom (feline acquired immunodeficiency syndrome) |
 | TxGNN-Vorhersagewert | 0.9985 |
 | Evidenzniveau | L5 |
-| Marktstatus Schweiz | Im Handel (gültige Zulassungen: 2 von 4) |
-| Anzahl Zulassungen | 4 (gültig: 2) |
+| Marktstatus Schweiz | Im Handel (gültige Zulassungen: 1 von 4) |
+| Anzahl Zulassungen | 4 (gültig: 1) |
 | Empfohlene Entscheidung | Abwarten |
 
 ---
@@ -87,10 +87,10 @@ Der hohe Vorhersagewert spiegelt vermutlich die Nähe zu HIV-bezogenen Einträge
 
 | Zulassungsnummer | Produktname | Kategorie (Heilmittelcode) | Anwendungsgebiet (Swissmedic) | Status |
 |------|------|------|------|------|
-| 66318 | Nevirapin-Mepha 400 mg, Retardtabletten | Synthetikum | HIV-Infektion | Gültig |
 | 66765 | Nevirapin Viatris 400 mg, Retardtabletten | Synthetikum | HIV-Infektion | Gültig |
 | 54393 | Viramune, Tabletten | Synthetikum | HIV-Infektionen | Erloschen |
 | 62077 | Viramune, Retardtabletten | Synthetikum | HIV-Infektionen | Erloschen |
+| 66318 | Nevirapin-Mepha 400 mg, Retardtabletten | Synthetikum | HIV-Infektion | Erloschen |
 
 Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Humanarzneimittel); Produktname, Kategorie und Anwendungsgebiet im Wortlaut der Swissmedic-Listen. „Erloschen“: Gültigkeitsdauer der Zulassung abgelaufen oder in den aktuellen Swissmedic-Listen nicht mehr aufgeführt.
 

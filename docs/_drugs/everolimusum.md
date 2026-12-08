@@ -8,7 +8,7 @@ indication_count: 8
 drugbank_id: DB01590
 monitor_inn: "Everolimus"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "prostate embryonal rhabdomyosarcoma"]
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-09
 description: "Everolimusum: vorhergesagte neue Indikation Liposarkom (liposarcoma) (Evidenzstufe L3). Ursprüngliche Indikation: Brustkrebs, neuroendokrine Tumoren pankreatischen Ursprungs…"
 ---
 
@@ -53,8 +53,8 @@ Everolimus ist ein mTOR-Inhibitor, der in der Schweiz bei mehreren Krebserkranku
 | Vorhergesagte neue Indikation | Liposarkom (liposarcoma) |
 | TxGNN-Vorhersagewert | 0.9988 |
 | Evidenzniveau | L3 |
-| Marktstatus Schweiz | Im Handel (gültige Zulassungen: 6 von 6) |
-| Anzahl Zulassungen | 6 (gültig: 6) |
+| Marktstatus Schweiz | Im Handel (gültige Zulassungen: 7 von 7) |
+| Anzahl Zulassungen | 7 (gültig: 7) |
 | Empfohlene Entscheidung | Mit Vorsicht fortfahren |
 
 Zum Evidenzniveau: Die einzige direkte Studie ist eine einarmige, noch nicht abgeschlossene Phase-2-Studie und keine abgeschlossene randomisierte kontrollierte Studie (RCT). Die Kriterien für L2 sind deshalb nicht erfüllt. Weil aber klinische Daten direkt zur Zielerkrankung vorliegen, wird L3 vergeben.
@@ -116,6 +116,7 @@ Diese Angaben stammen nicht aus den zusammengestellten Daten, sondern aus allgem
 | 62061 | Votubia 2.5 mg, Tabletten (+1 weitere Bezeichnung) | Synthetikum | Tuberöse Sklerose | Gültig |
 | 62812 | Votubia 2 mg, dispergierbare Tabletten (+1 weitere Bezeichnung) | Synthetikum | Tuberöse Sklerose | Gültig |
 | 68000 | Everolimus Zentiva 2.5 mg, Tabletten (+2 weitere Bezeichnungen) | Biotechnologikum | Brustkrebs, neuroendokrine Tumoren pankreatischen Ursprungs, neuroendokrine Tumoren gastrointestinalen oder p… | Gültig |
+| 71030 | Everolimus Accord 2.5 mg, Tabletten (+2 weitere Bezeichnungen) | Biotechnologikum | Brustkrebs, neuroendokrine Tumoren pankreatischen Ursprungs, neuroendokrine Tumoren gastrointestinalen oder p… | Gültig |
 
 Quelle: Swissmedic – Zugelassene Packungen und Zugelassene Arzneimittel (Humanarzneimittel); Produktname, Kategorie und Anwendungsgebiet im Wortlaut der Swissmedic-Listen. „Erloschen“: Gültigkeitsdauer der Zulassung abgelaufen oder in den aktuellen Swissmedic-Listen nicht mehr aufgeführt.
 

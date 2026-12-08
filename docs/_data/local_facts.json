@@ -13,12 +13,12 @@
  "licence_snapshot": "ch_licenses.json.gz",
  "licence": {
   "drugs_with_data": 508,
-  "drugs_with_current": 503,
-  "drugs_none_current": 5,
+  "drugs_with_current": 502,
+  "drugs_none_current": 6,
   "drugs_without_data": 119,
   "drugs_partial": 0,
-  "items_total": 1360,
-  "items_current": 1331
+  "items_total": 1367,
+  "items_current": 1332
  },
  "reviews": {
   "records": 941,
@@ -45,15 +45,6 @@
    "i": "Esotropie"
   },
   {
-   "t": "Dextromethorphanum",
-   "u": "/drugs/dextromethorphanum/",
-   "l": "L5",
-   "lt": 17,
-   "lv": 16,
-   "r": 2,
-   "i": "Erkrankung der Nasenhöhle"
-  },
-  {
    "t": "Flurbiprofenum",
    "u": "/drugs/flurbiprofenum/",
    "l": "L5",
@@ -70,6 +61,15 @@
    "lv": 12,
    "r": 3,
    "i": "Punktförmige epitheliale Keratokonjunktivitis"
+  },
+  {
+   "t": "Dextromethorphanum",
+   "u": "/drugs/dextromethorphanum/",
+   "l": "L5",
+   "lt": 17,
+   "lv": 12,
+   "r": 2,
+   "i": "Erkrankung der Nasenhöhle"
   },
   {
    "t": "Clotrimazolum",
@@ -135,6 +135,15 @@
    "lv": 0,
    "r": 2,
    "i": "diffuse scleroderma"
+  },
+  {
+   "t": "Glimepiridum",
+   "u": "/drugs/glimepiridum/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 0,
+   "r": 2,
+   "i": "Klassisches Stiff-Person-Syndrom"
   },
   {
    "t": "Reboxetinum",
@@ -440,7 +449,7 @@
   },
   "L5": {
    "n": 566,
-   "current": 560
+   "current": 559
   }
  },
  "cross": {
