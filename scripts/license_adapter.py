@@ -27,9 +27,9 @@ import requests
 RAW_FILE = "raw/swissmedic_gueltigkeit.json"
 LIST_PAGE = "https://www.swissmedic.ch/de/therapeutic-products-lists-data/listen-und-verzeichnisse/verzeichnisse-humanarzneimittel.html"
 SITE = "https://www.swissmedic.ch"
-# 列表頁上的檔名（不分大小寫）：包裝清單 zugelassene-packungen-ham_…；藥品清單 Zugelassene_Arzneimittel_HAM.…（排除 -oind-、homant 等其他清單）
-PACK_RE = re.compile(r'href="(/dam/[^"]*/zugelassene[-_]packungen[-_]ham[^"/]*\.xlsx)"', re.I)
-PROD_RE = re.compile(r'href="(/dam/[^"]*/zugelassene[-_]arzneimittel[-_]ham(?:[-_]de[-_]fr)?\.[0-9a-f]{8,}\.xlsx)"', re.I)
+# 列表頁上的檔名（不分大小寫；分隔可能是 -、_ 或 %20，2026-11-30 起帶 _ind_日期 後綴）：包裝清單 Zugelassene_Packungen HAM_…；藥品清單 Zugelassene_Arzneimittel HAM_ind_….（排除 oind、Befristet、homant 等其他清單）
+PACK_RE = re.compile(r'href="(/dam/[^"]*/zugelassene(?:[-_ ]|%20)packungen(?:[-_ ]|%20)ham[^"/]*\.xlsx)"', re.I)
+PROD_RE = re.compile(r'href="(/dam/[^"]*/zugelassene(?:[-_ ]|%20)arzneimittel(?:[-_ ]|%20)ham(?:[-_]de[-_]fr|_ind)?(?:_\d{8})?\.[0-9a-f]{8,}\.xlsx)"', re.I)
 # 舊網址（2026-11 以前；改版後 404），列表頁解析失敗時才試
 URLS = [
     "https://www.swissmedic.ch/dam/swissmedic/de/dokumente/internetlisten/zugelassene_packungen_human.xlsx.download.xlsx/zugelassene_packungen_ham.xlsx",
