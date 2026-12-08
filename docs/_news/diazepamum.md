@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Diazepamum. 10 vorhergesagte Indikationen."
 permalink: /news/diazepamum/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Diazepamum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Diazepamum?">
-<strong>Diazepamum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Diazepamum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Diazepamum mit den
 <p><a href="{{ '/drugs/diazepamum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (9)
 
 ### [Alleinerziehend mit einem Sohn mit ADHS: So hat eine Mellerin ihren Alltag neu organisiert](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGo4Z0UweUsxemowNk1CMWpobThPWTdNdDNsam0xUFhMZzZsT0YwR245dDVadXp6S0tzMnR1c1ZHOENvWjN4TzZ4REVCR2ZfQlM5TF9jekR6S0FBcmVaNk1mSDFIczRhZ1gteVg2T2lhdzR1elpGM0dsUDFGZnpWN0tKdHBMSklCMDR5VWZUR0hVWXU4cUdNVm1GNEJkcHpTbHhSdUowRVNOZjMzXzZCR2V3?oc=5)
 
@@ -91,6 +91,26 @@ Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
 
 Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5)
+
+---
+
+### [Michaela Filewa – „Insomnia“ - БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Bezug: “insomnia” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
+
+Quelle: [БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5)
+
+---
+
+### [Schlaflose Maus: „Tikus Insomnia“ von Naga Kirana](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ21sT3JuYmZXQnBkS0xNYkdFT2NSb19CSTZ1QkZUZnAyU2t2ZVZiSGtTZktvRC0tQnpOdUF3dDYtZU1ZRlF1M0ZnOWdrTXpXTURsdXFLWmZCYWloSWxibGtvaXIwcUpYeXg4dUZlWExXQllEZExKNTlBaVVQV2xVeS1B?oc=5)
+
+2026-12-03 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Bezug: “insomnia” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
+
+Quelle: [ByteFM](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ21sT3JuYmZXQnBkS0xNYkdFT2NSb19CSTZ1QkZUZnAyU2t2ZVZiSGtTZktvRC0tQnpOdUF3dDYtZU1ZRlF1M0ZnOWdrTXpXTURsdXFLWmZCYWloSWxibGtvaXIwcUpYeXg4dUZlWExXQllEZExKNTlBaVVQV2xVeS1B?oc=5)
 
 ---
 

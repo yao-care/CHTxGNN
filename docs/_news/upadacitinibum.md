@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Upadacitinibum. 2 vorhergesagte Indikationen."
 permalink: /news/upadacitinibum/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Upadacitinibum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Upadacitinibum?">
-<strong>Upadacitinibum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Upadacitinibum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Upadacitinibum mit
 <p><a href="{{ '/drugs/upadacitinibum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
 
 ### [Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
 
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Upadacitinibum mit
 <span class="news-basis">Bezug: “Arthrose” → ursprüngliche Indikation</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
+
+---
+
+### [Juvenile idiopathische Arthritis: Was das Leitlinien-Update enthalten wird - Ärzte Zeitung](https://news.google.com/rss/articles/CBMitwFBVV95cUxNREp6S0k4M2hSWHhiMjVrQXh1SEh6anN4OENHSHpWMjZBUk1HWk84bTBaWmhrZHNlb2ZUV2tHcE1BQW1qeGNDVHprM1VDOXFacmd1WVl6RmlqbzdwWG9FaWQ1bzd4QmZmQXhqdnpCVGM1MVI1T09ITXU4YzZ3Q25waEl4a2RxRFUzUjE1YklITHM0WWZYSHZkZGl2WjFZaE5US1d3MFJSMmY2MGZNbXhIbkphdlQ0QWM?oc=5)
+
+2026-12-02 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Bezug: “arthritis” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMitwFBVV95cUxNREp6S0k4M2hSWHhiMjVrQXh1SEh6anN4OENHSHpWMjZBUk1HWk84bTBaWmhrZHNlb2ZUV2tHcE1BQW1qeGNDVHprM1VDOXFacmd1WVl6RmlqbzdwWG9FaWQ1bzd4QmZmQXhqdnpCVGM1MVI1T09ITXU4YzZ3Q25waEl4a2RxRFUzUjE1YklITHM0WWZYSHZkZGl2WjFZaE5US1d3MFJSMmY2MGZNbXhIbkphdlQ0QWM?oc=5)
 
 ---
 

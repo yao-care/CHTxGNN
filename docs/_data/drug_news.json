@@ -3,12 +3,12 @@
     {
       "url": "/news/abataceptum/",
       "title": "Nachrichten zu Abataceptum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/acetazolamidum/": [
@@ -39,12 +39,12 @@
     {
       "url": "/news/adalimumabum/",
       "title": "Nachrichten zu Adalimumabum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/adapalenum/": [
@@ -69,6 +69,18 @@
       "url": "/news/neurotic-disorder/",
       "title": "Nachrichten zu Neurose (neurotic disorder)",
       "count": 1
+    }
+  ],
+  "/drugs/alprazolamum/": [
+    {
+      "url": "/news/alprazolamum/",
+      "title": "Nachrichten zu Alprazolamum",
+      "count": 2
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu insomnia",
+      "count": 2
     }
   ],
   "/drugs/ambrisentanum/": [
@@ -266,6 +278,18 @@
       "count": 1
     }
   ],
+  "/drugs/chlordiazepoxide/": [
+    {
+      "url": "/news/chlordiazepoxide/",
+      "title": "Nachrichten zu Chlordiazepoxide",
+      "count": 2
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu insomnia",
+      "count": 2
+    }
+  ],
   "/drugs/chlorthalidone/": [
     {
       "url": "/news/chlorthalidone/",
@@ -324,6 +348,18 @@
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 4
+    }
+  ],
+  "/drugs/clothiapine/": [
+    {
+      "url": "/news/clothiapine/",
+      "title": "Nachrichten zu Clothiapine",
+      "count": 2
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu insomnia",
+      "count": 2
     }
   ],
   "/drugs/clotrimazolum/": [
@@ -407,12 +443,17 @@
     {
       "url": "/news/diazepamum/",
       "title": "Nachrichten zu Diazepamum",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
       "count": 7
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu insomnia",
+      "count": 2
     }
   ],
   "/drugs/diazoxidum/": [
@@ -595,12 +636,12 @@
     {
       "url": "/news/etanerceptum/",
       "title": "Nachrichten zu Etanerceptum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/everolimusum/": [
@@ -689,12 +730,12 @@
     {
       "url": "/news/golimumabum/",
       "title": "Nachrichten zu Golimumabum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/guanfacinum/": [
@@ -898,17 +939,29 @@
     {
       "url": "/news/methotrexatum/",
       "title": "Nachrichten zu Methotrexatum",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 2
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 2
+    }
+  ],
+  "/drugs/midazolamum/": [
+    {
+      "url": "/news/midazolamum/",
+      "title": "Nachrichten zu Midazolamum",
+      "count": 2
     },
     {
-      "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu insomnia",
+      "count": 2
     }
   ],
   "/drugs/minocyclinum/": [
@@ -939,7 +992,12 @@
     {
       "url": "/news/modafinilum/",
       "title": "Nachrichten zu Modafinilum",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu insomnia",
+      "count": 2
     },
     {
       "url": "/news/narcolepsy/",
@@ -1029,6 +1087,18 @@
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
       "count": 28
+    }
+  ],
+  "/drugs/oxazepamum/": [
+    {
+      "url": "/news/oxazepamum/",
+      "title": "Nachrichten zu Oxazepamum",
+      "count": 2
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu insomnia",
+      "count": 2
     }
   ],
   "/drugs/oxcarbazepinum/": [
@@ -1141,12 +1211,17 @@
     {
       "url": "/news/pitolisantum/",
       "title": "Nachrichten zu Pitolisantum",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
       "count": 7
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu insomnia",
+      "count": 2
     },
     {
       "url": "/news/narcolepsy/",
@@ -1300,12 +1375,12 @@
     {
       "url": "/news/risankizumabum/",
       "title": "Nachrichten zu Risankizumabum",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
@@ -1382,12 +1457,12 @@
     {
       "url": "/news/salbutamolum/",
       "title": "Nachrichten zu Salbutamolum",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/common-cold/",
       "title": "Nachrichten zu Erkältung (common cold)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1614,12 +1689,12 @@
     {
       "url": "/news/tocilizumabum/",
       "title": "Nachrichten zu Tocilizumabum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tolcaponum/": [
@@ -1691,36 +1766,41 @@
     {
       "url": "/news/tryptophan/",
       "title": "Nachrichten zu Tryptophan",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 4
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu insomnia",
+      "count": 2
     }
   ],
   "/drugs/upadacitinibum/": [
     {
       "url": "/news/upadacitinibum/",
       "title": "Nachrichten zu Upadacitinibum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ustekinumabum/": [
     {
       "url": "/news/ustekinumabum/",
       "title": "Nachrichten zu Ustekinumabum",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",

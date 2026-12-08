@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Salbutamolum. 8 vorhergesagte Indikationen."
 permalink: /news/salbutamolum/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Salbutamolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Salbutamolum?">
-<strong>Salbutamolum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Salbutamolum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <p><a href="{{ '/drugs/salbutamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (6)
+
+### [Fließschnupfen bei Erkältung oder Allergie bekämpfen: Tipps für eine freie Nase](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOHJmQjNRTjk2WWdrX2tWZjhkY1dHX1lfbVNQX0E2c2ZXdHNqZDI3dHF1NE85d3V1Z290VzcwRS10YllqRU9CbTBZUzl5MVNjbkxRdXFkdXFaamFaWTQtVWFLTnNaOEdpNlFXZkFkbHVoNzdza0poRVU3cU4zUHhJOVl0c3JldVNhYWtRWm1EZHEyeDlVLWtrUWF0X2lKMW5EaTl4YWxvLTY3RU55Wk56VS0xbzFCeHVmRDhtMHJzWnA3SnFDRVRjLXRNcjEzTGpQRU9qbTJoQm5xeFZnT3FtYmIzZTE3bFZlZ25VWQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [T-Online](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOHJmQjNRTjk2WWdrX2tWZjhkY1dHX1lfbVNQX0E2c2ZXdHNqZDI3dHF1NE85d3V1Z290VzcwRS10YllqRU9CbTBZUzl5MVNjbkxRdXFkdXFaamFaWTQtVWFLTnNaOEdpNlFXZkFkbHVoNzdza0poRVU3cU4zUHhJOVl0c3JldVNhYWtRWm1EZHEyeDlVLWtrUWF0X2lKMW5EaTl4YWxvLTY3RU55Wk56VS0xbzFCeHVmRDhtMHJzWnA3SnFDRVRjLXRNcjEzTGpQRU9qbTJoQm5xeFZnT3FtYmIzZTE3bFZlZ25VWQ?oc=5)
+
+---
 
 ### [Husten nach Erkältung? Arzt warnt vor „kalter“ Lungenentzündung - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMizAFBVV95cUxOekVvNXczQ2hRQU5OSG9rNnI0N0NyUnAwbDE5dmdtTmVMbHp1aTV4cWJEdF9idUVKa2xLVXhocHJhdzJ0SzhuYTNzWS1oMzhyTzRrLU84dUp1Y2lIVDlqREpBdklLVU04aHM0Y1FYVE50NV9aZlBKeGhPRVMxazg0TlJiMkFMX0NGUGl2Y0RxMGFDY2k0X1F3ZFQyaFptdjBrQUtwdVptSGlTSnlBOVdMdUVpSmZScXI4MTBmNnFkNFpUVUZyQTV1bHdrZWc?oc=5)
 
@@ -59,6 +69,16 @@ Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMizAFBVV95
 <span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5)
+
+---
+
+### [Corona, Grippe oder Erkältung? So erkennt man die Unterschiede](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ09TbENhWEN1TTVJaEJzaTFBQnhsSHg0UldSVURaWlQ3aFZabUI3b0NmT3ZzMHhYNmxFVlBhZkMtbTVGQktTbXJBSDJVOFBRcHdOZjBzVmRSSjJidEtFYmJOcmFvVFRlek1BMXN0bEVaZVNiMFVIU2huMlNaNXlSV3dR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [weekend.at](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ09TbENhWEN1TTVJaEJzaTFBQnhsSHg0UldSVURaWlQ3aFZabUI3b0NmT3ZzMHhYNmxFVlBhZkMtbTVGQktTbXJBSDJVOFBRcHdOZjBzVmRSSjJidEtFYmJOcmFvVFRlek1BMXN0bEVaZVNiMFVIU2huMlNaNXlSV3dR?oc=5)
 
 ---
 

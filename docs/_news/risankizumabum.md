@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Risankizumabum. 10 vorhergesagte Indikationen."
 permalink: /news/risankizumabum/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Risankizumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Risankizumabum?">
-<strong>Risankizumabum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Risankizumabum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Risankizumabum mit
 <p><a href="{{ '/drugs/risankizumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
 
 ### [Lepra ist nicht vollständig "verschwunden" und wird leicht mit Dermatitis verwechselt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
 
@@ -61,6 +61,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTD
 <span class="news-basis">Bezug: “Arthrose” → ursprüngliche Indikation</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
+
+---
+
+### [Juvenile idiopathische Arthritis: Was das Leitlinien-Update enthalten wird - Ärzte Zeitung](https://news.google.com/rss/articles/CBMitwFBVV95cUxNREp6S0k4M2hSWHhiMjVrQXh1SEh6anN4OENHSHpWMjZBUk1HWk84bTBaWmhrZHNlb2ZUV2tHcE1BQW1qeGNDVHprM1VDOXFacmd1WVl6RmlqbzdwWG9FaWQ1bzd4QmZmQXhqdnpCVGM1MVI1T09ITXU4YzZ3Q25waEl4a2RxRFUzUjE1YklITHM0WWZYSHZkZGl2WjFZaE5US1d3MFJSMmY2MGZNbXhIbkphdlQ0QWM?oc=5)
+
+2026-12-02 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Bezug: “arthritis” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMitwFBVV95cUxNREp6S0k4M2hSWHhiMjVrQXh1SEh6anN4OENHSHpWMjZBUk1HWk84bTBaWmhrZHNlb2ZUV2tHcE1BQW1qeGNDVHprM1VDOXFacmd1WVl6RmlqbzdwWG9FaWQ1bzd4QmZmQXhqdnpCVGM1MVI1T09ITXU4YzZ3Q25waEl4a2RxRFUzUjE1YklITHM0WWZYSHZkZGl2WjFZaE5US1d3MFJSMmY2MGZNbXhIbkphdlQ0QWM?oc=5)
 
 ---
 
