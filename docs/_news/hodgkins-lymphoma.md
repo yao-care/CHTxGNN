@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hodgkin-Lymphom (hodgkins lymphoma). 1 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hodgkin-Lymphom (hodgkins lymphoma). 2 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hodgkin-Lymphom (hodgkins lymphoma)?">
-<strong>Hodgkin-Lymphom (hodgkins lymphoma)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Hodgkin-Lymphom (hodgkins lymphoma)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hodgkin-Lymphom�
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Non-Hodgkin-Lymphom: Rituximab verlängert die Überlebenszeit](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
+
+2026-12-05
+
+Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
+
+---
 
 ### [Seltene Krebserkrankung: Dieter Nuhr hat das Hodgkin-Lymphom – was man wissen sollte - RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
 

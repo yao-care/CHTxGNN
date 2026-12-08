@@ -1,7 +1,426 @@
 {
-  "generated": "2026-12-07T10:32:38.485020+00:00",
-  "count": 78,
+  "generated": "2026-12-08T00:03:41.266729+00:00",
+  "count": 86,
   "news": [
+    {
+      "id": "c874d056b78a",
+      "title": "Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen - Frankfurter Rundschau",
+      "published": "2026-12-07T09:22:00+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "Reizdarm",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            },
+            {
+              "slug": "tropicamidum",
+              "name": "Tropicamidum",
+              "url": "/drugs/tropicamidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d20a9c013fe",
+      "title": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\"",
+      "published": "2026-12-07T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "openPR.de",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless Legs",
+          "related_drugs": [
+            {
+              "slug": "atomoxetinum",
+              "name": "Atomoxetinum",
+              "url": "/drugs/atomoxetinum/"
+            },
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            },
+            {
+              "slug": "clonazepamum",
+              "name": "Clonazepamum",
+              "url": "/drugs/clonazepamum/"
+            },
+            {
+              "slug": "guanfacinum",
+              "name": "Guanfacinum",
+              "url": "/drugs/guanfacinum/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "oxcarbazepinum",
+              "name": "Oxcarbazepinum",
+              "url": "/drugs/oxcarbazepinum/"
+            },
+            {
+              "slug": "oxybutyninum",
+              "name": "Oxybutyninum",
+              "url": "/drugs/oxybutyninum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3e5836dfb4e",
+      "title": "Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann",
+      "published": "2026-12-06T19:00:41+00:00",
+      "sources": [
+        {
+          "name": "n-tv.de",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless-Legs-Syndrom",
+          "related_drugs": [
+            {
+              "slug": "atomoxetinum",
+              "name": "Atomoxetinum",
+              "url": "/drugs/atomoxetinum/"
+            },
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            },
+            {
+              "slug": "clonazepamum",
+              "name": "Clonazepamum",
+              "url": "/drugs/clonazepamum/"
+            },
+            {
+              "slug": "guanfacinum",
+              "name": "Guanfacinum",
+              "url": "/drugs/guanfacinum/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "oxcarbazepinum",
+              "name": "Oxcarbazepinum",
+              "url": "/drugs/oxcarbazepinum/"
+            },
+            {
+              "slug": "oxybutyninum",
+              "name": "Oxybutyninum",
+              "url": "/drugs/oxybutyninum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dde9ee0673b6",
+      "title": "ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik",
+      "published": "2026-12-05T01:15:28+00:00",
+      "sources": [
+        {
+          "name": "Aerzteblatt.de",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a57a37f2bc80",
+      "title": "Non-Hodgkin-Lymphom: Rituximab verlängert die Überlebenszeit",
+      "published": "2026-12-05T00:06:26+00:00",
+      "sources": [
+        {
+          "name": "Aerzteblatt.de",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hodgkins lymphoma",
+          "keyword": "Hodgkin-Lymphom",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "methotrexatum",
+              "name": "Methotrexatum",
+              "url": "/drugs/methotrexatum/"
+            },
+            {
+              "slug": "pegaspargasum",
+              "name": "Pegaspargasum",
+              "url": "/drugs/pegaspargasum/"
+            },
+            {
+              "slug": "venetoclaxum",
+              "name": "Venetoclaxum",
+              "url": "/drugs/venetoclaxum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5cf95f6c2373",
+      "title": "Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit - St. Galler Tagblatt",
+      "published": "2026-12-04T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "St. Galler Tagblatt",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEloVTVUOXc4SGRuUVJIWURBU2M2UTh5WEtnRl9BbTlsRHhtTDJMckl1SnpjM2tIaHZ4QTIzdktWaXEtTnJXWWtFRU9YaERqOVh6OVNvWEptSm41YmdZWkxwaWZGbkdBZDROd2ZJTGJ0QXpxUldHWGM1T1E4UVUxWXN2MWZ0WkI4dWxtdEZjU2Y0d3R6ZkhjdzMxd2tld2ZRME5SVmpOeXhiYTMtWDZVUFltcm5EODE2VnQzbVdtTHhpa041?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myelitis",
+          "keyword": "Rückenmarksentzündung",
+          "related_drugs": [
+            {
+              "slug": "entacaponum",
+              "name": "Entacaponum",
+              "url": "/drugs/entacaponum/"
+            },
+            {
+              "slug": "rasagilinum",
+              "name": "Rasagilinum",
+              "url": "/drugs/rasagilinum/"
+            },
+            {
+              "slug": "safinamidum",
+              "name": "Safinamidum",
+              "url": "/drugs/safinamidum/"
+            },
+            {
+              "slug": "tolcaponum",
+              "name": "Tolcaponum",
+              "url": "/drugs/tolcaponum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee9db85aa047",
+      "title": "Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick",
+      "published": "2026-12-03T00:06:12+00:00",
+      "sources": [
+        {
+          "name": "Journalmed.de",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless-Legs-Syndrom",
+          "related_drugs": [
+            {
+              "slug": "atomoxetinum",
+              "name": "Atomoxetinum",
+              "url": "/drugs/atomoxetinum/"
+            },
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            },
+            {
+              "slug": "clonazepamum",
+              "name": "Clonazepamum",
+              "url": "/drugs/clonazepamum/"
+            },
+            {
+              "slug": "guanfacinum",
+              "name": "Guanfacinum",
+              "url": "/drugs/guanfacinum/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "oxcarbazepinum",
+              "name": "Oxcarbazepinum",
+              "url": "/drugs/oxcarbazepinum/"
+            },
+            {
+              "slug": "oxybutyninum",
+              "name": "Oxybutyninum",
+              "url": "/drugs/oxybutyninum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c04eea25f39",
+      "title": "Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch",
+      "published": "2026-12-02T06:42:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "Hypertonie",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bdd673b3a9b7",
+      "title": "Antibiotikaeinsatz in der Kindheit mit Reizdarmsyndrom in Verbindung gebracht",
+      "published": "2026-12-01T04:57:47+00:00",
+      "sources": [
+        {
+          "name": "Kinderaerzte-im-Netz",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTBYd2VrcjVxQ3MxSXZmY2xwYlVkam9XZWN4NjFYcF84bXktWmVDWU1YQUVJSjlVLVRlZmRSazA1eXU0cUwzdjg3dGlLRkZ5eU11d2hhYlBCcWV5cXRfSEljRWRScXQ2T1AxQ1ZwV0FjUzlMMENWdlVUV1NqdWJjdS0wb2F2cjFaSDdqNlo5b0FzM0V0VW5rS0wtTlN1WGpoaHU0THZiWDhteE80N3NKWXNZZ3haRW4yNll4NEZMNzZLTVdJMHNqNEZZdVNLUnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "Reizdarmsyndrom",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            },
+            {
+              "slug": "tropicamidum",
+              "name": "Tropicamidum",
+              "url": "/drugs/tropicamidum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "165d1e4a5349",
       "title": "Husten nach Erkältung? Arzt warnt vor „kalter“ Lungenentzündung - Hamburger Abendblatt",
@@ -470,61 +889,6 @@
         {
           "name": "Tages-Anzeiger",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaEdoNlI3QzR2M3Z0SHoweUtoTmhOSjMwZFFxOVR4Nzdsem5JUkFDM1paNXctNExhd21NUnVXamt4Tk5nbW9qNlEzY0xqUER0eXNlMXlFT3Q0U2tEaHNBaURKaTA4S2dRTlF4aXQ1bWE3dm42bjdoeld2NmViM3FhVGt0YzBwTzFtazBjTUk4Q1hKX1lLSmJMUWhaX1A?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dde9ee0673b6",
-      "title": "ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik",
-      "published": "2026-12-05T01:15:28+00:00",
-      "sources": [
-        {
-          "name": "Aerzteblatt.de",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5"
         }
       ],
       "keywords": [

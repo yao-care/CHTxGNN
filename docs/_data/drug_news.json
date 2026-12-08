@@ -71,6 +71,18 @@
       "count": 1
     }
   ],
+  "/drugs/ambrisentanum/": [
+    {
+      "url": "/news/ambrisentanum/",
+      "title": "Nachrichten zu Ambrisentanum",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/amifampridinum/": [
     {
       "url": "/news/amifampridinum/",
@@ -83,23 +95,35 @@
       "count": 1
     }
   ],
+  "/drugs/amylmetacresol/": [
+    {
+      "url": "/news/amylmetacresol/",
+      "title": "Nachrichten zu Amylmetacresol",
+      "count": 2
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
+      "count": 2
+    }
+  ],
   "/drugs/atomoxetinum/": [
     {
       "url": "/news/atomoxetinum/",
       "title": "Nachrichten zu Atomoxetinum",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/bendamustinum/": [
     {
       "url": "/news/bendamustinum/",
       "title": "Nachrichten zu Bendamustinum",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/cancer/",
@@ -109,7 +133,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/benralizumabum/": [
@@ -145,12 +169,29 @@
     {
       "url": "/news/bimatoprostum/",
       "title": "Nachrichten zu Bimatoprostum",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 5
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/bosentanum/": [
+    {
+      "url": "/news/bosentanum/",
+      "title": "Nachrichten zu Bosentanum",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
     }
   ],
   "/drugs/cabergolinum/": [
@@ -201,6 +242,30 @@
       "count": 1
     }
   ],
+  "/drugs/chlorthalidone/": [
+    {
+      "url": "/news/chlorthalidone/",
+      "title": "Nachrichten zu Chlorthalidone",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/cisatracurium/": [
+    {
+      "url": "/news/cisatracurium/",
+      "title": "Nachrichten zu CISATRACURIUM",
+      "count": 2
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
+      "count": 2
+    }
+  ],
   "/drugs/clindamycinum/": [
     {
       "url": "/news/clindamycinum/",
@@ -217,24 +282,24 @@
     {
       "url": "/news/clobazamum/",
       "title": "Nachrichten zu Clobazamum",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/clonazepamum/": [
     {
       "url": "/news/clonazepamum/",
       "title": "Nachrichten zu Clonazepamum",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/clotrimazolum/": [
@@ -331,6 +396,18 @@
       "count": 1
     }
   ],
+  "/drugs/doxazosinum/": [
+    {
+      "url": "/news/doxazosinum/",
+      "title": "Nachrichten zu Doxazosinum",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/echinacea/": [
     {
       "url": "/news/echinacea/",
@@ -359,6 +436,11 @@
     {
       "url": "/news/entacaponum/",
       "title": "Nachrichten zu Entacaponum",
+      "count": 2
+    },
+    {
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 1
     },
     {
@@ -455,7 +537,7 @@
     {
       "url": "/news/guanfacinum/",
       "title": "Nachrichten zu Guanfacinum",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -465,14 +547,14 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/idelalisibum/": [
     {
       "url": "/news/idelalisibum/",
       "title": "Nachrichten zu Idelalisibum",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/cancer/",
@@ -482,6 +564,30 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
+      "count": 2
+    }
+  ],
+  "/drugs/iloprostum/": [
+    {
+      "url": "/news/iloprostum/",
+      "title": "Nachrichten zu Iloprostum",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/irbesartanum/": [
+    {
+      "url": "/news/irbesartanum/",
+      "title": "Nachrichten zu Irbesartanum",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
       "count": 1
     }
   ],
@@ -549,12 +655,12 @@
     {
       "url": "/news/levodopa/",
       "title": "Nachrichten zu Levodopa",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/levonorgestrelum/": [
@@ -616,12 +722,12 @@
     {
       "url": "/news/methotrexatum/",
       "title": "Nachrichten zu Methotrexatum",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
@@ -669,12 +775,12 @@
     {
       "url": "/news/morphinum/",
       "title": "Nachrichten zu Morphinum",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/moxonidinum/": [
@@ -741,24 +847,24 @@
     {
       "url": "/news/oxcarbazepinum/",
       "title": "Nachrichten zu Oxcarbazepinum",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/oxybutyninum/": [
     {
       "url": "/news/oxybutyninum/",
       "title": "Nachrichten zu Oxybutyninum",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/panobinostatum/": [
@@ -789,12 +895,12 @@
     {
       "url": "/news/pegaspargasum/",
       "title": "Nachrichten zu Pegaspargasum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/pimecrolimusum/": [
@@ -876,6 +982,30 @@
     {
       "url": "/news/oral-candidiasis/",
       "title": "Nachrichten zu Mundsoor (oral candidiasis)",
+      "count": 1
+    }
+  ],
+  "/drugs/ramiprilum/": [
+    {
+      "url": "/news/ramiprilum/",
+      "title": "Nachrichten zu Ramiprilum",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/rasagilinum/": [
+    {
+      "url": "/news/rasagilinum/",
+      "title": "Nachrichten zu Rasagilinum",
+      "count": 1
+    },
+    {
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 1
     }
   ],
@@ -973,6 +1103,18 @@
       "count": 7
     }
   ],
+  "/drugs/safinamidum/": [
+    {
+      "url": "/news/safinamidum/",
+      "title": "Nachrichten zu Safinamidum",
+      "count": 1
+    },
+    {
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
+      "count": 1
+    }
+  ],
   "/drugs/salbutamolum/": [
     {
       "url": "/news/salbutamolum/",
@@ -1006,7 +1148,12 @@
     {
       "url": "/news/sulthiame/",
       "title": "Nachrichten zu Sulthiame",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
+      "count": 2
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1048,6 +1195,18 @@
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 5
+    }
+  ],
+  "/drugs/telmisartanum/": [
+    {
+      "url": "/news/telmisartanum/",
+      "title": "Nachrichten zu Telmisartanum",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
     }
   ],
   "/drugs/tenoxicamum/": [
@@ -1126,6 +1285,11 @@
     {
       "url": "/news/tolcaponum/",
       "title": "Nachrichten zu Tolcaponum",
+      "count": 2
+    },
+    {
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 1
     },
     {
@@ -1146,6 +1310,18 @@
       "count": 1
     }
   ],
+  "/drugs/treprostinilum/": [
+    {
+      "url": "/news/treprostinilum/",
+      "title": "Nachrichten zu Treprostinilum",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/trifarotenum/": [
     {
       "url": "/news/trifarotenum/",
@@ -1158,16 +1334,28 @@
       "count": 3
     }
   ],
+  "/drugs/tropicamidum/": [
+    {
+      "url": "/news/tropicamidum/",
+      "title": "Nachrichten zu Tropicamidum",
+      "count": 2
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
+      "count": 2
+    }
+  ],
   "/drugs/tryptophan/": [
     {
       "url": "/news/tryptophan/",
       "title": "Nachrichten zu Tryptophan",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/upadacitinibum/": [
@@ -1220,12 +1408,12 @@
     {
       "url": "/news/venetoclaxum/",
       "title": "Nachrichten zu Venetoclaxum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/vortioxetinum/": [

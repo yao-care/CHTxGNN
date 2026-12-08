@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pegaspargasum. 7 vorhergesagte Indikationen."
 permalink: /news/pegaspargasum/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu Pegaspargasum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pegaspargasum?">
-<strong>Pegaspargasum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Pegaspargasum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pegaspargasum mit 
 <p><a href="{{ '/drugs/pegaspargasum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Non-Hodgkin-Lymphom: Rituximab verlängert die Überlebenszeit](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Hodgkin-Lymphom</span>
+
+<span class="news-basis">Bezug: “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkins lymphoma“ (L5)</span>
+
+Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
+
+---
 
 ### [Seltene Krebserkrankung: Dieter Nuhr hat das Hodgkin-Lymphom – was man wissen sollte - RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
 
