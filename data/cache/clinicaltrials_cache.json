@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-08T01:45:19.113030",
+  "last_check": "2026-12-08T23:27:42.210690",
   "seen_trials": {
     "CARBOPLATINUM": [
       "NCT07504588",
@@ -314,7 +314,8 @@
     ],
     "Bendamustinum": [
       "NCT06091254",
-      "NCT06084936"
+      "NCT06084936",
+      "NCT04663347"
     ],
     "Clopidogrelum": [
       "NCT04946734"
@@ -358,7 +359,9 @@
       "NCT03223610",
       "NCT05529069",
       "NCT05292664",
-      "NCT03751436"
+      "NCT03751436",
+      "NCT05371054",
+      "NCT05554419"
     ],
     "Methotrexatum": [
       "NCT05998642",
@@ -388,6 +391,12 @@
     "Solriamfetolum": [
       "NCT07773883",
       "NCT07717879"
+    ],
+    "Fluocinonidum": [
+      "NCT04207931"
+    ],
+    "Minoxidilum": [
+      "NCT04207931"
     ]
   }
 }
