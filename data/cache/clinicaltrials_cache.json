@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-07T07:24:16.954031",
+  "last_check": "2026-12-08T01:45:19.113030",
   "seen_trials": {
     "CARBOPLATINUM": [
       "NCT07504588",
@@ -293,7 +293,8 @@
       "NCT07560046"
     ],
     "Vilanterol": [
-      "NCT06372496"
+      "NCT06372496",
+      "NCT04536675"
     ],
     "Calcipotriol": [
       "NCT07780929"
@@ -377,6 +378,16 @@
     ],
     "Rifampicinum": [
       "NCT07970521"
+    ],
+    "Aciclovirum": [
+      "NCT07978256"
+    ],
+    "Cabozantinibum": [
+      "NCT05836571"
+    ],
+    "Solriamfetolum": [
+      "NCT07773883",
+      "NCT07717879"
     ]
   }
 }
