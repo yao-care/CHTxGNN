@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu ECHINACEA. 3 vorhergesagte Indikationen."
 permalink: /news/echinacea/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Nachrichten zu ECHINACEA
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ECHINACEA?">
-<strong>ECHINACEA</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>ECHINACEA</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für ECHINACEA mit den 
 <p><a href="{{ '/drugs/echinacea/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5)
+
+2026-12-08 <span class="news-drug-tag">ECHINACEA</span>
+
+<span class="news-basis">Bezug: “echinacea” → die Meldung nennt dieses Arzneimittel</span>
+
+Quelle: [Schweiz heute](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5)
+
+---
 
 ### [Seien Sie im Umgang mit Lepra nicht selbstzufrieden, auch wenn die Zahl der Neuerkrankungen stark zurückgegangen ist.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOS2k5TmhlUFdYaUlPX1hieU1LU1FLUlZ5QVJqMVJSamxHd0JOZ0kya2E0TTBILWM0dFp2c1RTemlyUHBldS1VYVZBSjhicW9oR0FTMGVnd0R4N1U1XzVJNDl1YzZIX1FsdjJiZWs3WmpDclpYY2dnajJVLWFnVWJQVy0tbC1EbGR3SVE?oc=5)
 

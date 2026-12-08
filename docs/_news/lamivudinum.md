@@ -1,16 +1,106 @@
 ---
-layout: id_redirect
-permalink: /news/lamivudinum/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Lamivudinum"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Lamivudinum. 5 vorhergesagte Indikationen."
+permalink: /news/lamivudinum/
+last_modified_at: 2026-12-08
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/lamivudinum/">
-<meta http-equiv="refresh" content="0; url=/drugs/lamivudinum/">
-<script>location="/drugs/lamivudinum/"</script>
-<a href="/drugs/lamivudinum/">/drugs/lamivudinum/</a>
-</html>
+
+# Nachrichten zu Lamivudinum
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Lamivudinum?">
+<strong>Lamivudinum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Lamivudinum mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (5)</strong>:<ul>
+<li>Felines erworbenes Immunschwächesyndrom (feline acquired immunodeficiency syndrome)</li>
+<li>simian immunodeficiency virus infection</li>
+<li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
+<li>obsolete familial combined hyperlipidemia</li>
+<li>chronic hepatitis C virus infection</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/lamivudinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (2)
+
+### [Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Hepatitis B</span>
+
+<span class="news-basis">Bezug: “Hepatitis B” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5)
+
+---
+
+### [Die Vernachlässigung einer Hepatitis B kann zur unbemerkten Entwicklung von Leberkrebs führen.](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkFWM0hEUTE5S0Y1TlRxUnFTbF9GMVBSMV82R1pxaG50amUwVkk1bGNadzB2LUhCczd4c0IzWWZMNGFqN25Jc2FBU082UnFxZDczbkdfNy1RTy1PWFlvUzFNc2JxSG1DdkRIWkZuTG5LUGJIYW1YN3J0bnc4M0tKZWlQTzdwWHM?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Hepatitis B</span>
+
+<span class="news-basis">Bezug: “Hepatitis B” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkFWM0hEUTE5S0Y1TlRxUnFTbF9GMVBSMV82R1pxaG50amUwVkk1bGNadzB2LUhCczd4c0IzWWZMNGFqN25Jc2FBU082UnFxZDczbkdfNy1RTy1PWFlvUzFNc2JxSG1DdkRIWkZuTG5LUGJIYW1YN3J0bnc4M0tKZWlQTzdwWHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,0 +1,69 @@
+---
+layout: default
+title: "Nachrichten zu Hepatitis B (hepatitis b virus infection)"
+parent: Gesundheitsnachrichten
+nav_exclude: true
+description: "Gesundheitsnachrichten zu Hepatitis B (hepatitis b virus infection). 2 Beiträge, 9 verwandte Arzneimittel."
+permalink: /news/hepatitis-b-virus-infection/
+last_modified_at: 2026-12-08
+---
+
+# Nachrichten zu Hepatitis B (hepatitis b virus infection)
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis B (hepatitis b virus infection)?">
+<strong>Hepatitis B (hepatitis b virus infection)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
+</p>
+
+<div class="key-takeaway">
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hepatitis B“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+</div>
+
+<div class="related-drugs-card">
+<strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
+<p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
+<ul>
+<li><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Glecaprevir</a></li>
+<li><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">Pibrentasvir</a></li>
+<li><a href="{{ '/drugs/sofosbuvirum/' | relative_url }}">Sofosbuvirum</a></li>
+<li><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Velpatasvir</a></li>
+<li><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">Voxilaprevir</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Arzneimittel, deren ursprüngliche Indikation diese Krankheit nennt</strong>
+<p>Der Text der ursprünglichen Indikation der folgenden Arzneimittel nennt diese Krankheit. Das ist eine bestehende Anwendung, keine Vorhersage:</p>
+<ul>
+<li><a href="{{ '/drugs/entecavirum/' | relative_url }}">Entecavirum</a></li>
+<li><a href="{{ '/drugs/lamivudinum/' | relative_url }}">Lamivudinum</a></li>
+<li><a href="{{ '/drugs/telbivudinum/' | relative_url }}">Telbivudinum</a></li>
+<li><a href="{{ '/drugs/tenofovirum/' | relative_url }}">Tenofovirum</a></li>
+</ul>
+</div>
+
+## Verwandte Nachrichten (2)
+
+### [Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5)
+
+2026-12-08
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5)
+
+---
+
+### [Die Vernachlässigung einer Hepatitis B kann zur unbemerkten Entwicklung von Leberkrebs führen.](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkFWM0hEUTE5S0Y1TlRxUnFTbF9GMVBSMV82R1pxaG50amUwVkk1bGNadzB2LUhCczd4c0IzWWZMNGFqN25Jc2FBU082UnFxZDczbkdfNy1RTy1PWFlvUzFNc2JxSG1DdkRIWkZuTG5LUGJIYW1YN3J0bnc4M0tKZWlQTzdwWHM?oc=5)
+
+2026-12-01
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkFWM0hEUTE5S0Y1TlRxUnFTbF9GMVBSMV82R1pxaG50amUwVkk1bGNadzB2LUhCczd4c0IzWWZMNGFqN25Jc2FBU082UnFxZDczbkdfNy1RTy1PWFlvUzFNc2JxSG1DdkRIWkZuTG5LUGJIYW1YN3J0bnc4M0tKZWlQTzdwWHM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>

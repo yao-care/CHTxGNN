@@ -1,7 +1,561 @@
 {
-  "generated": "2026-12-08T00:03:41.266729+00:00",
-  "count": 86,
+  "generated": "2026-12-08T11:17:44.934337+00:00",
+  "count": 97,
   "news": [
+    {
+      "id": "17498ed06c78",
+      "title": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.",
+      "published": "2026-12-08T07:46:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ab1b1ce7750",
+      "title": "Gilead Sciences-Aktie: Quartalszahlen, HIV-Geschäft übertrifft Prognose, Hepatitis C-Sparte enttäuscht! - Aktienanalyse",
+      "published": "2026-12-08T05:06:14+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdy1QOWNhWkZtT2lfTldiTTNaV1ppYnZRVWVHY0hRbGp6S1F1b3R1YVdLRTlzODJTczg1ay1mbHdJeVNGVS0yQUV4OXdCT2wtbkpRdG5Kbi1vMkoyWE5ZWGY3SGNDdVE5YjMtUXlXLUhOM3U3dWM0RkRDNjNZT2pMWVU4bHNXNXVHM2dDdUhrZ05uaFJILWgtMC1UMjFmMnNZcGJoVWdlWk8zQkRsRG82T092MHBIc0s1T2szVUVKLTlibm53eFZEOW5RRWdhb2g5dFlGeEtBWkZuLW1sTkJ2RzI3WDh0SGxib0pLR2FOcXFFRGtIMHln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "Hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d04192819003",
+      "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute",
+      "published": "2026-12-08T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "echinacea",
+          "name": "ECHINACEA",
+          "slug": "echinacea",
+          "url": "/drugs/echinacea/"
+        }
+      ]
+    },
+    {
+      "id": "a567126ef583",
+      "title": "Gilead Sciences-Aktie: Höhepunkt bei Hepatitis C-Umsätzen? - Aktienanalyse",
+      "published": "2026-12-07T10:39:32+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHlrWVpIXzNoN0VVdENocm5PTjZqZ1E5TmtZdEVRWEl6TXNyTjZ1bDYzU0EtZ3NBOXdud1owbGhTd2UwcVUzSi1SR21uR2hmZ2hRXzlzNEFzTUk0dmdMS3l3ckRKSzBEQWxidVJkYzBydGRLSnBQWngzMFU3TXpOV04tU0lxM05mZlo3bVB5V0JwSHFhOFN2N0R4dXFfclFrdmt1ZGxzUm9CWHZTNGpnaGxJcUV3akE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "Hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d88ccdd1c7dc",
+      "title": "Gilead Sciences-Aktie: Starke Quartalszahlen, Höhepunkt im Hepatitis C-Markt ist ungewiss! - Aktienanalyse",
+      "published": "2026-12-07T05:40:55+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaGFMMVVqckdrTVhjQnhUazNlM2tDZ0RodmZuOTZxdzVaaUhWeFZJWElNdWxPVmdHdUhfRDZGRk9WbkNoMzdra3ozdWttU1dxRC1Rb3pRWXpoMjJ3TElwcDRqLVg3QjBaV3UtbVVrNVVILXg0R3I3VEtxZVBHYjdXTWhLMVo5Z2dFQnVWdkhEbkpqWVVhc2JtYVhydHVZckhiTU1nZWdPZlJOVDc5VGN0UUI1OGkwN1p3M3RycU9tR3ZybzkwWWg1NlgzbkVsTlo0UTJkLXFFVFdVTWM5ajN5Zg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "Hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8baf4defc214",
+      "title": "Gilead Sciences-Aktie: Für Urteil zum Absatz von Hepatitis C-Medikamenten in Q2 ist es noch zu früh! - Aktienanalyse",
+      "published": "2026-12-06T02:58:58+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVlplSi1lOWk3RTZxemV3LTNYWHpGWFBMQnR6Q0NZMmg0NzNqeWVaRl85LVpobXdZcDFuMjd6elpSX3FUdkRuY0huekdnamxGZVZjenlkNks2dDlPb05nQVc1cTBhY0NaTGFSdDNNQjRzY29BWnBaMXNEQWFldmZ4djhDQ1VVRmI3WGFFSXF1ZXUybFVXN2kyTmExVmZHaXl0a09xclB3MG40RjQ3Zjk4bE9XS3lzQWdXREpLMjRtaUJPRkJ4VDg1dU1FaTc1Z1k1TDMya3pBUkdjTU82dzEtTkRnSmdra096eWtSVw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "Hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8463a75064e",
+      "title": "Gilead Sciences-Aktie: Hepatitis C-Geschäft dominiert, Pipeline wird kein Wert zugemessen! - Aktienanalyse",
+      "published": "2026-12-05T14:34:46+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYmpacmhBTTJ6S2U4bTkzVTlYWlZMNjlfNDEybTJQTi1rd0dDM0lVR19JUnozMVZNYUlWQklIUnNtSXRIMlNVYzJFNkJRRm1xRm5DRDRRNmVUNGpCSGJubGhVd1o5VWFWdjZYR25Say1RM0t4MkIwVmEtMUpELTlYcTZOd2JsNEtYaG1BcUpfN0hwdFppbXp6d1hFUzd1TWI4SUZjN2EzcFUyRHpxZHZkYWxpcHdiVnJDYUVNTExuazM4STdBTnI4c25TRHNxV0NoU3JfQmJzeTlIRGI4S2pNWEN5aDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "Hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c46be90804d4",
+      "title": "Gilead Sciences-Aktie: Geld zur Expansion über Hepatitis C- und HIV-Geschäft hinaus steht zur Verfügung! - Aktienanalyse",
+      "published": "2026-12-05T13:14:29+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQandBdWdpUm14cExyTDdRTjBFeEZOSDh5Zms0ekY4ZHhTYjdBWTZTdDA3dUJCVzZKWEtTLVJndjJOOWRZcXYwekNiMm5YSU1fcUJEekI5RG83WEpiakRhRUxqN3RoeFNZSWtMV0FlVnZLZ1Nfdi1jZ3pkNHNSMmk5ME5YaEhhRnA5bGlnNXBkV3AyLWVxc1VsZ1FuRmx6amhxOEpwLWJ0WlgxeWdSZUc0dmVpNHQxclljVUZ2SkdVNE4xOVIxUWgzOWFvTk1FVFc1OWJCOHlna2YzMmdrVFVRS0UyV3FJOGktR0pfbzVyOUFzNnd2NmY4WTJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "Hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91dc615dfe5d",
+      "title": "Haare: Das Einzige, was wirklich gegen Haarausfall hilft, ist die Kastration",
+      "published": "2026-12-05T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHFfd2s0OUswZ29saHVmczFMY3BuZ3dHOUdXQ2cxbUUyU0JnQXo0ZzRySWJFQVZvbm50UUs4WHRndkpycExYam53a2FwR002X0xoenpqVkVaSHljWTNjZ2FkbVBkQ3hsOUlpLXoyVU56T1FsRVNzb2NQUnJlNjRjcV85TDh4OU9ILXNmMzhlcGZDbEk0b2RQUTQ5cWdqb2ZEMDdYWmVlQ2JQT0hzUFpvM0t4Uk5xNDVFTUY3RFI0bks3N0drcUFjYnR6Uk5RSW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "Haarausfall",
+          "related_drugs": [
+            {
+              "slug": "bimatoprostum",
+              "name": "Bimatoprostum",
+              "url": "/drugs/bimatoprostum/"
+            },
+            {
+              "slug": "diazoxidum",
+              "name": "Diazoxidum",
+              "url": "/drugs/diazoxidum/"
+            },
+            {
+              "slug": "dorzolamidum",
+              "name": "Dorzolamidum",
+              "url": "/drugs/dorzolamidum/"
+            },
+            {
+              "slug": "moxonidinum",
+              "name": "Moxonidinum",
+              "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "tamsulosinum",
+              "name": "Tamsulosinum",
+              "url": "/drugs/tamsulosinum/"
+            },
+            {
+              "slug": "tenoxicamum",
+              "name": "Tenoxicamum",
+              "url": "/drugs/tenoxicamum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a8012ce7c5b",
+      "title": "Woran erkennt man saisonalen Haarausfall? – Weltnachrichten - Bota Sot",
+      "published": "2026-12-04T15:31:47+00:00",
+      "sources": [
+        {
+          "name": "Bota Sot",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2dhM3dKbXpaZnplYzZCT0hrVGVwOF80dUxjczVzeml0RnJXb1lVYzRITUdNN04zZF9XSDcxMG4zeEFvVUIxaUlhUENaWmVXUUJfMEozRzhiV2xienNmd2FiN3VDN1JDamhQd1d0bEJfbFdKUE1wcW1Dc0xGTWRMZVg5Z2ZHeE8xVEstVkc0WmZ3dkxCZWd4WURkNE96S0dVQVBjMVFXeXo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "Haarausfall",
+          "related_drugs": [
+            {
+              "slug": "bimatoprostum",
+              "name": "Bimatoprostum",
+              "url": "/drugs/bimatoprostum/"
+            },
+            {
+              "slug": "diazoxidum",
+              "name": "Diazoxidum",
+              "url": "/drugs/diazoxidum/"
+            },
+            {
+              "slug": "dorzolamidum",
+              "name": "Dorzolamidum",
+              "url": "/drugs/dorzolamidum/"
+            },
+            {
+              "slug": "moxonidinum",
+              "name": "Moxonidinum",
+              "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "tamsulosinum",
+              "name": "Tamsulosinum",
+              "url": "/drugs/tamsulosinum/"
+            },
+            {
+              "slug": "tenoxicamum",
+              "name": "Tenoxicamum",
+              "url": "/drugs/tenoxicamum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e403ef53c88e",
+      "title": "Hepatitis C: Warum Therapiechancen ungenutzt bleiben",
+      "published": "2026-12-03T03:20:00+00:00",
+      "sources": [
+        {
+          "name": "AerzteZeitung.de",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWZVU2FDM09XdjJKdHVtZVU5cW92eXhsQXI4Um9IOS1MWFA5YVlMenNCLTU5WG5yRDdBaWl3U01pMms5ZVRHbmpJM3kyZWg2QVF3emJKUExmYVhxRks5b2lEemlEanBlamdDY3VpZzRESzhBeFkwQ3FwZEgwNkRiNjFpdTdCQndITzFNT0tqNlZjYVJwSG1pR1VodGF6dWVPeFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "Hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "262ead17bcb2",
+      "title": "Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose - Frankfurter Rundschau",
+      "published": "2026-12-02T10:59:59+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "arthritis",
+          "keyword": "Arthrose",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "846913ddb285",
+      "title": "Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen",
+      "published": "2026-12-01T19:47:00+00:00",
+      "sources": [
+        {
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "HIV-Infektion",
+          "related_drugs": [
+            {
+              "slug": "atorvastatinum",
+              "name": "Atorvastatinum",
+              "url": "/drugs/atorvastatinum/"
+            },
+            {
+              "slug": "deferasiroxum",
+              "name": "Deferasiroxum",
+              "url": "/drugs/deferasiroxum/"
+            },
+            {
+              "slug": "eltrombopagum",
+              "name": "Eltrombopagum",
+              "url": "/drugs/eltrombopagum/"
+            },
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "fluvastatinum",
+              "name": "Fluvastatinum",
+              "url": "/drugs/fluvastatinum/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "pitavastatinum",
+              "name": "Pitavastatinum",
+              "url": "/drugs/pitavastatinum/"
+            },
+            {
+              "slug": "prucalopridum",
+              "name": "Prucalopridum",
+              "url": "/drugs/prucalopridum/"
+            },
+            {
+              "slug": "rifampicinum",
+              "name": "Rifampicinum",
+              "url": "/drugs/rifampicinum/"
+            },
+            {
+              "slug": "rosuvastatinum",
+              "name": "Rosuvastatinum",
+              "url": "/drugs/rosuvastatinum/"
+            },
+            {
+              "slug": "simvastatinum",
+              "name": "Simvastatinum",
+              "url": "/drugs/simvastatinum/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29a443f9ec2c",
+      "title": "Die Vernachlässigung einer Hepatitis B kann zur unbemerkten Entwicklung von Leberkrebs führen.",
+      "published": "2026-12-01T12:56:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObkFWM0hEUTE5S0Y1TlRxUnFTbF9GMVBSMV82R1pxaG50amUwVkk1bGNadzB2LUhCczd4c0IzWWZMNGFqN25Jc2FBU082UnFxZDczbkdfNy1RTy1PWFlvUzFNc2JxSG1DdkRIWkZuTG5LUGJIYW1YN3J0bnc4M0tKZWlQTzdwWHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "c874d056b78a",
       "title": "Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen - Frankfurter Rundschau",
@@ -2430,116 +2984,6 @@
       ]
     },
     {
-      "id": "91dc615dfe5d",
-      "title": "Haare: Das Einzige, was wirklich gegen Haarausfall hilft, ist die Kastration",
-      "published": "2026-12-05T08:48:10+00:00",
-      "sources": [
-        {
-          "name": "WELT",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHFfd2s0OUswZ29saHVmczFMY3BuZ3dHOUdXQ2cxbUUyU0JnQXo0ZzRySWJFQVZvbm50UUs4WHRndkpycExYam53a2FwR002X0xoenpqVkVaSHljWTNjZ2FkbVBkQ3hsOUlpLXoyVU56T1FsRVNzb2NQUnJlNjRjcV85TDh4OU9ILXNmMzhlcGZDbEk0b2RQUTQ5cWdqb2ZEMDdYWmVlQ2JQT0hzUFpvM0t4Uk5xNDVFTUY3RFI0bks3N0drcUFjYnR6Uk5RSW8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "Haarausfall",
-          "related_drugs": [
-            {
-              "slug": "bimatoprostum",
-              "name": "Bimatoprostum",
-              "url": "/drugs/bimatoprostum/"
-            },
-            {
-              "slug": "diazoxidum",
-              "name": "Diazoxidum",
-              "url": "/drugs/diazoxidum/"
-            },
-            {
-              "slug": "dorzolamidum",
-              "name": "Dorzolamidum",
-              "url": "/drugs/dorzolamidum/"
-            },
-            {
-              "slug": "moxonidinum",
-              "name": "Moxonidinum",
-              "url": "/drugs/moxonidinum/"
-            },
-            {
-              "slug": "tamsulosinum",
-              "name": "Tamsulosinum",
-              "url": "/drugs/tamsulosinum/"
-            },
-            {
-              "slug": "tenoxicamum",
-              "name": "Tenoxicamum",
-              "url": "/drugs/tenoxicamum/"
-            },
-            {
-              "slug": "terazosinum",
-              "name": "Terazosinum",
-              "url": "/drugs/terazosinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2a8012ce7c5b",
-      "title": "Woran erkennt man saisonalen Haarausfall? – Weltnachrichten - Bota Sot",
-      "published": "2026-12-04T15:31:47+00:00",
-      "sources": [
-        {
-          "name": "Bota Sot",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2dhM3dKbXpaZnplYzZCT0hrVGVwOF80dUxjczVzeml0RnJXb1lVYzRITUdNN04zZF9XSDcxMG4zeEFvVUIxaUlhUENaWmVXUUJfMEozRzhiV2xienNmd2FiN3VDN1JDamhQd1d0bEJfbFdKUE1wcW1Dc0xGTWRMZVg5Z2ZHeE8xVEstVkc0WmZ3dkxCZWd4WURkNE96S0dVQVBjMVFXeXo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "Haarausfall",
-          "related_drugs": [
-            {
-              "slug": "bimatoprostum",
-              "name": "Bimatoprostum",
-              "url": "/drugs/bimatoprostum/"
-            },
-            {
-              "slug": "diazoxidum",
-              "name": "Diazoxidum",
-              "url": "/drugs/diazoxidum/"
-            },
-            {
-              "slug": "dorzolamidum",
-              "name": "Dorzolamidum",
-              "url": "/drugs/dorzolamidum/"
-            },
-            {
-              "slug": "moxonidinum",
-              "name": "Moxonidinum",
-              "url": "/drugs/moxonidinum/"
-            },
-            {
-              "slug": "tamsulosinum",
-              "name": "Tamsulosinum",
-              "url": "/drugs/tamsulosinum/"
-            },
-            {
-              "slug": "tenoxicamum",
-              "name": "Tenoxicamum",
-              "url": "/drugs/tenoxicamum/"
-            },
-            {
-              "slug": "terazosinum",
-              "name": "Terazosinum",
-              "url": "/drugs/terazosinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a48aebf40649",
       "title": "Shampoo gegen Haarausfall: Die 5 besten Produkte - GRAZIA Deutschland",
       "published": "2026-12-04T06:08:44+00:00",
@@ -2736,25 +3180,6 @@
               "url": "/drugs/vandetanibum/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "262ead17bcb2",
-      "title": "Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose - Frankfurter Rundschau",
-      "published": "2026-12-02T10:59:59+00:00",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "arthritis",
-          "keyword": "Arthrose",
-          "related_drugs": []
         }
       ]
     },
