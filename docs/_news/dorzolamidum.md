@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dorzolamidum. 7 vorhergesagte Indikationen."
 permalink: /news/dorzolamidum/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Dorzolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dorzolamidum?">
-<strong>Dorzolamidum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Dorzolamidum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dorzolamidum mit d
 <p><a href="{{ '/drugs/dorzolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [ViaLase gibt positive Fünfjahresergebnisse der ersten klinischen Studie am Menschen zum neuartigen FLIGHT-Verfahren bei Glaukom bekannt - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5)
+
+---
 
 ### [Haare: Das Einzige, was wirklich gegen Haarausfall hilft, ist die Kastration](https://news.google.com/rss/articles/CBMizwFBVV95cUxNTHFfd2s0OUswZ29saHVmczFMY3BuZ3dHOUdXQ2cxbUUyU0JnQXo0ZzRySWJFQVZvbm50UUs4WHRndkpycExYam53a2FwR002X0xoenpqVkVaSHljWTNjZ2FkbVBkQ3hsOUlpLXoyVU56T1FsRVNzb2NQUnJlNjRjcV85TDh4OU9ILXNmMzhlcGZDbEk0b2RQUTQ5cWdqb2ZEMDdYWmVlQ2JQT0hzUFpvM0t4Uk5xNDVFTUY3RFI0bks3N0drcUFjYnR6Uk5RSW8?oc=5)
 

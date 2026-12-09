@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bosentanum. 8 vorhergesagte Indikationen."
 permalink: /news/bosentanum/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Bosentanum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bosentanum?">
-<strong>Bosentanum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Bosentanum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,44 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bosentanum mit den
 <li>pseudoxanthoma elasticum, forme fruste</li>
 <li>kyphoscoliotic heart disease</li>
 <li>elastoma</li>
-<li>gout</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 Gicht</span></li>
 <li>hypertrichosis (disease)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/bosentanum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (4)
+
+### [Monte Rosa Therapeutics: H.C. Wainwright bekräftigt Kaufempfehlung nach Start von Phase-2-Gicht-Studie - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd0I3bjg2NC1RdWsyRjR3emVYakxpMGdqZTV1UnpqTmljOEFfVjRIbjVpSm9Nc2JtOExaQ1J0dWFucURlNkJQaFZtSGtTdVRWTU5nMF9GNGJDTWs0TzhJQnhQNVFNR21TaUZYVk41eWFKNnpCT25pR3kwVEMzTG8tN1JBeXdvSkZqSkJFVEZ2TmgwVWVpWDV1a3RRV0hYcEpvUE5wai1ZZnBuMmluY2NHekdWbTFkZnRnNjczNUdmOVRLdVlMeHFfMUozdkRkSEpLbTdZRWxvZ2JxN0p5RVgzZGsxdHA1UEt1bWlr?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd0I3bjg2NC1RdWsyRjR3emVYakxpMGdqZTV1UnpqTmljOEFfVjRIbjVpSm9Nc2JtOExaQ1J0dWFucURlNkJQaFZtSGtTdVRWTU5nMF9GNGJDTWs0TzhJQnhQNVFNR21TaUZYVk41eWFKNnpCT25pR3kwVEMzTG8tN1JBeXdvSkZqSkJFVEZ2TmgwVWVpWDV1a3RRV0hYcEpvUE5wai1ZZnBuMmluY2NHekdWbTFkZnRnNjczNUdmOVRLdVlMeHFfMUozdkRkSEpLbTdZRWxvZ2JxN0p5RVgzZGsxdHA1UEt1bWlr?oc=5)
+
+---
+
+### [Monte Rosa Therapeutics-Aktie startet Phase-2-Studie gegen Gicht](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNanR4NE03cTA0NVlmVk5GVXdHOGtRbm9qTDlrQkNqRGhGOHBTaTNXRzQtNEgxOXFjVGpjYjNOU2pBWW9Jc195dllVaEh0Mnoyd3BRM0RqQzRlaFc1clhzWXFOQjhkZFpDWjRZRFpEa1Fnb0FQWkF4a3BxZGp0V0VtU0tSSFhzc1dQYTJ5ZDRid096OWpxZ0RnRU5WYVNuWGRpUjVDNVRDLU5DNXZWN3UxUVdZUzdfMGxZX0VCR2lEelU?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNanR4NE03cTA0NVlmVk5GVXdHOGtRbm9qTDlrQkNqRGhGOHBTaTNXRzQtNEgxOXFjVGpjYjNOU2pBWW9Jc195dllVaEh0Mnoyd3BRM0RqQzRlaFc1clhzWXFOQjhkZFpDWjRZRFpEa1Fnb0FQWkF4a3BxZGp0V0VtU0tSSFhzc1dQYTJ5ZDRid096OWpxZ0RnRU5WYVNuWGRpUjVDNVRDLU5DNXZWN3UxUVdZUzdfMGxZX0VCR2lEelU?oc=5)
+
+---
+
+### [Monte Rosa rekrutiert erste Patienten für Phase-2-Studie zu MRT-8102 bei Gicht - Investing.com Deutsch](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSFBqNUtVOXFQdnh3Mlo1UWVDQWc2QXRTUm5Rbm5CVW5mcFNIeXN0S3JrNWhyaFRXazgxbV9Na2RqSndaS0ZFSW1la2xJZlVvQVJJbEIwU1JyOUh0VGJsaXFVQU1BeHBkUTBiX1oxQ3l5VHBpZFAzNWRBWm1DVURBME9RaldQbGxkLTlvZUp2dTJiM1BBN1VxZm9XWUhTa1dacHhiU2h3RXRJbENDNXQyVmFnN1Zid3htRmFZdThMeEN3ZGxNNzVURUxWaw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSFBqNUtVOXFQdnh3Mlo1UWVDQWc2QXRTUm5Rbm5CVW5mcFNIeXN0S3JrNWhyaFRXazgxbV9Na2RqSndaS0ZFSW1la2xJZlVvQVJJbEIwU1JyOUh0VGJsaXFVQU1BeHBkUTBiX1oxQ3l5VHBpZFAzNWRBWm1DVURBME9RaldQbGxkLTlvZUp2dTJiM1BBN1VxZm9XWUhTa1dacHhiU2h3RXRJbENDNXQyVmFnN1Zid3htRmFZdThMeEN3ZGxNNzVURUxWaw?oc=5)
+
+---
 
 ### [Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
 

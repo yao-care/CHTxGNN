@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Krebs (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Krebs (cancer). 37 Beiträge, 17 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Krebs (cancer). 38 Beiträge, 17 verwandte Arzneimittel."
 permalink: /news/cancer/
 last_modified_at: 2026-12-09
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Krebs (cancer)?">
-<strong>Krebs (cancer)</strong> hat derzeit <strong>37 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
+<strong>Krebs (cancer)</strong> hat derzeit <strong>38 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (37)
+## Verwandte Nachrichten (38)
+
+### [„Gesundheit ist nicht käuflich, aber finanzielle Sorgen hat man trotzdem“: Familienvater kämpft gegen Krebs - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGpfWmpSRkl0Q0F3dlpqOTFJNDFpRnhOUUZiZ2V4dURzNE5FelF6aHk4aC0yVUVRNVdNT0JSM1Q0UU5fT3NQcUlybV9Dd2ZLdjhNSXpLbGlhN2gtekZIUWp2WENCdFd4dm9KX1I5MDBMTEFpZk5vSzlLMFNRMjZKMElQc1pJWmZ4bU1VSTVGWmdKcFdIcDdUZERpaHBHOHVSanp4REF0VDZ2ZVFUZ1NacElwYi11ckl4aWxaZTBBdV9nUQ?oc=5)
+
+2026-12-09
+
+Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGpfWmpSRkl0Q0F3dlpqOTFJNDFpRnhOUUZiZ2V4dURzNE5FelF6aHk4aC0yVUVRNVdNT0JSM1Q0UU5fT3NQcUlybV9Dd2ZLdjhNSXpLbGlhN2gtekZIUWp2WENCdFd4dm9KX1I5MDBMTEFpZk5vSzlLMFNRMjZKMElQc1pJWmZ4bU1VSTVGWmdKcFdIcDdUZERpaHBHOHVSanp4REF0VDZ2ZVFUZ1NacElwYi11ckl4aWxaZTBBdV9nUQ?oc=5)
+
+---
 
 ### [Das Krebs-Darm-Paradox](https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllLZ09mZWtWN1ZYSEVmVVMzX0hjUHRJR0VkQXl3ZlFRQnVIeWV5emtGU0xNSW5hUEdGTjhiU01WVy1panhYY05hTnhaMDJJX3FPdFM1Q0dmYw?oc=5)
 

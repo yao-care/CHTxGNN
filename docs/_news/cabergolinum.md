@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Cabergolinum. 4 vorhergesagte Indikationen."
 permalink: /news/cabergolinum/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Cabergolinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Cabergolinum?">
-<strong>Cabergolinum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Cabergolinum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cabergolinum mit d
 <p><a href="{{ '/drugs/cabergolinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [ViaLase gibt positive Fünfjahresergebnisse der ersten klinischen Studie am Menschen zum neuartigen FLIGHT-Verfahren bei Glaukom bekannt - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → vorhergesagte Indikation „glaucoma“ (L5)</span>
+
+Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5)
+
+---
 
 ### [SpyGlass Pharma auf der Citi Jährlich Global Healthcare Conference 2026: Milliardenmarkt für Glaukom- und Katarakttherapie im Visier - Investing.com Deutsch](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVjNtcXJEU3RoUHdYaExCWHVCUUdkT0dSNTE3X2sxLS0xZ0didnVYalBUcDVQOEhOUlhOYUJlUG1ReFhSWFlwUjk5ZkwwWGZYRmM4TFp2RHZaYURWTTVnV3pJSk1YdVVzc3d4eUZaZnRQOGdXU0EtT0I3d0czWktEV0pBSTlPbWdEM3N6emFMdWdCNXROSUZSSDJTVzVfQUpfVVVGcUNxcEl4cUJZbGM0Rkd1RXluQTVrX1c0UEM3NTI0R0t3eXMxTlVTOEZiWWZOZlFja3pWcEVheEllTGR1Y21NQXBxaG1xdy11R1pMZ28xNzk5WjV4MmprOS05SnRQdnRaWFcySEdyTHM4bHZLcEJNQQ?oc=5)
 

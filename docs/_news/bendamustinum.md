@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bendamustinum?">
-<strong>Bendamustinum</strong> hat derzeit <strong>39 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bendamustinum</strong> hat derzeit <strong>40 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bendamustinum mit 
 <p><a href="{{ '/drugs/bendamustinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (39)
+## Verwandte Nachrichten (40)
+
+### [„Gesundheit ist nicht käuflich, aber finanzielle Sorgen hat man trotzdem“: Familienvater kämpft gegen Krebs - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGpfWmpSRkl0Q0F3dlpqOTFJNDFpRnhOUUZiZ2V4dURzNE5FelF6aHk4aC0yVUVRNVdNT0JSM1Q0UU5fT3NQcUlybV9Dd2ZLdjhNSXpLbGlhN2gtekZIUWp2WENCdFd4dm9KX1I5MDBMTEFpZk5vSzlLMFNRMjZKMElQc1pJWmZ4bU1VSTVGWmdKcFdIcDdUZERpaHBHOHVSanp4REF0VDZ2ZVFUZ1NacElwYi11ckl4aWxaZTBBdV9nUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGpfWmpSRkl0Q0F3dlpqOTFJNDFpRnhOUUZiZ2V4dURzNE5FelF6aHk4aC0yVUVRNVdNT0JSM1Q0UU5fT3NQcUlybV9Dd2ZLdjhNSXpLbGlhN2gtekZIUWp2WENCdFd4dm9KX1I5MDBMTEFpZk5vSzlLMFNRMjZKMElQc1pJWmZ4bU1VSTVGWmdKcFdIcDdUZERpaHBHOHVSanp4REF0VDZ2ZVFUZ1NacElwYi11ckl4aWxaZTBBdV9nUQ?oc=5)
+
+---
 
 ### [Das Krebs-Darm-Paradox](https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllLZ09mZWtWN1ZYSEVmVVMzX0hjUHRJR0VkQXl3ZlFRQnVIeWV5emtGU0xNSW5hUEdGTjhiU01WVy1panhYY05hTnhaMDJJX3FPdFM1Q0dmYw?oc=5)
 

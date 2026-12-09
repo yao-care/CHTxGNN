@@ -15,12 +15,12 @@
     {
       "url": "/news/acetazolamidum/",
       "title": "Nachrichten zu Acetazolamidum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/aciclovirum/": [
@@ -99,12 +99,12 @@
     {
       "url": "/news/amifampridinum/",
       "title": "Nachrichten zu Amifampridinum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amylmetacresol/": [
@@ -159,12 +159,12 @@
     {
       "url": "/news/bendamustinum/",
       "title": "Nachrichten zu Bendamustinum",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -234,7 +234,12 @@
     {
       "url": "/news/bosentanum/",
       "title": "Nachrichten zu Bosentanum",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
@@ -246,12 +251,12 @@
     {
       "url": "/news/cabergolinum/",
       "title": "Nachrichten zu Cabergolinum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cabozantinibum/": [
@@ -414,12 +419,12 @@
     {
       "url": "/news/cytarabinum/",
       "title": "Nachrichten zu Cytarabinum",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/neuroblastoma/",
@@ -520,12 +525,12 @@
     {
       "url": "/news/docetaxelum/",
       "title": "Nachrichten zu Docetaxelum",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     }
   ],
   "/drugs/doravirinum/": [
@@ -544,7 +549,7 @@
     {
       "url": "/news/dorzolamidum/",
       "title": "Nachrichten zu Dorzolamidum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
@@ -554,7 +559,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/doxazosinum/": [
@@ -708,12 +713,12 @@
     {
       "url": "/news/everolimusum/",
       "title": "Nachrichten zu Everolimusum",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/liposarcoma/",
@@ -836,12 +841,12 @@
     {
       "url": "/news/idelalisibum/",
       "title": "Nachrichten zu Idelalisibum",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -925,36 +930,36 @@
     {
       "url": "/news/latanoprostum/",
       "title": "Nachrichten zu Latanoprostum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lenalidomidum/": [
     {
       "url": "/news/lenalidomidum/",
       "title": "Nachrichten zu Lenalidomidum",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     }
   ],
   "/drugs/lenvatinibum/": [
     {
       "url": "/news/lenvatinibum/",
       "title": "Nachrichten zu Lenvatinibum",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/liposarcoma/",
@@ -1026,6 +1031,18 @@
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
+      "count": 3
+    }
+  ],
+  "/drugs/metamizole/": [
+    {
+      "url": "/news/metamizole/",
+      "title": "Nachrichten zu Metamizole",
+      "count": 3
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
       "count": 3
     }
   ],
@@ -1147,6 +1164,18 @@
       "count": 1
     }
   ],
+  "/drugs/nitisinonum/": [
+    {
+      "url": "/news/nitisinonum/",
+      "title": "Nachrichten zu Nitisinonum",
+      "count": 1
+    },
+    {
+      "url": "/news/galactosemia/",
+      "title": "Nachrichten zu Galaktosämie (galactosemia)",
+      "count": 1
+    }
+  ],
   "/drugs/nortriptylinum/": [
     {
       "url": "/news/nortriptylinum/",
@@ -1163,12 +1192,12 @@
     {
       "url": "/news/ofatumumabum/",
       "title": "Nachrichten zu Ofatumumabum",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     }
   ],
   "/drugs/omalizumabum/": [
@@ -1187,12 +1216,12 @@
     {
       "url": "/news/oxaliplatinum/",
       "title": "Nachrichten zu Oxaliplatinum",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     }
   ],
   "/drugs/oxazepamum/": [
@@ -1235,24 +1264,24 @@
     {
       "url": "/news/panobinostatum/",
       "title": "Nachrichten zu Panobinostatum",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     }
   ],
   "/drugs/pazopanibum/": [
     {
       "url": "/news/pazopanibum/",
       "title": "Nachrichten zu Pazopanibum",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/liposarcoma/",
@@ -1450,12 +1479,12 @@
     {
       "url": "/news/regorafenibum/",
       "title": "Nachrichten zu Regorafenibum",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/liposarcoma/",
@@ -1520,7 +1549,7 @@
     {
       "url": "/news/rivastigminum/",
       "title": "Nachrichten zu Rivastigminum",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/alzheimer-disease/",
@@ -1530,7 +1559,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ropinirolum/": [
@@ -1701,12 +1730,12 @@
     {
       "url": "/news/sunitinibum/",
       "title": "Nachrichten zu Sunitinibum",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/liposarcoma/",
@@ -1899,12 +1928,12 @@
     {
       "url": "/news/travoprostum/",
       "title": "Nachrichten zu Travoprostum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/treprostinilum/": [
@@ -1993,12 +2022,12 @@
     {
       "url": "/news/vandetanibum/",
       "title": "Nachrichten zu Vandetanibum",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/renal-carcinoma/",
