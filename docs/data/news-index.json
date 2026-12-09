@@ -1,7 +1,166 @@
 {
-  "generated": "2026-12-09T07:09:39.104612+00:00",
-  "count": 113,
+  "generated": "2026-12-09T15:27:52.173004+00:00",
+  "count": 116,
   "news": [
+    {
+      "id": "759a734e7f9a",
+      "title": "Die diabetische Retinopathie betrifft immer jüngere Menschen und birgt bei später Diagnose das Risiko eines Sehverlusts.",
+      "published": "2026-12-09T13:37:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGdTNTllTFRUWll0cWhXRk5TODdPb2NrVDlORHA5QWRFUjhCcGk2MXFPRlNaNjFGelNveXlWdzg3QTdFWVNVa2xQQVlCdVA2WEhYTXF4bU1WQkViYVI5enpTT1pqZjBIRXZ1RTlGREl3akxDOW9YQVNRV3RMcmYxRE1MbXlTT3R5elZwOG1Zb0ttRzNWa0Z1SksxbElPMzQ5ODdR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetische Retinopathie",
+          "related_drugs": [
+            {
+              "slug": "denosumabum",
+              "name": "Denosumabum",
+              "url": "/drugs/denosumabum/"
+            },
+            {
+              "slug": "lifitegrastum",
+              "name": "Lifitegrastum",
+              "url": "/drugs/lifitegrastum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8c161c78981",
+      "title": "Gefährliche Komplikationen können bei Menschen mit Diabetes zum Verlust des Sehvermögens führen.",
+      "published": "2026-12-09T12:49:53+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWtMSVpSR09YMGxoTDBQSm5jaFNSVGVPYTRzRWIzWHB1NXFQX0VhU1FobV9Ld1A0ZzdUWnRfYUNDMlJJcE94amNZYTJ4UHhZdDBISmhMLTNhaXFmbW9aSEp4dlV3NUtQUmNPTjJTckRvQzIyOVpnX2dxaFQyWnBLUjdjNDdHcmJIVm02S2d3dlk3aklXendEeEIxYUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b64a20b65b21",
+      "title": "Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.",
+      "published": "2026-12-09T03:57:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17498ed06c78",
+      "title": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.",
+      "published": "2026-12-08T07:46:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d04192819003",
+      "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute",
+      "published": "2026-12-08T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "echinacea",
+          "name": "ECHINACEA",
+          "slug": "echinacea",
+          "url": "/drugs/echinacea/"
+        }
+      ]
+    },
     {
       "id": "4d66db0f3636",
       "title": "Das Krebs-Darm-Paradox",
@@ -1180,26 +1339,6 @@
       ]
     },
     {
-      "id": "d04192819003",
-      "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute",
-      "published": "2026-12-08T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "Schweiz heute",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "echinacea",
-          "name": "ECHINACEA",
-          "slug": "echinacea",
-          "url": "/drugs/echinacea/"
-        }
-      ]
-    },
-    {
       "id": "165d1e4a5349",
       "title": "Husten nach Erkältung? Arzt warnt vor „kalter“ Lungenentzündung - Hamburger Abendblatt",
       "published": "2026-12-04T11:40:00+00:00",
@@ -1420,51 +1559,6 @@
           "name": "arthritis",
           "keyword": "arthritis",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "17498ed06c78",
-      "title": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.",
-      "published": "2026-12-08T07:46:12+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "Hepatitis B",
-          "related_drugs": [
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvirum",
-              "name": "Sofosbuvirum",
-              "url": "/drugs/sofosbuvirum/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
         }
       ]
     },

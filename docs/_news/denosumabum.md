@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Denosumabum. 2 vorhergesagte Indikationen."
 permalink: /news/denosumabum/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Denosumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Denosumabum?">
-<strong>Denosumabum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Denosumabum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Denosumabum mit de
 <p><a href="{{ '/drugs/denosumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Die diabetische Retinopathie betrifft immer jüngere Menschen und birgt bei später Diagnose das Risiko eines Sehverlusts.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGdTNTllTFRUWll0cWhXRk5TODdPb2NrVDlORHA5QWRFUjhCcGk2MXFPRlNaNjFGelNveXlWdzg3QTdFWVNVa2xQQVlCdVA2WEhYTXF4bU1WQkViYVI5enpTT1pqZjBIRXZ1RTlGREl3akxDOW9YQVNRV3RMcmYxRE1MbXlTT3R5elZwOG1Zb0ttRzNWa0Z1SksxbElPMzQ5ODdR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetische Retinopathie</span>
+
+<span class="news-basis">Bezug: “diabetische Retinopathie” → vorhergesagte Indikation „diabetic retinopathy“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGdTNTllTFRUWll0cWhXRk5TODdPb2NrVDlORHA5QWRFUjhCcGk2MXFPRlNaNjFGelNveXlWdzg3QTdFWVNVa2xQQVlCdVA2WEhYTXF4bU1WQkViYVI5enpTT1pqZjBIRXZ1RTlGREl3akxDOW9YQVNRV3RMcmYxRE1MbXlTT3R5elZwOG1Zb0ttRzNWa0Z1SksxbElPMzQ5ODdR?oc=5)
+
+---
 
 ### [Eine frühzeitige Untersuchung auf diabetische Retinopathie schützt Ihr Augenlicht.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWVFdHFtUWZyTWZOUWpwdWN5VWZZQjJDU0xQemFhY1JkWHFfMWlRMDE0TmMxRThnRFd5OU54VjJVOVE3WkNRQnhoU2o4Ny1UcG5WNjc1bl9Nc2dMRC0tX2RBb3E3ZUt6SURrOUh1VVJMa3dZT2ZLU21ydlRTZWpjbUR0NWpKZ3l4NEg0?oc=5)
 

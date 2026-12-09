@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Glecaprevir. 10 vorhergesagte Indikationen."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Glecaprevir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Glecaprevir?">
-<strong>Glecaprevir</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Glecaprevir</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Glecaprevir mit de
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (11)
+
+### [Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Hepatitis B</span>
+
+<span class="news-basis">Bezug: “Hepatitis B” → vorhergesagte Indikation „Hepatitis-B-Virusinfektion (hepatitis B virus infection)“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5)
+
+---
 
 ### [Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5)
 

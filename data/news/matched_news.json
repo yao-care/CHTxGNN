@@ -1,139 +1,230 @@
 {
-  "last_updated": "2026-12-09T07:09:38.936482+00:00",
-  "total_count": 157,
-  "matched_count": 113,
+  "last_updated": "2026-12-09T15:27:51.987614+00:00",
+  "total_count": 161,
+  "matched_count": 116,
   "news": [
     {
-      "id": "6a09b8b34fd1",
-      "title": "Grippe oder COVID-19? Auf welche Symptome und Unterschiede Sie vor dem Winter achten sollten",
-      "published": "2026-12-09T07:00:58+00:00",
-      "summary": "Grippe oder COVID-19? Auf welche Symptome und Unterschiede Sie vor dem Winter achten sollten&nbsp;&nbsp;Merkur",
+      "id": "ce74665fc15b",
+      "title": "Das Urteil ändert nichts: Arzneimittelsicherheit muss überall gelten",
+      "published": "2026-12-09T14:51:45+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Merkur",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTFoxVEZ0UTdmWl9mTE1fbVdZeDBOX0t6SDlYTmdvRDd6bFY1N1kzNnI2QlZLc3dxOGpjRDR1ODFPb3Rfc1NndVR4eEFOSXE2cGRwVGMwN2NfSjU4SmhFSGl0c0NKZFdwM1l6Mm1hRTB6bnUyVE13SEhBNXZTWm9SUGNiVm1uNWR4MThHTTNRdTVWNWFpVDZWVjRSME1YVkQzWXBEbjlGQUY4WkN2MXc?oc=5"
+          "name": "Presseportal",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VdktEY19nRndnbmszMUI2TlJQNWdaU2dQOGF0cTVXem5CN0RzRlFMN2Q1d3BmXzJLMGpTS3h5a29uYjdjcllkZXllWk5FanMzamY2d1BpRQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4d66db0f3636",
-      "title": "Das Krebs-Darm-Paradox",
-      "published": "2026-12-09T01:04:59+00:00",
-      "summary": "Das Krebs-Darm-Paradox&nbsp;&nbsp;RTL+",
+      "id": "759a734e7f9a",
+      "title": "Die diabetische Retinopathie betrifft immer jüngere Menschen und birgt bei später Diagnose das Risiko eines Sehverlusts.",
+      "published": "2026-12-09T13:37:24+00:00",
+      "summary": "Die diabetische Retinopathie betrifft immer jüngere Menschen und birgt bei später Diagnose das Risiko eines Sehverlusts.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "RTL+",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllLZ09mZWtWN1ZYSEVmVVMzX0hjUHRJR0VkQXl3ZlFRQnVIeWV5emtGU0xNSW5hUEdGTjhiU01WVy1panhYY05hTnhaMDJJX3FPdFM1Q0dmYw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGdTNTllTFRUWll0cWhXRk5TODdPb2NrVDlORHA5QWRFUjhCcGk2MXFPRlNaNjFGelNveXlWdzg3QTdFWVNVa2xQQVlCdVA2WEhYTXF4bU1WQkViYVI5enpTT1pqZjBIRXZ1RTlGREl3akxDOW9YQVNRV3RMcmYxRE1MbXlTT3R5elZwOG1Zb0ttRzNWa0Z1SksxbElPMzQ5ODdR?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "diabetic retinopathy",
+          "keyword": "diabetische Retinopathie"
         }
       ]
     },
     {
-      "id": "44df6e0fb4f2",
-      "title": "22. Juni bis 22. Juli: Tageshoroskop für das Sternzeichen Krebs am 8. Dezember 2026",
-      "published": "2026-12-08T22:42:05+00:00",
-      "summary": "22. Juni bis 22. Juli: Tageshoroskop für das Sternzeichen Krebs am 8. Dezember 2026&nbsp;&nbsp;Tages-Anzeiger",
+      "id": "6ca3b6dadabe",
+      "title": "Septicflesh und Old Man’s Child live in Ljubljana 2027",
+      "published": "2026-12-09T13:11:15+00:00",
+      "summary": "Septicflesh und Old Man’s Child live in Ljubljana 2027&nbsp;&nbsp;KarloBag.eu",
       "sources": [
         {
-          "name": "Tages-Anzeiger",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YYjVOZm1EbGVqUmdVaFRiYnhaX0d4VXl4SDZQdkNORklDZ29HaVo4VGdsOGFjdFluRnN5Zk53cTRQeFgyNE01S0ZyLXpUb1pkQkRuUlBrYmR5MGtGSWlMVFJGUFNKVDNoSkJ6enB1WQ?oc=5"
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFNxS0VNSUdsSmV0Wk9KTHE2UHJfRDB6a1JSYlE5SEdZQU9ob2JteFhRTjNRdm9EZ1R3T1dtd3FYV1o2RTM2N1VWekVsY0ZzZk5HQkJwSkFhWW9HRUUzeEU3R0c3LVRNQW5GVV8zLUlnd0FrT0lSemRXaTRGdE01RXJ1UF9rR2ZjLTV4dmpBWGFwdm96cTdjWWU4MDdwWmFEOElwdFIzVzV4c0dlTXM3Zmt4UHZ4WUk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a8c161c78981",
+      "title": "Gefährliche Komplikationen können bei Menschen mit Diabetes zum Verlust des Sehvermögens führen.",
+      "published": "2026-12-09T12:49:53+00:00",
+      "summary": "Gefährliche Komplikationen können bei Menschen mit Diabetes zum Verlust des Sehvermögens führen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWtMSVpSR09YMGxoTDBQSm5jaFNSVGVPYTRzRWIzWHB1NXFQX0VhU1FobV9Ld1A0ZzdUWnRfYUNDMlJJcE94amNZYTJ4UHhZdDBISmhMLTNhaXFmbW9aSEp4dlV3NUtQUmNPTjJTckRvQzIyOVpnX2dxaFQyWnBLUjdjNDdHcmJIVm02S2d3dlk3aklXendEeEIxYUg?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes"
         }
       ]
     },
     {
-      "id": "72242842c24a",
-      "title": "Bahn: Leichenfund an Bahnstrecke Köln-Bingen - Hintergründe unklar - General-Anzeiger Bonn",
-      "published": "2026-12-08T21:54:00+00:00",
-      "summary": "Bahn: Leichenfund an Bahnstrecke Köln-Bingen - Hintergründe unklar&nbsp;&nbsp;General-Anzeiger Bonn",
+      "id": "53e866cb3110",
+      "title": "Septicflesh live 2027: Tour, Tickets, Termine, Städte - Metal Hammer",
+      "published": "2026-12-09T12:40:32+00:00",
+      "summary": "Septicflesh live 2027: Tour, Tickets, Termine, Städte&nbsp;&nbsp;Metal Hammer",
       "sources": [
         {
-          "name": "General-Anzeiger Bonn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkM4cGcwRU9MM0lXMzMzTWVIMjJFZFFZZXltcHBsNjNEMEdzWXJhVXpsRno4b05SaFdVR1l5Y3ZhRnpOYjB0ZjNWWlZuRGJsU09TMW13TU14T1loalBsUVFUYWE2V3AyOWZzR1Q4a2tWeHNlUWlxUVVnc3pHcExZYlBqZ2FfMDgxUFdtQXExVlJxdkdVVkJNelRwTXFTdw?oc=5"
+          "name": "Metal Hammer",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwUzZYQmhWVmNYdGJMMG8xdlRPcWU0Qk16aUxNUnBZSnJTLVJlUVZkWFBFT2FUQ2NqaHMtMnBMbzRJODZmRllXalFGc1FfWEE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4eb737c9489e",
-      "title": "Krebs-Kampf verloren - Ex-Europameisterin verstirbt mit nur 34 Jahren - Kronen Zeitung",
-      "published": "2026-12-08T20:16:00+00:00",
-      "summary": "Krebs-Kampf verloren - Ex-Europameisterin verstirbt mit nur 34 Jahren&nbsp;&nbsp;Kronen Zeitung",
+      "id": "6294ee647e6b",
+      "title": "Neue Bitkom-Studie: Handynutzung bei Kindern sinkt – Experten „sehr überrascht“",
+      "published": "2026-12-09T11:27:46+00:00",
+      "summary": "Neue Bitkom-Studie: Handynutzung bei Kindern sinkt – Experten „sehr überrascht“&nbsp;&nbsp;swp.de",
       "sources": [
         {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiSFR3NXl0enUtb193OXJmUmlkVG9NMlBVMFZCSTBvT09nanZ0eTdOblN4THV3U3RqSUd5Q01GR2ozLVJUblFF?oc=5"
+          "name": "swp.de",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVXFMRjQ5dFVFWGZRV09QbzRBdWVhMWgzeWlTT21TZ0xyWHJmc2tIUnJOY2s1LUh4dnFCanhKVTZsVk1OX2xsSlJFcTBKeGZPZDIwU2hZVmhwRkRxRTlpRmpFME9jLTZaZXM4VW04Ym1fS3oxTFNNTWhZRXlqZG9RNFcwd0tQSmZwRzRSemQ0andWemZyTWt1d0x2SnNCcVZiMFF2SHhOQ3VnSll5UDJ4dWtJSWNTMTlYN2ZxbWlR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e37871845a86",
+      "title": "Der zu erwartende Großhandelspreis sollte erst nach der Herstellung oder dem Import des Arzneimittels bekannt gegeben werden.",
+      "published": "2026-12-09T10:46:29+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVl9DaV83ci15UV9MTGY5NXZ3ek1LRnVRcm1renJFY1lWTzVNam94VmsxOUxUU1hNcWl3WVJOMDFXSjNlSnFORkxmeXcxUDdLYmhrY3Y5anRXMk1vbVhPZVZ5dHNvbl81cVdQODdSSkZvVm9haTZTeXY1eUlDNnBCMS14bGplY2IxMVJTYjI2REVqZHk2d3pGLUMyZlZVRlU0aEo2Sm5yWjN6R1U?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e14ea66a6bc0",
+      "title": "Jetzt auf www.medtoday.de: Die Highlights vom International Symposium on Amyloidosis 2026 (ISA)!",
+      "published": "2026-12-09T10:34:00+00:00",
+      "summary": "Jetzt auf www.medtoday.de: Die Highlights vom International Symposium on Amyloidosis 2026 (ISA)!&nbsp;&nbsp;lifePR",
+      "sources": [
+        {
+          "name": "lifePR",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRksxRzA3Y2VSTWoxdnduTjhJSlEtblBHWjk2RzQ5XzVIWHJtdExOcTdlZTB3ZnFOV1cwSVFvajBVdDZXSlBoWVRZT3FtVkFVTl9EdjduZGREMHZQM0JBNEZpa3YzQXVlUVdXYXJfcDNxcHUwZ1QxUkN6SEtkdVBWUElzQi1EMmdEY1FDR0ZWdGRXa1FLeHp5bDhaNWlOa3ZuMWRSWE5DOWFtcF9RZ05ZWnRSeDhpMXhzbGt4VFpBV2FvLVpDUWt5bktrSnhZWWREZGJkS21aekpEak9vVHM4MDFrbmE4MngtcDlNXzZDbW12WlhCQmNqcEhfdU1XcW8wUEFr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "37daf36a03ff",
+      "title": "Droht der Online-Apotheke dm-med das Aus? Worum es geht",
+      "published": "2026-12-09T09:49:59+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "ZDFheute",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVHBvV1dIczZQNS12QlltOTI2RnJlZ0c5a1FFbUlFZ3U2WlUwRTQ4MUNkT1llRUNHVjYwVzN2eTBneUV5Z0xaWGxCOEN5M0h6Q1JhQktZdWVZaFUzSlQyTGpQR09RS3JSZHNIT2VZV1oxb2d2Y0lvc2VUWmdWQ2ZReC1xQV9uYVNzVFg3dUNINUdOa2ZSbXEwOGh6ZXA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f53b5bf8df2f",
+      "title": "Kampf gegen sexuellen Kindesmissbrauch: Wieder keine Einigung zu Chatkontrolle auf EU-Ebene - BRF Nachrichten",
+      "published": "2026-12-09T09:16:00+00:00",
+      "summary": "Kampf gegen sexuellen Kindesmissbrauch: Wieder keine Einigung zu Chatkontrolle auf EU-Ebene&nbsp;&nbsp;BRF Nachrichten",
+      "sources": [
+        {
+          "name": "BRF Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5KcVVkTUZuLXJwT1ZvSnJmWDZXdXg1RUhYVHBYT2VCTk8wZ0F1dDJxR1hvVU9pOUF0ZFkxOEVQQ29ibjV6Tnlr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "046ea5f8e13c",
+      "title": "Old Man’s Child unterschreiben bei Napalm Records",
+      "published": "2026-12-09T07:49:34+00:00",
+      "summary": "Old Man’s Child unterschreiben bei Napalm Records&nbsp;&nbsp;Metal1.info",
+      "sources": [
+        {
+          "name": "Metal1.info",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcm1KdFA5alY2UjlKSFFaaUhqdGpvN3Z0ZGZ1OGVEQ3VSUEgzSXRIMV85TWI5RmxPRVZvdHp5Zy1RUnJHR3M0aGZTYl9McVo4Z1lZVXdGZExVVGZDM0R1VFpVcG5hVEMtWHdVbkkweXF5OGVOSmNETkFnT1JlYndIZHB0Q3dqblpxcEJOaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "397d90cffdfe",
+      "title": "Kommentar: Die „Kinderstrafe“ bleibt trotz Elterngeld und Kitas",
+      "published": "2026-12-09T06:20:00+00:00",
+      "summary": "Kommentar: Die „Kinderstrafe“ bleibt trotz Elterngeld und Kitas&nbsp;&nbsp;Handelsblatt",
+      "sources": [
+        {
+          "name": "Handelsblatt",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaTlDS2tySU1RQWZyelpmVVU2VDFjOGRYZDluMDhYNEkxN3pVSUd2S19FWU1FZFZ6bjdfUGFBMGFmRTlzNnVRN09RV09SNXgzdnV6bnlFRUt4cWdST0xvTGZIdTVRSlZDOTVSTGxqQjVGYzVjZFZ3RTNKU2JkMTBWZ2pzRzBqUXdrUkRVLVpVYWV2QVBhVjMtU1c5c2tKc0gtc2J1dFp0SnpUck9sclBwTDR5UF8wczlqakhqRlJjaUhwTjNH?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9a854eb4c9ac",
+      "title": "Diabetische Retinopathie: Neuer PROM erfasst Alltagsfolgen - Biermann Medizin",
+      "published": "2026-12-09T06:03:14+00:00",
+      "summary": "Diabetische Retinopathie: Neuer PROM erfasst Alltagsfolgen&nbsp;&nbsp;Biermann Medizin",
+      "sources": [
+        {
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR1hyby04Z2liSXJFUE45dC1DMWVINEY4N2Jwdm9qXzJ2d0hZWlV3YzFUTlBpSjN0Y2drLWxBODVvWHdYR0pDUjRyeVJTNTRxXy12dlZKMlp5YXRfemUtODFZa3JDUjQxejN0ZU02eUYzWEtGVVpyQzEwbjc3ZUZVbW40dHZRZHFRcXlDeXFkRQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b64a20b65b21",
+      "title": "Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.",
+      "published": "2026-12-09T03:57:36+00:00",
+      "summary": "Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B"
         }
       ]
     },
     {
-      "id": "09d1af44adb4",
-      "title": "Trennung bei Musik-Star: US-Sängerin Pink lässt sich scheiden - General-Anzeiger Bonn",
-      "published": "2026-12-08T19:13:00+00:00",
-      "summary": "Trennung bei Musik-Star: US-Sängerin Pink lässt sich scheiden&nbsp;&nbsp;General-Anzeiger Bonn",
+      "id": "d167178ef59a",
+      "title": "Cetaphil | Skinstories | Mother and Child",
+      "published": "2026-12-09T00:02:30+00:00",
+      "summary": "Cetaphil | Skinstories | Mother and Child&nbsp;&nbsp;Horizont",
       "sources": [
         {
-          "name": "General-Anzeiger Bonn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdVRsMHc3R0p6SWRXUGRqUGIyQlV6RUMyWEQ1NVpiMU1NTllmVnU5d05pS3A0eUplaDNwbktYeUVyQ2hLTnlXSFhqTjJ2LXNxR1N5eWFkcXNvbXRlZkNRX1F5dXE2MmFGSEVrUWFGbVJKdXZ1bUFtN2FHRnRWWHN0WDFPYkRDT28?oc=5"
+          "name": "Horizont",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUktclhnZ084bXVXUEg2Tmhidkd1eVdHNF9tV2lpTjE2eGFsT2k0bUN5MHV5b250dTJCMmwxLVhmNWZxV19MTXY4QjgyRF9LVHZQQmptVjU4S0o4eHZKR2JTeFVUSk9QOEEwdmxNc0txbGRwU1VfSWN0TjdMNE1na051eFpvUQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "a95710a7ee57",
-      "title": "Kundgebungen: Menschen demonstrieren in mehreren NRW-Städten gegen AfD - General-Anzeiger Bonn",
-      "published": "2026-12-08T19:07:00+00:00",
-      "summary": "Kundgebungen: Menschen demonstrieren in mehreren NRW-Städten gegen AfD&nbsp;&nbsp;General-Anzeiger Bonn",
+      "id": "cac330d805b7",
+      "title": "The Rebirth of Sofia Wylie: How ‘The Body’ Helped the Actress Leave Child Stardom Behind",
+      "published": "2026-12-08T20:12:10+00:00",
+      "summary": "The Rebirth of Sofia Wylie: How ‘The Body’ Helped the Actress Leave Child Stardom Behind&nbsp;&nbsp;IMDb",
       "sources": [
         {
-          "name": "General-Anzeiger Bonn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMUhNWHpjSC1PRW94alkzNTBQR2EzNXI3TGdDZTUyVHNCSFgtcmRKTjIydG9qUFZGaWQ1bGptbmYxUEQtUm4tcnJ2anoyRlkwZmZxLVpyWV9zeDFJd2VpQ2JJaU9kME1vaHNuVmxZZGVUMUIwN3ZQNmZMRVJTdEVnd2YyNlRkbi0wQjViQklWTzJNcGVKUjZ2R21B?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "360754529411",
-      "title": "Mehrfacher Grammy-Gewinner: Haus von US-Musikstar James Taylor abgebrannt - General-Anzeiger Bonn",
-      "published": "2026-12-08T18:51:00+00:00",
-      "summary": "Mehrfacher Grammy-Gewinner: Haus von US-Musikstar James Taylor abgebrannt&nbsp;&nbsp;General-Anzeiger Bonn",
-      "sources": [
-        {
-          "name": "General-Anzeiger Bonn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZDFRVFVtTWtINURsMmFqUko0LXlTd1ViTkNHNXF6em8xbl9vUXpFQ3VTNzlzM0dseWdXeEliLUZVX2g3ZG9OX2VyUXN0SDNMTlI3aC0ycmxNVEJrR0gzOFZzTUpFNnFBZWo3R0FpYlRKTzB2Y05wMXRsRUdLOXhZd2JyR2tYVFBSWnBiUXFOWXM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9e22006213d6",
-      "title": "Mächtiger Knall: Mehrere Verletzte bei Explosion in Mehrfamilienhaus - General-Anzeiger Bonn",
-      "published": "2026-12-08T18:00:00+00:00",
-      "summary": "Mächtiger Knall: Mehrere Verletzte bei Explosion in Mehrfamilienhaus&nbsp;&nbsp;General-Anzeiger Bonn",
-      "sources": [
-        {
-          "name": "General-Anzeiger Bonn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUHhtRkU4SDdNejNDUHFmb1dBUG9lUjF5ejB6bWQ1S1oyNGNjaFNWOURSeTlZaHVKblRuTHp3NF9LS1Rab2I4ZUktUnB0U0RJcTJ1cFF3Y3FpaEhOWHhOdmx0UXdDcXc4aGRiTlZ5SnRmbGlVZnFWWnI2M216ZDAxd2R5bXRsU2g0UW9zY1AwVC14LS1oa3U1NQ?oc=5"
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KbGhRMG4tQXVQWU5QLWJJY05FQjdUaG5sdkh6REV2eXVyMVJSblFTX05YaG1RaGJDYzFyWWt5dU80ekVQczlaYmo4QjNYTW9BVjZ6dEpmejhKS0pjNUstdmdMWDhwM3RQeVE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -152,6 +243,19 @@
       "matched_keywords": []
     },
     {
+      "id": "a16a5841916b",
+      "title": "BLACK SPACE RIDERS: Video zur vierten Single \"People (8 Billion Voices)\" online",
+      "published": "2026-12-08T16:47:00+00:00",
+      "summary": "BLACK SPACE RIDERS: Video zur vierten Single \"People (8 Billion Voices)\" online&nbsp;&nbsp;STORMBRINGER.at",
+      "sources": [
+        {
+          "name": "STORMBRINGER.at",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbjRnOWpoOURURmx3ZERmek9yalNUZUtsaldtNHFweTBXQzg3MHZvN3hZMlB2eEEyVzRqNTdvLWo1VnBkX0lWcXE1WWRTekVOX05uTnhERnVYdUowRlprdzhXUFRLd05OWVIyVVlEbG9ZbWRZeWFEUmxUVzduVGdrSHpmdnJFQTZPYnA2V3RBQWtWaURqS3lUZ0VDWnBMdE8tNXVRUUNpZzAwM05iSkkw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "36e0e7f86c92",
       "title": "Rezeptgebühr 2027 sparen: Jetzt Zuzahlungsbefreiung beantragen",
       "published": "2026-12-08T16:04:00+00:00",
@@ -165,181 +269,27 @@
       "matched_keywords": []
     },
     {
-      "id": "968b8418562c",
-      "title": "Notfälle: Polizei ermittelt nach Vorfall mit E-Zigarette in Schule - General-Anzeiger Bonn",
-      "published": "2026-12-08T14:59:00+00:00",
-      "summary": "Notfälle: Polizei ermittelt nach Vorfall mit E-Zigarette in Schule&nbsp;&nbsp;General-Anzeiger Bonn",
+      "id": "d70ba2876ec7",
+      "title": "Septicflesh - European Tour 2027",
+      "published": "2026-12-08T15:46:14+00:00",
+      "summary": "Septicflesh - European Tour 2027&nbsp;&nbsp;metal.de",
       "sources": [
         {
-          "name": "General-Anzeiger Bonn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSV9iTDZEV2pqSlpzc2Q4Z3owNTd2NVBPcmh3V1FFZlhFSVVEbjIzR1I3cXRYaGtiSFQ4QWVUT0VJNERVSGV1VDBXbHQ2QlVrNDk2RVI5b1NqLVlfRDRPSWc0SVBMOGgyN0VLbGFaM2k5U3pqNnA5ejEtTm9OWTVwcmRFQ1RvZG1kYlNvM0ZVaUN5S0RjcEttaQ?oc=5"
+          "name": "metal.de",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QQ2gwLUlxQzNfQkZZZkFrVlZNdnVuOWFYazJvOXlUZ2ZfV0ppUE5ZQklNbmRvMDJHZ0VUdm5XLTNNTXJTZ2E4Z3hUSWZBZXBDOWctUURBOXZPQXlRWnNhU0pUY01oS09Dc3p5Uk15eHRkZWh1?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "bda3770f71e9",
-      "title": "Bundesrat: Wüst warnt vor Schnellschuss bei AfD-Verbotsprüfung - General-Anzeiger Bonn",
-      "published": "2026-12-08T14:55:00+00:00",
-      "summary": "Bundesrat: Wüst warnt vor Schnellschuss bei AfD-Verbotsprüfung&nbsp;&nbsp;General-Anzeiger Bonn",
+      "id": "42e306fc3c56",
+      "title": "Nach einem positiven Allergietest arbeiteten die Ärzte die ganze Nacht hindurch, um dem Patienten die Verabreichung des Schlangengegengifts zu ermöglichen.",
+      "published": "2026-12-08T13:30:05+00:00",
+      "summary": "Nach einem positiven Allergietest arbeiteten die Ärzte die ganze Nacht hindurch, um dem Patienten die Verabreichung des Schlangengegengifts zu ermöglichen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "General-Anzeiger Bonn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT05mWkdnbTdxRThQdFdMUl9MLXJhYzdLZHVsZnFVVFI2U25RdXRMZ3hjVHVkVE14eVV2OXVJUGF2VG9laWNnTXN4Nk1tTDFCaGdrZ3dhTjNEd0g1el8yXy1QUUk2Um43M2ZvRVRPVmpXdUZKZVFuU2ZydnNYMmlJT1pHTGhYY0d4VzA0WnRXbHhvV3pV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7ed58166e10e",
-      "title": "Robin Williams (†63): Sohn Zak spricht über Schicksalsschläge in der Familie",
-      "published": "2026-12-08T14:29:00+00:00",
-      "summary": "Robin Williams (†63): Sohn Zak spricht über Schicksalsschläge in der Familie&nbsp;&nbsp;GALA.de",
-      "sources": [
-        {
-          "name": "GALA.de",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGR5cjFQTUxOemlNUzUzbmxVX2lVTkE0dGw5aWRLT01RSkdVcVMtQmZRU1hRc1JxdkZqNzYxR01nVDNYXzFwdzZndlcwMWZGTW10Qkd6NTZGMkgwVm5GbERnMTQ5QTJSdjFCYmdlMEpxZ0NfajMzWlB5WXBUUHZuQUdBZ2xUS1h2RjVJS2dYX2xtZzMwSDF3a05VdHVFUlhVdElhQV83ZmJZWm1tWXMtVlVObTdvV1B6?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ba0a6bf1b879",
-      "title": "Marvel würdigt Sir Patrick Stewart bei einem Fan-Event in London kurz vor dem Kinostart von Avengers: Doomsday auf rührende Weise - IGN Deutschland",
-      "published": "2026-12-08T14:26:00+00:00",
-      "summary": "Marvel würdigt Sir Patrick Stewart bei einem Fan-Event in London kurz vor dem Kinostart von Avengers: Doomsday auf rührende Weise&nbsp;&nbsp;IGN Deutschland",
-      "sources": [
-        {
-          "name": "IGN Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNnhyOXdHS0x1R09EbEZJeU85TGpZQzlDTV9HR0xSN24wRk0tZVkzdE9YMDAwbjlQQjFqOGZicndzbzQyc2VSd3Z6ZmRnZnQ3TmxYTUU0Zl9kaVg0RlZicFZoN1l2SHd5S0ttOG9NN3g4cjA0U2gzVWNxbGJNMlNnMVNYT3gyYmJWcXhPaDZLN1MxenIxLWVJNDVCanJuOUg1QnQ5d2tYWWxlSHpNSHZGQlJJelNzSHo0Z2UtNk5NLTNmYmtOUW9kTldlcDNpR2lhamNsSnhFUjYyc2ox?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "277e2bd227a8",
-      "title": "Selbsthilfegruppe für an Krebs erkrankte Frauen - varisano | Kliniken Frankfurt",
-      "published": "2026-12-08T13:43:13+00:00",
-      "summary": "Selbsthilfegruppe für an Krebs erkrankte Frauen&nbsp;&nbsp;varisano | Kliniken Frankfurt-Main-Taunus",
-      "sources": [
-        {
-          "name": "varisano | Kliniken Frankfurt-Main-Taunus",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQUFVOXJXTXhCQm4xVE01RG51dkYtME5VNV9zX1lDQ1YxYTFqQXdqQ2VPT082Tk02d3I1MkRuRm9UVFNTUVdwR2xzc0RtcnJySkMxa01ybV95aXV4SXhaNXk0WEhmSE52ZE1OaVZDTUVCZmVxS1RNcmRPOXE3MEwxeXJnS1BUa2VsNlFVOVRQdjZjOU51dGx1NS1BN0dzZ2hGZUdlU3pyRXloWVd2azZLbTZjT29yZklTX0MxQXJ0WnNPU3hEOVdzVEliYkluLTdaaXZfQg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "b7cec3236082",
-      "title": "Prinzessin Kate mit emotionalen Worten: „Für alle, die ihr Leben durch Krebs verloren haben“",
-      "published": "2026-12-08T13:36:00+00:00",
-      "summary": "Prinzessin Kate mit emotionalen Worten: „Für alle, die ihr Leben durch Krebs verloren haben“&nbsp;&nbsp;Merkur",
-      "sources": [
-        {
-          "name": "Merkur",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTIzdVMxUDEtOWtqQXV2YWliZmJtQXNhZ0lfTDBQQnFSVmlIMVZ5NFE1cVB4b09PX0Zub0xPRUVSWUIteTYyQ3MzMC1BTDRJZVgwUmxGMy1vWnpCdEw2eHRiUzhWZFN2UzZQREZGNzJaeGpnRUc2Nkd2b1ZIQzkwU0lTMC1HTWdINEhmenExVW9kZWVuZHpQN29MWnBCSnd1TXVKWG9NRDliUmZMZnRiYW9wU2RrQnZTRGU5MVNkbzR4TExjdm80OHJVWmU4SzBGak1tRA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "4bdd0842fab1",
-      "title": "Krebs im Dezember: Lange bleibt es nicht mehr, wie es ist",
-      "published": "2026-12-08T13:33:00+00:00",
-      "summary": "Krebs im Dezember: Lange bleibt es nicht mehr, wie es ist&nbsp;&nbsp;MOPO",
-      "sources": [
-        {
-          "name": "MOPO",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZscTdzc0RoSHVwT3hZYTQ4ZFU0NWJTdlU5UlI1SGtxNF8wMEdja3FNZkMzNVVqTy1laWRSX2htQl9lRUg1QkFvT0ZzajVrcm9zTURRQ29GUXVabmRtWTBGRmphSC10N1RfdXItdk5Hd2RZSXdyeVoxT2FwR3JLOFhfMTg2LS1EUHh1Ul84T2tzV2xBcS05N3R4c0wtNE5NbTF4dDlyYjZ1RDJWNlE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "5bccd8f8bd21",
-      "title": "Gemeindepräsident Michael Deplazes ist an Krebs erkrankt - Limmattaler Zeitung",
-      "published": "2026-12-08T12:45:00+00:00",
-      "summary": "Gemeindepräsident Michael Deplazes ist an Krebs erkrankt&nbsp;&nbsp;Limmattaler Zeitung",
-      "sources": [
-        {
-          "name": "Limmattaler Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUDRJMU8tV1pDWDBUOXVTTktxQXRIdnlqQUhTb2JqYURxMGpnOEVFMEpvNURLTTVlTGtFNXN3Wk9PZ3VCT0xwaWthM1daeFdxN18wZEVDRV9qdGpibDJaQm9PRENfQzRocnNBMHdwN19oXzJGVFlOcFQzUHgxT1lhNzJJRG93Q2tKUHVRcDRBdkVHdnRTZDg5OUx2Rnc4Vzd4dlc0Vjg4ZTJDRnFlMW1jRHppYWdRaGlJWWduQmVTTHhVZElWaHgzVGw5MFYzOGFPUWNjU1dYUGZWQ0RjU0w4?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "d25f8427beba",
-      "title": "Astrazeneca Aktie: Blutkrebs-Pipeline vor ASH - Börse Express",
-      "published": "2026-12-08T12:37:11+00:00",
-      "summary": "Astrazeneca Aktie: Blutkrebs-Pipeline vor ASH&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTBvNExieUdoUTB2cDB3bzI5RkwzRUpUSWlZRVIySjBTamE4YjdXMkxKR0JvTzZ1WGpnajhqZzBud3B3NlFjcnllcy13eW05N3RwTm5Hd19rY1YtbEJ4NGxPanRuTkhEMFlSU2l3bXJVZTluVFhQVUhQTVBSY2JzeVJDTmtZZEhmbzFjc2VzSEY2WUlzamROMU9fSUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e5315c89bcae",
-      "title": "911 und Panamera betroffen: KBA: Porsche ruft weltweit mehr als 51.000 Fahrzeuge zurück - General-Anzeiger Bonn",
-      "published": "2026-12-08T12:31:00+00:00",
-      "summary": "911 und Panamera betroffen: KBA: Porsche ruft weltweit mehr als 51.000 Fahrzeuge zurück&nbsp;&nbsp;General-Anzeiger Bonn",
-      "sources": [
-        {
-          "name": "General-Anzeiger Bonn",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNME9MQkNyM0VGZHQzVkUySzQyY3U3YW1Nck9SYU9kazBlZ2RjVTdBbDI0UkJxdXF6ZXhfZnFKclA4dmVVbWdTVTNYZVU5MWhEZWxyUEE2cjdOTkc0UEo1SnhMbm1wRlhBa3UtOG1BYW1jOFVZVlRZaEtBQUUzdGg0eDNGZ1VDYkJHMjZ2Mk1Eck9LMmt1QUxnWHpkQ2tzWVliVnB6dHZMUjNqLW1pNk9VVzhnN0lsYjg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "618fd79160ed",
-      "title": "AstraZeneca präsentiert über 65 Abstracts auf der ASH-Jahrestagung 2026",
-      "published": "2026-12-08T12:14:00+00:00",
-      "summary": "AstraZeneca präsentiert über 65 Abstracts auf der ASH-Jahrestagung 2026&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbXhkY0o0Q0lGX25mbXY0NjVyZWc1bkhCN2lTYnRISGdXRE5EM296Q1BnWHgxcTdQZmctQWJ5a0NkV3k2Y09rUks1VkUySnVDd1BoblNjNFBLLS00ZURIa1JrLS1yTkgtNUdSRC1aOU1PeGw0Q0UtRkhBYi0wa1NlUTZUeENTUnFoWVRlcnBZbF9IbTl0S3l4dlRWTkFlbm9ueUtFTGUzN28tYTRQeFhJM3h3eFVJYXN6S0xSczA2VFdsZC1l?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8a051a935a17",
-      "title": "Härtetest Swiss Epic – Notärzte und Mountainbiker am Limit",
-      "published": "2026-12-08T11:13:58+00:00",
-      "summary": "Härtetest Swiss Epic – Notärzte und Mountainbiker am Limit&nbsp;&nbsp;SRF",
-      "sources": [
-        {
-          "name": "SRF",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaEZKNjROd3dUdk0tS0p1Wm5jR2RtMk85aGU2U1FTLTRIVVg3NWlJc3RPYlMyZDBPa2NmcnZ6bkpTUGotT2tVeGI4WmQtSkdQUXNfTk8wY0wtNDFhb1djYWxVWElnRGYwaVVWcklydEkzR0FzMzhRUG5VOEVuaWFjTDkyc1BUU3lwU0RyZzBDbkJUU1ppSUZqMVNPN3pCZWVKV0MwRC1EUVAtVUpveFBWSFNOOVZtN2tyMTZpM2M2VTJSN2kweVJVTGoxUEJBX1RUVnJpX1JmbmJMdjcySUFpWkYwYWh5WHFI?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUi1HbGJtQ1lPTmRBX095UDdUZDhwODJ0Vmo1ekJWUkxXSkNHd0x4VHA2Z0Q0eFoyZG1GbV91ODZfVjNoUml1MDZWOE9fVUFBMEtNVjlCUG9tcDRiYmRQOHVJaTcxakRTNDFKcG9kUHNsanBCUzJXOUNyblJoeDJfMHVxOUlkR3ZZcEtOWE1Dc0gycTZ4dzAxSk1jVjMxaDVmXzNoSHV0emNIOXlERER6eW1UZTE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -358,91 +308,80 @@
       "matched_keywords": []
     },
     {
-      "id": "3089f99604d6",
-      "title": "Fünf Medikamente oder mehr? Wann die Therapie zum Risiko werden kann",
-      "published": "2026-12-08T10:12:27+00:00",
+      "id": "17498ed06c78",
+      "title": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.",
+      "published": "2026-12-08T07:46:12+00:00",
+      "summary": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B"
+        }
+      ]
+    },
+    {
+      "id": "d04192819003",
+      "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute",
+      "published": "2026-12-08T04:00:00+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2h4anRUanRtT01QQ0Q0OXpBRUxIZHNTT2ptYWRRcWVuSlFKYVU4NFR2OHFCNTk1LTVNZkJ0YWFmTEFGUzB0amdWWU9Cb1YxOF9CQmx3TmxYb1ZEQ3I4T1RyaFJ2OVhBczlvWWgzMUFlSkhJNVhXMkVYc2ZVcVY1WGp2dndEekg1Ny1iOEZaS3hubDgxeFlKYTU2Qy01bGRWNE9JTWtn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "071888b8773e",
-      "title": "Brustkrebs: Warum nicht alle Patientinnen gleich gut versorgt werden",
-      "published": "2026-12-08T09:45:01+00:00",
-      "summary": "Brustkrebs: Warum nicht alle Patientinnen gleich gut versorgt werden&nbsp;&nbsp;healthcare-in-europe.com",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUFV0Vkw1YVdMOFVYZ0t1NnRUaXdyLXNPakFEV1pVWXBGUHJDZHFnMl9ENEk4R2hTVkVkUUI0T0xRN05VNUM1aGtZODBpYTBiRFVxTU92aWJnZjc0TVdlOU1teG5raHY0dzA4aW5NSEZuTm0zdWp3X2ZlTUdnSkRGRzh0bVZ5OGd2UC1UNXo2UnFFdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "52c576a471e8",
-      "title": "Der 7-jährige Junge mit Krebs wird zu den Händen seiner Mutter und den Augen seiner Großmutter.",
-      "published": "2026-12-08T09:42:24+00:00",
-      "summary": "Der 7-jährige Junge mit Krebs wird zu den Händen seiner Mutter und den Augen seiner Großmutter.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVWh5ZmM4S3pfQkM1THdIeFdEZnNNeWYzOVJuQzBnWEdUT2dlUWRQMnJmQnllMEhhNHVKMGN2S2lMeFp3TDJyOFFPbm5OQlN2ek82cDcyREczT1hhOHk1YnA1SDU5YTNnS3BRRFVlaWdHVjFxZU42eXBUWjAtb1QwZklrMGpRSjgtc2RWR204VFFNeWM?oc=5"
+          "name": "Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5"
         }
       ],
       "matched_keywords": [
         {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "type": "drug",
+          "slug": "echinacea",
+          "keyword": "echinacea",
+          "name": "ECHINACEA",
+          "url": "/drugs/echinacea/"
         }
       ]
     },
     {
-      "id": "7f9aed39b8cc",
-      "title": "Nagelschutz unter Docetaxel, Cannabisrauchen und (Hoden-)Krebs",
-      "published": "2026-12-08T07:53:58+00:00",
-      "summary": "Nagelschutz unter Docetaxel, Cannabisrauchen und (Hoden-)Krebs&nbsp;&nbsp;Medscape",
+      "id": "c02270ccb96e",
+      "title": "Rheuma-Rückblick 2026: Diese Studien waren wegweisend - Ärzte Zeitung",
+      "published": "2026-12-08T03:00:00+00:00",
+      "summary": "Rheuma-Rückblick 2026: Diese Studien waren wegweisend&nbsp;&nbsp;Ärzte Zeitung",
       "sources": [
         {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFFnTTYtelVoS3EwRU9HSGgzMGtpVk9EMk9HQjBuVnpYOUc3Q0ZxdW5iS2pMUkI0UjhqNUhISGtjZXJnVUJ5YUtwOVlaellaX3dJOGM0RUJISTBqMkZ6cjJZeVNTQ3d6X3hqOVdBWHNMU0NsTzE5MTR5Zl9Wb1kxT2xNR2tXQi1CSnZEcE1BTFVzTzZENVROeGpma1duVTg5TllwUw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "f54864fd8d7d",
-      "title": "Das Weltraumteleskop der NASA liefert atemberaubende Bilder aus dem Universum.",
-      "published": "2026-12-08T06:46:04+00:00",
-      "summary": "Das Weltraumteleskop der NASA liefert atemberaubende Bilder aus dem Universum.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUWU2U3pFRUNXZTdZbmtUS1ZReGptc1pENm43dTFKSjJ4TzJLdzJyQ0ZoM29iUXpSV2FKU09uY0dpWkdnM1gxaXdDZjVqOWtVR1dnWEsyak1yNXdFLWZUdHVTMWVrd245eEloampKUU9wOFJHYTRuM2ZnWDhOMVdVSVRkNmN6ZXZzSEhGSlJ6bmFLTll0MmZuWXEzQQ?oc=5"
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTdla2F5VlNCV3dLYkxEbFpLSktjWUJLcjlzZUJaRV81MXlJMlh2clQ4T0F0LURDUFRXbFJCNW9CQ1JvakJXdXUxNU0xb2ZXNzFTdEpiSWswUURTME01dURJZWZmNEh5ZFY3Wi10YlhUWDdmS3RRMXRQR25IbXp0eS1MWDdrMU9MZFBkb0hPZ20wNnhteGV1Y0pRcTc3Sm1vZy1kOQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "7d6c5891db3e",
-      "title": "Ho-Chi-Minh-Stadt plant, Ärzte, Krankenschwestern und Mitarbeiter des Ben-San-Krankenhauses und des Nhan-Ai-Krankenhauses mit 500.000 bis 7 Millionen VND zu unterstützen.",
-      "published": "2026-12-08T04:43:49+00:00",
-      "summary": "Ho-Chi-Minh-Stadt plant, Ärzte, Krankenschwestern und Mitarbeiter des Ben-San-Krankenhauses und des Nhan-Ai-Krankenhauses mit 500.000 bis 7 Millionen VND zu unterstützen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4440fd276c77",
+      "title": "Was verursacht das gehäufte Auftreten von Bläschen im Bereich der Lippenlinie?",
+      "published": "2026-12-07T23:52:53+00:00",
+      "summary": "Was verursacht das gehäufte Auftreten von Bläschen im Bereich der Lippenlinie?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb1hNSUtUdFBOQ3FWVFFjZURWMFczamhaQmpWTHpnZ1NnLWtJQ19Cdnl2eTUwNEhxSFNnTnREQTZqNmNIVzcteFFhNTFTUHZXZTV0OWpOZXN1QWNPVHdyNGF0SkRwZkZPeTJpZTJIYVRuVlJZZ0NCMGV6U3J2cDdFdVhJVWZna2VDemdPR2RXRGg5N1VpYndSem9fTmhBSWY3WnZwWl9PRkhEVXNKUlJ1aHRTeEhkQTNWY2xfMjk5UkFRZmxPVlE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6VHdsNl93dTMxVE1PUXZTTHhMX3lTdjRYd1RMQVNhT2VnYnd2Y0VlbjlUY3VCaS03QnV0ZlFzcERNRkR6X1A3dTIzM3VHS0F3WXoxODljaE9KcUFaTy1iVVk5b0JtblpNTDUyM3JQUmx3bGdqRXhiRnVWUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d0da2a8cb03e",
+      "title": "Kodiak Sciences-Aktie: H.C. Wainwright hebt Kursziel auf 130 Dollar",
+      "published": "2026-12-07T21:57:08+00:00",
+      "summary": "Kodiak Sciences-Aktie: H.C. Wainwright hebt Kursziel auf 130 Dollar&nbsp;&nbsp;ad-hoc-news.de",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdEI3R1VwMU5rbVRmaXhkQ0lfZU1hclRtRDFheGl2MlY0bXRFbm85OUllNWlvOWRGWm16eWMyaDU2UlFWMWc0MDlCakZIVVF2LVUwaGtDemIxZFF4Rm1WRkxZTEdLU0FDVDdLMTlHTGswMHY1bldXbVNKNzRlRW1DaUduWFZ0Ulo4ZzloZFdySVVYVEZyY2VDTU9QMG93NzZPeUYzWjJlUDZTUzlZRlk5bmtuRTRudmZMSUJGRHVvX0JUWmU5YkxN?oc=5"
         }
       ],
       "matched_keywords": []
@@ -461,19 +400,6 @@
       "matched_keywords": []
     },
     {
-      "id": "d41598bc6517",
-      "title": "Neue Medikamente: EU-HTA könnte Nutzenbewertung in Deutschland erschweren - Pharmazeutische Zeitung",
-      "published": "2026-12-07T15:10:49+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0ptbmtTd0xfX1BRcERRTVhVVC1oRklqdVlERFF5WEV4SUJqYmhDVW13cWdQWTFvSVNQZGJTT1VLcWQ3WGJEUl9leE9WOGFxTWF2V3JVLVdpQ0d2eGRoSWNsTnVvR3Jxbmx6N25tbEptRndHbXUtMDFfMVBYMzliVF9Ka3lTbmQyMTRQM2lVZjRfOEp5WUhsbDBXbVJySmdUNHNkSUJB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "6242f190b067",
       "title": "Studie deckt mögliche Risiken von Melatonin-Präparaten auf",
       "published": "2026-12-07T14:48:34+00:00",
@@ -482,38 +408,6 @@
         {
           "name": "GMX",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORUgzTU8yRVNoQXBCa3ZCamYtbVVkSFFDdlpyaTd6bnlnZGpLUjRFY0phMTh5Wi1ra3V6YTdaZG5kWktBWklUd1BBMzlvZEQ4YndWV2RMSk52bWFNM0hydGhBZWUtLTZBZU9GeXdyb3JEQVlNbzJnNkdGVUpLVTByZ0JqNWFycmNfRzA2U0lwWGVRcng0WUUyVWF3Vmc1ckluQ3c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "98dc134a3f63",
-      "title": "Iovance Biotherapeutics Inc gibt Behandlung des ersten Patienten mit dedifferenziertem Liposarkom in der zulassungsrelevanten Saratoga-Studie zu Lifileucel bekannt - MarketScreener Deutschland",
-      "published": "2026-12-07T14:22:25+00:00",
-      "summary": "Iovance Biotherapeutics Inc gibt Behandlung des ersten Patienten mit dedifferenziertem Liposarkom in der zulassungsrelevanten Saratoga-Studie zu Lifileucel bekannt&nbsp;&nbsp;MarketScreener Deutschland",
-      "sources": [
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT2hoaTg1ZnRoRnFaYll5MTU4ZmQ0b2l2MEk2VWhfZ05PS3pQSmdKeDhGLUs1ZmxVSy1XNlAzOW1jRTV2OEhsSi1hemliamFjVkVQSjZ3Q3hQbmFrTEl5cExKdHhZb1M5dGtWYm12TmlBN002NlZ6RVBiU01rVUt2YTRPenFodDlVMVBUcFpJWTNrazhURFJYaUh5aGFkZFVnZEJBWHVLdWpkdEJaSEZraUJsNmJxdHYwS0dzc1dEOW9mQWtaLVRGdGFQaVFEX3g5S2FXSjlyUVlEbzBXcFhoRmFJZnlRRnIyVzBHRncwODZEWkNsOGF6Y3RR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "liposarcoma",
-          "keyword": "Liposarkom"
-        }
-      ]
-    },
-    {
-      "id": "771e39721ce1",
-      "title": "Im Zwickauer Krankenhaus hängen Medikamente jetzt an Schlüsselringen - Freie Presse",
-      "published": "2026-12-07T13:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Freie Presse",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcUNaX3B4dHFmMUEtUnpLU240cHRUQUZPc2g1SWVkZ2REaWhjRDlUbWdqMThkNmM5djUzMmh4ckUzTXJsSkNlQVZkd2ZNVncwSThhNHhMTW9najNESTdFLWJDXzJPdmVaQml0Uk9RTDhNeWtvREVyb08wcTVzY0JjUk1MVE02TFR2YkNqZF9nLVY0d1B1YXhkRkxEc2VEcWM4MFBsRjhOR01aZGxIeVJLajd5Mlp6MHYyN0ExUmw1NnRYRkVWSklrbGlsLWlSQQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -532,36 +426,69 @@
       "matched_keywords": []
     },
     {
-      "id": "4d4fe0c838e1",
-      "title": "„Die Pille ist nur noch bedingt zeitgemäß“",
-      "published": "2026-12-07T08:09:34+00:00",
+      "id": "ff643d5cc409",
+      "title": "Der DiGA-Fast-Track im BfArM – Bewertung, Erfahrungen und Weiterentwicklung - Springer Nature Link",
+      "published": "2026-12-07T08:00:00+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "SZ.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzRwQnh4S3FCdlRtNkpJbVc1bGl1TEtpQ2xCYXh3eVhXVmxhbVROX0cxaG1WejdIcVJJT0E0QXo1aG96a1lsQ2lGV2pHeGpRd0lsM0NvMWxObFFreWVjOFd1ZXNFMG5Kc3V3RnRNM1ppR255V0doTF9BVG5rMFBma0VGaG14Uzd4WExvNkNzS1IzVUdPXzY5SFNWdDRsd21JYmVXUENZQ1QxcHQ5SEIwbGFpRDFldw?oc=5"
+          "name": "Springer Nature Link",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoLW93aURsSkU3S2xrSnBsUzc4NmdJSU1hejJpbnpiV2Fuc1NPVU5oUEtILXk1VTBiTkM2aFFJaVFRT1BXakE0QmpjNXMtbUwtY1l1bnA3cjl4clRwQnBnX1I5MkJ4VWJJaWdhZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "882fc4f7d7e1",
-      "title": "Lincoln: Funde an einem mittelalterlichen Lepra-Spital",
-      "published": "2026-12-06T14:25:45+00:00",
-      "summary": "Lincoln: Funde an einem mittelalterlichen Lepra-Spital&nbsp;&nbsp;KarloBag.eu",
+      "id": "467417926e9f",
+      "title": "Vorsicht vor Komplikationen bei Schönheitsbehandlungen zu Hause.",
+      "published": "2026-12-07T03:39:39+00:00",
+      "summary": "Vorsicht vor Komplikationen bei Schönheitsbehandlungen zu Hause.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "KarloBag.eu",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdlN1JtbUY1VUEycllVY09KdzFGS3A4bUtzVjgzR3pUSXQ5R1NMMlZUWWtSbFBxeU43OUpPOFVaWWZwQUJhQzEyRjlxT19QZEFsMWFvUElmR3dOdE9fLUNTOFpzbm9WcHJ6MlliV1Y3YktmRVY4Z2Q5Tlk1WVk4SHhHWTNQdlU0N3N3MEdURFNlVU9sa0VyUHUxWkoxOXFaU3d1b3U5MklpUnNzRktGaHFzY1dSdjNKMWc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SR3lPVFhfaTdtLVRXMTZQYUNsS1NBME9IWTZNLWc2R0hTVzZFdjRHOG9FUWZEQWp3RkNWMFh2cmZ5OG03dDVKdUtLdWF6N3BMRGFHbVVyc1FDRE9UalF3cjllSzlVVzMtS0hQbEM4U1lIbTZ5YmtXSQ?oc=5"
         }
       ],
-      "matched_keywords": [
+      "matched_keywords": []
+    },
+    {
+      "id": "480a797caa47",
+      "title": "Abgeordneter der Nationalversammlung: Bequemlichkeit beim Medikamentenkauf muss mit Sicherheit, korrekter Verschreibung und Verantwortlichkeit einhergehen.",
+      "published": "2026-12-07T02:40:55+00:00",
+      "summary": "",
+      "sources": [
         {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Lepra"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZXNkb0hFQnplZXRTdnVnbFdnOGFtV3R3T2lBa0VtTXRzbFZBSXgzQnR5NWF0cXZoNXlPbXhTWTd6bFh6dERjd3BZNW1ZR0pHWm1ucmlGaUh6UlkyeTdEcG8weVJmQnp6WFVQV3pVeXpDM0l0TXJCUUpVQ0lsVG1qSUEtSzRKd3loa0NOenJLYzhNaEpaNmZRNmpvcGloclZuYjRSZE9mdzJObkFsdEo3VW1yNmxkMThf?oc=5"
         }
-      ]
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0e051de1129a",
+      "title": "Trẻ thường xuyên hỏi lại, mở tivi lớn có thể mắc bệnh này",
+      "published": "2026-12-06T09:25:57+00:00",
+      "summary": "Trẻ thường xuyên hỏi lại, mở tivi lớn có thể mắc bệnh này&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX3RMOEc0VkdPN0FRbmFSX0JWaE9JcWlKYkItb3ZRcXg4blpBTk1rUzhMN1k4T0phdDc2X3FjVllraTBDMkxjaWpucS0wTVNkLXNUaTRobDFsWkg0ZGdCMkJTaG5yVktOUndOYmJtMkk2M2kwcjNrZkpJWGNlalNpVW5RRkVjcXN0T3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6e5df5c0663e",
+      "title": "GdB-Tabellen: Welche Werte gelten bei welchen Erkrankungen? - Allgäuer Zeitung",
+      "published": "2026-12-06T04:20:39+00:00",
+      "summary": "GdB-Tabellen: Welche Werte gelten bei welchen Erkrankungen?&nbsp;&nbsp;Allgäuer Zeitung",
+      "sources": [
+        {
+          "name": "Allgäuer Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY2huY3ZwVHI5ZkRENjlFWlUyXzk5V3JiRTdRb1BzeUZXMnAydk1LY3VjbVNnUkl5WlhYdnVKbnJZUzZ6bWZwYXR6REhZbWdobjlyMzFVVGJ5eGM3TmFVWG5ROEtRN3hESzk0N1ZyTFh2RUxEeVZ4MWFFeFY2OFdDS1FJZXE3Y0dLTWpSNUlsRTBNQ0VCWFBQLU1PRWM3X0JIN2w2Ymx2bllEckJFVGNhN0xFc3FCUlFiTkpNS3NpXy1aRnE2dnA4OE1R?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "84dd144d37fb",
@@ -577,66 +504,27 @@
       "matched_keywords": []
     },
     {
-      "id": "2db8ba3e6253",
-      "title": "Neuer Markt weiter seitwärts",
-      "published": "2026-12-05T14:35:19+00:00",
-      "summary": "Neuer Markt weiter seitwärts&nbsp;&nbsp;AktienCheck.de",
+      "id": "343dd3e7b12c",
+      "title": "Nachdem er einen Pickleball-Fang verpasst hatte, stellte der Mann bei einer medizinischen Untersuchung fest, dass er fast blind war.",
+      "published": "2026-12-05T03:37:05+00:00",
+      "summary": "Nachdem er einen Pickleball-Fang verpasst hatte, stellte der Mann bei einer medizinischen Untersuchung fest, dass er fast blind war.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamQtOGF2YUhIemxoc01YZFVFbUoxZk1tRDZKdXdjWUxVdkJadUV1eVpHTnFZYXFISU82emhmRVA5MHhUMExJbUVHQjNNRjdWRm1Iem12SDd3VDQyU3NZNVJIM21JLWd6bHBKeUtDUmUzQ2hTWjdCTVVkRFdobUpLQ0Vn?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObUFWc2VOSTd5Vkszak5ULUF6Mm5kUDEwZnhuVWUzT082Vzh4QjAwUmtlUm03OUNpQ2cxOEFkOHAzRVZvQ2RmWXFPczdLT3FkV3NaaEcwd1BMTFNJNExteVU0SWxYdVpyX25XTVFHbVNiNkc3ck03ZWNMa25vQ2lBLXRBZW9sZDlkZWZCZ2VhNFJTSTBwRG9XSFg4MUpEWHVGbUNlenlDaw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "76a8de30f754",
-      "title": "Medical Detectives på Vox Germany inatt 04:50",
-      "published": "2026-12-05T10:36:34+00:00",
-      "summary": "Medical Detectives på Vox Germany inatt 04:50&nbsp;&nbsp;TV.nu",
-      "sources": [
-        {
-          "name": "TV.nu",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ubTZwdGF3TV9JYW9pdnBCR2pKWWE2YW5QOWNqOG9Gb2w3QVVDMkJPblM2NURQODFmTDNhamJlcERlQ0EyMnNCUTNDOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0ef387046f56",
-      "title": "Voronoi startet Entwicklung von VRN11 als Erstlinienbehandlung für Lungenkrebs und beginnt mit klinischen Studien in Korea",
-      "published": "2026-12-05T07:10:25+00:00",
-      "summary": "Voronoi startet Entwicklung von VRN11 als Erstlinienbehandlung für Lungenkrebs und beginnt mit klinischen Studien in Korea&nbsp;&nbsp;재경일보",
-      "sources": [
-        {
-          "name": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Ud2N2dFpyUmpOQ3NyQU04cFltS09HdTl1UGNiTmQ1S2w3RzFNV1FvakRqRklmblpMeG9DaWFKcURSenJfT0NQd1hZdTZuTTY2a0g5SmpBZjNCNWE0alg4dQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "899ad108ae6f",
-      "title": "Verbot für PCP bleibt weiter bestehen",
-      "published": "2026-12-05T00:08:14+00:00",
-      "summary": "Verbot für PCP bleibt weiter bestehen&nbsp;&nbsp;Aerzteblatt.de",
-      "sources": [
-        {
-          "name": "Aerzteblatt.de",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZEwxQXJxX0RiWDBmT1VaTHcwN2hMNmtRRmR0Tjc5aUhqQ1lCcmhURkJuYTBBa2JSNFlIUmQzNURVMEFPa0NHRjdTenozVXEyVi1tNlQ2aUVZTlV6OTVQUE1zQU9xcXl6OXdQejRWYWNhZWFIaXNLbkN0R0FqT19QU2h3M0VCUkgySXQ4cnZ3NFFjcEFSRTc0M0hzd1lBaTR0YkZOSm1GYXhBTEs5cGc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8c29a4b3fc76",
-      "title": "Avenzo Therapeutics: Frühes Tumoransprechen bei ADC-Kandidat in Phase-1-Studie in China - Investing.com Deutsch",
-      "published": "2026-12-04T14:06:00+00:00",
-      "summary": "Avenzo Therapeutics: Frühes Tumoransprechen bei ADC-Kandidat in Phase-1-Studie in China&nbsp;&nbsp;Investing.com Deutsch",
+      "id": "0aca09476a5d",
+      "title": "Kodiak Sciences: H.C. Wainwright hebt Kursziel vor Studiendaten auf $130 an - Investing.com Deutsch",
+      "published": "2026-12-04T11:54:00+00:00",
+      "summary": "Kodiak Sciences: H.C. Wainwright hebt Kursziel vor Studiendaten auf $130 an&nbsp;&nbsp;Investing.com Deutsch",
       "sources": [
         {
           "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb1lfSjZENHRyRTNCS3V4SllDNm5LU253SjJsYUh3bUlYTmVSZ3JXNkExdXIxQ1h3M2xHMzhsVEhEblZrZ1o3LW1LaXVxOWIxdHJFbGYzMlV3R0dPcEJjd3BjMEpqM2dsV3BnVlNvWUMyaTBjTnBCRF83ZkhtazNYclJ0UFdEekpUUVk4b0pjNVBIWGN1TzQ0NDR1MXA0WUxTYnBrZGFWWTU2dEtEV3M2U1BWeEFwbVNwanBOUDlVYTRYNjVmQ2JFTDAyQkJ6Q3p0dGJoN0R3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcHdMTDhOZ0Q1ZDh3bTZRdDIxd1ZyUmJSNEU0Nll2dVJKMGRTYmhJRE1Cd2NCSjl1U3hyaHhSLV9yOElaSV8xTmtZQlRaWnZyeDlzVF9QcXNpdEhscVI3UlpjN21qbzFYNC13dDI1OFVNSzZha24taFNRRF9TajRDTDJQd3dFRE9lQy0xYzV2OVJRYmlCdm9zNWVYY1NpYXN2OXFlbjZLd2FjazdQeWVNNWFTLWhEaDA5Y2x4TS14OFNhVHNyQ0k5UThn?oc=5"
         }
       ],
       "matched_keywords": []
@@ -655,113 +543,40 @@
       "matched_keywords": []
     },
     {
-      "id": "c0c2d4afcf12",
-      "title": "Studien-Highlights vom ESMO 2026 - JOURNAL ONKOLOGIE",
-      "published": "2026-12-04T00:06:21+00:00",
-      "summary": "Studien-Highlights vom ESMO 2026&nbsp;&nbsp;JOURNAL ONKOLOGIE",
+      "id": "4c0b808af4d7",
+      "title": "Hoffnung auf einen Durchbruch in der HIV-Prävention in Afrika",
+      "published": "2026-12-03T15:18:12+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "JOURNAL ONKOLOGIE",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Onkologie"
-        }
-      ]
-    },
-    {
-      "id": "fc9bfd0c14e1",
-      "title": "Lepra ist nicht vollständig \"verschwunden\" und wird leicht mit Dermatitis verwechselt.",
-      "published": "2026-12-03T08:51:31+00:00",
-      "summary": "Lepra ist nicht vollständig \"verschwunden\" und wird leicht mit Dermatitis verwechselt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "dermatitis"
-        },
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Lepra"
-        }
-      ]
-    },
-    {
-      "id": "38eac381422f",
-      "title": "Gesundheit: Landesfachstelle für Demenz soll 2027 in Regelbetrieb gehen",
-      "published": "2026-12-03T03:00:08+00:00",
-      "summary": "Gesundheit: Landesfachstelle für Demenz soll 2027 in Regelbetrieb gehen&nbsp;&nbsp;STERN.de",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXFuTUVyNHlucWpBMmVyWTkyQ24zNjlpdDM1aGNZSkNRcEVGN2NVQnNPNVplX3c3RzdyLV9lYUhndlNNalZxMkJZaEx4MjRoc2JZYnd4cHdIVnlFanlmNkNRZHVteExBR3ZEc2RGX1ZuVGZtQTR4N1c4TG1vc0pFQ1I2cG5Ham50a3Jxc0VmZTZuM3ZRUy10R1RiRHo1MkVxMGpma0lqM2cxMV9EUEphbkdRZ1JFN3hkQy04RUJTcEJxT3M2elQwa05YUnJSOXM3NGc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz"
-        }
-      ]
-    },
-    {
-      "id": "dfb884ea3aca",
-      "title": "Alzheimer-Biomarker könnten Krankheitsverlauf bei Lewy-Körperchen-Demenz erklären - Biermann Medizin",
-      "published": "2026-12-02T16:02:08+00:00",
-      "summary": "Alzheimer-Biomarker könnten Krankheitsverlauf bei Lewy-Körperchen-Demenz erklären&nbsp;&nbsp;Biermann Medizin",
-      "sources": [
-        {
-          "name": "Biermann Medizin",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0NBaWpvU3J2RFJEVXI3Qm1FS18zTll3ZHVwZkhobFNidjYwWElyU0ZZNk9zYm5ZNGs2ckdrUjloU1NMNkt2em4xTGFNZV9mdjVDZjVtNVlCeWZnYk1VVXZ4M1lEdVdJNENpd3Rrc25tSUU0Vnl5U0ZBdGxlQ1VBNkZ6ekhsYk9sM1FqWFJMYnd3SUc5bXhCQzZLYjdmTTQ1YjUxWV9YT1dKeVpRYjBZLVpLbw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Alzheimer"
-        },
-        {
-          "type": "indication",
-          "name": "lewy body dementia",
-          "keyword": "Lewy-Körperchen-Demenz"
-        }
-      ]
-    },
-    {
-      "id": "b8b0119e4ba3",
-      "title": "Allergien im Winter: Wenn es kalt wird, juckt’s? - Stuttgarter Nachrichten",
-      "published": "2026-12-02T14:13:26+00:00",
-      "summary": "Allergien im Winter: Wenn es kalt wird, juckt’s?&nbsp;&nbsp;Stuttgarter Nachrichten",
-      "sources": [
-        {
-          "name": "Stuttgarter Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTERGbnJWeDJLMFRJNVB1dDZxUTRwc25ybjlOMFRBNkVwM3NLeldyZzVhaHA0bUE3TTFEei02YkRJYWx4T2I2bEVNUDJTNUZtT28xRnFlQ0t0XzItVWkxdVlEU1NJSEdxMG5fOUhLaUNFcTFhRGdKdS1NQmIzSllqLUhxUDd3MTJla1pxd3Z2OVlRTmRqZnU1OXNqN3o1dVhUV2VvQW1DYw?oc=5"
+          "name": "SRF",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGFyM0Zsa1NEcm8yZ0lVZXc0dkczM1R6MFhtRzdiTGJwRzRfa1l5SHlQWjdMU2QxYVVna25rbnV1TnpiUnlLMUxqT1ExbndMX0p4TnQtR2xkMHMxeE05Q28zWGc4UWVhaU1xTW5WY3BYaFMtUEQxOFAwNVJXM1BhLWpfOVRlaUhON1BrdHlLcHZnUXIzMG1pMGdQdTVCbHhJc1JQd3Z1ZWdMLUJlaXJtaW5yNks4YnNKemV5d3Nudw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b136e2b86f9d",
-      "title": "Mondkalender für den",
-      "published": "2026-12-02T08:24:50+00:00",
-      "summary": "Mondkalender für den&nbsp;&nbsp;woman.at",
+      "id": "cbaee8f990a3",
+      "title": "Riechverlust: Warum er gefährlicher ist, als viele denken - Frankfurter Rundschau",
+      "published": "2026-12-03T09:30:00+00:00",
+      "summary": "Riechverlust: Warum er gefährlicher ist, als viele denken&nbsp;&nbsp;Frankfurter Rundschau",
       "sources": [
         {
-          "name": "woman.at",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zUU8wd2FpRVg3bWRDbTVsSlJmUTJYNFlCZl9uUDZRdEl6aUxESFhCSmNPbzhzcEFuSWJWU09LbkR1TnNneS1UcnVUWU1yZVlVd0VjdWVnRQ?oc=5"
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0dBZEQ2UzF4NkJnV0poS0dvdGRkMURhTWVuYm9OSGhQLXJvTUNKdmlOQmhCWDVLUnJ0UzF3eEVIR1RNWURFX2JEcVRJMEZmU2pxRmpVNnV3VEhOZnBHTVZsZHU5T2VDZ3pqclI1anRVS0JvYXczNl93UUFXRjhjRUhaT2F5bnVOamNMUHZsRDI5LUpkMThPTERYN3BPRFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b3b4e4d98c92",
+      "title": "Durch die Messung der Herzfrequenz in 6 Sekunden eröffnet KI neue Wege in der Gesundheitsversorgung.",
+      "published": "2026-12-03T02:45:18+00:00",
+      "summary": "Durch die Messung der Herzfrequenz in 6 Sekunden eröffnet KI neue Wege in der Gesundheitsversorgung.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSnNWNXpySDdOQnFlcnV2cExGQ1hFUjBHZVR6UXFfeWNuNV8yMDBxdnZVcFdkcENqX3pnU3p0SlFFb2R4M1RseFNVY0NuV0dxVDQ3X1NmYzlIZEVoSTAzdEV1RS1NZVVYMEJ1VVI5Y2ZBVzQwZ21nVW1yY1JzUGRtRThQeEswSGRlVzFibm5QNA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -871,6 +686,301 @@
       "matched_keywords": []
     },
     {
+      "id": "4d66db0f3636",
+      "title": "Das Krebs-Darm-Paradox",
+      "published": "2026-12-09T01:04:59+00:00",
+      "summary": "Das Krebs-Darm-Paradox&nbsp;&nbsp;RTL+",
+      "sources": [
+        {
+          "name": "RTL+",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllLZ09mZWtWN1ZYSEVmVVMzX0hjUHRJR0VkQXl3ZlFRQnVIeWV5emtGU0xNSW5hUEdGTjhiU01WVy1panhYY05hTnhaMDJJX3FPdFM1Q0dmYw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "44df6e0fb4f2",
+      "title": "22. Juni bis 22. Juli: Tageshoroskop für das Sternzeichen Krebs am 8. Dezember 2026",
+      "published": "2026-12-08T22:42:05+00:00",
+      "summary": "22. Juni bis 22. Juli: Tageshoroskop für das Sternzeichen Krebs am 8. Dezember 2026&nbsp;&nbsp;Tages-Anzeiger",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YYjVOZm1EbGVqUmdVaFRiYnhaX0d4VXl4SDZQdkNORklDZ29HaVo4VGdsOGFjdFluRnN5Zk53cTRQeFgyNE01S0ZyLXpUb1pkQkRuUlBrYmR5MGtGSWlMVFJGUFNKVDNoSkJ6enB1WQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "4eb737c9489e",
+      "title": "Krebs-Kampf verloren - Ex-Europameisterin verstirbt mit nur 34 Jahren - Kronen Zeitung",
+      "published": "2026-12-08T20:16:00+00:00",
+      "summary": "Krebs-Kampf verloren - Ex-Europameisterin verstirbt mit nur 34 Jahren&nbsp;&nbsp;Kronen Zeitung",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiSFR3NXl0enUtb193OXJmUmlkVG9NMlBVMFZCSTBvT09nanZ0eTdOblN4THV3U3RqSUd5Q01GR2ozLVJUblFF?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "277e2bd227a8",
+      "title": "Selbsthilfegruppe für an Krebs erkrankte Frauen - varisano | Kliniken Frankfurt",
+      "published": "2026-12-08T13:43:13+00:00",
+      "summary": "Selbsthilfegruppe für an Krebs erkrankte Frauen&nbsp;&nbsp;varisano | Kliniken Frankfurt-Main-Taunus",
+      "sources": [
+        {
+          "name": "varisano | Kliniken Frankfurt-Main-Taunus",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQUFVOXJXTXhCQm4xVE01RG51dkYtME5VNV9zX1lDQ1YxYTFqQXdqQ2VPT082Tk02d3I1MkRuRm9UVFNTUVdwR2xzc0RtcnJySkMxa01ybV95aXV4SXhaNXk0WEhmSE52ZE1OaVZDTUVCZmVxS1RNcmRPOXE3MEwxeXJnS1BUa2VsNlFVOVRQdjZjOU51dGx1NS1BN0dzZ2hGZUdlU3pyRXloWVd2azZLbTZjT29yZklTX0MxQXJ0WnNPU3hEOVdzVEliYkluLTdaaXZfQg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "b7cec3236082",
+      "title": "Prinzessin Kate mit emotionalen Worten: „Für alle, die ihr Leben durch Krebs verloren haben“",
+      "published": "2026-12-08T13:36:00+00:00",
+      "summary": "Prinzessin Kate mit emotionalen Worten: „Für alle, die ihr Leben durch Krebs verloren haben“&nbsp;&nbsp;Merkur",
+      "sources": [
+        {
+          "name": "Merkur",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTIzdVMxUDEtOWtqQXV2YWliZmJtQXNhZ0lfTDBQQnFSVmlIMVZ5NFE1cVB4b09PX0Zub0xPRUVSWUIteTYyQ3MzMC1BTDRJZVgwUmxGMy1vWnpCdEw2eHRiUzhWZFN2UzZQREZGNzJaeGpnRUc2Nkd2b1ZIQzkwU0lTMC1HTWdINEhmenExVW9kZWVuZHpQN29MWnBCSnd1TXVKWG9NRDliUmZMZnRiYW9wU2RrQnZTRGU5MVNkbzR4TExjdm80OHJVWmU4SzBGak1tRA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "4bdd0842fab1",
+      "title": "Krebs im Dezember: Lange bleibt es nicht mehr, wie es ist",
+      "published": "2026-12-08T13:33:00+00:00",
+      "summary": "Krebs im Dezember: Lange bleibt es nicht mehr, wie es ist&nbsp;&nbsp;MOPO",
+      "sources": [
+        {
+          "name": "MOPO",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZscTdzc0RoSHVwT3hZYTQ4ZFU0NWJTdlU5UlI1SGtxNF8wMEdja3FNZkMzNVVqTy1laWRSX2htQl9lRUg1QkFvT0ZzajVrcm9zTURRQ29GUXVabmRtWTBGRmphSC10N1RfdXItdk5Hd2RZSXdyeVoxT2FwR3JLOFhfMTg2LS1EUHh1Ul84T2tzV2xBcS05N3R4c0wtNE5NbTF4dDlyYjZ1RDJWNlE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "5bccd8f8bd21",
+      "title": "Gemeindepräsident Michael Deplazes ist an Krebs erkrankt - Limmattaler Zeitung",
+      "published": "2026-12-08T12:45:00+00:00",
+      "summary": "Gemeindepräsident Michael Deplazes ist an Krebs erkrankt&nbsp;&nbsp;Limmattaler Zeitung",
+      "sources": [
+        {
+          "name": "Limmattaler Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUDRJMU8tV1pDWDBUOXVTTktxQXRIdnlqQUhTb2JqYURxMGpnOEVFMEpvNURLTTVlTGtFNXN3Wk9PZ3VCT0xwaWthM1daeFdxN18wZEVDRV9qdGpibDJaQm9PRENfQzRocnNBMHdwN19oXzJGVFlOcFQzUHgxT1lhNzJJRG93Q2tKUHVRcDRBdkVHdnRTZDg5OUx2Rnc4Vzd4dlc0Vjg4ZTJDRnFlMW1jRHppYWdRaGlJWWduQmVTTHhVZElWaHgzVGw5MFYzOGFPUWNjU1dYUGZWQ0RjU0w4?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "52c576a471e8",
+      "title": "Der 7-jährige Junge mit Krebs wird zu den Händen seiner Mutter und den Augen seiner Großmutter.",
+      "published": "2026-12-08T09:42:24+00:00",
+      "summary": "Der 7-jährige Junge mit Krebs wird zu den Händen seiner Mutter und den Augen seiner Großmutter.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVWh5ZmM4S3pfQkM1THdIeFdEZnNNeWYzOVJuQzBnWEdUT2dlUWRQMnJmQnllMEhhNHVKMGN2S2lMeFp3TDJyOFFPbm5OQlN2ek82cDcyREczT1hhOHk1YnA1SDU5YTNnS3BRRFVlaWdHVjFxZU42eXBUWjAtb1QwZklrMGpRSjgtc2RWR204VFFNeWM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "7f9aed39b8cc",
+      "title": "Nagelschutz unter Docetaxel, Cannabisrauchen und (Hoden-)Krebs",
+      "published": "2026-12-08T07:53:58+00:00",
+      "summary": "Nagelschutz unter Docetaxel, Cannabisrauchen und (Hoden-)Krebs&nbsp;&nbsp;Medscape",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFFnTTYtelVoS3EwRU9HSGgzMGtpVk9EMk9HQjBuVnpYOUc3Q0ZxdW5iS2pMUkI0UjhqNUhISGtjZXJnVUJ5YUtwOVlaellaX3dJOGM0RUJISTBqMkZ6cjJZeVNTQ3d6X3hqOVdBWHNMU0NsTzE5MTR5Zl9Wb1kxT2xNR2tXQi1CSnZEcE1BTFVzTzZENVROeGpma1duVTg5TllwUw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "98dc134a3f63",
+      "title": "Iovance Biotherapeutics Inc gibt Behandlung des ersten Patienten mit dedifferenziertem Liposarkom in der zulassungsrelevanten Saratoga-Studie zu Lifileucel bekannt - MarketScreener Deutschland",
+      "published": "2026-12-07T14:22:25+00:00",
+      "summary": "Iovance Biotherapeutics Inc gibt Behandlung des ersten Patienten mit dedifferenziertem Liposarkom in der zulassungsrelevanten Saratoga-Studie zu Lifileucel bekannt&nbsp;&nbsp;MarketScreener Deutschland",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT2hoaTg1ZnRoRnFaYll5MTU4ZmQ0b2l2MEk2VWhfZ05PS3pQSmdKeDhGLUs1ZmxVSy1XNlAzOW1jRTV2OEhsSi1hemliamFjVkVQSjZ3Q3hQbmFrTEl5cExKdHhZb1M5dGtWYm12TmlBN002NlZ6RVBiU01rVUt2YTRPenFodDlVMVBUcFpJWTNrazhURFJYaUh5aGFkZFVnZEJBWHVLdWpkdEJaSEZraUJsNmJxdHYwS0dzc1dEOW9mQWtaLVRGdGFQaVFEX3g5S2FXSjlyUVlEbzBXcFhoRmFJZnlRRnIyVzBHRncwODZEWkNsOGF6Y3RR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "liposarcoma",
+          "keyword": "Liposarkom"
+        }
+      ]
+    },
+    {
+      "id": "882fc4f7d7e1",
+      "title": "Lincoln: Funde an einem mittelalterlichen Lepra-Spital",
+      "published": "2026-12-06T14:25:45+00:00",
+      "summary": "Lincoln: Funde an einem mittelalterlichen Lepra-Spital&nbsp;&nbsp;KarloBag.eu",
+      "sources": [
+        {
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdlN1JtbUY1VUEycllVY09KdzFGS3A4bUtzVjgzR3pUSXQ5R1NMMlZUWWtSbFBxeU43OUpPOFVaWWZwQUJhQzEyRjlxT19QZEFsMWFvUElmR3dOdE9fLUNTOFpzbm9WcHJ6MlliV1Y3YktmRVY4Z2Q5Tlk1WVk4SHhHWTNQdlU0N3N3MEdURFNlVU9sa0VyUHUxWkoxOXFaU3d1b3U5MklpUnNzRktGaHFzY1dSdjNKMWc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra"
+        }
+      ]
+    },
+    {
+      "id": "c0c2d4afcf12",
+      "title": "Studien-Highlights vom ESMO 2026 - JOURNAL ONKOLOGIE",
+      "published": "2026-12-04T00:06:21+00:00",
+      "summary": "Studien-Highlights vom ESMO 2026&nbsp;&nbsp;JOURNAL ONKOLOGIE",
+      "sources": [
+        {
+          "name": "JOURNAL ONKOLOGIE",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie"
+        }
+      ]
+    },
+    {
+      "id": "fc9bfd0c14e1",
+      "title": "Lepra ist nicht vollständig \"verschwunden\" und wird leicht mit Dermatitis verwechselt.",
+      "published": "2026-12-03T08:51:31+00:00",
+      "summary": "Lepra ist nicht vollständig \"verschwunden\" und wird leicht mit Dermatitis verwechselt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis"
+        },
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra"
+        }
+      ]
+    },
+    {
+      "id": "38eac381422f",
+      "title": "Gesundheit: Landesfachstelle für Demenz soll 2027 in Regelbetrieb gehen",
+      "published": "2026-12-03T03:00:08+00:00",
+      "summary": "Gesundheit: Landesfachstelle für Demenz soll 2027 in Regelbetrieb gehen&nbsp;&nbsp;STERN.de",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXFuTUVyNHlucWpBMmVyWTkyQ24zNjlpdDM1aGNZSkNRcEVGN2NVQnNPNVplX3c3RzdyLV9lYUhndlNNalZxMkJZaEx4MjRoc2JZYnd4cHdIVnlFanlmNkNRZHVteExBR3ZEc2RGX1ZuVGZtQTR4N1c4TG1vc0pFQ1I2cG5Ham50a3Jxc0VmZTZuM3ZRUy10R1RiRHo1MkVxMGpma0lqM2cxMV9EUEphbkdRZ1JFN3hkQy04RUJTcEJxT3M2elQwa05YUnJSOXM3NGc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz"
+        }
+      ]
+    },
+    {
+      "id": "dfb884ea3aca",
+      "title": "Alzheimer-Biomarker könnten Krankheitsverlauf bei Lewy-Körperchen-Demenz erklären - Biermann Medizin",
+      "published": "2026-12-02T16:02:08+00:00",
+      "summary": "Alzheimer-Biomarker könnten Krankheitsverlauf bei Lewy-Körperchen-Demenz erklären&nbsp;&nbsp;Biermann Medizin",
+      "sources": [
+        {
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0NBaWpvU3J2RFJEVXI3Qm1FS18zTll3ZHVwZkhobFNidjYwWElyU0ZZNk9zYm5ZNGs2ckdrUjloU1NMNkt2em4xTGFNZV9mdjVDZjVtNVlCeWZnYk1VVXZ4M1lEdVdJNENpd3Rrc25tSUU0Vnl5U0ZBdGxlQ1VBNkZ6ekhsYk9sM1FqWFJMYnd3SUc5bXhCQzZLYjdmTTQ1YjUxWV9YT1dKeVpRYjBZLVpLbw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer"
+        },
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "Lewy-Körperchen-Demenz"
+        }
+      ]
+    },
+    {
       "id": "be836c379248",
       "title": "Fließschnupfen bei Erkältung oder Allergie bekämpfen: Tipps für eine freie Nase",
       "published": "2026-12-08T06:18:00+00:00",
@@ -886,27 +996,6 @@
           "type": "indication",
           "name": "common cold",
           "keyword": "Erkältung"
-        }
-      ]
-    },
-    {
-      "id": "d04192819003",
-      "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute",
-      "published": "2026-12-08T04:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Schweiz heute",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "drug",
-          "slug": "echinacea",
-          "keyword": "echinacea",
-          "name": "ECHINACEA",
-          "url": "/drugs/echinacea/"
         }
       ]
     },
@@ -1021,25 +1110,6 @@
           "type": "indication",
           "name": "arthritis",
           "keyword": "arthritis"
-        }
-      ]
-    },
-    {
-      "id": "17498ed06c78",
-      "title": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.",
-      "published": "2026-12-08T07:46:12+00:00",
-      "summary": "Nachdem er vor mehr als 20 Jahren seine antiviralen Medikamente gegen Hepatitis B abgesetzt und regelmäßig Alkohol getrunken hatte, stellte der Mann fest, dass er an Leberkrebs erkrankt war.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "Hepatitis B"
         }
       ]
     },

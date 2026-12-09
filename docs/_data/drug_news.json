@@ -467,11 +467,23 @@
     {
       "url": "/news/denosumabum/",
       "title": "Nachrichten zu Denosumabum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
+      "count": 2
+    }
+  ],
+  "/drugs/desmopressinum/": [
+    {
+      "url": "/news/desmopressinum/",
+      "title": "Nachrichten zu Desmopressinum",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nachrichten zu Diabetes (diabetes mellitus)",
       "count": 1
     }
   ],
@@ -605,6 +617,18 @@
       "count": 1
     }
   ],
+  "/drugs/empagliflozinum/": [
+    {
+      "url": "/news/empagliflozinum/",
+      "title": "Nachrichten zu Empagliflozinum",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nachrichten zu Diabetes (diabetes mellitus)",
+      "count": 1
+    }
+  ],
   "/drugs/emtricitabinum/": [
     {
       "url": "/news/emtricitabinum/",
@@ -638,7 +662,7 @@
     {
       "url": "/news/entecavirum/",
       "title": "Nachrichten zu Entecavirum",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -648,7 +672,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -749,7 +773,7 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Nachrichten zu Glecaprevir",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -759,11 +783,23 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/glimepiridum/": [
+    {
+      "url": "/news/glimepiridum/",
+      "title": "Nachrichten zu Glimepiridum",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nachrichten zu Diabetes (diabetes mellitus)",
       "count": 1
     }
   ],
@@ -877,12 +913,12 @@
     {
       "url": "/news/lamivudinum/",
       "title": "Nachrichten zu Lamivudinum",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/latanoprostum/": [
@@ -954,12 +990,12 @@
     {
       "url": "/news/lifitegrastum/",
       "title": "Nachrichten zu Lifitegrastum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lithium/": [
@@ -1240,7 +1276,7 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Nachrichten zu Pibrentasvir",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1250,7 +1286,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1602,7 +1638,7 @@
     {
       "url": "/news/sofosbuvirum/",
       "title": "Nachrichten zu Sofosbuvirum",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1612,7 +1648,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1706,7 +1742,7 @@
     {
       "url": "/news/telbivudinum/",
       "title": "Nachrichten zu Telbivudinum",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1716,7 +1752,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1740,12 +1776,12 @@
     {
       "url": "/news/tenofovirum/",
       "title": "Nachrichten zu Tenofovirum",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1974,7 +2010,7 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Nachrichten zu Velpatasvir",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1984,7 +2020,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2020,7 +2056,7 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Nachrichten zu Voxilaprevir",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -2030,7 +2066,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hiv-infectious-disease/",
