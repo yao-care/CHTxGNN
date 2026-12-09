@@ -143,16 +143,28 @@
       "count": 1
     }
   ],
+  "/drugs/axitinibum/": [
+    {
+      "url": "/news/axitinibum/",
+      "title": "Nachrichten zu Axitinibum",
+      "count": 1
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
+    }
+  ],
   "/drugs/bendamustinum/": [
     {
       "url": "/news/bendamustinum/",
       "title": "Nachrichten zu Bendamustinum",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -239,6 +251,18 @@
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
+      "count": 1
+    }
+  ],
+  "/drugs/cabozantinibum/": [
+    {
+      "url": "/news/cabozantinibum/",
+      "title": "Nachrichten zu Cabozantinibum",
+      "count": 1
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
       "count": 1
     }
   ],
@@ -390,12 +414,12 @@
     {
       "url": "/news/cytarabinum/",
       "title": "Nachrichten zu Cytarabinum",
-      "count": 29
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/neuroblastoma/",
@@ -412,6 +436,18 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/dasatinibum/": [
+    {
+      "url": "/news/dasatinibum/",
+      "title": "Nachrichten zu Dasatinibum",
+      "count": 1
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
       "count": 1
     }
   ],
@@ -472,12 +508,12 @@
     {
       "url": "/news/docetaxelum/",
       "title": "Nachrichten zu Docetaxelum",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
     }
   ],
   "/drugs/doravirinum/": [
@@ -525,12 +561,12 @@
     {
       "url": "/news/echinacea/",
       "title": "Nachrichten zu ECHINACEA",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "Nachrichten zu Lepra (leprosy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/eltrombopagum/": [
@@ -588,13 +624,13 @@
       "count": 2
     },
     {
-      "url": "/news/myelitis/",
-      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
+      "url": "/news/lewy-body-dementia/",
+      "title": "Nachrichten zu Lewy-Körperchen-Demenz (lewy body dementia)",
       "count": 1
     },
     {
-      "url": "/news/lewy-body-dementia/",
-      "title": "Nachrichten zu Lewy-Körperchen-Demenz (lewy body dementia)",
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 1
     }
   ],
@@ -648,12 +684,17 @@
     {
       "url": "/news/everolimusum/",
       "title": "Nachrichten zu Everolimusum",
-      "count": 28
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
     }
   ],
   "/drugs/famciclovirum/": [
@@ -759,12 +800,12 @@
     {
       "url": "/news/idelalisibum/",
       "title": "Nachrichten zu Idelalisibum",
-      "count": 30
+      "count": 39
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -781,6 +822,18 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/imatinibum/": [
+    {
+      "url": "/news/imatinibum/",
+      "title": "Nachrichten zu Imatinibum",
+      "count": 1
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
       "count": 1
     }
   ],
@@ -848,24 +901,29 @@
     {
       "url": "/news/lenalidomidum/",
       "title": "Nachrichten zu Lenalidomidum",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
     }
   ],
   "/drugs/lenvatinibum/": [
     {
       "url": "/news/lenvatinibum/",
       "title": "Nachrichten zu Lenvatinibum",
-      "count": 28
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
     }
   ],
   "/drugs/levodopa/": [
@@ -915,12 +973,12 @@
     {
       "url": "/news/lumacaftor/",
       "title": "Nachrichten zu Lumacaftor",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
       "title": "Nachrichten zu Lepra (leprosy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/mebendazolum/": [
@@ -1041,6 +1099,18 @@
       "count": 1
     }
   ],
+  "/drugs/nintedanibum/": [
+    {
+      "url": "/news/nintedanibum/",
+      "title": "Nachrichten zu Nintedanibum",
+      "count": 1
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
+    }
+  ],
   "/drugs/nortriptylinum/": [
     {
       "url": "/news/nortriptylinum/",
@@ -1057,12 +1127,12 @@
     {
       "url": "/news/ofatumumabum/",
       "title": "Nachrichten zu Ofatumumabum",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
     }
   ],
   "/drugs/omalizumabum/": [
@@ -1081,12 +1151,12 @@
     {
       "url": "/news/oxaliplatinum/",
       "title": "Nachrichten zu Oxaliplatinum",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
     }
   ],
   "/drugs/oxazepamum/": [
@@ -1129,24 +1199,29 @@
     {
       "url": "/news/panobinostatum/",
       "title": "Nachrichten zu Panobinostatum",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
     }
   ],
   "/drugs/pazopanibum/": [
     {
       "url": "/news/pazopanibum/",
       "title": "Nachrichten zu Pazopanibum",
-      "count": 28
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
     }
   ],
   "/drugs/pegaspargasum/": [
@@ -1229,6 +1304,18 @@
       "count": 1
     }
   ],
+  "/drugs/ponatinibum/": [
+    {
+      "url": "/news/ponatinibum/",
+      "title": "Nachrichten zu Ponatinibum",
+      "count": 1
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
+    }
+  ],
   "/drugs/pramipexolum/": [
     {
       "url": "/news/pramipexolum/",
@@ -1245,12 +1332,12 @@
     {
       "url": "/news/prasugrelum/",
       "title": "Nachrichten zu Prasugrelum",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
       "title": "Nachrichten zu Lepra (leprosy)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/procarbazinum/": [
@@ -1327,12 +1414,17 @@
     {
       "url": "/news/regorafenibum/",
       "title": "Nachrichten zu Regorafenibum",
-      "count": 28
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
     }
   ],
   "/drugs/rifampicinum/": [
@@ -1441,6 +1533,18 @@
       "count": 7
     }
   ],
+  "/drugs/ruxolitinibum/": [
+    {
+      "url": "/news/ruxolitinibum/",
+      "title": "Nachrichten zu Ruxolitinibum",
+      "count": 1
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
+    }
+  ],
   "/drugs/safinamidum/": [
     {
       "url": "/news/safinamidum/",
@@ -1482,6 +1586,18 @@
       "count": 1
     }
   ],
+  "/drugs/sirolimusum/": [
+    {
+      "url": "/news/sirolimusum/",
+      "title": "Nachrichten zu Sirolimusum",
+      "count": 1
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
+    }
+  ],
   "/drugs/sofosbuvirum/": [
     {
       "url": "/news/sofosbuvirum/",
@@ -1516,6 +1632,18 @@
       "count": 7
     }
   ],
+  "/drugs/sorafenibum/": [
+    {
+      "url": "/news/sorafenibum/",
+      "title": "Nachrichten zu Sorafenibum",
+      "count": 1
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
+    }
+  ],
   "/drugs/sulthiame/": [
     {
       "url": "/news/sulthiame/",
@@ -1537,12 +1665,17 @@
     {
       "url": "/news/sunitinibum/",
       "title": "Nachrichten zu Sunitinibum",
-      "count": 28
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
     }
   ],
   "/drugs/tacrolimusum/": [
@@ -1660,12 +1793,12 @@
     {
       "url": "/news/tezacaftor/",
       "title": "Nachrichten zu Tezacaftor",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
       "title": "Nachrichten zu Lepra (leprosy)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1704,13 +1837,25 @@
       "count": 2
     },
     {
-      "url": "/news/myelitis/",
-      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
+      "url": "/news/lewy-body-dementia/",
+      "title": "Nachrichten zu Lewy-Körperchen-Demenz (lewy body dementia)",
       "count": 1
     },
     {
-      "url": "/news/lewy-body-dementia/",
-      "title": "Nachrichten zu Lewy-Körperchen-Demenz (lewy body dementia)",
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/trabectedinum/": [
+    {
+      "url": "/news/trabectedinum/",
+      "title": "Nachrichten zu Trabectedinum",
+      "count": 1
+    },
+    {
+      "url": "/news/liposarcoma/",
+      "title": "Nachrichten zu Liposarkom (liposarcoma)",
       "count": 1
     }
   ],
@@ -1812,12 +1957,12 @@
     {
       "url": "/news/vandetanibum/",
       "title": "Nachrichten zu Vandetanibum",
-      "count": 29
+      "count": 38
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
-      "count": 28
+      "count": 37
     },
     {
       "url": "/news/renal-carcinoma/",

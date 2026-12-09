@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanibum. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanibum/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Vandetanibum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vandetanibum?">
-<strong>Vandetanibum</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Vandetanibum</strong> hat derzeit <strong>38 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanibum mit d
 <p><a href="{{ '/drugs/vandetanibum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (29)
+## Verwandte Nachrichten (38)
+
+### [Das Krebs-Darm-Paradox](https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllLZ09mZWtWN1ZYSEVmVVMzX0hjUHRJR0VkQXl3ZlFRQnVIeWV5emtGU0xNSW5hUEdGTjhiU01WVy1panhYY05hTnhaMDJJX3FPdFM1Q0dmYw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [RTL+](https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllLZ09mZWtWN1ZYSEVmVVMzX0hjUHRJR0VkQXl3ZlFRQnVIeWV5emtGU0xNSW5hUEdGTjhiU01WVy1panhYY05hTnhaMDJJX3FPdFM1Q0dmYw?oc=5)
+
+---
+
+### [22. Juni bis 22. Juli: Tageshoroskop für das Sternzeichen Krebs am 8. Dezember 2026](https://news.google.com/rss/articles/CBMib0FVX3lxTE9YYjVOZm1EbGVqUmdVaFRiYnhaX0d4VXl4SDZQdkNORklDZ29HaVo4VGdsOGFjdFluRnN5Zk53cTRQeFgyNE01S0ZyLXpUb1pkQkRuUlBrYmR5MGtGSWlMVFJGUFNKVDNoSkJ6enB1WQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMib0FVX3lxTE9YYjVOZm1EbGVqUmdVaFRiYnhaX0d4VXl4SDZQdkNORklDZ29HaVo4VGdsOGFjdFluRnN5Zk53cTRQeFgyNE01S0ZyLXpUb1pkQkRuUlBrYmR5MGtGSWlMVFJGUFNKVDNoSkJ6enB1WQ?oc=5)
+
+---
+
+### [Krebs-Kampf verloren - Ex-Europameisterin verstirbt mit nur 34 Jahren - Kronen Zeitung](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiSFR3NXl0enUtb193OXJmUmlkVG9NMlBVMFZCSTBvT09nanZ0eTdOblN4THV3U3RqSUd5Q01GR2ozLVJUblFF?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiSFR3NXl0enUtb193OXJmUmlkVG9NMlBVMFZCSTBvT09nanZ0eTdOblN4THV3U3RqSUd5Q01GR2ozLVJUblFF?oc=5)
+
+---
+
+### [Selbsthilfegruppe für an Krebs erkrankte Frauen - varisano | Kliniken Frankfurt](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQUFVOXJXTXhCQm4xVE01RG51dkYtME5VNV9zX1lDQ1YxYTFqQXdqQ2VPT082Tk02d3I1MkRuRm9UVFNTUVdwR2xzc0RtcnJySkMxa01ybV95aXV4SXhaNXk0WEhmSE52ZE1OaVZDTUVCZmVxS1RNcmRPOXE3MEwxeXJnS1BUa2VsNlFVOVRQdjZjOU51dGx1NS1BN0dzZ2hGZUdlU3pyRXloWVd2azZLbTZjT29yZklTX0MxQXJ0WnNPU3hEOVdzVEliYkluLTdaaXZfQg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [varisano | Kliniken Frankfurt-Main-Taunus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQUFVOXJXTXhCQm4xVE01RG51dkYtME5VNV9zX1lDQ1YxYTFqQXdqQ2VPT082Tk02d3I1MkRuRm9UVFNTUVdwR2xzc0RtcnJySkMxa01ybV95aXV4SXhaNXk0WEhmSE52ZE1OaVZDTUVCZmVxS1RNcmRPOXE3MEwxeXJnS1BUa2VsNlFVOVRQdjZjOU51dGx1NS1BN0dzZ2hGZUdlU3pyRXloWVd2azZLbTZjT29yZklTX0MxQXJ0WnNPU3hEOVdzVEliYkluLTdaaXZfQg?oc=5)
+
+---
+
+### [Prinzessin Kate mit emotionalen Worten: „Für alle, die ihr Leben durch Krebs verloren haben“](https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTIzdVMxUDEtOWtqQXV2YWliZmJtQXNhZ0lfTDBQQnFSVmlIMVZ5NFE1cVB4b09PX0Zub0xPRUVSWUIteTYyQ3MzMC1BTDRJZVgwUmxGMy1vWnpCdEw2eHRiUzhWZFN2UzZQREZGNzJaeGpnRUc2Nkd2b1ZIQzkwU0lTMC1HTWdINEhmenExVW9kZWVuZHpQN29MWnBCSnd1TXVKWG9NRDliUmZMZnRiYW9wU2RrQnZTRGU5MVNkbzR4TExjdm80OHJVWmU4SzBGak1tRA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Merkur](https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTIzdVMxUDEtOWtqQXV2YWliZmJtQXNhZ0lfTDBQQnFSVmlIMVZ5NFE1cVB4b09PX0Zub0xPRUVSWUIteTYyQ3MzMC1BTDRJZVgwUmxGMy1vWnpCdEw2eHRiUzhWZFN2UzZQREZGNzJaeGpnRUc2Nkd2b1ZIQzkwU0lTMC1HTWdINEhmenExVW9kZWVuZHpQN29MWnBCSnd1TXVKWG9NRDliUmZMZnRiYW9wU2RrQnZTRGU5MVNkbzR4TExjdm80OHJVWmU4SzBGak1tRA?oc=5)
+
+---
+
+### [Krebs im Dezember: Lange bleibt es nicht mehr, wie es ist](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZscTdzc0RoSHVwT3hZYTQ4ZFU0NWJTdlU5UlI1SGtxNF8wMEdja3FNZkMzNVVqTy1laWRSX2htQl9lRUg1QkFvT0ZzajVrcm9zTURRQ29GUXVabmRtWTBGRmphSC10N1RfdXItdk5Hd2RZSXdyeVoxT2FwR3JLOFhfMTg2LS1EUHh1Ul84T2tzV2xBcS05N3R4c0wtNE5NbTF4dDlyYjZ1RDJWNlE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [MOPO](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZscTdzc0RoSHVwT3hZYTQ4ZFU0NWJTdlU5UlI1SGtxNF8wMEdja3FNZkMzNVVqTy1laWRSX2htQl9lRUg1QkFvT0ZzajVrcm9zTURRQ29GUXVabmRtWTBGRmphSC10N1RfdXItdk5Hd2RZSXdyeVoxT2FwR3JLOFhfMTg2LS1EUHh1Ul84T2tzV2xBcS05N3R4c0wtNE5NbTF4dDlyYjZ1RDJWNlE?oc=5)
+
+---
+
+### [Gemeindepräsident Michael Deplazes ist an Krebs erkrankt - Limmattaler Zeitung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUDRJMU8tV1pDWDBUOXVTTktxQXRIdnlqQUhTb2JqYURxMGpnOEVFMEpvNURLTTVlTGtFNXN3Wk9PZ3VCT0xwaWthM1daeFdxN18wZEVDRV9qdGpibDJaQm9PRENfQzRocnNBMHdwN19oXzJGVFlOcFQzUHgxT1lhNzJJRG93Q2tKUHVRcDRBdkVHdnRTZDg5OUx2Rnc4Vzd4dlc0Vjg4ZTJDRnFlMW1jRHppYWdRaGlJWWduQmVTTHhVZElWaHgzVGw5MFYzOGFPUWNjU1dYUGZWQ0RjU0w4?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Limmattaler Zeitung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUDRJMU8tV1pDWDBUOXVTTktxQXRIdnlqQUhTb2JqYURxMGpnOEVFMEpvNURLTTVlTGtFNXN3Wk9PZ3VCT0xwaWthM1daeFdxN18wZEVDRV9qdGpibDJaQm9PRENfQzRocnNBMHdwN19oXzJGVFlOcFQzUHgxT1lhNzJJRG93Q2tKUHVRcDRBdkVHdnRTZDg5OUx2Rnc4Vzd4dlc0Vjg4ZTJDRnFlMW1jRHppYWdRaGlJWWduQmVTTHhVZElWaHgzVGw5MFYzOGFPUWNjU1dYUGZWQ0RjU0w4?oc=5)
+
+---
+
+### [Der 7-jährige Junge mit Krebs wird zu den Händen seiner Mutter und den Augen seiner Großmutter.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVWh5ZmM4S3pfQkM1THdIeFdEZnNNeWYzOVJuQzBnWEdUT2dlUWRQMnJmQnllMEhhNHVKMGN2S2lMeFp3TDJyOFFPbm5OQlN2ek82cDcyREczT1hhOHk1YnA1SDU5YTNnS3BRRFVlaWdHVjFxZU42eXBUWjAtb1QwZklrMGpRSjgtc2RWR204VFFNeWM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVWh5ZmM4S3pfQkM1THdIeFdEZnNNeWYzOVJuQzBnWEdUT2dlUWRQMnJmQnllMEhhNHVKMGN2S2lMeFp3TDJyOFFPbm5OQlN2ek82cDcyREczT1hhOHk1YnA1SDU5YTNnS3BRRFVlaWdHVjFxZU42eXBUWjAtb1QwZklrMGpRSjgtc2RWR204VFFNeWM?oc=5)
+
+---
+
+### [Nagelschutz unter Docetaxel, Cannabisrauchen und (Hoden-)Krebs](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFFnTTYtelVoS3EwRU9HSGgzMGtpVk9EMk9HQjBuVnpYOUc3Q0ZxdW5iS2pMUkI0UjhqNUhISGtjZXJnVUJ5YUtwOVlaellaX3dJOGM0RUJISTBqMkZ6cjJZeVNTQ3d6X3hqOVdBWHNMU0NsTzE5MTR5Zl9Wb1kxT2xNR2tXQi1CSnZEcE1BTFVzTzZENVROeGpma1duVTg5TllwUw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFFnTTYtelVoS3EwRU9HSGgzMGtpVk9EMk9HQjBuVnpYOUc3Q0ZxdW5iS2pMUkI0UjhqNUhISGtjZXJnVUJ5YUtwOVlaellaX3dJOGM0RUJISTBqMkZ6cjJZeVNTQ3d6X3hqOVdBWHNMU0NsTzE5MTR5Zl9Wb1kxT2xNR2tXQi1CSnZEcE1BTFVzTzZENVROeGpma1duVTg5TllwUw?oc=5)
+
+---
 
 ### [Pankreas: Zuerst die Läsion, dann der Krebs?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVRhUzRqM3VTeXRqMUlVYVktTFNhSzFLVnhjTHgtU3RwcWhWcG1leHkyMldmSVQ0ZjZvNlY5NmhheWdJZERzY25qSnd3VmR1V1NaTlBFV0tlMFRvUVg1SnRiVGJTU2hRQ3J6eTR2dWhaWmE1enRkbHZrV25hWndiRW9malpqRllpYW9nWUpGYmpadw?oc=5)
 

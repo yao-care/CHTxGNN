@@ -1,16 +1,96 @@
 ---
-layout: id_redirect
-permalink: /news/cabozantinibum/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Cabozantinibum"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Cabozantinibum. 5 vorhergesagte Indikationen."
+permalink: /news/cabozantinibum/
+last_modified_at: 2026-12-09
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cabozantinibum/">
-<meta http-equiv="refresh" content="0; url=/drugs/cabozantinibum/">
-<script>location="/drugs/cabozantinibum/"</script>
-<a href="/drugs/cabozantinibum/">/drugs/cabozantinibum/</a>
-</html>
+
+# Nachrichten zu Cabozantinibum
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Cabozantinibum?">
+<strong>Cabozantinibum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Cabozantinibum mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (5)</strong>:<ul>
+<li>Liposarkom (liposarcoma)</li>
+<li>ovarian myxoid liposarcoma</li>
+<li>amyotrophic lateral sclerosis</li>
+<li>bilateral parasagittal parieto-occipital polymicrogyria</li>
+<li>angiolipoma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cabozantinibum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (1)
+
+### [Iovance Biotherapeutics Inc gibt Behandlung des ersten Patienten mit dedifferenziertem Liposarkom in der zulassungsrelevanten Saratoga-Studie zu Lifileucel bekannt - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT2hoaTg1ZnRoRnFaYll5MTU4ZmQ0b2l2MEk2VWhfZ05PS3pQSmdKeDhGLUs1ZmxVSy1XNlAzOW1jRTV2OEhsSi1hemliamFjVkVQSjZ3Q3hQbmFrTEl5cExKdHhZb1M5dGtWYm12TmlBN002NlZ6RVBiU01rVUt2YTRPenFodDlVMVBUcFpJWTNrazhURFJYaUh5aGFkZFVnZEJBWHVLdWpkdEJaSEZraUJsNmJxdHYwS0dzc1dEOW9mQWtaLVRGdGFQaVFEX3g5S2FXSjlyUVlEbzBXcFhoRmFJZnlRRnIyVzBHRncwODZEWkNsOGF6Y3RR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Liposarkom</span>
+
+<span class="news-basis">Bezug: “Liposarkom” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L5)</span>
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT2hoaTg1ZnRoRnFaYll5MTU4ZmQ0b2l2MEk2VWhfZ05PS3pQSmdKeDhGLUs1ZmxVSy1XNlAzOW1jRTV2OEhsSi1hemliamFjVkVQSjZ3Q3hQbmFrTEl5cExKdHhZb1M5dGtWYm12TmlBN002NlZ6RVBiU01rVUt2YTRPenFodDlVMVBUcFpJWTNrazhURFJYaUh5aGFkZFVnZEJBWHVLdWpkdEJaSEZraUJsNmJxdHYwS0dzc1dEOW9mQWtaLVRGdGFQaVFEX3g5S2FXSjlyUVlEbzBXcFhoRmFJZnlRRnIyVzBHRncwODZEWkNsOGF6Y3RR?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

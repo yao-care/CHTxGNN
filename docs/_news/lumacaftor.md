@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Lumacaftor. 1 vorhergesagte Indikationen."
 permalink: /news/lumacaftor/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Lumacaftor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Lumacaftor?">
-<strong>Lumacaftor</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Lumacaftor</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Lumacaftor mit den
 <p><a href="{{ '/drugs/lumacaftor/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Lincoln: Funde an einem mittelalterlichen Lepra-Spital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdlN1JtbUY1VUEycllVY09KdzFGS3A4bUtzVjgzR3pUSXQ5R1NMMlZUWWtSbFBxeU43OUpPOFVaWWZwQUJhQzEyRjlxT19QZEFsMWFvUElmR3dOdE9fLUNTOFpzbm9WcHJ6MlliV1Y3YktmRVY4Z2Q5Tlk1WVk4SHhHWTNQdlU0N3N3MEdURFNlVU9sa0VyUHUxWkoxOXFaU3d1b3U5MklpUnNzRktGaHFzY1dSdjNKMWc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Bezug: “Lepra” → vorhergesagte Indikation „leprosy“ (L5)</span>
+
+Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdlN1JtbUY1VUEycllVY09KdzFGS3A4bUtzVjgzR3pUSXQ5R1NMMlZUWWtSbFBxeU43OUpPOFVaWWZwQUJhQzEyRjlxT19QZEFsMWFvUElmR3dOdE9fLUNTOFpzbm9WcHJ6MlliV1Y3YktmRVY4Z2Q5Tlk1WVk4SHhHWTNQdlU0N3N3MEdURFNlVU9sa0VyUHUxWkoxOXFaU3d1b3U5MklpUnNzRktGaHFzY1dSdjNKMWc?oc=5)
+
+---
 
 ### [Seien Sie im Umgang mit Lepra nicht selbstzufrieden, auch wenn die Zahl der Neuerkrankungen stark zurückgegangen ist.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOS2k5TmhlUFdYaUlPX1hieU1LU1FLUlZ5QVJqMVJSamxHd0JOZ0kya2E0TTBILWM0dFp2c1RTemlyUHBldS1VYVZBSjhicW9oR0FTMGVnd0R4N1U1XzVJNDl1YzZIX1FsdjJiZWs3WmpDclpYY2dnajJVLWFnVWJQVy0tbC1EbGR3SVE?oc=5)
 

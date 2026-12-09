@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Lepra (leprosy)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Lepra (leprosy). 5 Beiträge, 5 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Lepra (leprosy). 6 Beiträge, 5 verwandte Arzneimittel."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # Nachrichten zu Lepra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Lepra (leprosy)?">
-<strong>Lepra (leprosy)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
+<strong>Lepra (leprosy)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Lepra“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Lincoln: Funde an einem mittelalterlichen Lepra-Spital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdlN1JtbUY1VUEycllVY09KdzFGS3A4bUtzVjgzR3pUSXQ5R1NMMlZUWWtSbFBxeU43OUpPOFVaWWZwQUJhQzEyRjlxT19QZEFsMWFvUElmR3dOdE9fLUNTOFpzbm9WcHJ6MlliV1Y3YktmRVY4Z2Q5Tlk1WVk4SHhHWTNQdlU0N3N3MEdURFNlVU9sa0VyUHUxWkoxOXFaU3d1b3U5MklpUnNzRktGaHFzY1dSdjNKMWc?oc=5)
+
+2026-12-06
+
+Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdlN1JtbUY1VUEycllVY09KdzFGS3A4bUtzVjgzR3pUSXQ5R1NMMlZUWWtSbFBxeU43OUpPOFVaWWZwQUJhQzEyRjlxT19QZEFsMWFvUElmR3dOdE9fLUNTOFpzbm9WcHJ6MlliV1Y3YktmRVY4Z2Q5Tlk1WVk4SHhHWTNQdlU0N3N3MEdURFNlVU9sa0VyUHUxWkoxOXFaU3d1b3U5MklpUnNzRktGaHFzY1dSdjNKMWc?oc=5)
+
+---
 
 ### [Seien Sie im Umgang mit Lepra nicht selbstzufrieden, auch wenn die Zahl der Neuerkrankungen stark zurückgegangen ist.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOS2k5TmhlUFdYaUlPX1hieU1LU1FLUlZ5QVJqMVJSamxHd0JOZ0kya2E0TTBILWM0dFp2c1RTemlyUHBldS1VYVZBSjhicW9oR0FTMGVnd0R4N1U1XzVJNDl1YzZIX1FsdjJiZWs3WmpDclpYY2dnajJVLWFnVWJQVy0tbC1EbGR3SVE?oc=5)
 
