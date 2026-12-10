@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu ECHINACEA. 3 vorhergesagte Indikationen."
 permalink: /news/echinacea/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu ECHINACEA
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ECHINACEA?">
-<strong>ECHINACEA</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>ECHINACEA</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für ECHINACEA mit den 
 <p><a href="{{ '/drugs/echinacea/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (8)
+
+### [Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Aargauer Zeitung](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTHVCVExMMXlHYjF5bHkxaHJ0Y3RMd3FkdUdtbEdZaEJlYzRtYk9FZ0o0MW1TbTRFMjZlTnhsLWYtZFRaWDJBdlNQdGlDRFA4NHI0cEZLMU9JN2t3ZGRDb1BVLWxRVVpEYjZ5TEI1SGZzbnA0aVEwQnVmQk51aFhmcUNGSk83YlFyWHQzb1d1YzVTRmRGbDJpdUFrZGNVa28?oc=5)
+
+2026-12-08 <span class="news-drug-tag">ECHINACEA</span>
+
+<span class="news-basis">Bezug: “echinacea” → die Meldung nennt dieses Arzneimittel</span>
+
+Quelle: [Aargauer Zeitung](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTHVCVExMMXlHYjF5bHkxaHJ0Y3RMd3FkdUdtbEdZaEJlYzRtYk9FZ0o0MW1TbTRFMjZlTnhsLWYtZFRaWDJBdlNQdGlDRFA4NHI0cEZLMU9JN2t3ZGRDb1BVLWxRVVpEYjZ5TEI1SGZzbnA0aVEwQnVmQk51aFhmcUNGSk83YlFyWHQzb1d1YzVTRmRGbDJpdUFrZGNVa28?oc=5)
+
+---
 
 ### [Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5)
 

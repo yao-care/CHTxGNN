@@ -1,7 +1,92 @@
 {
-  "generated": "2026-12-10T06:27:45.652215+00:00",
-  "count": 134,
+  "generated": "2026-12-10T10:52:44.171269+00:00",
+  "count": 135,
   "news": [
+    {
+      "id": "0fff7a478473",
+      "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Aargauer Zeitung",
+      "published": "2026-12-08T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Aargauer Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTHVCVExMMXlHYjF5bHkxaHJ0Y3RMd3FkdUdtbEdZaEJlYzRtYk9FZ0o0MW1TbTRFMjZlTnhsLWYtZFRaWDJBdlNQdGlDRFA4NHI0cEZLMU9JN2t3ZGRDb1BVLWxRVVpEYjZ5TEI1SGZzbnA0aVEwQnVmQk51aFhmcUNGSk83YlFyWHQzb1d1YzVTRmRGbDJpdUFrZGNVa28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "echinacea",
+          "name": "ECHINACEA",
+          "slug": "echinacea",
+          "url": "/drugs/echinacea/"
+        }
+      ]
+    },
+    {
+      "id": "cc58b0cd5e90",
+      "title": "Michaela Filewa – „Insomnia“ - БНР Новини",
+      "published": "2026-12-03T14:45:55+00:00",
+      "sources": [
+        {
+          "name": "БНР Новини",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "cb80fb1a7909",
       "title": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.",
@@ -2054,71 +2139,6 @@
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cc58b0cd5e90",
-      "title": "Michaela Filewa – „Insomnia“ - БНР Новини",
-      "published": "2026-12-03T14:45:55+00:00",
-      "sources": [
-        {
-          "name": "БНР Новини",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "insomnia",
-          "related_drugs": [
-            {
-              "slug": "alprazolamum",
-              "name": "Alprazolamum",
-              "url": "/drugs/alprazolamum/"
-            },
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "clothiapine",
-              "name": "Clothiapine",
-              "url": "/drugs/clothiapine/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "midazolamum",
-              "name": "Midazolamum",
-              "url": "/drugs/midazolamum/"
-            },
-            {
-              "slug": "modafinilum",
-              "name": "Modafinilum",
-              "url": "/drugs/modafinilum/"
-            },
-            {
-              "slug": "oxazepamum",
-              "name": "Oxazepamum",
-              "url": "/drugs/oxazepamum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
             }
           ]
         }
