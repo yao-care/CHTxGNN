@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rotigotinum. 10 vorhergesagte Indikationen."
 permalink: /news/rotigotinum/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Rotigotinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rotigotinum?">
-<strong>Rotigotinum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Rotigotinum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rotigotinum mit de
 <li><strong>Evidenzniveau</strong>: L5</li>
 <li><strong>Vorhergesagte Indikationen (10)</strong>:<ul>
 <li>Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)</li>
-<li>schizophrenia</li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 Schizophrenie</span></li>
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>faciodigitogenital syndrome</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
@@ -42,7 +42,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rotigotinum mit de
 <p><a href="{{ '/drugs/rotigotinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (11)
+
+### [Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [Informat.ro](https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5)
+
+---
+
+### [Thought-Leaders-Übersichtsarbeit: Ein Stoffwechselenzym im Nervenwasser und das Ansprechen nach zwei Wochen könnten therapieresistente Schizophrenie früher erkennbar machen](https://news.google.com/rss/articles/CBMickFVX3lxTE5Pb3dkSkdYWkQxLThHWm1hMjRmLUFCeVluSkZZeFozMUJSNGViT1k0a2k3VkZhc2JiM19xRmd4YUh5NW9QNkJFU3B6YlVvYmpZNUNlTEFUX1RJQnNBSnBQdkNPbkxiZlZGQ1U0UzB2WUYydw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [EurekAlert!](https://news.google.com/rss/articles/CBMickFVX3lxTE5Pb3dkSkdYWkQxLThHWm1hMjRmLUFCeVluSkZZeFozMUJSNGViT1k0a2k3VkZhc2JiM19xRmd4YUh5NW9QNkJFU3B6YlVvYmpZNUNlTEFUX1RJQnNBSnBQdkNPbkxiZlZGQ1U0UzB2WUYydw?oc=5)
+
+---
+
+### [Pfizer Schizophrenie-Medikament](https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5)
+
+---
 
 ### [Alleinerziehend mit einem Sohn mit ADHS: So hat eine Mellerin ihren Alltag neu organisiert](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGo4Z0UweUsxemowNk1CMWpobThPWTdNdDNsam0xUFhMZzZsT0YwR245dDVadXp6S0tzMnR1c1ZHOENvWjN4TzZ4REVCR2ZfQlM5TF9jekR6S0FBcmVaNk1mSDFIczRhZ1gteVg2T2lhdzR1elpGM0dsUDFGZnpWN0tKdHBMSklCMDR5VWZUR0hVWXU4cUdNVm1GNEJkcHpTbHhSdUowRVNOZjMzXzZCR2V3?oc=5)
 
@@ -91,6 +121,16 @@ Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5)
+
+---
+
+### ["No Stigma": Initiative tritt Schizophrenie-Klischees entgegen](https://news.google.com/rss/articles/CBMiP0FVX3lxTE85MnJESXBkMEp6R1JEYm5xZDNhbmJTc0JmYVU0bkwzOGtucy1NVXRhTmFsclljeHk4YlV3QXJoVQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [DWDL](https://news.google.com/rss/articles/CBMiP0FVX3lxTE85MnJESXBkMEp6R1JEYm5xZDNhbmJTc0JmYVU0bkwzOGtucy1NVXRhTmFsclljeHk4YlV3QXJoVQ?oc=5)
 
 ---
 

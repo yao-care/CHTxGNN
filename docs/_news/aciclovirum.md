@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Aciclovirum. 10 vorhergesagte Indikationen."
 permalink: /news/aciclovirum/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Aciclovirum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Aciclovirum?">
-<strong>Aciclovirum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Aciclovirum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Aciclovirum mit de
 <p><a href="{{ '/drugs/aciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (3)
+
+### [Nachtschichtarbeit erhöht Long-Covid-Risiko dramatisch](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGM2SGppcnNpY0x4bjZkUmlITmV0bWFhSmtmZGEwdW1CUkFBMGVpRTBnSFpMVzZhVnh0bUpxdkdLanFWeUgzUmVlT0QzS1phSkxTNklWV1dRM3lkMUg4OUoyTkM2UjRDazFKM0lpOUF2VEx6ZlJfdk9VX1Rqby1ILWJQSkI2cHVnRmNmM2xKVTVaOHo2MEU4T0tMMnM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Long-Covid</span>
+
+<span class="news-basis">Bezug: “Long-Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [BVZ.at](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGM2SGppcnNpY0x4bjZkUmlITmV0bWFhSmtmZGEwdW1CUkFBMGVpRTBnSFpMVzZhVnh0bUpxdkdLanFWeUgzUmVlT0QzS1phSkxTNklWV1dRM3lkMUg4OUoyTkM2UjRDazFKM0lpOUF2VEx6ZlJfdk9VX1Rqby1ILWJQSkI2cHVnRmNmM2xKVTVaOHo2MEU4T0tMMnM?oc=5)
+
+---
+
+### [Studie: Nachtarbeit erhöht Risiko für Long Covid](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1taWRvaTJWalF5a2NReXMzMXk3QlI4d0xQQ2dXTFV3WkhDYnc5YWRBZ1VhTDdoTUUxUHBNYUtNTEtBeEFTRVRSOExLVmdJQW1B?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [science.ORF.at](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1taWRvaTJWalF5a2NReXMzMXk3QlI4d0xQQ2dXTFV3WkhDYnc5YWRBZ1VhTDdoTUUxUHBNYUtNTEtBeEFTRVRSOExLVmdJQW1B?oc=5)
+
+---
 
 ### [Post-Covid und ME/CFS: Warum Betroffene in Marburg lange Wege zur Hilfe haben](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVy1hS1lWTDhTSzJSX01pSGluamJKSllRblNBZm5lanN1Y3ZlYWFBalhUYzVPUWhKNWtuUk5MOXlnYmJ0b0xaNkVodDFGTnJ2MjJPMHFBWjlKN0g0NFFYa0FmaVgzLUpHNmhYbC1IdHVwZERNdkxRTEkySDZ4T00xQmZXZ3RDODFCVEY2NHZXLXhmcXBLR2RLRFlUMFg2SUNBMjNSQi00Y3B2eTJYZXB0NXVHelRSVjNONE1RdXJzMVNwVVpCaHYyaEZTVW1ENmNIbXJGRTVkVUVWLWVseGprbTF5VzhFSXJl?oc=5)
 

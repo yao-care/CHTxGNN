@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency). 1 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency). 2 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vitamin-D-Mangel (obsolete vitamin d deficiency)?">
-<strong>Vitamin-D-Mangel (obsolete vitamin d deficiency)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Vitamin-D-Mangel (obsolete vitamin d deficiency)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Vitamin-D-Mangel�
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5)
+
+2026-12-09
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5)
+
+---
 
 ### [Schwedische Studie zu Vitamin-D-Mangel: Der Zeitpunkt der Blutabnahme ist entscheidend](https://news.google.com/rss/articles/CBMigAJBVV95cUxPOS1ENGhsckdRVDhDc3FLNmhtaktYN3ZHTnVXZzVnajQxQnd4NnlxalR0UUt3Yi1IWmpqY0c1LUtKYUdFNllWdUM1MFhncm9fVWwyYkwtSHM1aWREZjI4MXRoRExNQXg4dEtZQUF0a0hLV0Q0dVZGUGJ3NUxWWWRvY19xVEhLbWl6X2kwdU5nVWZhRkViV2VVYVFvLU1oazBFWVY3YWpGZERNbkZ2S0ZDeEJOQ0I0dFZtRUJkWDVpRzdhTDVUaUxTeWZNeVh0ZFUxU0R5aFhxQ240aktHNFpXLXlsYmtKWjZBV1BQQ0lwM2FJblRrQ2V6bXg5QzRySWpD?oc=5)
 

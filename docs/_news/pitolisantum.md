@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pitolisantum. 3 vorhergesagte Indikationen."
 permalink: /news/pitolisantum/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Pitolisantum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pitolisantum?">
-<strong>Pitolisantum</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Pitolisantum</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pitolisantum mit d
 <p><a href="{{ '/drugs/pitolisantum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (12)
+
+### [Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Schlafstörungen</span> <span class="news-indication-tag">Vitamin-D-Mangel</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5)
+
+---
+
+### [Fast jeder zweite Schüler klagt über Schlafstörungen - Apotheke Adhoc](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXVoVnZ4UUxFUWRVTjhydW9pRVJOaXJaMkp4RWJEYnR2aGFUbnFmSjhFMkVQbk1FOXltSjJ6WnQ2MnZtbHN5ZnpSQUtWd25qU3V4NE84YW1COVV0cDhOc09IZjZKWEladFhxcHpZUXc1aG1qcGU0YnllZ2t5bTFKSU1UMW0xc0ZxZTdhblA3c0VuQW8wUUo4UDl1U1JMdEdrQ3ZPT09hcTZwVVZTZnlnTkFKdms?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
+
+Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXVoVnZ4UUxFUWRVTjhydW9pRVJOaXJaMkp4RWJEYnR2aGFUbnFmSjhFMkVQbk1FOXltSjJ6WnQ2MnZtbHN5ZnpSQUtWd25qU3V4NE84YW1COVV0cDhOc09IZjZKWEladFhxcHpZUXc1aG1qcGU0YnllZ2t5bTFKSU1UMW0xc0ZxZTdhblA3c0VuQW8wUUo4UDl1U1JMdEdrQ3ZPT09hcTZwVVZTZnlnTkFKdms?oc=5)
+
+---
 
 ### [Alleinerziehend mit einem Sohn mit ADHS: So hat eine Mellerin ihren Alltag neu organisiert](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGo4Z0UweUsxemowNk1CMWpobThPWTdNdDNsam0xUFhMZzZsT0YwR245dDVadXp6S0tzMnR1c1ZHOENvWjN4TzZ4REVCR2ZfQlM5TF9jekR6S0FBcmVaNk1mSDFIczRhZ1gteVg2T2lhdzR1elpGM0dsUDFGZnpWN0tKdHBMSklCMDR5VWZUR0hVWXU4cUdNVm1GNEJkcHpTbHhSdUowRVNOZjMzXzZCR2V3?oc=5)
 

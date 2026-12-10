@@ -27,12 +27,12 @@
     {
       "url": "/news/aciclovirum/",
       "title": "Nachrichten zu Aciclovirum",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nachrichten zu Post-Covid (sequela of covid-19)",
-      "count": 1
+      "title": "Nachrichten zu Long-Covid (sequela of covid-19)",
+      "count": 3
     }
   ],
   "/drugs/adalimumabum/": [
@@ -75,12 +75,12 @@
     {
       "url": "/news/alprazolamum/",
       "title": "Nachrichten zu Alprazolamum",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/insomnia/",
-      "title": "Nachrichten zu insomnia",
-      "count": 2
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 4
     }
   ],
   "/drugs/ambrisentanum/": [
@@ -247,6 +247,18 @@
       "count": 1
     }
   ],
+  "/drugs/bromocriptinum/": [
+    {
+      "url": "/news/bromocriptinum/",
+      "title": "Nachrichten zu Bromocriptinum",
+      "count": 4
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nachrichten zu Schizophrenie (schizophrenia)",
+      "count": 4
+    }
+  ],
   "/drugs/cabergolinum/": [
     {
       "url": "/news/cabergolinum/",
@@ -275,6 +287,11 @@
     {
       "url": "/news/calcipotriol/",
       "title": "Nachrichten zu Calcipotriol",
+      "count": 6
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Nachrichten zu Schuppenflechte (psoriasis)",
       "count": 3
     },
     {
@@ -287,12 +304,12 @@
     {
       "url": "/news/calcitriolum/",
       "title": "Nachrichten zu Calcitriolum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
       "title": "Nachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/caplacizumabum/": [
@@ -311,12 +328,12 @@
     {
       "url": "/news/chlordiazepoxide/",
       "title": "Nachrichten zu Chlordiazepoxide",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/insomnia/",
-      "title": "Nachrichten zu insomnia",
-      "count": 2
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 4
     }
   ],
   "/drugs/chlorthalidone/": [
@@ -383,12 +400,12 @@
     {
       "url": "/news/clothiapine/",
       "title": "Nachrichten zu Clothiapine",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/insomnia/",
-      "title": "Nachrichten zu insomnia",
-      "count": 2
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 4
     }
   ],
   "/drugs/clotrimazolum/": [
@@ -496,7 +513,7 @@
     {
       "url": "/news/diazepamum/",
       "title": "Nachrichten zu Diazepamum",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -505,8 +522,8 @@
     },
     {
       "url": "/news/insomnia/",
-      "title": "Nachrichten zu insomnia",
-      "count": 2
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 4
     }
   ],
   "/drugs/diazoxidum/": [
@@ -730,12 +747,12 @@
     {
       "url": "/news/famciclovirum/",
       "title": "Nachrichten zu Famciclovirum",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nachrichten zu Post-Covid (sequela of covid-19)",
-      "count": 1
+      "title": "Nachrichten zu Long-Covid (sequela of covid-19)",
+      "count": 3
     }
   ],
   "/drugs/finasteridum/": [
@@ -766,12 +783,12 @@
     {
       "url": "/news/galantaminum/",
       "title": "Nachrichten zu Galantaminum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/glecaprevir/": [
@@ -812,7 +829,12 @@
     {
       "url": "/news/golimumabum/",
       "title": "Nachrichten zu Golimumabum",
-      "count": 2
+      "count": 5
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Nachrichten zu Schuppenflechte (psoriasis)",
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
@@ -1050,7 +1072,12 @@
     {
       "url": "/news/methotrexatum/",
       "title": "Nachrichten zu Methotrexatum",
-      "count": 4
+      "count": 7
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Nachrichten zu Schuppenflechte (psoriasis)",
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
@@ -1067,12 +1094,12 @@
     {
       "url": "/news/midazolamum/",
       "title": "Nachrichten zu Midazolamum",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/insomnia/",
-      "title": "Nachrichten zu insomnia",
-      "count": 2
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 4
     }
   ],
   "/drugs/minocyclinum/": [
@@ -1103,12 +1130,12 @@
     {
       "url": "/news/modafinilum/",
       "title": "Nachrichten zu Modafinilum",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
-      "title": "Nachrichten zu insomnia",
-      "count": 2
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 4
     },
     {
       "url": "/news/narcolepsy/",
@@ -1138,6 +1165,18 @@
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 5
+    }
+  ],
+  "/drugs/natalizumabum/": [
+    {
+      "url": "/news/natalizumabum/",
+      "title": "Nachrichten zu Natalizumabum",
+      "count": 3
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Nachrichten zu Schuppenflechte (psoriasis)",
+      "count": 3
     }
   ],
   "/drugs/nevirapinum/": [
@@ -1228,12 +1267,12 @@
     {
       "url": "/news/oxazepamum/",
       "title": "Nachrichten zu Oxazepamum",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/insomnia/",
-      "title": "Nachrichten zu insomnia",
-      "count": 2
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 4
     }
   ],
   "/drugs/oxcarbazepinum/": [
@@ -1351,7 +1390,7 @@
     {
       "url": "/news/pitolisantum/",
       "title": "Nachrichten zu Pitolisantum",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1360,8 +1399,8 @@
     },
     {
       "url": "/news/insomnia/",
-      "title": "Nachrichten zu insomnia",
-      "count": 2
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 4
     },
     {
       "url": "/news/narcolepsy/",
@@ -1385,12 +1424,17 @@
     {
       "url": "/news/pramipexolum/",
       "title": "Nachrichten zu Pramipexolum",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
       "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nachrichten zu Schizophrenie (schizophrenia)",
+      "count": 4
     }
   ],
   "/drugs/prasugrelum/": [
@@ -1532,6 +1576,11 @@
     {
       "url": "/news/risankizumabum/",
       "title": "Nachrichten zu Risankizumabum",
+      "count": 6
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Nachrichten zu Schuppenflechte (psoriasis)",
       "count": 3
     },
     {
@@ -1549,12 +1598,12 @@
     {
       "url": "/news/rivastigminum/",
       "title": "Nachrichten zu Rivastigminum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
@@ -1566,12 +1615,17 @@
     {
       "url": "/news/ropinirolum/",
       "title": "Nachrichten zu Ropinirolum",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
       "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nachrichten zu Schizophrenie (schizophrenia)",
+      "count": 4
     }
   ],
   "/drugs/rosuvastatinum/": [
@@ -1590,12 +1644,17 @@
     {
       "url": "/news/rotigotinum/",
       "title": "Nachrichten zu Rotigotinum",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
       "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nachrichten zu Schizophrenie (schizophrenia)",
+      "count": 4
     }
   ],
   "/drugs/ruxolitinibum/": [
@@ -1976,24 +2035,29 @@
     {
       "url": "/news/tryptophan/",
       "title": "Nachrichten zu Tryptophan",
-      "count": 6
+      "count": 8
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 4
-    },
-    {
-      "url": "/news/insomnia/",
-      "title": "Nachrichten zu insomnia",
-      "count": 2
     }
   ],
   "/drugs/upadacitinibum/": [
     {
       "url": "/news/upadacitinibum/",
       "title": "Nachrichten zu Upadacitinibum",
-      "count": 2
+      "count": 5
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Nachrichten zu Schuppenflechte (psoriasis)",
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
@@ -2005,6 +2069,11 @@
     {
       "url": "/news/ustekinumabum/",
       "title": "Nachrichten zu Ustekinumabum",
+      "count": 6
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Nachrichten zu Schuppenflechte (psoriasis)",
       "count": 3
     },
     {

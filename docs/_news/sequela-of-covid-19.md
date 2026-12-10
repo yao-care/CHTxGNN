@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Post-Covid (sequela of covid-19)"
+title: "Nachrichten zu Long-Covid (sequela of covid-19)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Post-Covid (sequela of covid-19). 1 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Long-Covid (sequela of covid-19). 3 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
-# Nachrichten zu Post-Covid (sequela of covid-19)
+# Nachrichten zu Long-Covid (sequela of covid-19)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Post-Covid (sequela of covid-19)?">
-<strong>Post-Covid (sequela of covid-19)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Long-Covid (sequela of covid-19)?">
+<strong>Long-Covid (sequela of covid-19)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Post-Covid“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long-Covid“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Post-Covid“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (3)
+
+### [Nachtschichtarbeit erhöht Long-Covid-Risiko dramatisch](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGM2SGppcnNpY0x4bjZkUmlITmV0bWFhSmtmZGEwdW1CUkFBMGVpRTBnSFpMVzZhVnh0bUpxdkdLanFWeUgzUmVlT0QzS1phSkxTNklWV1dRM3lkMUg4OUoyTkM2UjRDazFKM0lpOUF2VEx6ZlJfdk9VX1Rqby1ILWJQSkI2cHVnRmNmM2xKVTVaOHo2MEU4T0tMMnM?oc=5)
+
+2026-12-09
+
+Quelle: [BVZ.at](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGM2SGppcnNpY0x4bjZkUmlITmV0bWFhSmtmZGEwdW1CUkFBMGVpRTBnSFpMVzZhVnh0bUpxdkdLanFWeUgzUmVlT0QzS1phSkxTNklWV1dRM3lkMUg4OUoyTkM2UjRDazFKM0lpOUF2VEx6ZlJfdk9VX1Rqby1ILWJQSkI2cHVnRmNmM2xKVTVaOHo2MEU4T0tMMnM?oc=5)
+
+---
+
+### [Studie: Nachtarbeit erhöht Risiko für Long Covid](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1taWRvaTJWalF5a2NReXMzMXk3QlI4d0xQQ2dXTFV3WkhDYnc5YWRBZ1VhTDdoTUUxUHBNYUtNTEtBeEFTRVRSOExLVmdJQW1B?oc=5)
+
+2026-12-08
+
+Quelle: [science.ORF.at](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1taWRvaTJWalF5a2NReXMzMXk3QlI4d0xQQ2dXTFV3WkhDYnc5YWRBZ1VhTDdoTUUxUHBNYUtNTEtBeEFTRVRSOExLVmdJQW1B?oc=5)
+
+---
 
 ### [Post-Covid und ME/CFS: Warum Betroffene in Marburg lange Wege zur Hilfe haben](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVy1hS1lWTDhTSzJSX01pSGluamJKSllRblNBZm5lanN1Y3ZlYWFBalhUYzVPUWhKNWtuUk5MOXlnYmJ0b0xaNkVodDFGTnJ2MjJPMHFBWjlKN0g0NFFYa0FmaVgzLUpHNmhYbC1IdHVwZERNdkxRTEkySDZ4T00xQmZXZ3RDODFCVEY2NHZXLXhmcXBLR2RLRFlUMFg2SUNBMjNSQi00Y3B2eTJYZXB0NXVHelRSVjNONE1RdXJzMVNwVVpCaHYyaEZTVW1ENmNIbXJGRTVkVUVWLWVseGprbTF5VzhFSXJl?oc=5)
 
