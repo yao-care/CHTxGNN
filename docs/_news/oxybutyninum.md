@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Oxybutyninum. 3 vorhergesagte Indikationen."
 permalink: /news/oxybutyninum/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Oxybutyninum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Oxybutyninum?">
-<strong>Oxybutyninum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Oxybutyninum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Oxybutyninum mit d
 <p><a href="{{ '/drugs/oxybutyninum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Restless Legs: Warum der Eisenwert wichtig ist](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Restless Legs</span>
+
+<span class="news-basis">Bezug: “Restless Legs” → vorhergesagte Indikation „Restless-Legs-Syndrom (restless legs syndrome)“ (L5)</span>
+
+Quelle: [24vita.de](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5)
+
+---
 
 ### [Neu im Shop: Mini-Buch "Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern"](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5)
 

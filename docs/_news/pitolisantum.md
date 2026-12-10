@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pitolisantum?">
-<strong>Pitolisantum</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Pitolisantum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pitolisantum mit d
 <p><a href="{{ '/drugs/pitolisantum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (13)
+
+### [Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen - der Freitag](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDZ4bWpmRVhvZnIzVHZiTHJITG1IVHM5X0cxQUtVN2FocVRLR0ktekptODRNZ0VKY0VrV3hJMTlMbWJWNDVWenpCTXpJSndOQ1g4bzhPLVNQTFc1RTJVT2ZKbzJjemV4VV8zYUdMVE43T0ZyRVhXME1rTHJFN3JaTVBuMUIzalF0UGlCSUw2ZFh1SmNlMXhOZmI4NklLMXBXRzNsNnBSNkxxOE5BRllqSF9wZjNIMklZdURn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
+
+Quelle: [der Freitag](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDZ4bWpmRVhvZnIzVHZiTHJITG1IVHM5X0cxQUtVN2FocVRLR0ktekptODRNZ0VKY0VrV3hJMTlMbWJWNDVWenpCTXpJSndOQ1g4bzhPLVNQTFc1RTJVT2ZKbzJjemV4VV8zYUdMVE43T0ZyRVhXME1rTHJFN3JaTVBuMUIzalF0UGlCSUw2ZFh1SmNlMXhOZmI4NklLMXBXRzNsNnBSNkxxOE5BRllqSF9wZjNIMklZdURn?oc=5)
+
+---
 
 ### [Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5)
 

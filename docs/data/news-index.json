@@ -1,7 +1,671 @@
 {
-  "generated": "2026-12-10T10:52:44.171269+00:00",
-  "count": 135,
+  "generated": "2026-12-10T23:29:36.306503+00:00",
+  "count": 141,
   "news": [
+    {
+      "id": "8f600ac456fe",
+      "title": "Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen - der Freitag",
+      "published": "2026-12-10T16:37:00+00:00",
+      "sources": [
+        {
+          "name": "der Freitag",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDZ4bWpmRVhvZnIzVHZiTHJITG1IVHM5X0cxQUtVN2FocVRLR0ktekptODRNZ0VKY0VrV3hJMTlMbWJWNDVWenpCTXpJSndOQ1g4bzhPLVNQTFc1RTJVT2ZKbzJjemV4VV8zYUdMVE43T0ZyRVhXME1rTHJFN3JaTVBuMUIzalF0UGlCSUw2ZFh1SmNlMXhOZmI4NklLMXBXRzNsNnBSNkxxOE5BRllqSF9wZjNIMklZdURn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fb5456746fb",
+      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie",
+      "published": "2026-12-10T15:25:00+00:00",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7015852ccb8c",
+      "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft",
+      "published": "2026-12-09T20:31:48+00:00",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlsM0F4ZXZJTkFDLW9GeTlVeUI1X0xhUHFldExUSWU1QmdjVGxyTkZEXzAzakV3LUgzSHVKeDFSbHhNUlYydDVPOHFsZ1JNY1FVRzhvLVpJNEllY3Y3VHpuNmttaUFWc1g0M2JVbi00d3UydERxaUpPOXpqZFdTcDVlU1puekVGajdPQWZWTGtyeFZiZEgxcmZtNGllVFMy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "Reizdarm",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            },
+            {
+              "slug": "tropicamidum",
+              "name": "Tropicamidum",
+              "url": "/drugs/tropicamidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb80fb1a7909",
+      "title": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.",
+      "published": "2026-12-09T18:10:01+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "Vitamin-D-Mangel",
+          "related_drugs": [
+            {
+              "slug": "calcitriolum",
+              "name": "Calcitriolum",
+              "url": "/drugs/calcitriolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f20c6c8f57fe",
+      "title": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer - Pharmazeutische Zeitung",
+      "published": "2026-12-09T09:30:00+00:00",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNGVVZ0WUJndlhGaWlBcFdIcmdWV2hkM2xteVZqaTRheDRoZ1R0NjNyYzVQRHZJVzFwZFhTYlRSZFJLWnFOVjdYWHZWaEp0dU1IWXJNUlJFRXRLc2VpWWx4MUtuUDJ0QW15OWJ2Z0FMVXdoMG12SG5sMGl6UUtMOUdhNTljTmhRM3lvLXpyYWxYTHNpXzFjRkpyZU9fOGE0UWJNU2wxYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b871664cf3f4",
+      "title": "Restless Legs: Warum der Eisenwert wichtig ist",
+      "published": "2026-12-09T05:45:00+00:00",
+      "sources": [
+        {
+          "name": "24vita.de",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless Legs",
+          "related_drugs": [
+            {
+              "slug": "atomoxetinum",
+              "name": "Atomoxetinum",
+              "url": "/drugs/atomoxetinum/"
+            },
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            },
+            {
+              "slug": "clonazepamum",
+              "name": "Clonazepamum",
+              "url": "/drugs/clonazepamum/"
+            },
+            {
+              "slug": "guanfacinum",
+              "name": "Guanfacinum",
+              "url": "/drugs/guanfacinum/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "oxcarbazepinum",
+              "name": "Oxcarbazepinum",
+              "url": "/drugs/oxcarbazepinum/"
+            },
+            {
+              "slug": "oxybutyninum",
+              "name": "Oxybutyninum",
+              "url": "/drugs/oxybutyninum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68d8b8983b41",
+      "title": "Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan",
+      "published": "2026-12-09T05:33:11+00:00",
+      "sources": [
+        {
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptinum",
+              "name": "Bromocriptinum",
+              "url": "/drugs/bromocriptinum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e71c4f183ef",
+      "title": "Nachtschichtarbeit erhöht Long-Covid-Risiko dramatisch",
+      "published": "2026-12-09T03:23:38+00:00",
+      "sources": [
+        {
+          "name": "BVZ.at",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGM2SGppcnNpY0x4bjZkUmlITmV0bWFhSmtmZGEwdW1CUkFBMGVpRTBnSFpMVzZhVnh0bUpxdkdLanFWeUgzUmVlT0QzS1phSkxTNklWV1dRM3lkMUg4OUoyTkM2UjRDazFKM0lpOUF2VEx6ZlJfdk9VX1Rqby1ILWJQSkI2cHVnRmNmM2xKVTVaOHo2MEU4T0tMMnM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac59a2b5265a",
+      "title": "Thought-Leaders-Übersichtsarbeit: Ein Stoffwechselenzym im Nervenwasser und das Ansprechen nach zwei Wochen könnten therapieresistente Schizophrenie früher erkennbar machen",
+      "published": "2026-12-08T06:39:57+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Pb3dkSkdYWkQxLThHWm1hMjRmLUFCeVluSkZZeFozMUJSNGViT1k0a2k3VkZhc2JiM19xRmd4YUh5NW9QNkJFU3B6YlVvYmpZNUNlTEFUX1RJQnNBSnBQdkNPbkxiZlZGQ1U0UzB2WUYydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptinum",
+              "name": "Bromocriptinum",
+              "url": "/drugs/bromocriptinum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d04192819003",
+      "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute",
+      "published": "2026-12-08T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "echinacea",
+          "name": "ECHINACEA",
+          "slug": "echinacea",
+          "url": "/drugs/echinacea/"
+        }
+      ]
+    },
+    {
+      "id": "4620be295e2c",
+      "title": "Durchbruch für die therapeutische Krebsimpfung beim malignen Melanom - Ärzte Zeitung",
+      "published": "2026-12-08T03:09:22+00:00",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObkptc21kWmxjekYxQlFLWTZiak1IUXk4eUdBcXFqQzRqQkFvcFR0Uk4yUGg2eXVkYjhQTV9xY2JLT2NSRzRfbEYzSkcyVGstQnFiY3JobWowSDktZTZQc0dxbEx6X29EcHRENnFzb2hmVkdWbjh3cW9mOUxTclFvLUR6TExfRDUxWGFyS3dlR1dvU3lUVVJnajNCbXF1WVF2dlNXczJnUGg2UnIySzFwNjlBV1lvdHZCelE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c874d056b78a",
+      "title": "Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen - Frankfurter Rundschau",
+      "published": "2026-12-07T09:22:00+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "Reizdarm",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            },
+            {
+              "slug": "tropicamidum",
+              "name": "Tropicamidum",
+              "url": "/drugs/tropicamidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee5f42f610d6",
+      "title": "Pfizer Schizophrenie-Medikament",
+      "published": "2026-12-07T04:16:16+00:00",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptinum",
+              "name": "Bromocriptinum",
+              "url": "/drugs/bromocriptinum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3e5836dfb4e",
+      "title": "Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann",
+      "published": "2026-12-06T19:00:41+00:00",
+      "sources": [
+        {
+          "name": "n-tv.de",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless-Legs-Syndrom",
+          "related_drugs": [
+            {
+              "slug": "atomoxetinum",
+              "name": "Atomoxetinum",
+              "url": "/drugs/atomoxetinum/"
+            },
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            },
+            {
+              "slug": "clonazepamum",
+              "name": "Clonazepamum",
+              "url": "/drugs/clonazepamum/"
+            },
+            {
+              "slug": "guanfacinum",
+              "name": "Guanfacinum",
+              "url": "/drugs/guanfacinum/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "oxcarbazepinum",
+              "name": "Oxcarbazepinum",
+              "url": "/drugs/oxcarbazepinum/"
+            },
+            {
+              "slug": "oxybutyninum",
+              "name": "Oxybutyninum",
+              "url": "/drugs/oxybutyninum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dde9ee0673b6",
+      "title": "ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik",
+      "published": "2026-12-05T01:15:28+00:00",
+      "sources": [
+        {
+          "name": "Aerzteblatt.de",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a21199c9fe04",
+      "title": "Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit - Aargauer Zeitung",
+      "published": "2026-12-04T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Aargauer Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc3hPRWVRNUJJVktHQzdxWDdNNEN4MEl1YUlhbjJkTzBJQWJCN2o0cnlPMGs0SHBEYXY5RnZWemROV1VJemIxdUZqNW5rM3FxdF9GenBMZmg0NUhJM2pSR3FOYzBUOFhQbWZDOXQ0SjB2T0xoYWcxSXlScWt1VEszNk40eVZ0SFgwamZlM3czdkwzcUFuNkVOSFhob2NjcUpUX0szN1FWRDVPZ3ZRQ0xPRDdKSFdUdWZSemx6amNVUVozTUNyNTdCMlJFRjRJUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myelitis",
+          "keyword": "Rückenmarksentzündung",
+          "related_drugs": [
+            {
+              "slug": "entacaponum",
+              "name": "Entacaponum",
+              "url": "/drugs/entacaponum/"
+            },
+            {
+              "slug": "rasagilinum",
+              "name": "Rasagilinum",
+              "url": "/drugs/rasagilinum/"
+            },
+            {
+              "slug": "safinamidum",
+              "name": "Safinamidum",
+              "url": "/drugs/safinamidum/"
+            },
+            {
+              "slug": "tolcaponum",
+              "name": "Tolcaponum",
+              "url": "/drugs/tolcaponum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "0fff7a478473",
       "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Aargauer Zeitung",
@@ -88,83 +752,6 @@
       ]
     },
     {
-      "id": "cb80fb1a7909",
-      "title": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.",
-      "published": "2026-12-09T18:10:01+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "Schlafstörungen",
-          "related_drugs": [
-            {
-              "slug": "alprazolamum",
-              "name": "Alprazolamum",
-              "url": "/drugs/alprazolamum/"
-            },
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "clothiapine",
-              "name": "Clothiapine",
-              "url": "/drugs/clothiapine/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "midazolamum",
-              "name": "Midazolamum",
-              "url": "/drugs/midazolamum/"
-            },
-            {
-              "slug": "modafinilum",
-              "name": "Modafinilum",
-              "url": "/drugs/modafinilum/"
-            },
-            {
-              "slug": "oxazepamum",
-              "name": "Oxazepamum",
-              "url": "/drugs/oxazepamum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "obsolete vitamin d deficiency",
-          "keyword": "Vitamin-D-Mangel",
-          "related_drugs": [
-            {
-              "slug": "calcitriolum",
-              "name": "Calcitriolum",
-              "url": "/drugs/calcitriolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "94b5eb6e53ac",
       "title": "Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist - WP | Westfalenpost",
       "published": "2026-12-09T15:00:00+00:00",
@@ -184,95 +771,6 @@
               "slug": "natalizumabum",
               "name": "Natalizumabum",
               "url": "/drugs/natalizumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f20c6c8f57fe",
-      "title": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer - Pharmazeutische Zeitung",
-      "published": "2026-12-09T09:30:00+00:00",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNGVVZ0WUJndlhGaWlBcFdIcmdWV2hkM2xteVZqaTRheDRoZ1R0NjNyYzVQRHZJVzFwZFhTYlRSZFJLWnFOVjdYWHZWaEp0dU1IWXJNUlJFRXRLc2VpWWx4MUtuUDJ0QW15OWJ2Z0FMVXdoMG12SG5sMGl6UUtMOUdhNTljTmhRM3lvLXpyYWxYTHNpXzFjRkpyZU9fOGE0UWJNU2wxYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Alzheimer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "68d8b8983b41",
-      "title": "Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan",
-      "published": "2026-12-09T05:33:11+00:00",
-      "sources": [
-        {
-          "name": "Informat.ro",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "Schizophrenie",
-          "related_drugs": [
-            {
-              "slug": "bromocriptinum",
-              "name": "Bromocriptinum",
-              "url": "/drugs/bromocriptinum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2e71c4f183ef",
-      "title": "Nachtschichtarbeit erhöht Long-Covid-Risiko dramatisch",
-      "published": "2026-12-09T03:23:38+00:00",
-      "sources": [
-        {
-          "name": "BVZ.at",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGM2SGppcnNpY0x4bjZkUmlITmV0bWFhSmtmZGEwdW1CUkFBMGVpRTBnSFpMVzZhVnh0bUpxdkdLanFWeUgzUmVlT0QzS1phSkxTNklWV1dRM3lkMUg4OUoyTkM2UjRDazFKM0lpOUF2VEx6ZlJfdk9VX1Rqby1ILWJQSkI2cHVnRmNmM2xKVTVaOHo2MEU4T0tMMnM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long-Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
             }
           ]
         }
@@ -399,66 +897,6 @@
       ]
     },
     {
-      "id": "ac59a2b5265a",
-      "title": "Thought-Leaders-Übersichtsarbeit: Ein Stoffwechselenzym im Nervenwasser und das Ansprechen nach zwei Wochen könnten therapieresistente Schizophrenie früher erkennbar machen",
-      "published": "2026-12-08T06:39:57+00:00",
-      "sources": [
-        {
-          "name": "EurekAlert!",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Pb3dkSkdYWkQxLThHWm1hMjRmLUFCeVluSkZZeFozMUJSNGViT1k0a2k3VkZhc2JiM19xRmd4YUh5NW9QNkJFU3B6YlVvYmpZNUNlTEFUX1RJQnNBSnBQdkNPbkxiZlZGQ1U0UzB2WUYydw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "Schizophrenie",
-          "related_drugs": [
-            {
-              "slug": "bromocriptinum",
-              "name": "Bromocriptinum",
-              "url": "/drugs/bromocriptinum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d04192819003",
-      "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute",
-      "published": "2026-12-08T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "Schweiz heute",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "echinacea",
-          "name": "ECHINACEA",
-          "slug": "echinacea",
-          "url": "/drugs/echinacea/"
-        }
-      ]
-    },
-    {
       "id": "cf99ad486275",
       "title": "Takeda-Aktie: FDA prüft Zasocitinib gegen Schuppenflechte",
       "published": "2026-12-07T15:37:23+00:00",
@@ -478,46 +916,6 @@
               "slug": "natalizumabum",
               "name": "Natalizumabum",
               "url": "/drugs/natalizumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ee5f42f610d6",
-      "title": "Pfizer Schizophrenie-Medikament",
-      "published": "2026-12-07T04:16:16+00:00",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "Schizophrenie",
-          "related_drugs": [
-            {
-              "slug": "bromocriptinum",
-              "name": "Bromocriptinum",
-              "url": "/drugs/bromocriptinum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
             }
           ]
         }
@@ -2768,46 +3166,6 @@
       ]
     },
     {
-      "id": "c874d056b78a",
-      "title": "Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen - Frankfurter Rundschau",
-      "published": "2026-12-07T09:22:00+00:00",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "irritable bowel syndrome",
-          "keyword": "Reizdarm",
-          "related_drugs": [
-            {
-              "slug": "amylmetacresol",
-              "name": "Amylmetacresol",
-              "url": "/drugs/amylmetacresol/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "CISATRACURIUM",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            },
-            {
-              "slug": "tropicamidum",
-              "name": "Tropicamidum",
-              "url": "/drugs/tropicamidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4d20a9c013fe",
       "title": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\"",
       "published": "2026-12-07T05:00:00+00:00",
@@ -2862,121 +3220,6 @@
               "slug": "tryptophan",
               "name": "Tryptophan",
               "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e3e5836dfb4e",
-      "title": "Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann",
-      "published": "2026-12-06T19:00:41+00:00",
-      "sources": [
-        {
-          "name": "n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "Restless-Legs-Syndrom",
-          "related_drugs": [
-            {
-              "slug": "atomoxetinum",
-              "name": "Atomoxetinum",
-              "url": "/drugs/atomoxetinum/"
-            },
-            {
-              "slug": "clobazamum",
-              "name": "Clobazamum",
-              "url": "/drugs/clobazamum/"
-            },
-            {
-              "slug": "clonazepamum",
-              "name": "Clonazepamum",
-              "url": "/drugs/clonazepamum/"
-            },
-            {
-              "slug": "guanfacinum",
-              "name": "Guanfacinum",
-              "url": "/drugs/guanfacinum/"
-            },
-            {
-              "slug": "morphinum",
-              "name": "Morphinum",
-              "url": "/drugs/morphinum/"
-            },
-            {
-              "slug": "oxcarbazepinum",
-              "name": "Oxcarbazepinum",
-              "url": "/drugs/oxcarbazepinum/"
-            },
-            {
-              "slug": "oxybutyninum",
-              "name": "Oxybutyninum",
-              "url": "/drugs/oxybutyninum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dde9ee0673b6",
-      "title": "ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik",
-      "published": "2026-12-05T01:15:28+00:00",
-      "sources": [
-        {
-          "name": "Aerzteblatt.de",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }

@@ -75,12 +75,12 @@
     {
       "url": "/news/alprazolamum/",
       "title": "Nachrichten zu Alprazolamum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/ambrisentanum/": [
@@ -111,24 +111,24 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Nachrichten zu Amylmetacresol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/atomoxetinum/": [
     {
       "url": "/news/atomoxetinum/",
       "title": "Nachrichten zu Atomoxetinum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/atorvastatinum/": [
@@ -324,16 +324,23 @@
       "count": 1
     }
   ],
+  "/drugs/carfilzomibum/": [
+    {
+      "url": "/news/melanoma/",
+      "title": "Nachrichten zu Melanom (melanoma)",
+      "count": 1
+    }
+  ],
   "/drugs/chlordiazepoxide/": [
     {
       "url": "/news/chlordiazepoxide/",
       "title": "Nachrichten zu Chlordiazepoxide",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/chlorthalidone/": [
@@ -352,12 +359,12 @@
     {
       "url": "/news/cisatracurium/",
       "title": "Nachrichten zu CISATRACURIUM",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/clindamycinum/": [
@@ -376,36 +383,36 @@
     {
       "url": "/news/clobazamum/",
       "title": "Nachrichten zu Clobazamum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/clonazepamum/": [
     {
       "url": "/news/clonazepamum/",
       "title": "Nachrichten zu Clonazepamum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/clothiapine/": [
     {
       "url": "/news/clothiapine/",
       "title": "Nachrichten zu Clothiapine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/clotrimazolum/": [
@@ -509,11 +516,23 @@
       "count": 1
     }
   ],
+  "/drugs/desvenlafaxinum/": [
+    {
+      "url": "/news/desvenlafaxinum/",
+      "title": "Nachrichten zu Desvenlafaxinum",
+      "count": 1
+    },
+    {
+      "url": "/news/depression/",
+      "title": "Nachrichten zu depression",
+      "count": 1
+    }
+  ],
   "/drugs/diazepamum/": [
     {
       "url": "/news/diazepamum/",
       "title": "Nachrichten zu Diazepamum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -523,7 +542,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/diazoxidum/": [
@@ -667,16 +686,16 @@
     {
       "url": "/news/entacaponum/",
       "title": "Nachrichten zu Entacaponum",
+      "count": 3
+    },
+    {
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 2
     },
     {
       "url": "/news/lewy-body-dementia/",
       "title": "Nachrichten zu Lewy-Körperchen-Demenz (lewy body dementia)",
-      "count": 1
-    },
-    {
-      "url": "/news/myelitis/",
-      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 1
     }
   ],
@@ -846,7 +865,7 @@
     {
       "url": "/news/guanfacinum/",
       "title": "Nachrichten zu Guanfacinum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -856,7 +875,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/idelalisibum/": [
@@ -897,6 +916,18 @@
     {
       "url": "/news/liposarcoma/",
       "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
+    }
+  ],
+  "/drugs/ipilimumabum/": [
+    {
+      "url": "/news/ipilimumabum/",
+      "title": "Nachrichten zu Ipilimumabum",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nachrichten zu Melanom (melanoma)",
       "count": 1
     }
   ],
@@ -993,12 +1024,12 @@
     {
       "url": "/news/levodopa/",
       "title": "Nachrichten zu Levodopa",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/levonorgestrelum/": [
@@ -1094,12 +1125,12 @@
     {
       "url": "/news/midazolamum/",
       "title": "Nachrichten zu Midazolamum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/minocyclinum/": [
@@ -1130,12 +1161,12 @@
     {
       "url": "/news/modafinilum/",
       "title": "Nachrichten zu Modafinilum",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/narcolepsy/",
@@ -1147,12 +1178,12 @@
     {
       "url": "/news/morphinum/",
       "title": "Nachrichten zu Morphinum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/moxonidinum/": [
@@ -1267,36 +1298,36 @@
     {
       "url": "/news/oxazepamum/",
       "title": "Nachrichten zu Oxazepamum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/oxcarbazepinum/": [
     {
       "url": "/news/oxcarbazepinum/",
       "title": "Nachrichten zu Oxcarbazepinum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/oxybutyninum/": [
     {
       "url": "/news/oxybutyninum/",
       "title": "Nachrichten zu Oxybutyninum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/panobinostatum/": [
@@ -1338,6 +1369,18 @@
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 2
+    }
+  ],
+  "/drugs/pembrolizumabum/": [
+    {
+      "url": "/news/pembrolizumabum/",
+      "title": "Nachrichten zu Pembrolizumabum",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nachrichten zu Melanom (melanoma)",
+      "count": 1
     }
   ],
   "/drugs/pibrentasvir/": [
@@ -1390,7 +1433,7 @@
     {
       "url": "/news/pitolisantum/",
       "title": "Nachrichten zu Pitolisantum",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1400,7 +1443,7 @@
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/narcolepsy/",
@@ -1499,12 +1542,12 @@
     {
       "url": "/news/rasagilinum/",
       "title": "Nachrichten zu Rasagilinum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/myelitis/",
       "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/reboxetinum/": [
@@ -1673,12 +1716,12 @@
     {
       "url": "/news/safinamidum/",
       "title": "Nachrichten zu Safinamidum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/myelitis/",
       "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/salbutamolum/": [
@@ -1772,12 +1815,12 @@
     {
       "url": "/news/sulthiame/",
       "title": "Nachrichten zu Sulthiame",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1958,16 +2001,16 @@
     {
       "url": "/news/tolcaponum/",
       "title": "Nachrichten zu Tolcaponum",
+      "count": 3
+    },
+    {
+      "url": "/news/myelitis/",
+      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 2
     },
     {
       "url": "/news/lewy-body-dementia/",
       "title": "Nachrichten zu Lewy-Körperchen-Demenz (lewy body dementia)",
-      "count": 1
-    },
-    {
-      "url": "/news/myelitis/",
-      "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 1
     }
   ],
@@ -1980,6 +2023,18 @@
     {
       "url": "/news/liposarcoma/",
       "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
+    }
+  ],
+  "/drugs/trametinibum/": [
+    {
+      "url": "/news/trametinibum/",
+      "title": "Nachrichten zu Trametinibum",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nachrichten zu Melanom (melanoma)",
       "count": 1
     }
   ],
@@ -2023,29 +2078,29 @@
     {
       "url": "/news/tropicamidum/",
       "title": "Nachrichten zu Tropicamidum",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tryptophan/": [
     {
       "url": "/news/tryptophan/",
       "title": "Nachrichten zu Tryptophan",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/upadacitinibum/": [

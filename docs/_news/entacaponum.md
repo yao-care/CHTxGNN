@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Entacaponum. 10 vorhergesagte Indikationen."
 permalink: /news/entacaponum/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Nachrichten zu Entacaponum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Entacaponum?">
-<strong>Entacaponum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Entacaponum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Entacaponum mit de
 <p><a href="{{ '/drugs/entacaponum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit - Aargauer Zeitung](https://news.google.com/rss/articles/CBMizgFBVV95cUxPc3hPRWVRNUJJVktHQzdxWDdNNEN4MEl1YUlhbjJkTzBJQWJCN2o0cnlPMGs0SHBEYXY5RnZWemROV1VJemIxdUZqNW5rM3FxdF9GenBMZmg0NUhJM2pSR3FOYzBUOFhQbWZDOXQ0SjB2T0xoYWcxSXlScWt1VEszNk40eVZ0SFgwamZlM3czdkwzcUFuNkVOSFhob2NjcUpUX0szN1FWRDVPZ3ZRQ0xPRDdKSFdUdWZSemx6amNVUVozTUNyNTdCMlJFRjRJUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Rückenmarksentzündung</span>
+
+<span class="news-basis">Bezug: “Rückenmarksentzündung” → vorhergesagte Indikation „myelitis“ (L5)</span>
+
+Quelle: [Aargauer Zeitung](https://news.google.com/rss/articles/CBMizgFBVV95cUxPc3hPRWVRNUJJVktHQzdxWDdNNEN4MEl1YUlhbjJkTzBJQWJCN2o0cnlPMGs0SHBEYXY5RnZWemROV1VJemIxdUZqNW5rM3FxdF9GenBMZmg0NUhJM2pSR3FOYzBUOFhQbWZDOXQ0SjB2T0xoYWcxSXlScWt1VEszNk40eVZ0SFgwamZlM3czdkwzcUFuNkVOSFhob2NjcUpUX0szN1FWRDVPZ3ZRQ0xPRDdKSFdUdWZSemx6amNVUVozTUNyNTdCMlJFRjRJUQ?oc=5)
+
+---
 
 ### [Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit - St. Galler Tagblatt](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEloVTVUOXc4SGRuUVJIWURBU2M2UTh5WEtnRl9BbTlsRHhtTDJMckl1SnpjM2tIaHZ4QTIzdktWaXEtTnJXWWtFRU9YaERqOVh6OVNvWEptSm41YmdZWkxwaWZGbkdBZDROd2ZJTGJ0QXpxUldHWGM1T1E4UVUxWXN2MWZ0WkI4dWxtdEZjU2Y0d3R6ZkhjdzMxd2tld2ZRME5SVmpOeXhiYTMtWDZVUFltcm5EODE2VnQzbVdtTHhpa041?oc=5)
 
