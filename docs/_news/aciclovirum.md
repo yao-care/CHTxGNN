@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Aciclovirum. 10 vorhergesagte Indikationen."
 permalink: /news/aciclovirum/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu Aciclovirum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Aciclovirum?">
-<strong>Aciclovirum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Aciclovirum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Aciclovirum mit de
 <p><a href="{{ '/drugs/aciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Novo Nordisk und das NIH starten eine Studie mit einem Inhaltsstoff eines Gewichtsverlustmedikaments für Long Covid. - Quartz auf Deutsch](https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRW5OVGo1ZTMxdTcxbEhsWU1LZjMwUHo1MzNPS1ZBMUwtUG5LY20yRUs2bDFFSXRGelJfT0xMbTU5ZTBhTTRTX2thMTBTblRod3NHRDVVajFNWHBFYXB1dEFPSUYzRXBLQl9CRU5YMVVLWEs3R3BTUHBn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Quartz auf Deutsch](https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRW5OVGo1ZTMxdTcxbEhsWU1LZjMwUHo1MzNPS1ZBMUwtUG5LY20yRUs2bDFFSXRGelJfT0xMbTU5ZTBhTTRTX2thMTBTblRod3NHRDVVajFNWHBFYXB1dEFPSUYzRXBLQl9CRU5YMVVLWEs3R3BTUHBn?oc=5)
+
+---
 
 ### [Nachtschichtarbeit erhöht Long-Covid-Risiko dramatisch](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGM2SGppcnNpY0x4bjZkUmlITmV0bWFhSmtmZGEwdW1CUkFBMGVpRTBnSFpMVzZhVnh0bUpxdkdLanFWeUgzUmVlT0QzS1phSkxTNklWV1dRM3lkMUg4OUoyTkM2UjRDazFKM0lpOUF2VEx6ZlJfdk9VX1Rqby1ILWJQSkI2cHVnRmNmM2xKVTVaOHo2MEU4T0tMMnM?oc=5)
 

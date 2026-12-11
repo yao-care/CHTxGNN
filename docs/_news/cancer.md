@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Krebs (cancer)"
+title: "Nachrichten zu Onkologie (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Krebs (cancer). 38 Beiträge, 17 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Onkologie (cancer). 41 Beiträge, 17 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
-# Nachrichten zu Krebs (cancer)
+# Nachrichten zu Onkologie (cancer)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Krebs (cancer)?">
-<strong>Krebs (cancer)</strong> hat derzeit <strong>38 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Onkologie (cancer)?">
+<strong>Onkologie (cancer)</strong> hat derzeit <strong>41 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -43,7 +43,31 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (38)
+## Verwandte Nachrichten (41)
+
+### [Omda sichert sich Vertrag für Onkologie-Software in Schweden - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmdUSTZ0MVRxa3FCdUZEcmNPLUxKcHJReE84VG04NEpscFRhb1RVN0dKNFlOSzF2WkNwbEJwZnFVMnZ4NEVoWGRUTFdJOGtlYl9aMWQ2TC00WmdMbm53OVdMRTNiVFdwYlktRTM4Z0hWWlhYRjlvdjJpemRndE5nbnA3Mjd1UlU5UWUxUi01SmdSc3V3cm9NS0VzaXk4VUR1c1pqeVZiRy1EYms2a2lZLVVHMjJ3a0NEYzdBSHlDWFphb3c2ZUE?oc=5)
+
+2026-12-11
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmdUSTZ0MVRxa3FCdUZEcmNPLUxKcHJReE84VG04NEpscFRhb1RVN0dKNFlOSzF2WkNwbEJwZnFVMnZ4NEVoWGRUTFdJOGtlYl9aMWQ2TC00WmdMbm53OVdMRTNiVFdwYlktRTM4Z0hWWlhYRjlvdjJpemRndE5nbnA3Mjd1UlU5UWUxUi01SmdSc3V3cm9NS0VzaXk4VUR1c1pqeVZiRy1EYms2a2lZLVVHMjJ3a0NEYzdBSHlDWFphb3c2ZUE?oc=5)
+
+---
+
+### [CytoDyn auf Investorenkonferenz: leronlimab als zentraler Hoffnungsträger in der Onkologie](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTWt3aWsxRGRqRE5EMGpjT0kyNjg2V0pqQmdsMDNIeFlDcUtkSUhsb0diaTdzYkhKTWJqUk1rWTZSWDhpZFpmQXpuSnZ3R0d4UEN0LUpwWVdqSGFpODQwU3VUS3VqdkVfNXJJcHo2NVdOMEtQOUNyN0F4Sy02d2JMNGM5cldZdHJaRmNLcFpKazJNYjN1NlF6MGpCTkVzcXFnZi1QLVZtX3FDd216dUdvb245Y3FkYnhnc3ItVXpfUjVTbE1lNFI3YWMtZnBMU1VkTHpmR2x6LS1PMEln?oc=5)
+
+2026-12-10
+
+Quelle: [Investing.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTWt3aWsxRGRqRE5EMGpjT0kyNjg2V0pqQmdsMDNIeFlDcUtkSUhsb0diaTdzYkhKTWJqUk1rWTZSWDhpZFpmQXpuSnZ3R0d4UEN0LUpwWVdqSGFpODQwU3VUS3VqdkVfNXJJcHo2NVdOMEtQOUNyN0F4Sy02d2JMNGM5cldZdHJaRmNLcFpKazJNYjN1NlF6MGpCTkVzcXFnZi1QLVZtX3FDd216dUdvb245Y3FkYnhnc3ItVXpfUjVTbE1lNFI3YWMtZnBMU1VkTHpmR2x6LS1PMEln?oc=5)
+
+---
+
+### [INFANT: Vernetzte Pädiatrische Onkologie in Kampanien - Il Mattino](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbW1KQTNZaTZTZ1g2TEc5S1RiNkV3VVFEdVFwX0hwT0VxRUxWRnY0NjNfSFBkNGJPb3RFUkxNQWpoaFVnM3BOY25SRVJzSE9EcGZYb2gxLTRGVmJrXzl0VmJ2X3FsQjItaVRoTUZQZ2FuZ2lXSnpFeGozLWhFMWxrN2lCUF9POTFTRXVoeTVyVnVhUWNKcUlYSdIBngFBVV95cUxPYUdpNVctMzA4VUhBMlF5RUdhUjRZdVRCejUyQVppY3ZLaVVpc2l6Wm83a3JveGlfTHJQZjZhU1h6c2dNZjhhYXIzNXIxSWEyUFVuWmJhLUFvR3pveE12TTFrbWNBT1VoQ0NaLVpFelVtTkpJS3BaZ3VlSm1aVURzU09BWjQ0dUhxWGRGTnlRTHZ2MEtKaVdXZ2hTcmV1QQ?oc=5)
+
+2026-12-10
+
+Quelle: [Il Mattino](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbW1KQTNZaTZTZ1g2TEc5S1RiNkV3VVFEdVFwX0hwT0VxRUxWRnY0NjNfSFBkNGJPb3RFUkxNQWpoaFVnM3BOY25SRVJzSE9EcGZYb2gxLTRGVmJrXzl0VmJ2X3FsQjItaVRoTUZQZ2FuZ2lXSnpFeGozLWhFMWxrN2lCUF9POTFTRXVoeTVyVnVhUWNKcUlYSdIBngFBVV95cUxPYUdpNVctMzA4VUhBMlF5RUdhUjRZdVRCejUyQVppY3ZLaVVpc2l6Wm83a3JveGlfTHJQZjZhU1h6c2dNZjhhYXIzNXIxSWEyUFVuWmJhLUFvR3pveE12TTFrbWNBT1VoQ0NaLVpFelVtTkpJS3BaZ3VlSm1aVURzU09BWjQ0dUhxWGRGTnlRTHZ2MEtKaVdXZ2hTcmV1QQ?oc=5)
+
+---
 
 ### [„Gesundheit ist nicht käuflich, aber finanzielle Sorgen hat man trotzdem“: Familienvater kämpft gegen Krebs - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGpfWmpSRkl0Q0F3dlpqOTFJNDFpRnhOUUZiZ2V4dURzNE5FelF6aHk4aC0yVUVRNVdNT0JSM1Q0UU5fT3NQcUlybV9Dd2ZLdjhNSXpLbGlhN2gtekZIUWp2WENCdFd4dm9KX1I5MDBMTEFpZk5vSzlLMFNRMjZKMElQc1pJWmZ4bU1VSTVGWmdKcFdIcDdUZERpaHBHOHVSanp4REF0VDZ2ZVFUZ1NacElwYi11ckl4aWxaZTBBdV9nUQ?oc=5)
 

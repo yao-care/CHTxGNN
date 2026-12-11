@@ -27,12 +27,12 @@
     {
       "url": "/news/aciclovirum/",
       "title": "Nachrichten zu Aciclovirum",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nachrichten zu Long-Covid (sequela of covid-19)",
-      "count": 3
+      "title": "Nachrichten zu Long Covid (sequela of covid-19)",
+      "count": 4
     }
   ],
   "/drugs/adalimumabum/": [
@@ -63,6 +63,11 @@
     {
       "url": "/news/agomelatinum/",
       "title": "Nachrichten zu Agomelatinum",
+      "count": 2
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
       "count": 1
     },
     {
@@ -159,12 +164,12 @@
     {
       "url": "/news/bendamustinum/",
       "title": "Nachrichten zu Bendamustinum",
-      "count": 40
+      "count": 43
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -176,6 +181,11 @@
     {
       "url": "/news/benralizumabum/",
       "title": "Nachrichten zu Benralizumabum",
+      "count": 4
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nachrichten zu asthma",
       "count": 2
     },
     {
@@ -355,6 +365,18 @@
       "count": 1
     }
   ],
+  "/drugs/ciclesonidum/": [
+    {
+      "url": "/news/ciclesonidum/",
+      "title": "Nachrichten zu Ciclesonidum",
+      "count": 2
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nachrichten zu asthma",
+      "count": 2
+    }
+  ],
   "/drugs/cisatracurium/": [
     {
       "url": "/news/cisatracurium/",
@@ -443,12 +465,12 @@
     {
       "url": "/news/cytarabinum/",
       "title": "Nachrichten zu Cytarabinum",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     },
     {
       "url": "/news/neuroblastoma/",
@@ -520,6 +542,11 @@
     {
       "url": "/news/desvenlafaxinum/",
       "title": "Nachrichten zu Desvenlafaxinum",
+      "count": 2
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
       "count": 1
     },
     {
@@ -561,12 +588,12 @@
     {
       "url": "/news/docetaxelum/",
       "title": "Nachrichten zu Docetaxelum",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     }
   ],
   "/drugs/doravirinum/": [
@@ -607,6 +634,18 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/duloxetinum/": [
+    {
+      "url": "/news/duloxetinum/",
+      "title": "Nachrichten zu Duloxetinum",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
       "count": 1
     }
   ],
@@ -686,7 +725,12 @@
     {
       "url": "/news/entacaponum/",
       "title": "Nachrichten zu Entacaponum",
-      "count": 3
+      "count": 13
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
+      "count": 10
     },
     {
       "url": "/news/myelitis/",
@@ -733,6 +777,18 @@
       "count": 3
     }
   ],
+  "/drugs/esketaminum/": [
+    {
+      "url": "/news/esketaminum/",
+      "title": "Nachrichten zu Esketaminum",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
+      "count": 1
+    }
+  ],
   "/drugs/etanerceptum/": [
     {
       "url": "/news/etanerceptum/",
@@ -749,12 +805,12 @@
     {
       "url": "/news/everolimusum/",
       "title": "Nachrichten zu Everolimusum",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     },
     {
       "url": "/news/liposarcoma/",
@@ -766,12 +822,12 @@
     {
       "url": "/news/famciclovirum/",
       "title": "Nachrichten zu Famciclovirum",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Nachrichten zu Long-Covid (sequela of covid-19)",
-      "count": 3
+      "title": "Nachrichten zu Long Covid (sequela of covid-19)",
+      "count": 4
     }
   ],
   "/drugs/finasteridum/": [
@@ -882,12 +938,12 @@
     {
       "url": "/news/idelalisibum/",
       "title": "Nachrichten zu Idelalisibum",
-      "count": 40
+      "count": 43
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -979,6 +1035,18 @@
       "count": 3
     }
   ],
+  "/drugs/lanadelumabum/": [
+    {
+      "url": "/news/lanadelumabum/",
+      "title": "Nachrichten zu Lanadelumabum",
+      "count": 1
+    },
+    {
+      "url": "/news/pancreatitis/",
+      "title": "Nachrichten zu Pankreatitis (pancreatitis)",
+      "count": 1
+    }
+  ],
   "/drugs/latanoprostum/": [
     {
       "url": "/news/latanoprostum/",
@@ -995,24 +1063,24 @@
     {
       "url": "/news/lenalidomidum/",
       "title": "Nachrichten zu Lenalidomidum",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     }
   ],
   "/drugs/lenvatinibum/": [
     {
       "url": "/news/lenvatinibum/",
       "title": "Nachrichten zu Lenvatinibum",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     },
     {
       "url": "/news/liposarcoma/",
@@ -1087,6 +1155,18 @@
       "count": 3
     }
   ],
+  "/drugs/mepolizumabum/": [
+    {
+      "url": "/news/mepolizumabum/",
+      "title": "Nachrichten zu Mepolizumabum",
+      "count": 2
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nachrichten zu asthma",
+      "count": 2
+    }
+  ],
   "/drugs/metamizole/": [
     {
       "url": "/news/metamizole/",
@@ -1157,6 +1237,18 @@
       "count": 5
     }
   ],
+  "/drugs/moclobemidum/": [
+    {
+      "url": "/news/moclobemidum/",
+      "title": "Nachrichten zu Moclobemidum",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
+      "count": 1
+    }
+  ],
   "/drugs/modafinilum/": [
     {
       "url": "/news/modafinilum/",
@@ -1172,6 +1264,18 @@
       "url": "/news/narcolepsy/",
       "title": "Nachrichten zu Narkolepsie (narcolepsy)",
       "count": 1
+    }
+  ],
+  "/drugs/montelukastum/": [
+    {
+      "url": "/news/montelukastum/",
+      "title": "Nachrichten zu Montelukastum",
+      "count": 2
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nachrichten zu asthma",
+      "count": 2
     }
   ],
   "/drugs/morphinum/": [
@@ -1262,12 +1366,24 @@
     {
       "url": "/news/ofatumumabum/",
       "title": "Nachrichten zu Ofatumumabum",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
+    }
+  ],
+  "/drugs/olanzapinum/": [
+    {
+      "url": "/news/olanzapinum/",
+      "title": "Nachrichten zu Olanzapinum",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
+      "count": 1
     }
   ],
   "/drugs/omalizumabum/": [
@@ -1286,12 +1402,12 @@
     {
       "url": "/news/oxaliplatinum/",
       "title": "Nachrichten zu Oxaliplatinum",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     }
   ],
   "/drugs/oxazepamum/": [
@@ -1334,24 +1450,24 @@
     {
       "url": "/news/panobinostatum/",
       "title": "Nachrichten zu Panobinostatum",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     }
   ],
   "/drugs/pazopanibum/": [
     {
       "url": "/news/pazopanibum/",
       "title": "Nachrichten zu Pazopanibum",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     },
     {
       "url": "/news/liposarcoma/",
@@ -1542,7 +1658,12 @@
     {
       "url": "/news/rasagilinum/",
       "title": "Nachrichten zu Rasagilinum",
-      "count": 2
+      "count": 12
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
+      "count": 10
     },
     {
       "url": "/news/myelitis/",
@@ -1554,6 +1675,11 @@
     {
       "url": "/news/reboxetinum/",
       "title": "Nachrichten zu Reboxetinum",
+      "count": 2
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
       "count": 1
     },
     {
@@ -1566,17 +1692,29 @@
     {
       "url": "/news/regorafenibum/",
       "title": "Nachrichten zu Regorafenibum",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     },
     {
       "url": "/news/liposarcoma/",
       "title": "Nachrichten zu Liposarkom (liposarcoma)",
       "count": 1
+    }
+  ],
+  "/drugs/reslizumabum/": [
+    {
+      "url": "/news/reslizumabum/",
+      "title": "Nachrichten zu Reslizumabum",
+      "count": 2
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "Nachrichten zu asthma",
+      "count": 2
     }
   ],
   "/drugs/rifampicinum/": [
@@ -1716,7 +1854,12 @@
     {
       "url": "/news/safinamidum/",
       "title": "Nachrichten zu Safinamidum",
-      "count": 2
+      "count": 12
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
+      "count": 10
     },
     {
       "url": "/news/myelitis/",
@@ -1832,12 +1975,12 @@
     {
       "url": "/news/sunitinibum/",
       "title": "Nachrichten zu Sunitinibum",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     },
     {
       "url": "/news/liposarcoma/",
@@ -2001,7 +2144,12 @@
     {
       "url": "/news/tolcaponum/",
       "title": "Nachrichten zu Tolcaponum",
-      "count": 3
+      "count": 13
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
+      "count": 10
     },
     {
       "url": "/news/myelitis/",
@@ -2048,6 +2196,18 @@
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
       "count": 2
+    }
+  ],
+  "/drugs/trazodonum/": [
+    {
+      "url": "/news/trazodonum/",
+      "title": "Nachrichten zu Trazodonum",
+      "count": 1
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
+      "count": 1
     }
   ],
   "/drugs/treprostinilum/": [
@@ -2146,12 +2306,12 @@
     {
       "url": "/news/vandetanibum/",
       "title": "Nachrichten zu Vandetanibum",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
-      "count": 38
+      "title": "Nachrichten zu Onkologie (cancer)",
+      "count": 41
     },
     {
       "url": "/news/renal-carcinoma/",
