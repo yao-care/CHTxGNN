@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Hypertonie (hypertension)"
+title: "Nachrichten zu Bluthochdruck (hypertension)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hypertonie (hypertension). 1 Beiträge, 12 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Bluthochdruck (hypertension). 2 Beiträge, 12 verwandte Arzneimittel."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
-# Nachrichten zu Hypertonie (hypertension)
+# Nachrichten zu Bluthochdruck (hypertension)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Hypertonie (hypertension)?">
-<strong>Hypertonie (hypertension)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Bluthochdruck (hypertension)?">
+<strong>Bluthochdruck (hypertension)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hypertonie“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Bluthochdruck“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hypertonie“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Bluthochdruck: Ab wann wird’s gefährlich – und welche einfache Veränderung Ihren Wert deutlich senkt](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkNHdlk0cUxZZTNpZXlZcnZRdnJUUE5GLW9kRVVqdFJDS091cGswZ3pMUGU0UUlQTmtwZzBhaTZoM1B2RVhQRU9QN21QMUJfbTJoVHFmZDZzY2FCd2wwMU9vZ3RJdjVFUnZBNFU1MThHMkg3VW1jZ0ZTYzdwZVBqT2JTMy1OcnR4NWlBRm9lalpXeEJqeXg4bWpKanY1ZzB3RlZGNVBmODRqMGY5Mk93b0NHN3Y3WWlQUm9Z?oc=5)
+
+2026-12-11
+
+Quelle: [Schwäbische](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkNHdlk0cUxZZTNpZXlZcnZRdnJUUE5GLW9kRVVqdFJDS091cGswZ3pMUGU0UUlQTmtwZzBhaTZoM1B2RVhQRU9QN21QMUJfbTJoVHFmZDZzY2FCd2wwMU9vZ3RJdjVFUnZBNFU1MThHMkg3VW1jZ0ZTYzdwZVBqT2JTMy1OcnR4NWlBRm9lalpXeEJqeXg4bWpKanY1ZzB3RlZGNVBmODRqMGY5Mk93b0NHN3Y3WWlQUm9Z?oc=5)
+
+---
 
 ### [Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
 

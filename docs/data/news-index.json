@@ -1,7 +1,101 @@
 {
-  "generated": "2026-12-11T15:44:47.462305+00:00",
-  "count": 160,
+  "generated": "2026-12-11T21:30:53.875377+00:00",
+  "count": 163,
   "news": [
+    {
+      "id": "b9cdfd2131be",
+      "title": "Bluthochdruck: Ab wann wird’s gefährlich – und welche einfache Veränderung Ihren Wert deutlich senkt",
+      "published": "2026-12-11T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "Schwäbische",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkNHdlk0cUxZZTNpZXlZcnZRdnJUUE5GLW9kRVVqdFJDS091cGswZ3pMUGU0UUlQTmtwZzBhaTZoM1B2RVhQRU9QN21QMUJfbTJoVHFmZDZzY2FCd2wwMU9vZ3RJdjVFUnZBNFU1MThHMkg3VW1jZ0ZTYzdwZVBqT2JTMy1OcnR4NWlBRm9lalpXeEJqeXg4bWpKanY1ZzB3RlZGNVBmODRqMGY5Mk93b0NHN3Y3WWlQUm9Z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "Bluthochdruck",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1c020e654e8f",
+      "title": "Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern",
+      "published": "2026-12-11T06:11:06+00:00",
+      "sources": [
+        {
+          "name": "esanum",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b1d78bff68e7",
+      "title": "Nach Long Covid ins Leben gekämpft: „Ich konnte keine Stiege gehen“ - Kleine Zeitung",
+      "published": "2026-12-10T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTnh2dFFTM3lEZEpoN0NPOHZ0QzNNTXBkdVFuYWVNcmpEalh2aHZhVDQ1ZXY0M3d2ZlVUYkhEaVVPdWlwbnU4OU5STGZKRDAyaGxpLXlGZGpCRGJFSW5CUUtKek4yWWRvZ1hsOGFlLVlpZWgyWEZtQ1ZlQlVBNjJwdnZudHJtODB2N1NabXhLQVl6eGs3dzJPNEVDb29rVjlWSzAzWVo4RGZ5ckVSQU9BMGt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d04192819003",
+      "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute",
+      "published": "2026-12-08T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "echinacea",
+          "name": "ECHINACEA",
+          "slug": "echinacea",
+          "url": "/drugs/echinacea/"
+        }
+      ]
+    },
     {
       "id": "ecf2a9f6c7e8",
       "title": "Leichte Sprache | Der Fahr·plan von der Bahn ändert sich am Sonntag",
@@ -813,26 +907,6 @@
               "url": "/drugs/trazodonum/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "d04192819003",
-      "title": "Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute",
-      "published": "2026-12-08T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "Schweiz heute",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "echinacea",
-          "name": "ECHINACEA",
-          "slug": "echinacea",
-          "url": "/drugs/echinacea/"
         }
       ]
     },

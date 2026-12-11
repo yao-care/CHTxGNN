@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Famciclovirum?">
-<strong>Famciclovirum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Famciclovirum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Famciclovirum mit 
 <p><a href="{{ '/drugs/famciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
 
 ### [Novo Nordisk und das NIH starten eine Studie mit einem Inhaltsstoff eines Gewichtsverlustmedikaments für Long Covid. - Quartz auf Deutsch](https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRW5OVGo1ZTMxdTcxbEhsWU1LZjMwUHo1MzNPS1ZBMUwtUG5LY20yRUs2bDFFSXRGelJfT0xMbTU5ZTBhTTRTX2thMTBTblRod3NHRDVVajFNWHBFYXB1dEFPSUYzRXBLQl9CRU5YMVVLWEs3R3BTUHBn?oc=5)
 
@@ -50,6 +50,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Famciclovirum mit 
 <span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
 
 Quelle: [Quartz auf Deutsch](https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRW5OVGo1ZTMxdTcxbEhsWU1LZjMwUHo1MzNPS1ZBMUwtUG5LY20yRUs2bDFFSXRGelJfT0xMbTU5ZTBhTTRTX2thMTBTblRod3NHRDVVajFNWHBFYXB1dEFPSUYzRXBLQl9CRU5YMVVLWEs3R3BTUHBn?oc=5)
+
+---
+
+### [Nach Long Covid ins Leben gekämpft: „Ich konnte keine Stiege gehen“ - Kleine Zeitung](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTnh2dFFTM3lEZEpoN0NPOHZ0QzNNTXBkdVFuYWVNcmpEalh2aHZhVDQ1ZXY0M3d2ZlVUYkhEaVVPdWlwbnU4OU5STGZKRDAyaGxpLXlGZGpCRGJFSW5CUUtKek4yWWRvZ1hsOGFlLVlpZWgyWEZtQ1ZlQlVBNjJwdnZudHJtODB2N1NabXhLQVl6eGs3dzJPNEVDb29rVjlWSzAzWVo4RGZ5ckVSQU9BMGt3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Kleine Zeitung](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTnh2dFFTM3lEZEpoN0NPOHZ0QzNNTXBkdVFuYWVNcmpEalh2aHZhVDQ1ZXY0M3d2ZlVUYkhEaVVPdWlwbnU4OU5STGZKRDAyaGxpLXlGZGpCRGJFSW5CUUtKek4yWWRvZ1hsOGFlLVlpZWgyWEZtQ1ZlQlVBNjJwdnZudHJtODB2N1NabXhLQVl6eGs3dzJPNEVDb29rVjlWSzAzWVo4RGZ5ckVSQU9BMGt3?oc=5)
 
 ---
 

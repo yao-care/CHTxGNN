@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Long Covid (sequela of covid-19)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 4 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 5 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sequela-of-covid-19/
 last_modified_at: 2026-12-11
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Long Covid (sequela of covid-19)?">
-<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long Covid“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
 
 ### [Novo Nordisk und das NIH starten eine Studie mit einem Inhaltsstoff eines Gewichtsverlustmedikaments für Long Covid. - Quartz auf Deutsch](https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRW5OVGo1ZTMxdTcxbEhsWU1LZjMwUHo1MzNPS1ZBMUwtUG5LY20yRUs2bDFFSXRGelJfT0xMbTU5ZTBhTTRTX2thMTBTblRod3NHRDVVajFNWHBFYXB1dEFPSUYzRXBLQl9CRU5YMVVLWEs3R3BTUHBn?oc=5)
 
 2026-12-11
 
 Quelle: [Quartz auf Deutsch](https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRW5OVGo1ZTMxdTcxbEhsWU1LZjMwUHo1MzNPS1ZBMUwtUG5LY20yRUs2bDFFSXRGelJfT0xMbTU5ZTBhTTRTX2thMTBTblRod3NHRDVVajFNWHBFYXB1dEFPSUYzRXBLQl9CRU5YMVVLWEs3R3BTUHBn?oc=5)
+
+---
+
+### [Nach Long Covid ins Leben gekämpft: „Ich konnte keine Stiege gehen“ - Kleine Zeitung](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTnh2dFFTM3lEZEpoN0NPOHZ0QzNNTXBkdVFuYWVNcmpEalh2aHZhVDQ1ZXY0M3d2ZlVUYkhEaVVPdWlwbnU4OU5STGZKRDAyaGxpLXlGZGpCRGJFSW5CUUtKek4yWWRvZ1hsOGFlLVlpZWgyWEZtQ1ZlQlVBNjJwdnZudHJtODB2N1NabXhLQVl6eGs3dzJPNEVDb29rVjlWSzAzWVo4RGZ5ckVSQU9BMGt3?oc=5)
+
+2026-12-10
+
+Quelle: [Kleine Zeitung](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTnh2dFFTM3lEZEpoN0NPOHZ0QzNNTXBkdVFuYWVNcmpEalh2aHZhVDQ1ZXY0M3d2ZlVUYkhEaVVPdWlwbnU4OU5STGZKRDAyaGxpLXlGZGpCRGJFSW5CUUtKek4yWWRvZ1hsOGFlLVlpZWgyWEZtQ1ZlQlVBNjJwdnZudHJtODB2N1NabXhLQVl6eGs3dzJPNEVDb29rVjlWSzAzWVo4RGZ5ckVSQU9BMGt3?oc=5)
 
 ---
 

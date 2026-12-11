@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Melanom (melanoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Melanom (melanoma). 1 Beiträge, 4 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Melanom (melanoma). 2 Beiträge, 4 verwandte Arzneimittel."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu Melanom (melanoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Melanom (melanoma)?">
-<strong>Melanom (melanoma)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
+<strong>Melanom (melanoma)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Melanom“ und li
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5)
+
+2026-12-11
+
+Quelle: [esanum](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5)
+
+---
 
 ### [Durchbruch für die therapeutische Krebsimpfung beim malignen Melanom - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiugFBVV95cUxObkptc21kWmxjekYxQlFLWTZiak1IUXk4eUdBcXFqQzRqQkFvcFR0Uk4yUGg2eXVkYjhQTV9xY2JLT2NSRzRfbEYzSkcyVGstQnFiY3JobWowSDktZTZQc0dxbEx6X29EcHRENnFzb2hmVkdWbjh3cW9mOUxTclFvLUR6TExfRDUxWGFyS3dlR1dvU3lUVVJnajNCbXF1WVF2dlNXczJnUGg2UnIySzFwNjlBV1lvdHZCelE?oc=5)
 

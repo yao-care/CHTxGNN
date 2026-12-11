@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Diabetes (diabetes mellitus)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Diabetes (diabetes mellitus). 1 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Diabetes (diabetes mellitus). 2 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu Diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Diabetes (diabetes mellitus)?">
-<strong>Diabetes (diabetes mellitus)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Diabetes (diabetes mellitus)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Diabetes“ und l
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5)
+
+2026-12-11
+
+Quelle: [esanum](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5)
+
+---
 
 ### [Gefährliche Komplikationen können bei Menschen mit Diabetes zum Verlust des Sehvermögens führen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWtMSVpSR09YMGxoTDBQSm5jaFNSVGVPYTRzRWIzWHB1NXFQX0VhU1FobV9Ld1A0ZzdUWnRfYUNDMlJJcE94amNZYTJ4UHhZdDBISmhMLTNhaXFmbW9aSEp4dlV3NUtQUmNPTjJTckRvQzIyOVpnX2dxaFQyWnBLUjdjNDdHcmJIVm02S2d3dlk3aklXendEeEIxYUg?oc=5)
 

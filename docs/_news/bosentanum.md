@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bosentanum. 8 vorhergesagte Indikationen."
 permalink: /news/bosentanum/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu Bosentanum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bosentanum?">
-<strong>Bosentanum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Bosentanum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bosentanum mit den
 <p><a href="{{ '/drugs/bosentanum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Bluthochdruck: Ab wann wird’s gefährlich – und welche einfache Veränderung Ihren Wert deutlich senkt](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkNHdlk0cUxZZTNpZXlZcnZRdnJUUE5GLW9kRVVqdFJDS091cGswZ3pMUGU0UUlQTmtwZzBhaTZoM1B2RVhQRU9QN21QMUJfbTJoVHFmZDZzY2FCd2wwMU9vZ3RJdjVFUnZBNFU1MThHMkg3VW1jZ0ZTYzdwZVBqT2JTMy1OcnR4NWlBRm9lalpXeEJqeXg4bWpKanY1ZzB3RlZGNVBmODRqMGY5Mk93b0NHN3Y3WWlQUm9Z?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Bluthochdruck</span>
+
+<span class="news-basis">Bezug: “Bluthochdruck” → ursprüngliche Indikation</span>
+
+Quelle: [Schwäbische](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkNHdlk0cUxZZTNpZXlZcnZRdnJUUE5GLW9kRVVqdFJDS091cGswZ3pMUGU0UUlQTmtwZzBhaTZoM1B2RVhQRU9QN21QMUJfbTJoVHFmZDZzY2FCd2wwMU9vZ3RJdjVFUnZBNFU1MThHMkg3VW1jZ0ZTYzdwZVBqT2JTMy1OcnR4NWlBRm9lalpXeEJqeXg4bWpKanY1ZzB3RlZGNVBmODRqMGY5Mk93b0NHN3Y3WWlQUm9Z?oc=5)
+
+---
 
 ### [Monte Rosa Therapeutics: H.C. Wainwright bekräftigt Kaufempfehlung nach Start von Phase-2-Gicht-Studie - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd0I3bjg2NC1RdWsyRjR3emVYakxpMGdqZTV1UnpqTmljOEFfVjRIbjVpSm9Nc2JtOExaQ1J0dWFucURlNkJQaFZtSGtTdVRWTU5nMF9GNGJDTWs0TzhJQnhQNVFNR21TaUZYVk41eWFKNnpCT25pR3kwVEMzTG8tN1JBeXdvSkZqSkJFVEZ2TmgwVWVpWDV1a3RRV0hYcEpvUE5wai1ZZnBuMmluY2NHekdWbTFkZnRnNjczNUdmOVRLdVlMeHFfMUozdkRkSEpLbTdZRWxvZ2JxN0p5RVgzZGsxdHA1UEt1bWlr?oc=5)
 

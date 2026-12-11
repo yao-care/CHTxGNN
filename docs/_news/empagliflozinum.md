@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Empagliflozinum. 3 vorhergesagte Indikationen."
 permalink: /news/empagliflozinum/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu Empagliflozinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Empagliflozinum?">
-<strong>Empagliflozinum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Empagliflozinum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Empagliflozinum mi
 <p><a href="{{ '/drugs/empagliflozinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Diabetes</span> <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Diabetes” → ursprüngliche Indikation</span>
+
+Quelle: [esanum](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5)
+
+---
 
 ### [Gefährliche Komplikationen können bei Menschen mit Diabetes zum Verlust des Sehvermögens führen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWtMSVpSR09YMGxoTDBQSm5jaFNSVGVPYTRzRWIzWHB1NXFQX0VhU1FobV9Ld1A0ZzdUWnRfYUNDMlJJcE94amNZYTJ4UHhZdDBISmhMLTNhaXFmbW9aSEp4dlV3NUtQUmNPTjJTckRvQzIyOVpnX2dxaFQyWnBLUjdjNDdHcmJIVm02S2d3dlk3aklXendEeEIxYUg?oc=5)
 
