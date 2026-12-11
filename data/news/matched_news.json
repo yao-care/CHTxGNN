@@ -1,17 +1,30 @@
 {
-  "last_updated": "2026-12-10T23:29:36.129561+00:00",
-  "total_count": 201,
-  "matched_count": 141,
+  "last_updated": "2026-12-11T04:46:31.264446+00:00",
+  "total_count": 186,
+  "matched_count": 142,
   "news": [
     {
-      "id": "eed57c7f10f1",
-      "title": "Nach Zwangsräumung: Vater kommt in Psychiatrie – „Freie Familie“ gibt Kampf ums Haus auf",
-      "published": "2026-12-10T21:06:36+00:00",
-      "summary": "Nach Zwangsräumung: Vater kommt in Psychiatrie – „Freie Familie“ gibt Kampf ums Haus auf&nbsp;&nbsp;WELT",
+      "id": "413c72307b5a",
+      "title": "Biowetter Jena heute: Wetterlage am Freitag leicht belastend bei Wetterfühligkeit",
+      "published": "2026-12-11T01:39:00+00:00",
+      "summary": "Biowetter Jena heute: Wetterlage am Freitag leicht belastend bei Wetterfühligkeit&nbsp;&nbsp;News.de",
       "sources": [
         {
-          "name": "WELT",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSWpjY2RQY1Nuc2N0dDVsLW1UR3hDLXhDWjJsdWN5RVNkdDMtYWdSMVRKNFJLbGg3VkhVeFpDdDhGN3VQUEx1Z3hKQTQyazV0RmRtbWNiTlllRkdsV1IxUm9fQVgzTjVZLXBHd0hKMUF3V3FUbnlNWkx2ZmJ2WVl4M3ZiV25HZUdFOW1oRjU5anV0aTg3UjJxaXF2OXFjcVlQVlJBNzFxRWJvbi1mRUNVdXR1WnNEdmQ2NzgzQ3ozSFFZcjFrYWJVdE1kM05YT202NkhzcVdDUmFYNDM5WVVudk8wQnRCUXZP?oc=5"
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVFI2Wm1FekZiMkVOUnZLSm15SEQ2YTQzdjJGcTZ6X1BsTTNiYnhtQzZEb3pqclBzRFA3TFpGanVNYTZObGRfaDFoRWs0VWRha0hvX0p0cWdtQm8wUTBFYmFhTE9PUmJpLXhhY3Flb1lmbVJaVTZqWV9Bc0xEQkpyM2FzM2I5UXNFZGZHMkEwNEdRaFEwT0VQWEFLTlJSNk1Hd3V3dGdtUjNnNWNaLXJ0b19QVWNIUmNHMHB4SnFjYjdRWWpLOVM5N0ZuNGVON3l5UlpWSjZkcUs5RlFxUjNnWkVTMEtxVWk0ODJVX2VuRVdQci1EUzJDYXZtSkNnazJCYmJwa1Zn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "39a39e23c3fe",
+      "title": "Biowetter Moers heute: So beeinflusst das Wetter am Freitag Ihre Gesundheit",
+      "published": "2026-12-11T01:39:00+00:00",
+      "summary": "Biowetter Moers heute: So beeinflusst das Wetter am Freitag Ihre Gesundheit&nbsp;&nbsp;News.de",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSEIweFRsalVEamFObE1WU2ZmdDVSN2s3UGNBQ3k0WVJuOWItS0JycTFpMENGSndKQnZkeHFvMUtCX1lSM1FBT2h5dk1VWUtZWm5ESjROdzJoMzhIZnl3WDRKTmhwVFpua0N4S1lhaTdkdGFWTG00NHQ3V1BkVUJUQnVSTFVfUXhCZWR1ci1wQ1BtaWVxWTRYSzBxc3IzWDJHeGdpMlpTYm81ZGV4ZHF6S2ctRDU0d3dYWmN6M2JVekFwc3JfYkIwdHJBSFBYOWxpYURGZmR1Y3BZdGhjZDBiR1FCUFZqOGJXejlER3BlWmpDNFF3eGdsN1FqMVktNms1SXpremVMZw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -28,70 +41,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "7121deb24b0d",
-      "title": "Diphtherie: Muss ich meine Impfung auffrischen? Wer jetzt gefährdet ist und was die Todesfälle bedeuten",
-      "published": "2026-12-10T19:36:37+00:00",
-      "summary": "Diphtherie: Muss ich meine Impfung auffrischen? Wer jetzt gefährdet ist und was die Todesfälle bedeuten&nbsp;&nbsp;Nacionale",
-      "sources": [
-        {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0ZTLUFYeDhlNy1DMDRianRlVV9BdVlsVDFNOWpIU3RPeXJUZW9TcG90bEZiNlVmUmo5alNjSnpHdkh4OWlXTXpuWmVQaHd6TmU0R3ZpRU13WUxMdU9kVnJ2R2RMZlNUdTNqd2tFdGlKRDlSVVRwY3drM1pvaVNFNlZwRExfcDh6RnEteGlwZEowNlE4MTVxN1paS3A3NTZqQWxBYzU0NA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f187f5739bba",
-      "title": "Studienergebnisse: Newron erwartet Resultate ihrer zweiten Phase-III-Studie erst im dritten Quartal 2027 - Finanz und Wirtschaft",
-      "published": "2026-12-10T17:21:50+00:00",
-      "summary": "Studienergebnisse: Newron erwartet Resultate ihrer zweiten Phase-III-Studie erst im dritten Quartal 2027&nbsp;&nbsp;Finanz und Wirtschaft",
-      "sources": [
-        {
-          "name": "Finanz und Wirtschaft",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWZ0d1VKa3VGbEhnQU9vMFVOcF9FbnUwdDZIYV9XZ3Z3WmIyUjJMWTBpMi1VeXYyUVExMk1JX05ZOWNKQVQ2blF3NWl4RkxEdnVhNlRlUG91TzdnNXZCS29Nc0lPeGdrWU9sMDl1S193MWw5Y0xvMmtXaDYzNUNJZ1pnYWpaRlJ5NEdVWXFrS3BFTHdtSmdqYmpUM24zWlk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8f600ac456fe",
-      "title": "Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen - der Freitag",
-      "published": "2026-12-10T16:37:00+00:00",
-      "summary": "Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen&nbsp;&nbsp;der Freitag",
-      "sources": [
-        {
-          "name": "der Freitag",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDZ4bWpmRVhvZnIzVHZiTHJITG1IVHM5X0cxQUtVN2FocVRLR0ktekptODRNZ0VKY0VrV3hJMTlMbWJWNDVWenpCTXpJSndOQ1g4bzhPLVNQTFc1RTJVT2ZKbzJjemV4VV8zYUdMVE43T0ZyRVhXME1rTHJFN3JaTVBuMUIzalF0UGlCSUw2ZFh1SmNlMXhOZmI4NklLMXBXRzNsNnBSNkxxOE5BRllqSF9wZjNIMklZdURn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "Schlafstörungen"
-        }
-      ]
-    },
-    {
-      "id": "4fb5456746fb",
-      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie",
-      "published": "2026-12-10T15:25:00+00:00",
-      "summary": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie&nbsp;&nbsp;medonline",
-      "sources": [
-        {
-          "name": "medonline",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression"
-        }
-      ]
     },
     {
       "id": "47f7dbf20087",
@@ -120,14 +69,14 @@
       "matched_keywords": []
     },
     {
-      "id": "82cc818b66aa",
-      "title": "Schlecht geschlafen? Diese 12 Beauty-Produkte lassen dich sofort wacher aussehen",
-      "published": "2026-12-10T10:43:49+00:00",
-      "summary": "Schlecht geschlafen? Diese 12 Beauty-Produkte lassen dich sofort wacher aussehen&nbsp;&nbsp;BRIGITTE.de",
+      "id": "fa42ac1787d6",
+      "title": "Impfung gegen Hautkrebs: So funktioniert die neue Therapie",
+      "published": "2026-12-10T09:06:28+00:00",
+      "summary": "Impfung gegen Hautkrebs: So funktioniert die neue Therapie&nbsp;&nbsp;GMX",
       "sources": [
         {
-          "name": "BRIGITTE.de",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnlIdExfeHdta1RuRk1BUXMzTlk1MkROVTVCLTRiSmpHUlZUakNkd09wVHI5WVllTTA5OFMwWDMxYk14ZVdkZkxKcHdCbHZXTlUyU0d5eG1jSTZtVTdCUGdfbFR6NElOMWNkSXBUMU12RVZYQXVXckowemlzdWIzY2EtRzRjOUktcGIzcG5rVldkb1pBb3pjUWoyR0tEZWVHa2FVRFl2LTh2WXFPMXh4WkRKSjQ?oc=5"
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQXdobm9NZGpOdm5oS015NUdYeVFxYkxxUGh4YlJPeFRRWTZ2M19qdWZNSnNvTFdlZVowSFp3N0s2OXZrbVBuNmZpLW9hU24zQS0tT0VqbG5lSml0bEtNSGtMOGpIZ1JhYW4wMDhoWUNFYlVobWR2QzZrTkJhUndRdXYyNkMyYkxxaGVwNG5LYlA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -146,6 +95,19 @@
       "matched_keywords": []
     },
     {
+      "id": "d7f21856daf1",
+      "title": "Gefährlicher Straftäter aus Bremen: Half sein Umfeld bei der Flucht? - buten un binnen",
+      "published": "2026-12-10T08:13:18+00:00",
+      "summary": "Gefährlicher Straftäter aus Bremen: Half sein Umfeld bei der Flucht?&nbsp;&nbsp;buten un binnen",
+      "sources": [
+        {
+          "name": "buten un binnen",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ0IwbDFPX25EcHo4cUtuTFdlVVREWlZRcktGdzlxOVlnU2hBa2lZRFRYRVRjSWNTd3BsVTI5RTFWNDBpOVljLURfQkVkc2tXaU8teUVOQURNRmV6Y0pkc2M1SVFHN09ySFY0bzM2bERfN2l4UE5xb2NSeU5wQUt0WGZoSTgzZVl4QnZ2aGlEYW0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "b10450b122d7",
       "title": "MSD Schweiz erreicht über 300000 Patienten und Patientinnen. Neue Sustainability ...",
       "published": "2026-12-10T08:00:03+00:00",
@@ -159,36 +121,103 @@
       "matched_keywords": []
     },
     {
-      "id": "8d1f74dff19c",
-      "title": "Perimenopause: Erste Symptome oft vor unregelmäßiger Blutung - Dosya Haber",
-      "published": "2026-12-09T20:48:00+00:00",
-      "summary": "Perimenopause: Erste Symptome oft vor unregelmäßiger Blutung&nbsp;&nbsp;Dosya Haber",
+      "id": "220630608a75",
+      "title": "Keine von zehn Hautkrebs-Apps erkennt gefährliche Muttermale zuverlässig - Forschung und Wissen",
+      "published": "2026-12-10T06:56:28+00:00",
+      "summary": "Keine von zehn Hautkrebs-Apps erkennt gefährliche Muttermale zuverlässig&nbsp;&nbsp;Forschung und Wissen",
       "sources": [
         {
-          "name": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb1dFaTlING1LVDBWVFREb1ZtUHpiekJXRUkwbC00Mmx4ZktRX0VPZVZ2ODlzdlp6Rl9YZDdxNGlhdXRjS2dlRU9sUl95dkZDZG40U3pxckp5Q3lxZjA2OHFZUV90WE5MOGo1SlNkX1RseTlPUk9IUFEzdHlPT3RQdkU5MWVOU05FVk5idEVxSHhxS1VjbWU2U2tyZFJmYTBsLWdhZWdsTQ?oc=5"
+          "name": "Forschung und Wissen",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcVB5R2syUFVQcWlUdERVSVoyRmVEWjBhU1g5N1dtZ3VITGxfSUg0Ml9HVG50QWRiVlJTWjdJVV9Ud3g1NEozdC1LWXB0NXVPNlp6YzJQSlRGU21pR1p4OTZmd3UwZWdheWRpZkZaelJzRE5wYjI3YkpiRlFaSDFGaU50S2ZIc1pqeVZ4RDlEb0JQZlZJcFBHU0dmWjhEallZX1BLTjJreFE3bndZQ0xMWExwNDdmTWR1ZFphZzlndUROUWYwZzhCVUVpZmNSd2RXWTFDVmxCOA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "7015852ccb8c",
-      "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft",
-      "published": "2026-12-09T20:31:48+00:00",
-      "summary": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft&nbsp;&nbsp;Tages-Anzeiger",
+      "id": "2f0ce2fd9ede",
+      "title": "Schüsse auf Polizisten hinter Tür: Wie psychisch krank ist der Angeklagte? - WP | Westfalenpost",
+      "published": "2026-12-10T05:03:00+00:00",
+      "summary": "Schüsse auf Polizisten hinter Tür: Wie psychisch krank ist der Angeklagte?&nbsp;&nbsp;WP | Westfalenpost",
       "sources": [
         {
-          "name": "Tages-Anzeiger",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlsM0F4ZXZJTkFDLW9GeTlVeUI1X0xhUHFldExUSWU1QmdjVGxyTkZEXzAzakV3LUgzSHVKeDFSbHhNUlYydDVPOHFsZ1JNY1FVRzhvLVpJNEllY3Y3VHpuNmttaUFWc1g0M2JVbi00d3UydERxaUpPOXpqZFdTcDVlU1puekVGajdPQWZWTGtyeFZiZEgxcmZtNGllVFMy?oc=5"
+          "name": "WP | Westfalenpost",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOXAyNUotcWpmSW1FMENTVElCd2lHcGNwMDRhYUVnVllxWW5KMWhTS0lqaFpra1hkbngzNUM2bnNvOEN1WXVOTXhBTkwtaElPTVltLTh0dTBZUmcxNFAybE4xemh5bUtYTVg3NUVqUTVyS19ZUV81Wkh6cFF6clVpS0NjczhBcnV1Q1lHUmMwZXlqQTB3c05STTZ2M1FmTFhITHFyNHpNc3dCdExEcWNDTVpQZHlsWXpYUkZGaDFHU3hXQVEzZFpsWQ?oc=5"
         }
       ],
-      "matched_keywords": [
+      "matched_keywords": []
+    },
+    {
+      "id": "4a783ec0812c",
+      "title": "Biowetter Schwerin heute: Wie sich die Kälte am Donnerstag auf Ihren Körper auswirkt",
+      "published": "2026-12-10T01:40:00+00:00",
+      "summary": "Biowetter Schwerin heute: Wie sich die Kälte am Donnerstag auf Ihren Körper auswirkt&nbsp;&nbsp;News.de",
+      "sources": [
         {
-          "type": "indication",
-          "name": "irritable bowel syndrome",
-          "keyword": "Reizdarm"
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNOHZpRmgwU1RyRHRpTGRYNmt4ajhvY0JfOG5wSUFjU3lOcVBQMkpXLS1KMEpDZHJrT2ozR3NxRXFWTkRyOXN6R0hzVG1KeTFXMlBzTG15T1c4X3FCSE1DQjVJS2VCU2xzTjFPb3IwTkpfVS0zVVRpOENmaXcxU19Ec1dCQTlUS0JwWmtmTmNYY1BINFZZaFlYVUFGaUxvTUFlQnk4Y0M3MEliQUhWcHRVekJWYjZlNFI1Ul9Pa3MtazhBLTl4UUUtdXk1XzR1ajB6U2s0QzVxOXBKcXUtbE5IYk9tTmZSazYzVzE4RmExanpWQjZlSzdXUXFJOHJ3WUJOSy1oUm1kZnhYaXc?oc=5"
         }
-      ]
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "803ce1c652e8",
+      "title": "Biowetter Leipzig heute: Teilweise belastende Wetterlage erwartet",
+      "published": "2026-12-10T01:39:00+00:00",
+      "summary": "Biowetter Leipzig heute: Teilweise belastende Wetterlage erwartet&nbsp;&nbsp;News.de",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRG1oQ3J5UmotLXBqaU1BcERwM1N1c1FjMHZuSlFsdFZZamVPTjI0WWtCaEl3SElOSjY4czZUWnVMZzFvajBHbkcyNkdFanRiblZVaEhRRG5SYjhpeVFZN1BmV1k4Z3ZLZ1l0LVpCR25UcmNJLTRCY3NxQTdXWFZfcjgwY2l3YUZDT2xZUkI1SjFHQTF1YUdfbV9DTTF1X3FmcEc0NUJSakdwR0QtRXBzcHpPYTNZV1d6d2ZrM1UybnFmOGZiWGo4SGhVV0dBeW9UajR6NGpHU25SZGVwd1cyWWhYM092YzV3UDBBNXhaYjMxdGQzcV9SRDJmdGZDSjFIblota1o4ZHRGZw?oc=5"
+        },
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTXotekktMmhkYWV5cENHTm15MVhxdmU4bFVlWDh3aHFjUjdfSy1ZUWRjcnBkZldjcl9KdFZ4UE5JMGttZDZpV2ctemhNQS10VmxUREpzZzU1NTJlSzNmVHR3UERPQ1dFMXF6QUJTeUNhZUdTYVl3aEVRWjl4SUxrN1hIa1dSTlpqMXNTb0xwcEtHMGNhS2FHeHJ4T0hTNzU3V3pJWWZEQkd6NGVKUHpINV9GVm9WRDFKRFpaOXc4MkNCUDRXckJtdnFURHlTUm1KdmZ5T3lob21NTnExWjVIcnhxYzdueFNDb1l3Sy16c2FQU0JfaXI1ck85RjVSSVhOVFRTVTUtYmEwVEw4XzB4cDFB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ae08afb91892",
+      "title": "Biowetter Dormagen heute: Mit welchen Wetter-Beschwerden am Donnerstag zu rechnen ist",
+      "published": "2026-12-10T01:39:00+00:00",
+      "summary": "Biowetter Dormagen heute: Mit welchen Wetter-Beschwerden am Donnerstag zu rechnen ist&nbsp;&nbsp;News.de",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZDVKbHNFbk5JWmlBZzNQVjltM0RKTE5SYmloWmpVYVdGa0hZLWV5M05PSGdKOXVDbUg3TnpTYU1WVWp3RkxPdldjcHVja19IYl9WRVlUUm1LZDJZYVZpc1FGR2xLUDNDclNMUHJxemZiNERCQU01bnU0Z1R0cUVxZ2dFTFZVZmNlWVAyUTdHOWI4SE1QUDN0dVNkNElrY2JLSTZ4Rl9Fc0d6RHZXRExUbU9QRlFVX2o4eE5sVUp4RTZQRmEzY3N3N3FFMDFCel9kcmp5YXJJRE5WeTVOcXVMQU93bUhnUXo0cW1qbjk0RDVtbGx5Y2JGa25tdWhvRW80ZG1TLWN3RTF0eHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "addca8976bfe",
+      "title": "Biowetter Dorsten heute: Wetterfühlig? Diese Beschwerden erwarten Sie aktuell",
+      "published": "2026-12-10T01:39:00+00:00",
+      "summary": "Biowetter Dorsten heute: Wetterfühlig? Diese Beschwerden erwarten Sie aktuell&nbsp;&nbsp;News.de",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdy11YVJQSXVDZ2NOZ2l5MjV6OU5ZSzhUODJoc2NsNy1IMkpmTjVRUnhCZzR0NnJGT1poQVp0U0N3M3MzTnVUekRpSUxSN0lzM29oc0ZLUVd4YVQ5TDJvdlZzWW1tbzBvc0RWR01kaGFqODlpQjRJMkFtR1BJTmhDVzNCbWRiQTJCVGxleDQ4am5zWTRqOHZyTGpKWDhnZHQ0UVIxSnB0SnI3Z1hOWlpOOUJWb1BLZlNpak83NllGRmZ2WGtwRDgyRjNLXzIxTFNyc21ORVBVcHRaYVpwNTU3QjhqaWZtSzJTUi1NWW1yaXVkQUk0aWZPZ3lwZnBTTVo5bXlscA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "904ed27a9188",
+      "title": "Biowetter Bielefeld heute: Wetterlage leicht belastend - Welche Symptome möglich sind",
+      "published": "2026-12-09T01:40:00+00:00",
+      "summary": "Biowetter Bielefeld heute: Wetterlage leicht belastend - Welche Symptome möglich sind&nbsp;&nbsp;News.de",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaEFtY0thUG5zWGZETW1Bel9ZeTlET1FkWDIzdmJUV3Q4ck1ZcHRSRlFOdUczSXhkRlBndDVTcWxFNGY0Zy1xSkFDZzgyaDljMW96QlkwYVlndTFaR0FIMGxtd3R3dXhBdWVkNGQwR2tHZXpwNkpKNjdKclRaNGFEb3ZFd0FzYjVJb3V5VmxUd0IyTEtMVjNRVVBhTlVBMDk5by16c2lCc3Y5ckhmVzVxTHcxVFU3eklDYS01ZURaS3l2TVdoVUNmcjl6Z0FGRE1ZRHByb1prTjI5cGNsdS1PLVhGeV9FbEY3cndZTHlZNzhnQXM3RXQtOWFCRDZoQlZwTDktYUcwNGl6c3hZ?oc=5"
+        },
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxONTAtSlAtR2lBVjdMTXM2ams5dzE3WjdZbmZzaWhVa2pCdUNVc1g4QXhnT29LNnE3SEE2d1VvRWhadnd4S3lrYjJGRVhRR05XazN4NXBFSVZWSVFGVTBDckFEaXgtNHNrNXllNVNIdHRqaVM1bEVhME9tWW9LejRRMDlLaFJsTEFrZERpZWMzWnZQbi1FZ0VwRmtfNHFuX3FoQWhSdjBlbWUwRWo3aVg2NkI3Q05MYmNjb3FxWUFNTkZORnFWWUFwR1FIajhLV21WbmtZaGpKVnFlX1VPaDRmQldINklaYV84MFZNZFYzR0hLNVlJQmhRYkZVSzVwZWNBUkFz?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "23ce2a5b2030",
@@ -199,43 +228,6 @@
         {
           "name": "Ministerium für Arbeit, Soziales Gesundheit und Gleichstellung",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTnZ6eURpWXVKTW9wR0o0VTVqSVF4TG1GOWZYV1lycEgwb1FSbzVsRklvSlFOUF9ORUR5SWhWYzg4ekRkbWJEeTdISzQxSUJ6eko0R08xZTJxcEttQkMtVUt6M1l4dFg5YmFKMmZrTFROTG9UZHN2OGFJQTNNaHhJTU40RXNCV0t3UHNVR2pZaHRET2pUU18zNURSQ3FGaWJ2RzJkMFBuOEFFVldNb0gwUW9VTG4tWVprT09fSXQ2NHI2Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cb80fb1a7909",
-      "title": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.",
-      "published": "2026-12-09T18:10:01+00:00",
-      "summary": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "Schlafstörungen"
-        },
-        {
-          "type": "indication",
-          "name": "obsolete vitamin d deficiency",
-          "keyword": "Vitamin-D-Mangel"
-        }
-      ]
-    },
-    {
-      "id": "599cc74a95b1",
-      "title": "Eisbaden am Altmühlsee: Christina Schock will Teilnehmern Angst vor dem Kälteschock nehmen",
-      "published": "2026-12-09T17:00:00+00:00",
-      "summary": "Eisbaden am Altmühlsee: Christina Schock will Teilnehmern Angst vor dem Kälteschock nehmen&nbsp;&nbsp;NN.de",
-      "sources": [
-        {
-          "name": "NN.de",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONUx4a1gwV0xWbkY3VC1zZnNtSjhMM0NVZXRUaTlaZk9GbjRiQ08zWjFLblAyUHU2ZEFjMmVEUFhMWEQxMVhOb21MTjlzX0pNcGNVZ0hTQ19LV2gyM01RVkVSZ1MwY0F1TFZvV045VmtxakFYbF9BdmVVY0xIUV9IakdoWjYzWGY1ZExQU1RqS29Xb0R5aVZQMFpHMENIWk50N09ubGc0TF9TOW12YzRhR0hhUm9seGFUTVRUNGZJRU5JNDlvZDdSckhGZ1BEUEltN1oyZQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -267,103 +259,6 @@
       "matched_keywords": []
     },
     {
-      "id": "a4bbdd1885f8",
-      "title": "CK*Leben: Vergeben, auch sich selbst zuliebe",
-      "published": "2026-12-09T13:39:16+00:00",
-      "summary": "CK*Leben: Vergeben, auch sich selbst zuliebe&nbsp;&nbsp;Cashkurs.com",
-      "sources": [
-        {
-          "name": "Cashkurs.com",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdU5KdDBvZXczWlVfd1Eybk9oa0lPLVhXR2MyRzR2NDJ6dTR2YXRzSkxuTDVTMXFMNWxUU2ZNUWxjYlFYNkp0dGwxQWpvX2pzUUpoWk5QOUFudS1NZEgxdG1zWC1WaWlTems4TWlkQ1B6VW1ta0Z2bUxLOGRYOFpmZGI2NmotZnNaaTloV2RLRTdsbEotbXpHOFdQYnk0d2lnSkhB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "68adad8f0bee",
-      "title": "L-Glutamin – Wirkung, Anwendung und Risiken im Überblick",
-      "published": "2026-12-09T11:48:00+00:00",
-      "summary": "L-Glutamin – Wirkung, Anwendung und Risiken im Überblick&nbsp;&nbsp;FITBOOK",
-      "sources": [
-        {
-          "name": "FITBOOK",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWXZYRUl6Nzg5V3k3cVllYURMcW9UNmxxUUpucE51MXVfZXVXZFB0eXdYd0dwSXJuS29KX0pWbEM3RlFwaDNycU1QU0xtZ1FPLXgwU3B2QUgwVHdGWUtTdkUxdVdUZFNhNnQ2UWZwYXpjX0FQZUR0aVlFT1R4V0lfRS1ZUEsyZ0RDczh3WHUxUUotZk16QXhNdUlyMWRWRmdnWndTdE9VTXF2QlB2aFBTeU9VU2p6dkFSbE41R0pB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fa66bd309a14",
-      "title": "Rada Trajković zur Wahl eines Vertreters: Hat die BIA ihre „Schläfer“ rechtzeitig in der Studentenbewegung platziert?",
-      "published": "2026-12-09T11:45:27+00:00",
-      "summary": "Rada Trajković zur Wahl eines Vertreters: Hat die BIA ihre „Schläfer“ rechtzeitig in der Studentenbewegung platziert?&nbsp;&nbsp;KoSSev",
-      "sources": [
-        {
-          "name": "KoSSev",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUXMyT3g5cHpVSzU3bVJJRXhOaVNqeVVCUzdmY3VZUXk0eFdnTTN3Ukc3QTRxb19nTTMySUlDanc5RDVIQUdmWWZWNEJrNlp4RjR3WDBiNEdGUkMxTXVqSGR2QVBmNUxtWEpvZEdlYW40a0l3TmlsdGotVHdlcE1XdzZXVVFvUzFnclFXdjZraHBlUVpqbnQ0R0habVBoY0doR2ZrOGUtSnZBM2t1Q01HZmtHVE1RdmdVUjRDQkJhdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f254eabaac9c",
-      "title": "Novartis weiter neutral",
-      "published": "2026-12-09T09:59:39+00:00",
-      "summary": "Novartis weiter neutral&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15eXdDTmQxRGlCOS1oRnBSVG44bFE5Zng2Rk5VQU90aURZVzB1MGg1X1AtRGZMS00xUUZTY1JCc3BwUjJ4MnlZQ3hKQ2p5NzU1ZDgySVRXelh4UVIxbDU3a3JtcGFfT1R0bk82Y1ZranVNa1UwdE04c2RB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c1d094e784f2",
-      "title": "Immer wieder Blähbauch: Wann SIBO dahintersteckt - Frankfurter Rundschau",
-      "published": "2026-12-09T09:40:00+00:00",
-      "summary": "Immer wieder Blähbauch: Wann SIBO dahintersteckt&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTmIyb2gyUnQ1WUxNNkczdEN3U0pPYnpCenMzSmcxeFAxN0JUd3E3eVppSC1ISjQ5dWJyaThDbG5scDF1TE5BdHRIU2JybExEMU4yb3Q4UUpUSlF1YldVY0x4THFZeFJmaUhucXM1dzRHWUtkSERsTGhxdThhRUQwTWJYQ092VUZDWHdtXzBMNFJmRzBR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f20c6c8f57fe",
-      "title": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer - Pharmazeutische Zeitung",
-      "published": "2026-12-09T09:30:00+00:00",
-      "summary": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer&nbsp;&nbsp;Pharmazeutische Zeitung",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNGVVZ0WUJndlhGaWlBcFdIcmdWV2hkM2xteVZqaTRheDRoZ1R0NjNyYzVQRHZJVzFwZFhTYlRSZFJLWnFOVjdYWHZWaEp0dU1IWXJNUlJFRXRLc2VpWWx4MUtuUDJ0QW15OWJ2Z0FMVXdoMG12SG5sMGl6UUtMOUdhNTljTmhRM3lvLXpyYWxYTHNpXzFjRkpyZU9fOGE0UWJNU2wxYw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Alzheimer"
-        }
-      ]
-    },
-    {
-      "id": "d27e5faa8d01",
-      "title": "YouGov: Erwartungsdruck und keine Unterstützung vom Arbeitgeber in den Wechseljahren",
-      "published": "2026-12-09T08:53:41+00:00",
-      "summary": "YouGov: Erwartungsdruck und keine Unterstützung vom Arbeitgeber in den Wechseljahren&nbsp;&nbsp;werbewoche",
-      "sources": [
-        {
-          "name": "werbewoche",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWpJeDhNbFk3STRlUTBkdDRvT01OaDBpR1hkN2g3bldmLS1zYUtBeUVMc2Vmbm1sd2txQnNUeXQxVkZIMGx5TG82cTk5U1YwbWJyUVZvdzJFNGpWSGUzNER4ck5BelFQZ3dzTzFEQkRuNUhMRktXb0hxUHNvV2FQc25DQ3JYR0EzNEdXWldLVjBQRjB1eW1uNjh3eTJkT2ozdjhoMHVjQXhKNVZPcHRqbGNIb1EwbE5hdFNHNmQ0TkNJQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "e7c5a143a7ec",
       "title": "Rezeptfreie Medikamente: Worum es beim Rechtsstreit um die dm-Online-Apotheke geht",
       "published": "2026-12-09T06:26:18+00:00",
@@ -372,57 +267,6 @@
         {
           "name": "Tagesspiegel",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUkxXY081TGVJQVpxRVdHcGRScE9qcEdrTEdkUU5GTU96d0tkWUpUcWtUWkZCd2NzU2RTRmhJeGhoUE4yQXRJd2tXZ2t0NFdNaGVGQ093c1lxQ0RMR0tfSGdERGVOYnFjY0VJaVQxakQxb0RMMHRNNjBEeV9PWFdyMnNDbDJsclZGRUdjbkZVdU9HTUdxZ0FPRjR3Mlc2TFVOME5FSVVWUURUTFFPX2toQ3pyeTdOcEVrNXkxTVFJSUhub3U4cHRnNWkyU0JwQmh4WW1OQw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b871664cf3f4",
-      "title": "Restless Legs: Warum der Eisenwert wichtig ist",
-      "published": "2026-12-09T05:45:00+00:00",
-      "summary": "Restless Legs: Warum der Eisenwert wichtig ist&nbsp;&nbsp;24vita.de",
-      "sources": [
-        {
-          "name": "24vita.de",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "Restless Legs"
-        }
-      ]
-    },
-    {
-      "id": "68d8b8983b41",
-      "title": "Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan",
-      "published": "2026-12-09T05:33:11+00:00",
-      "summary": "Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan&nbsp;&nbsp;Informat.ro",
-      "sources": [
-        {
-          "name": "Informat.ro",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "Schizophrenie"
-        }
-      ]
-    },
-    {
-      "id": "3dab21304e01",
-      "title": "Insomnie: \"Schlaf kommt, wenn man aufhört, ihn zu wollen\"",
-      "published": "2026-12-09T05:18:00+00:00",
-      "summary": "Insomnie: \"Schlaf kommt, wenn man aufhört, ihn zu wollen\"&nbsp;&nbsp;medonline",
-      "sources": [
-        {
-          "name": "medonline",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWxTV21OODhGMDlBQTAzNG1pY1lXY1UzVDJYQjg2QmtESFBlMmwwWlM0TDBuWjNPcnNhek1DSk9HY3lkenBXZjZjNUZHeTNZVDlYcXdlaVhReUdLSWNnenZOV3pEY1gwZ1F6eWFXdG5JUW9lOE0xdjFkRWI3T1NjXw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -441,23 +285,17 @@
       "matched_keywords": []
     },
     {
-      "id": "2e71c4f183ef",
-      "title": "Nachtschichtarbeit erhöht Long-Covid-Risiko dramatisch",
-      "published": "2026-12-09T03:23:38+00:00",
-      "summary": "Nachtschichtarbeit erhöht Long-Covid-Risiko dramatisch&nbsp;&nbsp;BVZ.at",
+      "id": "ac51ffd83508",
+      "title": "Biowetter Frankfurt heute: Witterung leicht belastend - Diese Beschwerden könnten Sie spüren",
+      "published": "2026-12-09T01:39:00+00:00",
+      "summary": "Biowetter Frankfurt heute: Witterung leicht belastend - Diese Beschwerden könnten Sie spüren&nbsp;&nbsp;News.de",
       "sources": [
         {
-          "name": "BVZ.at",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGM2SGppcnNpY0x4bjZkUmlITmV0bWFhSmtmZGEwdW1CUkFBMGVpRTBnSFpMVzZhVnh0bUpxdkdLanFWeUgzUmVlT0QzS1phSkxTNklWV1dRM3lkMUg4OUoyTkM2UjRDazFKM0lpOUF2VEx6ZlJfdk9VX1Rqby1ILWJQSkI2cHVnRmNmM2xKVTVaOHo2MEU4T0tMMnM?oc=5"
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNR1cwdnBOdFB2MDM2bEdyRzQxZ1BqSmNyTWxZSTNjMVhTSmMtbTRLYXR2Qmx6Q2dZeFhWTFJvMmFuWVNBZTlnTkR6QnFqZHBoLTc0THVMSUxuclBOdWdsN2l3TWh5WFpxYW9ZLUI3cmFDcTlVSGNBbkNQeTVsODRKWGdVdW81dGFENzhVM3ppbkc2M25qQVZhbjRnSERSeG5YSE5CWk1MXzFldlJIWlhlTHlndk82NVpNQzFNVE9JNUp3Mk5fdDlCTF9VblVFWFk1eFFUS2JtYXFzdFh0XzEtaTllcHU4VXpIZGhfZzhPTEJmdFNIUHluem9EZFZmUV9weEtiMXNxdw?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long-Covid"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "240da43421ad",
@@ -486,45 +324,6 @@
       "matched_keywords": []
     },
     {
-      "id": "837e087d31bc",
-      "title": "Weihnachtszauber vor der Kamera: ARD-Filmcrew dreht derzeit in Bernau - Bernau LIVE",
-      "published": "2026-12-08T14:53:41+00:00",
-      "summary": "Weihnachtszauber vor der Kamera: ARD-Filmcrew dreht derzeit in Bernau&nbsp;&nbsp;Bernau LIVE",
-      "sources": [
-        {
-          "name": "Bernau LIVE",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUo4UnVnbXpuYV9MV1J6TGpFNEV4b0VhYXZLdXdiT0VMSWZRX1czUHZRaXhQenJMYXFaSUZlZFVXU0UwZXNnOEotWUh4R1NIY2JnN1ZBVXcwVGVRTFlmYU41X1FSTUczRzhuNTFBbzZ1bURfNnM1bE5BdEZITHBWdkpyRVk1WWVudGJnbG5oTkNhVVFjbm8yZzJGWGpwTldo?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "76e17a3ec725",
-      "title": "14 Festnahmen in Frankreich wegen Missbrauchs via Internet - Der Standard",
-      "published": "2026-12-08T14:35:00+00:00",
-      "summary": "14 Festnahmen in Frankreich wegen Missbrauchs via Internet&nbsp;&nbsp;Der Standard",
-      "sources": [
-        {
-          "name": "Der Standard",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMFBPU1NvUzltWnBFYVJNc3RPWDAwNmhJc0Y4RVotR0RVSnl3T0N6R3BiLXdSMG9VaExIanBrdXJiTHY2NUlBWUkwaWZZaFpGMk41ZFF3dkJmYVhQQXZZamVIazhWM1RpNHBRLWJMMWF4bFkwbzVwR3k5aS1TMEVINmp0WkVrVVNVdFhCUzhCTmFrU0JidHVvRUg2LXZCczVWWXZQTk41YjU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8942c68eee68",
-      "title": "Diphtherie: Auffrischimpfung alle zehn Jahre - Pharmazeutische Zeitung",
-      "published": "2026-12-08T13:30:00+00:00",
-      "summary": "Diphtherie: Auffrischimpfung alle zehn Jahre&nbsp;&nbsp;Pharmazeutische Zeitung",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVk9ja2NwMEp0S2NHSUlndmtiSmc4UERIOWZCcDY2aEZDdkwtelFWWldyS0twZEhZZ2xnWnJhNTJZbFptOGoxanlSd3c2eEtpRzNFcVg2cnZycnlHbzMxd1Bxa042c3lGeE1zVnoxekVWdGIxcEpaVjZWLXNfYVFxeVBhbDZCaWZzUnY0SHNLMFdZSnh6WXo4XzFsZ0R0ZVF3TDNfZ2pRTVdSdENtUXlJLUVWcE8ydlFCQUx4Y1RnbWVPZXNG?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f27b946024cd",
       "title": "Medikamentenpreise: Was dürfen sechs Monate Leben kosten?",
       "published": "2026-12-08T08:37:00+00:00",
@@ -536,38 +335,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "84f1b4862588",
-      "title": "Sauerteigbrot gilt als gesünder – stimmt das wirklich? - FIT FOR FUN",
-      "published": "2026-12-08T07:00:00+00:00",
-      "summary": "Sauerteigbrot gilt als gesünder – stimmt das wirklich?&nbsp;&nbsp;FIT FOR FUN",
-      "sources": [
-        {
-          "name": "FIT FOR FUN",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR3pRcDFDZXdEZTZyamRwV3RTT2FaM1g5dl9uRWVNektNendPb3R5Rm9ubEpKd3dMclp6STF1dl9RXzl5UWNNQlBVSmZkQTdZZHNEM1JDT2Z2bkljaVhpU1dSRHJfaFpjNXFQdkpoUTd2Yy1Ud2N5Nl9SM3RySUQxVXdqZ25nNWxqb0ZVM25HcEotc1VjRVc1NFVGLTg4VXZhaFZmOXV3bUxNdUNRaFY1VDh3OGU4NVl2WkJLS0hVZ3FvQ0F5eS1kZWNoY0pfd0VYYnRyVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ac59a2b5265a",
-      "title": "Thought-Leaders-Übersichtsarbeit: Ein Stoffwechselenzym im Nervenwasser und das Ansprechen nach zwei Wochen könnten therapieresistente Schizophrenie früher erkennbar machen",
-      "published": "2026-12-08T06:39:57+00:00",
-      "summary": "Thought-Leaders-Übersichtsarbeit: Ein Stoffwechselenzym im Nervenwasser und das Ansprechen nach zwei Wochen könnten therapieresistente Schizophrenie früher erkennbar machen&nbsp;&nbsp;EurekAlert!",
-      "sources": [
-        {
-          "name": "EurekAlert!",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Pb3dkSkdYWkQxLThHWm1hMjRmLUFCeVluSkZZeFozMUJSNGViT1k0a2k3VkZhc2JiM19xRmd4YUh5NW9QNkJFU3B6YlVvYmpZNUNlTEFUX1RJQnNBSnBQdkNPbkxiZlZGQ1U0UzB2WUYydw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "Schizophrenie"
-        }
-      ]
     },
     {
       "id": "d04192819003",
@@ -591,6 +358,25 @@
       ]
     },
     {
+      "id": "b3a4b33f98c1",
+      "title": "Wie gut hilft Telemedizin bei einer atopischen Dermatitis? - Ärzte Zeitung",
+      "published": "2026-12-08T03:31:00+00:00",
+      "summary": "Wie gut hilft Telemedizin bei einer atopischen Dermatitis?&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXBhVVN1Mk1zck9jV0Z6S280Y3NRbnFqbHF0dlhFMVQ0YWhTQnBuREQzSnc2YXIwRkVMQzg4Y0E3V0ZPeGFuZXZUMmFCRmhJTW1kY05MRHFCRnFJTDFmM0t6TFdvTEQ4cXVYdF81N2c0eVpseEJ3OE1LUE9BamNIajI1NW1OSzhiVkFOWjdNdnY3bWhYVWxiUWlnRTN3LXE4eDVKWWVWRVRzQm1NVXl6ek5jdjZWLXRoemtzakJwNG1JZlp6MnpaTThn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis"
+        }
+      ]
+    },
+    {
       "id": "4620be295e2c",
       "title": "Durchbruch für die therapeutische Krebsimpfung beim malignen Melanom - Ärzte Zeitung",
       "published": "2026-12-08T03:09:22+00:00",
@@ -608,45 +394,6 @@
           "keyword": "Melanom"
         }
       ]
-    },
-    {
-      "id": "2746987701f1",
-      "title": "Denali Therapeutics-Aktie: Studie erreicht primären Endpunkt",
-      "published": "2026-12-07T21:30:56+00:00",
-      "summary": "Denali Therapeutics-Aktie: Studie erreicht primären Endpunkt&nbsp;&nbsp;ad-hoc-news.de",
-      "sources": [
-        {
-          "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlpMZV9mOTVGdXByRTloaGNVanNiUDFKOUdRcS1INlA2eEFFLVZuWmYtUjdzdVdoXzh2Wll0bTgxWlAySVJPeVBoakxsSktGX082ZmhGU3dLc3dLMVBwMWlZM01meGRlY01nc2R5TE5lVzEtaUV4dnZoRExWbU9PLThjOWlyX1hLLVhvRnRyd05LdTZuODhNaXJfdkVmMjl1U1l1R29zT1Q2NEpHOWlQVDJBbTgxdFVfVU5vbzJta24?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "82f4eeb394c2",
-      "title": "Fast jeder zweite Klinikarzt erlebt oft Einweisungen wegen falsch genommener Medikamente - Apotheken Umschau",
-      "published": "2026-12-07T16:18:23+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Apotheken Umschau",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTdVN2NIUWp6OUZvc0tZRmFsR01EMHlqTGFMcTJiODNGNlMxcWpiMUlrcVh1WUNWQUF1SnFJN3EzZTcza2xHanoxNzc3YWlwN2l6UXEwSjdsTGtPZm5qQ3dFb3N2QW5WeE5zVTlFc2F4NUk1VFRuQVlqYmdScXlmck9oVlJaZUwwMC1FUzZZY3l0M1FtSno3cFFLZGhvZlpqZlkwNENFalJOcnV3cDlR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f0bdffc45c85",
-      "title": "Newron Aktie: 618 Patienten, ein Wirkstoff, ein Quartal – warum bei Evenamid jetzt alles auf dem Spiel steht",
-      "published": "2026-12-07T13:09:35+00:00",
-      "summary": "Newron Aktie: 618 Patienten, ein Wirkstoff, ein Quartal – warum bei Evenamid jetzt alles auf dem Spiel steht&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFlzZ2sxNENLVmw3RVYzS0dEekZSOEFyUVJvd0dpdVJNd1lkZklvdWJncmd2anFHUzlEV3M0aW5yaUJOX3R0Nm1QMjhObm4yVHB3VVJUU3hTaXZRc3NBY0NsVkZaWi15LWw5MkxVdktobU5Od2hGT2h3T0Frd1RtcE1NY0RyNnNHY09ycUZBZHUwdk1IanY3U1IwOS1mZlFtVlkyLWNNSWkzZmFs?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "771e39721ce1",
@@ -675,162 +422,40 @@
       "matched_keywords": []
     },
     {
-      "id": "3bb6b64b6a8c",
-      "title": "Eisenmangel: ASH hebt Ferritin-Grenze für Erwachsene auf 30 ng/ ml an",
-      "published": "2026-12-07T11:30:16+00:00",
-      "summary": "Eisenmangel: ASH hebt Ferritin-Grenze für Erwachsene auf 30 ng/ ml an&nbsp;&nbsp;ad-hoc-news.de",
+      "id": "aeca9313cd5d",
+      "title": "Studie zu Hautkrebs-Scan mit dem Handy: Vorsicht vor diesen Apps - KOSMO | Eine starke Verbindung!",
+      "published": "2026-12-07T11:22:57+00:00",
+      "summary": "Studie zu Hautkrebs-Scan mit dem Handy: Vorsicht vor diesen Apps&nbsp;&nbsp;KOSMO | Eine starke Verbindung!",
       "sources": [
         {
-          "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOejdyLTA5MGFrVnIxYjNIZ3lpbVBLNXQ5WE9Ndk5CVURmU3VpZUk3eURGQ2RJNjFsVFN0cGppN3RXOHJlZEpEcmNEc0VnNjh5aDJGYllfbkdwVENGM2M2VFVKUVJJbE83eG1iMFBOdEhQUGlDd21LTlFHMmlXTVNrbGlwOThjV0F6RVdUMkdoaGdhR0N4MU1VbXhiRk95R3pJUVJnMmcwdjRBc21xOVliTU5SMm9mcVkt?oc=5"
+          "name": "KOSMO | Eine starke Verbindung!",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHkweFp0R1BFcmFDdmpCM3ozU1RmMzZOZXpWLVhRWktHMHg0WTdNcDJpSkxkYnIwVG9fR1BGTmNNZEM4czM0Y3U5NFJuTWtyNm9heDQweUJac013YVY2bThRa2dkT2xSakRqSmRtTU9KSU1NRlRjTTZuV3FGZDRuUDVaemNVYWljZHVNTHVR?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "23057a016fab",
-      "title": "Chronische Darmbeschwerden verstehen: Madeleine Bauch von der Privatpraxis Bauchgefühl verrät, warum eine individuelle Diagnostik so wichtig ist",
-      "published": "2026-12-07T09:34:06+00:00",
-      "summary": "Chronische Darmbeschwerden verstehen: Madeleine Bauch von der Privatpraxis Bauchgefühl verrät, warum eine individuelle Diagnostik so wichtig ist&nbsp;&nbsp;Merkur",
-      "sources": [
-        {
-          "name": "Merkur",
-          "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQUTBLX05CTjktOWNKNVNueGJvMHR4aWk0cThhTVNsY3JMUjF6OG9saGVGR21BVmVzRVR2T08wM3VNdm9jcWtGS1ZLZDZQQ3RCMUplM1ZCbXdEUmFDNDd5OFpEcU1ySDBBbHVTZXNUcnZQVkszU1haU2h3QVY0NjRXVVhMbjhGQkt1aTZRY21tNWVrNk1EOFpzTjZGWUVCaklxR0R5WnJBcTZwNGJPdWlKVHgwdTlEbllPZVZxUnJNZ001MDg1dk1GNnNraU9tYUtYbEJvSmxjOFNCaFV1cFg5TkhlQ1g5SEVrVXdIaHhWc3ZEX19GZWpmUTFhX0k4dmdJR3FPd21YT2xRMTB0SWJhZ211Qjg0RVRsTUZrZG1qanZEYlI2SkE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c874d056b78a",
-      "title": "Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen - Frankfurter Rundschau",
-      "published": "2026-12-07T09:22:00+00:00",
-      "summary": "Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "irritable bowel syndrome",
-          "keyword": "Reizdarm"
-        }
-      ]
-    },
-    {
-      "id": "ff643d5cc409",
-      "title": "Der DiGA-Fast-Track im BfArM – Bewertung, Erfahrungen und Weiterentwicklung - Springer Nature Link",
+      "id": "42dc34d483ef",
+      "title": "Eine fünffachärztliche Konsultation, die die ganze Nacht andauerte, half einer schwangeren Kambodschanerin, eine lebensbedrohliche Situation zu überwinden.",
       "published": "2026-12-07T08:00:00+00:00",
-      "summary": "",
+      "summary": "Eine fünffachärztliche Konsultation, die die ganze Nacht andauerte, half einer schwangeren Kambodschanerin, eine lebensbedrohliche Situation zu überwinden.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Springer Nature Link",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoLW93aURsSkU3S2xrSnBsUzc4NmdJSU1hejJpbnpiV2Fuc1NPVU5oUEtILXk1VTBiTkM2aFFJaVFRT1BXakE0QmpjNXMtbUwtY1l1bnA3cjl4clRwQnBnX1I5MkJ4VWJJaWdhZw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQXlnTFozYkZmQ1hzQWZpSjFlR3dnb0xkc1R6WTRMbFBET3MwSXJHRGxmWmhZbi1vUkJKMXVvOVdXYXZOdU1pQ3JqcEhGR1VLSmV6UnN2QTBrYkpHTmNUU1JsZ096eVIxUmdhM0o4SWI4Z1pQc2QtalluSTlFU0JFcmdiQ3pSUjh2WXZvYUJlMUZXOW5HVWhCQ2szZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "2933bb51d55c",
-      "title": "MOLOGEN-Aktie: Positive Studienergebnisse - Kaufempfehlung bestätigt! Aktienanalyse",
-      "published": "2026-12-07T07:46:25+00:00",
-      "summary": "MOLOGEN-Aktie: Positive Studienergebnisse - Kaufempfehlung bestätigt! Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "0c378e0bd8e9",
+      "title": "Hautkrebs-Prävention: Experten empfehlen Verbot von Solarien",
+      "published": "2026-12-06T09:50:43+00:00",
+      "summary": "Hautkrebs-Prävention: Experten empfehlen Verbot von Solarien&nbsp;&nbsp;healthcare-in-europe.com",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNy1ibVlFUHMwWVdoYlZ6Wlc5ZW5odE5IanhXSU51Z3ZNNkk5blZLNmdjR3lNT2V0X1ZIcm1FVmFQeml2U0VDd3h2SjNqMHV6RlphemRza0M3dnlBRjZiN1FFdXpUMmZodDMtSnJNdUE0OEl4amkydHRZM0pXcWNhdUFjM1RQdnZhUnhWQzg4aXBSdVRNWWlXaXRIU1dSRzRfdGJ0UVZ5amM4MWdqeTREWFhFdWtiQzBtdEhmR3pZVDdlNjlMWGNN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ee5f42f610d6",
-      "title": "Pfizer Schizophrenie-Medikament",
-      "published": "2026-12-07T04:16:16+00:00",
-      "summary": "Pfizer Schizophrenie-Medikament&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "Schizophrenie"
-        }
-      ]
-    },
-    {
-      "id": "e3e5836dfb4e",
-      "title": "Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann",
-      "published": "2026-12-06T19:00:41+00:00",
-      "summary": "Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann&nbsp;&nbsp;n-tv.de",
-      "sources": [
-        {
-          "name": "n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "Restless-Legs-Syndrom"
-        }
-      ]
-    },
-    {
-      "id": "577cd42b6711",
-      "title": "Roche: FDA bewilligt beschleunigtes Zulassungsverfahren für Tecentriq - Aktienanalyse",
-      "published": "2026-12-06T18:44:03+00:00",
-      "summary": "Roche: FDA bewilligt beschleunigtes Zulassungsverfahren für Tecentriq - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdC03a1pFYm91TkVDYkxPR0R5MTVpa2tPQ2piR0p6STQwc0VrZzZEakhWejFDbWdudmJzNW9rREt6cmVSc3dZTFVVRGNRRUstV2FzNVo5THpoNUZVQTlMZV96MmpJZEd4RDRCekFzT29vZVFMSEk5ejc5Q3NhZ1FGbXpzZnZMa0htbDU4ejhydWtINXJ4TlVDb01xMlhYaW9wWjdnNEw1OFdGeTdqVjl0ZXBLRm9GVkp1SU9DTVBkRThBSEpaRGw1QU9DRQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6632a63c9909",
-      "title": "Räumungsklage kurz vor Weihachten: Lions Club will Schwabacher Familie helfen",
-      "published": "2026-12-06T15:00:00+00:00",
-      "summary": "Räumungsklage kurz vor Weihachten: Lions Club will Schwabacher Familie helfen&nbsp;&nbsp;NN.de",
-      "sources": [
-        {
-          "name": "NN.de",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQTZaTm4tRlJMaldrVG1HV2kzMVVrbnktUWJUZ2NtWEE3NlFuYV9xZU44WjNZLUJicnZTNVhyRXQ1WVVtLVBiNTE4ZnhCcWg5cnhtT0dlTnVFWGtOWXN4cjBZUXBnbHZvSENESkJUN1NXNjh6Z3plem9IQmVNUm9lMExYSUhFeWd2cXRLX1JEV2xCVUpTcFlCc1pYQnE5X2NFMlhLNzNRMk9vdW5MaUpHOWMweEVwTkszbUtvTEVRcw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4f354344d88a",
-      "title": "Verstopfung: Zwei Kiwis können besser helfen als Flohsamen - Frankfurter Rundschau",
-      "published": "2026-12-06T14:12:00+00:00",
-      "summary": "Verstopfung: Zwei Kiwis können besser helfen als Flohsamen&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkN5bUxfQ1B2ODVjRFVCMHFwcGFxNUNPTFJPMlQ2LXdGTEhNSEFsS1kxRjBvbEJGdGdFR2owQ3NDcGd2bjFmelV0OHI1d1FCSm12aVNkQk0yTVBqdl9LM0JFVEZtclRMb3BMSzVtalNnZV9xbWFMdXZ6QVVVWFR6S1IwX0VNdXdrcG1MbFRpZ0ZvaHNsZzFMekFYN3B5bTAybEE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a2c77c2c5ff1",
-      "title": "Urteil am Landgericht: Coswiger rammt Nachbarn Messer in den Bauch: Psychiatrie statt Knast - Mitteldeutsche Zeitung",
-      "published": "2026-12-06T13:00:00+00:00",
-      "summary": "Urteil am Landgericht: Coswiger rammt Nachbarn Messer in den Bauch: Psychiatrie statt Knast&nbsp;&nbsp;Mitteldeutsche Zeitung",
-      "sources": [
-        {
-          "name": "Mitteldeutsche Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFNuOTVCUFE2UjZWTGhFVFBSVkhWWkRNY0RyNkROZzBTU3lORDQ0aVFHR2VHc1cxbHFaRGk4MEdaVTFIb2RneGNjV2Z3RnlJMzg0MThWOTR1Vm9aWnJlcjJzbWMyM29HZDJZclVQOUdhVjVYN2czeFhJY1BGMzRPNGQ0RkZjT2lYSUVVbHZ1UWVveXJGak05M19QQUktcWNlLWgyM09fR1dkcldhdDdr?oc=5"
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWxpb0dnNEpVRWkwcHBGXzhtZWFRbnpjdFBFdS0tYlZiVlJpZ3dRamZTSGV4djhjLUFoVEJwTXplWWdEVGVJdmFLTC1FYzh6Tng3UlYzUkV6a1UwbkphaENock14UHhJQ3otaDZrbjZJRXJGOWlubWp1eWloN016NG9RaG41Q3Ni?oc=5"
         }
       ],
       "matched_keywords": []
@@ -849,98 +474,40 @@
       "matched_keywords": []
     },
     {
-      "id": "694fc58ed628",
-      "title": "Eli Lilly \"accumulate\"",
-      "published": "2026-12-05T23:04:59+00:00",
-      "summary": "Eli Lilly \"accumulate\"&nbsp;&nbsp;AktienCheck.de",
+      "id": "4b68575485c8",
+      "title": "Ein Leben für den Schlager - Komponist Ralph Siegel ist tot - Neue Westfälische",
+      "published": "2026-12-04T22:01:17+00:00",
+      "summary": "Ein Leben für den Schlager - Komponist Ralph Siegel ist tot&nbsp;&nbsp;Neue Westfälische",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ibzhfWFZvUVdjRHlTQzZaRmx0U2pRQVVJWDRxYjV4QVFSYmFRUERqU1JfbHpicFJhdU9iUE9iX3E1dmFUOUQ3SlJZby16cTRUa0pfYklCbG9SWk91NW1ZYU9ieVpEWjdlRWtfX2VPSXZYUzA0Z2c?oc=5"
+          "name": "Neue Westfälische",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVctbzZva0ZpeXgxQnVRTm02Y20zdGtsVk9qRjdMTzVobUFUMWY2RzFVTmdXUHVrRWxUeElnb1BPSEE5UFlRLUh4NHdkODJsaG9nVDNyMTQ0S2Y3OW5kTnRjaEJTUUtpNVkzT3BMVExwcHdRVWhjOTZfSjJFc1pBMjNkMnVOdjI4WDA2ZjZZVGVsT3FvUG5rbGFnaUUxUXlEdjdsbFhfMTBObHMzdzJtVg?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "5c00ae1553b3",
-      "title": "Schwarz Pharma halten",
-      "published": "2026-12-05T20:55:02+00:00",
-      "summary": "Schwarz Pharma halten&nbsp;&nbsp;AktienCheck.de",
+      "id": "a2430f617c59",
+      "title": "Ralph Siegel ist gestorben: Was ist zur Todesursache bekannt?",
+      "published": "2026-12-04T20:52:53+00:00",
+      "summary": "Ralph Siegel ist gestorben: Was ist zur Todesursache bekannt?&nbsp;&nbsp;Südostschweiz",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VeXVONHZCUVhkNldXZkpYcGlLX01RQ2d6WEhMMUhCOG1PNl8xRVlwUkl3MGpyS1FGLVJNa1hhY3NVcnVzWWZKMHFvZlc0TnBoN1FkLVdQckNmY1dFRmRqbHNEVy1qMmRIbEFpR1lGQ05XZl9GbkJR?oc=5"
+          "name": "Südostschweiz",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONzRmbFdOOTBGTU84cDdQU25PNlgyaHBld2xva1VLUmdOWlg3LVh4RXplOElUbm1nVjBlVFJ3T0JWcVRVeEpMdWxEWDU4VDJrLWdaYnNXYVNsSnVBcDVlOWUzQTBxQTNjUXhXOVF5TnQ3V1hBSFlXQV8tUVAzdnJwZU5saEdLR2F0SVVCb0RScXI5SWJCSFE0ZzBOVmI2bEU?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b59e15c401db",
-      "title": "CAR-T-Zell-Therapie nach Richter-Transformation",
-      "published": "2026-12-05T14:10:44+00:00",
-      "summary": "CAR-T-Zell-Therapie nach Richter-Transformation&nbsp;&nbsp;SpringerMedizin.de",
+      "id": "381367d764bf",
+      "title": "Krebsstatistik: Wo in Deutschland Nachholbedarf besteht",
+      "published": "2026-12-04T17:03:46+00:00",
+      "summary": "Krebsstatistik: Wo in Deutschland Nachholbedarf besteht&nbsp;&nbsp;FAZ",
       "sources": [
         {
-          "name": "SpringerMedizin.de",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORE43X3RvR3pBamlFWjUyTEkxWGtYdGd0WmVsQUdvcVFfYVpxa2RMa3J3S0Z5NHY3eEswY3g1azFKVTg5dFZYd1JDY3ZMSkowbGVlZEVVSnI4emhRNVBqcXl0dDh1M3NYbnZlUUhkZ05XWG5Wc1pVSmk2VEJQQ3E5X1VwVm02TWNiMk5mT3VSUTY3cjhpalFiZ1VHcWh5ZGtlT29BSml6RmtHbG1URmxZRlZieFNVVjBnX3E4OTVLcGp2ZTd4OHh1UFhiakRuaGJyS1JsbXNiNjEwWmlkV1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fc0c4669ae2b",
-      "title": "Fördern Antibiotika die Entwicklung eines Reizdarms? - Apotheke Adhoc",
-      "published": "2026-12-05T10:28:36+00:00",
-      "summary": "Fördern Antibiotika die Entwicklung eines Reizdarms?&nbsp;&nbsp;Apotheke Adhoc",
-      "sources": [
-        {
-          "name": "Apotheke Adhoc",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGpPMDFqY0ZpSnhpVklPX1dmemYzTE1uVmEtVkZYNTBPaWthQlFGdFRsdGg2Zy1LdUhTT0tUOTAtVWVpWXZCRHFzMFEwak81S0loczZBZ0YwUUtWcF9xZlF1djVWellZamstZVlVTl9NS3ZITFptbk0xT2dSN0hEZTlVWGtsc085cS1BSTZlUUdYQm1LSmlDeER3V0Y3TlIySGVsUTV1b3o4UW9QWDBBVnp3V2I?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d51adfd1ac3b",
-      "title": "Normbereich für Ferritin bei Frauen: Alter und Menstruation - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-05T08:00:00+00:00",
-      "summary": "Normbereich für Ferritin bei Frauen: Alter und Menstruation&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcFB4dHdRaVFJTFNUTmpzekZCMjJ0Sjl3T25vSjRTbF85b0MxZS1NcDRpRFJNeXZiR0RLSnJRX0MtbEs3TmVBXzM2WFUtdGpkb05Sc3RNNjdhZU9PSnhjSXkwMzJybWhiTUZBcVRuSDBDeDlUVlhTYlB5dHI4Y0Frbks4QQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dde9ee0673b6",
-      "title": "ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik",
-      "published": "2026-12-05T01:15:28+00:00",
-      "summary": "ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik&nbsp;&nbsp;Aerzteblatt.de",
-      "sources": [
-        {
-          "name": "Aerzteblatt.de",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS"
-        }
-      ]
-    },
-    {
-      "id": "de6c40ed924f",
-      "title": "Aloe vera einnehmen: Welche Wirkung die Pflanze hat und warum Aloin gefährlich sein kann - Frankfurter Rundschau",
-      "published": "2026-12-04T14:30:00+00:00",
-      "summary": "Aloe vera einnehmen: Welche Wirkung die Pflanze hat und warum Aloin gefährlich sein kann&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUpmNGlkVFpZRU9fWTZEQ1ZIVVphNWNzLWRxTUZoUFNmMkk2dVVrbHlJM081akNuTnpwTzFXYXNoQWlXTFpDZmc5X01Md2JIQ3ViNlJWSUJHcl9RVm0tU0lpZDRaZm9aM1NRZFIwN3VIUk0xUm1wTU9rMGRYY3BLMENMQ3hzY0wzNmEtQ1pTd3pWRFVTMzV4cnhISQ?oc=5"
+          "name": "FAZ",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjYwU1p3ZHBUTG55TDdydHpZUHZQMmhobDI4ck5jdDg4UURKWUZzLUl4OVNoZnpsaWoxcVdlZzV0eEJWTHZGdHlnMkgwcm9seUUxNUFrZFFnSUMyckhsQmtac1VSczNWa0VNUFEwYUpDYm16aGU4Q1h1N29WcjJfcC1NUV9ZMndIOUJhSHltRUxsNmlCeTlMRkZTeTd0LWlpakxiS2FlWXVZNi1HSWN5MGR4ckYzQQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -957,25 +524,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "a21199c9fe04",
-      "title": "Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit - Aargauer Zeitung",
-      "published": "2026-12-04T04:00:00+00:00",
-      "summary": "Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit&nbsp;&nbsp;Aargauer Zeitung",
-      "sources": [
-        {
-          "name": "Aargauer Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc3hPRWVRNUJJVktHQzdxWDdNNEN4MEl1YUlhbjJkTzBJQWJCN2o0cnlPMGs0SHBEYXY5RnZWemROV1VJemIxdUZqNW5rM3FxdF9GenBMZmg0NUhJM2pSR3FOYzBUOFhQbWZDOXQ0SjB2T0xoYWcxSXlScWt1VEszNk40eVZ0SFgwamZlM3czdkwzcUFuNkVOSFhob2NjcUpUX0szN1FWRDVPZ3ZRQ0xPRDdKSFdUdWZSemx6amNVUVozTUNyNTdCMlJFRjRJUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "myelitis",
-          "keyword": "Rückenmarksentzündung"
-        }
-      ]
     },
     {
       "id": "886e152677e4",
@@ -1093,6 +641,277 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "8f600ac456fe",
+      "title": "Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen - der Freitag",
+      "published": "2026-12-10T16:37:00+00:00",
+      "summary": "Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen&nbsp;&nbsp;der Freitag",
+      "sources": [
+        {
+          "name": "der Freitag",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDZ4bWpmRVhvZnIzVHZiTHJITG1IVHM5X0cxQUtVN2FocVRLR0ktekptODRNZ0VKY0VrV3hJMTlMbWJWNDVWenpCTXpJSndOQ1g4bzhPLVNQTFc1RTJVT2ZKbzJjemV4VV8zYUdMVE43T0ZyRVhXME1rTHJFN3JaTVBuMUIzalF0UGlCSUw2ZFh1SmNlMXhOZmI4NklLMXBXRzNsNnBSNkxxOE5BRllqSF9wZjNIMklZdURn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen"
+        }
+      ]
+    },
+    {
+      "id": "4fb5456746fb",
+      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie",
+      "published": "2026-12-10T15:25:00+00:00",
+      "summary": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie&nbsp;&nbsp;medonline",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression"
+        }
+      ]
+    },
+    {
+      "id": "7015852ccb8c",
+      "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft",
+      "published": "2026-12-09T20:31:48+00:00",
+      "summary": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft&nbsp;&nbsp;Tages-Anzeiger",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlsM0F4ZXZJTkFDLW9GeTlVeUI1X0xhUHFldExUSWU1QmdjVGxyTkZEXzAzakV3LUgzSHVKeDFSbHhNUlYydDVPOHFsZ1JNY1FVRzhvLVpJNEllY3Y3VHpuNmttaUFWc1g0M2JVbi00d3UydERxaUpPOXpqZFdTcDVlU1puekVGajdPQWZWTGtyeFZiZEgxcmZtNGllVFMy?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "Reizdarm"
+        }
+      ]
+    },
+    {
+      "id": "cb80fb1a7909",
+      "title": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.",
+      "published": "2026-12-09T18:10:01+00:00",
+      "summary": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen"
+        },
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "Vitamin-D-Mangel"
+        }
+      ]
+    },
+    {
+      "id": "f20c6c8f57fe",
+      "title": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer - Pharmazeutische Zeitung",
+      "published": "2026-12-09T09:30:00+00:00",
+      "summary": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNGVVZ0WUJndlhGaWlBcFdIcmdWV2hkM2xteVZqaTRheDRoZ1R0NjNyYzVQRHZJVzFwZFhTYlRSZFJLWnFOVjdYWHZWaEp0dU1IWXJNUlJFRXRLc2VpWWx4MUtuUDJ0QW15OWJ2Z0FMVXdoMG12SG5sMGl6UUtMOUdhNTljTmhRM3lvLXpyYWxYTHNpXzFjRkpyZU9fOGE0UWJNU2wxYw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer"
+        }
+      ]
+    },
+    {
+      "id": "b871664cf3f4",
+      "title": "Restless Legs: Warum der Eisenwert wichtig ist",
+      "published": "2026-12-09T05:45:00+00:00",
+      "summary": "Restless Legs: Warum der Eisenwert wichtig ist&nbsp;&nbsp;24vita.de",
+      "sources": [
+        {
+          "name": "24vita.de",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless Legs"
+        }
+      ]
+    },
+    {
+      "id": "68d8b8983b41",
+      "title": "Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan",
+      "published": "2026-12-09T05:33:11+00:00",
+      "summary": "Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan&nbsp;&nbsp;Informat.ro",
+      "sources": [
+        {
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie"
+        }
+      ]
+    },
+    {
+      "id": "2e71c4f183ef",
+      "title": "Nachtschichtarbeit erhöht Long-Covid-Risiko dramatisch",
+      "published": "2026-12-09T03:23:38+00:00",
+      "summary": "Nachtschichtarbeit erhöht Long-Covid-Risiko dramatisch&nbsp;&nbsp;BVZ.at",
+      "sources": [
+        {
+          "name": "BVZ.at",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGM2SGppcnNpY0x4bjZkUmlITmV0bWFhSmtmZGEwdW1CUkFBMGVpRTBnSFpMVzZhVnh0bUpxdkdLanFWeUgzUmVlT0QzS1phSkxTNklWV1dRM3lkMUg4OUoyTkM2UjRDazFKM0lpOUF2VEx6ZlJfdk9VX1Rqby1ILWJQSkI2cHVnRmNmM2xKVTVaOHo2MEU4T0tMMnM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long-Covid"
+        }
+      ]
+    },
+    {
+      "id": "ac59a2b5265a",
+      "title": "Thought-Leaders-Übersichtsarbeit: Ein Stoffwechselenzym im Nervenwasser und das Ansprechen nach zwei Wochen könnten therapieresistente Schizophrenie früher erkennbar machen",
+      "published": "2026-12-08T06:39:57+00:00",
+      "summary": "Thought-Leaders-Übersichtsarbeit: Ein Stoffwechselenzym im Nervenwasser und das Ansprechen nach zwei Wochen könnten therapieresistente Schizophrenie früher erkennbar machen&nbsp;&nbsp;EurekAlert!",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Pb3dkSkdYWkQxLThHWm1hMjRmLUFCeVluSkZZeFozMUJSNGViT1k0a2k3VkZhc2JiM19xRmd4YUh5NW9QNkJFU3B6YlVvYmpZNUNlTEFUX1RJQnNBSnBQdkNPbkxiZlZGQ1U0UzB2WUYydw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie"
+        }
+      ]
+    },
+    {
+      "id": "c874d056b78a",
+      "title": "Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen - Frankfurter Rundschau",
+      "published": "2026-12-07T09:22:00+00:00",
+      "summary": "Virales Video: Wie überbewegliche Finger und Reizdarm zusammenhängen&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "Reizdarm"
+        }
+      ]
+    },
+    {
+      "id": "ee5f42f610d6",
+      "title": "Pfizer Schizophrenie-Medikament",
+      "published": "2026-12-07T04:16:16+00:00",
+      "summary": "Pfizer Schizophrenie-Medikament&nbsp;&nbsp;AktienCheck.de",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6cnNRdFhsTzJJSmFod0xrSS12WlJrQTNqZkJqVG5xYXNoWmNsOU5vTTdBNjc1YVVTV0JBOXlwTUlkbFljdGh3RE8tUlNjblZPcHFsa1d3MUZSWjk2dEppRGd4VTJkb19tZHdzMXlEVmduYmY0cU51NnhXWnI5MUE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie"
+        }
+      ]
+    },
+    {
+      "id": "e3e5836dfb4e",
+      "title": "Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann",
+      "published": "2026-12-06T19:00:41+00:00",
+      "summary": "Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann&nbsp;&nbsp;n-tv.de",
+      "sources": [
+        {
+          "name": "n-tv.de",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Restless-Legs-Syndrom"
+        }
+      ]
+    },
+    {
+      "id": "dde9ee0673b6",
+      "title": "ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik",
+      "published": "2026-12-05T01:15:28+00:00",
+      "summary": "ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik&nbsp;&nbsp;Aerzteblatt.de",
+      "sources": [
+        {
+          "name": "Aerzteblatt.de",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS"
+        }
+      ]
+    },
+    {
+      "id": "a21199c9fe04",
+      "title": "Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit - Aargauer Zeitung",
+      "published": "2026-12-04T04:00:00+00:00",
+      "summary": "Martin Stoff aus Niederuzwil kämpft nach Rückenmarksentzündung um Schmerzfreiheit&nbsp;&nbsp;Aargauer Zeitung",
+      "sources": [
+        {
+          "name": "Aargauer Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc3hPRWVRNUJJVktHQzdxWDdNNEN4MEl1YUlhbjJkTzBJQWJCN2o0cnlPMGs0SHBEYXY5RnZWemROV1VJemIxdUZqNW5rM3FxdF9GenBMZmg0NUhJM2pSR3FOYzBUOFhQbWZDOXQ0SjB2T0xoYWcxSXlScWt1VEszNk40eVZ0SFgwamZlM3czdkwzcUFuNkVOSFhob2NjcUpUX0szN1FWRDVPZ3ZRQ0xPRDdKSFdUdWZSemx6amNVUVozTUNyNTdCMlJFRjRJUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "myelitis",
+          "keyword": "Rückenmarksentzündung"
+        }
+      ]
     },
     {
       "id": "0fff7a478473",

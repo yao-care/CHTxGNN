@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu dermatitis"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu dermatitis. 1 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu dermatitis. 2 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu dermatitis
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu dermatitis?">
-<strong>dermatitis</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>dermatitis</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „dermatitis“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Wie gut hilft Telemedizin bei einer atopischen Dermatitis? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXBhVVN1Mk1zck9jV0Z6S280Y3NRbnFqbHF0dlhFMVQ0YWhTQnBuREQzSnc2YXIwRkVMQzg4Y0E3V0ZPeGFuZXZUMmFCRmhJTW1kY05MRHFCRnFJTDFmM0t6TFdvTEQ4cXVYdF81N2c0eVpseEJ3OE1LUE9BamNIajI1NW1OSzhiVkFOWjdNdnY3bWhYVWxiUWlnRTN3LXE4eDVKWWVWRVRzQm1NVXl6ek5jdjZWLXRoemtzakJwNG1JZlp6MnpaTThn?oc=5)
+
+2026-12-08
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXBhVVN1Mk1zck9jV0Z6S280Y3NRbnFqbHF0dlhFMVQ0YWhTQnBuREQzSnc2YXIwRkVMQzg4Y0E3V0ZPeGFuZXZUMmFCRmhJTW1kY05MRHFCRnFJTDFmM0t6TFdvTEQ4cXVYdF81N2c0eVpseEJ3OE1LUE9BamNIajI1NW1OSzhiVkFOWjdNdnY3bWhYVWxiUWlnRTN3LXE4eDVKWWVWRVRzQm1NVXl6ek5jdjZWLXRoemtzakJwNG1JZlp6MnpaTThn?oc=5)
+
+---
 
 ### [Lepra ist nicht vollständig "verschwunden" und wird leicht mit Dermatitis verwechselt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
 

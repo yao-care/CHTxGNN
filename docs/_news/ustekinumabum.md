@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ustekinumabum. 10 vorhergesagte Indikationen."
 permalink: /news/ustekinumabum/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Nachrichten zu Ustekinumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ustekinumabum?">
-<strong>Ustekinumabum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Ustekinumabum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ustekinumabum mit 
 <p><a href="{{ '/drugs/ustekinumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
 
 ### [Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist - WP | Westfalenpost](https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZLNnA3LW1nXzd3TE1aMFlLcjRZT1AyQUFwLWZrOHcwd2xuWXJRNk1HOXV1UlY5U0JFZU1GaVZUcUgyN3Y5YU9IeG94M1JfbEI0UEZza2U3TlFmSkQ1eHZzZG9PLUM1dXFoNWU0VVhwY3NSLUEzX2JFcTk1YlhaTlhUbEczRlNSa0t1czBhUWZoa3JGVFZRdXMxZENIMFJudElyMmJyR2Jab3ltd3d6NF9CZzFSNVdzdWs5VXBuN1pOVEZqNkE?oc=5)
 
@@ -61,6 +61,16 @@ Quelle: [WP | Westfalenpost](https://news.google.com/rss/articles/CBMixgFBVV95cU
 <span class="news-basis">Bezug: “Schuppenflechte” → ursprüngliche Indikation</span>
 
 Quelle: [Nordkurier](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUQ3MkRvYklBQjczYXJZdkFKS01LcW9PQ0JGM1Vva3RPUWVDUU1yQ0tmYWw1TkdWM0Zhc04yQkgzQTJwQnlLb01fODJFQlJXZy1ZRW52cWRtNzhyMlVXdHRxYWJDMXN1c3hwdUZsMjluLVMzbHJoc0d2VHFDTnFFd1N1THE4aFp6Uk1CT0FibWNiWjdkX29TZE9ONFp5ZFFDenVz?oc=5)
+
+---
+
+### [Wie gut hilft Telemedizin bei einer atopischen Dermatitis? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXBhVVN1Mk1zck9jV0Z6S280Y3NRbnFqbHF0dlhFMVQ0YWhTQnBuREQzSnc2YXIwRkVMQzg4Y0E3V0ZPeGFuZXZUMmFCRmhJTW1kY05MRHFCRnFJTDFmM0t6TFdvTEQ4cXVYdF81N2c0eVpseEJ3OE1LUE9BamNIajI1NW1OSzhiVkFOWjdNdnY3bWhYVWxiUWlnRTN3LXE4eDVKWWVWRVRzQm1NVXl6ek5jdjZWLXRoemtzakJwNG1JZlp6MnpaTThn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Bezug: “dermatitis” → vorhergesagte Indikation „Dermatitis“ (L2)</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXBhVVN1Mk1zck9jV0Z6S280Y3NRbnFqbHF0dlhFMVQ0YWhTQnBuREQzSnc2YXIwRkVMQzg4Y0E3V0ZPeGFuZXZUMmFCRmhJTW1kY05MRHFCRnFJTDFmM0t6TFdvTEQ4cXVYdF81N2c0eVpseEJ3OE1LUE9BamNIajI1NW1OSzhiVkFOWjdNdnY3bWhYVWxiUWlnRTN3LXE4eDVKWWVWRVRzQm1NVXl6ek5jdjZWLXRoemtzakJwNG1JZlp6MnpaTThn?oc=5)
 
 ---
 
