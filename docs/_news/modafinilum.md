@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Modafinilum. 1 vorhergesagte Indikationen."
 permalink: /news/modafinilum/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Nachrichten zu Modafinilum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Modafinilum?">
-<strong>Modafinilum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Modafinilum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Modafinilum mit de
 <p><a href="{{ '/drugs/modafinilum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
 
 ### [Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen - der Freitag](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDZ4bWpmRVhvZnIzVHZiTHJITG1IVHM5X0cxQUtVN2FocVRLR0ktekptODRNZ0VKY0VrV3hJMTlMbWJWNDVWenpCTXpJSndOQ1g4bzhPLVNQTFc1RTJVT2ZKbzJjemV4VV8zYUdMVE43T0ZyRVhXME1rTHJFN3JaTVBuMUIzalF0UGlCSUw2ZFh1SmNlMXhOZmI4NklLMXBXRzNsNnBSNkxxOE5BRllqSF9wZjNIMklZdURn?oc=5)
 
@@ -62,6 +62,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbm
 <span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
 
 Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXVoVnZ4UUxFUWRVTjhydW9pRVJOaXJaMkp4RWJEYnR2aGFUbnFmSjhFMkVQbk1FOXltSjJ6WnQ2MnZtbHN5ZnpSQUtWd25qU3V4NE84YW1COVV0cDhOc09IZjZKWEladFhxcHpZUXc1aG1qcGU0YnllZ2t5bTFKSU1UMW0xc0ZxZTdhblA3c0VuQW8wUUo4UDl1U1JMdEdrQ3ZPT09hcTZwVVZTZnlnTkFKdms?oc=5)
+
+---
+
+### [Wenn Schlafen zur Qual wird: Detmolder (26) klärt über Leben mit Narkolepsie auf - Lippische Landes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHdSM2Y1TDZrMHJkdGwteHgtamRXVW5SeXExcDdMNkE0OTJfWnBwYXZFZXRvZmpNRUFReXF0bXVQbXk1U0lyajhSRHJFdEs3cG5lZ3dLOWZOcElrY2NGSDMzaGt6Wm5aNm11bVUyU1BCYm5lSUR3RVNHa19BVDI5MnZkOTZQcWw0QjFYYzNBVXBfSkJZVHlZSjBvZjI3R1VnaVZuY0JaRzZDLXhNX3NOMEY3NWZpa0RmT1FhcjNtb3B0NWc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Narkolepsie</span>
+
+<span class="news-basis">Bezug: “Narkolepsie” → ursprüngliche Indikation</span>
+
+Quelle: [Lippische Landes-Zeitung](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHdSM2Y1TDZrMHJkdGwteHgtamRXVW5SeXExcDdMNkE0OTJfWnBwYXZFZXRvZmpNRUFReXF0bXVQbXk1U0lyajhSRHJFdEs3cG5lZ3dLOWZOcElrY2NGSDMzaGt6Wm5aNm11bVUyU1BCYm5lSUR3RVNHa19BVDI5MnZkOTZQcWw0QjFYYzNBVXBfSkJZVHlZSjBvZjI3R1VnaVZuY0JaRzZDLXhNX3NOMEY3NWZpa0RmT1FhcjNtb3B0NWc?oc=5)
 
 ---
 

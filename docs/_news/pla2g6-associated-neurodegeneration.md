@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu PLAN (pla2g6-associated neurodegeneration). 10 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu PLAN (pla2g6-associated neurodegeneration). 20 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Nachrichten zu PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,87 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „PLAN“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (20)
+
+### [Darts-WM: Luke Littler bläst gewagten Plan nach Auftaktmatch ab](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnVoak9XTzBEZjdFZWJINEswMjdaOTB2ZUo5bUlfajNPeEYwcGRveHpHdWppS2xJS1pTQUtDZUpCZHBPSUhKdHpJQkFXUnhZdXVpOGhkRTRPVGpXc3IzV3Npb3lpOHRldjVObHFHSUUwV0pBQzBINDVvR1lnMFduTkE3T0tFanA3S2I1RlF5MHBDRnZ1ZkJRU0E3Q19UbEhPV1ppWQ?oc=5)
+
+2026-12-12
+
+Quelle: [SPORT1](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnVoak9XTzBEZjdFZWJINEswMjdaOTB2ZUo5bUlfajNPeEYwcGRveHpHdWppS2xJS1pTQUtDZUpCZHBPSUhKdHpJQkFXUnhZdXVpOGhkRTRPVGpXc3IzV3Npb3lpOHRldjVObHFHSUUwV0pBQzBINDVvR1lnMFduTkE3T0tFanA3S2I1RlF5MHBDRnZ1ZkJRU0E3Q19UbEhPV1ppWQ?oc=5)
+
+---
+
+### [Plan Optik-Aktie mit neuem 6-Monats-Tief](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVC1OckdfaG9fM2J6R3FwYjVwMGhzczNCc1R2cXY0bVQwc2pxQzVuWGZlQlFramRSZ3ppWmJneGtfdVBlcDlTZFZicTNNSXk1dG15c2p1TWNFNWNaUlZJbEo5WS11NExuRVVqVm9lYWlHZG1ZQUFucVR1dGFaVlptNm9nWkUzSWE4ak9J?oc=5)
+
+2026-12-12
+
+Quelle: [boerse.de](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVC1OckdfaG9fM2J6R3FwYjVwMGhzczNCc1R2cXY0bVQwc2pxQzVuWGZlQlFramRSZ3ppWmJneGtfdVBlcDlTZFZicTNNSXk1dG15c2p1TWNFNWNaUlZJbEo5WS11NExuRVVqVm9lYWlHZG1ZQUFucVR1dGFaVlptNm9nWkUzSWE4ak9J?oc=5)
+
+---
+
+### [DFB-Reform auf Ziellinie: Traditionsklubs reagieren auf Regionalliga-Plan](https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1habUdpWGE5Qzh2V2VFekxab3RwYlJrcjZIaklMNDVQMXMxUlIxZWxPT0xKQ3o0dVZFdjQwenFmYkFLRVlRaGwtUHh5NjNKdUF3RG84cUZfb19BOUd1UFR5N2tUUC14NFdUUGlpeDZpQVZwTkcxRjhWcWlGQXRUT2kwT0NZbzdrTUJSRV9VSzNxOUZTSkdPMkQtZ0JsVW9oVEJWU0R0aXdXcHlxV2MwUTZjMzh6NDVGUldPV0M5dHU3eUtSeXRQUmRocUk?oc=5)
+
+2026-12-12
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1habUdpWGE5Qzh2V2VFekxab3RwYlJrcjZIaklMNDVQMXMxUlIxZWxPT0xKQ3o0dVZFdjQwenFmYkFLRVlRaGwtUHh5NjNKdUF3RG84cUZfb19BOUd1UFR5N2tUUC14NFdUUGlpeDZpQVZwTkcxRjhWcWlGQXRUT2kwT0NZbzdrTUJSRV9VSzNxOUZTSkdPMkQtZ0JsVW9oVEJWU0R0aXdXcHlxV2MwUTZjMzh6NDVGUldPV0M5dHU3eUtSeXRQUmRocUk?oc=5)
+
+---
+
+### [Aktienverluste wieder unbeschränkt verrechnen: So ist der Plan für 2027 - Börse Online](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLW11ZHp0a3hOb3NTU2VMTWd6WElTeUVwQ0xuSlR1ZjdtU3BSdGNjWlZKNW9BNVBwUnVFS2wyU0JBcDJWcHoxZjBMTjlydnlEX2E0SF85TnoybUp2TlV2YVNXTHdUR0hhR183NnVTazA3Qk1UN196cm5KTGVCUnI2dWVYV3pjZnFpQWdOT3ZFY3ZFbU1MbnkxVF9HdXhKdUJHQ2FsWHN5MHJrTm9GLXBoaUFTRzcxTTVURTRhSE9JWV9taXUwaGRjcXZIVmJVNE5xcTFzSXljM3VHQVE?oc=5)
+
+2026-12-12
+
+Quelle: [Börse Online](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLW11ZHp0a3hOb3NTU2VMTWd6WElTeUVwQ0xuSlR1ZjdtU3BSdGNjWlZKNW9BNVBwUnVFS2wyU0JBcDJWcHoxZjBMTjlydnlEX2E0SF85TnoybUp2TlV2YVNXTHdUR0hhR183NnVTazA3Qk1UN196cm5KTGVCUnI2dWVYV3pjZnFpQWdOT3ZFY3ZFbU1MbnkxVF9HdXhKdUJHQ2FsWHN5MHJrTm9GLXBoaUFTRzcxTTVURTRhSE9JWV9taXUwaGRjcXZIVmJVNE5xcTFzSXljM3VHQVE?oc=5)
+
+---
+
+### [PepsiCo Aktie: Konzern kippt Logistik-Plan in Nordamerika - Börse Express](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTm1ja2ZoZndEZl9FZDNIaWUxWDdnR09DNXgxNFBpczZibXltTjgzNk5HRDA0eEtyS0VqMURJU2RxQ2Q5NmxienVrX2NJMzZTNzlXRXJyMFk4U0E0ZE5vMHVpRThSSTZrTlQ0dTctNXVqOE1QNDNqS2JQd3JncnMwMkJOcHRabjVPbHRLN3pqLUNFTmxFaC03eHZNTmctMlgxZzJIbUZCMVpIb2Qy?oc=5)
+
+2026-12-12
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMirAFBVV95cUxNTm1ja2ZoZndEZl9FZDNIaWUxWDdnR09DNXgxNFBpczZibXltTjgzNk5HRDA0eEtyS0VqMURJU2RxQ2Q5NmxienVrX2NJMzZTNzlXRXJyMFk4U0E0ZE5vMHVpRThSSTZrTlQ0dTctNXVqOE1QNDNqS2JQd3JncnMwMkJOcHRabjVPbHRLN3pqLUNFTmxFaC03eHZNTmctMlgxZzJIbUZCMVpIb2Qy?oc=5)
+
+---
+
+### [British American Tobacco Aktie: Wheaton lobt EU-Plan, warnt vor hohen Steuern - Börse Express](https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXhxbWEzRDZKby1vQ0dwT0pVQ2pxaUttUzh2a0Y3OFdPVzVsS2p0UlBaaVdnaEE0aWF6aEhhaVA0N1ozTDRYUk5MUTdSQ2V4YmxUWXZOV2R2dlFtRnJkVUhRbnlKSVVvcUhFUHJEQnphUXhoRExralpsd3VfZnB2V0VnTi1rX2NpQXpQY2FlOG9mLUw4ZHEwLWU4NHF3Uk0tdElxZldKVzFHVDV6cDdIQ1hSY1pFYi16c1JiMHdQclU3MGt0a0E?oc=5)
+
+2026-12-12
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXhxbWEzRDZKby1vQ0dwT0pVQ2pxaUttUzh2a0Y3OFdPVzVsS2p0UlBaaVdnaEE0aWF6aEhhaVA0N1ozTDRYUk5MUTdSQ2V4YmxUWXZOV2R2dlFtRnJkVUhRbnlKSVVvcUhFUHJEQnphUXhoRExralpsd3VfZnB2V0VnTi1rX2NpQXpQY2FlOG9mLUw4ZHEwLWU4NHF3Uk0tdElxZldKVzFHVDV6cDdIQ1hSY1pFYi16c1JiMHdQclU3MGt0a0E?oc=5)
+
+---
+
+### [Primärarztsystem: Warum Linnemanns Plan die Wartezeiten verschlimmern könnte - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1RUU0tZQjgzdUtIcVBielhCeVRmYkVVZE51dld4NXROcGRkRkNSQ1loYW5PSWR6WW1zYlJDVTRCRllkNnUweHkzMjByeDM0RVlpZnRxNWlfU2lETEV5cFNWd0JDeDRWS2lWd3FrZHNTYkpDZDJVcU1PM0l4UFNXVy13X1luQmt0cjRNVzVfMmk2UHlPZEg2WU9oNVBlQU9ydU9VUVpnTTdUQXI1S3FLTGg4TWlGcXNabkIycHUwR3NwS013Tl9IUXEzWllNX3lV?oc=5)
+
+2026-12-11
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1RUU0tZQjgzdUtIcVBielhCeVRmYkVVZE51dld4NXROcGRkRkNSQ1loYW5PSWR6WW1zYlJDVTRCRllkNnUweHkzMjByeDM0RVlpZnRxNWlfU2lETEV5cFNWd0JDeDRWS2lWd3FrZHNTYkpDZDJVcU1PM0l4UFNXVy13X1luQmt0cjRNVzVfMmk2UHlPZEg2WU9oNVBlQU9ydU9VUVpnTTdUQXI1S3FLTGg4TWlGcXNabkIycHUwR3NwS013Tl9IUXEzWllNX3lV?oc=5)
+
+---
+
+### [Tötung von Wölfen: Brandenburger Naturschützer kritisieren Abschuss-Plan des Landes](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS1BYa3U5c1J4dHJsZTNnYl9WVHF3QjU0Y2ZFN1ItQldLWWV5TWc0N3N0bEtMNF9Ia05aN25oSFZwT0VDa0VONzV2alpSZG0zMXY4bk4wUS1CWFZLMlhqbkY4eEc1bHNOUC1jRDZfeFEyaVRja1JiaFo4dkJxM1hsV3lrYmo1ckFRQ3kwdDZYMEZJYkRSNFpLM2pKa3EwMjBWQ1h0amNESTQ0TDlaSHNhODdRZjJyTlg1cWYya3pJcHFWelIyUW4yOEFVRmZmNlRzMEFqZXZZcVZKUkIz?oc=5)
+
+2026-12-11
+
+Quelle: [Tagesspiegel](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS1BYa3U5c1J4dHJsZTNnYl9WVHF3QjU0Y2ZFN1ItQldLWWV5TWc0N3N0bEtMNF9Ia05aN25oSFZwT0VDa0VONzV2alpSZG0zMXY4bk4wUS1CWFZLMlhqbkY4eEc1bHNOUC1jRDZfeFEyaVRja1JiaFo4dkJxM1hsV3lrYmo1ckFRQ3kwdDZYMEZJYkRSNFpLM2pKa3EwMjBWQ1h0amNESTQ0TDlaSHNhODdRZjJyTlg1cWYya3pJcHFWelIyUW4yOEFVRmZmNlRzMEFqZXZZcVZKUkIz?oc=5)
+
+---
+
+### [Geheimer VW-Plan schickt neuen Audi in die Slowakei: Jetzt bangt Zwickau um jedes dritte Auto - Berliner Zeitung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUE0ZkJZOGFsZEM2M2E3ZFM5aWN1bzFiZTIwUmFEZEUzN1M3UHdFOG05YmlOOThIZXF0VlRqT01vMy1mQnA4bW5lM18xLTIxQllrWWJjRGJaM25SMzdCbjgwM204Y0Q4a0FtQTVNeFFhbHRJZ2tDRTR5QkM2akNhODduRDBwLTZuTzhVMllubkN2aGJUTm5CUTN0c3NFdDkwRERzamNoZ2NkbW1UcUlJMTNoTmZYWWV6NXNGVGVlU2hwMDBCYUd4X2l3OTkzdXAybFBlM0NtRGw?oc=5)
+
+2026-12-11
+
+Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUE0ZkJZOGFsZEM2M2E3ZFM5aWN1bzFiZTIwUmFEZEUzN1M3UHdFOG05YmlOOThIZXF0VlRqT01vMy1mQnA4bW5lM18xLTIxQllrWWJjRGJaM25SMzdCbjgwM204Y0Q4a0FtQTVNeFFhbHRJZ2tDRTR5QkM2akNhODduRDBwLTZuTzhVMllubkN2aGJUTm5CUTN0c3NFdDkwRERzamNoZ2NkbW1UcUlJMTNoTmZYWWV6NXNGVGVlU2hwMDBCYUd4X2l3OTkzdXAybFBlM0NtRGw?oc=5)
+
+---
+
+### [Bleiverseuchung an Schule ruft die Politik auf den Plan – Kantonsrätin fordert mehr Transparenz vom Kanton](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSllBWnNsUFFJRGZKQnNkcmlia0VYWVRITXZBRXh4YTRoUzRXc2Y4bE5rb2l1bldBRzk2V1A1ZkNSa1ZydzlqUTVScGttd2lvTFFxVnZmZWhzRWNTczJiR1E1eGVXekVzOUczTDVyWlpqY2NDazlJVDg1S25ncTY1R2F5cHZzLTBWR1F1eDcwelN0MlpDLTNON1pNcU9qTjYwWlg3cVRBRkU5Q0Q5WnkzaUJiSWRfS1JfaUl6SzJRWWJUZw?oc=5)
+
+2026-12-11
+
+Quelle: [www.bote.ch](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSllBWnNsUFFJRGZKQnNkcmlia0VYWVRITXZBRXh4YTRoUzRXc2Y4bE5rb2l1bldBRzk2V1A1ZkNSa1ZydzlqUTVScGttd2lvTFFxVnZmZWhzRWNTczJiR1E1eGVXekVzOUczTDVyWlpqY2NDazlJVDg1S25ncTY1R2F5cHZzLTBWR1F1eDcwelN0MlpDLTNON1pNcU9qTjYwWlg3cVRBRkU5Q0Q5WnkzaUJiSWRfS1JfaUl6SzJRWWJUZw?oc=5)
+
+---
 
 ### [Leichte Sprache | Der Fahr·plan von der Bahn ändert sich am Sonntag](https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZLQ1U1amhGeWZnOUZmbXlSNUdQTDhJbm4tWXl3SzYtREpJblBaZndydkgxMnBVUHhCM1hsZGNNb0VUODU2SzA5SXc0cnVFajhKaW9nY0M2d3JkOTc0dUZoVUhraXZfT1RwVFlCOWZzRWdxVkRTNWpYb1ZyV3lfanE0Zm12MWRHRng5Z0xCTUZHZ1kteS1PZ1hELWhPdw?oc=5)
 
