@@ -1,876 +1,538 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-12T08:25:12.536753+00:00",
-  "count": 62,
+  "fetched_at": "2026-12-12T11:29:58.071263+00:00",
+  "count": 36,
   "queries": [
-    "Mukopolysaccharidose Typ III",
-    "Multiple endokrine Neoplasie",
-    "Multisystematrophie",
-    "Mundaphthen",
-    "Mundbrennen",
-    "Mundsoor",
-    "Muzinöses Adenokarzinom des Rektums",
-    "Myeloische Leukämie",
-    "Mykoplasmen-Lungenentzündung",
-    "Mykoplasmen-Pneumonie",
-    "Myofasziales Schmerzsyndrom",
-    "Myzetom",
-    "Mönckeberg-Sklerose",
-    "Narkolepsie",
-    "Nebennierenadenom",
-    "Nebenniereninzidentalom",
-    "Neoplasie",
-    "Neoplasie des oberen Aerodigestivtrakts",
-    "Neoplasma der Cauda equina",
-    "Neovaskularisationsglaukom",
-    "Nephrogenes Syndrom der inadäquaten Antidiurese",
-    "Nervenschmerzen",
-    "Neubildung der Epiglottis",
-    "Neuralgie",
-    "Neuroblastom",
-    "Neurose",
-    "Neurotische Störung",
-    "Nicht-syndromische Ösophagusfehlbildung",
-    "Nichtseminom",
-    "Nierenaplasie",
-    "Nierenbeckenkarzinom",
-    "Nierenbeckenkrebs",
-    "Nierendysplasie",
-    "Nierenhypoplasie",
-    "Nierenkarzinom",
-    "Nierenkrebs",
-    "Nierensteine",
-    "Nierensteinleiden",
-    "Nierenzellkarzinom",
-    "Nokardiose",
-    "Obsolete Schenkelblockierung",
-    "Obsoleter Schenkelblock",
-    "Obsoletes Vitamin-D-Mangel-Syndrom",
-    "Obstruktive Lungenerkrankung",
-    "Ochronose",
-    "Offenwinkelglaukom",
-    "Ohdo-Syndrom und Varianten",
-    "Okuläre Rosazea",
-    "Omsker hämorrhagisches Fieber",
-    "Onkologie",
-    "Opsismodysplasie",
-    "Orale Candidose",
-    "Osteochondrose der Halswirbelsäule",
-    "Osteodystrophia deformans",
-    "Osteoradionekrose",
-    "Otitis media",
-    "PAPA-Syndrom",
-    "PK-Mangel",
-    "PLA2G6-assoziierte Neurodegeneration",
-    "PLAN"
+    "SA-Block",
+    "SCAD",
+    "SCLC",
+    "SIV-Infektion",
+    "SSSS",
+    "Salmonelleninfektion",
+    "Salmonellenvergiftung",
+    "Salmonellose",
+    "Sanfilippo-Syndrom",
+    "Sarkoglykanopathie",
+    "Scheidenpilz",
+    "Scheidentrockenheit in den Wechseljahren",
+    "Scheie-Syndrom",
+    "Schenkelblock",
+    "Schilddrüsenhormonresistenz",
+    "Schilddrüsenüberfunktion",
+    "Schizoide Persönlichkeitsstörung",
+    "Schizophrenie",
+    "Schizotype Persönlichkeitsstörung",
+    "Schizotypische Persönlichkeitsstörung",
+    "Schlafkrankheit Narkolepsie",
+    "Schlafstörungen",
+    "Schlaganfallerkrankung",
+    "Schubförmig remittierende Multiple Sklerose",
+    "Schuppenflechte",
+    "Schwangerschaftsvergiftung",
+    "Schwannom",
+    "Schwere kongenitale Neutropenie",
+    "Schwere nicht-proliferative diabetische Retinopathie",
+    "Schwere nichtproliferative diabetische Retinopathie",
+    "Seborrhoische Dermatitis",
+    "Seborrhoische Keratose",
+    "Seborrhoisches Ekzem",
+    "Sehnenentzündung",
+    "Septische Arthritis",
+    "Septumdefekt",
+    "Seromukotympanon",
+    "Serpinopathie mit toxischer Serpin-Polymerisation",
+    "Sicca-Syndrom",
+    "Sichelzell-Beta-Thalassämie",
+    "Sick-Sinus-Syndrom",
+    "Simian-Immundefizienz-Virus-Infektion",
+    "Simian-Immundefizienzvirus-Infektion",
+    "Simiane Immundefizienzvirus-Infektion",
+    "Sinusknotenerkrankung",
+    "Sinusknotensyndrom",
+    "Sklerosierende Cholangitis",
+    "Solides pseudopapilläres Pankreaskarzinom",
+    "Soor",
+    "Soorösophagitis",
+    "Speiseröhrenerkrankung",
+    "Spezifische Entwicklungsstörung",
+    "Spinalkanalstenose der Lendenwirbelsäule",
+    "Spondylitis ankylosans",
+    "Sportherz",
+    "Sportlerherz",
+    "Staphylokokken-Pneumonie",
+    "Staphylokokken-bedingtes Syndrom der verbrühten Haut",
+    "Stauungsinsuffizienz",
+    "Steissbeinhypermobilität"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "d0e7f65c5c87",
-      "title": "Die Leukämie ist nur wenige Monate nach Abschluss der Behandlung zurückgekehrt. Die 16-jährige Maja braucht eine Knochenmarktransplantation - Cancer Fighters",
-      "published": "2026-12-10T18:31:59+00:00",
-      "summary": "Die Leukämie ist nur wenige Monate nach Abschluss der Behandlung zurückgekehrt. Die 16-jährige Maja braucht eine Knochenmarktransplantation&nbsp;&nbsp;Cancer Fighters",
+      "id": "4620be295e2c",
+      "title": "Durchbruch für die therapeutische Krebsimpfung beim malignen Melanom - Ärzte Zeitung",
+      "published": "2026-12-08T03:09:22+00:00",
+      "summary": "Durchbruch für die therapeutische Krebsimpfung beim malignen Melanom&nbsp;&nbsp;Ärzte Zeitung",
       "sources": [
         {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGdFZ5WHNSQ1MyYVFueG8yYy0tOW9PaHFxQlYtZkpXeV9kZ25BcFBQNzdFVkI5UWxyRjdyZkR1bVNWb0ZaMWZBRlZxVDYwUmdmNUh4M3RuRzkwa0gxbnFSbFM3LW1FMzV6bjhn?oc=5"
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObkptc21kWmxjekYxQlFLWTZiak1IUXk4eUdBcXFqQzRqQkFvcFR0Uk4yUGg2eXVkYjhQTV9xY2JLT2NSRzRfbEYzSkcyVGstQnFiY3JobWowSDktZTZQc0dxbEx6X29EcHRENnFzb2hmVkdWbjh3cW9mOUxTclFvLUR6TExfRDUxWGFyS3dlR1dvU3lUVVJnajNCbXF1WVF2dlNXczJnUGg2UnIySzFwNjlBV1lvdHZCelE?oc=5"
         }
       ],
-      "query": "Myeloische Leukämie"
+      "query": "SCLC"
     },
     {
-      "id": "9eeb35e1f4ff",
-      "title": "Molecular Partners-Aktie legt zu: Konzern gliedert Leukämie-Kandidat in neue Tochterfirma aus - Finanzen.ch",
-      "published": "2026-12-10T11:13:00+00:00",
-      "summary": "Molecular Partners-Aktie legt zu: Konzern gliedert Leukämie-Kandidat in neue Tochterfirma aus&nbsp;&nbsp;Finanzen.ch",
-      "sources": [
-        {
-          "name": "Finanzen.ch",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRmNKaHZCbF8xbnRiWEZtVHRrNVROcWVMVG9ZdG9JYTVMS1JMZC1FQzV6OTVoODRaMW5kUnlZbnVyMng1Vmo4MUlVSW8wZ1NvUlBRc0V1R3g4aEZIM0FRMFdHdTFfRkJ0eHZZU0NWY1l4LTJBeF9yZENSOUN6X0lKMTlyb0lyeUlDY0lrMFpWZ3dJSEF4WHVEcXdLV0szM1FtMXVRWmE3UDZTNm1BbV9SVVdsYkFVVjFGYlJjUGlzMXp4b2Y4UTJUS1dsWHR6bklHWU9qRnFheFNmdFVSQ0dV?oc=5"
-        }
-      ],
-      "query": "Myeloische Leukämie"
-    },
-    {
-      "id": "bb7e1797e452",
-      "title": "Molecular Partners gründet Einheit zur Entwicklung eines Wirkstoffkandidaten gegen akute myeloische Leukämie - MarketScreener Deutschland",
-      "published": "2026-12-10T07:02:28+00:00",
-      "summary": "Molecular Partners gründet Einheit zur Entwicklung eines Wirkstoffkandidaten gegen akute myeloische Leukämie&nbsp;&nbsp;MarketScreener Deutschland",
-      "sources": [
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZ0JSSnk3SEhGbDRKMzdXZFVVdndKQ2NwZnh1Sm1zd1lyWW1reVRLT0w1QnFpcnNtQUwtSVJzeUFOMWh0WjRFRllTSDVKZXNxOWpoOHc5T21teExyYy1tenBjTmFSYW1yb1NlaG1KVVZNdm5FOXNfX05uWkRodk53bmx3VUdpTlpTdGY4UGZ2dTJkTjJwYkRFSHJQekU1anN2RVgxV1g4SDZJUHctOWpkaE5XWHZaSHRLOVcxaGg2cGxYeFF0RWhLdWJCdXhab1JCb3pfY2FBckViendKa1VoS2kzNGNheko5b21wdldTNEhfSjktVjR0RjVn?oc=5"
-        }
-      ],
-      "query": "Myeloische Leukämie"
-    },
-    {
-      "id": "fb518622b50d",
-      "title": "Zweiter Rückfall der akuten myeloischen Leukämie. Der 6-jährige Vladyslav wartet auf die Aufnahme in eine innovative Therapie - Cancer Fighters",
-      "published": "2026-12-08T18:32:29+00:00",
-      "summary": "Zweiter Rückfall der akuten myeloischen Leukämie. Der 6-jährige Vladyslav wartet auf die Aufnahme in eine innovative Therapie&nbsp;&nbsp;Cancer Fighters",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95dVd0ckFKRnVNRl9GZVhMTElJZlkzQUl6SnR2RUtPN2luYkVQRWVOUzdSM2dmTldDTTNGNm9RWk84REh2akJJNUlMWW9HZW1ZemM0SGZGbWxsNURLQ3p1UGN4ZG4tTlJvajkxdWYzdFU5QQ?oc=5"
-        }
-      ],
-      "query": "Myeloische Leukämie"
-    },
-    {
-      "id": "464517330bbc",
-      "title": "Freiburg: 3,2 Millionen Euro für die Erforschung neuer Leukämietherapien in Freiburg - Ärztin und Wissenschaftlerin Christina Mayerhofer startet Emmy Noether-Forschungsgruppe um Rückfälle nach Leukämietherapien zu verhindern - RegioTrends.de",
-      "published": "2026-12-08T11:25:00+00:00",
-      "summary": "Freiburg: 3,2 Millionen Euro für die Erforschung neuer Leukämietherapien in Freiburg - Ärztin und Wissenschaftlerin Christina Mayerhofer startet Emmy Noether-Forschungsgruppe um Rückfälle nach Leukämietherapien zu verhindern&nbsp;&nbsp;RegioTrends.de",
-      "sources": [
-        {
-          "name": "RegioTrends.de",
-          "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOcDBVN0pmYlliR2ZLSk9WckFjUXRRSURqM0xHdUVfVURvTEF2MXRISFc1dDB2MlJMeXdhUm96OWkzZFRYQllKVjNVenRBc3ZsUnFOUEJZWGVpbWc1TlU4Q0p2VkZjT0xvT2wtMG00ejFBMDJIcHBJbnJJczVpbFNoSHJfb3pWZHFWNkdYWUFMUmM0YkgyelU5T2ZXUW4zRGdsTVgyNVVHRXJDcjdUcFV4QU9mUVFXU0s3dWowTVpHWHFZNnZaX3dRamFkXzU1OVNMUzh5ekNDMG41VDE2Z1FCSEhmTldSRTFSV0YyTXl6bzRuclRkQ0VSODBtYk5aY0tBSzJVeElEN1BKZWd6OElQdmhJcVBGLTYtWDQ2b1FpcnhCLUxxQTJzSllnZUlsV1JrTWJYbGZhdGZoVjh2bktrYVRkWVpidEpkUXNmbVFuVVRPdU5TRlNNLUFfT0laQnJlZ2UtNEVzNzI2M1NHdmZWcnY4aDZoTFZFeUV0bmhNQTB1amh2TUtmSXphRTFjNnpxZDVpLUhzZjVQOVM4VVhoREpmTERwZw?oc=5"
-        }
-      ],
-      "query": "Myeloische Leukämie"
-    },
-    {
-      "id": "e889ed041869",
-      "title": "Freiburg: 3,2 Millionen Euro für Leukämieforschung - BreisgauLIVE",
-      "published": "2026-12-08T09:51:34+00:00",
-      "summary": "Freiburg: 3,2 Millionen Euro für Leukämieforschung&nbsp;&nbsp;BreisgauLIVE",
-      "sources": [
-        {
-          "name": "BreisgauLIVE",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDFVcmVSMkhoMDYyRHZkWUpIZ3FWejhIeHViMlB5bEZoX08yRnMxeml2am44ZEtsU1h3bTk4VVZIN0JnMUxfZmJnVHhucnctS3NVNGU0Wm5kUVJmNjVUQWlrSXRjNFNVYXd4VG50ZlRxQUd2cEdnaVh2S2VTSjZCWW5mVnZ5OHV2ZHg5UnZxNA?oc=5"
-        }
-      ],
-      "query": "Myeloische Leukämie"
-    },
-    {
-      "id": "1022d4f08671",
-      "title": "„Vor 18 Jahren wurde bei mir Leukämie diagnostiziert, und jetzt habe ich ein wundervolles neues Leben.“ - Vietnam.vn",
-      "published": "2026-12-07T23:06:41+00:00",
-      "summary": "„Vor 18 Jahren wurde bei mir Leukämie diagnostiziert, und jetzt habe ich ein wundervolles neues Leben.“&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRU9xNVRHUjRyQmFQam9NcUFCYjllN1JfSFhma09ZX0pTUk9CWFhzOGxqMWFadDFCSzZJQ2FZTzNKSTBIbWVJWDhrWFdGN24yck56MFNrUUh5NkxvcWNHZlVfNTd5cUZTTFlzN05RR3hMNGFVVC1HenRvdFREdldTRC1vU1dXNUZHR0ROV3lWWGJUV1VWQkxn?oc=5"
-        }
-      ],
-      "query": "Myeloische Leukämie"
-    },
-    {
-      "id": "0b585e59b17b",
-      "title": "Sellas Life Sciences Aktie: JPMorgan-Auftritt im Januar - Börse Express",
-      "published": "2026-12-07T17:47:06+00:00",
-      "summary": "Sellas Life Sciences Aktie: JPMorgan-Auftritt im Januar&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVTZYWHFYd3JzQkRJbTJza3hQYnI4LVljaVlNS2tVbTNzN3o2QVhhLTNuTi1UdHJnWW5wR2NjZGNwVlNPTl9aUUN3YkNuMURVTnEtQ2dqUV8zcmNDbGZDT2FoNGF3cWljdlF2eXdYRXYxUDJ5RlBCMlZxWWY1NkZ2R3loNjVsMHktZ2VUWWpEZHI2SVJnc0F2S1VhUFBMa0pHZWE1X1RPTVZFQQ?oc=5"
-        }
-      ],
-      "query": "Myeloische Leukämie"
-    },
-    {
-      "id": "825fff98daaf",
-      "title": "Der TikToker Dan Thy verstarb im Alter von 23 Jahren an Leukämie: Leicht zu übersehende Anzeichen auf der Haut. - Vietnam.vn",
-      "published": "2026-12-07T02:10:50+00:00",
-      "summary": "Der TikToker Dan Thy verstarb im Alter von 23 Jahren an Leukämie: Leicht zu übersehende Anzeichen auf der Haut.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkxOeEJGZVp4U2NMWjA0X3NsZGwxTWZHMF90RGE3V2lraW9SckkxQjlOS3UzVHNUYkhkZmxhTnQtQi1wMVFGSlF2bnFzSjBESkludXExWC1LX3ZmZThqbkxwSUlXUjFYRnZudEgzRXZkSWxLal9IVEdiZk45eTZDRGZqU1FEVUhjcW5iYmdBVW13Ui1xa3ZGYkN5NFRXQ00?oc=5"
-        }
-      ],
-      "query": "Myeloische Leukämie"
-    },
-    {
-      "id": "c7ae3a60e80b",
-      "title": "Wenn Schlafen zur Qual wird: Detmolder (26) klärt über Leben mit Narkolepsie auf - Lippische Landes-Zeitung",
-      "published": "2026-12-06T17:00:00+00:00",
-      "summary": "Wenn Schlafen zur Qual wird: Detmolder (26) klärt über Leben mit Narkolepsie auf&nbsp;&nbsp;Lippische Landes-Zeitung",
-      "sources": [
-        {
-          "name": "Lippische Landes-Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHdSM2Y1TDZrMHJkdGwteHgtamRXVW5SeXExcDdMNkE0OTJfWnBwYXZFZXRvZmpNRUFReXF0bXVQbXk1U0lyajhSRHJFdEs3cG5lZ3dLOWZOcElrY2NGSDMzaGt6Wm5aNm11bVUyU1BCYm5lSUR3RVNHa19BVDI5MnZkOTZQcWw0QjFYYzNBVXBfSkJZVHlZSjBvZjI3R1VnaVZuY0JaRzZDLXhNX3NOMEY3NWZpa0RmT1FhcjNtb3B0NWc?oc=5"
-        }
-      ],
-      "query": "Narkolepsie"
-    },
-    {
-      "id": "3bd55b2bc381",
-      "title": "Schwarz Pharma fast geschenkt - AktienCheck.de",
-      "published": "2026-12-07T01:42:37+00:00",
-      "summary": "Schwarz Pharma fast geschenkt&nbsp;&nbsp;AktienCheck.de",
+      "id": "2933bb51d55c",
+      "title": "MOLOGEN-Aktie: Positive Studienergebnisse - Kaufempfehlung bestätigt! Aktienanalyse - AktienCheck.de",
+      "published": "2026-12-07T07:46:25+00:00",
+      "summary": "MOLOGEN-Aktie: Positive Studienergebnisse - Kaufempfehlung bestätigt! Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
           "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORUZLbjBzcWdVUTlpR09HRTFZLXN6dGhLdW81T1NhSmhfOTVHQlZXUHZyY3Zla3BPN0hsVDFfeXZZV3haeVYyMzNlMXQ2OGxGTVd2TjB1eE1IWjlUUjBMUHNUUmR6cExISUNjRkFJNkdralIzbUgzel96NDBuMmRJZTdn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNy1ibVlFUHMwWVdoYlZ6Wlc5ZW5odE5IanhXSU51Z3ZNNkk5blZLNmdjR3lNT2V0X1ZIcm1FVmFQeml2U0VDd3h2SjNqMHV6RlphemRza0M3dnlBRjZiN1FFdXpUMmZodDMtSnJNdUE0OEl4amkydHRZM0pXcWNhdUFjM1RQdnZhUnhWQzg4aXBSdVRNWWlXaXRIU1dSRzRfdGJ0UVZ5amM4MWdqeTREWFhFdWtiQzBtdEhmR3pZVDdlNjlMWGNN?oc=5"
         }
       ],
-      "query": "Nervenschmerzen"
+      "query": "SCLC"
     },
     {
-      "id": "148c208718da",
-      "title": "PharmaSGP: Einstiegschance - Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-06T07:50:34+00:00",
-      "summary": "PharmaSGP: Einstiegschance - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "577cd42b6711",
+      "title": "Roche: FDA bewilligt beschleunigtes Zulassungsverfahren für Tecentriq - Aktienanalyse - AktienCheck.de",
+      "published": "2026-12-06T18:44:03+00:00",
+      "summary": "Roche: FDA bewilligt beschleunigtes Zulassungsverfahren für Tecentriq - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
           "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDZDT1FmQUdXVXR3Nnlzc2EzUTdLLVQya055MWNVbzZZWjdjM0stNW80VkdEb3pyR3hOeG1nZzJ0aE5QNUN4amdGdUNUd2RLX1NZSl9wLTJzNkVrU1VhaEhrbEg1RkE4b3gyLTFfY3E4V3hKV216VkxtWnFYNjNESFhVTWIxb3RUSFFud0VwaHRNQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdC03a1pFYm91TkVDYkxPR0R5MTVpa2tPQ2piR0p6STQwc0VrZzZEakhWejFDbWdudmJzNW9rREt6cmVSc3dZTFVVRGNRRUstV2FzNVo5THpoNUZVQTlMZV96MmpJZEd4RDRCekFzT29vZVFMSEk5ejc5Q3NhZ1FGbXpzZnZMa0htbDU4ejhydWtINXJ4TlVDb01xMlhYaW9wWjdnNEw1OFdGeTdqVjl0ZXBLRm9GVkp1SU9DTVBkRThBSEpaRGw1QU9DRQ?oc=5"
         }
       ],
-      "query": "Nervenschmerzen"
+      "query": "SCLC"
     },
     {
-      "id": "66d1c826df57",
-      "title": "Gürtelrose verursacht starke Nervenschmerzen trotz Behandlung - SuaraGarut.ID",
-      "published": "2026-12-06T07:08:35+00:00",
-      "summary": "Gürtelrose verursacht starke Nervenschmerzen trotz Behandlung&nbsp;&nbsp;SuaraGarut.ID",
+      "id": "2746987701f1",
+      "title": "Denali Therapeutics-Aktie: Studie erreicht primären Endpunkt - ad-hoc-news.de",
+      "published": "2026-12-07T21:30:56+00:00",
+      "summary": "Denali Therapeutics-Aktie: Studie erreicht primären Endpunkt&nbsp;&nbsp;ad-hoc-news.de",
       "sources": [
         {
-          "name": "SuaraGarut.ID",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnLW1oZEFYYlJra1ZPY3VxTjFEeHVaWkdWQkJINW1qcHVaTTZkUEFVT0RpQmpJZ1ZRcUZIeVlfWXFIMWs3YlpGTW11RGVfTEgzdEs5dmdzOVRXS28tNVJnVjZ6am5RaGxoZkc0RTdTUi1kbk9iSXc?oc=5"
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlpMZV9mOTVGdXByRTloaGNVanNiUDFKOUdRcS1INlA2eEFFLVZuWmYtUjdzdVdoXzh2Wll0bTgxWlAySVJPeVBoakxsSktGX082ZmhGU3dLc3dLMVBwMWlZM01meGRlY01nc2R5TE5lVzEtaUV4dnZoRExWbU9PLThjOWlyX1hLLVhvRnRyd05LdTZuODhNaXJfdkVmMjl1U1l1R29zT1Q2NEpHOWlQVDJBbTgxdFVfVU5vbzJta24?oc=5"
         }
       ],
-      "query": "Nervenschmerzen"
+      "query": "Sanfilippo-Syndrom"
     },
     {
-      "id": "328ee02ebda9",
-      "title": "Das Herzrisiko wird bei Herpes zoster häufig unterschätzt - Medical Tribune",
-      "published": "2026-12-09T11:17:49+00:00",
-      "summary": "Das Herzrisiko wird bei Herpes zoster häufig unterschätzt&nbsp;&nbsp;Medical Tribune",
+      "id": "03c9beb38b8d",
+      "title": "«Julias Leben ist lebenswert» – Eltern kämpfen um Therapie - Beobachter",
+      "published": "2026-12-06T04:00:00+00:00",
+      "summary": "«Julias Leben ist lebenswert» – Eltern kämpfen um Therapie&nbsp;&nbsp;Beobachter",
       "sources": [
         {
-          "name": "Medical Tribune",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM05FdllqSlQwMUVvaUlKV0lZSWhidHBFU2lHLXdva0ExOFZVZXNVbE9nam43aUxZVEwyR2FYWlBzNlMtd2JVd25RdlBsbFh6bXRrWU9vNDhaa2ZpSkwxRmF2eEFzQ1BnWmI5clY3bWJuM19JcVdDYS00Yi0teGlYaFdLNlRFYm9BQWxhZUNXcllOV2l0NWxyWFVOQmlSMEZQWEZvSjl4T185SHpGako0?oc=5"
+          "name": "Beobachter",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU054alRJb2NNZTlOSlE0REFTaV9CMlk5ZFVuOWEtOUg2Z3BMV2cwTzBlaWs1UFp4TFhXNWc0N2o0T1JzdGtvTEotUDBqbk9IMURUVEhfTFZlVG5kUWJpRlhpTm5QcTduYnpqSU9VN1djNWRRM2YwZ2JwSExJelJqd1hEWEwzMnZlZk5IQVIwU3gwcVA2U3pubHM0cHJFU3RHdlBFMDFfMW9jZXBKU293cGQ1OWQxN0U4eWd2VHhiRTlROFRjcjk3NFI1NjNadw?oc=5"
         }
       ],
-      "query": "Neuralgie"
+      "query": "Sanfilippo-Syndrom"
     },
     {
-      "id": "f691d8e32477",
-      "title": "„Zweiköpfiger Drache“: Experimentelles Medikament tötet Krebszellen durch Zucker-Übermetabolisierung - Frankfurter Rundschau",
-      "published": "2026-12-11T14:38:19+00:00",
-      "summary": "„Zweiköpfiger Drache“: Experimentelles Medikament tötet Krebszellen durch Zucker-Übermetabolisierung&nbsp;&nbsp;Frankfurter Rundschau",
+      "id": "eed57c7f10f1",
+      "title": "Nach Zwangsräumung: Vater kommt in Psychiatrie – „Freie Familie“ gibt Kampf ums Haus auf - WELT",
+      "published": "2026-12-12T10:46:04+00:00",
+      "summary": "Nach Zwangsräumung: Vater kommt in Psychiatrie – „Freie Familie“ gibt Kampf ums Haus auf&nbsp;&nbsp;WELT",
+      "sources": [
+        {
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSWpjY2RQY1Nuc2N0dDVsLW1UR3hDLXhDWjJsdWN5RVNkdDMtYWdSMVRKNFJLbGg3VkhVeFpDdDhGN3VQUEx1Z3hKQTQyazV0RmRtbWNiTlllRkdsV1IxUm9fQVgzTjVZLXBHd0hKMUF3V3FUbnlNWkx2ZmJ2WVl4M3ZiV25HZUdFOW1oRjU5anV0aTg3UjJxaXF2OXFjcVlQVlJBNzFxRWJvbi1mRUNVdXR1WnNEdmQ2NzgzQ3ozSFFZcjFrYWJVdE1kM05YT202NkhzcVdDUmFYNDM5WVVudk8wQnRCUXZP?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "0800660a2c69",
+      "title": "„White House Farm Murders“: Die wahre Geschichte hinter dem Fall Jeremy Bamber - JustWatch",
+      "published": "2026-12-11T15:58:23+00:00",
+      "summary": "„White House Farm Murders“: Die wahre Geschichte hinter dem Fall Jeremy Bamber&nbsp;&nbsp;JustWatch",
+      "sources": [
+        {
+          "name": "JustWatch",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kUW1lRE9hSzNsQXhmYjZqLW9nQnBuTVVPMWM3MXZGRlpsQ3cyNHVTYms1aHFLaVdHRmVfQWM4bE5CVjl2cEI2WUROZWdGWnowOEtTd2hkUEMtOTU1UHFpVDQzcUdKWk01U3FqV0tmd1c3ejAtcTJ1cUhKTlg4QQ?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "3e6e7e5a39e4",
+      "title": "Das letzte Wort hat auch heuer der Mann - Frankfurter Rundschau",
+      "published": "2026-12-11T15:09:42+00:00",
+      "summary": "Das letzte Wort hat auch heuer der Mann&nbsp;&nbsp;Frankfurter Rundschau",
       "sources": [
         {
           "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOckZ3VXNaOURocWhFdzVwc2M4UEZxTHVmd2FKdHczT3ZKX0RNZGdJNGR5bmVCVVFnVmd1VkhCTjJQLUdCZDQ3X2FidjZwTFMtSlBBekY5cFdBVGNiR1JjMV8tM3JCZC03ZEFBVHZZeDY2UVJBYkJTOUJEdjZnNU5tdXNqbVYwXzQ4NTB3RFo2NFdQRWNGRXRkQmZudkx0ZVlFWldra3Vkc2xzNDRQeEYyTnVMSS1IWkt6c2wtS28tMDA3aTU4TVRydThVbUJzY0U3QkRCSmtTYjROQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORHFBTEFjTkRNY3JSSWlaQ192WWZtWmhtVEk2LWltMlQyZGF3V1FQbk9lRlQzT3l6UklsTW9sUDNPTmpxNTctNFdwQXdtVU1uQW4zNGtjaVAxRzhFNENSN0RWd3JPUUFXVWotUUZEZFVWSU9mSXFiYUlkZVlsclE3cTlZNjVaTk10TGtDX3E1cWJsS3pmMnFyLXFfN0Z3SUZwV21URFFaMm1aTWNzY1E?oc=5"
         }
       ],
-      "query": "Neuroblastom"
+      "query": "Schizophrenie"
     },
     {
-      "id": "f93c42e4028c",
-      "title": "Nierenkrebs: KI könnte CT-Screening erleichtern – News - Deutsches Ärzteblatt",
-      "published": "2026-12-11T10:19:55+00:00",
-      "summary": "Nierenkrebs: KI könnte CT-Screening erleichtern – News&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "id": "5cb8af64748d",
+      "title": "Das weiße Rauschen im Cineplex Goslar - www.cineplex.de",
+      "published": "2026-12-11T14:34:50+00:00",
+      "summary": "Das weiße Rauschen im Cineplex Goslar&nbsp;&nbsp;www.cineplex.de",
       "sources": [
         {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnZoT2NtRVNaUExPajM1TnJDZmFRbHFtNjVHT2V4UWZkV1dKcW9rckx4enktN2llX1BqTFU1emhqUnZoSTJVNThRSlptY3hDSUE3TnpVLUhVZ0xVdUNkWHE0N0FXXzd1SUdvYlo2ZDVZVmpzSUtGeTFJSDJ3dTI2NUdTNTR6S2FHUHZLVm1OSjN5NmJMVDRNalpuUGhtTzlZZlhYRGt3Q2QzN2N4NGpMNlpveC1WQQ?oc=5"
+          "name": "www.cineplex.de",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RTUlOa3hodmNyMWQ4bVFGM2ZSdVUzcVQ0NlpZa280S1Z5Y2ZBZFpFVG1sRWd2c1dtLXBuRlFnMDV3eERkaTU0M2xEMkhGU0FsYTlPVm9sYWJwU1pIRTFBN3ZLUkV5YnZwTTFWcUxKb3RzVlh3Tm9DZGJaLWhEUlk?oc=5"
         }
       ],
-      "query": "Nierenkrebs"
+      "query": "Schizophrenie"
     },
     {
-      "id": "1db952729bd6",
-      "title": "KI entdeckt dreizehn Fälle von Nierenkrebs bei 4000 asymptomatischen Teilnehmern - Foro3D",
-      "published": "2026-12-10T09:03:10+00:00",
-      "summary": "KI entdeckt dreizehn Fälle von Nierenkrebs bei 4000 asymptomatischen Teilnehmern&nbsp;&nbsp;Foro3D",
+      "id": "f3c1e3603b98",
+      "title": "Nach Überfall in Elz: Tankstellenräuber muss drei Jahre ins Gefängnis - Mittelhessen",
+      "published": "2026-12-11T14:00:00+00:00",
+      "summary": "Nach Überfall in Elz: Tankstellenräuber muss drei Jahre ins Gefängnis&nbsp;&nbsp;Mittelhessen",
       "sources": [
         {
-          "name": "Foro3D",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmdLYnZVS0dQdDZlbWc4ZHZpYmZUZHo5YjZfcWhhanJLek5FZ19laXByQXBVRlVON1lWS0Z5ZmhTaHdLOTFJY0FLTVRieDZLUjJZR0NaNV9tSnk5N2hNREp5UVluN3ZPdU9KSW44X1VFYUxnQ1JlZl9ZWDJSUkdSYW1tWVBuVzlnY2RtWmM2eE44aUhlUzJQZTFWWF8xRGJGNUxuZ0RwZkljRlE2MHN3bDVn?oc=5"
+          "name": "Mittelhessen",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLXhNbl83NW1JbWMwb3JMYUVQWFhKeWNMLUd1MzJxemlmUkotSGE0NUpycmJoMlV6U0dWQXpyalI3UlgxNExvY3FwY3dzVWd3SVR6b1FTbV9BV183MTEyZHFrNHZuaTFwR1VHTkNmUlQxeGpZbFg3ZUNzZ1VzOXFPMUVSYnpvRmw2SmZ2b2xOaTBSNU9fLXJGZWNlM1hYcE9tZm96ZzRNQjduWEdJNFpINjd6bmp2UktCLXRiQ3k1R0VBU0drbTdIbUd3YVR0U1g4WjdEWnRvSmFubWtBVWF6VURJSXY2aG1xMkY4?oc=5"
         }
       ],
-      "query": "Nierenkrebs"
+      "query": "Schizophrenie"
     },
     {
-      "id": "b59c16ab3c3e",
-      "title": "Während des abendlichen Bades bemerkten die Eltern einen Tumor. Der 3-jährige Julek kämpft gegen Nierenkrebs mit Metastasen - Cancer Fighters",
-      "published": "2026-12-09T18:31:16+00:00",
-      "summary": "Während des abendlichen Bades bemerkten die Eltern einen Tumor. Der 3-jährige Julek kämpft gegen Nierenkrebs mit Metastasen&nbsp;&nbsp;Cancer Fighters",
+      "id": "d46a0416953a",
+      "title": "Newron erwartet Resultate ihrer zweiten Phase-III-Studie erst für das dritte Quartal 2027 - Finanz und Wirtschaft",
+      "published": "2026-12-10T17:21:50+00:00",
+      "summary": "Newron erwartet Resultate ihrer zweiten Phase-III-Studie erst für das dritte Quartal 2027&nbsp;&nbsp;Finanz und Wirtschaft",
       "sources": [
         {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95R3B2dWQ2djJUWnJEcE5LUnBnUGFKb2R3ZkczdWlzMzFicS1xMV8zTkNZVTM0VnlVWlJNMnN0ekJxVmJ1WmFoREViSjVUdzFpZ1l5WVJYZnhpekVuTGJoUWh5ajcwSUktT24zMUFnVFE?oc=5"
+          "name": "Finanz und Wirtschaft",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWZ0d1VKa3VGbEhnQU9vMFVOcF9FbnUwdDZIYV9XZ3Z3WmIyUjJMWTBpMi1VeXYyUVExMk1JX05ZOWNKQVQ2blF3NWl4RkxEdnVhNlRlUG91TzdnNXZCS29Nc0lPeGdrWU9sMDl1S193MWw5Y0xvMmtXaDYzNUNJZ1pnYWpaRlJ5NEdVWXFrS3BFTHdtSmdqYmpUM24zWlk?oc=5"
         }
       ],
-      "query": "Nierenkrebs"
+      "query": "Schizophrenie"
     },
     {
-      "id": "9ecc5ebbad5e",
-      "title": "Künstliche Intelligenz erkennt Nierentumore, die von Ärzten übersehen werden, und eröffnet damit Perspektiven für die Früherkennung von Krebs. - Vietnam.vn",
-      "published": "2026-12-09T01:44:26+00:00",
-      "summary": "Künstliche Intelligenz erkennt Nierentumore, die von Ärzten übersehen werden, und eröffnet damit Perspektiven für die Früherkennung von Krebs.&nbsp;&nbsp;Vietnam.vn",
+      "id": "45620d0bf15c",
+      "title": "Mutter mit Hantel erschlagen: Tochter muss in Psychiatrie - Westdeutsche Zeitung",
+      "published": "2026-12-10T14:12:00+00:00",
+      "summary": "Mutter mit Hantel erschlagen: Tochter muss in Psychiatrie&nbsp;&nbsp;Westdeutsche Zeitung",
+      "sources": [
+        {
+          "name": "Westdeutsche Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQREx4bUZPNS16QUt1NTFCWGY0U3hoNjdlcUpFUG9vTHNoNEYzV2lzMEFsWjBUYkhET3BETWt1WmNiUG1fbklqdTAwVlVkU0s1ZEJHVllucFhILVp3MW9xdU9kLVhtVExndm9yaFVLY1huRFlZaE8yZi1SOXJ0cWV3MTUyNjBGaUJCTkFycXpLcUd1WmRYZW93?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "fa66bd309a14",
+      "title": "Rada Trajković zur Wahl eines Vertreters: Hat die BIA ihre „Schläfer“ rechtzeitig in der Studentenbewegung platziert? - KoSSev",
+      "published": "2026-12-09T11:45:27+00:00",
+      "summary": "Rada Trajković zur Wahl eines Vertreters: Hat die BIA ihre „Schläfer“ rechtzeitig in der Studentenbewegung platziert?&nbsp;&nbsp;KoSSev",
+      "sources": [
+        {
+          "name": "KoSSev",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUXMyT3g5cHpVSzU3bVJJRXhOaVNqeVVCUzdmY3VZUXk0eFdnTTN3Ukc3QTRxb19nTTMySUlDanc5RDVIQUdmWWZWNEJrNlp4RjR3WDBiNEdGUkMxTXVqSGR2QVBmNUxtWEpvZEdlYW40a0l3TmlsdGotVHdlcE1XdzZXVVFvUzFnclFXdjZraHBlUVpqbnQ0R0habVBoY0doR2ZrOGUtSnZBM2t1Q01HZmtHVE1RdmdVUjRDQkJhdw?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "f20c6c8f57fe",
+      "title": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer - Pharmazeutische Zeitung",
+      "published": "2026-12-09T09:30:00+00:00",
+      "summary": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNGVVZ0WUJndlhGaWlBcFdIcmdWV2hkM2xteVZqaTRheDRoZ1R0NjNyYzVQRHZJVzFwZFhTYlRSZFJLWnFOVjdYWHZWaEp0dU1IWXJNUlJFRXRLc2VpWWx4MUtuUDJ0QW15OWJ2Z0FMVXdoMG12SG5sMGl6UUtMOUdhNTljTmhRM3lvLXpyYWxYTHNpXzFjRkpyZU9fOGE0UWJNU2wxYw?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "68d8b8983b41",
+      "title": "Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan - Informat.ro",
+      "published": "2026-12-09T05:33:11+00:00",
+      "summary": "Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan&nbsp;&nbsp;Informat.ro",
+      "sources": [
+        {
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "e478357e48d0",
+      "title": "Vitamin D und B-Vitamine: Liegt der Schlüssel zu gesundem Schlaf im Darm? - Report24",
+      "published": "2026-12-11T16:00:00+00:00",
+      "summary": "Vitamin D und B-Vitamine: Liegt der Schlüssel zu gesundem Schlaf im Darm?&nbsp;&nbsp;Report24",
+      "sources": [
+        {
+          "name": "Report24",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGFweGRzN1hPbE5PNU56MWJtRzhZRXl0dHNGbUVrZ3I2NE5DMHJYdE5lS0hXZFpKQWR4Tm5SS1hucWtaZUFJY25yRUxpektfUXg4azVFQ012TWNjOU8yY2pqUVJURGk1YXRtTE5GdGx3QzBDUU5qdHZHS1lKWGEtR3RtRkFkMW9fWlh1dVl0anJuTk05WXZybTlBYw?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "deb51a878cd0",
+      "title": "Schlafstörungen im Ostalbkreis: Darum ist Beratung so wichtig - Schwäbische Post",
+      "published": "2026-12-11T15:44:00+00:00",
+      "summary": "Schlafstörungen im Ostalbkreis: Darum ist Beratung so wichtig&nbsp;&nbsp;Schwäbische Post",
+      "sources": [
+        {
+          "name": "Schwäbische Post",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblFla0Z0bmtMMFVzbU5sZjVkN1hrMkZocUR3MnhhQlktQS1ueFJHcjQzbFlvQms1bGEtd2VwMF9UQTVQQVlvbnBIeWR1d3lkQkk0TVZVaEhBVnExUDIzaTJuQXBuSTF6cXdPU1NraFBpOVBVU1pyTmZGNjRqaE1xRHl4ZFFFMHhXaU5mTHpmREJPU1h3Q1RKZEgzSkpUY1RtekdxbERXZFV5X0hoeEtFbm8ySWVxNFU3SE9Lc3AwMXBQT2JzX3c?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "8f600ac456fe",
+      "title": "Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen - der Freitag",
+      "published": "2026-12-10T16:37:00+00:00",
+      "summary": "Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen&nbsp;&nbsp;der Freitag",
+      "sources": [
+        {
+          "name": "der Freitag",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDZ4bWpmRVhvZnIzVHZiTHJITG1IVHM5X0cxQUtVN2FocVRLR0ktekptODRNZ0VKY0VrV3hJMTlMbWJWNDVWenpCTXpJSndOQ1g4bzhPLVNQTFc1RTJVT2ZKbzJjemV4VV8zYUdMVE43T0ZyRVhXME1rTHJFN3JaTVBuMUIzalF0UGlCSUw2ZFh1SmNlMXhOZmI4NklLMXBXRzNsNnBSNkxxOE5BRllqSF9wZjNIMklZdURn?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "4fb5456746fb",
+      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie - medonline",
+      "published": "2026-12-10T15:25:00+00:00",
+      "summary": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie&nbsp;&nbsp;medonline",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "8d1f74dff19c",
+      "title": "Perimenopause: Erste Symptome oft vor unregelmäßiger Blutung - Dosya Haber",
+      "published": "2026-12-09T20:48:00+00:00",
+      "summary": "Perimenopause: Erste Symptome oft vor unregelmäßiger Blutung&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb1dFaTlING1LVDBWVFREb1ZtUHpiekJXRUkwbC00Mmx4ZktRX0VPZVZ2ODlzdlp6Rl9YZDdxNGlhdXRjS2dlRU9sUl95dkZDZG40U3pxckp5Q3lxZjA2OHFZUV90WE5MOGo1SlNkX1RseTlPUk9IUFEzdHlPT3RQdkU5MWVOU05FVk5idEVxSHhxS1VjbWU2U2tyZFJmYTBsLWdhZWdsTQ?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "cb80fb1a7909",
+      "title": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht. - Vietnam.vn",
+      "published": "2026-12-09T18:10:01+00:00",
+      "summary": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlppVnlROHdJY1Jxc3U3OUhwcU9UbTdidEJuTVFHdU02YVREOXRwNGJueVhnMTdVV1RnZWFwaUVSRjlZcnNUYVl2ejdlcWs5MTRIU1QyYkNmQWpWd09uQ1oxejVXT1pnN05va0l2ZGtzYmpDWXBadkNQdUtJQjVGb1JYaWRPUjREU0ZZSlZra1lSaWY5SWJueXdad09FcjFNNmx3RVFoZFV6cV9WQ3c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5"
         }
       ],
-      "query": "Nierenkrebs"
+      "query": "Schlafstörungen"
     },
     {
-      "id": "738f64773065",
-      "title": "Neue Studie zeigt Potenzial von KI bei der Früherkennung von Nierenkrebs - Watson",
-      "published": "2026-12-07T17:33:02+00:00",
-      "summary": "Neue Studie zeigt Potenzial von KI bei der Früherkennung von Nierenkrebs&nbsp;&nbsp;Watson",
+      "id": "a4bbdd1885f8",
+      "title": "CK*Leben: Vergeben, auch sich selbst zuliebe - Cashkurs.com",
+      "published": "2026-12-09T13:39:16+00:00",
+      "summary": "CK*Leben: Vergeben, auch sich selbst zuliebe&nbsp;&nbsp;Cashkurs.com",
       "sources": [
         {
-          "name": "Watson",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPekZyUi03YmJhYTBGYWhySzZTd25YV2dNaVJET3U2bzYwUmVOdnY2X0F1YUstS2MzMnlUQ25tWXkySEVBejlNbnVnOHN2WFNZaVlPU1d4c0phaWlVS2M5T0J1Z3dOZV9UUllVclg3TmhRdU5xc25pUnBmRDhHRUk5UGE4N2h4c3JRYWh4cEhDMnZZS0IzQ0RJSw?oc=5"
+          "name": "Cashkurs.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdU5KdDBvZXczWlVfd1Eybk9oa0lPLVhXR2MyRzR2NDJ6dTR2YXRzSkxuTDVTMXFMNWxUU2ZNUWxjYlFYNkp0dGwxQWpvX2pzUUpoWk5QOUFudS1NZEgxdG1zWC1WaWlTems4TWlkQ1B6VW1ta0Z2bUxLOGRYOFpmZGI2NmotZnNaaTloV2RLRTdsbEotbXpHOFdQYnk0d2lnSkhB?oc=5"
         }
       ],
-      "query": "Nierenkrebs"
+      "query": "Schlafstörungen"
     },
     {
-      "id": "b7e59e0f8ec6",
-      "title": "Cambridge-KI erkennt in echter UK-Vorsorgestudie alle 13 Nierenkrebsfälle anhand von Scans ohne Kontrastmittel - CEO Economy",
-      "published": "2026-12-07T13:15:00+00:00",
-      "summary": "Cambridge-KI erkennt in echter UK-Vorsorgestudie alle 13 Nierenkrebsfälle anhand von Scans ohne Kontrastmittel&nbsp;&nbsp;CEO Economy",
+      "id": "3dab21304e01",
+      "title": "Insomnie: \"Schlaf kommt, wenn man aufhört, ihn zu wollen\" - medonline",
+      "published": "2026-12-09T05:18:00+00:00",
+      "summary": "Insomnie: \"Schlaf kommt, wenn man aufhört, ihn zu wollen\"&nbsp;&nbsp;medonline",
       "sources": [
         {
-          "name": "CEO Economy",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTzRFa2lMamFZaEVCWU54WXdmSHBYNU11Y3VaZ2VnN3Z5c3ZlV2RKbzFGNFlkX0N4N2RJbUFmUXNwdnRBNXJxYk9DQXZyRnlVbmp5MmRhWElSeVhwN1N0ZlF4MHVfWEMtYmh6MXVOa0hfQ1hfRldEZW42WWZsdW5feFloc0FSYktXYVE?oc=5"
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWxTV21OODhGMDlBQTAzNG1pY1lXY1UzVDJYQjg2QmtESFBlMmwwWlM0TDBuWjNPcnNhek1DSk9HY3lkenBXZjZjNUZHeTNZVDlYcXdlaVhReUdLSWNnenZOV3pEY1gwZ1F6eWFXdG5JUW9lOE0xdjFkRWI3T1NjXw?oc=5"
         }
       ],
-      "query": "Nierenkrebs"
+      "query": "Schlafstörungen"
     },
     {
-      "id": "c940b350a871",
-      "title": "Bayer \"buy\" - AktienCheck.de",
-      "published": "2026-12-07T05:16:11+00:00",
-      "summary": "Bayer \"buy\"&nbsp;&nbsp;AktienCheck.de",
+      "id": "837e087d31bc",
+      "title": "Weihnachtszauber vor der Kamera: ARD-Filmcrew dreht derzeit in Bernau - Bernau LIVE",
+      "published": "2026-12-08T14:53:41+00:00",
+      "summary": "Weihnachtszauber vor der Kamera: ARD-Filmcrew dreht derzeit in Bernau&nbsp;&nbsp;Bernau LIVE",
+      "sources": [
+        {
+          "name": "Bernau LIVE",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUo4UnVnbXpuYV9MV1J6TGpFNEV4b0VhYXZLdXdiT0VMSWZRX1czUHZRaXhQenJMYXFaSUZlZFVXU0UwZXNnOEotWUh4R1NIY2JnN1ZBVXcwVGVRTFlmYU41X1FSTUczRzhuNTFBbzZ1bURfNnM1bE5BdEZITHBWdkpyRVk1WWVudGJnbG5oTkNhVVFjbm8yZzJGWGpwTldo?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "76e17a3ec725",
+      "title": "14 Festnahmen in Frankreich wegen Missbrauchs via Internet - Der Standard",
+      "published": "2026-12-08T14:35:00+00:00",
+      "summary": "14 Festnahmen in Frankreich wegen Missbrauchs via Internet&nbsp;&nbsp;Der Standard",
+      "sources": [
+        {
+          "name": "Der Standard",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMFBPU1NvUzltWnBFYVJNc3RPWDAwNmhJc0Y4RVotR0RVSnl3T0N6R3BiLXdSMG9VaExIanBrdXJiTHY2NUlBWUkwaWZZaFpGMk41ZFF3dkJmYVhQQXZZamVIazhWM1RpNHBRLWJMMWF4bFkwbzVwR3k5aS1TMEVINmp0WkVrVVNVdFhCUzhCTmFrU0JidHVvRUg2LXZCczVWWXZQTk41YjU?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "e8c5d09e7599",
+      "title": "Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen - WELT",
+      "published": "2026-12-11T09:13:50+00:00",
+      "summary": "Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen&nbsp;&nbsp;WELT",
+      "sources": [
+        {
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5"
+        }
+      ],
+      "query": "Schuppenflechte"
+    },
+    {
+      "id": "a069ed4c62b0",
+      "title": "Immunzellen warten in Talgdrüsen auf den nächsten Neurodermitis-Schub - Forschung und Wissen",
+      "published": "2026-12-11T07:03:04+00:00",
+      "summary": "Immunzellen warten in Talgdrüsen auf den nächsten Neurodermitis-Schub&nbsp;&nbsp;Forschung und Wissen",
+      "sources": [
+        {
+          "name": "Forschung und Wissen",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTlc3c0tjS1piSXNkZ1BnY2ZSNUtXLWc2bDlpMVNHbW9yQnRmNWFvNENVbURjTkFETmFNX05RUFp5a0ZUd09ETUMwdmYyYTdDTVpuNGkwaGpiUktDYnNmR25tZ0dLUUVIZzBQQWQwVU1keWk1Yk40M19vUkVpXy0zSnc2bEplZVRBMHpuX2tZNDJHR1hOdmlPVVRpQ2NzWldWbDdpZ3BuUTJnNUdKQk1GUlFKZ2FyTVBtT1ZJMVhxNDB6VDVlLXB4MWhDWEpEUHN5bTdZ?oc=5"
+        }
+      ],
+      "query": "Schuppenflechte"
+    },
+    {
+      "id": "94b5eb6e53ac",
+      "title": "Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist - WP | Westfalenpost",
+      "published": "2026-12-09T15:00:00+00:00",
+      "summary": "Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist&nbsp;&nbsp;WP | Westfalenpost",
+      "sources": [
+        {
+          "name": "WP | Westfalenpost",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZLNnA3LW1nXzd3TE1aMFlLcjRZT1AyQUFwLWZrOHcwd2xuWXJRNk1HOXV1UlY5U0JFZU1GaVZUcUgyN3Y5YU9IeG94M1JfbEI0UEZza2U3TlFmSkQ1eHZzZG9PLUM1dXFoNWU0VVhwY3NSLUEzX2JFcTk1YlhaTlhUbEczRlNSa0t1czBhUWZoa3JGVFZRdXMxZENIMFJudElyMmJyR2Jab3ltd3d6NF9CZzFSNVdzdWs5VXBuN1pOVEZqNkE?oc=5"
+        }
+      ],
+      "query": "Schuppenflechte"
+    },
+    {
+      "id": "d25c72dd967f",
+      "title": "Neue SHG Schuppenflechte und Neurodermitis - Nordkurier",
+      "published": "2026-12-08T16:16:00+00:00",
+      "summary": "Neue SHG Schuppenflechte und Neurodermitis&nbsp;&nbsp;Nordkurier",
+      "sources": [
+        {
+          "name": "Nordkurier",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUQ3MkRvYklBQjczYXJZdkFKS01LcW9PQ0JGM1Vva3RPUWVDUU1yQ0tmYWw1TkdWM0Zhc04yQkgzQTJwQnlLb01fODJFQlJXZy1ZRW52cWRtNzhyMlVXdHRxYWJDMXN1c3hwdUZsMjluLVMzbHJoc0d2VHFDTnFFd1N1THE4aFp6Uk1CT0FibWNiWjdkX29TZE9ONFp5ZFFDenVz?oc=5"
+        }
+      ],
+      "query": "Schuppenflechte"
+    },
+    {
+      "id": "1480cb2c0e64",
+      "title": "Johnson & Johnson: Umsatzwachstum bis 2032 - trend.at",
+      "published": "2026-12-08T16:12:00+00:00",
+      "summary": "Johnson & Johnson: Umsatzwachstum bis 2032&nbsp;&nbsp;trend.at",
+      "sources": [
+        {
+          "name": "trend.at",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcU9OM1Iza0pXcW81czNVeV9kWXRhdWI2aG01cVNvaDFmaDY1TVJkOEFOT3RoS2FpVlZvSElJTFJEaUVjVGJWTnN5ZTJ0azVGTFlZQV8zaVFGSDdEcnNKOXBDeWczblRLYnlQRFRURlpFN1l6MTk3VGxVQ1hELThFVVozVQ?oc=5"
+        }
+      ],
+      "query": "Schuppenflechte"
+    },
+    {
+      "id": "25b4db42af97",
+      "title": "Nagelpilz, Hautkrebs oder harmlos? Was Schweizer Fachleute zu Jensen Huangs dunklen Nägeln sagen - 20 Minuten",
+      "published": "2026-12-08T15:04:13+00:00",
+      "summary": "Nagelpilz, Hautkrebs oder harmlos? Was Schweizer Fachleute zu Jensen Huangs dunklen Nägeln sagen&nbsp;&nbsp;20 Minuten",
+      "sources": [
+        {
+          "name": "20 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS1lrNmQ0VkRsb05fR2h5azVDTGd0VnAwc0RHQWtHTUhfbmxRYWJqYjFZWXhqNXh4Tnh4RVBZM0ZCcWJMMURCY19Cc3liN2RCOFBTLWtfN0pSazJxX2JIRkZtTmNHdzNQVEZiU2twWjRsTTdnQndkRzhwOEs5NWRTU1F3Zk96aHZCa1Q2RWN5MTdydllnaVg3X0Z3Z1J6YjViR0pNVndMSWh6enV1MzZ5NQ?oc=5"
+        }
+      ],
+      "query": "Schuppenflechte"
+    },
+    {
+      "id": "8fc155c7e0bd",
+      "title": "Incyte interessant - AktienCheck.de",
+      "published": "2026-12-07T19:51:18+00:00",
+      "summary": "Incyte interessant&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
           "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16cDVfZXdzWDRnU2s4dUk1WVBWbERWRlFqNnVfX2NmU3l1TlpBOUtaN3hacG50bVN4RU5FTms2U3dyZGhPVHZmRFNqVjg5Ym40OG5RY05hZ0J1VUxXTEdQdW5TdkZ2b284?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwNlV3MEJ4bkJOSWxYTGoxT1JkV1lnaE14VXpmYzRaanVXcGhVSHBIZnhpQkJCREdUTmQwejBET2dXQ2c4MVdaODBPNEFXZkJTMW42U3kyUjR4NnJIWW9FSjdhX1RlMkM1SmhmV2U2NkYtZVNr?oc=5"
         }
       ],
-      "query": "Nierenkrebs"
+      "query": "Schuppenflechte"
     },
     {
-      "id": "95f7a37302d3",
-      "title": "KI erkennt alle Nierenkrebsfälle in Studie: Hoffnung für die Früherkennung - Discover SWNS",
-      "published": "2026-12-05T10:26:29+00:00",
-      "summary": "KI erkennt alle Nierenkrebsfälle in Studie: Hoffnung für die Früherkennung&nbsp;&nbsp;Discover SWNS",
-      "sources": [
-        {
-          "name": "Discover SWNS",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFRaY0hGdnNrZFlvTFdHQWxjZkpoNy0wV21McER2XzRFaGg0b2xPd2lzaDBIY19Fc1lKNFpySDgxV011aC0xTUR3dHVHTXY5UUN2QTM5UjltWGxBTHNraGNvYlV2MEZoVXBCODdSb1JqTWFvSERYMWZtck5yRldjZkRGOVJnLWJVd0l1Y3dXSy1RU0RnMkZta09YVlpuNkZNTXh6S0sza3lFdjYzTWN0WVZQOWQ?oc=5"
-        }
-      ],
-      "query": "Nierenkrebs"
-    },
-    {
-      "id": "f772c4d05517",
-      "title": "Forschungsteam löst Rätsel um seltenes Blaue-Windeln-Syndrom - Watson",
-      "published": "2026-12-11T09:22:23+00:00",
-      "summary": "Forschungsteam löst Rätsel um seltenes Blaue-Windeln-Syndrom&nbsp;&nbsp;Watson",
-      "sources": [
-        {
-          "name": "Watson",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcERBVVNrbzZwWURPTHV4aDRtRzZUbkpSZ3c3MmRoLUtKX29jcnpQd2NfWTF5TlhKQWRSSy1uM3ZCVjFNUXJ3NVFKbGFUQlkzS0Y0bjJMcmVtR2pKTnZlS1NyYnhfQzE3ZVVwUGZiekVSdnF3c0Z6SUttNWotQW9qamtQVkpJbm1JUUJsaEdINk8xeVFKZm9tclBicVhQamY5cmpQQ3NiOXFWamM4ZV81Y1NHU0FzZWdyZk15OExVNHZ6UQ?oc=5"
-        }
-      ],
-      "query": "Nierensteine"
-    },
-    {
-      "id": "ca51928e3d5d",
-      "title": "Tiefer Blick in das Innere des Menschen: Kaufbeurer gibt medizinisches Gerät an Klinik in Afrika - Allgäuer Zeitung",
-      "published": "2026-12-10T11:00:00+00:00",
-      "summary": "Tiefer Blick in das Innere des Menschen: Kaufbeurer gibt medizinisches Gerät an Klinik in Afrika&nbsp;&nbsp;Allgäuer Zeitung",
-      "sources": [
-        {
-          "name": "Allgäuer Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRHZTanlmdFVpZnFacE1XRDNjSTk4LUU1dzVrWm5rck53UmpNSHNGazdkTjVYSjFNU2FIYzZIMlF2WG01UDlxbE5rS21XSFNhb1Y3d0s0dGhJemw2UVVpYWlQTXFyRXFjVnZZQXpObS12eFVuWXMyVHJzYlM5M00yMWZtS0JxYmhzaE1ObmhRR2MtZ3RFamhDNGY3bjZCV1V4Nkg0YmV0eHZZVGNXeHlOdXRqQ2JGYi1KZzFiMTVPNU50VVc2VXlIbDhBcmVxa04yV3VB?oc=5"
-        }
-      ],
-      "query": "Nierensteine"
-    },
-    {
-      "id": "019304227d25",
-      "title": "Nierensteine vorbeugen: Muss man wirklich drei Liter am Tag trinken? - aponet.de",
-      "published": "2026-12-09T08:48:26+00:00",
-      "summary": "Nierensteine vorbeugen: Muss man wirklich drei Liter am Tag trinken?&nbsp;&nbsp;aponet.de",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdUpQVzg0Q05QOUVWcXI0bnJzMktxMGF0U0RsZmhaWmFINDcxRmY1T0FqaThpQ2xLckRnbVloNEgyUFoyb1FLaUxMY0p0bTNJQ0ExQWduSkNfZnVFemhIMVI5aDFyZFB2YWVJZjdCWmNCS2VHcjY0ZzVOQThoMTYtNGRsb1pGUGE1ZHN3VXhuZTBuWWYteGdLM0VaYmxJbjBYWkJqNQ?oc=5"
-        }
-      ],
-      "query": "Nierensteine"
-    },
-    {
-      "id": "49bdd32c9071",
-      "title": "Bei einem Arztbesuch wegen Rückenschmerzen entdeckte ein 32-jähriger Mann etwas „Furchterregendes“ in seiner Niere. - Vietnam.vn",
-      "published": "2026-12-08T19:44:45+00:00",
-      "summary": "Bei einem Arztbesuch wegen Rückenschmerzen entdeckte ein 32-jähriger Mann etwas „Furchterregendes“ in seiner Niere.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORjZwZFJyZDdLY3A3cXlHbE9YV1UycHloamxzM25adWdFVWt6cjZnOXA1bkd2YVdMdWZNbTlETWZmS2I0aHV5bGNBNHF5OVNJc200LU9fVlFsd1BoNVl0V0dFNkJHRnp0dVlxOE82UlhZRDc4c0RPX2o4cE1sbXdkYjRBdnpLdzEwTnZTNXQwWVdqTWNESDNuNVJzTnpFRGxjTkE?oc=5"
-        }
-      ],
-      "query": "Nierensteine"
-    },
-    {
-      "id": "00833f9c90cc",
-      "title": "3 gängige Lebensmittel, die harmlos erscheinen, aber tatsächlich sehr schlecht für Ihre Nieren sind. - Vietnam.vn",
-      "published": "2026-12-08T09:47:04+00:00",
-      "summary": "3 gängige Lebensmittel, die harmlos erscheinen, aber tatsächlich sehr schlecht für Ihre Nieren sind.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00QlVzejdMMGNEeG1JVDJGVFlrbnhFa0Uza0FXTWM3X0pQYVZ5ellwX1pNMGc0MlZCa3V0RnhlTkhOM0syTW9Zb0ZGOC03dzBxUkctcFQ5V1RCRWhKNm5HNFZORmRwaVNmUzBXR0E0NlZ5M1FHeXRSNnJjTQ?oc=5"
-        }
-      ],
-      "query": "Nierensteine"
-    },
-    {
-      "id": "1490a81392b8",
-      "title": "Die Angst vor Nierensteinen verleitet Menschen dazu, sich selbst zu behandeln, indem sie auf Kalzium verzichten: Vorsicht, geschwächte Knochen und immer noch keine Sicherheit für Ihre Nieren. - Vietnam.vn",
-      "published": "2026-12-08T07:46:14+00:00",
-      "summary": "Die Angst vor Nierensteinen verleitet Menschen dazu, sich selbst zu behandeln, indem sie auf Kalzium verzichten: Vorsicht, geschwächte Knochen und immer noch keine Sicherheit für Ihre Nieren.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXlpemRTdXBzOFUyLUxqQVEyTTZRTjJxUUhrM1JfV3N3Z2NxcHJsSjVua3VzRE1XNXd5ZmZ3WU9POUNxTzdoT05fXzhPbGZFa0ZBZkY2VzZkVThUS1ZRX0lpV19UV295RXFxNVAxblROXzhxd1h2M01DYzN0WW1CVm4tc2JOY1BITHRWS3JoaEJtajBYanhmRjNn?oc=5"
-        }
-      ],
-      "query": "Nierensteine"
-    },
-    {
-      "id": "2813ecef32ab",
-      "title": "Johnson & Johnson Aktie: Erster OTTAVA-Roboter im Krankenhaus, MONARCH jetzt auch für Nierensteine – der Pharmariese baut seine OP-Robotik aus - AktienCheck.de",
-      "published": "2026-12-07T06:22:36+00:00",
-      "summary": "Johnson & Johnson Aktie: Erster OTTAVA-Roboter im Krankenhaus, MONARCH jetzt auch für Nierensteine – der Pharmariese baut seine OP-Robotik aus&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVG9iRzVnMjJONFpVNk9JTjItajNzQ2xrUWEyTVVFYjBLR3kzNERvbHB0aHE5R1kwVDl5Z29nbjRJd0FmQkJQM1duMDUzdE1YaE1laU9jVVRmeTBTNksza04zb1lMaDIya1RUaUFXWXBHVER1ckJMYTdQSkZHOTFvWVgtc3RpaDZoc2NGMG8yWjdMYTJuTmZhbEFNTjBNd0ZIU2EyY1hrOVZSdlcy?oc=5"
-        }
-      ],
-      "query": "Nierensteine"
-    },
-    {
-      "id": "d61edb368b53",
-      "title": "Roche: Erfolgswahrscheinlichkeit (PoS) für einige Pipeline-Produkte nach den jüngsten Nachrichten - Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-05T12:53:27+00:00",
-      "summary": "Roche: Erfolgswahrscheinlichkeit (PoS) für einige Pipeline-Produkte nach den jüngsten Nachrichten - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSG81Q1lkcUd3MU5KX21sbDNIb1MyV0FqSmtEd2piT28ySTNTdnVEVmdVRXFlU294bHNZVkFaR3A3bjVtX1RaOE9ubXd2V2lBZjNua2ZXMEpETzNPM1NHcVpGNVN6ZWlJQkh4LWNyYTM2SWtHTEllQTFTSkJTQWJ4eml4TUpqbktTZDREbUc3Z2pxNEZQSzlHQ1JVWTF3b0d6QjFMU1I0d3lWcmQ2SlhHSm1sMXoyZi1NSWNrSlM1U2dmMng1UU8zOFF1ZjVqbkhhUFF2LWhJNHNiZw?oc=5"
-        }
-      ],
-      "query": "Nierenzellkarzinom"
-    },
-    {
-      "id": "5b04b1a3dc79",
-      "title": "Die chronisch obstruktive Lungenerkrankung (COPD) stellt eine erhebliche Belastung für den Körper dar, und bei den meisten Patienten wird die Diagnose erst spät gestellt. - Vietnam.vn",
-      "published": "2026-12-12T05:36:02+00:00",
-      "summary": "Die chronisch obstruktive Lungenerkrankung (COPD) stellt eine erhebliche Belastung für den Körper dar, und bei den meisten Patienten wird die Diagnose erst spät gestellt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVlI2Q2FfYXpSeGlFSV95VkdnY2FpYnlrQ2ZZa2dYaW5XTEw4ZFNHNkJFbnVVd29TNmxKa3RLVXFwRmtGUXNvWDFSV09nVU96VkY0WnFOUFhkTGRpVFdHQml0TVdZeElUX2lQaHlQS3NXbjBWNWdoTEJYc2hLVGhrMzRzZV9BOEp5dUlGblNjaGE1Um1JOWhmVHRKaTNaTmRIRGFyQm04SU8tZklZMGYwUw?oc=5"
-        }
-      ],
-      "query": "Obstruktive Lungenerkrankung"
-    },
-    {
-      "id": "30bca814bc79",
-      "title": "Mepolizumab | Anti-IL-5-Antikörper bereits ab GOLD 2 - SpringerMedizin.de",
-      "published": "2026-12-12T04:14:12+00:00",
-      "summary": "Mepolizumab | Anti-IL-5-Antikörper bereits ab GOLD 2&nbsp;&nbsp;SpringerMedizin.de",
-      "sources": [
-        {
-          "name": "SpringerMedizin.de",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVzIyQ2JKTzBQSzdiaFZ3cjNKcjJEVEgtNFVUNEdBTzFESjBKVWtNM3hGUFlrTFZaWGVLcjlFWEdPb0E2Tld3X2ZqU1Viby1hUmRHVnNPcGR1cVVwTmZZSC1CREN4QTQzdzNwN3AtWlpIbFZyNEVVZ1JDT0haaV9zRE4zVHdWUFVJd3JQOGd5cUlNLTlnSmhYLVMzM0M?oc=5"
-        }
-      ],
-      "query": "Obstruktive Lungenerkrankung"
-    },
-    {
-      "id": "759e144e54c5",
-      "title": "Förderung von Strategien zur Behandlung der chronisch obstruktiven Lungenerkrankung. - Vietnam.vn",
-      "published": "2026-12-11T08:46:10+00:00",
-      "summary": "Förderung von Strategien zur Behandlung der chronisch obstruktiven Lungenerkrankung.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlhyUTlvY2drd3NkdkI3aG5PTVBEOHY3VndfdUVCc3d0NXJ5OVI1ZmpUOWdMX21CRGgxN3FWNnBxTWFGRU90UE9DUTVDTVFfY05vbkNxdzAxRG8zaGc4dUhGc3A1OXdvMFpfcGxHZmE5TjlRMllYZENqLXktMDF5bUY2RDd2eTU3NGxSWjhxbw?oc=5"
-        }
-      ],
-      "query": "Obstruktive Lungenerkrankung"
-    },
-    {
-      "id": "b9a21c93d8cd",
-      "title": "Vietnams Fortschritte in der Politik und im Management der Asthmabehandlung. - Vietnam.vn",
-      "published": "2026-12-10T05:04:55+00:00",
-      "summary": "Vietnams Fortschritte in der Politik und im Management der Asthmabehandlung.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR000TnVpSDRQR08tdzhORTEwZ2lJdXI3TU1udmQyelVad2loMXk1ZlVtZjdBMW1nQ0tjRXZFYUFUNFdudnlyM3JUWnpPQXRHMGRxdmZuT2dDNFJuNmlsTTdwMHctQmEtaTk4cnNFVEdVZTRsSXdweTlTTS1WTHdsUWx5ZjlUQ0owZFZxNUEzWG9lbUdUWTJIOHBzaFBONFlTYXd3ZDNJWmFZdw?oc=5"
-        }
-      ],
-      "query": "Obstruktive Lungenerkrankung"
-    },
-    {
-      "id": "2b71497d107e",
-      "title": "„Zeitbomben“ fordern jedes Jahr über 25.000 Menschenleben in Vietnam: Long Chau arbeitet mit anderen zusammen, um das Problem der umfassenden Prävention und des Managements in der Gemeinde zu lösen. - Vietnam.vn",
-      "published": "2026-12-09T07:41:20+00:00",
-      "summary": "„Zeitbomben“ fordern jedes Jahr über 25.000 Menschenleben in Vietnam: Long Chau arbeitet mit anderen zusammen, um das Problem der umfassenden Prävention und des Managements in der Gemeinde zu lösen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOV281WU5mdlc3R1NXY3J2OGo3MnJoU01TV1dXb0QxQlc1TEFhY3dRSFBCWWZTcThRMHFjRTR6U25hX2VmRlZ2eWx0NEo3WlQ4WUFmYzVJSTNEVmNqdGxQSlVoSXBRTGdwa3F6RVdYd2xCTlF4RWp4Q05WdEZxeUNhUjZRT3p0V0NDRUg3ZE12WmhvWVdtWndOd25GdWVnaTY4RFFxYzBOYWR3QURicXIyb2xKbnVPQ0ZCVVdna2JKZEcyTWkySUowQjZmaGt2eWpEVVN3WDQ2aUk0eEZfbzNrbkNYOVVJNFljdWtfYkttZkI3ZG5h?oc=5"
-        }
-      ],
-      "query": "Obstruktive Lungenerkrankung"
-    },
-    {
-      "id": "5c94ff8f8f3a",
-      "title": "Schulen sind flexibel und proaktiv in der Kommunikation zur Tabakkontrolle. - Vietnam.vn",
-      "published": "2026-12-08T11:17:25+00:00",
-      "summary": "Schulen sind flexibel und proaktiv in der Kommunikation zur Tabakkontrolle.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTTgtVjZhSzJveVlWZWhJNlR0cFFvN05XZWRrckxFWWlKbFhpWHpuWmtsVlZTMTl0X3BCd0x2cnlyNTU3VVhYdGhveFR6b01xdmdkTmkxVjBnU0dfQ0NndV9LYzB3YUJPV0pPWW0xMENkakZOWnNtc0t1SGJEWHo1R01pLTVZcllYTGd3ajI5eTlXVUZkY2t3YUs3b1RvRHM?oc=5"
-        }
-      ],
-      "query": "Obstruktive Lungenerkrankung"
-    },
-    {
-      "id": "dd460b812084",
-      "title": "Piper Sandler startet Coverage von Windward Bio mit „Overweight“ – Kursziel 48 $ - Investing.com",
-      "published": "2026-12-08T09:39:00+00:00",
-      "summary": "Piper Sandler startet Coverage von Windward Bio mit „Overweight“ – Kursziel 48 $&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUE4emdyVmNWYmNHRE94TDBfMW52Nk9GTnhvY0lBNkxLalhXaWM2QllUNG90OXNJbVNYcXJEdDVMdkxiN0x6cEdlVHVrdGxOQTAyeXNRc3pDMXhTU3FMYUFGWVZMd2FzLXNpMkZFWHg5T1JzT1ZBajd2bHdjY1gtMHJsbVRIMmpqZnp5VVcxTHVQYV9DSHo4NW5Sa3JXdDNldFl5UFIzcDhWYkY0bXBJSDNSc1B6aGV0SGhBYUMxdFdhWFMyUFVFQWNhbktjbXJi?oc=5"
-        }
-      ],
-      "query": "Obstruktive Lungenerkrankung"
-    },
-    {
-      "id": "af3bc4bd0cda",
-      "title": "Neue Asthma-Therapie: Forscher sehen Durchbruch - Reporteri.net",
-      "published": "2026-12-07T22:50:45+00:00",
-      "summary": "Neue Asthma-Therapie: Forscher sehen Durchbruch&nbsp;&nbsp;Reporteri.net",
-      "sources": [
-        {
-          "name": "Reporteri.net",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmZtZThDNVhXaENiWEFEb2V0RmphbGJIN1VucUhObWp2bzlVWll3b0x1UWpTUHRRdk42OVAyNHBadzRpOVp5NzB4MWxUaUgyNU9jWEpIMlB4c2N4MXlMdmQ2U1NaTkc3QVN3bjlVckdPRm9oUXdYYzN4ZHRac0Vtcmdn?oc=5"
-        }
-      ],
-      "query": "Obstruktive Lungenerkrankung"
-    },
-    {
-      "id": "5fcf6b2c2354",
-      "title": "Todesursache: Woran starb Cream-Drummer Ginger Baker? - Rolling Stone",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "Todesursache: Woran starb Cream-Drummer Ginger Baker?&nbsp;&nbsp;Rolling Stone",
-      "sources": [
-        {
-          "name": "Rolling Stone",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OR2NxcFVzdG5JTzFFNV9rVy1laXdKc0RFSGRzcS1VNHozUmxWLTJfR3NSTWswdFhtaVQ1Q2NiN2hNUGtKWVlRVE1Ha2oxX1g4azVkLW9WUHIzaTNPNHFqWi1Ha1Fadm41OHJ3RndqS2hCSkhkbkZn?oc=5"
-        }
-      ],
-      "query": "Obstruktive Lungenerkrankung"
-    },
-    {
-      "id": "a4453aa867ec",
-      "title": "Altana \"buy\" - AktienCheck.de",
-      "published": "2026-12-05T18:54:48+00:00",
-      "summary": "Altana \"buy\"&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01S0pTdDZGbm51cFFQM25xSHRTNkwtZkJ0X3VIdmFOWmlUb1AyTTE4b1VSMFVvaXpzYVhqUVJ1TGI2Uk9zNFZ6UXREY3dILXByXzZtb1ZwaUJFeHV3Rm1RdEFfSkcwQi1o?oc=5"
-        }
-      ],
-      "query": "Obstruktive Lungenerkrankung"
-    },
-    {
-      "id": "b15fe38326c2",
-      "title": "ViaLase gibt positive Fünfjahresergebnisse der ersten klinischen Studie am Menschen zum neuartigen FLIGHT-Verfahren bei Glaukom bekannt - Business Wire",
-      "published": "2026-12-08T23:42:00+00:00",
-      "summary": "ViaLase gibt positive Fünfjahresergebnisse der ersten klinischen Studie am Menschen zum neuartigen FLIGHT-Verfahren bei Glaukom bekannt&nbsp;&nbsp;Business Wire",
-      "sources": [
-        {
-          "name": "Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5"
-        }
-      ],
-      "query": "Offenwinkelglaukom"
-    },
-    {
-      "id": "825001c49db1",
-      "title": "Anhaltender trockener Husten, gefolgt von einer ärztlichen Untersuchung, die die gleichzeitige Diagnose von zwei Arten von Lungenkrebs ergab. - Vietnam.vn",
-      "published": "2026-12-12T06:08:07+00:00",
-      "summary": "Anhaltender trockener Husten, gefolgt von einer ärztlichen Untersuchung, die die gleichzeitige Diagnose von zwei Arten von Lungenkrebs ergab.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHFwQy1wOTdYWXZVVVZXNF83djVZaUhsQ0g2eTNlZXJGRzhMQkw1aU9ERU1RSU9RU1FYNFlIWnpVV0t3S256MkxNN2loeEp1ZFZtd2tFOVZmSkM2VHBaT2NGWXZIZ080enp0bkF1OEJIODMtVEhxUEJIdjJ4NlZhdEkwdkhFQVk1Ujh4SUVlUXhRRDB0Rnp3?oc=5"
-        }
-      ],
-      "query": "Onkologie"
-    },
-    {
-      "id": "02bc6f6cbef2",
-      "title": "Präzise Gentherapie: KI entwirft genetische Schalter - mgo medizin",
-      "published": "2026-12-11T20:43:12+00:00",
-      "summary": "Präzise Gentherapie: KI entwirft genetische Schalter&nbsp;&nbsp;mgo medizin",
-      "sources": [
-        {
-          "name": "mgo medizin",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnBVb2o3MWlWMHFEeHNoQjhnU2VPZ1N0U2s1V3RGb3V2dW9NejZhZEtLeTBfWFkwSjVlYVdpRXRmODA1eUVYU2tXSTMtYzNHMWFJaUtUYlgtV25aQkxQaVVRWUk2WFc1UVRXcGk3VFJ6WXZFaUNuRm5ZVGEtaC1xMVlzbjlrUGVVWTNVWm14SQ?oc=5"
-        }
-      ],
-      "query": "Onkologie"
-    },
-    {
-      "id": "bc0c211c8cbd",
-      "title": "Eli Lilly and Co.-Aktie: Konzern unterzeichnet Ajax-Übernahme - ad-hoc-news.de",
-      "published": "2026-12-11T17:07:52+00:00",
-      "summary": "Eli Lilly and Co.-Aktie: Konzern unterzeichnet Ajax-Übernahme&nbsp;&nbsp;ad-hoc-news.de",
-      "sources": [
-        {
-          "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1huZWJwZFFXT2l1TW1vRFdtM0pnQl9hU1BPcXhabUNLTk5Xb0R4SlRFV0hWcmpuenFhUkh4WWZNc3ROM0xkTlFhdVRsYUtUcDA2SVdVbm9HUGszZFQycTRZaHhqZVFDcFMzU05hbC1fOTNGR3RiOUhRZTlyUzNDQURiemN2eGc5VTBWSE9jSGxmUkNlLWxXMDBJc3pwQ1Y4bXRJcWtDaWNaLVNnRjNQNjZNY0oxbVFXNy1XOWZsbzk?oc=5"
-        }
-      ],
-      "query": "Onkologie"
-    },
-    {
-      "id": "f7ed4c6a39bd",
-      "title": "Dr. „KOL“ Nguyen Hoang Duc – Der Architekt der chirurgischen Qualität im FV-Krankenhaus - Vietnam.vn",
-      "published": "2026-12-11T12:21:08+00:00",
-      "summary": "Dr. „KOL“ Nguyen Hoang Duc – Der Architekt der chirurgischen Qualität im FV-Krankenhaus&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQkFCRk5jQTd2TUVxTVF1QnZOWVlMUFBRdDNFbHlGSzBheEdkSWJuY0FNdkROVkYxd3FyejFPQl9XVTdUVW1hZ0RTcmxZVDVWQTA2amlaOHlkYWJlNWJURkhxMVViTmh0WERqclNjYTl6U0dJV3ZxOE41cVpYQVdQTC1YQzdDZDZYUzVkX3REMFdSZWJocTU0VE9WSkVaQQ?oc=5"
-        }
-      ],
-      "query": "Onkologie"
-    },
-    {
-      "id": "ef3874168f0f",
-      "title": "S3-Leitlinie: Sonnenschutzmittel und Hautkrebsscreening im Fokus - mgo medizin",
-      "published": "2026-12-11T11:50:01+00:00",
-      "summary": "S3-Leitlinie: Sonnenschutzmittel und Hautkrebsscreening im Fokus&nbsp;&nbsp;mgo medizin",
-      "sources": [
-        {
-          "name": "mgo medizin",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAxUzRjNUFGMjVEX0E1YUFpX2RJT09HamEwQU02TVM1UjJSem9sTXFGS1pEMzZYcU1JRGh5TGNwQUtBM0lNdFE?oc=5"
-        }
-      ],
-      "query": "Onkologie"
-    },
-    {
-      "id": "049b036cdb0b",
-      "title": "AbbVie-Aktie vereinbart KI-Partnerschaft mit Latent Labs - ad-hoc-news.de",
-      "published": "2026-12-11T11:46:25+00:00",
-      "summary": "AbbVie-Aktie vereinbart KI-Partnerschaft mit Latent Labs&nbsp;&nbsp;ad-hoc-news.de",
-      "sources": [
-        {
-          "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0lXbXEyYlRlTXBIekFtaXRYUFJqaUJnV0JVT3VnLUMxQU9zY3V5V0NpN1JKQTNGb2pMMUxWa3ZVa2V0ZUU1blRGT0RjOEZkM01ndHJXWVFlZUxFTnJJcmVTTEhLTFNEa01nSnV5dFF0NXAweS12eDFCRDBKZTVfOFdndEtZNE1MRVpkV2ZTT0JQSEhnWHliSGYtN3BLYnZoTG8xdnN4UGhfZ3NrbVJuVHR5OHFfTWR2OUMw?oc=5"
-        }
-      ],
-      "query": "Onkologie"
-    },
-    {
-      "id": "9e6e16172901",
-      "title": "Universitätsprofessur Genomdynamik des Pankreaskarzinoms - www.academics.de",
-      "published": "2026-12-11T11:07:07+00:00",
-      "summary": "Universitätsprofessur Genomdynamik des Pankreaskarzinoms&nbsp;&nbsp;www.academics.de",
-      "sources": [
-        {
-          "name": "www.academics.de",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZlNyT0s2b3VrbkE0TVBtZkJScGZQMm9xZmFmUmVqRGdOZUxJYnhReGhvV0VNa2ZZVzVjRTJUUmxpZDZSUHROOTZmOEk2Z205NTVlTVVDRnBMVlpQYWtlYng0YUU0YnBlWXNmazFnaFpSOXdIdkdhaF9DeE1lak5xaWk0T2pkSld0bGNsdUJ6MXMtYnVfMmUzRG5VN1Z6SmI2R2psd2JXRnQteHRxSk4zd0hUZU9WSXpVZzNHRkFyTDg5ZzZMZGFKOWltQQ?oc=5"
-        }
-      ],
-      "query": "Onkologie"
-    },
-    {
-      "id": "e7fec13f7a5b",
-      "title": "mRNA-Booster für zelluläre Immuntherapie gegen aggressive Hirntumoren - mgo medizin",
-      "published": "2026-12-11T10:16:48+00:00",
-      "summary": "mRNA-Booster für zelluläre Immuntherapie gegen aggressive Hirntumoren&nbsp;&nbsp;mgo medizin",
-      "sources": [
-        {
-          "name": "mgo medizin",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5mRV8ya2FsVDhZaERLcThDQTFpdHctUEhMMmNZMUFVQ2l1N3J6Ulo5UGhWemRxazNZbG1HYmJzVTJyR19fVXc?oc=5"
-        }
-      ],
-      "query": "Onkologie"
-    },
-    {
-      "id": "11b40485ec74",
-      "title": "KI identifiziert Hochrisikogruppe nach einer unauffälligen Mammographie - Biermann Medizin",
-      "published": "2026-12-11T08:00:35+00:00",
-      "summary": "KI identifiziert Hochrisikogruppe nach einer unauffälligen Mammographie&nbsp;&nbsp;Biermann Medizin",
-      "sources": [
-        {
-          "name": "Biermann Medizin",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbTVjVzV4bE84a1hlRVBtOFpERFd6RnpYMmVEWVIyOWxvOF93dXFWNXlxdHlJNXZKSUpxYTI4TU0zZndIa2RlbVl2NGg1UlJubXMwVFQzTnc3ZFAwYjhQa0tFR1ZWcTlrR3VzVnQyVTBvdTBRS21LTFlTWWtrTFpXQVNTOW9UX1cwdkxzT1JqYUJYLWhLeTdtaTNYY2otQUxoZFFj?oc=5"
-        }
-      ],
-      "query": "Onkologie"
-    },
-    {
-      "id": "e4364491031b",
-      "title": "EU fördert internationalen Verbund zur Hirntumorforschung - mgo medizin",
-      "published": "2026-12-11T07:00:47+00:00",
-      "summary": "EU fördert internationalen Verbund zur Hirntumorforschung&nbsp;&nbsp;mgo medizin",
-      "sources": [
-        {
-          "name": "mgo medizin",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWl4cGY3ZURVUDZoWG1pQzBVbXNheTZ1dERSdGxzcW5RaTREY3lnRl9YRnZ0OWptM09ZNXFBZTJXSncwelhLV0dnY3paZU9MUG9YN2tJU3lNdmxiYlZmRFdnOW5GSmxGMXhCcUNhVHBvcnlrMVdwQ3Z6cXN6bTVxMHdDMENnVS1tbVItNWN0NV92U09Fenl3?oc=5"
-        }
-      ],
-      "query": "Onkologie"
-    },
-    {
-      "id": "752cd15c0ff8",
-      "title": "Darts-WM: Luke Littler bläst gewagten Plan nach Auftaktmatch ab - SPORT1",
-      "published": "2026-12-12T07:53:00+00:00",
-      "summary": "Darts-WM: Luke Littler bläst gewagten Plan nach Auftaktmatch ab&nbsp;&nbsp;SPORT1",
-      "sources": [
-        {
-          "name": "SPORT1",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnVoak9XTzBEZjdFZWJINEswMjdaOTB2ZUo5bUlfajNPeEYwcGRveHpHdWppS2xJS1pTQUtDZUpCZHBPSUhKdHpJQkFXUnhZdXVpOGhkRTRPVGpXc3IzV3Npb3lpOHRldjVObHFHSUUwV0pBQzBINDVvR1lnMFduTkE3T0tFanA3S2I1RlF5MHBDRnZ1ZkJRU0E3Q19UbEhPV1ppWQ?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "a6be90202b19",
-      "title": "Plan Optik-Aktie mit neuem 6-Monats-Tief - boerse.de",
-      "published": "2026-12-12T07:15:00+00:00",
-      "summary": "Plan Optik-Aktie mit neuem 6-Monats-Tief&nbsp;&nbsp;boerse.de",
-      "sources": [
-        {
-          "name": "boerse.de",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVC1OckdfaG9fM2J6R3FwYjVwMGhzczNCc1R2cXY0bVQwc2pxQzVuWGZlQlFramRSZ3ppWmJneGtfdVBlcDlTZFZicTNNSXk1dG15c2p1TWNFNWNaUlZJbEo5WS11NExuRVVqVm9lYWlHZG1ZQUFucVR1dGFaVlptNm9nWkUzSWE4ak9J?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "4ff86b86d2fb",
-      "title": "DFB-Reform auf Ziellinie: Traditionsklubs reagieren auf Regionalliga-Plan - BILD",
-      "published": "2026-12-12T05:00:31+00:00",
-      "summary": "DFB-Reform auf Ziellinie: Traditionsklubs reagieren auf Regionalliga-Plan&nbsp;&nbsp;BILD",
-      "sources": [
-        {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1habUdpWGE5Qzh2V2VFekxab3RwYlJrcjZIaklMNDVQMXMxUlIxZWxPT0xKQ3o0dVZFdjQwenFmYkFLRVlRaGwtUHh5NjNKdUF3RG84cUZfb19BOUd1UFR5N2tUUC14NFdUUGlpeDZpQVZwTkcxRjhWcWlGQXRUT2kwT0NZbzdrTUJSRV9VSzNxOUZTSkdPMkQtZ0JsVW9oVEJWU0R0aXdXcHlxV2MwUTZjMzh6NDVGUldPV0M5dHU3eUtSeXRQUmRocUk?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "2db59fb7c561",
-      "title": "Aktienverluste wieder unbeschränkt verrechnen: So ist der Plan für 2027 - Börse Online",
-      "published": "2026-12-12T05:00:00+00:00",
-      "summary": "Aktienverluste wieder unbeschränkt verrechnen: So ist der Plan für 2027&nbsp;&nbsp;Börse Online",
+      "id": "a210665645b5",
+      "title": "KGV 11 und Lizenz zum Wachsen: Einstiegschance bei dieser Aktie - Börse Online",
+      "published": "2026-12-07T16:00:00+00:00",
+      "summary": "KGV 11 und Lizenz zum Wachsen: Einstiegschance bei dieser Aktie&nbsp;&nbsp;Börse Online",
       "sources": [
         {
           "name": "Börse Online",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLW11ZHp0a3hOb3NTU2VMTWd6WElTeUVwQ0xuSlR1ZjdtU3BSdGNjWlZKNW9BNVBwUnVFS2wyU0JBcDJWcHoxZjBMTjlydnlEX2E0SF85TnoybUp2TlV2YVNXTHdUR0hhR183NnVTazA3Qk1UN196cm5KTGVCUnI2dWVYV3pjZnFpQWdOT3ZFY3ZFbU1MbnkxVF9HdXhKdUJHQ2FsWHN5MHJrTm9GLXBoaUFTRzcxTTVURTRhSE9JWV9taXUwaGRjcXZIVmJVNE5xcTFzSXljM3VHQVE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMG9Yb0FwLTY4SXU3QzVQa0xleE1jdGIzdjdvdU00amgyTzVHRGllNGp5bVBCYXBpYVd1bzhGX2otNFc4WXhVcnBtMTJZdElTMEtBUDZJNEVTbzZGNlV1X0FsWUVsQ21KOEpYZ0c4Wmp1ZnBENmg5ckY3MUd3RlBPRGhsVFZkbWRqMXFzSzF2WnRPc1BWSUpZR1d4dDlreVVVR1B4eVY5RGZvTTE3bDhsblhqanhSbUc5My1HS0dsai1XQQ?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "Schuppenflechte"
     },
     {
-      "id": "70aef09123be",
-      "title": "PepsiCo Aktie: Konzern kippt Logistik-Plan in Nordamerika - Börse Express",
-      "published": "2026-12-12T03:49:05+00:00",
-      "summary": "PepsiCo Aktie: Konzern kippt Logistik-Plan in Nordamerika&nbsp;&nbsp;Börse Express",
+      "id": "cf99ad486275",
+      "title": "Takeda-Aktie: FDA prüft Zasocitinib gegen Schuppenflechte - ad-hoc-news.de",
+      "published": "2026-12-07T15:37:23+00:00",
+      "summary": "Takeda-Aktie: FDA prüft Zasocitinib gegen Schuppenflechte&nbsp;&nbsp;ad-hoc-news.de",
       "sources": [
         {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTm1ja2ZoZndEZl9FZDNIaWUxWDdnR09DNXgxNFBpczZibXltTjgzNk5HRDA0eEtyS0VqMURJU2RxQ2Q5NmxienVrX2NJMzZTNzlXRXJyMFk4U0E0ZE5vMHVpRThSSTZrTlQ0dTctNXVqOE1QNDNqS2JQd3JncnMwMkJOcHRabjVPbHRLN3pqLUNFTmxFaC03eHZNTmctMlgxZzJIbUZCMVpIb2Qy?oc=5"
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSkdFNXRid3JrT3pDTlFTM2xkWkllUm03amJkanJ1QlU2Mi00LWFkLU9TcU0tMmlDTHdIU3g2Y2ZhMFB3U0FtNXRGRzc4SG1KQXJaRmRkMENOazN6TEN3dndPVFR6QW5BNkhUWW9mR0xKb29oMmlXSjhZS3kwUGhJdUMyNXZBblFVLW5jWUxDSFhXXzlBeDFEODlIaDJaTDRxU3B5c1hGa3VQdE9mcWk1ZDhUajN0MjVhNFU5MA?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "Schuppenflechte"
     },
     {
-      "id": "713f2011d833",
-      "title": "British American Tobacco Aktie: Wheaton lobt EU-Plan, warnt vor hohen Steuern - Börse Express",
-      "published": "2026-12-12T02:32:12+00:00",
-      "summary": "British American Tobacco Aktie: Wheaton lobt EU-Plan, warnt vor hohen Steuern&nbsp;&nbsp;Börse Express",
+      "id": "2654980859c5",
+      "title": "Xoma erste Positionen aufbauen - AktienCheck.de",
+      "published": "2026-12-06T20:09:20+00:00",
+      "summary": "Xoma erste Positionen aufbauen&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXhxbWEzRDZKby1vQ0dwT0pVQ2pxaUttUzh2a0Y3OFdPVzVsS2p0UlBaaVdnaEE0aWF6aEhhaVA0N1ozTDRYUk5MUTdSQ2V4YmxUWXZOV2R2dlFtRnJkVUhRbnlKSVVvcUhFUHJEQnphUXhoRExralpsd3VfZnB2V0VnTi1rX2NpQXpQY2FlOG9mLUw4ZHEwLWU4NHF3Uk0tdElxZldKVzFHVDV6cDdIQ1hSY1pFYi16c1JiMHdQclU3MGt0a0E?oc=5"
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUFRPUWxkOHhqTUhadlBFR01jcXo4ZHVqZGtfQlE4LWtzc0QzSnA1UWh5aklxTnJQeks1SGJ4MGJyamdfSi1PVWNIbEFYU0dFblVUcnpyRkVwREtQVWE0dVp5RE04S2daMjEwUElfaHVGSDZIWWJkMUc2bloxNkpGRWZMcw?oc=5"
         }
       ],
-      "query": "PLAN"
+      "query": "Schuppenflechte"
     },
     {
-      "id": "dab48e673ccc",
-      "title": "Primärarztsystem: Warum Linnemanns Plan die Wartezeiten verschlimmern könnte - Frankfurter Rundschau",
-      "published": "2026-12-11T19:18:11+00:00",
-      "summary": "Primärarztsystem: Warum Linnemanns Plan die Wartezeiten verschlimmern könnte&nbsp;&nbsp;Frankfurter Rundschau",
+      "id": "bb567c4f1e58",
+      "title": "Komischer Geschmack bis Brennen: Sjögren-Syndrom kann sich auf die Zunge auswirken - T-Online",
+      "published": "2026-12-11T06:18:00+00:00",
+      "summary": "Komischer Geschmack bis Brennen: Sjögren-Syndrom kann sich auf die Zunge auswirken&nbsp;&nbsp;T-Online",
       "sources": [
         {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1RUU0tZQjgzdUtIcVBielhCeVRmYkVVZE51dld4NXROcGRkRkNSQ1loYW5PSWR6WW1zYlJDVTRCRllkNnUweHkzMjByeDM0RVlpZnRxNWlfU2lETEV5cFNWd0JDeDRWS2lWd3FrZHNTYkpDZDJVcU1PM0l4UFNXVy13X1luQmt0cjRNVzVfMmk2UHlPZEg2WU9oNVBlQU9ydU9VUVpnTTdUQXI1S3FLTGg4TWlGcXNabkIycHUwR3NwS013Tl9IUXEzWllNX3lV?oc=5"
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc19jcVFNUkFZaVFadGgwLXJUMmtZLUZvOE1GX1BvN2lFOEJ5al95c3FVc1hQblF5bk5hR3dTSDNVbUpMOG9COU16M3c2WF80LVJxcnpJVWVUU3V3X2kzRjFVZ2VGLXpmUzdCRDVGWV9obGhkN3BOeEFhVGNSQ3RuTTNpVmlmVHpOWmlEQmROQW1fUE11V0tlVlZGcGV2WUxoaHhDbV92dm5YWUw5ZlBkVEkwNFI0ME14azI0M1ItUGhqTkdVdXZzdkR3bk51QzNu?oc=5"
         }
       ],
-      "query": "PLAN"
-    },
-    {
-      "id": "589602e67f67",
-      "title": "Tötung von Wölfen: Brandenburger Naturschützer kritisieren Abschuss-Plan des Landes - Tagesspiegel",
-      "published": "2026-12-11T17:38:48+00:00",
-      "summary": "Tötung von Wölfen: Brandenburger Naturschützer kritisieren Abschuss-Plan des Landes&nbsp;&nbsp;Tagesspiegel",
-      "sources": [
-        {
-          "name": "Tagesspiegel",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS1BYa3U5c1J4dHJsZTNnYl9WVHF3QjU0Y2ZFN1ItQldLWWV5TWc0N3N0bEtMNF9Ia05aN25oSFZwT0VDa0VONzV2alpSZG0zMXY4bk4wUS1CWFZLMlhqbkY4eEc1bHNOUC1jRDZfeFEyaVRja1JiaFo4dkJxM1hsV3lrYmo1ckFRQ3kwdDZYMEZJYkRSNFpLM2pKa3EwMjBWQ1h0amNESTQ0TDlaSHNhODdRZjJyTlg1cWYya3pJcHFWelIyUW4yOEFVRmZmNlRzMEFqZXZZcVZKUkIz?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "e3deeb6b79a4",
-      "title": "Geheimer VW-Plan schickt neuen Audi in die Slowakei: Jetzt bangt Zwickau um jedes dritte Auto - Berliner Zeitung",
-      "published": "2026-12-11T16:01:34+00:00",
-      "summary": "Geheimer VW-Plan schickt neuen Audi in die Slowakei: Jetzt bangt Zwickau um jedes dritte Auto&nbsp;&nbsp;Berliner Zeitung",
-      "sources": [
-        {
-          "name": "Berliner Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUE0ZkJZOGFsZEM2M2E3ZFM5aWN1bzFiZTIwUmFEZEUzN1M3UHdFOG05YmlOOThIZXF0VlRqT01vMy1mQnA4bW5lM18xLTIxQllrWWJjRGJaM25SMzdCbjgwM204Y0Q4a0FtQTVNeFFhbHRJZ2tDRTR5QkM2akNhODduRDBwLTZuTzhVMllubkN2aGJUTm5CUTN0c3NFdDkwRERzamNoZ2NkbW1UcUlJMTNoTmZYWWV6NXNGVGVlU2hwMDBCYUd4X2l3OTkzdXAybFBlM0NtRGw?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "bc6ade6378bd",
-      "title": "Bleiverseuchung an Schule ruft die Politik auf den Plan – Kantonsrätin fordert mehr Transparenz vom Kanton - www.bote.ch",
-      "published": "2026-12-11T15:53:19+00:00",
-      "summary": "Bleiverseuchung an Schule ruft die Politik auf den Plan – Kantonsrätin fordert mehr Transparenz vom Kanton&nbsp;&nbsp;www.bote.ch",
-      "sources": [
-        {
-          "name": "www.bote.ch",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSllBWnNsUFFJRGZKQnNkcmlia0VYWVRITXZBRXh4YTRoUzRXc2Y4bE5rb2l1bldBRzk2V1A1ZkNSa1ZydzlqUTVScGttd2lvTFFxVnZmZWhzRWNTczJiR1E1eGVXekVzOUczTDVyWlpqY2NDazlJVDg1S25ncTY1R2F5cHZzLTBWR1F1eDcwelN0MlpDLTNON1pNcU9qTjYwWlg3cVRBRkU5Q0Q5WnkzaUJiSWRfS1JfaUl6SzJRWWJUZw?oc=5"
-        }
-      ],
-      "query": "PLAN"
+      "query": "Sicca-Syndrom"
     }
   ]
 }

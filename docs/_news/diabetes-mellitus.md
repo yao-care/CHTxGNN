@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Diabetes (diabetes mellitus)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Diabetes (diabetes mellitus). 2 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Diabetes (diabetes mellitus). 3 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Nachrichten zu Diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Diabetes (diabetes mellitus)?">
-<strong>Diabetes (diabetes mellitus)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Diabetes (diabetes mellitus)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Diabetes“ und l
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes](https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5)
+
+2026-12-12
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5)
+
+---
 
 ### [Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5)
 

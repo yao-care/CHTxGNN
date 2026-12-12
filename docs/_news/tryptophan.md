@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tryptophan. 8 vorhergesagte Indikationen."
 permalink: /news/tryptophan/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Nachrichten zu Tryptophan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tryptophan?">
-<strong>Tryptophan</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Tryptophan</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tryptophan mit den
 <p><a href="{{ '/drugs/tryptophan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (11)
+
+### [Schlafstörungen im Ostalbkreis: Darum ist Beratung so wichtig - Schwäbische Post](https://news.google.com/rss/articles/CBMixgFBVV95cUxOblFla0Z0bmtMMFVzbU5sZjVkN1hrMkZocUR3MnhhQlktQS1ueFJHcjQzbFlvQms1bGEtd2VwMF9UQTVQQVlvbnBIeWR1d3lkQkk0TVZVaEhBVnExUDIzaTJuQXBuSTF6cXdPU1NraFBpOVBVU1pyTmZGNjRqaE1xRHl4ZFFFMHhXaU5mTHpmREJPU1h3Q1RKZEgzSkpUY1RtekdxbERXZFV5X0hoeEtFbm8ySWVxNFU3SE9Lc3AwMXBQT2JzX3c?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
+
+Quelle: [Schwäbische Post](https://news.google.com/rss/articles/CBMixgFBVV95cUxOblFla0Z0bmtMMFVzbU5sZjVkN1hrMkZocUR3MnhhQlktQS1ueFJHcjQzbFlvQms1bGEtd2VwMF9UQTVQQVlvbnBIeWR1d3lkQkk0TVZVaEhBVnExUDIzaTJuQXBuSTF6cXdPU1NraFBpOVBVU1pyTmZGNjRqaE1xRHl4ZFFFMHhXaU5mTHpmREJPU1h3Q1RKZEgzSkpUY1RtekdxbERXZFV5X0hoeEtFbm8ySWVxNFU3SE9Lc3AwMXBQT2JzX3c?oc=5)
+
+---
 
 ### [Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen - der Freitag](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDZ4bWpmRVhvZnIzVHZiTHJITG1IVHM5X0cxQUtVN2FocVRLR0ktekptODRNZ0VKY0VrV3hJMTlMbWJWNDVWenpCTXpJSndOQ1g4bzhPLVNQTFc1RTJVT2ZKbzJjemV4VV8zYUdMVE43T0ZyRVhXME1rTHJFN3JaTVBuMUIzalF0UGlCSUw2ZFh1SmNlMXhOZmI4NklLMXBXRzNsNnBSNkxxOE5BRllqSF9wZjNIMklZdURn?oc=5)
 
