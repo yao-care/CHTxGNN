@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Melanom (melanoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Melanom (melanoma). 2 Beiträge, 4 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Melanom (melanoma). 4 Beiträge, 4 verwandte Arzneimittel."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Melanom (melanoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Melanom (melanoma)?">
-<strong>Melanom (melanoma)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
+<strong>Melanom (melanoma)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 4 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,29 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Melanom“ und li
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (4)
 
-### [Melanom und Typ-2-Diabetes: schlechtere Prognose bei Männern](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5)
+### [IDEAYA Biosciences gibt die FDA-Zulassung des neuen Arzneimittels Darovasertib in Kombination mit Crizotinib für Patienten mit metastasiertem Uveamelanom bekannt. - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMirgJBVV95cUxQbzhLX0RidlJzQl9iQmZWaWRGd2ZzNm03MHl4UmNDLWs5Q2poUjlJTnJEZ2tnU2M2bTJpcVFoMmxBNmNPN0h3SFVwODhyWGNGemlGZ2Iwb1dQdkQ4dEhYc1RDWjFOQWRkNnB4VVN3ZFJKNUZBYXdOWUE3YTIyU0xISzljOHg4ZS1TSGZUVWNxUnFZX1ZBcG0tV2RESUVXWmJlYm92eG5BdkFBR0MycWZJVDZ6cmFWY1BXZk5BZTVmZ19xMWx2eXZmQm4zTnZFY2hVd2k4WDc0T1RZcGItak9PRHdmMzI1UDY0WUdqRVhSQnJDZm9Obm55alVlLVBlaXh5WDQzNEF4LXlFRVQ5YXQ1NFpFZWVEb0VNWmdLazNkdmgwWFVtd0ZBQ3g0VGhkUQ?oc=5)
+
+2026-12-11
+
+Quelle: [AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMirgJBVV95cUxQbzhLX0RidlJzQl9iQmZWaWRGd2ZzNm03MHl4UmNDLWs5Q2poUjlJTnJEZ2tnU2M2bTJpcVFoMmxBNmNPN0h3SFVwODhyWGNGemlGZ2Iwb1dQdkQ4dEhYc1RDWjFOQWRkNnB4VVN3ZFJKNUZBYXdOWUE3YTIyU0xISzljOHg4ZS1TSGZUVWNxUnFZX1ZBcG0tV2RESUVXWmJlYm92eG5BdkFBR0MycWZJVDZ6cmFWY1BXZk5BZTVmZ19xMWx2eXZmQm4zTnZFY2hVd2k4WDc0T1RZcGItak9PRHdmMzI1UDY0WUdqRVhSQnJDZm9Obm55alVlLVBlaXh5WDQzNEF4LXlFRVQ5YXQ1NFpFZWVEb0VNWmdLazNkdmgwWFVtd0ZBQ3g0VGhkUQ?oc=5)
+
+---
+
+### [Malignes Melanom: Schlechtere Prognose bei Typ-2-Diabetes](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5)
 
 2026-12-11
 
 Quelle: [esanum](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2RGVk9KUk9uZ2FjOGpBd3NhLWhSWldtSkJuV1VvbWNhMmUzOGVLbHZQQkVDV2RkUFAwQkw0QjdHdGdZTWVqbGM2MFF5NS1feHdoQTZsanJaaGpoclVuSGJudm8tVEF6ck0zR2lpUm1WTWpiZWpkeFRUVkZzRTN3bGlwODNJNl9uWjBmaXdqUGlqYzV2UzY4anlhQjg4Ykh6UExsTW9FRVJuYUNsSzc4b0ZjZjcyc0ZtdTFFY2kzNHVERjhO?oc=5)
+
+---
+
+### [Moderna Aktie: Anleger schauen auf den Melanom-Impfstoff - Börse Express](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTNMSWJ6QWd0b3BHVXdUYU1TZkJtdXB0Zk5OY25PajJTSG5YM1ZCck1lUmp1Mm1HLUsxcGc4SmFJc2IxOF9SdTBsQWNnVjJXMlBqWEo1OE95Sm90Sm53S3JVWHktc2J2X0l4QWpkNFlhR1lWeUJxZHdDclpySGZwUUZNUS1HbkVrcGJzMEhfTVdoZDd2dHhsaFZWckxmTFJ3VUpkZkNoNDh3ek0?oc=5)
+
+2026-12-10
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTNMSWJ6QWd0b3BHVXdUYU1TZkJtdXB0Zk5OY25PajJTSG5YM1ZCck1lUmp1Mm1HLUsxcGc4SmFJc2IxOF9SdTBsQWNnVjJXMlBqWEo1OE95Sm90Sm53S3JVWHktc2J2X0l4QWpkNFlhR1lWeUJxZHdDclpySGZwUUZNUS1HbkVrcGJzMEhfTVdoZDd2dHhsaFZWckxmTFJ3VUpkZkNoNDh3ek0?oc=5)
 
 ---
 

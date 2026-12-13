@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Thiopentalum?">
-<strong>Thiopentalum</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Thiopentalum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Thiopentalum mit d
 <li><strong>Vorhergesagte Indikationen (8)</strong>:<ul>
 <li>Trichotillomanie (trichotillomania)</li>
 <li>Prinzmetal angina</li>
-<li>migraine disorder</li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 Migräne</span></li>
 <li>Tourette syndrome</li>
 <li>migraine with brainstem aura</li>
 <li>obsolete bundle branch block</li>
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Thiopentalum mit d
 <p><a href="{{ '/drugs/thiopentalum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (13)
 
 ### [Nghe An eröffnet Menschen, die sich von Drogenabhängigkeit erholen, den Weg zur Rehabilitation durch die Schaffung von Lebensgrundlagen.](https://news.google.com/rss/articles/CBMikwFBVV95cUxORFBHRnNQd0NON2NDN0ZoYjNfUTRBSWdFREg1dkVpOUlMVG04OEZELXF2TXhMWTRENUNqX2x6VHg5eWtVX2trUGxVcFJ3b2syeVlTLVJVS0VWWGdWalJVZnRJQmo0bUhPYUx2Mld3dmhNcjN0S1QzMzdZdGlkeEhYQW9HWDhEUnpiaDhLbjh5M3hmYTg?oc=5)
 
@@ -62,6 +62,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOU3F2RX
 
 ---
 
+### [Hormonelle Dynamik beeinflusst den Verlauf der Migräne](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3djQU9hMThDSnJGUFdOVFhVUWFKckp1REIxVjEzZmhCaFFOdmhxY0FxSnRhMG5uSnBTOHlhZ3JJMmYzNE02Vlh4X2ozVDdTbVhjc0dxZllsUTYzRGFyWVhHYlFDdDB2OExfSnJFTWx6bUE1NkVCbGFYaDRZTXBYcXg5WWdrU1hWLVY4TllBOGl6MWR3TzhpTFVlYVdKNFNJeENB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [medonline](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3djQU9hMThDSnJGUFdOVFhVUWFKckp1REIxVjEzZmhCaFFOdmhxY0FxSnRhMG5uSnBTOHlhZ3JJMmYzNE02Vlh4X2ozVDdTbVhjc0dxZllsUTYzRGFyWVhHYlFDdDB2OExfSnJFTWx6bUE1NkVCbGFYaDRZTXBYcXg5WWdrU1hWLVY4TllBOGl6MWR3TzhpTFVlYVdKNFNJeENB?oc=5)
+
+---
+
 ### ['Der Tag der Rückkehr' – Begleitung von Menschen, die sich von Drogenabhängigkeit erholen.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWk04bGlSQkFhV2RtWjQ5RkJyX19tQzdoa2ozRUF4bWhXQTFoOEllZnBQRlZ3enFDNEU5WFU5NzA2Q0luVTljV2o0d3I1VlVjbUs5UDJsbzJ1RjNla3NzWVhKdjNSR0F4TFBxNXVSVl9NclRZcXZfMVg1R2U2bVJWWW00OHc4ZGc?oc=5)
 
 2026-12-11 <span class="news-indication-tag">Drogenabhängigkeit</span>
@@ -79,6 +89,46 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWk04bG
 <span class="news-basis">Bezug: “Drogenabhängigkeit” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNSks1RUJuaXNuZnZnQ1F0TWVXaHNyVzRybVJIQWxtazZqQzNGeWJERTVtNmFSLUlnVzFPOUNSNEdGeVZrSDBKbEtNLW1GYWx4alNqT1VVeFh0aE9MRm5KV0xEZElvOUtjVE9IUldrYjl4bkUwb1lEaGZETmJZem9CUUZpVGNxalVod1MwX24wa00tWXQwX3hqWUlB?oc=5)
+
+---
+
+### [Omega-3-Fettsäuren bei Migräne: Was die Studien zeigen](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYMFFoT2lvQjBOWEx5a2w1dmNSZ3Z3RDJHRWhkMG13TnpfdDFaaHRxekR2N2hYd2ZSQzlmcGRtaHluU081ZXluY21Oa1VnejVQOFRFWmxMQ1VMSnZxdC1GbEtsRVhuSTc1Z2Y2UEtSSFgzNXpuY0RGaEhGNlc4dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYMFFoT2lvQjBOWEx5a2w1dmNSZ3Z3RDJHRWhkMG13TnpfdDFaaHRxekR2N2hYd2ZSQzlmcGRtaHluU081ZXluY21Oa1VnejVQOFRFWmxMQ1VMSnZxdC1GbEtsRVhuSTc1Z2Y2UEtSSFgzNXpuY0RGaEhGNlc4dw?oc=5)
+
+---
+
+### [Menstruelle Migräne: Atogepant senkt Tage um 1,20 statt 0,40](https://news.google.com/rss/articles/CBMirgFBVV95cUxQejJJUXRRU1BPdVo4enRKYWpJbTdIVjhtVVQ5dmtEMlU4aHdCU2tzZTlwOTdyTFBJbGVEY1didzZwTzZKNW4wM1BPcGtodGNKeGkzQUxXenYyUlhLUV91LWx0ZW5ORTRXVnFyc1VMd2xMS2tRQzJxSm1mZ1VZaVFWWW5ZM01sT0hBdmMybFk3OG90bEN0dFRvTDZJenZEUEJyZnA5VWxCUWY1YTV4MlE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxQejJJUXRRU1BPdVo4enRKYWpJbTdIVjhtVVQ5dmtEMlU4aHdCU2tzZTlwOTdyTFBJbGVEY1didzZwTzZKNW4wM1BPcGtodGNKeGkzQUxXenYyUlhLUV91LWx0ZW5ORTRXVnFyc1VMd2xMS2tRQzJxSm1mZ1VZaVFWWW5ZM01sT0hBdmMybFk3OG90bEN0dFRvTDZJenZEUEJyZnA5VWxCUWY1YTV4MlE?oc=5)
+
+---
+
+### [H. Lundbeck A/S präsentiert auf dem Europäischen Kopfschmerzkongress 2026 Forschung zu Migräne, darunter Eptinezumab und Bocunebart - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZExLRU9UTWI4dDdMb0VZRktWWkUyZDFPZ2tVWThSUGZMRFhUQ2Z1Q1ZsZWFyQU51d0ZYb3RIOVNKOTJ5R0JFYkNzQU1EcmdxQXlwQ3hJR2hpaVhlZnJGT3BmanZSRG53TjJqbHptRUNoMllDem9rY05KUnNObFRyTmJXb1RfWFVhMVpEUktwTUhlN2liTS1iZHBzUDl0ZWpZRzVrZVc1TnZvUFNtVlhkTllNRGo4TjFiRDBYaFZ5MWZocDh5aU9ZNTNIMjRjSUZDVzMyaWlOdDZIUkp1SjQxUjNzR1hJbWh0X3FDX1hhZDh3WTc5QThJNWs4TQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZExLRU9UTWI4dDdMb0VZRktWWkUyZDFPZ2tVWThSUGZMRFhUQ2Z1Q1ZsZWFyQU51d0ZYb3RIOVNKOTJ5R0JFYkNzQU1EcmdxQXlwQ3hJR2hpaVhlZnJGT3BmanZSRG53TjJqbHptRUNoMllDem9rY05KUnNObFRyTmJXb1RfWFVhMVpEUktwTUhlN2liTS1iZHBzUDl0ZWpZRzVrZVc1TnZvUFNtVlhkTllNRGo4TjFiRDBYaFZ5MWZocDh5aU9ZNTNIMjRjSUZDVzMyaWlOdDZIUkp1SjQxUjNzR1hJbWh0X3FDX1hhZDh3WTc5QThJNWs4TQ?oc=5)
+
+---
+
+### [Migräne im Studium: Wenn der Schmerz jede Prüfung zur Qual macht](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjR0UVlJWkQ5clNjZjg3WUZ2SFF4dzhrM1diN3ZPTW1ZenFncjlJZUo5LVZoMmhVVWRwUVdKOG1LMGU2QTB2SlBQSG12SzdqS3JfNk5FdmxlcVBLMS1tQWZkeE5nd2ZDWVBqM043UlJFTXFoTzFKUWU1YmpkMm1jZmhwbHBHTXVXOERvX0JnSnEtSUZaZV96RG8xQkE4S3RDZThSc2F1Zk9WOGVkeFRKOA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [TAG24](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjR0UVlJWkQ5clNjZjg3WUZ2SFF4dzhrM1diN3ZPTW1ZenFncjlJZUo5LVZoMmhVVWRwUVdKOG1LMGU2QTB2SlBQSG12SzdqS3JfNk5FdmxlcVBLMS1tQWZkeE5nd2ZDWVBqM043UlJFTXFoTzFKUWU1YmpkMm1jZmhwbHBHTXVXOERvX0JnSnEtSUZaZV96RG8xQkE4S3RDZThSc2F1Zk9WOGVkeFRKOA?oc=5)
 
 ---
 

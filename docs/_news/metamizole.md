@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Metamizole. 9 vorhergesagte Indikationen."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Metamizole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Metamizole?">
-<strong>Metamizole</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Metamizole</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Metamizole mit den
 <p><a href="{{ '/drugs/metamizole/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (8)
+
+### [Hormonelle Dynamik beeinflusst den Verlauf der Migräne](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3djQU9hMThDSnJGUFdOVFhVUWFKckp1REIxVjEzZmhCaFFOdmhxY0FxSnRhMG5uSnBTOHlhZ3JJMmYzNE02Vlh4X2ozVDdTbVhjc0dxZllsUTYzRGFyWVhHYlFDdDB2OExfSnJFTWx6bUE1NkVCbGFYaDRZTXBYcXg5WWdrU1hWLVY4TllBOGl6MWR3TzhpTFVlYVdKNFNJeENB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [medonline](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3djQU9hMThDSnJGUFdOVFhVUWFKckp1REIxVjEzZmhCaFFOdmhxY0FxSnRhMG5uSnBTOHlhZ3JJMmYzNE02Vlh4X2ozVDdTbVhjc0dxZllsUTYzRGFyWVhHYlFDdDB2OExfSnJFTWx6bUE1NkVCbGFYaDRZTXBYcXg5WWdrU1hWLVY4TllBOGl6MWR3TzhpTFVlYVdKNFNJeENB?oc=5)
+
+---
+
+### [Omega-3-Fettsäuren bei Migräne: Was die Studien zeigen](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYMFFoT2lvQjBOWEx5a2w1dmNSZ3Z3RDJHRWhkMG13TnpfdDFaaHRxekR2N2hYd2ZSQzlmcGRtaHluU081ZXluY21Oa1VnejVQOFRFWmxMQ1VMSnZxdC1GbEtsRVhuSTc1Z2Y2UEtSSFgzNXpuY0RGaEhGNlc4dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYMFFoT2lvQjBOWEx5a2w1dmNSZ3Z3RDJHRWhkMG13TnpfdDFaaHRxekR2N2hYd2ZSQzlmcGRtaHluU081ZXluY21Oa1VnejVQOFRFWmxMQ1VMSnZxdC1GbEtsRVhuSTc1Z2Y2UEtSSFgzNXpuY0RGaEhGNlc4dw?oc=5)
+
+---
+
+### [Menstruelle Migräne: Atogepant senkt Tage um 1,20 statt 0,40](https://news.google.com/rss/articles/CBMirgFBVV95cUxQejJJUXRRU1BPdVo4enRKYWpJbTdIVjhtVVQ5dmtEMlU4aHdCU2tzZTlwOTdyTFBJbGVEY1didzZwTzZKNW4wM1BPcGtodGNKeGkzQUxXenYyUlhLUV91LWx0ZW5ORTRXVnFyc1VMd2xMS2tRQzJxSm1mZ1VZaVFWWW5ZM01sT0hBdmMybFk3OG90bEN0dFRvTDZJenZEUEJyZnA5VWxCUWY1YTV4MlE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxQejJJUXRRU1BPdVo4enRKYWpJbTdIVjhtVVQ5dmtEMlU4aHdCU2tzZTlwOTdyTFBJbGVEY1didzZwTzZKNW4wM1BPcGtodGNKeGkzQUxXenYyUlhLUV91LWx0ZW5ORTRXVnFyc1VMd2xMS2tRQzJxSm1mZ1VZaVFWWW5ZM01sT0hBdmMybFk3OG90bEN0dFRvTDZJenZEUEJyZnA5VWxCUWY1YTV4MlE?oc=5)
+
+---
+
+### [H. Lundbeck A/S präsentiert auf dem Europäischen Kopfschmerzkongress 2026 Forschung zu Migräne, darunter Eptinezumab und Bocunebart - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZExLRU9UTWI4dDdMb0VZRktWWkUyZDFPZ2tVWThSUGZMRFhUQ2Z1Q1ZsZWFyQU51d0ZYb3RIOVNKOTJ5R0JFYkNzQU1EcmdxQXlwQ3hJR2hpaVhlZnJGT3BmanZSRG53TjJqbHptRUNoMllDem9rY05KUnNObFRyTmJXb1RfWFVhMVpEUktwTUhlN2liTS1iZHBzUDl0ZWpZRzVrZVc1TnZvUFNtVlhkTllNRGo4TjFiRDBYaFZ5MWZocDh5aU9ZNTNIMjRjSUZDVzMyaWlOdDZIUkp1SjQxUjNzR1hJbWh0X3FDX1hhZDh3WTc5QThJNWs4TQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZExLRU9UTWI4dDdMb0VZRktWWkUyZDFPZ2tVWThSUGZMRFhUQ2Z1Q1ZsZWFyQU51d0ZYb3RIOVNKOTJ5R0JFYkNzQU1EcmdxQXlwQ3hJR2hpaVhlZnJGT3BmanZSRG53TjJqbHptRUNoMllDem9rY05KUnNObFRyTmJXb1RfWFVhMVpEUktwTUhlN2liTS1iZHBzUDl0ZWpZRzVrZVc1TnZvUFNtVlhkTllNRGo4TjFiRDBYaFZ5MWZocDh5aU9ZNTNIMjRjSUZDVzMyaWlOdDZIUkp1SjQxUjNzR1hJbWh0X3FDX1hhZDh3WTc5QThJNWs4TQ?oc=5)
+
+---
+
+### [Migräne im Studium: Wenn der Schmerz jede Prüfung zur Qual macht](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjR0UVlJWkQ5clNjZjg3WUZ2SFF4dzhrM1diN3ZPTW1ZenFncjlJZUo5LVZoMmhVVWRwUVdKOG1LMGU2QTB2SlBQSG12SzdqS3JfNk5FdmxlcVBLMS1tQWZkeE5nd2ZDWVBqM043UlJFTXFoTzFKUWU1YmpkMm1jZmhwbHBHTXVXOERvX0JnSnEtSUZaZV96RG8xQkE4S3RDZThSc2F1Zk9WOGVkeFRKOA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [TAG24](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjR0UVlJWkQ5clNjZjg3WUZ2SFF4dzhrM1diN3ZPTW1ZenFncjlJZUo5LVZoMmhVVWRwUVdKOG1LMGU2QTB2SlBQSG12SzdqS3JfNk5FdmxlcVBLMS1tQWZkeE5nd2ZDWVBqM043UlJFTXFoTzFKUWU1YmpkMm1jZmhwbHBHTXVXOERvX0JnSnEtSUZaZV96RG8xQkE4S3RDZThSc2F1Zk9WOGVkeFRKOA?oc=5)
+
+---
 
 ### [Monte Rosa Therapeutics: H.C. Wainwright bekräftigt Kaufempfehlung nach Start von Phase-2-Gicht-Studie - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd0I3bjg2NC1RdWsyRjR3emVYakxpMGdqZTV1UnpqTmljOEFfVjRIbjVpSm9Nc2JtOExaQ1J0dWFucURlNkJQaFZtSGtTdVRWTU5nMF9GNGJDTWs0TzhJQnhQNVFNR21TaUZYVk41eWFKNnpCT25pR3kwVEMzTG8tN1JBeXdvSkZqSkJFVEZ2TmgwVWVpWDV1a3RRV0hYcEpvUE5wai1ZZnBuMmluY2NHekdWbTFkZnRnNjczNUdmOVRLdVlMeHFfMUozdkRkSEpLbTdZRWxvZ2JxN0p5RVgzZGsxdHA1UEt1bWlr?oc=5)
 

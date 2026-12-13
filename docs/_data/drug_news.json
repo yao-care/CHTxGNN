@@ -32,12 +32,12 @@
     {
       "url": "/news/aciclovirum/",
       "title": "Nachrichten zu Aciclovirum",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nachrichten zu Long Covid (sequela of covid-19)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/adalimumabum/": [
@@ -169,7 +169,7 @@
     {
       "url": "/news/bendamustinum/",
       "title": "Nachrichten zu Bendamustinum",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/cancer/",
@@ -178,8 +178,8 @@
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
-      "title": "Nachrichten zu Mantelzelllymphom (mantle cell lymphoma)",
-      "count": 2
+      "title": "Nachrichten zu Mantelzell-Lymphom (mantle cell lymphoma)",
+      "count": 4
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -332,6 +332,18 @@
       "count": 2
     }
   ],
+  "/drugs/camphor/": [
+    {
+      "url": "/news/camphor/",
+      "title": "Nachrichten zu Camphor",
+      "count": 5
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 5
+    }
+  ],
   "/drugs/caplacizumabum/": [
     {
       "url": "/news/caplacizumabum/",
@@ -348,7 +360,12 @@
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 2
+      "count": 4
+    },
+    {
+      "url": "/news/carfilzomibum/",
+      "title": "Nachrichten zu Carfilzomibum",
+      "count": 1
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -391,7 +408,12 @@
     {
       "url": "/news/cisatracurium/",
       "title": "Nachrichten zu CISATRACURIUM",
-      "count": 3
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 5
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -432,6 +454,18 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
+      "count": 5
+    }
+  ],
+  "/drugs/clopidogrelum/": [
+    {
+      "url": "/news/clopidogrelum/",
+      "title": "Nachrichten zu Clopidogrelum",
+      "count": 5
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 5
     }
   ],
@@ -486,6 +520,18 @@
       "url": "/news/neuroblastoma/",
       "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
       "count": 3
+    }
+  ],
+  "/drugs/dapoxetinum/": [
+    {
+      "url": "/news/dapoxetinum/",
+      "title": "Nachrichten zu Dapoxetinum",
+      "count": 5
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 5
     }
   ],
   "/drugs/darunavirum/": [
@@ -644,7 +690,12 @@
     {
       "url": "/news/doxazosinum/",
       "title": "Nachrichten zu Doxazosinum",
-      "count": 2
+      "count": 7
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
@@ -837,12 +888,12 @@
     {
       "url": "/news/famciclovirum/",
       "title": "Nachrichten zu Famciclovirum",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nachrichten zu Long Covid (sequela of covid-19)",
-      "count": 11
+      "count": 14
     }
   ],
   "/drugs/finasteridum/": [
@@ -953,7 +1004,7 @@
     {
       "url": "/news/idelalisibum/",
       "title": "Nachrichten zu Idelalisibum",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/cancer/",
@@ -962,8 +1013,8 @@
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
-      "title": "Nachrichten zu Mantelzelllymphom (mantle cell lymphoma)",
-      "count": 2
+      "title": "Nachrichten zu Mantelzell-Lymphom (mantle cell lymphoma)",
+      "count": 4
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -999,12 +1050,12 @@
     {
       "url": "/news/ipilimumabum/",
       "title": "Nachrichten zu Ipilimumabum",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/irbesartanum/": [
@@ -1203,7 +1254,12 @@
     {
       "url": "/news/metamizole/",
       "title": "Nachrichten zu Metamizole",
-      "count": 3
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 5
     },
     {
       "url": "/news/gout/",
@@ -1314,6 +1370,11 @@
     {
       "url": "/news/morphinum/",
       "title": "Nachrichten zu Morphinum",
+      "count": 10
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 5
     },
     {
@@ -1528,12 +1589,12 @@
     {
       "url": "/news/pembrolizumabum/",
       "title": "Nachrichten zu Pembrolizumabum",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/pibrentasvir/": [
@@ -1637,12 +1698,29 @@
     {
       "url": "/news/prasugrelum/",
       "title": "Nachrichten zu Prasugrelum",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/leprosy/",
       "title": "Nachrichten zu Lepra (leprosy)",
       "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 5
+    }
+  ],
+  "/drugs/pregabalinum/": [
+    {
+      "url": "/news/pregabalinum/",
+      "title": "Nachrichten zu Pregabalinum",
+      "count": 5
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 5
     }
   ],
   "/drugs/procarbazinum/": [
@@ -2128,6 +2206,11 @@
     {
       "url": "/news/terazosinum/",
       "title": "Nachrichten zu Terazosinum",
+      "count": 10
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 5
     },
     {
@@ -2169,12 +2252,17 @@
     {
       "url": "/news/thiopentalum/",
       "title": "Nachrichten zu Thiopentalum",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/substance-abusedependence/",
       "title": "Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)",
       "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 5
     }
   ],
   "/drugs/tocilizumabum/": [
@@ -2227,12 +2315,12 @@
     {
       "url": "/news/trametinibum/",
       "title": "Nachrichten zu Trametinibum",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/travoprostum/": [

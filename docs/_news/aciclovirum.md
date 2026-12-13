@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Aciclovirum?">
-<strong>Aciclovirum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Aciclovirum</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Aciclovirum mit de
 <p><a href="{{ '/drugs/aciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (14)
+
+### [Novo Nordisk Aktie: NIH will Semaglutid gegen Long Covid prüfen - Börse Express](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejMzRDlseWtNVTVEcG9lTFpwblJFUEVSMDhGdUE2cVlqMzd0LU92TXJRLTBxRzBTSm41aVZEWEJfNmFkRFpJc202ZzBhRWFxamM3YVJNYWRFTS1La05OUWtZNE1oT19VZFRSZXJ5UW92T01Bc3RMenBtVkJldnI2azlnSjBOeFZudXZJbmc3UGZrNklpNUVaaVlDNUIwcWdaT3IxUnNaRktuWkJDQnRGTnJrMExNUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejMzRDlseWtNVTVEcG9lTFpwblJFUEVSMDhGdUE2cVlqMzd0LU92TXJRLTBxRzBTSm41aVZEWEJfNmFkRFpJc202ZzBhRWFxamM3YVJNYWRFTS1La05OUWtZNE1oT19VZFRSZXJ5UW92T01Bc3RMenBtVkJldnI2azlnSjBOeFZudXZJbmc3UGZrNklpNUVaaVlDNUIwcWdaT3IxUnNaRktuWkJDQnRGTnJrMExNUQ?oc=5)
+
+---
+
+### [Petition fordert mehr Hilfe für Menschen mit ME/CFS und Long Covid in Wien - Welt Stimme](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcnlSVnZkRVpybnJaZ3JwekJnampLWGpwYzJXWk56Q2FLTTJfMUZyR1QyZVhWV3g5aXhUd0Z6X2hERGxkNWRFSUhKV0MxOVJGWEtXbmlGUGdJWEc4QmZUM0lWRDlOWFlRdVZYZkhzSXoyczhIdEtVSklaR0ZFTnc3U3JKRnZDcldDZ3h2dmc5ZDB2eFlNZWs1Q20xYzg4QmVHSHpmQlhOWXptUGM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Welt Stimme](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcnlSVnZkRVpybnJaZ3JwekJnampLWGpwYzJXWk56Q2FLTTJfMUZyR1QyZVhWV3g5aXhUd0Z6X2hERGxkNWRFSUhKV0MxOVJGWEtXbmlGUGdJWEc4QmZUM0lWRDlOWFlRdVZYZkhzSXoyczhIdEtVSklaR0ZFTnc3U3JKRnZDcldDZ3h2dmc5ZDB2eFlNZWs1Q20xYzg4QmVHSHpmQlhOWXptUGM?oc=5)
+
+---
+
+### [Petition: Kampf um Versorgungslage für Betroffene von ME/CFS und Long Covid](https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDJURmxWR3E0OVUzMzRrRXotcGVfUDU2RzhRSTRCOHNuUGdxMG1xOWl4ZVZtN096dnF3ZnpmekxWX3FHbDlUTUVsdHMxQVZDc2l3UFVsMG9WRTlxS0FTZXBsZlU2NzV5QUJpb05qbVpRNjdkdDJVOHRfWWRPSUdtb2RPV3NWQXJTc181ZkYxX0pscS1hdUZEeFJZVWdjaUdNX2JBeFYyVnRkZThVcC1V?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [MeinBezirk.at](https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDJURmxWR3E0OVUzMzRrRXotcGVfUDU2RzhRSTRCOHNuUGdxMG1xOWl4ZVZtN096dnF3ZnpmekxWX3FHbDlUTUVsdHMxQVZDc2l3UFVsMG9WRTlxS0FTZXBsZlU2NzV5QUJpb05qbVpRNjdkdDJVOHRfWWRPSUdtb2RPV3NWQXJTc181ZkYxX0pscS1hdUZEeFJZVWdjaUdNX2JBeFYyVnRkZThVcC1V?oc=5)
+
+---
 
 ### [Novo Nordisk Aktie: NIH will Semaglutid bei Long Covid prüfen](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjV1UGNMWXpPa0txWC1RMGl0MmdvNGRVa0RNQlViRWZwUkhJUDBvcGVGYTI0R2VGVTNNZ2x2eFVvRU1NUzB2Wk1pSG9PUVoyMkJub3FVYUUwYmVmRWJsNExkMDVma25uR0d5ZmRRQzdBQTVKcjZlZmZ1V285M3ZWYWJrZ2Fqd0RiNzhkV25SZjhzU2x5V2JFYTk2cw?oc=5)
 
