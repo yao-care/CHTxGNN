@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Reslizumabum. 2 vorhergesagte Indikationen."
 permalink: /news/reslizumabum/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Reslizumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Reslizumabum?">
-<strong>Reslizumabum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Reslizumabum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Reslizumabum mit d
 <p><a href="{{ '/drugs/reslizumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Asthma: Kein Risiko durch inhalative Kortikoide in der Schwangerschaft - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHBmclAzVF8yNXpIbjNOZEtnWXlCdGR5TVVXZHdvc0k0RW9QSmJIYnlWNWotckNISW5oLVQ5a1hma1RHVGVfb085OWNQMHllbXhSRGx3N05uU2Exbzlqb2ZKbHczbFpjVkNkVlVReEE3UXpVSVB6VXY1TTNzSnQxNjNWUlVWRzVibDdrVktQYnl6QzlQdnNUWlZmbVlKY3QtUXNhc2EwSFE1YzJ3aUpzZjN4bmIwanJJeEE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Bezug: “asthma” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHBmclAzVF8yNXpIbjNOZEtnWXlCdGR5TVVXZHdvc0k0RW9QSmJIYnlWNWotckNISW5oLVQ5a1hma1RHVGVfb085OWNQMHllbXhSRGx3N05uU2Exbzlqb2ZKbHczbFpjVkNkVlVReEE3UXpVSVB6VXY1TTNzSnQxNjNWUlVWRzVibDdrVktQYnl6QzlQdnNUWlZmbVlKY3QtUXNhc2EwSFE1YzJ3aUpzZjN4bmIwanJJeEE?oc=5)
+
+---
 
 ### [Die Umsetzung von Präventions- und Managementmaßnahmen an „Kontaktpunkten in der Gemeinde“ trägt dazu bei, die Sterblichkeitsrate durch Asthma zu senken.](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYy1uVUt0VkczU182Xy1jUVRIVjJ5LXFSX2loRFVXSXhyVWNkNEg2c1lrVmNnbFdBUVhUeXRjdkppeUtmMk9raEpxXzFqWVY5d3NWUzhIYW9DSEVzcEozUWNXaklqM3dzS0JZVmtCYktuc192Tk1nX0FCSC1sVDdwVHZPRlFxQ210SjBNWmVlc2p3eGtoNDBzNW1mVWlLdXd5Rk5UZmpLT1NfUzBkMFVncHJKMVh0WEpVcmhGdExvVl94a1E?oc=5)
 

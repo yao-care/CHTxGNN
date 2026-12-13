@@ -1,7 +1,275 @@
 {
-  "generated": "2026-12-13T00:31:46.414491+00:00",
-  "count": 201,
+  "generated": "2026-12-13T03:19:06.805884+00:00",
+  "count": 205,
   "news": [
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T11:48:55+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a54012d64d78",
+      "title": "FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes",
+      "published": "2026-12-12T08:24:45+00:00",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2b7c928471c4",
+      "title": "BioMarin Pharmaceutical Inc. erhält FDA-Zulassung zur Ausweitung der Behandlung mit POMBILITI und OPFOLDA auf Jugendliche ab 12 Jahren mit spät einsetzender Pompe-Krankheit - MarketScreener Schweiz",
+      "published": "2026-12-11T22:15:00+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWlxdUg1VWJfWW9jWDJWNWR6aXVZZmhHaGJYX09rSzE5ZEpFSUxhTjNGd2xhT0d2bkdTX0U1RFlYVDVnRXYyVnpkNmxRUWZNdi1BNmphcENkX0tHMlBvUXIwN1lDeWU3YUg2RVlZaGc5MlVGVGg0bHQzQlVibGFXMjI2Y2hHOVEwZ2xCTk9KQmV0MXlXOWtwbzlRMXVISm44U2oxNU5mYW41NlNyWVpVQjNhVThuWFl4QUNlNWZyUkVnTXUtM1FLaE5WTXlWVl9RMHNHZkNhcmczYld1UHNZeWc1cXJIQkVOb29rVWVzV05OZmYyd2RBUjNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glycogen storage disease due to acid maltase deficiency, late-onset",
+          "keyword": "Pompe-Krankheit",
+          "related_drugs": [
+            {
+              "slug": "acetazolamidum",
+              "name": "Acetazolamidum",
+              "url": "/drugs/acetazolamidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3dda7bd6625",
+      "title": "Post-Covid am UKGM Marburg – diese psychischen Beschwerden treten am häufigsten auf - Oberhessische Presse",
+      "published": "2026-12-11T12:05:54+00:00",
+      "sources": [
+        {
+          "name": "Oberhessische Presse",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSHQ2dkdiQ1dZcUtHelVBZkNsbVlmVEQwZE9FeTd0WV9oRlRPOEQ5OXpHUXpUcVI4Mi1NaG5wVm9fdW9LTUtPOWpQejRxOHRtaGhpS1MwVVlXcU5RdE02RF9aQ19FMVVwNUdGRGY2eDRVX2FhVXlMUkc1Q0J3T1gwcTBpZllNTEM2aDVqc2p0enVuLUQzZDBLdXpDSmhMUWtqZUFzWEEtanRyUm9oNXFmQnBoaTJuN3pQWXFnOXFPNnVVT0NWWUgxdERZQVhzbkVTeU1pVG9uTk5icGJwQkFoaDU2NU5IeGRYT3VWYjVmN2p2d05kWnNtOGsxczlvN2dzVl9uamt30gGiAkFVX3lxTFBSZV9HWlA3MmRRWmFTcHhKc0padHVZMHZQU0dTV0RZX2sxZGZhaU54dUxqdnUtank5aWJTNnhuMG15OXB3SEJuLVluX2VqQ3MtdEJiT2tZanR4V0l1VVV6aGJhZEdjVDZ3eU5OUUVGMnlwREpFNnZiVkZHUkxOeDVKQ1pRUjJjdHc0RGphb3JmNUF3TUtuaUVvSkJKZHd3cGlISHZVMUtheW9MTzQ1MWVHbkJTeUY2dHVUZ2o1SVZGYWFreGZWSHh2SmRpVDhYMUpHc3ZnZVpGWTMyaUk0b3MzajVkOEJJLS1CSm9IRWNib0xNQ09XMlNHdnM3UWRhaDcycWRUNURHM0ktYXB3X2UwRE0yNWtNajZjdGt3bkhuc3d3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Post-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1d78bff68e7",
+      "title": "Nach Long Covid ins Leben gekämpft: „Ich konnte keine Stiege gehen“ - Kleine Zeitung",
+      "published": "2026-12-10T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTnh2dFFTM3lEZEpoN0NPOHZ0QzNNTXBkdVFuYWVNcmpEalh2aHZhVDQ1ZXY0M3d2ZlVUYkhEaVVPdWlwbnU4OU5STGZKRDAyaGxpLXlGZGpCRGJFSW5CUUtKek4yWWRvZ1hsOGFlLVlpZWgyWEZtQ1ZlQlVBNjJwdnZudHJtODB2N1NabXhLQVl6eGs3dzJPNEVDb29rVjlWSzAzWVo4RGZ5ckVSQU9BMGt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e460b5f40da",
+      "title": "Asthma: Kein Risiko durch inhalative Kortikoide in der Schwangerschaft - Ärzte Zeitung",
+      "published": "2026-12-10T03:40:00+00:00",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHBmclAzVF8yNXpIbjNOZEtnWXlCdGR5TVVXZHdvc0k0RW9QSmJIYnlWNWotckNISW5oLVQ5a1hma1RHVGVfb085OWNQMHllbXhSRGx3N05uU2Exbzlqb2ZKbHczbFpjVkNkVlVReEE3UXpVSVB6VXY1TTNzSnQxNjNWUlVWRzVibDdrVktQYnl6QzlQdnNUWlZmbVlKY3QtUXNhc2EwSFE1YzJ3aUpzZjN4bmIwanJJeEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "932bdaf5f6cb",
+      "title": "Agoraphobie: Wer der Angst ausweicht, macht sie auf Dauer stärker - Apotheken Umschau",
+      "published": "2026-12-08T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Apotheken Umschau",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQVZMNXNFZE5rRVJPdS1XZTFmUGJRRTZWRnhFMFZhWENBd1AwQlYwMVphaGN6SlNTdGVpRnAzVTFuR2J1aXkyNEV1TjBrSGxHLVIyeEhkUFZDMFlkLXZpdHFvQjh0MHV6b0tvYnNOR0tqODBDSTk0YVE3dWF5QUpmMU1vdjBqRUk4TWZ0TzQtQmJsZXQwTnhXMFlKNzlOZjJRVGt5T3NuZTBOVjN3MVVnSUg1WVBGWS1pcmh4dDZIN1BzYUxiNGlJcVh5RENNZzBSWGw4aHJ6UHp4Ukp1cnZCam5XOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "agoraphobia",
+          "keyword": "Agoraphobie",
+          "related_drugs": [
+            {
+              "slug": "agomelatinum",
+              "name": "Agomelatinum",
+              "url": "/drugs/agomelatinum/"
+            },
+            {
+              "slug": "desvenlafaxinum",
+              "name": "Desvenlafaxinum",
+              "url": "/drugs/desvenlafaxinum/"
+            },
+            {
+              "slug": "duloxetinum",
+              "name": "Duloxetinum",
+              "url": "/drugs/duloxetinum/"
+            },
+            {
+              "slug": "esketaminum",
+              "name": "Esketaminum",
+              "url": "/drugs/esketaminum/"
+            },
+            {
+              "slug": "moclobemidum",
+              "name": "Moclobemidum",
+              "url": "/drugs/moclobemidum/"
+            },
+            {
+              "slug": "olanzapinum",
+              "name": "Olanzapinum",
+              "url": "/drugs/olanzapinum/"
+            },
+            {
+              "slug": "reboxetinum",
+              "name": "Reboxetinum",
+              "url": "/drugs/reboxetinum/"
+            },
+            {
+              "slug": "trazodonum",
+              "name": "Trazodonum",
+              "url": "/drugs/trazodonum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66b70c32531f",
+      "title": "Long Covid: Er wollte Mountainbike-Profi werden – jetzt ist dieser zwölfjährige Saarländer ein Pflegefall - Saarbrücker Zeitung",
+      "published": "2026-12-08T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Saarbrücker Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFpjdEh0SkU2VkF1V2hGQ2FNLXFUV0VZaTJydXdwMlNRbC1VNUFFd2luUmpqVDJ5bHFxS3JFd0Z5VmNlTllhTmZRRm04YzRzQTR5eS1nN3hVLUd6WmFSLUkyMS14Z1pjVTZMekwxcHMtZDdYWVoxTGxvUjdiUGcwWFZIRUxlcmtGeFo2dFg4T3d1R25YZGYydFRhSndwS0hqX2s5MnQ3LVQ1WThJMTlqT0JVN3VVc054VFdFZURldmk1cXpySXFia2tkZzI2eG9MNFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "92a336fbad13",
       "title": "BeOne Medicines Ltd. gibt Ergebnisse der Phase-3-Studie MANGROVE zu BRUKINSA plus Rituximab im Vergleich zu Bendamustin plus Rituximab bei Erwachsenen mit bislang unbehandeltem Mantelzelllymphom bekannt - MarketScreener Schweiz",
@@ -63,61 +331,6 @@
       ]
     },
     {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T11:48:55+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1e043332ea18",
       "title": "Novo Nordisk Aktie: NIH will Semaglutid bei Long Covid prüfen",
       "published": "2026-12-12T08:58:09+00:00",
@@ -144,25 +357,6 @@
               "url": "/drugs/famciclovirum/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "a54012d64d78",
-      "title": "FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes",
-      "published": "2026-12-12T08:24:45+00:00",
-      "sources": [
-        {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "Diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -1929,36 +2123,6 @@
       ]
     },
     {
-      "id": "b1d78bff68e7",
-      "title": "Nach Long Covid ins Leben gekämpft: „Ich konnte keine Stiege gehen“ - Kleine Zeitung",
-      "published": "2026-12-10T20:00:00+00:00",
-      "sources": [
-        {
-          "name": "Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTnh2dFFTM3lEZEpoN0NPOHZ0QzNNTXBkdVFuYWVNcmpEalh2aHZhVDQ1ZXY0M3d2ZlVUYkhEaVVPdWlwbnU4OU5STGZKRDAyaGxpLXlGZGpCRGJFSW5CUUtKek4yWWRvZ1hsOGFlLVlpZWgyWEZtQ1ZlQlVBNjJwdnZudHJtODB2N1NabXhLQVl6eGs3dzJPNEVDb29rVjlWSzAzWVo4RGZ5ckVSQU9BMGt3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ecf2a9f6c7e8",
       "title": "Leichte Sprache | Der Fahr·plan von der Bahn ändert sich am Sonntag",
       "published": "2026-12-11T15:23:57+00:00",
@@ -2644,66 +2808,6 @@
           "name": "asthma",
           "keyword": "asthma",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "932bdaf5f6cb",
-      "title": "Agoraphobie: Wer der Angst ausweicht, macht sie auf Dauer stärker - Apotheken Umschau",
-      "published": "2026-12-08T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Apotheken Umschau",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQVZMNXNFZE5rRVJPdS1XZTFmUGJRRTZWRnhFMFZhWENBd1AwQlYwMVphaGN6SlNTdGVpRnAzVTFuR2J1aXkyNEV1TjBrSGxHLVIyeEhkUFZDMFlkLXZpdHFvQjh0MHV6b0tvYnNOR0tqODBDSTk0YVE3dWF5QUpmMU1vdjBqRUk4TWZ0TzQtQmJsZXQwTnhXMFlKNzlOZjJRVGt5T3NuZTBOVjN3MVVnSUg1WVBGWS1pcmh4dDZIN1BzYUxiNGlJcVh5RENNZzBSWGw4aHJ6UHp4Ukp1cnZCam5XOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "agoraphobia",
-          "keyword": "Agoraphobie",
-          "related_drugs": [
-            {
-              "slug": "agomelatinum",
-              "name": "Agomelatinum",
-              "url": "/drugs/agomelatinum/"
-            },
-            {
-              "slug": "desvenlafaxinum",
-              "name": "Desvenlafaxinum",
-              "url": "/drugs/desvenlafaxinum/"
-            },
-            {
-              "slug": "duloxetinum",
-              "name": "Duloxetinum",
-              "url": "/drugs/duloxetinum/"
-            },
-            {
-              "slug": "esketaminum",
-              "name": "Esketaminum",
-              "url": "/drugs/esketaminum/"
-            },
-            {
-              "slug": "moclobemidum",
-              "name": "Moclobemidum",
-              "url": "/drugs/moclobemidum/"
-            },
-            {
-              "slug": "olanzapinum",
-              "name": "Olanzapinum",
-              "url": "/drugs/olanzapinum/"
-            },
-            {
-              "slug": "reboxetinum",
-              "name": "Reboxetinum",
-              "url": "/drugs/reboxetinum/"
-            },
-            {
-              "slug": "trazodonum",
-              "name": "Trazodonum",
-              "url": "/drugs/trazodonum/"
-            }
-          ]
         }
       ]
     },

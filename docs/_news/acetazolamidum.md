@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Acetazolamidum. 10 vorhergesagte Indikationen."
 permalink: /news/acetazolamidum/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Acetazolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Acetazolamidum?">
-<strong>Acetazolamidum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Acetazolamidum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <li>cirrhotic cardiomyopathy</li>
 <li>cardiomyopathy</li>
 <li>intestinal obstruction</li>
-<li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
+<li class="indication-matched">glycogen storage disease due to acid maltase deficiency, late-onset<span class="indication-tag">📰 Pompe-Krankheit</span></li>
 <li>unclassified intestinal pseudoobstruction</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/acetazolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [BioMarin Pharmaceutical Inc. erhält FDA-Zulassung zur Ausweitung der Behandlung mit POMBILITI und OPFOLDA auf Jugendliche ab 12 Jahren mit spät einsetzender Pompe-Krankheit - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWlxdUg1VWJfWW9jWDJWNWR6aXVZZmhHaGJYX09rSzE5ZEpFSUxhTjNGd2xhT0d2bkdTX0U1RFlYVDVnRXYyVnpkNmxRUWZNdi1BNmphcENkX0tHMlBvUXIwN1lDeWU3YUg2RVlZaGc5MlVGVGg0bHQzQlVibGFXMjI2Y2hHOVEwZ2xCTk9KQmV0MXlXOWtwbzlRMXVISm44U2oxNU5mYW41NlNyWVpVQjNhVThuWFl4QUNlNWZyUkVnTXUtM1FLaE5WTXlWVl9RMHNHZkNhcmczYld1UHNZeWc1cXJIQkVOb29rVWVzV05OZmYyd2RBUjNR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Pompe-Krankheit</span>
+
+<span class="news-basis">Bezug: “Pompe-Krankheit” → vorhergesagte Indikation „glycogen storage disease due to acid maltase deficiency, late-onset“ (L5)</span>
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWlxdUg1VWJfWW9jWDJWNWR6aXVZZmhHaGJYX09rSzE5ZEpFSUxhTjNGd2xhT0d2bkdTX0U1RFlYVDVnRXYyVnpkNmxRUWZNdi1BNmphcENkX0tHMlBvUXIwN1lDeWU3YUg2RVlZaGc5MlVGVGg0bHQzQlVibGFXMjI2Y2hHOVEwZ2xCTk9KQmV0MXlXOWtwbzlRMXVISm44U2oxNU5mYW41NlNyWVpVQjNhVThuWFl4QUNlNWZyUkVnTXUtM1FLaE5WTXlWVl9RMHNHZkNhcmczYld1UHNZeWc1cXJIQkVOb29rVWVzV05OZmYyd2RBUjNR?oc=5)
+
+---
 
 ### [ViaLase gibt positive Fünfjahresergebnisse der ersten klinischen Studie am Menschen zum neuartigen FLIGHT-Verfahren bei Glaukom bekannt - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5)
 

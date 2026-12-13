@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Aciclovirum?">
-<strong>Aciclovirum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Aciclovirum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Aciclovirum mit de
 <p><a href="{{ '/drugs/aciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (11)
 
 ### [Novo Nordisk Aktie: NIH will Semaglutid bei Long Covid prüfen](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjV1UGNMWXpPa0txWC1RMGl0MmdvNGRVa0RNQlViRWZwUkhJUDBvcGVGYTI0R2VGVTNNZ2x2eFVvRU1NUzB2Wk1pSG9PUVoyMkJub3FVYUUwYmVmRWJsNExkMDVma25uR0d5ZmRRQzdBQTVKcjZlZmZ1V285M3ZWYWJrZ2Fqd0RiNzhkV25SZjhzU2x5V2JFYTk2cw?oc=5)
 
@@ -84,6 +84,16 @@ Quelle: [Quartz auf Deutsch](https://news.google.com/rss/articles/CBMiekFVX3lxTE
 
 ---
 
+### [Post-Covid am UKGM Marburg – diese psychischen Beschwerden treten am häufigsten auf - Oberhessische Presse](https://news.google.com/rss/articles/CBMihgJBVV95cUxOSHQ2dkdiQ1dZcUtHelVBZkNsbVlmVEQwZE9FeTd0WV9oRlRPOEQ5OXpHUXpUcVI4Mi1NaG5wVm9fdW9LTUtPOWpQejRxOHRtaGhpS1MwVVlXcU5RdE02RF9aQ19FMVVwNUdGRGY2eDRVX2FhVXlMUkc1Q0J3T1gwcTBpZllNTEM2aDVqc2p0enVuLUQzZDBLdXpDSmhMUWtqZUFzWEEtanRyUm9oNXFmQnBoaTJuN3pQWXFnOXFPNnVVT0NWWUgxdERZQVhzbkVTeU1pVG9uTk5icGJwQkFoaDU2NU5IeGRYT3VWYjVmN2p2d05kWnNtOGsxczlvN2dzVl9uamt30gGiAkFVX3lxTFBSZV9HWlA3MmRRWmFTcHhKc0padHVZMHZQU0dTV0RZX2sxZGZhaU54dUxqdnUtank5aWJTNnhuMG15OXB3SEJuLVluX2VqQ3MtdEJiT2tZanR4V0l1VVV6aGJhZEdjVDZ3eU5OUUVGMnlwREpFNnZiVkZHUkxOeDVKQ1pRUjJjdHc0RGphb3JmNUF3TUtuaUVvSkJKZHd3cGlISHZVMUtheW9MTzQ1MWVHbkJTeUY2dHVUZ2o1SVZGYWFreGZWSHh2SmRpVDhYMUpHc3ZnZVpGWTMyaUk0b3MzajVkOEJJLS1CSm9IRWNib0xNQ09XMlNHdnM3UWRhaDcycWRUNURHM0ktYXB3X2UwRE0yNWtNajZjdGt3bkhuc3d3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Post-Covid</span>
+
+<span class="news-basis">Bezug: “Post-Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Oberhessische Presse](https://news.google.com/rss/articles/CBMihgJBVV95cUxOSHQ2dkdiQ1dZcUtHelVBZkNsbVlmVEQwZE9FeTd0WV9oRlRPOEQ5OXpHUXpUcVI4Mi1NaG5wVm9fdW9LTUtPOWpQejRxOHRtaGhpS1MwVVlXcU5RdE02RF9aQ19FMVVwNUdGRGY2eDRVX2FhVXlMUkc1Q0J3T1gwcTBpZllNTEM2aDVqc2p0enVuLUQzZDBLdXpDSmhMUWtqZUFzWEEtanRyUm9oNXFmQnBoaTJuN3pQWXFnOXFPNnVVT0NWWUgxdERZQVhzbkVTeU1pVG9uTk5icGJwQkFoaDU2NU5IeGRYT3VWYjVmN2p2d05kWnNtOGsxczlvN2dzVl9uamt30gGiAkFVX3lxTFBSZV9HWlA3MmRRWmFTcHhKc0padHVZMHZQU0dTV0RZX2sxZGZhaU54dUxqdnUtank5aWJTNnhuMG15OXB3SEJuLVluX2VqQ3MtdEJiT2tZanR4V0l1VVV6aGJhZEdjVDZ3eU5OUUVGMnlwREpFNnZiVkZHUkxOeDVKQ1pRUjJjdHc0RGphb3JmNUF3TUtuaUVvSkJKZHd3cGlISHZVMUtheW9MTzQ1MWVHbkJTeUY2dHVUZ2o1SVZGYWFreGZWSHh2SmRpVDhYMUpHc3ZnZVpGWTMyaUk0b3MzajVkOEJJLS1CSm9IRWNib0xNQ09XMlNHdnM3UWRhaDcycWRUNURHM0ktYXB3X2UwRE0yNWtNajZjdGt3bkhuc3d3?oc=5)
+
+---
+
 ### [Novo Nordisk Aktie: Semaglutid gegen Long Covid - Börse Express](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVURUVGFFVXpJczhoM3NUb19VV2JsVXdTcGh4WEhHbUFsX0R0S0RVOFQ2Y2toRDhVdFhld0pLVU9SRTB6RER0ZWR2cFJCWVJZOUFXTHlONjU5Rl8zOTZTVU51blBISGFCNjJBek45ZnhGajJCYk9tVWotZ2lSUm0tX2dFWnJ4TnhKQkNnbks0NHRuX2pnTGVxWDFzR3ViTVU?oc=5)
 
 2026-12-11 <span class="news-indication-tag">Long Covid</span>
@@ -111,6 +121,16 @@ Quelle: [Kleine Zeitung](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTn
 <span class="news-basis">Bezug: “Long-Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
 
 Quelle: [BVZ.at](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGM2SGppcnNpY0x4bjZkUmlITmV0bWFhSmtmZGEwdW1CUkFBMGVpRTBnSFpMVzZhVnh0bUpxdkdLanFWeUgzUmVlT0QzS1phSkxTNklWV1dRM3lkMUg4OUoyTkM2UjRDazFKM0lpOUF2VEx6ZlJfdk9VX1Rqby1ILWJQSkI2cHVnRmNmM2xKVTVaOHo2MEU4T0tMMnM?oc=5)
+
+---
+
+### [Long Covid: Er wollte Mountainbike-Profi werden – jetzt ist dieser zwölfjährige Saarländer ein Pflegefall - Saarbrücker Zeitung](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFpjdEh0SkU2VkF1V2hGQ2FNLXFUV0VZaTJydXdwMlNRbC1VNUFFd2luUmpqVDJ5bHFxS3JFd0Z5VmNlTllhTmZRRm04YzRzQTR5eS1nN3hVLUd6WmFSLUkyMS14Z1pjVTZMekwxcHMtZDdYWVoxTGxvUjdiUGcwWFZIRUxlcmtGeFo2dFg4T3d1R25YZGYydFRhSndwS0hqX2s5MnQ3LVQ1WThJMTlqT0JVN3VVc054VFdFZURldmk1cXpySXFia2tkZzI2eG9MNFE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Saarbrücker Zeitung](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFpjdEh0SkU2VkF1V2hGQ2FNLXFUV0VZaTJydXdwMlNRbC1VNUFFd2luUmpqVDJ5bHFxS3JFd0Z5VmNlTllhTmZRRm04YzRzQTR5eS1nN3hVLUd6WmFSLUkyMS14Z1pjVTZMekwxcHMtZDdYWVoxTGxvUjdiUGcwWFZIRUxlcmtGeFo2dFg4T3d1R25YZGYydFRhSndwS0hqX2s5MnQ3LVQ1WThJMTlqT0JVN3VVc054VFdFZURldmk1cXpySXFia2tkZzI2eG9MNFE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu asthma"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu asthma. 2 Beiträge, 5 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu asthma. 3 Beiträge, 5 verwandte Arzneimittel."
 permalink: /news/asthma/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu asthma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu asthma?">
-<strong>asthma</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
+<strong>asthma</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „asthma“ und lis
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Asthma: Kein Risiko durch inhalative Kortikoide in der Schwangerschaft - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHBmclAzVF8yNXpIbjNOZEtnWXlCdGR5TVVXZHdvc0k0RW9QSmJIYnlWNWotckNISW5oLVQ5a1hma1RHVGVfb085OWNQMHllbXhSRGx3N05uU2Exbzlqb2ZKbHczbFpjVkNkVlVReEE3UXpVSVB6VXY1TTNzSnQxNjNWUlVWRzVibDdrVktQYnl6QzlQdnNUWlZmbVlKY3QtUXNhc2EwSFE1YzJ3aUpzZjN4bmIwanJJeEE?oc=5)
+
+2026-12-10
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHBmclAzVF8yNXpIbjNOZEtnWXlCdGR5TVVXZHdvc0k0RW9QSmJIYnlWNWotckNISW5oLVQ5a1hma1RHVGVfb085OWNQMHllbXhSRGx3N05uU2Exbzlqb2ZKbHczbFpjVkNkVlVReEE3UXpVSVB6VXY1TTNzSnQxNjNWUlVWRzVibDdrVktQYnl6QzlQdnNUWlZmbVlKY3QtUXNhc2EwSFE1YzJ3aUpzZjN4bmIwanJJeEE?oc=5)
+
+---
 
 ### [Die Umsetzung von Präventions- und Managementmaßnahmen an „Kontaktpunkten in der Gemeinde“ trägt dazu bei, die Sterblichkeitsrate durch Asthma zu senken.](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYy1uVUt0VkczU182Xy1jUVRIVjJ5LXFSX2loRFVXSXhyVWNkNEg2c1lrVmNnbFdBUVhUeXRjdkppeUtmMk9raEpxXzFqWVY5d3NWUzhIYW9DSEVzcEozUWNXaklqM3dzS0JZVmtCYktuc192Tk1nX0FCSC1sVDdwVHZPRlFxQ210SjBNWmVlc2p3eGtoNDBzNW1mVWlLdXd5Rk5UZmpLT1NfUzBkMFVncHJKMVh0WEpVcmhGdExvVl94a1E?oc=5)
 
