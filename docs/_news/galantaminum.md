@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Galantaminum. 9 vorhergesagte Indikationen."
 permalink: /news/galantaminum/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Galantaminum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Galantaminum?">
-<strong>Galantaminum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Galantaminum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Galantaminum mit d
 <p><a href="{{ '/drugs/galantaminum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Gesundheit: Wie wird eine Demenz-Diagnose gestellt?](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5)
+
+---
 
 ### [Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNGVVZ0WUJndlhGaWlBcFdIcmdWV2hkM2xteVZqaTRheDRoZ1R0NjNyYzVQRHZJVzFwZFhTYlRSZFJLWnFOVjdYWHZWaEp0dU1IWXJNUlJFRXRLc2VpWWx4MUtuUDJ0QW15OWJ2Z0FMVXdoMG12SG5sMGl6UUtMOUdhNTljTmhRM3lvLXpyYWxYTHNpXzFjRkpyZU9fOGE0UWJNU2wxYw?oc=5)
 

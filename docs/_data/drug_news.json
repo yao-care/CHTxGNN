@@ -27,12 +27,12 @@
     {
       "url": "/news/aciclovirum/",
       "title": "Nachrichten zu Aciclovirum",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nachrichten zu Long Covid (sequela of covid-19)",
-      "count": 5
+      "count": 9
     }
   ],
   "/drugs/adalimumabum/": [
@@ -164,12 +164,17 @@
     {
       "url": "/news/bendamustinum/",
       "title": "Nachrichten zu Bendamustinum",
-      "count": 47
+      "count": 49
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Onkologie (cancer)",
       "count": 45
+    },
+    {
+      "url": "/news/mantle-cell-lymphoma/",
+      "title": "Nachrichten zu Mantelzelllymphom (mantle cell lymphoma)",
+      "count": 2
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -198,12 +203,12 @@
     {
       "url": "/news/bezlotoxumabum/",
       "title": "Nachrichten zu Bezlotoxumabum",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/celiac-trunk-compression-syndrome/",
       "title": "Nachrichten zu MALS (celiac trunk compression syndrome)",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/tubal-pregnancy/",
@@ -559,12 +564,12 @@
     {
       "url": "/news/diazepamum/",
       "title": "Nachrichten zu Diazepamum",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/insomnia/",
@@ -612,7 +617,7 @@
     {
       "url": "/news/dorzolamidum/",
       "title": "Nachrichten zu Dorzolamidum",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
@@ -623,6 +628,11 @@
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
       "count": 2
+    },
+    {
+      "url": "/news/respiratory-failure/",
+      "title": "Nachrichten zu Lungenversagen (respiratory failure)",
+      "count": 1
     }
   ],
   "/drugs/doxazosinum/": [
@@ -822,12 +832,12 @@
     {
       "url": "/news/famciclovirum/",
       "title": "Nachrichten zu Famciclovirum",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nachrichten zu Long Covid (sequela of covid-19)",
-      "count": 5
+      "count": 9
     }
   ],
   "/drugs/finasteridum/": [
@@ -858,12 +868,12 @@
     {
       "url": "/news/galantaminum/",
       "title": "Nachrichten zu Galantaminum",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 5
+      "title": "Nachrichten zu Demenz (alzheimer disease)",
+      "count": 6
     }
   ],
   "/drugs/glecaprevir/": [
@@ -921,12 +931,12 @@
     {
       "url": "/news/guanfacinum/",
       "title": "Nachrichten zu Guanfacinum",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -938,12 +948,17 @@
     {
       "url": "/news/idelalisibum/",
       "title": "Nachrichten zu Idelalisibum",
-      "count": 47
+      "count": 49
     },
     {
       "url": "/news/cancer/",
       "title": "Nachrichten zu Onkologie (cancer)",
       "count": 45
+    },
+    {
+      "url": "/news/mantle-cell-lymphoma/",
+      "title": "Nachrichten zu Mantelzelllymphom (mantle cell lymphoma)",
+      "count": 2
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -1167,6 +1182,18 @@
       "count": 2
     }
   ],
+  "/drugs/meropenemum/": [
+    {
+      "url": "/news/meropenemum/",
+      "title": "Nachrichten zu Meropenemum",
+      "count": 2
+    },
+    {
+      "url": "/news/lyme-disease/",
+      "title": "Nachrichten zu Borreliose (lyme disease)",
+      "count": 2
+    }
+  ],
   "/drugs/metamizole/": [
     {
       "url": "/news/metamizole/",
@@ -1354,12 +1381,12 @@
     {
       "url": "/news/nortriptylinum/",
       "title": "Nachrichten zu Nortriptylinum",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/ofatumumabum/": [
@@ -1438,12 +1465,17 @@
     {
       "url": "/news/oxybutyninum/",
       "title": "Nachrichten zu Oxybutyninum",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 5
+    },
+    {
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "Nachrichten zu Magengeschwür (peptic ulcer disease)",
+      "count": 2
     }
   ],
   "/drugs/panobinostatum/": [
@@ -1549,12 +1581,12 @@
     {
       "url": "/news/pitolisantum/",
       "title": "Nachrichten zu Pitolisantum",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/insomnia/",
@@ -1583,12 +1615,12 @@
     {
       "url": "/news/pramipexolum/",
       "title": "Nachrichten zu Pramipexolum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
@@ -1640,6 +1672,18 @@
       "url": "/news/oral-candidiasis/",
       "title": "Nachrichten zu Mundsoor (oral candidiasis)",
       "count": 1
+    }
+  ],
+  "/drugs/pyrazinamidum/": [
+    {
+      "url": "/news/pyrazinamidum/",
+      "title": "Nachrichten zu Pyrazinamidum",
+      "count": 2
+    },
+    {
+      "url": "/news/lyme-disease/",
+      "title": "Nachrichten zu Borreliose (lyme disease)",
+      "count": 2
     }
   ],
   "/drugs/ramiprilum/": [
@@ -1779,12 +1823,12 @@
     {
       "url": "/news/rivastigminum/",
       "title": "Nachrichten zu Rivastigminum",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 5
+      "title": "Nachrichten zu Demenz (alzheimer disease)",
+      "count": 6
     },
     {
       "url": "/news/glaucoma/",
@@ -1796,12 +1840,12 @@
     {
       "url": "/news/ropinirolum/",
       "title": "Nachrichten zu Ropinirolum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
@@ -1825,12 +1869,12 @@
     {
       "url": "/news/rotigotinum/",
       "title": "Nachrichten zu Rotigotinum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
@@ -1934,12 +1978,12 @@
     {
       "url": "/news/solriamfetolum/",
       "title": "Nachrichten zu Solriamfetolum",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/sorafenibum/": [

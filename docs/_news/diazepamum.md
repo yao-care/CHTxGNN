@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Diazepamum. 10 vorhergesagte Indikationen."
 permalink: /news/diazepamum/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Diazepamum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Diazepamum?">
-<strong>Diazepamum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Diazepamum</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Diazepamum mit den
 <p><a href="{{ '/drugs/diazepamum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (14)
+
+### [ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [DIE ZEIT](https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5)
+
+---
 
 ### [Schlafstörungen im Ostalbkreis: Darum ist Beratung so wichtig - Schwäbische Post](https://news.google.com/rss/articles/CBMixgFBVV95cUxOblFla0Z0bmtMMFVzbU5sZjVkN1hrMkZocUR3MnhhQlktQS1ueFJHcjQzbFlvQms1bGEtd2VwMF9UQTVQQVlvbnBIeWR1d3lkQkk0TVZVaEhBVnExUDIzaTJuQXBuSTF6cXdPU1NraFBpOVBVU1pyTmZGNjRqaE1xRHl4ZFFFMHhXaU5mTHpmREJPU1h3Q1RKZEgzSkpUY1RtekdxbERXZFV5X0hoeEtFbm8ySWVxNFU3SE9Lc3AwMXBQT2JzX3c?oc=5)
 

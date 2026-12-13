@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Oxybutyninum. 3 vorhergesagte Indikationen."
 permalink: /news/oxybutyninum/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Oxybutyninum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Oxybutyninum?">
-<strong>Oxybutyninum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Oxybutyninum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -29,13 +29,33 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Oxybutyninum mit d
 <li><strong>Vorhergesagte Indikationen (3)</strong>:<ul>
 <li>Restless-Legs-Syndrom (restless legs syndrome)</li>
 <li>gastroduodenitis</li>
-<li>peptic ulcer disease</li>
+<li class="indication-matched">peptic ulcer disease<span class="indication-tag">📰 Magengeschwür</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/oxybutyninum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (7)
+
+### [Young Sheldon - Ein Aufnäher, ein Modem und ein Magengeschwür (Comedyserie): Sonntag, 06.12., 13:25, puls 4](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUJHRjlxQk9IQW1yZVJzaXV0OVVEVGFrZ0djaDNYTWFreUJtaU5LRzdRZnNpMDU3ZnQwTlFWSjdybW1ldGRvNnJhMXF5dDk5cHJIN1pia0RxRWxGUXE5Zms1WGtpVURNWTJ5dThsU2M3ZGFfa2xLS2pISUJuUFZaV09KR1NSdXlYZ0lrSndEMXJfTkF4eExScHo4SWU1WlAwQVV3WVVmZzFXQjQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Magengeschwür</span>
+
+<span class="news-basis">Bezug: “Magengeschwür” → vorhergesagte Indikation „peptic ulcer disease“ (L5)</span>
+
+Quelle: [tele.at](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUJHRjlxQk9IQW1yZVJzaXV0OVVEVGFrZ0djaDNYTWFreUJtaU5LRzdRZnNpMDU3ZnQwTlFWSjdybW1ldGRvNnJhMXF5dDk5cHJIN1pia0RxRWxGUXE5Zms1WGtpVURNWTJ5dThsU2M3ZGFfa2xLS2pISUJuUFZaV09KR1NSdXlYZ0lrSndEMXJfTkF4eExScHo4SWU1WlAwQVV3WVVmZzFXQjQ?oc=5)
+
+---
+
+### [Magengeschwür – einfach erklärt](https://news.google.com/rss/articles/CBMicEFVX3lxTFBvejVxSTVKRld5ek43eU1DeDc5Y0ltSUN4am41cHhfVFNQcURrUUYxcnNQNjZtSmZZZzhBMU1jSDBseTZ5NmhlTjVlY2hpLTJFVGNDWGIzbXlUOVNxOXJxMHgzaFEzNnZXTS1iTi1PdU0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Magengeschwür</span>
+
+<span class="news-basis">Bezug: “Magengeschwür” → vorhergesagte Indikation „peptic ulcer disease“ (L5)</span>
+
+Quelle: [stol.it](https://news.google.com/rss/articles/CBMicEFVX3lxTFBvejVxSTVKRld5ek43eU1DeDc5Y0ltSUN4am41cHhfVFNQcURrUUYxcnNQNjZtSmZZZzhBMU1jSDBseTZ5NmhlTjVlY2hpLTJFVGNDWGIzbXlUOVNxOXJxMHgzaFEzNnZXTS1iTi1PdU0?oc=5)
+
+---
 
 ### [Restless Legs: Warum der Eisenwert wichtig ist](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5)
 

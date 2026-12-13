@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bendamustinum. 10 vorhergesagte Indikationen."
 permalink: /news/bendamustinum/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Bendamustinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bendamustinum?">
-<strong>Bendamustinum</strong> hat derzeit <strong>47 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bendamustinum</strong> hat derzeit <strong>49 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bendamustinum mit 
 <p><a href="{{ '/drugs/bendamustinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (47)
+## Verwandte Nachrichten (49)
+
+### [BeOne Medicines Ltd. gibt Ergebnisse der Phase-3-Studie MANGROVE zu BRUKINSA plus Rituximab im Vergleich zu Bendamustin plus Rituximab bei Erwachsenen mit bislang unbehandeltem Mantelzelllymphom bekannt - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdzAtNmFpTHRVNWVLbWRfSUF2Z3NqNllrVDdfbWROQkd6dE5IMDJrMVE5S2lfNUhfVl9wYVliLW9jZ0R5OUg0QTA5WF9CV3Qtd1VVT05HLTcwTHVjU3ZkaGVxbHBLTzd5V19nbkhtQzM0ekNKcTQ5a1pyT3dJS1pxREhGQjJuMHVqeF8yY0cyQmpDY1RHSnFLaFVTc3JSXzBEVFI5MS1MdHlKZTBQQTYyZzRBRXF5V0J5Znc1LWxFY3NSN29QNElQZ0NueUdLUmJXZmtBelN3WXNxVWVjMEZ4bTJYRmZXMFVyOGotSG8xUmcwczhEeXhWNQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Mantelzelllymphom</span>
+
+<span class="news-basis">Bezug: “Mantelzelllymphom” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdzAtNmFpTHRVNWVLbWRfSUF2Z3NqNllrVDdfbWROQkd6dE5IMDJrMVE5S2lfNUhfVl9wYVliLW9jZ0R5OUg0QTA5WF9CV3Qtd1VVT05HLTcwTHVjU3ZkaGVxbHBLTzd5V19nbkhtQzM0ekNKcTQ5a1pyT3dJS1pxREhGQjJuMHVqeF8yY0cyQmpDY1RHSnFLaFVTc3JSXzBEVFI5MS1MdHlKZTBQQTYyZzRBRXF5V0J5Znc1LWxFY3NSN29QNElQZ0NueUdLUmJXZmtBelN3WXNxVWVjMEZ4bTJYRmZXMFVyOGotSG8xUmcwczhEeXhWNQ?oc=5)
+
+---
+
+### [BeOne Medicines: Brukinsa schlägt Chemotherapie bei seltenem Mantelzelllymphom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnhYbnU2M2RkQ01JSG4zdkhmWm9HRF9PYkpOSmdWbnRKSVZhWU51N1FUa3BYcGFTczZYNmFadGxIeERuVDVWeVo2YnFTRHp3QlpCZnctQUNreXVkaXRxZVlnU2Z0TTExWlE5QnEweHZReWVHRGhOVE1TM0FSOXdrbzNJZHRTUG9xQXpxU0EtQUNPM1VKT2ttYkJfMEdJNGo1TXJR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Mantelzelllymphom</span>
+
+<span class="news-basis">Bezug: “Mantelzelllymphom” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnhYbnU2M2RkQ01JSG4zdkhmWm9HRF9PYkpOSmdWbnRKSVZhWU51N1FUa3BYcGFTczZYNmFadGxIeERuVDVWeVo2YnFTRHp3QlpCZnctQUNreXVkaXRxZVlnU2Z0TTExWlE5QnEweHZReWVHRGhOVE1TM0FSOXdrbzNJZHRTUG9xQXpxU0EtQUNPM1VKT2ttYkJfMEdJNGo1TXJR?oc=5)
+
+---
 
 ### [Omda sichert sich Vertrag für Onkologie-Software in Schweden - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmdUSTZ0MVRxa3FCdUZEcmNPLUxKcHJReE84VG04NEpscFRhb1RVN0dKNFlOSzF2WkNwbEJwZnFVMnZ4NEVoWGRUTFdJOGtlYl9aMWQ2TC00WmdMbm53OVdMRTNiVFdwYlktRTM4Z0hWWlhYRjlvdjJpemRndE5nbnA3Mjd1UlU5UWUxUi01SmdSc3V3cm9NS0VzaXk4VUR1c1pqeVZiRy1EYms2a2lZLVVHMjJ3a0NEYzdBSHlDWFphb3c2ZUE?oc=5)
 

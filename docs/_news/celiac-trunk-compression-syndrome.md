@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu MALS (celiac trunk compression syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu MALS (celiac trunk compression syndrome). 2 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu MALS (celiac trunk compression syndrome). 6 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/celiac-trunk-compression-syndrome/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu MALS (celiac trunk compression syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu MALS (celiac trunk compression syndrome)?">
-<strong>MALS (celiac trunk compression syndrome)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>MALS (celiac trunk compression syndrome)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „MALS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (6)
+
+### [Wieder stündliche Zugverbindungen zwischen Mals und Meran](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRzN3Mk51V2FmcnlsUmM2R3A0T213UXZNaFJ5YVNNU01GR2pCdWpSU3AzY0NBVGRLbkJPWVgzOXBFYW1SS0hpSWxFSDVqbmgxdk9LTzJJNDk2YUxTN1NHOHhsejRiZXVQY0xBbUFHQ29XSlFwbTVUcDRYWWh6WkN0V2hCSXhLeU1iN3I4NUVTNFUzNVFTSUI1UzZlU2Mzd1ZrV1YwcjliMHFCV2lJLWhKb2hnYy1sRXlydnI4MmE4TDA1VmttaWRqQW4zWTRGc0xXQnVBSTI3Z2RYYzVWMmdWSjQ2WU9ORnROR0HSAe8BQVVfeXFMTV9UNEw0S3ZCWjJ4b1BSVFBSN2k5TnltQWIxM2Y1NHRmV1VFRzBySHhBeHVTZUFnV0E4UlkxMGlEaVpYOTdGQ1Y1S1lqRVlCWmYwZFhIRUhORkZFQnhvRWdWZEtMbWZESmZmSzJzRDNZX2hscjA1TEc1ZHN0N0lnYXNyXy15dXZWRUR1b2RET0pUZWJBdXdJRG81VlVfY3BibUd4eUJTT3VqaXMxOU5fSFE2Y0hZbGtncFp6OHpkelgzMVRVVGFRLTNaUG9iTjBMU2w5ZGh0QUlUdjVYMVRibTJGbDVFaVVwTzNPclRJSkk?oc=5)
+
+2026-12-11
+
+Quelle: [RaiNews](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRzN3Mk51V2FmcnlsUmM2R3A0T213UXZNaFJ5YVNNU01GR2pCdWpSU3AzY0NBVGRLbkJPWVgzOXBFYW1SS0hpSWxFSDVqbmgxdk9LTzJJNDk2YUxTN1NHOHhsejRiZXVQY0xBbUFHQ29XSlFwbTVUcDRYWWh6WkN0V2hCSXhLeU1iN3I4NUVTNFUzNVFTSUI1UzZlU2Mzd1ZrV1YwcjliMHFCV2lJLWhKb2hnYy1sRXlydnI4MmE4TDA1VmttaWRqQW4zWTRGc0xXQnVBSTI3Z2RYYzVWMmdWSjQ2WU9ORnROR0HSAe8BQVVfeXFMTV9UNEw0S3ZCWjJ4b1BSVFBSN2k5TnltQWIxM2Y1NHRmV1VFRzBySHhBeHVTZUFnV0E4UlkxMGlEaVpYOTdGQ1Y1S1lqRVlCWmYwZFhIRUhORkZFQnhvRWdWZEtMbWZESmZmSzJzRDNZX2hscjA1TEc1ZHN0N0lnYXNyXy15dXZWRUR1b2RET0pUZWJBdXdJRG81VlVfY3BibUd4eUJTT3VqaXMxOU5fSFE2Y0hZbGtncFp6OHpkelgzMVRVVGFRLTNaUG9iTjBMU2w5ZGh0QUlUdjVYMVRibTJGbDVFaVVwTzNPclRJSkk?oc=5)
+
+---
+
+### [Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals - Südtirol News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkFrazBTWHZwV2U5bDI1VEFPemREZ3dtYXZyWHFuZmd2RjNJRHowcWNhRHBRZzZhYWZnUFJmY2RPUV9jMll4WTJBODVLZ1ZwUWt5Y3BWX01hLVEtNnVvSElPRmZFMFhQNHpGbUN5YzFzTVEzSlkycnRJcFhZNVA1b0lkd0gxTElSeHdsR0VXaDdKRUtoZTRWcHRHWU5mSWNl?oc=5)
+
+2026-12-11
+
+Quelle: [Südtirol News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkFrazBTWHZwV2U5bDI1VEFPemREZ3dtYXZyWHFuZmd2RjNJRHowcWNhRHBRZzZhYWZnUFJmY2RPUV9jMll4WTJBODVLZ1ZwUWt5Y3BWX01hLVEtNnVvSElPRmZFMFhQNHpGbUN5YzFzTVEzSlkycnRJcFhZNVA1b0lkd0gxTElSeHdsR0VXaDdKRUtoZTRWcHRHWU5mSWNl?oc=5)
+
+---
+
+### [Ab Sonntag wieder durchgehend von Mals nach Meran](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbktzSzJaTjJvbmxvWVp2azZJRjA0eU9sZFQyNVZBWWdESEZRajFhYVJib1NqZVE0Tnp3Yy1tYkIzTzRaVFhBR3luQjlEOElYV3I2WW5WaGVOczNfMy05WW04SUd6bVJ1MTM3eTNhNnRZT0xsdWJ1SDR0ekFlU2ktM1FkWmtMcHMwUV9wMTNvNmlaT0VF?oc=5)
+
+2026-12-11
+
+Quelle: [Unsertirol24](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbktzSzJaTjJvbmxvWVp2azZJRjA0eU9sZFQyNVZBWWdESEZRajFhYVJib1NqZVE0Tnp3Yy1tYkIzTzRaVFhBR3luQjlEOElYV3I2WW5WaGVOczNfMy05WW04SUd6bVJ1MTM3eTNhNnRZT0xsdWJ1SDR0ekFlU2ktM1FkWmtMcHMwUV9wMTNvNmlaT0VF?oc=5)
+
+---
+
+### [Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals | Alle News | News | Südtiroler Landesverwaltung - News | Südtiroler Landesverwaltung](https://news.google.com/rss/articles/CBMimAFBVV95cUxNei1GbkxjMWhLc2ZJZkxsWDhldEs1dUEwcm1hU0xabU5jOHhidFp2S0l1RkxzM1NRdmdTMzRublhRWU1zX2tTVWJ3R0tqMkw1NnVvb0xBZlhJcnhPX3RTc3N4NTdFYlV6SFR4Y1hNNGdTY250SmU2YmVDbXZ3T0d4VEhhOFp4dmw4bTJEb1M0aDNwdUhzR2ZZSg?oc=5)
+
+2026-12-11
+
+Quelle: [News | Südtiroler Landesverwaltung](https://news.google.com/rss/articles/CBMimAFBVV95cUxNei1GbkxjMWhLc2ZJZkxsWDhldEs1dUEwcm1hU0xabU5jOHhidFp2S0l1RkxzM1NRdmdTMzRublhRWU1zX2tTVWJ3R0tqMkw1NnVvb0xBZlhJcnhPX3RTc3N4NTdFYlV6SFR4Y1hNNGdTY250SmU2YmVDbXZ3T0d4VEhhOFp4dmw4bTJEb1M0aDNwdUhzR2ZZSg?oc=5)
+
+---
 
 ### [Linie 811: Busverbindung Mals-Müstair gesichert 2027](https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2dudDZjZW8wYUVBVnlWeEpiaGVlSk52QndoUExhQTIxQnY1RmtySkVhaXVGMFBPZGJyRW9nLWx0U3QyTDI5QzFRcUE0emVBSFpfbUJ1dXp4YnlmZGhfZFhTNFVKTllYTG01RWZ3c0ZFMVVMNkwtMnhoX1Z5bTIwaW9GdnBDUkN5QUpGeXpDQ0pQWnVy?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dorzolamidum. 7 vorhergesagte Indikationen."
 permalink: /news/dorzolamidum/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Dorzolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dorzolamidum?">
-<strong>Dorzolamidum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Dorzolamidum</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,23 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dorzolamidum mit d
 <li>diffuse alopecia areata</li>
 <li>congestive heart failure</li>
 <li>acute pulmonary heart disease</li>
-<li>respiratory failure</li>
+<li class="indication-matched">respiratory failure<span class="indication-tag">📰 Lungenversagen</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dorzolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (8)
+
+### [Akutes Lungenversagen: Was die Prognose verbessert - Ärzte Zeitung](https://news.google.com/rss/articles/CBMinwFBVV95cUxPenczcS1CZ3AtX2NnNktQeXJHUURCeWxDVHNtWGdQUnNGYndJSWJMclJpR2pPQk1VdjN4X0FTcXE4ZjU3QnAtbmRFU2w3Vl9PNm9JRHNhaW1ZN1N3RUFCLUkwMHF5TUxfTUpQQ2JGN3pIWFVEWHJvVFNreExyRXI5RDdCbmZNbkx2VjBuTXMyNks1VVZiS2pMcklfTVgxd00?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Lungenversagen</span>
+
+<span class="news-basis">Bezug: “Lungenversagen” → vorhergesagte Indikation „respiratory failure“ (L5)</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMinwFBVV95cUxPenczcS1CZ3AtX2NnNktQeXJHUURCeWxDVHNtWGdQUnNGYndJSWJMclJpR2pPQk1VdjN4X0FTcXE4ZjU3QnAtbmRFU2w3Vl9PNm9JRHNhaW1ZN1N3RUFCLUkwMHF5TUxfTUpQQ2JGN3pIWFVEWHJvVFNreExyRXI5RDdCbmZNbkx2VjBuTXMyNks1VVZiS2pMcklfTVgxd00?oc=5)
+
+---
 
 ### [ViaLase gibt positive Fünfjahresergebnisse der ersten klinischen Studie am Menschen zum neuartigen FLIGHT-Verfahren bei Glaukom bekannt - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5)
 

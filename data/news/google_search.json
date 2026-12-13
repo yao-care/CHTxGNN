@@ -1,538 +1,707 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-12T11:29:58.071263+00:00",
-  "count": 36,
+  "fetched_at": "2026-12-13T00:30:30.641599+00:00",
+  "count": 49,
   "queries": [
-    "SA-Block",
-    "SCAD",
-    "SCLC",
-    "SIV-Infektion",
-    "SSSS",
-    "Salmonelleninfektion",
-    "Salmonellenvergiftung",
-    "Salmonellose",
-    "Sanfilippo-Syndrom",
-    "Sarkoglykanopathie",
-    "Scheidenpilz",
-    "Scheidentrockenheit in den Wechseljahren",
-    "Scheie-Syndrom",
-    "Schenkelblock",
-    "Schilddrüsenhormonresistenz",
-    "Schilddrüsenüberfunktion",
-    "Schizoide Persönlichkeitsstörung",
-    "Schizophrenie",
-    "Schizotype Persönlichkeitsstörung",
-    "Schizotypische Persönlichkeitsstörung",
-    "Schlafkrankheit Narkolepsie",
-    "Schlafstörungen",
-    "Schlaganfallerkrankung",
-    "Schubförmig remittierende Multiple Sklerose",
-    "Schuppenflechte",
-    "Schwangerschaftsvergiftung",
-    "Schwannom",
-    "Schwere kongenitale Neutropenie",
-    "Schwere nicht-proliferative diabetische Retinopathie",
-    "Schwere nichtproliferative diabetische Retinopathie",
-    "Seborrhoische Dermatitis",
-    "Seborrhoische Keratose",
-    "Seborrhoisches Ekzem",
-    "Sehnenentzündung",
-    "Septische Arthritis",
-    "Septumdefekt",
-    "Seromukotympanon",
-    "Serpinopathie mit toxischer Serpin-Polymerisation",
-    "Sicca-Syndrom",
-    "Sichelzell-Beta-Thalassämie",
-    "Sick-Sinus-Syndrom",
-    "Simian-Immundefizienz-Virus-Infektion",
-    "Simian-Immundefizienzvirus-Infektion",
-    "Simiane Immundefizienzvirus-Infektion",
-    "Sinusknotenerkrankung",
-    "Sinusknotensyndrom",
-    "Sklerosierende Cholangitis",
-    "Solides pseudopapilläres Pankreaskarzinom",
-    "Soor",
-    "Soorösophagitis",
-    "Speiseröhrenerkrankung",
-    "Spezifische Entwicklungsstörung",
-    "Spinalkanalstenose der Lendenwirbelsäule",
-    "Spondylitis ankylosans",
-    "Sportherz",
-    "Sportlerherz",
-    "Staphylokokken-Pneumonie",
-    "Staphylokokken-bedingtes Syndrom der verbrühten Haut",
-    "Stauungsinsuffizienz",
-    "Steissbeinhypermobilität"
+    "Kälteurtikaria",
+    "Kümmell-Krankheit",
+    "Labyrinthitis",
+    "Langerhans-Zell-Histiozytose",
+    "Langerhanszell-Histiozytose",
+    "Laubry-Pezzi-Syndrom",
+    "Leberangiosarkom",
+    "Leberegelbefall",
+    "Leberinfarkt",
+    "Lebersarkom",
+    "Ledderhose-Krankheit",
+    "Leichtketten-Amyloidose",
+    "Lepra",
+    "Lesch-Nyhan-Syndrom",
+    "Leukoödem",
+    "Lewy-Body-Demenz",
+    "Lewy-Körper-Demenz",
+    "Lewy-Körperchen-Demenz",
+    "Linitis plastica",
+    "Linksschenkelblock",
+    "Liposarkom",
+    "Loch im Herzen",
+    "Long Covid",
+    "Long-Covid",
+    "Luftröhrenerkrankung",
+    "Luftröhrenverengung",
+    "Luminal-A-Brustkrebs",
+    "Luminal-B-Brustkrebs",
+    "Lungen-AV-Malformation",
+    "Lungenhamartom",
+    "Lungenversagen",
+    "Lyme-Borreliose",
+    "Lyme-Krankheit",
+    "Lymphangiektasie",
+    "Lymphangioleiomyomatose",
+    "Lymphangiomyom",
+    "Lymphogranuloma inguinale",
+    "MALS",
+    "MALT-Lymphom",
+    "MEN-Syndrom",
+    "MGUS",
+    "MPS I",
+    "Madurafuss",
+    "Magenadenokarzinom und proximale Magenpolyposis",
+    "Magendurchbruch",
+    "Magenerkrankung",
+    "Magengeschwür",
+    "Magenleiden",
+    "Makrothrombozytopenie mit Mitralklappeninsuffizienz",
+    "Malan-Syndrom",
+    "Malan-Überwuchssyndrom",
+    "Malaria tropica",
+    "Maligne hypertensive Nierenerkrankung",
+    "Maligner kutaner Granularzelltumor der Haut",
+    "Malignes Pleuramesotheliom",
+    "Mammärer Morbus Paget",
+    "Mantelzell-Lymphom",
+    "Mantelzelllymphom",
+    "Mastdarmentzündung",
+    "May-Thurner-Syndrom"
   ],
-  "failed": 0,
+  "failed": 4,
   "news": [
     {
-      "id": "4620be295e2c",
-      "title": "Durchbruch für die therapeutische Krebsimpfung beim malignen Melanom - Ärzte Zeitung",
-      "published": "2026-12-08T03:09:22+00:00",
-      "summary": "Durchbruch für die therapeutische Krebsimpfung beim malignen Melanom&nbsp;&nbsp;Ärzte Zeitung",
+      "id": "d25f8427beba",
+      "title": "Astrazeneca Aktie: Blutkrebs-Pipeline vor ASH - Börse Express",
+      "published": "2026-12-08T12:37:11+00:00",
+      "summary": "Astrazeneca Aktie: Blutkrebs-Pipeline vor ASH&nbsp;&nbsp;Börse Express",
       "sources": [
         {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObkptc21kWmxjekYxQlFLWTZiak1IUXk4eUdBcXFqQzRqQkFvcFR0Uk4yUGg2eXVkYjhQTV9xY2JLT2NSRzRfbEYzSkcyVGstQnFiY3JobWowSDktZTZQc0dxbEx6X29EcHRENnFzb2hmVkdWbjh3cW9mOUxTclFvLUR6TExfRDUxWGFyS3dlR1dvU3lUVVJnajNCbXF1WVF2dlNXczJnUGg2UnIySzFwNjlBV1lvdHZCelE?oc=5"
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTBvNExieUdoUTB2cDB3bzI5RkwzRUpUSWlZRVIySjBTamE4YjdXMkxKR0JvTzZ1WGpnajhqZzBud3B3NlFjcnllcy13eW05N3RwTm5Hd19rY1YtbEJ4NGxPanRuTkhEMFlSU2l3bXJVZTluVFhQVUhQTVBSY2JzeVJDTmtZZEhmbzFjc2VzSEY2WUlzamROMU9fSUQ?oc=5"
         }
       ],
-      "query": "SCLC"
+      "query": "Leichtketten-Amyloidose"
     },
     {
-      "id": "2933bb51d55c",
-      "title": "MOLOGEN-Aktie: Positive Studienergebnisse - Kaufempfehlung bestätigt! Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-07T07:46:25+00:00",
-      "summary": "MOLOGEN-Aktie: Positive Studienergebnisse - Kaufempfehlung bestätigt! Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "9f0c2192a332",
+      "title": "Dr. Quinn - Ärztin aus Leidenschaft - tele.at",
+      "published": "2026-12-12T10:54:08+00:00",
+      "summary": "Dr. Quinn - Ärztin aus Leidenschaft&nbsp;&nbsp;tele.at",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNy1ibVlFUHMwWVdoYlZ6Wlc5ZW5odE5IanhXSU51Z3ZNNkk5blZLNmdjR3lNT2V0X1ZIcm1FVmFQeml2U0VDd3h2SjNqMHV6RlphemRza0M3dnlBRjZiN1FFdXpUMmZodDMtSnJNdUE0OEl4amkydHRZM0pXcWNhdUFjM1RQdnZhUnhWQzg4aXBSdVRNWWlXaXRIU1dSRzRfdGJ0UVZ5amM4MWdqeTREWFhFdWtiQzBtdEhmR3pZVDdlNjlMWGNN?oc=5"
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPck1GNVpjdHloY2thWklzaXVrbURkUGpXYmJOWG45OU9FazZ2amlBT0hBZk9pWE0wTHdIbDNHVGpwRWV2cGZqbXJMbkJOeWxmRE5nV1Bqa2FORmNhRGViQXFtV2sxTE5OYmFLQUhUYW5fay1FUkx2TVl1U3dJTHpkSUFWZnNMTENiaXZpd2s5Uk12cERGRlZUcWRn?oc=5"
         }
       ],
-      "query": "SCLC"
+      "query": "Lepra"
     },
     {
-      "id": "577cd42b6711",
-      "title": "Roche: FDA bewilligt beschleunigtes Zulassungsverfahren für Tecentriq - Aktienanalyse - AktienCheck.de",
-      "published": "2026-12-06T18:44:03+00:00",
-      "summary": "Roche: FDA bewilligt beschleunigtes Zulassungsverfahren für Tecentriq - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
+      "id": "7ed58166e10e",
+      "title": "Robin Williams (†63): Sohn Zak spricht über Schicksalsschläge in der Familie - GALA.de",
+      "published": "2026-12-08T14:29:00+00:00",
+      "summary": "Robin Williams (†63): Sohn Zak spricht über Schicksalsschläge in der Familie&nbsp;&nbsp;GALA.de",
       "sources": [
         {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdC03a1pFYm91TkVDYkxPR0R5MTVpa2tPQ2piR0p6STQwc0VrZzZEakhWejFDbWdudmJzNW9rREt6cmVSc3dZTFVVRGNRRUstV2FzNVo5THpoNUZVQTlMZV96MmpJZEd4RDRCekFzT29vZVFMSEk5ejc5Q3NhZ1FGbXpzZnZMa0htbDU4ejhydWtINXJ4TlVDb01xMlhYaW9wWjdnNEw1OFdGeTdqVjl0ZXBLRm9GVkp1SU9DTVBkRThBSEpaRGw1QU9DRQ?oc=5"
+          "name": "GALA.de",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGR5cjFQTUxOemlNUzUzbmxVX2lVTkE0dGw5aWRLT01RSkdVcVMtQmZRU1hRc1JxdkZqNzYxR01nVDNYXzFwdzZndlcwMWZGTW10Qkd6NTZGMkgwVm5GbERnMTQ5QTJSdjFCYmdlMEpxZ0NfajMzWlB5WXBUUHZuQUdBZ2xUS1h2RjVJS2dYX2xtZzMwSDF3a05VdHVFUlhVdElhQV83ZmJZWm1tWXMtVlVObTdvV1B6?oc=5"
         }
       ],
-      "query": "SCLC"
+      "query": "Lewy-Körper-Demenz"
     },
     {
-      "id": "2746987701f1",
-      "title": "Denali Therapeutics-Aktie: Studie erreicht primären Endpunkt - ad-hoc-news.de",
-      "published": "2026-12-07T21:30:56+00:00",
-      "summary": "Denali Therapeutics-Aktie: Studie erreicht primären Endpunkt&nbsp;&nbsp;ad-hoc-news.de",
+      "id": "ba0a6bf1b879",
+      "title": "Marvel würdigt Sir Patrick Stewart bei einem Fan-Event in London kurz vor dem Kinostart von Avengers: Doomsday auf rührende Weise - IGN Deutschland",
+      "published": "2026-12-08T14:26:00+00:00",
+      "summary": "Marvel würdigt Sir Patrick Stewart bei einem Fan-Event in London kurz vor dem Kinostart von Avengers: Doomsday auf rührende Weise&nbsp;&nbsp;IGN Deutschland",
       "sources": [
         {
-          "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlpMZV9mOTVGdXByRTloaGNVanNiUDFKOUdRcS1INlA2eEFFLVZuWmYtUjdzdVdoXzh2Wll0bTgxWlAySVJPeVBoakxsSktGX082ZmhGU3dLc3dLMVBwMWlZM01meGRlY01nc2R5TE5lVzEtaUV4dnZoRExWbU9PLThjOWlyX1hLLVhvRnRyd05LdTZuODhNaXJfdkVmMjl1U1l1R29zT1Q2NEpHOWlQVDJBbTgxdFVfVU5vbzJta24?oc=5"
+          "name": "IGN Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNnhyOXdHS0x1R09EbEZJeU85TGpZQzlDTV9HR0xSN24wRk0tZVkzdE9YMDAwbjlQQjFqOGZicndzbzQyc2VSd3Z6ZmRnZnQ3TmxYTUU0Zl9kaVg0RlZicFZoN1l2SHd5S0ttOG9NN3g4cjA0U2gzVWNxbGJNMlNnMVNYT3gyYmJWcXhPaDZLN1MxenIxLWVJNDVCanJuOUg1QnQ5d2tYWWxlSHpNSHZGQlJJelNzSHo0Z2UtNk5NLTNmYmtOUW9kTldlcDNpR2lhamNsSnhFUjYyc2ox?oc=5"
         }
       ],
-      "query": "Sanfilippo-Syndrom"
+      "query": "Lewy-Körper-Demenz"
     },
     {
-      "id": "03c9beb38b8d",
-      "title": "«Julias Leben ist lebenswert» – Eltern kämpfen um Therapie - Beobachter",
-      "published": "2026-12-06T04:00:00+00:00",
-      "summary": "«Julias Leben ist lebenswert» – Eltern kämpfen um Therapie&nbsp;&nbsp;Beobachter",
+      "id": "ed1ab4986744",
+      "title": "Gesundheit: Wie wird eine Demenz-Diagnose gestellt? - STERN.de",
+      "published": "2026-12-11T02:22:04+00:00",
+      "summary": "Gesundheit: Wie wird eine Demenz-Diagnose gestellt?&nbsp;&nbsp;STERN.de",
       "sources": [
         {
-          "name": "Beobachter",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU054alRJb2NNZTlOSlE0REFTaV9CMlk5ZFVuOWEtOUg2Z3BMV2cwTzBlaWs1UFp4TFhXNWc0N2o0T1JzdGtvTEotUDBqbk9IMURUVEhfTFZlVG5kUWJpRlhpTm5QcTduYnpqSU9VN1djNWRRM2YwZ2JwSExJelJqd1hEWEwzMnZlZk5IQVIwU3gwcVA2U3pubHM0cHJFU3RHdlBFMDFfMW9jZXBKU293cGQ1OWQxN0U4eWd2VHhiRTlROFRjcjk3NFI1NjNadw?oc=5"
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5"
         }
       ],
-      "query": "Sanfilippo-Syndrom"
+      "query": "Lewy-Körperchen-Demenz"
     },
     {
-      "id": "eed57c7f10f1",
-      "title": "Nach Zwangsräumung: Vater kommt in Psychiatrie – „Freie Familie“ gibt Kampf ums Haus auf - WELT",
-      "published": "2026-12-12T10:46:04+00:00",
-      "summary": "Nach Zwangsräumung: Vater kommt in Psychiatrie – „Freie Familie“ gibt Kampf ums Haus auf&nbsp;&nbsp;WELT",
+      "id": "2eae4638b279",
+      "title": "Kann man im Exil ankommen? - Kaput Mag",
+      "published": "2026-12-10T15:29:15+00:00",
+      "summary": "Kann man im Exil ankommen?&nbsp;&nbsp;Kaput Mag",
       "sources": [
         {
-          "name": "WELT",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSWpjY2RQY1Nuc2N0dDVsLW1UR3hDLXhDWjJsdWN5RVNkdDMtYWdSMVRKNFJLbGg3VkhVeFpDdDhGN3VQUEx1Z3hKQTQyazV0RmRtbWNiTlllRkdsV1IxUm9fQVgzTjVZLXBHd0hKMUF3V3FUbnlNWkx2ZmJ2WVl4M3ZiV25HZUdFOW1oRjU5anV0aTg3UjJxaXF2OXFjcVlQVlJBNzFxRWJvbi1mRUNVdXR1WnNEdmQ2NzgzQ3ozSFFZcjFrYWJVdE1kM05YT202NkhzcVdDUmFYNDM5WVVudk8wQnRCUXZP?oc=5"
+          "name": "Kaput Mag",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsS3pnbnpEZ2pZUHFxRG9vbUNjZGE1cEdoaE42VmtmTUhkZFJfN0hydVJocWFPZ2dHSExxbjl5WThyaTNmSmZRVWxkU3JlNm5jRnZZSzNjeUJYdmZzSXpXUVRTQmZjbE1QUExJ?oc=5"
         }
       ],
-      "query": "Schizophrenie"
+      "query": "Loch im Herzen"
     },
     {
-      "id": "0800660a2c69",
-      "title": "„White House Farm Murders“: Die wahre Geschichte hinter dem Fall Jeremy Bamber - JustWatch",
-      "published": "2026-12-11T15:58:23+00:00",
-      "summary": "„White House Farm Murders“: Die wahre Geschichte hinter dem Fall Jeremy Bamber&nbsp;&nbsp;JustWatch",
+      "id": "02c9836d38ca",
+      "title": "NASA: Erste Bilder des Roman-Teleskops aus dem All - Reporteri.net",
+      "published": "2026-12-08T09:52:25+00:00",
+      "summary": "NASA: Erste Bilder des Roman-Teleskops aus dem All&nbsp;&nbsp;Reporteri.net",
       "sources": [
         {
-          "name": "JustWatch",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kUW1lRE9hSzNsQXhmYjZqLW9nQnBuTVVPMWM3MXZGRlpsQ3cyNHVTYms1aHFLaVdHRmVfQWM4bE5CVjl2cEI2WUROZWdGWnowOEtTd2hkUEMtOTU1UHFpVDQzcUdKWk01U3FqV0tmd1c3ejAtcTJ1cUhKTlg4QQ?oc=5"
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GR09kam9CMnFmUVk4Vmp1YmdyanBIMVJKWW1VV2cwc1NpQ0poRWV6TThYdmE2bXVCamxzMFdqeG1YTUx0V2xBazJjeFVaY0l1ZVBtelJwdUR4cjNYSlNQS0JLbFB2dDVRdHV3eXdmSXpSWUQxVXFCSkNEVC05dw?oc=5"
         }
       ],
-      "query": "Schizophrenie"
+      "query": "Loch im Herzen"
     },
     {
-      "id": "3e6e7e5a39e4",
-      "title": "Das letzte Wort hat auch heuer der Mann - Frankfurter Rundschau",
-      "published": "2026-12-11T15:09:42+00:00",
-      "summary": "Das letzte Wort hat auch heuer der Mann&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORHFBTEFjTkRNY3JSSWlaQ192WWZtWmhtVEk2LWltMlQyZGF3V1FQbk9lRlQzT3l6UklsTW9sUDNPTmpxNTctNFdwQXdtVU1uQW4zNGtjaVAxRzhFNENSN0RWd3JPUUFXVWotUUZEZFVWSU9mSXFiYUlkZVlsclE3cTlZNjVaTk10TGtDX3E1cWJsS3pmMnFyLXFfN0Z3SUZwV21URFFaMm1aTWNzY1E?oc=5"
-        }
-      ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "5cb8af64748d",
-      "title": "Das weiße Rauschen im Cineplex Goslar - www.cineplex.de",
-      "published": "2026-12-11T14:34:50+00:00",
-      "summary": "Das weiße Rauschen im Cineplex Goslar&nbsp;&nbsp;www.cineplex.de",
-      "sources": [
-        {
-          "name": "www.cineplex.de",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RTUlOa3hodmNyMWQ4bVFGM2ZSdVUzcVQ0NlpZa280S1Z5Y2ZBZFpFVG1sRWd2c1dtLXBuRlFnMDV3eERkaTU0M2xEMkhGU0FsYTlPVm9sYWJwU1pIRTFBN3ZLUkV5YnZwTTFWcUxKb3RzVlh3Tm9DZGJaLWhEUlk?oc=5"
-        }
-      ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "f3c1e3603b98",
-      "title": "Nach Überfall in Elz: Tankstellenräuber muss drei Jahre ins Gefängnis - Mittelhessen",
-      "published": "2026-12-11T14:00:00+00:00",
-      "summary": "Nach Überfall in Elz: Tankstellenräuber muss drei Jahre ins Gefängnis&nbsp;&nbsp;Mittelhessen",
-      "sources": [
-        {
-          "name": "Mittelhessen",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLXhNbl83NW1JbWMwb3JMYUVQWFhKeWNMLUd1MzJxemlmUkotSGE0NUpycmJoMlV6U0dWQXpyalI3UlgxNExvY3FwY3dzVWd3SVR6b1FTbV9BV183MTEyZHFrNHZuaTFwR1VHTkNmUlQxeGpZbFg3ZUNzZ1VzOXFPMUVSYnpvRmw2SmZ2b2xOaTBSNU9fLXJGZWNlM1hYcE9tZm96ZzRNQjduWEdJNFpINjd6bmp2UktCLXRiQ3k1R0VBU0drbTdIbUd3YVR0U1g4WjdEWnRvSmFubWtBVWF6VURJSXY2aG1xMkY4?oc=5"
-        }
-      ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "d46a0416953a",
-      "title": "Newron erwartet Resultate ihrer zweiten Phase-III-Studie erst für das dritte Quartal 2027 - Finanz und Wirtschaft",
-      "published": "2026-12-10T17:21:50+00:00",
-      "summary": "Newron erwartet Resultate ihrer zweiten Phase-III-Studie erst für das dritte Quartal 2027&nbsp;&nbsp;Finanz und Wirtschaft",
-      "sources": [
-        {
-          "name": "Finanz und Wirtschaft",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWZ0d1VKa3VGbEhnQU9vMFVOcF9FbnUwdDZIYV9XZ3Z3WmIyUjJMWTBpMi1VeXYyUVExMk1JX05ZOWNKQVQ2blF3NWl4RkxEdnVhNlRlUG91TzdnNXZCS29Nc0lPeGdrWU9sMDl1S193MWw5Y0xvMmtXaDYzNUNJZ1pnYWpaRlJ5NEdVWXFrS3BFTHdtSmdqYmpUM24zWlk?oc=5"
-        }
-      ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "45620d0bf15c",
-      "title": "Mutter mit Hantel erschlagen: Tochter muss in Psychiatrie - Westdeutsche Zeitung",
-      "published": "2026-12-10T14:12:00+00:00",
-      "summary": "Mutter mit Hantel erschlagen: Tochter muss in Psychiatrie&nbsp;&nbsp;Westdeutsche Zeitung",
-      "sources": [
-        {
-          "name": "Westdeutsche Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQREx4bUZPNS16QUt1NTFCWGY0U3hoNjdlcUpFUG9vTHNoNEYzV2lzMEFsWjBUYkhET3BETWt1WmNiUG1fbklqdTAwVlVkU0s1ZEJHVllucFhILVp3MW9xdU9kLVhtVExndm9yaFVLY1huRFlZaE8yZi1SOXJ0cWV3MTUyNjBGaUJCTkFycXpLcUd1WmRYZW93?oc=5"
-        }
-      ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "fa66bd309a14",
-      "title": "Rada Trajković zur Wahl eines Vertreters: Hat die BIA ihre „Schläfer“ rechtzeitig in der Studentenbewegung platziert? - KoSSev",
-      "published": "2026-12-09T11:45:27+00:00",
-      "summary": "Rada Trajković zur Wahl eines Vertreters: Hat die BIA ihre „Schläfer“ rechtzeitig in der Studentenbewegung platziert?&nbsp;&nbsp;KoSSev",
-      "sources": [
-        {
-          "name": "KoSSev",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUXMyT3g5cHpVSzU3bVJJRXhOaVNqeVVCUzdmY3VZUXk0eFdnTTN3Ukc3QTRxb19nTTMySUlDanc5RDVIQUdmWWZWNEJrNlp4RjR3WDBiNEdGUkMxTXVqSGR2QVBmNUxtWEpvZEdlYW40a0l3TmlsdGotVHdlcE1XdzZXVVFvUzFnclFXdjZraHBlUVpqbnQ0R0habVBoY0doR2ZrOGUtSnZBM2t1Q01HZmtHVE1RdmdVUjRDQkJhdw?oc=5"
-        }
-      ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "f20c6c8f57fe",
-      "title": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer - Pharmazeutische Zeitung",
-      "published": "2026-12-09T09:30:00+00:00",
-      "summary": "Xanomelin/Trospiumchlorid: Neuer Ansatz gegen Halluzinationen und Wahn bei Alzheimer&nbsp;&nbsp;Pharmazeutische Zeitung",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNGVVZ0WUJndlhGaWlBcFdIcmdWV2hkM2xteVZqaTRheDRoZ1R0NjNyYzVQRHZJVzFwZFhTYlRSZFJLWnFOVjdYWHZWaEp0dU1IWXJNUlJFRXRLc2VpWWx4MUtuUDJ0QW15OWJ2Z0FMVXdoMG12SG5sMGl6UUtMOUdhNTljTmhRM3lvLXpyYWxYTHNpXzFjRkpyZU9fOGE0UWJNU2wxYw?oc=5"
-        }
-      ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "68d8b8983b41",
-      "title": "Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan - Informat.ro",
-      "published": "2026-12-09T05:33:11+00:00",
-      "summary": "Bolojan beschuldigt die PSD der politischen Schizophrenie / Wenn die PSD auf etwas Schwieriges stößt, läuft sie davon. Das hat sie bisher jedes Mal getan&nbsp;&nbsp;Informat.ro",
-      "sources": [
-        {
-          "name": "Informat.ro",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2F2eGVPLVlUclBiSXotdGlVc2x1X3N2VTIwNHRUSklyNFRrZGh2ODhES05GcVZJNEktN1BSallVQmFPdFZjN0t3dmVNUnZsRDBHdV9VNWtKdHhVaFRoZEZZU0txMHZHNFVRRFpOd2xjLVh5QTBsV0tya3BoUmI0ejBudFptZTdSVzRtdThuWVQ1S3BvUlFKMXhPblNxTk5aRFBtV2hMeE1yRTRFM1Y3cg?oc=5"
-        }
-      ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "e478357e48d0",
-      "title": "Vitamin D und B-Vitamine: Liegt der Schlüssel zu gesundem Schlaf im Darm? - Report24",
-      "published": "2026-12-11T16:00:00+00:00",
-      "summary": "Vitamin D und B-Vitamine: Liegt der Schlüssel zu gesundem Schlaf im Darm?&nbsp;&nbsp;Report24",
-      "sources": [
-        {
-          "name": "Report24",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGFweGRzN1hPbE5PNU56MWJtRzhZRXl0dHNGbUVrZ3I2NE5DMHJYdE5lS0hXZFpKQWR4Tm5SS1hucWtaZUFJY25yRUxpektfUXg4azVFQ012TWNjOU8yY2pqUVJURGk1YXRtTE5GdGx3QzBDUU5qdHZHS1lKWGEtR3RtRkFkMW9fWlh1dVl0anJuTk05WXZybTlBYw?oc=5"
-        }
-      ],
-      "query": "Schlafstörungen"
-    },
-    {
-      "id": "deb51a878cd0",
-      "title": "Schlafstörungen im Ostalbkreis: Darum ist Beratung so wichtig - Schwäbische Post",
-      "published": "2026-12-11T15:44:00+00:00",
-      "summary": "Schlafstörungen im Ostalbkreis: Darum ist Beratung so wichtig&nbsp;&nbsp;Schwäbische Post",
-      "sources": [
-        {
-          "name": "Schwäbische Post",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblFla0Z0bmtMMFVzbU5sZjVkN1hrMkZocUR3MnhhQlktQS1ueFJHcjQzbFlvQms1bGEtd2VwMF9UQTVQQVlvbnBIeWR1d3lkQkk0TVZVaEhBVnExUDIzaTJuQXBuSTF6cXdPU1NraFBpOVBVU1pyTmZGNjRqaE1xRHl4ZFFFMHhXaU5mTHpmREJPU1h3Q1RKZEgzSkpUY1RtekdxbERXZFV5X0hoeEtFbm8ySWVxNFU3SE9Lc3AwMXBQT2JzX3c?oc=5"
-        }
-      ],
-      "query": "Schlafstörungen"
-    },
-    {
-      "id": "8f600ac456fe",
-      "title": "Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen - der Freitag",
-      "published": "2026-12-10T16:37:00+00:00",
-      "summary": "Handy im Nachtmodus? Bringt nichts. Diese 4 Tipps helfen gegen Schlafstörungen&nbsp;&nbsp;der Freitag",
-      "sources": [
-        {
-          "name": "der Freitag",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDZ4bWpmRVhvZnIzVHZiTHJITG1IVHM5X0cxQUtVN2FocVRLR0ktekptODRNZ0VKY0VrV3hJMTlMbWJWNDVWenpCTXpJSndOQ1g4bzhPLVNQTFc1RTJVT2ZKbzJjemV4VV8zYUdMVE43T0ZyRVhXME1rTHJFN3JaTVBuMUIzalF0UGlCSUw2ZFh1SmNlMXhOZmI4NklLMXBXRzNsNnBSNkxxOE5BRllqSF9wZjNIMklZdURn?oc=5"
-        }
-      ],
-      "query": "Schlafstörungen"
-    },
-    {
-      "id": "4fb5456746fb",
-      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie - medonline",
-      "published": "2026-12-10T15:25:00+00:00",
-      "summary": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie&nbsp;&nbsp;medonline",
-      "sources": [
-        {
-          "name": "medonline",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
-        }
-      ],
-      "query": "Schlafstörungen"
-    },
-    {
-      "id": "8d1f74dff19c",
-      "title": "Perimenopause: Erste Symptome oft vor unregelmäßiger Blutung - Dosya Haber",
-      "published": "2026-12-09T20:48:00+00:00",
-      "summary": "Perimenopause: Erste Symptome oft vor unregelmäßiger Blutung&nbsp;&nbsp;Dosya Haber",
-      "sources": [
-        {
-          "name": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb1dFaTlING1LVDBWVFREb1ZtUHpiekJXRUkwbC00Mmx4ZktRX0VPZVZ2ODlzdlp6Rl9YZDdxNGlhdXRjS2dlRU9sUl95dkZDZG40U3pxckp5Q3lxZjA2OHFZUV90WE5MOGo1SlNkX1RseTlPUk9IUFEzdHlPT3RQdkU5MWVOU05FVk5idEVxSHhxS1VjbWU2U2tyZFJmYTBsLWdhZWdsTQ?oc=5"
-        }
-      ],
-      "query": "Schlafstörungen"
-    },
-    {
-      "id": "cb80fb1a7909",
-      "title": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht. - Vietnam.vn",
-      "published": "2026-12-09T18:10:01+00:00",
-      "summary": "Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f54864fd8d7d",
+      "title": "Das Weltraumteleskop der NASA liefert atemberaubende Bilder aus dem Universum. - Vietnam.vn",
+      "published": "2026-12-08T06:46:04+00:00",
+      "summary": "Das Weltraumteleskop der NASA liefert atemberaubende Bilder aus dem Universum.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUWU2U3pFRUNXZTdZbmtUS1ZReGptc1pENm43dTFKSjJ4TzJLdzJyQ0ZoM29iUXpSV2FKU09uY0dpWkdnM1gxaXdDZjVqOWtVR1dnWEsyak1yNXdFLWZUdHVTMWVrd245eEloampKUU9wOFJHYTRuM2ZnWDhOMVdVSVRkNmN6ZXZzSEhGSlJ6bmFLTll0MmZuWXEzQQ?oc=5"
         }
       ],
-      "query": "Schlafstörungen"
+      "query": "Loch im Herzen"
     },
     {
-      "id": "a4bbdd1885f8",
-      "title": "CK*Leben: Vergeben, auch sich selbst zuliebe - Cashkurs.com",
-      "published": "2026-12-09T13:39:16+00:00",
-      "summary": "CK*Leben: Vergeben, auch sich selbst zuliebe&nbsp;&nbsp;Cashkurs.com",
+      "id": "6e2beb6d6c0a",
+      "title": "Novo Nordisk Aktie: In den Wechseljahren purzelt das Gewicht - Finanztrends",
+      "published": "2026-12-12T18:11:14+00:00",
+      "summary": "Novo Nordisk Aktie: In den Wechseljahren purzelt das Gewicht&nbsp;&nbsp;Finanztrends",
       "sources": [
         {
-          "name": "Cashkurs.com",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdU5KdDBvZXczWlVfd1Eybk9oa0lPLVhXR2MyRzR2NDJ6dTR2YXRzSkxuTDVTMXFMNWxUU2ZNUWxjYlFYNkp0dGwxQWpvX2pzUUpoWk5QOUFudS1NZEgxdG1zWC1WaWlTems4TWlkQ1B6VW1ta0Z2bUxLOGRYOFpmZGI2NmotZnNaaTloV2RLRTdsbEotbXpHOFdQYnk0d2lnSkhB?oc=5"
+          "name": "Finanztrends",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmZSbDhIUU1zaTBuMF9aNE50S2VLV2sxNlJBZEhTcHQzU2F4Zkk4Y0t6VVZGZlZObnJYYldyb29hOGZ4S2pDR3NtMk8zaFIwU1dtMERxdGJGNTg0RVdtWHFDalJkbVBjR3JkRl9CelVkWDZVSmpaaTRUMDNFdlA3aWlkeERJa3BFRzhkNUJB?oc=5"
         }
       ],
-      "query": "Schlafstörungen"
+      "query": "Long Covid"
     },
     {
-      "id": "3dab21304e01",
-      "title": "Insomnie: \"Schlaf kommt, wenn man aufhört, ihn zu wollen\" - medonline",
-      "published": "2026-12-09T05:18:00+00:00",
-      "summary": "Insomnie: \"Schlaf kommt, wenn man aufhört, ihn zu wollen\"&nbsp;&nbsp;medonline",
+      "id": "1e043332ea18",
+      "title": "Novo Nordisk Aktie: NIH will Semaglutid bei Long Covid prüfen - Finanztrends",
+      "published": "2026-12-12T08:58:09+00:00",
+      "summary": "Novo Nordisk Aktie: NIH will Semaglutid bei Long Covid prüfen&nbsp;&nbsp;Finanztrends",
       "sources": [
         {
-          "name": "medonline",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWxTV21OODhGMDlBQTAzNG1pY1lXY1UzVDJYQjg2QmtESFBlMmwwWlM0TDBuWjNPcnNhek1DSk9HY3lkenBXZjZjNUZHeTNZVDlYcXdlaVhReUdLSWNnenZOV3pEY1gwZ1F6eWFXdG5JUW9lOE0xdjFkRWI3T1NjXw?oc=5"
+          "name": "Finanztrends",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjV1UGNMWXpPa0txWC1RMGl0MmdvNGRVa0RNQlViRWZwUkhJUDBvcGVGYTI0R2VGVTNNZ2x2eFVvRU1NUzB2Wk1pSG9PUVoyMkJub3FVYUUwYmVmRWJsNExkMDVma25uR0d5ZmRRQzdBQTVKcjZlZmZ1V285M3ZWYWJrZ2Fqd0RiNzhkV25SZjhzU2x5V2JFYTk2cw?oc=5"
         }
       ],
-      "query": "Schlafstörungen"
+      "query": "Long Covid"
     },
     {
-      "id": "837e087d31bc",
-      "title": "Weihnachtszauber vor der Kamera: ARD-Filmcrew dreht derzeit in Bernau - Bernau LIVE",
-      "published": "2026-12-08T14:53:41+00:00",
-      "summary": "Weihnachtszauber vor der Kamera: ARD-Filmcrew dreht derzeit in Bernau&nbsp;&nbsp;Bernau LIVE",
-      "sources": [
-        {
-          "name": "Bernau LIVE",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUo4UnVnbXpuYV9MV1J6TGpFNEV4b0VhYXZLdXdiT0VMSWZRX1czUHZRaXhQenJMYXFaSUZlZFVXU0UwZXNnOEotWUh4R1NIY2JnN1ZBVXcwVGVRTFlmYU41X1FSTUczRzhuNTFBbzZ1bURfNnM1bE5BdEZITHBWdkpyRVk1WWVudGJnbG5oTkNhVVFjbm8yZzJGWGpwTldo?oc=5"
-        }
-      ],
-      "query": "Schlafstörungen"
-    },
-    {
-      "id": "76e17a3ec725",
-      "title": "14 Festnahmen in Frankreich wegen Missbrauchs via Internet - Der Standard",
-      "published": "2026-12-08T14:35:00+00:00",
-      "summary": "14 Festnahmen in Frankreich wegen Missbrauchs via Internet&nbsp;&nbsp;Der Standard",
-      "sources": [
-        {
-          "name": "Der Standard",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMFBPU1NvUzltWnBFYVJNc3RPWDAwNmhJc0Y4RVotR0RVSnl3T0N6R3BiLXdSMG9VaExIanBrdXJiTHY2NUlBWUkwaWZZaFpGMk41ZFF3dkJmYVhQQXZZamVIazhWM1RpNHBRLWJMMWF4bFkwbzVwR3k5aS1TMEVINmp0WkVrVVNVdFhCUzhCTmFrU0JidHVvRUg2LXZCczVWWXZQTk41YjU?oc=5"
-        }
-      ],
-      "query": "Schlafstörungen"
-    },
-    {
-      "id": "e8c5d09e7599",
-      "title": "Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen - WELT",
-      "published": "2026-12-11T09:13:50+00:00",
-      "summary": "Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen&nbsp;&nbsp;WELT",
-      "sources": [
-        {
-          "name": "WELT",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5"
-        }
-      ],
-      "query": "Schuppenflechte"
-    },
-    {
-      "id": "a069ed4c62b0",
-      "title": "Immunzellen warten in Talgdrüsen auf den nächsten Neurodermitis-Schub - Forschung und Wissen",
-      "published": "2026-12-11T07:03:04+00:00",
-      "summary": "Immunzellen warten in Talgdrüsen auf den nächsten Neurodermitis-Schub&nbsp;&nbsp;Forschung und Wissen",
-      "sources": [
-        {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTlc3c0tjS1piSXNkZ1BnY2ZSNUtXLWc2bDlpMVNHbW9yQnRmNWFvNENVbURjTkFETmFNX05RUFp5a0ZUd09ETUMwdmYyYTdDTVpuNGkwaGpiUktDYnNmR25tZ0dLUUVIZzBQQWQwVU1keWk1Yk40M19vUkVpXy0zSnc2bEplZVRBMHpuX2tZNDJHR1hOdmlPVVRpQ2NzWldWbDdpZ3BuUTJnNUdKQk1GUlFKZ2FyTVBtT1ZJMVhxNDB6VDVlLXB4MWhDWEpEUHN5bTdZ?oc=5"
-        }
-      ],
-      "query": "Schuppenflechte"
-    },
-    {
-      "id": "94b5eb6e53ac",
-      "title": "Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist - WP | Westfalenpost",
-      "published": "2026-12-09T15:00:00+00:00",
-      "summary": "Balneophototherapie gegen Schuppenflechte - was in Arnsberg möglich ist&nbsp;&nbsp;WP | Westfalenpost",
-      "sources": [
-        {
-          "name": "WP | Westfalenpost",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2ZLNnA3LW1nXzd3TE1aMFlLcjRZT1AyQUFwLWZrOHcwd2xuWXJRNk1HOXV1UlY5U0JFZU1GaVZUcUgyN3Y5YU9IeG94M1JfbEI0UEZza2U3TlFmSkQ1eHZzZG9PLUM1dXFoNWU0VVhwY3NSLUEzX2JFcTk1YlhaTlhUbEczRlNSa0t1czBhUWZoa3JGVFZRdXMxZENIMFJudElyMmJyR2Jab3ltd3d6NF9CZzFSNVdzdWs5VXBuN1pOVEZqNkE?oc=5"
-        }
-      ],
-      "query": "Schuppenflechte"
-    },
-    {
-      "id": "d25c72dd967f",
-      "title": "Neue SHG Schuppenflechte und Neurodermitis - Nordkurier",
-      "published": "2026-12-08T16:16:00+00:00",
-      "summary": "Neue SHG Schuppenflechte und Neurodermitis&nbsp;&nbsp;Nordkurier",
-      "sources": [
-        {
-          "name": "Nordkurier",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUQ3MkRvYklBQjczYXJZdkFKS01LcW9PQ0JGM1Vva3RPUWVDUU1yQ0tmYWw1TkdWM0Zhc04yQkgzQTJwQnlLb01fODJFQlJXZy1ZRW52cWRtNzhyMlVXdHRxYWJDMXN1c3hwdUZsMjluLVMzbHJoc0d2VHFDTnFFd1N1THE4aFp6Uk1CT0FibWNiWjdkX29TZE9ONFp5ZFFDenVz?oc=5"
-        }
-      ],
-      "query": "Schuppenflechte"
-    },
-    {
-      "id": "1480cb2c0e64",
-      "title": "Johnson & Johnson: Umsatzwachstum bis 2032 - trend.at",
-      "published": "2026-12-08T16:12:00+00:00",
-      "summary": "Johnson & Johnson: Umsatzwachstum bis 2032&nbsp;&nbsp;trend.at",
-      "sources": [
-        {
-          "name": "trend.at",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcU9OM1Iza0pXcW81czNVeV9kWXRhdWI2aG01cVNvaDFmaDY1TVJkOEFOT3RoS2FpVlZvSElJTFJEaUVjVGJWTnN5ZTJ0azVGTFlZQV8zaVFGSDdEcnNKOXBDeWczblRLYnlQRFRURlpFN1l6MTk3VGxVQ1hELThFVVozVQ?oc=5"
-        }
-      ],
-      "query": "Schuppenflechte"
-    },
-    {
-      "id": "25b4db42af97",
-      "title": "Nagelpilz, Hautkrebs oder harmlos? Was Schweizer Fachleute zu Jensen Huangs dunklen Nägeln sagen - 20 Minuten",
-      "published": "2026-12-08T15:04:13+00:00",
-      "summary": "Nagelpilz, Hautkrebs oder harmlos? Was Schweizer Fachleute zu Jensen Huangs dunklen Nägeln sagen&nbsp;&nbsp;20 Minuten",
-      "sources": [
-        {
-          "name": "20 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS1lrNmQ0VkRsb05fR2h5azVDTGd0VnAwc0RHQWtHTUhfbmxRYWJqYjFZWXhqNXh4Tnh4RVBZM0ZCcWJMMURCY19Cc3liN2RCOFBTLWtfN0pSazJxX2JIRkZtTmNHdzNQVEZiU2twWjRsTTdnQndkRzhwOEs5NWRTU1F3Zk96aHZCa1Q2RWN5MTdydllnaVg3X0Z3Z1J6YjViR0pNVndMSWh6enV1MzZ5NQ?oc=5"
-        }
-      ],
-      "query": "Schuppenflechte"
-    },
-    {
-      "id": "8fc155c7e0bd",
-      "title": "Incyte interessant - AktienCheck.de",
-      "published": "2026-12-07T19:51:18+00:00",
-      "summary": "Incyte interessant&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwNlV3MEJ4bkJOSWxYTGoxT1JkV1lnaE14VXpmYzRaanVXcGhVSHBIZnhpQkJCREdUTmQwejBET2dXQ2c4MVdaODBPNEFXZkJTMW42U3kyUjR4NnJIWW9FSjdhX1RlMkM1SmhmV2U2NkYtZVNr?oc=5"
-        }
-      ],
-      "query": "Schuppenflechte"
-    },
-    {
-      "id": "a210665645b5",
-      "title": "KGV 11 und Lizenz zum Wachsen: Einstiegschance bei dieser Aktie - Börse Online",
-      "published": "2026-12-07T16:00:00+00:00",
-      "summary": "KGV 11 und Lizenz zum Wachsen: Einstiegschance bei dieser Aktie&nbsp;&nbsp;Börse Online",
-      "sources": [
-        {
-          "name": "Börse Online",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMG9Yb0FwLTY4SXU3QzVQa0xleE1jdGIzdjdvdU00amgyTzVHRGllNGp5bVBCYXBpYVd1bzhGX2otNFc4WXhVcnBtMTJZdElTMEtBUDZJNEVTbzZGNlV1X0FsWUVsQ21KOEpYZ0c4Wmp1ZnBENmg5ckY3MUd3RlBPRGhsVFZkbWRqMXFzSzF2WnRPc1BWSUpZR1d4dDlreVVVR1B4eVY5RGZvTTE3bDhsblhqanhSbUc5My1HS0dsai1XQQ?oc=5"
-        }
-      ],
-      "query": "Schuppenflechte"
-    },
-    {
-      "id": "cf99ad486275",
-      "title": "Takeda-Aktie: FDA prüft Zasocitinib gegen Schuppenflechte - ad-hoc-news.de",
-      "published": "2026-12-07T15:37:23+00:00",
-      "summary": "Takeda-Aktie: FDA prüft Zasocitinib gegen Schuppenflechte&nbsp;&nbsp;ad-hoc-news.de",
+      "id": "b3aa47293e9a",
+      "title": "Novo Nordisk Taps Semaglutide for Long Covid Trial as UK Research Bet and Danish Pill Rollout Take S - ad-hoc-news.de",
+      "published": "2026-12-12T08:22:45+00:00",
+      "summary": "Novo Nordisk Taps Semaglutide for Long Covid Trial as UK Research Bet and Danish Pill Rollout Take S&nbsp;&nbsp;ad-hoc-news.de",
       "sources": [
         {
           "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSkdFNXRid3JrT3pDTlFTM2xkWkllUm03amJkanJ1QlU2Mi00LWFkLU9TcU0tMmlDTHdIU3g2Y2ZhMFB3U0FtNXRGRzc4SG1KQXJaRmRkMENOazN6TEN3dndPVFR6QW5BNkhUWW9mR0xKb29oMmlXSjhZS3kwUGhJdUMyNXZBblFVLW5jWUxDSFhXXzlBeDFEODlIaDJaTDRxU3B5c1hGa3VQdE9mcWk1ZDhUajN0MjVhNFU5MA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWHluMEFaWHFiTVBZMUpXQW55SEttNVBLaDdnTmUxYk5CUGNVRGgzWjAxLVRyN3VxUGNadGtBTGdMbUlKZVNlOC12WEpndGNSMXRSN2RxdzZjNTRNYnBmN3J4UFNJZ24zaUUyV2lNUXAxWG1rQTVKczBzNW0waXRNTGdtb1NsTXB5SjdHT010SVZkemZaajlEOXpkODh2SDVYZ0NCNm8zWV9ZOFNmek5EdjBtNGV5X1dDS3RHaVJnaWpTZHhaV1Npbnd0R3NhWWpQSno3RGc4MUw1VFFheG9aRVBqY193blBUSl9qc2YzTnJTa3hVRzBZSWtyVDNzT1E?oc=5"
         }
       ],
-      "query": "Schuppenflechte"
+      "query": "Long Covid"
     },
     {
-      "id": "2654980859c5",
-      "title": "Xoma erste Positionen aufbauen - AktienCheck.de",
-      "published": "2026-12-06T20:09:20+00:00",
-      "summary": "Xoma erste Positionen aufbauen&nbsp;&nbsp;AktienCheck.de",
+      "id": "924c564caf12",
+      "title": "Grippe, Covid und Schnupfen: Soviele liegen flach und so bist du an Weihnachten fit - Watson",
+      "published": "2026-12-12T08:21:13+00:00",
+      "summary": "Grippe, Covid und Schnupfen: Soviele liegen flach und so bist du an Weihnachten fit&nbsp;&nbsp;Watson",
+      "sources": [
+        {
+          "name": "Watson",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzMzeElUcDh5VVRsUVVlWVl5bWNPalgtbloyZXpKQm52SXFUN1hfSkpJZFBhUWYwVllFYWszQXViN2tTVllfeTF4a0k3TV9KOFpPWTByeWpJSEdyVjlFZHFqempEREk3dTVCUXFMUVVNWGxWVmF2ME1hWlNKYXhPZXpXWi01VDdfYUJESXQ0cVpwVnY0OUtReGVUdnNCQU9JcXgxVFVhOTdCOC1LanRqVHpIX1U?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "03d7c24788e9",
+      "title": "Der lange Kampf von Siri Wigger gegen Long Covid – jetzt folgt das Weltcup-Debüt - Watson",
+      "published": "2026-12-11T18:30:20+00:00",
+      "summary": "Der lange Kampf von Siri Wigger gegen Long Covid – jetzt folgt das Weltcup-Debüt&nbsp;&nbsp;Watson",
+      "sources": [
+        {
+          "name": "Watson",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHU3TUZYeUFnQTR0RmNlM21BZG9zUWx6RnlHTnRLMDR3REI4cF9YRGo1Zm02VnpwZWdMWVlzSHpsNURLQnBLM29OTk1XUnZBT041WFJ5ZFZQX2RyUkxSWGNqdjJmZ1Q1ZU85MUtaVXZIazc0Y05JVEFCdVZTSURscENqNTNsQWpaTUp5cTYteVdYZS1iVHB3S1M2SExFMDdiYVZBTGd6bGI3aVVQeU9Odno2dDB5WUtJ?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "123ef729e63a",
+      "title": "Novo Nordisk und das NIH starten eine Studie mit einem Inhaltsstoff eines Gewichtsverlustmedikaments für Long Covid. - Quartz auf Deutsch",
+      "published": "2026-12-11T13:35:27+00:00",
+      "summary": "Novo Nordisk und das NIH starten eine Studie mit einem Inhaltsstoff eines Gewichtsverlustmedikaments für Long Covid.&nbsp;&nbsp;Quartz auf Deutsch",
+      "sources": [
+        {
+          "name": "Quartz auf Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRW5OVGo1ZTMxdTcxbEhsWU1LZjMwUHo1MzNPS1ZBMUwtUG5LY20yRUs2bDFFSXRGelJfT0xMbTU5ZTBhTTRTX2thMTBTblRod3NHRDVVajFNWHBFYXB1dEFPSUYzRXBLQl9CRU5YMVVLWEs3R3BTUHBn?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "9e2478620eb5",
+      "title": "Novo Nordisk Aktie: Semaglutid gegen Long Covid - Börse Express",
+      "published": "2026-12-11T11:43:05+00:00",
+      "summary": "Novo Nordisk Aktie: Semaglutid gegen Long Covid&nbsp;&nbsp;Börse Express",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVURUVGFFVXpJczhoM3NUb19VV2JsVXdTcGh4WEhHbUFsX0R0S0RVOFQ2Y2toRDhVdFhld0pLVU9SRTB6RER0ZWR2cFJCWVJZOUFXTHlONjU5Rl8zOTZTVU51blBISGFCNjJBek45ZnhGajJCYk9tVWotZ2lSUm0tX2dFWnJ4TnhKQkNnbks0NHRuX2pnTGVxWDFzR3ViTVU?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "f4d9efe6b9dd",
+      "title": "Novo Nordisk: Die Entscheidung naht - Der Aktionär",
+      "published": "2026-12-11T11:16:08+00:00",
+      "summary": "Novo Nordisk: Die Entscheidung naht&nbsp;&nbsp;Der Aktionär",
+      "sources": [
+        {
+          "name": "Der Aktionär",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWHlBbktoSU5NdG5qdmNiQUVKV3F2em53TzBJTW5ESm1FUGV1b21oN1RZa1FZMVNLb0JmaXVrOFVNdEpmWWZCS2U2NDBMZnoxRE8zc0pKREY5enVnbGhMV0pRYkp2Y29jWFNRRTZFY2ItY21WS0VNZks2UTUzMmJsdHFSWWlNU194cHpFTXpFT2lyLVJpUXJxem5Rdkh1MHJk?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "7641e1ec9141",
+      "title": "Uni-Medizin Greifswald: Vortragsreihe zu Long COVID - NDR.de",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "Uni-Medizin Greifswald: Vortragsreihe zu Long COVID&nbsp;&nbsp;NDR.de",
+      "sources": [
+        {
+          "name": "NDR.de",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWGF0U0VqbTI0bWJhWHotaXlOWTl5U0FoTnFKR0pmVVBJVHRkWnNzNUhhWE9VWWpoeGFiZ3dKZm8yVUtqblRFSFNObm1FODY2dXFBcjNMWjZFdmlacXA3dk1ZTG1YaUpGMVZnd1d2cmdPR2VMSkoyN21ZcUhTQjg4UEhMTmxvYU9kSm9Wa0FHMC1VLWlEYmhRX0ZkOGZFNXFOc1Y2OU50eE9KVkw4MEYyRzdYZHNmajFjUmstX0t0T19nZGhlRE9WTzVoZ0tJbUt1Z0hGNnVZVTNSbkNzUnFCdXl6ZGI?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "1cfe8035e5ab",
+      "title": "Novo Nordisk testet Semaglutid zur Behandlung von Long COVID - MarketScreener Deutschland",
+      "published": "2026-12-11T07:07:24+00:00",
+      "summary": "Novo Nordisk testet Semaglutid zur Behandlung von Long COVID&nbsp;&nbsp;MarketScreener Deutschland",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnFiQWhzTkhLM0dVNU1tQ0V3NF9RUzhWSlFMeW5BWDFVQUoyQnlQeENzTHJJcks3NVdzVTZKcXdFUWFUOGE5dVZ3clVmdl9FVnJ2QkprdV9aMEVXcjgtZlp3dmU2RmZQU0hvTU9jX1o1YU12UXJaLUVnQ0Jsd1hnYkpUMXE5TE9VNDdBNXExNWhLblZXZnFPWDJxM2k1Y185eWNwZWxXUEd5OUhCZGVXbWd2aXpFWl9LMmFYOURjMFNsV3p0?oc=5"
+        }
+      ],
+      "query": "Long Covid"
+    },
+    {
+      "id": "bb2ef798e915",
+      "title": "Rezidivierende Atemwegsinfektionen: Welchen präventiven Effekt haben Bakterienlysate? - Ärzte Zeitung",
+      "published": "2026-12-11T03:33:00+00:00",
+      "summary": "Rezidivierende Atemwegsinfektionen: Welchen präventiven Effekt haben Bakterienlysate?&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSmphTTRqY015c2dOMFZhRE90RE1OQVBpRTE3UkZ3UTVJSmw2VUtKZ20xWVg3a1JraTgxOWthOEhWMVV2Wk84YVlGQTVBdlBLbTl4Q0JlVXAtYWlWcDhiUFNTczRZSXl1VlotOHZpRUJLX21wR2NfZlpKMVNUSll1SGhEMHhFYkNoWlVqMnkwZ18yMFg4RlphZnFIbEExV1lqNWtJYjZPaHkyZ0Z5SXV6UGV6VGlRUWNlcmZDcHpMWmxvb3FmZDBYSkdqbC1kZw?oc=5"
+        }
+      ],
+      "query": "Lungenversagen"
+    },
+    {
+      "id": "d0f9e438f85b",
+      "title": "Akutes Lungenversagen: Was die Prognose verbessert - Ärzte Zeitung",
+      "published": "2026-12-11T03:00:00+00:00",
+      "summary": "Akutes Lungenversagen: Was die Prognose verbessert&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPenczcS1CZ3AtX2NnNktQeXJHUURCeWxDVHNtWGdQUnNGYndJSWJMclJpR2pPQk1VdjN4X0FTcXE4ZjU3QnAtbmRFU2w3Vl9PNm9JRHNhaW1ZN1N3RUFCLUkwMHF5TUxfTUpQQ2JGN3pIWFVEWHJvVFNreExyRXI5RDdCbmZNbkx2VjBuTXMyNks1VVZiS2pMcklfTVgxd00?oc=5"
+        }
+      ],
+      "query": "Lungenversagen"
+    },
+    {
+      "id": "6176d14b46bd",
+      "title": "Ambulant erworbene Pneumonie: Was bringen Lungenultraschall und Biomarker? - Ärzte Zeitung",
+      "published": "2026-12-10T18:18:00+00:00",
+      "summary": "Ambulant erworbene Pneumonie: Was bringen Lungenultraschall und Biomarker?&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY2QzS0o0U3RDTlVJUGFaeEZ2c3A2UWNjNXNXY2RUN0xmdERSRGJjRlktMVFLZ09FbDZoTU0zVVlWSGtqLUlkX3VtZEY5TFMwUEZjVkFfU2dzRFFsVmtjUFozQVJBeEpfeUtublRycE5HRnY1ZDBwRm5wVjBldW5VMHJOSlZ6V2xqS1N5T0xoNHJia3BxbEZWbk5vc1NHZGNRVE85V0h5eFF5c01haXM4V2prU1NUM0ZZdFg3YUl3?oc=5"
+        }
+      ],
+      "query": "Lungenversagen"
+    },
+    {
+      "id": "bb2746941778",
+      "title": "Antibiose bei CAP: klinische Stabilität statt starrer Therapiedauer - Ärzte Zeitung",
+      "published": "2026-12-10T16:19:00+00:00",
+      "summary": "Antibiose bei CAP: klinische Stabilität statt starrer Therapiedauer&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQUNfZVo1UmFNSHNORGpEdkRxUU1OejlJa04xSjI1ZzFBdlRsbXVZZ3VUM3o1U1MtZ0gyekFvbnhoakNWZmVVcjZVVE8xTEV2cHZna1pjd1pLTkl6NjlMQ1YzVFNjNW1mdmtQRGdDY0xrWExnMkE3QmdyMjlLM1hvV1d5WDEyUmVmTFFDWTU1cGpXeGU3WHJYWEoxbm5EUF83WW95cE1MV1JhZW5CT1k5QlhBdEJkVGs?oc=5"
+        }
+      ],
+      "query": "Lungenversagen"
+    },
+    {
+      "id": "9c643e09da67",
+      "title": "Neue Variante PJ.2.1 für knapp die Hälfte der Corona-Infektionen verantwortlich - Ärzte Zeitung",
+      "published": "2026-12-10T12:25:46+00:00",
+      "summary": "Neue Variante PJ.2.1 für knapp die Hälfte der Corona-Infektionen verantwortlich&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQckc4OVdNYVhyTlA4d3lkYVpoOUJ1aW02U0t1cGN4b2ZPWXk4NEFJLVMwa2pwOUttSENySjEycHhjbHBwMnF4SEpqdDdwY0lVX3RaYXRyOXNnZWtqR1ZuY3daSnZLSjdHZ0xheEZnQ2FsV05fZVVtZ2JOSWd6aEpsZElTV2VhTDlPaHlKeXI5b1U4VTlKaXduYlpodHVtdVBfX0lVNEFFTjhtQ3BUd2NMOHI5Rk9EMVlPZmdHSEVaVnhOR1R2WUJV?oc=5"
+        }
+      ],
+      "query": "Lungenversagen"
+    },
+    {
+      "id": "46f35e3342a2",
+      "title": "Helios Hildesheim bringt mobile ECMO in regionale Kliniken - Celler Presse",
+      "published": "2026-12-08T09:00:00+00:00",
+      "summary": "Helios Hildesheim bringt mobile ECMO in regionale Kliniken&nbsp;&nbsp;Celler Presse",
+      "sources": [
+        {
+          "name": "Celler Presse",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMUZEQ0lPRUdGbHc3UHBWY183VzZJTlRYMlZ5Q1ByQ1hob25zU2RCVXZGbkIybWdQajctcEU5dndLX0pYd1pXeFNpTzU0b1AtTmd1SjlvZ2hURkJ2UkhnSDlfbE81YXNoUmxJV2tuVUdqZUdTRDVRZFRoZl9RS2JqeHZqRHg0X1R0NkJiczVjbFdpMEgzai1YV2trTQ?oc=5"
+        }
+      ],
+      "query": "Lungenversagen"
+    },
+    {
+      "id": "521114a5cdd8",
+      "title": "Mit Hund oder Katze in den Urlaub: Was vor der Reise wirklich zu klären ist - Frankfurter Rundschau",
+      "published": "2026-12-11T14:45:00+00:00",
+      "summary": "Mit Hund oder Katze in den Urlaub: Was vor der Reise wirklich zu klären ist&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWYtdXc3MlltUmVqcHdFTW1tNGtUZUl4UEhCSE1LN0h6aUxrc0w5WW9nSVMwMzRxb1piQzhSMkdZaWgySzhQUWFOU1JtUmZ2c2VNUk50R2txVEl2aXUwX1FrRTZOc01JQmJzYTVzcWgweVY4VHlBa2FoR2ZXWThtR0J5Y0ZtSmhITTVOV0JlcFA1LTJyeUlreHNiOVNJaENBZzhkWQ?oc=5"
+        }
+      ],
+      "query": "Lyme-Borreliose"
+    },
+    {
+      "id": "531cfa3328d7",
+      "title": "Impfstoff gegen Lyme-Borreliose bei Pferden bedingt zugelassen - ProPferd.at",
+      "published": "2026-12-11T13:34:47+00:00",
+      "summary": "Impfstoff gegen Lyme-Borreliose bei Pferden bedingt zugelassen&nbsp;&nbsp;ProPferd.at",
+      "sources": [
+        {
+          "name": "ProPferd.at",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObko3NTFPVG1fSnpLXzNjNjQ5T295ejg4SDNRQmxhTjdjZU9BUThZTkY1LVVQeEIyVk1nSm5SV0lpWmhuczVTbWtLbzhHSF9JcXktLWJQZm9qdWw1X0VZSFhLNDZzWmlhX2Z4V2NZUlRSNWhJdlRmZlZCRjRRLXFvNXFENllvQUE?oc=5"
+        }
+      ],
+      "query": "Lyme-Borreliose"
+    },
+    {
+      "id": "5701e00a1751",
+      "title": "Dr. Bush spricht über Lyme-Borreliose - MSD Manuals",
+      "published": "2026-12-10T12:28:55+00:00",
+      "summary": "Dr. Bush spricht über Lyme-Borreliose&nbsp;&nbsp;MSD Manuals",
+      "sources": [
+        {
+          "name": "MSD Manuals",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGJzemFINFJEbGxzR1h1MlpnajB4R1FUS2tXQ050bjZobGJrZEh4SEx3bTZKRnpNWFJEVldlMmhHRW9qTVpTTDl5RDRwbGRMbzlKQVByNEVkdTMydWd3WEtGR0F0X1MyUTExWEQzYlFNZEpsU2tzeDhKTHN1c0NuLS03b1U5NktWa3pRcVdPVjhuXzZvdVlEZWp4Yk1UMG1sbGZyTnlyZ3ByZWxjMnVKUm5R?oc=5"
+        }
+      ],
+      "query": "Lyme-Borreliose"
+    },
+    {
+      "id": "880e9dd4d043",
+      "title": "Valneva: Blockbuster-Potenzial - Aktienanalyse - AktienCheck.de",
+      "published": "2026-12-06T07:15:40+00:00",
+      "summary": "Valneva: Blockbuster-Potenzial - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
           "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUFRPUWxkOHhqTUhadlBFR01jcXo4ZHVqZGtfQlE4LWtzc0QzSnA1UWh5aklxTnJQeks1SGJ4MGJyamdfSi1PVWNIbEFYU0dFblVUcnpyRkVwREtQVWE0dVp5RE04S2daMjEwUElfaHVGSDZIWWJkMUc2bloxNkpGRWZMcw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObi1rTnEyM1ItVDRUeTd4Wi1JT3doOHRZYVNGaW03R1NVb3NVNHVHUEdLNnA0WVVvNzAtY0dDQXZiT0VUME1HcmNhbnlwM3RHdEZIeXVhMV9QZlllbkpDZFdFMnZJX1RVSkpPOXRQZ1MxR2hnZlltMWIxU1RYRjJEeWFRNkprWE43TEphWmUxNHdza0U1RVh3?oc=5"
         }
       ],
-      "query": "Schuppenflechte"
+      "query": "Lyme-Borreliose"
     },
     {
-      "id": "bb567c4f1e58",
-      "title": "Komischer Geschmack bis Brennen: Sjögren-Syndrom kann sich auf die Zunge auswirken - T-Online",
-      "published": "2026-12-11T06:18:00+00:00",
-      "summary": "Komischer Geschmack bis Brennen: Sjögren-Syndrom kann sich auf die Zunge auswirken&nbsp;&nbsp;T-Online",
+      "id": "4849896f5d40",
+      "title": "Valneva: Nichts für schwache Nerven - Aktienanalyse - AktienCheck.de",
+      "published": "2026-12-06T01:50:01+00:00",
+      "summary": "Valneva: Nichts für schwache Nerven - Aktienanalyse&nbsp;&nbsp;AktienCheck.de",
       "sources": [
         {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc19jcVFNUkFZaVFadGgwLXJUMmtZLUZvOE1GX1BvN2lFOEJ5al95c3FVc1hQblF5bk5hR3dTSDNVbUpMOG9COU16M3c2WF80LVJxcnpJVWVUU3V3X2kzRjFVZ2VGLXpmUzdCRDVGWV9obGhkN3BOeEFhVGNSQ3RuTTNpVmlmVHpOWmlEQmROQW1fUE11V0tlVlZGcGV2WUxoaHhDbV92dm5YWUw5ZlBkVEkwNFI0ME14azI0M1ItUGhqTkdVdXZzdkR3bk51QzNu?oc=5"
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEN1ZGdBX3BkTFQyWWJ0dDZRSHJTNzVGZDduMm9XOW9SaFdpczN0NExTbjRDdHpOM3JzZ05mQ19CTlFWODZUNTg1dmFtSkdlb0NIa0tibFl6Z21VemFIb3JwYVBFVzJWWXpvY0JIWF9fdFVQR1lseVRVM0w0RWhVZjBoYnFNV2J2eW9DMnFQRm56dlRNTVZsZ2lsS1l1Zk0?oc=5"
         }
       ],
-      "query": "Sicca-Syndrom"
+      "query": "Lyme-Borreliose"
+    },
+    {
+      "id": "9c44609f7e29",
+      "title": "Wieder stündliche Zugverbindungen zwischen Mals und Meran - RaiNews",
+      "published": "2026-12-11T15:39:00+00:00",
+      "summary": "Wieder stündliche Zugverbindungen zwischen Mals und Meran&nbsp;&nbsp;RaiNews",
+      "sources": [
+        {
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRzN3Mk51V2FmcnlsUmM2R3A0T213UXZNaFJ5YVNNU01GR2pCdWpSU3AzY0NBVGRLbkJPWVgzOXBFYW1SS0hpSWxFSDVqbmgxdk9LTzJJNDk2YUxTN1NHOHhsejRiZXVQY0xBbUFHQ29XSlFwbTVUcDRYWWh6WkN0V2hCSXhLeU1iN3I4NUVTNFUzNVFTSUI1UzZlU2Mzd1ZrV1YwcjliMHFCV2lJLWhKb2hnYy1sRXlydnI4MmE4TDA1VmttaWRqQW4zWTRGc0xXQnVBSTI3Z2RYYzVWMmdWSjQ2WU9ORnROR0HSAe8BQVVfeXFMTV9UNEw0S3ZCWjJ4b1BSVFBSN2k5TnltQWIxM2Y1NHRmV1VFRzBySHhBeHVTZUFnV0E4UlkxMGlEaVpYOTdGQ1Y1S1lqRVlCWmYwZFhIRUhORkZFQnhvRWdWZEtMbWZESmZmSzJzRDNZX2hscjA1TEc1ZHN0N0lnYXNyXy15dXZWRUR1b2RET0pUZWJBdXdJRG81VlVfY3BibUd4eUJTT3VqaXMxOU5fSFE2Y0hZbGtncFp6OHpkelgzMVRVVGFRLTNaUG9iTjBMU2w5ZGh0QUlUdjVYMVRibTJGbDVFaVVwTzNPclRJSkk?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "b48c6b0dadcf",
+      "title": "Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals - Südtirol News",
+      "published": "2026-12-11T14:42:32+00:00",
+      "summary": "Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals&nbsp;&nbsp;Südtirol News",
+      "sources": [
+        {
+          "name": "Südtirol News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkFrazBTWHZwV2U5bDI1VEFPemREZ3dtYXZyWHFuZmd2RjNJRHowcWNhRHBRZzZhYWZnUFJmY2RPUV9jMll4WTJBODVLZ1ZwUWt5Y3BWX01hLVEtNnVvSElPRmZFMFhQNHpGbUN5YzFzTVEzSlkycnRJcFhZNVA1b0lkd0gxTElSeHdsR0VXaDdKRUtoZTRWcHRHWU5mSWNl?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "dcafbc5cdf0b",
+      "title": "Vinschger Bahn fährt ab 13. Dezember wieder durchgehend - italien.news",
+      "published": "2026-12-11T14:31:06+00:00",
+      "summary": "Vinschger Bahn fährt ab 13. Dezember wieder durchgehend&nbsp;&nbsp;italien.news",
+      "sources": [
+        {
+          "name": "italien.news",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSVZzajY1eUtWU0M0Zk5Eck56a3lPcnpBYnYzekdDdGdpNDNldnBFaF9rbGwyLXpYczdPLUVjdmlSeUFyd3pCR2FmRXpPakh6Y2l1WUtYenh3RVRSa1lrWC1kNTRZd3RodkFpRUhZbzVoOThkaExwRWNWUVBpcTUzSHFKbVIxejl3Q0hZMjFjNUJWVnNubE1ZdjhVX1ZlaUk?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "8d1dd7ca30b2",
+      "title": "Ab Sonntag wieder durchgehend von Mals nach Meran - Unsertirol24",
+      "published": "2026-12-11T14:29:00+00:00",
+      "summary": "Ab Sonntag wieder durchgehend von Mals nach Meran&nbsp;&nbsp;Unsertirol24",
+      "sources": [
+        {
+          "name": "Unsertirol24",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbktzSzJaTjJvbmxvWVp2azZJRjA0eU9sZFQyNVZBWWdESEZRajFhYVJib1NqZVE0Tnp3Yy1tYkIzTzRaVFhBR3luQjlEOElYV3I2WW5WaGVOczNfMy05WW04SUd6bVJ1MTM3eTNhNnRZT0xsdWJ1SDR0ekFlU2ktM1FkWmtMcHMwUV9wMTNvNmlaT0VF?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "c9be4c3d835e",
+      "title": "Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals | Alle News | News | Südtiroler Landesverwaltung - News | Südtiroler Landesverwaltung",
+      "published": "2026-12-11T12:59:00+00:00",
+      "summary": "Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals | Alle News | News | Südtiroler Landesverwaltung&nbsp;&nbsp;News | Südtiroler Landesverwaltung",
+      "sources": [
+        {
+          "name": "News | Südtiroler Landesverwaltung",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNei1GbkxjMWhLc2ZJZkxsWDhldEs1dUEwcm1hU0xabU5jOHhidFp2S0l1RkxzM1NRdmdTMzRublhRWU1zX2tTVWJ3R0tqMkw1NnVvb0xBZlhJcnhPX3RTc3N4NTdFYlV6SFR4Y1hNNGdTY250SmU2YmVDbXZ3T0d4VEhhOFp4dmw4bTJEb1M0aDNwdUhzR2ZZSg?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "55e22735e4a8",
+      "title": "Über die Grenze und doch ganz nah: Buslinie 811 bleibt auf Kurs - Buongiorno Südtirol",
+      "published": "2026-12-08T16:06:00+00:00",
+      "summary": "Über die Grenze und doch ganz nah: Buslinie 811 bleibt auf Kurs&nbsp;&nbsp;Buongiorno Südtirol",
+      "sources": [
+        {
+          "name": "Buongiorno Südtirol",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHNQbE8tZF9KbTNxWjFvRVpjT1B0UG1UYlRIUF96NlRJNG1qdWpFT0h2WHZPNmxOYVduSEdnQ3M0azZsYi1uc3c2WnRCcERTQlNMZ2wyM3VORDJHMlU1Tzd3MTQxdEQzd2tBQjBhb040NGpmWkJoWHVXT1dzV0ttSkVMX3JGY0tUWmZRcTBLUHQwczlEQUtzOW5CY2hBbmRVcXlmNnZzMktrZUFvTkE?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "d4a955fb3283",
+      "title": " Hanspeter Staffler: Zwischen Gipfelglück und Kunstgenuss - stol.it",
+      "published": "2026-12-08T08:59:40+00:00",
+      "summary": " Hanspeter Staffler: Zwischen Gipfelglück und Kunstgenuss&nbsp;&nbsp;stol.it",
+      "sources": [
+        {
+          "name": "stol.it",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVWcwUWRaN0kxclFtcm0ybTZycE1aSk9qcFZqbXNTeHVJODU4ZEJtMVd6b3dQdWZHaXUyc05zVFdRcDg0dlVrZHh3UWZjOUhDRzVwQzJ2LU42UF9BMFQzejlOYVBYaVoxR29Fam5kb2U3NkQyOUhEc3RoR29TaDIxTEFXeVhWMjEyOU5UTUZWRk5Jb2ZGQWxUa1oxenB3cXhWall2SQ?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "06b6166edd94",
+      "title": "Gesundheit vor Ort: Südtirol investiert 78,2 Mio. Euro - Südtirol News",
+      "published": "2026-12-06T09:40:52+00:00",
+      "summary": "Gesundheit vor Ort: Südtirol investiert 78,2 Mio. Euro&nbsp;&nbsp;Südtirol News",
+      "sources": [
+        {
+          "name": "Südtirol News",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQjZuNWw2THJuaFhjREsweXdRSUFhQmgtcTJpUWEzUlIzV3FpNHlPR0ZFWXdGVmkzcjBpQnhNUkVpSm01V0FySXJFUnZEaktTRWRuTUxlLS0ya0xhelFJOGdTTXVmYWRjMzd0b01RbVhNb25BR2x6cEZBLURydnNsNk10M0xuX2pPLWZzcUd3ei0wcjg?oc=5"
+        }
+      ],
+      "query": "MALS"
+    },
+    {
+      "id": "f2a3abcb9e6f",
+      "title": "Dong Thap Allgemeines Krankenhaus: Erfolgreiche Operation bei einem seltenen Fall von Magendrehung bei einem Kleinkind. - Vietnam.vn",
+      "published": "2026-12-10T11:46:07+00:00",
+      "summary": "Dong Thap Allgemeines Krankenhaus: Erfolgreiche Operation bei einem seltenen Fall von Magendrehung bei einem Kleinkind.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDJ4ZkcwS3JjVVBBSHM4Q1ZQS0lOdnlZbHU4SVZMUHBNcWV4Q1JJVEdQY3JBNmJadWExY3ZkaDJtTkJrR0ZZUFAxVHFVbHNQdjdLSjBDMlctUjVuX3VSdEpzQUk4UzdtaFpvUE51MllNZjlWTjJVazNXM3FIQ08xWUpLbGlHVjJXeGFtNE5sT3JPN3BRRk9KYXkyZ1Rqb3hwUm5ZNTcwLUo2WVVaNnc?oc=5"
+        }
+      ],
+      "query": "Magendurchbruch"
+    },
+    {
+      "id": "b0006e6dbf53",
+      "title": "Ein 12-jähriger Junge musste aufgrund zunehmender Bauchschmerzen wegen eines Magendurchbruchs notoperiert werden. - Vietnam.vn",
+      "published": "2026-12-08T09:47:04+00:00",
+      "summary": "Ein 12-jähriger Junge musste aufgrund zunehmender Bauchschmerzen wegen eines Magendurchbruchs notoperiert werden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMmNiRGxKMnVGaEpLQXlxRDVOdjkxaU4tQlBfMW5RVkpNVDljd1I5MVh6QmVacXQtbGVyWXV6N2M2elp4N3FGMllXdms3cXNfU0RUWksyN3YwZzlqcTRLTjdRYlZFNUcwN3FxVVhBTXBXS0F3d0I0QWRRbjdUbWpjQU14SlRDSzJWbC1NbWI3OA?oc=5"
+        }
+      ],
+      "query": "Magendurchbruch"
+    },
+    {
+      "id": "151287821008",
+      "title": "Die 37-jährige Frau dachte, sie hätte Bauchschmerzen, doch dann stellte sie fest, dass ihr Blinddarm, der hinter dem Blinddarm verborgen lag, nekrotisch und perforiert war. - Vietnam.vn",
+      "published": "2026-12-10T05:42:09+00:00",
+      "summary": "Die 37-jährige Frau dachte, sie hätte Bauchschmerzen, doch dann stellte sie fest, dass ihr Blinddarm, der hinter dem Blinddarm verborgen lag, nekrotisch und perforiert war.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDRQa01pdjhaWWF3dHd0dmszdmdDVDRFRjNCdHpsZS1iOXBrWEZaQXZ3M0JRSG5PNFQ0Zi05TFlpRmpaVFJiWWdJRjNqVWtLS1dLNGUtUEMyWl91MzNwN0w0RG02S1JlQzEtcXpZaURQTHBnUUpMMnJlQWdOaUFNS0pYQjhXSHlaODdCdmRXclIzRVFITS0wcDFmMUZiU016MW5mekZlZGxOYkxlMWwwY2RWa3MySmNCaG55MnMxNFZlNjA?oc=5"
+        }
+      ],
+      "query": "Magenerkrankung"
+    },
+    {
+      "id": "9c628df40a39",
+      "title": "Young Sheldon - Ein Aufnäher, ein Modem und ein Magengeschwür (Comedyserie): Sonntag, 06.12., 13:25, puls 4 - tele.at",
+      "published": "2026-12-12T07:54:30+00:00",
+      "summary": "Young Sheldon - Ein Aufnäher, ein Modem und ein Magengeschwür (Comedyserie): Sonntag, 06.12., 13:25, puls 4&nbsp;&nbsp;tele.at",
+      "sources": [
+        {
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUJHRjlxQk9IQW1yZVJzaXV0OVVEVGFrZ0djaDNYTWFreUJtaU5LRzdRZnNpMDU3ZnQwTlFWSjdybW1ldGRvNnJhMXF5dDk5cHJIN1pia0RxRWxGUXE5Zms1WGtpVURNWTJ5dThsU2M3ZGFfa2xLS2pISUJuUFZaV09KR1NSdXlYZ0lrSndEMXJfTkF4eExScHo4SWU1WlAwQVV3WVVmZzFXQjQ?oc=5"
+        }
+      ],
+      "query": "Magengeschwür"
+    },
+    {
+      "id": "6451f0fbe682",
+      "title": "Magengeschwür – einfach erklärt - stol.it",
+      "published": "2026-12-11T11:00:00+00:00",
+      "summary": "Magengeschwür – einfach erklärt&nbsp;&nbsp;stol.it",
+      "sources": [
+        {
+          "name": "stol.it",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvejVxSTVKRld5ek43eU1DeDc5Y0ltSUN4am41cHhfVFNQcURrUUYxcnNQNjZtSmZZZzhBMU1jSDBseTZ5NmhlTjVlY2hpLTJFVGNDWGIzbXlUOVNxOXJxMHgzaFEzNnZXTS1iTi1PdU0?oc=5"
+        }
+      ],
+      "query": "Magengeschwür"
+    },
+    {
+      "id": "aefa9ac73e96",
+      "title": "Infektionskrankheiten – Verfehlte Ziele im Kampf gegen die Malaria - nd-aktuell.de",
+      "published": "2026-12-11T10:33:26+00:00",
+      "summary": "Infektionskrankheiten – Verfehlte Ziele im Kampf gegen die Malaria&nbsp;&nbsp;nd-aktuell.de",
+      "sources": [
+        {
+          "name": "nd-aktuell.de",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV2dreEtyMEotMEZsd2xWeEpwd3hPY0tJT3MxeWtVcnpUdVZNOGpvaW8xNEZwR212RkdpMFlwWWFaZnBJNHY3M2NIXzNqVmRBR1FxUmdTWDZhMWJCLXFvTTBxcm5OcW40bm1XMVN4V1hvTFpNLUpoVWNWcUhscndON1Y1VTBFUWF4SUxtd0d5ZjgweGRmVWxkaFg5MTgzWXEyT0ZGbmlaazRsa2JSdVFkeA?oc=5"
+        }
+      ],
+      "query": "Malaria tropica"
+    },
+    {
+      "id": "ad2988314f51",
+      "title": "Malaria-Diagnostik - GoingPublic.de",
+      "published": "2026-12-11T10:07:54+00:00",
+      "summary": "Malaria-Diagnostik&nbsp;&nbsp;GoingPublic.de",
+      "sources": [
+        {
+          "name": "GoingPublic.de",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iaVZkYk83dnBLTG9hSVpRX3lRVWMxUUJQU1UyWmF1YzlZRWNOTUdQeWZtVFFtdXV0ZU41YlFOTExWekNpcFZ6LXo3bHNWMkhDRjF6LU1yb2tkSnRHeV9jU1BpOE85R2pWcEVuaA?oc=5"
+        }
+      ],
+      "query": "Malaria tropica"
+    },
+    {
+      "id": "7cd4560bf190",
+      "title": "BeOne Medicines: Zanubrutinib-Kombination senkt Progressionsrisiko bei MCL um 43 % - Investing.com Deutsch",
+      "published": "2026-12-12T13:06:00+00:00",
+      "summary": "BeOne Medicines: Zanubrutinib-Kombination senkt Progressionsrisiko bei MCL um 43 %&nbsp;&nbsp;Investing.com Deutsch",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd09udWFXb3dOa2NzU2tVTG5HWjRmZVZBY0oxc3ZCVVlnRDdaOTJGMlM1WkprZDlDUmJmMmY2QUx3eUU1M1BIOE9iaTEyWXd5WXdDOFpjUnBlTnpCdVluZi1nTU1DRnZWNlpoWGJ6NHlXVFgzUFl0MVctd2NPalYycWhGRE15alNMTE1wU1BDNW1LN0tqa0NSbFRrU3NEZUt1ZDVlcmJjQ0d5YzgxUHR1LUtseWNSM01GT2FJeDFpSi1ESlB3LU92Zy0yeE14QTc5?oc=5"
+        }
+      ],
+      "query": "Mantelzell-Lymphom"
+    },
+    {
+      "id": "0e5df52eb6df",
+      "title": "The Wildhearts: Zertrümmerte Gitarre verletzt Fan in Derby - Metal Hammer",
+      "published": "2026-12-11T11:55:44+00:00",
+      "summary": "The Wildhearts: Zertrümmerte Gitarre verletzt Fan in Derby&nbsp;&nbsp;Metal Hammer",
+      "sources": [
+        {
+          "name": "Metal Hammer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSzQwdDlQQ0tQR1RvRjVOTjl6WTg1Ny1rTkVlOGZueU9relRvREZQZ1NYLVRXQlB3QXV6aHBTZlN0Z3ZVQmp3clBfeS16V1cxbk9VS3lBUmtlZVlZWFNZTzBwQ1FObHlkX0FGOVhEbkx5TGhCa1ZGa3M5dWJkemtrM09hWFJkTmVBOG5TRm5B?oc=5"
+        }
+      ],
+      "query": "Mantelzell-Lymphom"
+    },
+    {
+      "id": "92a336fbad13",
+      "title": "BeOne Medicines Ltd. gibt Ergebnisse der Phase-3-Studie MANGROVE zu BRUKINSA plus Rituximab im Vergleich zu Bendamustin plus Rituximab bei Erwachsenen mit bislang unbehandeltem Mantelzelllymphom bekannt - MarketScreener Schweiz",
+      "published": "2026-12-12T17:05:57+00:00",
+      "summary": "BeOne Medicines Ltd. gibt Ergebnisse der Phase-3-Studie MANGROVE zu BRUKINSA plus Rituximab im Vergleich zu Bendamustin plus Rituximab bei Erwachsenen mit bislang unbehandeltem Mantelzelllymphom bekannt&nbsp;&nbsp;MarketScreener Schweiz",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdzAtNmFpTHRVNWVLbWRfSUF2Z3NqNllrVDdfbWROQkd6dE5IMDJrMVE5S2lfNUhfVl9wYVliLW9jZ0R5OUg0QTA5WF9CV3Qtd1VVT05HLTcwTHVjU3ZkaGVxbHBLTzd5V19nbkhtQzM0ekNKcTQ5a1pyT3dJS1pxREhGQjJuMHVqeF8yY0cyQmpDY1RHSnFLaFVTc3JSXzBEVFI5MS1MdHlKZTBQQTYyZzRBRXF5V0J5Znc1LWxFY3NSN29QNElQZ0NueUdLUmJXZmtBelN3WXNxVWVjMEZ4bTJYRmZXMFVyOGotSG8xUmcwczhEeXhWNQ?oc=5"
+        }
+      ],
+      "query": "Mantelzelllymphom"
+    },
+    {
+      "id": "9a6988187303",
+      "title": "BeOne Medicines: Brukinsa schlägt Chemotherapie bei seltenem Mantelzelllymphom - aktien.news",
+      "published": "2026-12-12T14:44:27+00:00",
+      "summary": "BeOne Medicines: Brukinsa schlägt Chemotherapie bei seltenem Mantelzelllymphom&nbsp;&nbsp;aktien.news",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnhYbnU2M2RkQ01JSG4zdkhmWm9HRF9PYkpOSmdWbnRKSVZhWU51N1FUa3BYcGFTczZYNmFadGxIeERuVDVWeVo2YnFTRHp3QlpCZnctQUNreXVkaXRxZVlnU2Z0TTExWlE5QnEweHZReWVHRGhOVE1TM0FSOXdrbzNJZHRTUG9xQXpxU0EtQUNPM1VKT2ttYkJfMEdJNGo1TXJR?oc=5"
+        }
+      ],
+      "query": "Mantelzelllymphom"
+    },
+    {
+      "id": "eb6e2264b0e9",
+      "title": "EMA: 10 neue Arzneimittel vor der EU-Zulassung - Medscape",
+      "published": "2026-12-11T18:25:38+00:00",
+      "summary": "EMA: 10 neue Arzneimittel vor der EU-Zulassung&nbsp;&nbsp;Medscape",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3NaZDJIcmNvTXRUY2JuY09wN01pYktYd0cwOGx6alF3LXFXYkdkVmNpalJ4dGthNzVvUEFJS3l5eHFCX09nSENoOUpNNnN1SEx3Y1FodFNhNVhvbTFCZW9pTVBzcUhrdG8xTUhNZ2V0MklSTGN4VV8xUWR5LTdkSWF6OEtCaENnU1NzeWZSQ0JrOTRFcFhMdmRQNXI5YjlMVDE0MWs1di1BMngtNnBaSnlyMk0?oc=5"
+        }
+      ],
+      "query": "Mantelzelllymphom"
     }
   ]
 }

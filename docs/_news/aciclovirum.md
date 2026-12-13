@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Aciclovirum. 10 vorhergesagte Indikationen."
 permalink: /news/aciclovirum/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Nachrichten zu Aciclovirum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Aciclovirum?">
-<strong>Aciclovirum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Aciclovirum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Aciclovirum mit de
 <p><a href="{{ '/drugs/aciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (9)
+
+### [Novo Nordisk Aktie: NIH will Semaglutid bei Long Covid prüfen](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjV1UGNMWXpPa0txWC1RMGl0MmdvNGRVa0RNQlViRWZwUkhJUDBvcGVGYTI0R2VGVTNNZ2x2eFVvRU1NUzB2Wk1pSG9PUVoyMkJub3FVYUUwYmVmRWJsNExkMDVma25uR0d5ZmRRQzdBQTVKcjZlZmZ1V285M3ZWYWJrZ2Fqd0RiNzhkV25SZjhzU2x5V2JFYTk2cw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Finanztrends](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjV1UGNMWXpPa0txWC1RMGl0MmdvNGRVa0RNQlViRWZwUkhJUDBvcGVGYTI0R2VGVTNNZ2x2eFVvRU1NUzB2Wk1pSG9PUVoyMkJub3FVYUUwYmVmRWJsNExkMDVma25uR0d5ZmRRQzdBQTVKcjZlZmZ1V285M3ZWYWJrZ2Fqd0RiNzhkV25SZjhzU2x5V2JFYTk2cw?oc=5)
+
+---
+
+### [Novo Nordisk Taps Semaglutide for Long Covid Trial as UK Research Bet and Danish Pill Rollout Take S](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWHluMEFaWHFiTVBZMUpXQW55SEttNVBLaDdnTmUxYk5CUGNVRGgzWjAxLVRyN3VxUGNadGtBTGdMbUlKZVNlOC12WEpndGNSMXRSN2RxdzZjNTRNYnBmN3J4UFNJZ24zaUUyV2lNUXAxWG1rQTVKczBzNW0waXRNTGdtb1NsTXB5SjdHT010SVZkemZaajlEOXpkODh2SDVYZ0NCNm8zWV9ZOFNmek5EdjBtNGV5X1dDS3RHaVJnaWpTZHhaV1Npbnd0R3NhWWpQSno3RGc4MUw1VFFheG9aRVBqY193blBUSl9qc2YzTnJTa3hVRzBZSWtyVDNzT1E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWHluMEFaWHFiTVBZMUpXQW55SEttNVBLaDdnTmUxYk5CUGNVRGgzWjAxLVRyN3VxUGNadGtBTGdMbUlKZVNlOC12WEpndGNSMXRSN2RxdzZjNTRNYnBmN3J4UFNJZ24zaUUyV2lNUXAxWG1rQTVKczBzNW0waXRNTGdtb1NsTXB5SjdHT010SVZkemZaajlEOXpkODh2SDVYZ0NCNm8zWV9ZOFNmek5EdjBtNGV5X1dDS3RHaVJnaWpTZHhaV1Npbnd0R3NhWWpQSno3RGc4MUw1VFFheG9aRVBqY193blBUSl9qc2YzTnJTa3hVRzBZSWtyVDNzT1E?oc=5)
+
+---
+
+### [Der lange Kampf von Siri Wigger gegen Long Covid – jetzt folgt das Weltcup-Debüt](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHU3TUZYeUFnQTR0RmNlM21BZG9zUWx6RnlHTnRLMDR3REI4cF9YRGo1Zm02VnpwZWdMWVlzSHpsNURLQnBLM29OTk1XUnZBT041WFJ5ZFZQX2RyUkxSWGNqdjJmZ1Q1ZU85MUtaVXZIazc0Y05JVEFCdVZTSURscENqNTNsQWpaTUp5cTYteVdYZS1iVHB3S1M2SExFMDdiYVZBTGd6bGI3aVVQeU9Odno2dDB5WUtJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Watson](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHU3TUZYeUFnQTR0RmNlM21BZG9zUWx6RnlHTnRLMDR3REI4cF9YRGo1Zm02VnpwZWdMWVlzSHpsNURLQnBLM29OTk1XUnZBT041WFJ5ZFZQX2RyUkxSWGNqdjJmZ1Q1ZU85MUtaVXZIazc0Y05JVEFCdVZTSURscENqNTNsQWpaTUp5cTYteVdYZS1iVHB3S1M2SExFMDdiYVZBTGd6bGI3aVVQeU9Odno2dDB5WUtJ?oc=5)
+
+---
 
 ### [Novo Nordisk und das NIH starten eine Studie mit einem Inhaltsstoff eines Gewichtsverlustmedikaments für Long Covid. - Quartz auf Deutsch](https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRW5OVGo1ZTMxdTcxbEhsWU1LZjMwUHo1MzNPS1ZBMUwtUG5LY20yRUs2bDFFSXRGelJfT0xMbTU5ZTBhTTRTX2thMTBTblRod3NHRDVVajFNWHBFYXB1dEFPSUYzRXBLQl9CRU5YMVVLWEs3R3BTUHBn?oc=5)
 
@@ -51,6 +81,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Aciclovirum mit de
 <span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
 
 Quelle: [Quartz auf Deutsch](https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRW5OVGo1ZTMxdTcxbEhsWU1LZjMwUHo1MzNPS1ZBMUwtUG5LY20yRUs2bDFFSXRGelJfT0xMbTU5ZTBhTTRTX2thMTBTblRod3NHRDVVajFNWHBFYXB1dEFPSUYzRXBLQl9CRU5YMVVLWEs3R3BTUHBn?oc=5)
+
+---
+
+### [Novo Nordisk Aktie: Semaglutid gegen Long Covid - Börse Express](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVURUVGFFVXpJczhoM3NUb19VV2JsVXdTcGh4WEhHbUFsX0R0S0RVOFQ2Y2toRDhVdFhld0pLVU9SRTB6RER0ZWR2cFJCWVJZOUFXTHlONjU5Rl8zOTZTVU51blBISGFCNjJBek45ZnhGajJCYk9tVWotZ2lSUm0tX2dFWnJ4TnhKQkNnbks0NHRuX2pnTGVxWDFzR3ViTVU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVURUVGFFVXpJczhoM3NUb19VV2JsVXdTcGh4WEhHbUFsX0R0S0RVOFQ2Y2toRDhVdFhld0pLVU9SRTB6RER0ZWR2cFJCWVJZOUFXTHlONjU5Rl8zOTZTVU51blBISGFCNjJBek45ZnhGajJCYk9tVWotZ2lSUm0tX2dFWnJ4TnhKQkNnbks0NHRuX2pnTGVxWDFzR3ViTVU?oc=5)
 
 ---
 
