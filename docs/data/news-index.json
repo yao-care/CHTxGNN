@@ -1,7 +1,112 @@
 {
-  "generated": "2026-12-13T03:19:06.805884+00:00",
-  "count": 205,
+  "generated": "2026-12-13T13:50:18.253224+00:00",
+  "count": 212,
   "news": [
+    {
+      "id": "a903ee791a8b",
+      "title": "Nghe An eröffnet Menschen, die sich von Drogenabhängigkeit erholen, den Weg zur Rehabilitation durch die Schaffung von Lebensgrundlagen.",
+      "published": "2026-12-13T11:34:07+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFBHRnNQd0NON2NDN0ZoYjNfUTRBSWdFREg1dkVpOUlMVG04OEZELXF2TXhMWTRENUNqX2x6VHg5eWtVX2trUGxVcFJ3b2syeVlTLVJVS0VWWGdWalJVZnRJQmo0bUhPYUx2Mld3dmhNcjN0S1QzMzdZdGlkeEhYQW9HWDhEUnpiaDhLbjh5M3hmYTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenabhängigkeit",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10941ef6a53e",
+      "title": "An Giang: Aufbau einer starken „Unterstützungsbasis der Bevölkerung“ zur Bekämpfung und Abwehr von Drogenmissbrauch.",
+      "published": "2026-12-13T10:34:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU3F2RXAtaGhrVXJ6aV9qN1htV09MUTU1ZF9JWFNXZVhVNWxGaFRKWnNvbEl6X3lWR0RFMGxDNmROc0thcUJuZnZoazR2U0hmcHR3S3dMMmQtQUdDMmRVWVZ6aG1CbDV1VllJdlcwY1V4ajNuMjF1d2RLRzl4Y1BHb3ZFY2FyNnIxS2tHTWs0a24wLTBEMkRMMFEzZWtjaTQ0TUlUYmhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenmissbrauch",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2a6ff1e8637",
+      "title": "ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus",
+      "published": "2026-12-13T09:28:04+00:00",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2fb76babd75a",
       "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
@@ -73,6 +178,125 @@
           "name": "diabetes mellitus",
           "keyword": "Diabetes",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f61e7a709e42",
+      "title": "'Der Tag der Rückkehr' – Begleitung von Menschen, die sich von Drogenabhängigkeit erholen.",
+      "published": "2026-12-11T18:16:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWk04bGlSQkFhV2RtWjQ5RkJyX19tQzdoa2ozRUF4bWhXQTFoOEllZnBQRlZ3enFDNEU5WFU5NzA2Q0luVTljV2o0d3I1VlVjbUs5UDJsbzJ1RjNla3NzWVhKdjNSR0F4TFBxNXVSVl9NclRZcXZfMVg1R2U2bVJWWW00OHc4ZGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenabhängigkeit",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fb5456746fb",
+      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie",
+      "published": "2026-12-10T15:25:00+00:00",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9db6ac72056f",
+      "title": "Sa Ly wendet eine Kreditpolitik für Menschen an, die sich von Drogenabhängigkeit erholt haben.",
+      "published": "2026-12-10T02:50:10+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSks1RUJuaXNuZnZnQ1F0TWVXaHNyVzRybVJIQWxtazZqQzNGeWJERTVtNmFSLUlnVzFPOUNSNEdGeVZrSDBKbEtNLW1GYWx4alNqT1VVeFh0aE9MRm5KV0xEZElvOUtjVE9IUldrYjl4bkUwb1lEaGZETmJZem9CUUZpVGNxalVod1MwX24wa00tWXQwX3hqWUlB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenabhängigkeit",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fff6be4cae31",
+      "title": "Die Förderung einer Lesekultur gibt Kraft und Mut für diejenigen, die sich von einer Drogenabhängigkeit erholen.",
+      "published": "2026-12-08T01:57:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamIxLUo0bjZVbDB5RkZhMzdRdFY3Q2lsdVJ2M0lBQWY2LVF6Y0JLa0hjVWFUa1MtUlpERkhWNk9pVzdFNWZDTW1Tcm54LWpZdkpmRjVEa2lHN2RGQUNrSDUtalFENDlzY1ItUWRqTnJpUHJiT0VGTHZZOVlyT3FWRFJlbkJKZk4wbVZmX1NjTU1jMzlIWDBr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenabhängigkeit",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d08e39e481cf",
+      "title": "Polizei der Gemeinde Tan Thanh: Verstärkte Bemühungen zur Prävention und Bekämpfung von Drogenmissbrauch an Schulen und Unterstützung benachteiligter Schüler.",
+      "published": "2026-12-07T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWNQcFNnRERrYlViUU5PUGN2anNubDdzRzlWN3VlTm5yMkloZVpCODZIT0xzMDRPdTZrQlRXdVo4N0NwVGVEUF8yTkFReDhYdDVrdVREM3NIS2t3Q2NqZWluTEJxc2lZU0xEX2RYVm5GazdJN0xDOW1XcF9TOXU3d0wwMWpzZ2FPTlhvZjA3YzhCZ1dGSFFCM3I4WEZib2JZMTVyNFFFQk1TSlo4X1BqSA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenmissbrauch",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
         }
       ]
     },
@@ -886,25 +1110,6 @@
               "url": "/drugs/tryptophan/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "4fb5456746fb",
-      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie",
-      "published": "2026-12-10T15:25:00+00:00",
-      "sources": [
-        {
-          "name": "medonline",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
         }
       ]
     },
