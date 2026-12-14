@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ramiprilum. 9 vorhergesagte Indikationen."
 permalink: /news/ramiprilum/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Nachrichten zu Ramiprilum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ramiprilum?">
-<strong>Ramiprilum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Ramiprilum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ramiprilum mit den
 <li>Braddock syndrome</li>
 <li>brain stem infarction</li>
 <li>Prinzmetal angina</li>
-<li>intracerebral hemorrhage</li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 Gehirnblutung</span></li>
 <li>ABri amyloidosis</li>
 <li>cerebral artery occlusion</li>
 </ul></li>
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ramiprilum mit den
 <p><a href="{{ '/drugs/ramiprilum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Schwerer E-Scooter-Unfall: Wie Joel aus Gaulsheim eine Gehirnblutung überlebte - Allgemeine Zeitung](https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gehirnblutung</span>
+
+<span class="news-basis">Bezug: “Gehirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Allgemeine Zeitung](https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5)
+
+---
 
 ### [Bluthochdruck: Ab wann wird’s gefährlich – und welche einfache Veränderung Ihren Wert deutlich senkt](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkNHdlk0cUxZZTNpZXlZcnZRdnJUUE5GLW9kRVVqdFJDS091cGswZ3pMUGU0UUlQTmtwZzBhaTZoM1B2RVhQRU9QN21QMUJfbTJoVHFmZDZzY2FCd2wwMU9vZ3RJdjVFUnZBNFU1MThHMkg3VW1jZ0ZTYzdwZVBqT2JTMy1OcnR4NWlBRm9lalpXeEJqeXg4bWpKanY1ZzB3RlZGNVBmODRqMGY5Mk93b0NHN3Y3WWlQUm9Z?oc=5)
 

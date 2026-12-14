@@ -117,6 +117,18 @@
       "count": 2
     }
   ],
+  "/drugs/amlodipinum/": [
+    {
+      "url": "/news/amlodipinum/",
+      "title": "Nachrichten zu Amlodipinum",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)",
+      "count": 1
+    }
+  ],
   "/drugs/amylmetacresol/": [
     {
       "url": "/news/amylmetacresol/",
@@ -254,12 +266,12 @@
     {
       "url": "/news/bosentanum/",
       "title": "Nachrichten zu Bosentanum",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
@@ -437,7 +449,12 @@
     {
       "url": "/news/clobazamum/",
       "title": "Nachrichten zu Clobazamum",
-      "count": 5
+      "count": 11
+    },
+    {
+      "url": "/news/febrile-infection-related-epilepsy-syndrome/",
+      "title": "Nachrichten zu FIRES (febrile infection-related epilepsy syndrome)",
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1254,17 +1271,17 @@
     {
       "url": "/news/metamizole/",
       "title": "Nachrichten zu Metamizole",
-      "count": 8
+      "count": 11
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 5
-    },
-    {
-      "url": "/news/gout/",
-      "title": "Nachrichten zu Gicht (gout)",
-      "count": 3
     }
   ],
   "/drugs/methotrexatum/": [
@@ -1299,6 +1316,18 @@
       "url": "/news/insomnia/",
       "title": "Nachrichten zu Schlafstörungen (insomnia)",
       "count": 6
+    }
+  ],
+  "/drugs/miglustatum/": [
+    {
+      "url": "/news/miglustatum/",
+      "title": "Nachrichten zu Miglustatum",
+      "count": 1
+    },
+    {
+      "url": "/news/fatty-acid-hydroxylase-associated-neurodegeneration/",
+      "title": "Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)",
+      "count": 1
     }
   ],
   "/drugs/minocyclinum/": [
@@ -1773,12 +1802,17 @@
     {
       "url": "/news/ramiprilum/",
       "title": "Nachrichten zu Ramiprilum",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)",
+      "count": 1
     }
   ],
   "/drugs/rasagilinum/": [
@@ -2165,12 +2199,17 @@
     {
       "url": "/news/telmisartanum/",
       "title": "Nachrichten zu Telmisartanum",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)",
+      "count": 1
     }
   ],
   "/drugs/tenofovirum/": [

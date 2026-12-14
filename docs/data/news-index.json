@@ -1,7 +1,57 @@
 {
-  "generated": "2026-12-14T05:19:20.229556+00:00",
-  "count": 224,
+  "generated": "2026-12-14T08:18:24.454212+00:00",
+  "count": 235,
   "news": [
+    {
+      "id": "97960e634047",
+      "title": "Sullivan fires on the rebound in Jamaica friendly",
+      "published": "2026-12-14T02:50:21+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2VrUWlQQ0xNZ1g2ZEE1TF9nNGE5ME1vb2VpX2tEVHJfSlB1cFAxejNGUmp4UjFBb1dzS2RMbWM5WGVfZ25LblJ3UXdoYkJ3YjJtM25hWFBDUnlFb1MzVk9Oa1BJamE3bUotOXJkUDhVUWt6VEpDcHBjRWp0TU1ZVkJFbGRLTDgxQTllclB1QjBlSEduOVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dfe217d3be7",
+      "title": "Weihnachtszauber mit Marcus Fahn (S2/F6) im TV Programm: 14.12. - 21:00 - BR",
+      "published": "2026-12-13T23:29:18+00:00",
+      "sources": [
+        {
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMHFicUZNajZHNEhpekg5S0N0OU1jWGJMRlp2NUU1YTZRSU9UNXdNY0VDSWozaFpreFN0cTFkTGRwUFBKUU1Ha3EwMTQyNFBveDVNYUQzRTZ4eXhlQzAzY3lJYUxVc19HYzFISkt5ZzAzdHI2U1VxdzRNbnpkOXFwUXp5MVJTV1hSOUZpeVpZdGhJYmo0TjNfb1lHNldRcmQ3SU5UaTdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN",
+          "related_drugs": [
+            {
+              "slug": "miglustatum",
+              "name": "Miglustatum",
+              "url": "/drugs/miglustatum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a2a6ff1e8637",
       "title": "ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus",
@@ -52,6 +102,36 @@
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cdf8f282bfb",
+      "title": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung",
+      "published": "2026-12-13T04:06:02+00:00",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "mantle cell lymphoma",
+          "keyword": "Mantelzell-Lymphom",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
             }
           ]
         }
@@ -128,6 +208,440 @@
           "name": "diabetes mellitus",
           "keyword": "Diabetes",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "92ffe05f8f23",
+      "title": "Broadcom's AI Engine Fires on All Cylinders as Wall Street Picks Sides",
+      "published": "2026-12-11T23:32:47+00:00",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaDBHNGNJYVRoUllBekRmUGNURTB3NWFjaGRYdGlzSGZ6VXplazlqZkZKU1dWdWFfOXVnckJnaFZ4bTNLMkw3M1pXQkJDcG5UMTlmSTBPeDlNc2RHX0s2amo2cVh3Wldxd3lqbGJSU1UtTXlOalRqd3JJRTRBUk5ZUzg2a1BFdnJ4MUxvUlUzY1VQSC01QmVzZ25uaU9OOEVfVzA5VW9lbWk0X1NvUV9jRzgzY3lzTl9IdWUxZEpULVZDME5aZ2xPZERVU3Jud3ZHUWhKYU1zTGZCdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de990382b698",
+      "title": "Schwerer E-Scooter-Unfall: Wie Joel aus Gaulsheim eine Gehirnblutung überlebte - Allgemeine Zeitung",
+      "published": "2026-12-11T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Allgemeine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Gehirnblutung",
+          "related_drugs": [
+            {
+              "slug": "amlodipinum",
+              "name": "Amlodipinum",
+              "url": "/drugs/amlodipinum/"
+            },
+            {
+              "slug": "ramiprilum",
+              "name": "Ramiprilum",
+              "url": "/drugs/ramiprilum/"
+            },
+            {
+              "slug": "telmisartanum",
+              "name": "Telmisartanum",
+              "url": "/drugs/telmisartanum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ddd53c05ac57",
+      "title": "Bei Patienten mit Gicht kommt es aufgrund von Selbstmedikation zu Gelenkdeformitäten und Nebennierenrindeninsuffizienz.",
+      "published": "2026-12-11T16:01:56+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht",
+          "related_drugs": [
+            {
+              "slug": "bosentanum",
+              "name": "Bosentanum",
+              "url": "/drugs/bosentanum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d7b96847f36",
+      "title": "Ärzte warnen: Mann erleidet Gelenkverformung durch Selbstmedikation gegen Gicht.",
+      "published": "2026-12-11T11:05:49+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc19lWnU5MVZnR0dkcF90Vk5OTXhwTjhiU0xWdFNJclNqRlZOT2RHaVpjR3hranNiOU5iQkNPeTlsN2dqZGRBdW5Ub2tWQUFDZlZ6S3A5Y291UXBUcnJmUFdEUVJNME9maXc4a2Y4MkwyaHR1MTlpYUNQTE1lazQzVFNJamgzdlNGNTgtTkw5NTJlNm9DZ2p1T2ZIdlQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht",
+          "related_drugs": [
+            {
+              "slug": "bosentanum",
+              "name": "Bosentanum",
+              "url": "/drugs/bosentanum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4043a221fa99",
+      "title": "Pitchside: Alicia Cervantes fires Chivas Femenil in front against Rayadas",
+      "published": "2026-12-11T07:39:55+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkdfaC1nZ2xUVzZlLS1FRGZvdVltZVNPUEwtZDM3aUxOSHc0UlJseU52MDVSQzJvSmlDUmM4ZzV4TFpEZk1BVzQzOERzV2ZnSG9tT1A1aUZTUTd2SnBMSlZUWk10WERJREhJTmVsUHlJaklvcmNlT3BKbHIyQnZodmJ6ZmFPdHFYbDU4eGFJYkFfZ1JxYWRtdWozVERnWXAwRjRGcVZpOFFELU9ja1g1elZzWjM?oc=5"
+        },
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQODdWZEdsQlZvRnlsLXpLZFBqTV9kM2xvcEFfSC1rQm5YRW1xVko5cEZKOG9OR1pEZG9GelhvX3lBaDY3WHFBVEhnVGQwR0hnTEJaQmtUZXAwZFlGSnNsY21yMXVlMjBzVkNaaUxTMEJjbWwxdS1WdkRmWm5pWjFQcFZKUGpBZ1lhZTMxLV9KaEJ1X3B6YmhEdVoxY0FOZUZWR3h1MkpZZHF0TzhFXzdkUGw3Ukc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd1cedeb7ebc",
+      "title": "„Gesundheit ist nicht käuflich, aber finanzielle Sorgen hat man trotzdem“: Familienvater kämpft gegen Krebs - Augsburger Allgemeine",
+      "published": "2026-12-11T06:30:00+00:00",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGpfWmpSRkl0Q0F3dlpqOTFJNDFpRnhOUUZiZ2V4dURzNE5FelF6aHk4aC0yVUVRNVdNT0JSM1Q0UU5fT3NQcUlybV9Dd2ZLdjhNSXpLbGlhN2gtekZIUWp2WENCdFd4dm9KX1I5MDBMTEFpZk5vSzlLMFNRMjZKMElQc1pJWmZ4bU1VSTVGWmdKcFdIcDdUZERpaHBHOHVSanp4REF0VDZ2ZVFUZ1NacElwYi11ckl4aWxaZTBBdV9nUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b81b68cd678",
+      "title": "Tay chân biến dạng sau 10 năm uống thuốc gout gia truyền mua trên mạng",
+      "published": "2026-12-11T00:43:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2RtRUtKNDg4Z3NpeDFYUDdHeTdwN0xycUN5VkZRdlQxYmE5c3RQQnZfeHFEV09zSmxpTVhkaXRZTHBuZWZUd1VFemQtQ2dIZ3ZVb2tFenRQQW5DckdYdHRPT0MtcnpZRkdFN010QkwtUWM2dWdDNmlGektQUkxtZ3kycXpRMEVlUmxhOEp4UEQzbWh0M0NvNU5vNVo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "bosentanum",
+              "name": "Bosentanum",
+              "url": "/drugs/bosentanum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "286de34a7bef",
+      "title": "BASF Fires Up Cavipor and Cellasto Lines While Broker Views Diverge",
+      "published": "2026-12-10T15:43:32+00:00",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdmwxVDJEM2ZraEltSEVCRUNrU0lqaHpSeUxKRFpVVWZEY3l0bWliM0RQdEg3VENvYVFRWlhXd3Fld1IzUk1yVkxrRGRxV0MxTjJfOW9ySy1rbHJRNVlHWnpTb2dIX04yOFJOU3dZZ3RKamExTG5Uc045MTBLWlV5Vm5tSk5tR2tCeW0wdnRFNVhuTU5VVU81TUpiODFqNElEZ2t5RFFDWUFMenRPY1JsWnRTSDQxaU5DNm93TFExVm04Y29UTnhFZU16QVg1MEFRQU5WZDNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a4a3100ab0f8",
+      "title": "Rocket Lab Fires Off Dual Wins: Synspective Launch Cadence and VICTUS HAZE Milestones",
+      "published": "2026-12-10T14:43:41+00:00",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWml1NUtMLXZ5cWs5TVpkaDNHUk5VUFJyNFJ3WjlHcDlMZ2pjaVFWYVU1OVE5MU80TENYOFNJTGxlTHZtM1BCaUtSZFFlN3l0b3NMSWNoTGE4NHFoejZCRk1pOFh6a2R3YzFqQjk4R0hfWUxKeEVUYy01UnN1Z19lNGlFTTZkR1FkZkpfTkZsbzl6Mkw5UnlEd05hWUxVd1NrSDgybF9JN29uUklSLWhSYUpjT0VqUHMxRGNFOXZlTzBQVnBRQmJaMFJXVml3SjRvQ3k1OV83SG5jVUpvNzNpYy1Ia18wTFk4T0NwVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44eda78d1c65",
+      "title": "FDA lehnt Galaktosämie-Medikament Govorestat ab: Familien verlieren Hoffnung",
+      "published": "2026-12-09T15:22:21+00:00",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWJhdEM3VmQ2NGRXNlJvS0E3OXlnOVdNby1hdGM0czZSMEVjTVJHSGhib0RmeXRobUlpNjYzR3h4cDREUktUc1hVSkJxTFBDYkNtSlpQelRBZWp1eXVVUU5kckRSVWZFTDU5cDU1dFlISko1WElld21lWTl5bUpNcG5yQjd4YVBqOEcyOEJFODZROXJxdHNiSWU3VmtnVFp6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "galactosemia",
+          "keyword": "Galaktosämie",
+          "related_drugs": [
+            {
+              "slug": "nitisinonum",
+              "name": "Nitisinonum",
+              "url": "/drugs/nitisinonum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b15fe38326c2",
+      "title": "ViaLase gibt positive Fünfjahresergebnisse der ersten klinischen Studie am Menschen zum neuartigen FLIGHT-Verfahren bei Glaukom bekannt - Business Wire",
+      "published": "2026-12-08T23:42:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "Glaukom",
+          "related_drugs": [
+            {
+              "slug": "amifampridinum",
+              "name": "Amifampridinum",
+              "url": "/drugs/amifampridinum/"
+            },
+            {
+              "slug": "cabergolinum",
+              "name": "Cabergolinum",
+              "url": "/drugs/cabergolinum/"
+            },
+            {
+              "slug": "rivastigminum",
+              "name": "Rivastigminum",
+              "url": "/drugs/rivastigminum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "86f76d455a33",
+      "title": "Monte Rosa Therapeutics-Aktie startet Phase-2-Studie gegen Gicht",
+      "published": "2026-12-08T04:57:44+00:00",
+      "sources": [
+        {
+          "name": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNanR4NE03cTA0NVlmVk5GVXdHOGtRbm9qTDlrQkNqRGhGOHBTaTNXRzQtNEgxOXFjVGpjYjNOU2pBWW9Jc195dllVaEh0Mnoyd3BRM0RqQzRlaFc1clhzWXFOQjhkZFpDWjRZRFpEa1Fnb0FQWkF4a3BxZGp0V0VtU0tSSFhzc1dQYTJ5ZDRid096OWpxZ0RnRU5WYVNuWGRpUjVDNVRDLU5DNXZWN3UxUVdZUzdfMGxZX0VCR2lEelU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht",
+          "related_drugs": [
+            {
+              "slug": "bosentanum",
+              "name": "Bosentanum",
+              "url": "/drugs/bosentanum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aedd8cd9d7c1",
+      "title": "Pitchside Angle: José Castillo fires Chivas into Apertura 2026 final",
+      "published": "2026-12-08T03:39:11+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3Yzd0NoSjNkdlJBRG53SHdsSW50UlhTSzdlSlEzOVJNdEotR0NqMTQ4dTg4d25DejNMOHlzdHJIVkRRbWVydEt4cVF2MmVEbUJrWllhLUZKUkNtalRralQ2NlRpYVI1TkYzenI5b0g0cGtTdGx2SmN2YWtveXZ3cUdVY3pBUzBUYVZWUzRpZ2tjNkVKaVZ3djZxRWlvazRpMVh5algyTU4yUllSbnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
         }
       ]
     },
@@ -236,40 +750,6 @@
               "slug": "famciclovirum",
               "name": "Famciclovirum",
               "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0cdf8f282bfb",
-      "title": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung",
-      "published": "2026-12-13T04:01:03+00:00",
-      "sources": [
-        {
-          "name": "News.de",
-          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5"
-        },
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNTl91d0swTnJjeTNmdjRqdEpsWEp3LVJHSThaTmM2SFN1empvMi1CeHBIaHZLRmllUzFLVENEMkdIelh4S2xodV9GcDdsQWR6UW5iMFl4SkpPazJpcnBqc24zdTFPU0ZuUXprVWxJRnAzeHVrZFFwLVNlYTA4NlVGUnhvelBfU2tXQ195akVSc1JJUjNpMExmX3BYc2VLRlhtX19CYkRNVGNQV3dlZU9PMENYdF9hcmpwaVhYbEplNEtUODFXa1JLem4wY3ZuRFBqdEFuWWR1ZTNBSVJqQ0NweUhhejZrNG9pUWtFSU5xT0NJanBHR0RRSjN2RFRPZW8xNmdDU1dvandaaXZfb0RvZHpNU29NVFBXX1hrOTF2OFJ4V00wY0dIVVJVRks3Nmh5LU4yNl9CT2Y5b1dFYUJDeGRaZU94RDd6QkZFelRsS093UFU0eDFv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "mantle cell lymphoma",
-          "keyword": "Mantelzell-Lymphom",
-          "related_drugs": [
-            {
-              "slug": "bendamustinum",
-              "name": "Bendamustinum",
-              "url": "/drugs/bendamustinum/"
-            },
-            {
-              "slug": "idelalisibum",
-              "name": "Idelalisibum",
-              "url": "/drugs/idelalisibum/"
             }
           ]
         }
@@ -2694,41 +3174,6 @@
       ]
     },
     {
-      "id": "b15fe38326c2",
-      "title": "ViaLase gibt positive Fünfjahresergebnisse der ersten klinischen Studie am Menschen zum neuartigen FLIGHT-Verfahren bei Glaukom bekannt - Business Wire",
-      "published": "2026-12-08T23:42:00+00:00",
-      "sources": [
-        {
-          "name": "Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "Glaukom",
-          "related_drugs": [
-            {
-              "slug": "amifampridinum",
-              "name": "Amifampridinum",
-              "url": "/drugs/amifampridinum/"
-            },
-            {
-              "slug": "cabergolinum",
-              "name": "Cabergolinum",
-              "url": "/drugs/cabergolinum/"
-            },
-            {
-              "slug": "rivastigminum",
-              "name": "Rivastigminum",
-              "url": "/drugs/rivastigminum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "fb518622b50d",
       "title": "Zweiter Rückfall der akuten myeloischen Leukämie. Der 6-jährige Vladyslav wartet auf die Aufnahme in eine innovative Therapie - Cancer Fighters",
       "published": "2026-12-08T18:32:29+00:00",
@@ -4280,121 +4725,6 @@
       ]
     },
     {
-      "id": "bd1cedeb7ebc",
-      "title": "„Gesundheit ist nicht käuflich, aber finanzielle Sorgen hat man trotzdem“: Familienvater kämpft gegen Krebs - Augsburger Allgemeine",
-      "published": "2026-12-09T17:15:00+00:00",
-      "sources": [
-        {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGpfWmpSRkl0Q0F3dlpqOTFJNDFpRnhOUUZiZ2V4dURzNE5FelF6aHk4aC0yVUVRNVdNT0JSM1Q0UU5fT3NQcUlybV9Dd2ZLdjhNSXpLbGlhN2gtekZIUWp2WENCdFd4dm9KX1I5MDBMTEFpZk5vSzlLMFNRMjZKMElQc1pJWmZ4bU1VSTVGWmdKcFdIcDdUZERpaHBHOHVSanp4REF0VDZ2ZVFUZ1NacElwYi11ckl4aWxaZTBBdV9nUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs",
-          "related_drugs": [
-            {
-              "slug": "bendamustinum",
-              "name": "Bendamustinum",
-              "url": "/drugs/bendamustinum/"
-            },
-            {
-              "slug": "cytarabinum",
-              "name": "Cytarabinum",
-              "url": "/drugs/cytarabinum/"
-            },
-            {
-              "slug": "docetaxelum",
-              "name": "Docetaxelum",
-              "url": "/drugs/docetaxelum/"
-            },
-            {
-              "slug": "everolimusum",
-              "name": "Everolimusum",
-              "url": "/drugs/everolimusum/"
-            },
-            {
-              "slug": "idelalisibum",
-              "name": "Idelalisibum",
-              "url": "/drugs/idelalisibum/"
-            },
-            {
-              "slug": "lenalidomidum",
-              "name": "Lenalidomidum",
-              "url": "/drugs/lenalidomidum/"
-            },
-            {
-              "slug": "lenvatinibum",
-              "name": "Lenvatinibum",
-              "url": "/drugs/lenvatinibum/"
-            },
-            {
-              "slug": "ofatumumabum",
-              "name": "Ofatumumabum",
-              "url": "/drugs/ofatumumabum/"
-            },
-            {
-              "slug": "oxaliplatinum",
-              "name": "Oxaliplatinum",
-              "url": "/drugs/oxaliplatinum/"
-            },
-            {
-              "slug": "panobinostatum",
-              "name": "Panobinostatum",
-              "url": "/drugs/panobinostatum/"
-            },
-            {
-              "slug": "pazopanibum",
-              "name": "Pazopanibum",
-              "url": "/drugs/pazopanibum/"
-            },
-            {
-              "slug": "regorafenibum",
-              "name": "Regorafenibum",
-              "url": "/drugs/regorafenibum/"
-            },
-            {
-              "slug": "sunitinibum",
-              "name": "Sunitinibum",
-              "url": "/drugs/sunitinibum/"
-            },
-            {
-              "slug": "vandetanibum",
-              "name": "Vandetanibum",
-              "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "44eda78d1c65",
-      "title": "FDA lehnt Galaktosämie-Medikament Govorestat ab: Familien verlieren Hoffnung",
-      "published": "2026-12-09T15:22:21+00:00",
-      "sources": [
-        {
-          "name": "aktien.news",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWJhdEM3VmQ2NGRXNlJvS0E3OXlnOVdNby1hdGM0czZSMEVjTVJHSGhib0RmeXRobUlpNjYzR3h4cDREUktUc1hVSkJxTFBDYkNtSlpQelRBZWp1eXVVUU5kckRSVWZFTDU5cDU1dFlISko1WElld21lWTl5bUpNcG5yQjd4YVBqOEcyOEJFODZROXJxdHNiSWU3VmtnVFp6?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "galactosemia",
-          "keyword": "Galaktosämie",
-          "related_drugs": [
-            {
-              "slug": "nitisinonum",
-              "name": "Nitisinonum",
-              "url": "/drugs/nitisinonum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1e196f7beb7f",
       "title": "Monte Rosa Therapeutics: H.C. Wainwright bekräftigt Kaufempfehlung nach Start von Phase-2-Gicht-Studie - Investing.com Deutsch",
       "published": "2026-12-08T13:22:00+00:00",
@@ -4402,36 +4732,6 @@
         {
           "name": "Investing.com Deutsch",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd0I3bjg2NC1RdWsyRjR3emVYakxpMGdqZTV1UnpqTmljOEFfVjRIbjVpSm9Nc2JtOExaQ1J0dWFucURlNkJQaFZtSGtTdVRWTU5nMF9GNGJDTWs0TzhJQnhQNVFNR21TaUZYVk41eWFKNnpCT25pR3kwVEMzTG8tN1JBeXdvSkZqSkJFVEZ2TmgwVWVpWDV1a3RRV0hYcEpvUE5wai1ZZnBuMmluY2NHekdWbTFkZnRnNjczNUdmOVRLdVlMeHFfMUozdkRkSEpLbTdZRWxvZ2JxN0p5RVgzZGsxdHA1UEt1bWlr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gicht",
-          "related_drugs": [
-            {
-              "slug": "bosentanum",
-              "name": "Bosentanum",
-              "url": "/drugs/bosentanum/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "86f76d455a33",
-      "title": "Monte Rosa Therapeutics-Aktie startet Phase-2-Studie gegen Gicht",
-      "published": "2026-12-08T04:57:44+00:00",
-      "sources": [
-        {
-          "name": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNanR4NE03cTA0NVlmVk5GVXdHOGtRbm9qTDlrQkNqRGhGOHBTaTNXRzQtNEgxOXFjVGpjYjNOU2pBWW9Jc195dllVaEh0Mnoyd3BRM0RqQzRlaFc1clhzWXFOQjhkZFpDWjRZRFpEa1Fnb0FQWkF4a3BxZGp0V0VtU0tSSFhzc1dQYTJ5ZDRid096OWpxZ0RnRU5WYVNuWGRpUjVDNVRDLU5DNXZWN3UxUVdZUzdfMGxZX0VCR2lEelU?oc=5"
         }
       ],
       "keywords": [

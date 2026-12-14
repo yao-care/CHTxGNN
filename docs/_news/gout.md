@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Gicht (gout)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Gicht (gout). 3 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Gicht (gout). 6 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/gout/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # Nachrichten zu Gicht (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Gicht (gout)?">
-<strong>Gicht (gout)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Gicht (gout)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Gicht“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (6)
+
+### [Bei Patienten mit Gicht kommt es aufgrund von Selbstmedikation zu Gelenkdeformitäten und Nebennierenrindeninsuffizienz.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
+
+2026-12-11
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
+
+---
+
+### [Ärzte warnen: Mann erleidet Gelenkverformung durch Selbstmedikation gegen Gicht.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc19lWnU5MVZnR0dkcF90Vk5OTXhwTjhiU0xWdFNJclNqRlZOT2RHaVpjR3hranNiOU5iQkNPeTlsN2dqZGRBdW5Ub2tWQUFDZlZ6S3A5Y291UXBUcnJmUFdEUVJNME9maXc4a2Y4MkwyaHR1MTlpYUNQTE1lazQzVFNJamgzdlNGNTgtTkw5NTJlNm9DZ2p1T2ZIdlQ?oc=5)
+
+2026-12-11
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc19lWnU5MVZnR0dkcF90Vk5OTXhwTjhiU0xWdFNJclNqRlZOT2RHaVpjR3hranNiOU5iQkNPeTlsN2dqZGRBdW5Ub2tWQUFDZlZ6S3A5Y291UXBUcnJmUFdEUVJNME9maXc4a2Y4MkwyaHR1MTlpYUNQTE1lazQzVFNJamgzdlNGNTgtTkw5NTJlNm9DZ2p1T2ZIdlQ?oc=5)
+
+---
+
+### [Tay chân biến dạng sau 10 năm uống thuốc gout gia truyền mua trên mạng](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2RtRUtKNDg4Z3NpeDFYUDdHeTdwN0xycUN5VkZRdlQxYmE5c3RQQnZfeHFEV09zSmxpTVhkaXRZTHBuZWZUd1VFemQtQ2dIZ3ZVb2tFenRQQW5DckdYdHRPT0MtcnpZRkdFN010QkwtUWM2dWdDNmlGektQUkxtZ3kycXpRMEVlUmxhOEp4UEQzbWh0M0NvNU5vNVo?oc=5)
+
+2026-12-11
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2RtRUtKNDg4Z3NpeDFYUDdHeTdwN0xycUN5VkZRdlQxYmE5c3RQQnZfeHFEV09zSmxpTVhkaXRZTHBuZWZUd1VFemQtQ2dIZ3ZVb2tFenRQQW5DckdYdHRPT0MtcnpZRkdFN010QkwtUWM2dWdDNmlGektQUkxtZ3kycXpRMEVlUmxhOEp4UEQzbWh0M0NvNU5vNVo?oc=5)
+
+---
 
 ### [Monte Rosa Therapeutics: H.C. Wainwright bekräftigt Kaufempfehlung nach Start von Phase-2-Gicht-Studie - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd0I3bjg2NC1RdWsyRjR3emVYakxpMGdqZTV1UnpqTmljOEFfVjRIbjVpSm9Nc2JtOExaQ1J0dWFucURlNkJQaFZtSGtTdVRWTU5nMF9GNGJDTWs0TzhJQnhQNVFNR21TaUZYVk41eWFKNnpCT25pR3kwVEMzTG8tN1JBeXdvSkZqSkJFVEZ2TmgwVWVpWDV1a3RRV0hYcEpvUE5wai1ZZnBuMmluY2NHekdWbTFkZnRnNjczNUdmOVRLdVlMeHFfMUozdkRkSEpLbTdZRWxvZ2JxN0p5RVgzZGsxdHA1UEt1bWlr?oc=5)
 

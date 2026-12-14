@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bosentanum. 8 vorhergesagte Indikationen."
 permalink: /news/bosentanum/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Nachrichten zu Bosentanum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bosentanum?">
-<strong>Bosentanum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Bosentanum</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bosentanum mit den
 <p><a href="{{ '/drugs/bosentanum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (8)
+
+### [Bei Patienten mit Gicht kommt es aufgrund von Selbstmedikation zu Gelenkdeformitäten und Nebennierenrindeninsuffizienz.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
+
+---
 
 ### [Bluthochdruck: Ab wann wird’s gefährlich – und welche einfache Veränderung Ihren Wert deutlich senkt](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkNHdlk0cUxZZTNpZXlZcnZRdnJUUE5GLW9kRVVqdFJDS091cGswZ3pMUGU0UUlQTmtwZzBhaTZoM1B2RVhQRU9QN21QMUJfbTJoVHFmZDZzY2FCd2wwMU9vZ3RJdjVFUnZBNFU1MThHMkg3VW1jZ0ZTYzdwZVBqT2JTMy1OcnR4NWlBRm9lalpXeEJqeXg4bWpKanY1ZzB3RlZGNVBmODRqMGY5Mk93b0NHN3Y3WWlQUm9Z?oc=5)
 
@@ -49,6 +59,26 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bosentanum mit den
 <span class="news-basis">Bezug: “Bluthochdruck” → ursprüngliche Indikation</span>
 
 Quelle: [Schwäbische](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkNHdlk0cUxZZTNpZXlZcnZRdnJUUE5GLW9kRVVqdFJDS091cGswZ3pMUGU0UUlQTmtwZzBhaTZoM1B2RVhQRU9QN21QMUJfbTJoVHFmZDZzY2FCd2wwMU9vZ3RJdjVFUnZBNFU1MThHMkg3VW1jZ0ZTYzdwZVBqT2JTMy1OcnR4NWlBRm9lalpXeEJqeXg4bWpKanY1ZzB3RlZGNVBmODRqMGY5Mk93b0NHN3Y3WWlQUm9Z?oc=5)
+
+---
+
+### [Ärzte warnen: Mann erleidet Gelenkverformung durch Selbstmedikation gegen Gicht.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc19lWnU5MVZnR0dkcF90Vk5OTXhwTjhiU0xWdFNJclNqRlZOT2RHaVpjR3hranNiOU5iQkNPeTlsN2dqZGRBdW5Ub2tWQUFDZlZ6S3A5Y291UXBUcnJmUFdEUVJNME9maXc4a2Y4MkwyaHR1MTlpYUNQTE1lazQzVFNJamgzdlNGNTgtTkw5NTJlNm9DZ2p1T2ZIdlQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc19lWnU5MVZnR0dkcF90Vk5OTXhwTjhiU0xWdFNJclNqRlZOT2RHaVpjR3hranNiOU5iQkNPeTlsN2dqZGRBdW5Ub2tWQUFDZlZ6S3A5Y291UXBUcnJmUFdEUVJNME9maXc4a2Y4MkwyaHR1MTlpYUNQTE1lazQzVFNJamgzdlNGNTgtTkw5NTJlNm9DZ2p1T2ZIdlQ?oc=5)
+
+---
+
+### [Tay chân biến dạng sau 10 năm uống thuốc gout gia truyền mua trên mạng](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2RtRUtKNDg4Z3NpeDFYUDdHeTdwN0xycUN5VkZRdlQxYmE5c3RQQnZfeHFEV09zSmxpTVhkaXRZTHBuZWZUd1VFemQtQ2dIZ3ZVb2tFenRQQW5DckdYdHRPT0MtcnpZRkdFN010QkwtUWM2dWdDNmlGektQUkxtZ3kycXpRMEVlUmxhOEp4UEQzbWh0M0NvNU5vNVo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Bezug: “gout” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2RtRUtKNDg4Z3NpeDFYUDdHeTdwN0xycUN5VkZRdlQxYmE5c3RQQnZfeHFEV09zSmxpTVhkaXRZTHBuZWZUd1VFemQtQ2dIZ3ZVb2tFenRQQW5DckdYdHRPT0MtcnpZRkdFN010QkwtUWM2dWdDNmlGektQUkxtZ3kycXpRMEVlUmxhOEp4UEQzbWh0M0NvNU5vNVo?oc=5)
 
 ---
 

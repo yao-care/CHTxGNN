@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Metamizole. 9 vorhergesagte Indikationen."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Nachrichten zu Metamizole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Metamizole?">
-<strong>Metamizole</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Metamizole</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Metamizole mit den
 <p><a href="{{ '/drugs/metamizole/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (11)
 
 ### [Hormonelle Dynamik beeinflusst den Verlauf der Migräne](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3djQU9hMThDSnJGUFdOVFhVUWFKckp1REIxVjEzZmhCaFFOdmhxY0FxSnRhMG5uSnBTOHlhZ3JJMmYzNE02Vlh4X2ozVDdTbVhjc0dxZllsUTYzRGFyWVhHYlFDdDB2OExfSnJFTWx6bUE1NkVCbGFYaDRZTXBYcXg5WWdrU1hWLVY4TllBOGl6MWR3TzhpTFVlYVdKNFNJeENB?oc=5)
 
@@ -50,6 +50,36 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Metamizole mit den
 <span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
 
 Quelle: [medonline](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3djQU9hMThDSnJGUFdOVFhVUWFKckp1REIxVjEzZmhCaFFOdmhxY0FxSnRhMG5uSnBTOHlhZ3JJMmYzNE02Vlh4X2ozVDdTbVhjc0dxZllsUTYzRGFyWVhHYlFDdDB2OExfSnJFTWx6bUE1NkVCbGFYaDRZTXBYcXg5WWdrU1hWLVY4TllBOGl6MWR3TzhpTFVlYVdKNFNJeENB?oc=5)
+
+---
+
+### [Bei Patienten mit Gicht kommt es aufgrund von Selbstmedikation zu Gelenkdeformitäten und Nebennierenrindeninsuffizienz.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
+
+---
+
+### [Ärzte warnen: Mann erleidet Gelenkverformung durch Selbstmedikation gegen Gicht.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc19lWnU5MVZnR0dkcF90Vk5OTXhwTjhiU0xWdFNJclNqRlZOT2RHaVpjR3hranNiOU5iQkNPeTlsN2dqZGRBdW5Ub2tWQUFDZlZ6S3A5Y291UXBUcnJmUFdEUVJNME9maXc4a2Y4MkwyaHR1MTlpYUNQTE1lazQzVFNJamgzdlNGNTgtTkw5NTJlNm9DZ2p1T2ZIdlQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc19lWnU5MVZnR0dkcF90Vk5OTXhwTjhiU0xWdFNJclNqRlZOT2RHaVpjR3hranNiOU5iQkNPeTlsN2dqZGRBdW5Ub2tWQUFDZlZ6S3A5Y291UXBUcnJmUFdEUVJNME9maXc4a2Y4MkwyaHR1MTlpYUNQTE1lazQzVFNJamgzdlNGNTgtTkw5NTJlNm9DZ2p1T2ZIdlQ?oc=5)
+
+---
+
+### [Tay chân biến dạng sau 10 năm uống thuốc gout gia truyền mua trên mạng](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2RtRUtKNDg4Z3NpeDFYUDdHeTdwN0xycUN5VkZRdlQxYmE5c3RQQnZfeHFEV09zSmxpTVhkaXRZTHBuZWZUd1VFemQtQ2dIZ3ZVb2tFenRQQW5DckdYdHRPT0MtcnpZRkdFN010QkwtUWM2dWdDNmlGektQUkxtZ3kycXpRMEVlUmxhOEp4UEQzbWh0M0NvNU5vNVo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Bezug: “gout” → vorhergesagte Indikation „gout“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2RtRUtKNDg4Z3NpeDFYUDdHeTdwN0xycUN5VkZRdlQxYmE5c3RQQnZfeHFEV09zSmxpTVhkaXRZTHBuZWZUd1VFemQtQ2dIZ3ZVb2tFenRQQW5DckdYdHRPT0MtcnpZRkdFN010QkwtUWM2dWdDNmlGektQUkxtZ3kycXpRMEVlUmxhOEp4UEQzbWh0M0NvNU5vNVo?oc=5)
 
 ---
 
