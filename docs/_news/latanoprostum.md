@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Latanoprostum. 9 vorhergesagte Indikationen."
 permalink: /news/latanoprostum/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Latanoprostum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Latanoprostum?">
-<strong>Latanoprostum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Latanoprostum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Latanoprostum mit 
 <p><a href="{{ '/drugs/latanoprostum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Glaukom: Viele Patienten fühlen sich schlecht aufgeklärt](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [esanum](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5)
+
+---
 
 ### [ViaLase gibt positive Fünfjahresergebnisse der ersten klinischen Studie am Menschen zum neuartigen FLIGHT-Verfahren bei Glaukom bekannt - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5)
 

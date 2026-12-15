@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dorzolamidum. 7 vorhergesagte Indikationen."
 permalink: /news/dorzolamidum/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Dorzolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dorzolamidum?">
-<strong>Dorzolamidum</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Dorzolamidum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dorzolamidum mit d
 <p><a href="{{ '/drugs/dorzolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (9)
+
+### [Glaukom: Viele Patienten fühlen sich schlecht aufgeklärt](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [esanum](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5)
+
+---
 
 ### [Akutes Lungenversagen: Was die Prognose verbessert - Ärzte Zeitung](https://news.google.com/rss/articles/CBMinwFBVV95cUxPenczcS1CZ3AtX2NnNktQeXJHUURCeWxDVHNtWGdQUnNGYndJSWJMclJpR2pPQk1VdjN4X0FTcXE4ZjU3QnAtbmRFU2w3Vl9PNm9JRHNhaW1ZN1N3RUFCLUkwMHF5TUxfTUpQQ2JGN3pIWFVEWHJvVFNreExyRXI5RDdCbmZNbkx2VjBuTXMyNks1VVZiS2pMcklfTVgxd00?oc=5)
 

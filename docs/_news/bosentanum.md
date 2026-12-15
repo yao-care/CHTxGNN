@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bosentanum. 8 vorhergesagte Indikationen."
 permalink: /news/bosentanum/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Bosentanum
@@ -42,11 +42,11 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bosentanum mit den
 
 ## Verwandte Nachrichten (8)
 
-### [Bei Patienten mit Gicht kommt es aufgrund von Selbstmedikation zu Gelenkdeformitäten und Nebennierenrindeninsuffizienz.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
+### [Người bệnh gout biến dạng khớp, suy tuyến thượng thận do tự dùng thuốc](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
 
-2026-12-11 <span class="news-indication-tag">Gicht</span>
+2026-12-11 <span class="news-indication-tag">gout</span>
 
-<span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
+<span class="news-basis">Bezug: “gout” → vorhergesagte Indikation „gout“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
 

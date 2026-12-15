@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Acetazolamidum. 10 vorhergesagte Indikationen."
 permalink: /news/acetazolamidum/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Acetazolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Acetazolamidum?">
-<strong>Acetazolamidum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Acetazolamidum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <p><a href="{{ '/drugs/acetazolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
 
 ### [BioMarin Pharmaceutical Inc. erhält FDA-Zulassung zur Ausweitung der Behandlung mit POMBILITI und OPFOLDA auf Jugendliche ab 12 Jahren mit spät einsetzender Pompe-Krankheit - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWlxdUg1VWJfWW9jWDJWNWR6aXVZZmhHaGJYX09rSzE5ZEpFSUxhTjNGd2xhT0d2bkdTX0U1RFlYVDVnRXYyVnpkNmxRUWZNdi1BNmphcENkX0tHMlBvUXIwN1lDeWU3YUg2RVlZaGc5MlVGVGg0bHQzQlVibGFXMjI2Y2hHOVEwZ2xCTk9KQmV0MXlXOWtwbzlRMXVISm44U2oxNU5mYW41NlNyWVpVQjNhVThuWFl4QUNlNWZyUkVnTXUtM1FLaE5WTXlWVl9RMHNHZkNhcmczYld1UHNZeWc1cXJIQkVOb29rVWVzV05OZmYyd2RBUjNR?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <span class="news-basis">Bezug: “Pompe-Krankheit” → vorhergesagte Indikation „glycogen storage disease due to acid maltase deficiency, late-onset“ (L5)</span>
 
 Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWlxdUg1VWJfWW9jWDJWNWR6aXVZZmhHaGJYX09rSzE5ZEpFSUxhTjNGd2xhT0d2bkdTX0U1RFlYVDVnRXYyVnpkNmxRUWZNdi1BNmphcENkX0tHMlBvUXIwN1lDeWU3YUg2RVlZaGc5MlVGVGg0bHQzQlVibGFXMjI2Y2hHOVEwZ2xCTk9KQmV0MXlXOWtwbzlRMXVISm44U2oxNU5mYW41NlNyWVpVQjNhVThuWFl4QUNlNWZyUkVnTXUtM1FLaE5WTXlWVl9RMHNHZkNhcmczYld1UHNZeWc1cXJIQkVOb29rVWVzV05OZmYyd2RBUjNR?oc=5)
+
+---
+
+### [Glaukom: Viele Patienten fühlen sich schlecht aufgeklärt](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [esanum](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5)
 
 ---
 

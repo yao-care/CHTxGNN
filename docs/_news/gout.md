@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Gicht (gout). 6 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/gout/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Gicht (gout)
@@ -33,7 +33,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Gicht“ und list
 
 ## Verwandte Nachrichten (6)
 
-### [Bei Patienten mit Gicht kommt es aufgrund von Selbstmedikation zu Gelenkdeformitäten und Nebennierenrindeninsuffizienz.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
+### [Người bệnh gout biến dạng khớp, suy tuyến thượng thận do tự dùng thuốc](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
 
 2026-12-11
 
