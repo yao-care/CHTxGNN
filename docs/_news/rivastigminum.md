@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigminum?">
-<strong>Rivastigminum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigminum</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigminum mit 
 <p><a href="{{ '/drugs/rivastigminum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (10)
+
+### [Inuspherese bei Long Covid, ME/CFS, Alzheimer und Parkinson: Therapieansätze in der Umweltmedizin](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG5TN1JsQnZZbTJDaFlKTWJoTzJjRDhSSGpKVENaWjFoazdoQ1g2XzBCTDNNVE9MQWhCMVJicTBEQ19yRko4SE05dmhRbzBvUllncDF3S2R1V2NVZFIyMGdkZ3c1N2NLeVEtQlBQd0x1V0dtaW1qWjBLX2Q3SU9OQzY3QlBSU0lZUFBRSHBhbXZIR2oxMWlhOWN0Mm50MHZCTHZGWmN5MmE0SExuZWJySGJUaVpDeUNkMzNfT1hEOWstRkVoM0hTMVE2cXBlUGxHc1JRcGFB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Alzheimer</span> <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
+
+Quelle: [businessportal24](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG5TN1JsQnZZbTJDaFlKTWJoTzJjRDhSSGpKVENaWjFoazdoQ1g2XzBCTDNNVE9MQWhCMVJicTBEQ19yRko4SE05dmhRbzBvUllncDF3S2R1V2NVZFIyMGdkZ3c1N2NLeVEtQlBQd0x1V0dtaW1qWjBLX2Q3SU9OQzY3QlBSU0lZUFBRSHBhbXZIR2oxMWlhOWN0Mm50MHZCTHZGWmN5MmE0SExuZWJySGJUaVpDeUNkMzNfT1hEOWstRkVoM0hTMVE2cXBlUGxHc1JRcGFB?oc=5)
+
+---
 
 ### [Glaukom: Viele Patienten fühlen sich schlecht aufgeklärt](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5)
 

@@ -1,7 +1,167 @@
 {
-  "generated": "2026-12-15T02:37:36.588879+00:00",
-  "count": 236,
+  "generated": "2026-12-15T05:41:51.320919+00:00",
+  "count": 240,
   "news": [
+    {
+      "id": "83d9c8e4d018",
+      "title": "Inuspherese bei Long Covid, ME/CFS, Alzheimer und Parkinson: Therapieansätze in der Umweltmedizin",
+      "published": "2026-12-14T18:33:16+00:00",
+      "sources": [
+        {
+          "name": "businessportal24",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG5TN1JsQnZZbTJDaFlKTWJoTzJjRDhSSGpKVENaWjFoazdoQ1g2XzBCTDNNVE9MQWhCMVJicTBEQ19yRko4SE05dmhRbzBvUllncDF3S2R1V2NVZFIyMGdkZ3c1N2NLeVEtQlBQd0x1V0dtaW1qWjBLX2Q3SU9OQzY3QlBSU0lZUFBRSHBhbXZIR2oxMWlhOWN0Mm50MHZCTHZGWmN5MmE0SExuZWJySGJUaVpDeUNkMzNfT1hEOWstRkVoM0hTMVE2cXBlUGxHc1JRcGFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abf468426721",
+      "title": "Chlordioxid bei Long Covid ist gefährlich statt eine echte Therapie.",
+      "published": "2026-12-14T05:33:58+00:00",
+      "sources": [
+        {
+          "name": "Heute",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWS1ZVFRJS1gtYmc0cXlrdW9BOUw1THZVMUg3OWloa3ozR1pFS0RQZ2NxY0hkTl94WlR1RThpMVNBVnQ5OGRPMy03ckZlMmNkUzRsZDhwU2NaVTNDbEN5dGVxQ2h1SVVqd0VXR1JuMnc3M21GY3BrdmZrdF9NWHhfOGM5cXNJTnFIYmluc093SW9ITWtvaXowVnRoUQ?oc=5"
+        },
+        {
+          "name": "Quarks",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpR3hMQkJQYTZrVUhSdk1HNC1DNmxwQ2Z6YW9PMDF6THlHUnotZ0x0dnJKS0tZWkFwZHh1TmpVT1FCTGdrTkZWOXlNeURQb1F4ZjB2ZWpTOGdXeDlYYjk1MWplYktzVl81NE55Vg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01aab0a49910",
+      "title": "Behörden warnen – Falsches Wundermittel gegen Long Covid ist Gift",
+      "published": "2026-12-14T10:45:00+00:00",
+      "sources": [
+        {
+          "name": "Heute",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjBod21mb3JLbHF4c21kUjd3UVRoRUJKYjNXQnhZVkRRQktLTHd3QzVOTXBEUjhDSlp5RHNhNHNJSjhBS1lDci1YSmV2Rm9HY1gzVWlqWnNHYXdrOEVMNkk5d1FWOXFseGFSZ216ZzUtd1RXQW15aXJfQW5CYjZsUTJERnFvUWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8e4858be02b",
+      "title": "Patienten mit Long Covid, Rheuma und Herzproblemen",
+      "published": "2026-12-13T21:33:09+00:00",
+      "sources": [
+        {
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ2pub2RIZmJCLTBFY1M4b0dkclpXeGRKOFJWczl0UFd3bmttOS10SmthMERVWTdkNnNjXy1KeUlURmhfR3ZiSHVfZFFvd0x2b3pNTy1Sa0oxQTBneWR0YWFnWnlxbDBaTjA5TTBMN2tHZko3TlJicW5lQ1dnbGl3emJsTUlUWXJGRE4wRjlyMnpvT0ttZC10dUNZT1dxU0tUS25aeFZJZzU1dEhDa0ZjS3JFOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0d6a92589fac",
+      "title": "Novo Nordisk Aktie: NIH will Semaglutid gegen Long Covid prüfen - Börse Express",
+      "published": "2026-12-13T16:59:04+00:00",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPejMzRDlseWtNVTVEcG9lTFpwblJFUEVSMDhGdUE2cVlqMzd0LU92TXJRLTBxRzBTSm41aVZEWEJfNmFkRFpJc202ZzBhRWFxamM3YVJNYWRFTS1La05OUWtZNE1oT19VZFRSZXJ5UW92T01Bc3RMenBtVkJldnI2azlnSjBOeFZudXZJbmc3UGZrNklpNUVaaVlDNUIwcWdaT3IxUnNaRktuWkJDQnRGTnJrMExNUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a2a6ff1e8637",
       "title": "ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus",
@@ -52,36 +212,6 @@
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0cdf8f282bfb",
-      "title": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung",
-      "published": "2026-12-13T04:06:02+00:00",
-      "sources": [
-        {
-          "name": "News.de",
-          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "mantle cell lymphoma",
-          "keyword": "Mantelzell-Lymphom",
-          "related_drugs": [
-            {
-              "slug": "bendamustinum",
-              "name": "Bendamustinum",
-              "url": "/drugs/bendamustinum/"
-            },
-            {
-              "slug": "idelalisibum",
-              "name": "Idelalisibum",
-              "url": "/drugs/idelalisibum/"
             }
           ]
         }
@@ -158,6 +288,215 @@
           "name": "diabetes mellitus",
           "keyword": "Diabetes",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9c44609f7e29",
+      "title": "Wieder stündliche Zugverbindungen zwischen Mals und Meran",
+      "published": "2026-12-11T15:39:00+00:00",
+      "sources": [
+        {
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRzN3Mk51V2FmcnlsUmM2R3A0T213UXZNaFJ5YVNNU01GR2pCdWpSU3AzY0NBVGRLbkJPWVgzOXBFYW1SS0hpSWxFSDVqbmgxdk9LTzJJNDk2YUxTN1NHOHhsejRiZXVQY0xBbUFHQ29XSlFwbTVUcDRYWWh6WkN0V2hCSXhLeU1iN3I4NUVTNFUzNVFTSUI1UzZlU2Mzd1ZrV1YwcjliMHFCV2lJLWhKb2hnYy1sRXlydnI4MmE4TDA1VmttaWRqQW4zWTRGc0xXQnVBSTI3Z2RYYzVWMmdWSjQ2WU9ORnROR0HSAe8BQVVfeXFMTV9UNEw0S3ZCWjJ4b1BSVFBSN2k5TnltQWIxM2Y1NHRmV1VFRzBySHhBeHVTZUFnV0E4UlkxMGlEaVpYOTdGQ1Y1S1lqRVlCWmYwZFhIRUhORkZFQnhvRWdWZEtMbWZESmZmSzJzRDNZX2hscjA1TEc1ZHN0N0lnYXNyXy15dXZWRUR1b2RET0pUZWJBdXdJRG81VlVfY3BibUd4eUJTT3VqaXMxOU5fSFE2Y0hZbGtncFp6OHpkelgzMVRVVGFRLTNaUG9iTjBMU2w5ZGh0QUlUdjVYMVRibTJGbDVFaVVwTzNPclRJSkk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "MALS",
+          "related_drugs": [
+            {
+              "slug": "bezlotoxumabum",
+              "name": "Bezlotoxumabum",
+              "url": "/drugs/bezlotoxumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b48c6b0dadcf",
+      "title": "Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals - Südtirol News",
+      "published": "2026-12-11T14:42:32+00:00",
+      "sources": [
+        {
+          "name": "Südtirol News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkFrazBTWHZwV2U5bDI1VEFPemREZ3dtYXZyWHFuZmd2RjNJRHowcWNhRHBRZzZhYWZnUFJmY2RPUV9jMll4WTJBODVLZ1ZwUWt5Y3BWX01hLVEtNnVvSElPRmZFMFhQNHpGbUN5YzFzTVEzSlkycnRJcFhZNVA1b0lkd0gxTElSeHdsR0VXaDdKRUtoZTRWcHRHWU5mSWNl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "MALS",
+          "related_drugs": [
+            {
+              "slug": "bezlotoxumabum",
+              "name": "Bezlotoxumabum",
+              "url": "/drugs/bezlotoxumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "531cfa3328d7",
+      "title": "Impfstoff gegen Lyme-Borreliose bei Pferden bedingt zugelassen",
+      "published": "2026-12-11T13:34:47+00:00",
+      "sources": [
+        {
+          "name": "ProPferd.at",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObko3NTFPVG1fSnpLXzNjNjQ5T295ejg4SDNRQmxhTjdjZU9BUThZTkY1LVVQeEIyVk1nSm5SV0lpWmhuczVTbWtLbzhHSF9JcXktLWJQZm9qdWw1X0VZSFhLNDZzWmlhX2Z4V2NZUlRSNWhJdlRmZlZCRjRRLXFvNXFENllvQUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose",
+          "related_drugs": [
+            {
+              "slug": "meropenemum",
+              "name": "Meropenemum",
+              "url": "/drugs/meropenemum/"
+            },
+            {
+              "slug": "pyrazinamidum",
+              "name": "Pyrazinamidum",
+              "url": "/drugs/pyrazinamidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c9be4c3d835e",
+      "title": "Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals | Alle News | News | Südtiroler Landesverwaltung - News | Südtiroler Landesverwaltung",
+      "published": "2026-12-11T12:59:00+00:00",
+      "sources": [
+        {
+          "name": "News | Südtiroler Landesverwaltung",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNei1GbkxjMWhLc2ZJZkxsWDhldEs1dUEwcm1hU0xabU5jOHhidFp2S0l1RkxzM1NRdmdTMzRublhRWU1zX2tTVWJ3R0tqMkw1NnVvb0xBZlhJcnhPX3RTc3N4NTdFYlV6SFR4Y1hNNGdTY250SmU2YmVDbXZ3T0d4VEhhOFp4dmw4bTJEb1M0aDNwdUhzR2ZZSg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "MALS",
+          "related_drugs": [
+            {
+              "slug": "bezlotoxumabum",
+              "name": "Bezlotoxumabum",
+              "url": "/drugs/bezlotoxumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6451f0fbe682",
+      "title": "Magengeschwür – einfach erklärt",
+      "published": "2026-12-11T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "stol.it",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvejVxSTVKRld5ek43eU1DeDc5Y0ltSUN4am41cHhfVFNQcURrUUYxcnNQNjZtSmZZZzhBMU1jSDBseTZ5NmhlTjVlY2hpLTJFVGNDWGIzbXlUOVNxOXJxMHgzaFEzNnZXTS1iTi1PdU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "Magengeschwür",
+          "related_drugs": [
+            {
+              "slug": "oxybutyninum",
+              "name": "Oxybutyninum",
+              "url": "/drugs/oxybutyninum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed1ab4986744",
+      "title": "Gesundheit: Wie wird eine Demenz-Diagnose gestellt?",
+      "published": "2026-12-11T02:22:04+00:00",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5701e00a1751",
+      "title": "Dr. Bush spricht über Lyme-Borreliose - MSD Manuals",
+      "published": "2026-12-10T12:28:56+00:00",
+      "sources": [
+        {
+          "name": "MSD Manuals",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGJzemFINFJEbGxzR1h1MlpnajB4R1FUS2tXQ050bjZobGJrZEh4SEx3bTZKRnpNWFJEVldlMmhHRW9qTVpTTDl5RDRwbGRMbzlKQVByNEVkdTMydWd3WEtGR0F0X1MyUTExWEQzYlFNZEpsU2tzeDhKTHN1c0NuLS03b1U5NktWa3pRcVdPVjhuXzZvdVlEZWp4Yk1UMG1sbGZyTnlyZ3ByZWxjMnVKUm5R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose",
+          "related_drugs": [
+            {
+              "slug": "meropenemum",
+              "name": "Meropenemum",
+              "url": "/drugs/meropenemum/"
+            },
+            {
+              "slug": "pyrazinamidum",
+              "name": "Pyrazinamidum",
+              "url": "/drugs/pyrazinamidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cdf8f282bfb",
+      "title": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung",
+      "published": "2026-12-13T04:06:02+00:00",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "mantle cell lymphoma",
+          "keyword": "Mantelzell-Lymphom",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            }
+          ]
         }
       ]
     },
@@ -701,36 +1040,6 @@
       ]
     },
     {
-      "id": "0d6a92589fac",
-      "title": "Novo Nordisk Aktie: NIH will Semaglutid gegen Long Covid prüfen - Börse Express",
-      "published": "2026-12-13T16:59:04+00:00",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPejMzRDlseWtNVTVEcG9lTFpwblJFUEVSMDhGdUE2cVlqMzd0LU92TXJRLTBxRzBTSm41aVZEWEJfNmFkRFpJc202ZzBhRWFxamM3YVJNYWRFTS1La05OUWtZNE1oT19VZFRSZXJ5UW92T01Bc3RMenBtVkJldnI2azlnSjBOeFZudXZJbmc3UGZrNklpNUVaaVlDNUIwcWdaT3IxUnNaRktuWkJDQnRGTnJrMExNUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "de5268bd59ed",
       "title": "Petition fordert mehr Hilfe für Menschen mit ME/CFS und Long Covid in Wien - Welt Stimme",
       "published": "2026-12-13T06:17:13+00:00",
@@ -1041,56 +1350,6 @@
       ]
     },
     {
-      "id": "9c44609f7e29",
-      "title": "Wieder stündliche Zugverbindungen zwischen Mals und Meran",
-      "published": "2026-12-11T15:39:00+00:00",
-      "sources": [
-        {
-          "name": "RaiNews",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRzN3Mk51V2FmcnlsUmM2R3A0T213UXZNaFJ5YVNNU01GR2pCdWpSU3AzY0NBVGRLbkJPWVgzOXBFYW1SS0hpSWxFSDVqbmgxdk9LTzJJNDk2YUxTN1NHOHhsejRiZXVQY0xBbUFHQ29XSlFwbTVUcDRYWWh6WkN0V2hCSXhLeU1iN3I4NUVTNFUzNVFTSUI1UzZlU2Mzd1ZrV1YwcjliMHFCV2lJLWhKb2hnYy1sRXlydnI4MmE4TDA1VmttaWRqQW4zWTRGc0xXQnVBSTI3Z2RYYzVWMmdWSjQ2WU9ORnROR0HSAe8BQVVfeXFMTV9UNEw0S3ZCWjJ4b1BSVFBSN2k5TnltQWIxM2Y1NHRmV1VFRzBySHhBeHVTZUFnV0E4UlkxMGlEaVpYOTdGQ1Y1S1lqRVlCWmYwZFhIRUhORkZFQnhvRWdWZEtMbWZESmZmSzJzRDNZX2hscjA1TEc1ZHN0N0lnYXNyXy15dXZWRUR1b2RET0pUZWJBdXdJRG81VlVfY3BibUd4eUJTT3VqaXMxOU5fSFE2Y0hZbGtncFp6OHpkelgzMVRVVGFRLTNaUG9iTjBMU2w5ZGh0QUlUdjVYMVRibTJGbDVFaVVwTzNPclRJSkk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "celiac trunk compression syndrome",
-          "keyword": "MALS",
-          "related_drugs": [
-            {
-              "slug": "bezlotoxumabum",
-              "name": "Bezlotoxumabum",
-              "url": "/drugs/bezlotoxumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b48c6b0dadcf",
-      "title": "Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals - Südtirol News",
-      "published": "2026-12-11T14:42:32+00:00",
-      "sources": [
-        {
-          "name": "Südtirol News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkFrazBTWHZwV2U5bDI1VEFPemREZ3dtYXZyWHFuZmd2RjNJRHowcWNhRHBRZzZhYWZnUFJmY2RPUV9jMll4WTJBODVLZ1ZwUWt5Y3BWX01hLVEtNnVvSElPRmZFMFhQNHpGbUN5YzFzTVEzSlkycnRJcFhZNVA1b0lkd0gxTElSeHdsR0VXaDdKRUtoZTRWcHRHWU5mSWNl?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "celiac trunk compression syndrome",
-          "keyword": "MALS",
-          "related_drugs": [
-            {
-              "slug": "bezlotoxumabum",
-              "name": "Bezlotoxumabum",
-              "url": "/drugs/bezlotoxumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "8d1dd7ca30b2",
       "title": "Ab Sonntag wieder durchgehend von Mals nach Meran",
       "published": "2026-12-11T14:29:00+00:00",
@@ -1116,36 +1375,6 @@
       ]
     },
     {
-      "id": "531cfa3328d7",
-      "title": "Impfstoff gegen Lyme-Borreliose bei Pferden bedingt zugelassen",
-      "published": "2026-12-11T13:34:47+00:00",
-      "sources": [
-        {
-          "name": "ProPferd.at",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObko3NTFPVG1fSnpLXzNjNjQ5T295ejg4SDNRQmxhTjdjZU9BUThZTkY1LVVQeEIyVk1nSm5SV0lpWmhuczVTbWtLbzhHSF9JcXktLWJQZm9qdWw1X0VZSFhLNDZzWmlhX2Z4V2NZUlRSNWhJdlRmZlZCRjRRLXFvNXFENllvQUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "Borreliose",
-          "related_drugs": [
-            {
-              "slug": "meropenemum",
-              "name": "Meropenemum",
-              "url": "/drugs/meropenemum/"
-            },
-            {
-              "slug": "pyrazinamidum",
-              "name": "Pyrazinamidum",
-              "url": "/drugs/pyrazinamidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d802cacd0a45",
       "title": "IDEAYA Biosciences gibt die FDA-Zulassung des neuen Arzneimittels Darovasertib in Kombination mit Crizotinib für Patienten mit metastasiertem Uveamelanom bekannt. - AIM at Melanoma Foundation",
       "published": "2026-12-11T12:56:29+00:00",
@@ -1165,31 +1394,6 @@
               "slug": "carfilzomibum",
               "name": "Carfilzomibum",
               "url": "/drugs/carfilzomibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6451f0fbe682",
-      "title": "Magengeschwür – einfach erklärt",
-      "published": "2026-12-11T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "stol.it",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvejVxSTVKRld5ek43eU1DeDc5Y0ltSUN4am41cHhfVFNQcURrUUYxcnNQNjZtSmZZZzhBMU1jSDBseTZ5NmhlTjVlY2hpLTJFVGNDWGIzbXlUOVNxOXJxMHgzaFEzNnZXTS1iTi1PdU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "Magengeschwür",
-          "related_drugs": [
-            {
-              "slug": "oxybutyninum",
-              "name": "Oxybutyninum",
-              "url": "/drugs/oxybutyninum/"
             }
           ]
         }
@@ -1261,36 +1465,6 @@
           "name": "melanoma",
           "keyword": "Melanom",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5701e00a1751",
-      "title": "Dr. Bush spricht über Lyme-Borreliose - MSD Manuals",
-      "published": "2026-12-10T12:28:56+00:00",
-      "sources": [
-        {
-          "name": "MSD Manuals",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGJzemFINFJEbGxzR1h1MlpnajB4R1FUS2tXQ050bjZobGJrZEh4SEx3bTZKRnpNWFJEVldlMmhHRW9qTVpTTDl5RDRwbGRMbzlKQVByNEVkdTMydWd3WEtGR0F0X1MyUTExWEQzYlFNZEpsU2tzeDhKTHN1c0NuLS03b1U5NktWa3pRcVdPVjhuXzZvdVlEZWp4Yk1UMG1sbGZyTnlyZ3ByZWxjMnVKUm5R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "Borreliose",
-          "related_drugs": [
-            {
-              "slug": "meropenemum",
-              "name": "Meropenemum",
-              "url": "/drugs/meropenemum/"
-            },
-            {
-              "slug": "pyrazinamidum",
-              "name": "Pyrazinamidum",
-              "url": "/drugs/pyrazinamidum/"
-            }
-          ]
         }
       ]
     },
@@ -2018,31 +2192,6 @@
       ]
     },
     {
-      "id": "c9be4c3d835e",
-      "title": "Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals | Alle News | News | Südtiroler Landesverwaltung - News | Südtiroler Landesverwaltung",
-      "published": "2026-12-11T12:59:00+00:00",
-      "sources": [
-        {
-          "name": "News | Südtiroler Landesverwaltung",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNei1GbkxjMWhLc2ZJZkxsWDhldEs1dUEwcm1hU0xabU5jOHhidFp2S0l1RkxzM1NRdmdTMzRublhRWU1zX2tTVWJ3R0tqMkw1NnVvb0xBZlhJcnhPX3RTc3N4NTdFYlV6SFR4Y1hNNGdTY250SmU2YmVDbXZ3T0d4VEhhOFp4dmw4bTJEb1M0aDNwdUhzR2ZZSg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "celiac trunk compression syndrome",
-          "keyword": "MALS",
-          "related_drugs": [
-            {
-              "slug": "bezlotoxumabum",
-              "name": "Bezlotoxumabum",
-              "url": "/drugs/bezlotoxumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9e2478620eb5",
       "title": "Novo Nordisk Aktie: Semaglutid gegen Long Covid - Börse Express",
       "published": "2026-12-11T11:43:05+00:00",
@@ -2069,25 +2218,6 @@
               "url": "/drugs/famciclovirum/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "ed1ab4986744",
-      "title": "Gesundheit: Wie wird eine Demenz-Diagnose gestellt?",
-      "published": "2026-12-11T02:22:04+00:00",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
         }
       ]
     },

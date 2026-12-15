@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Galantaminum. 9 vorhergesagte Indikationen."
 permalink: /news/galantaminum/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Galantaminum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Galantaminum?">
-<strong>Galantaminum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Galantaminum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Galantaminum mit d
 <p><a href="{{ '/drugs/galantaminum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Inuspherese bei Long Covid, ME/CFS, Alzheimer und Parkinson: Therapieansätze in der Umweltmedizin](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG5TN1JsQnZZbTJDaFlKTWJoTzJjRDhSSGpKVENaWjFoazdoQ1g2XzBCTDNNVE9MQWhCMVJicTBEQ19yRko4SE05dmhRbzBvUllncDF3S2R1V2NVZFIyMGdkZ3c1N2NLeVEtQlBQd0x1V0dtaW1qWjBLX2Q3SU9OQzY3QlBSU0lZUFBRSHBhbXZIR2oxMWlhOWN0Mm50MHZCTHZGWmN5MmE0SExuZWJySGJUaVpDeUNkMzNfT1hEOWstRkVoM0hTMVE2cXBlUGxHc1JRcGFB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Alzheimer</span> <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
+
+Quelle: [businessportal24](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG5TN1JsQnZZbTJDaFlKTWJoTzJjRDhSSGpKVENaWjFoazdoQ1g2XzBCTDNNVE9MQWhCMVJicTBEQ19yRko4SE05dmhRbzBvUllncDF3S2R1V2NVZFIyMGdkZ3c1N2NLeVEtQlBQd0x1V0dtaW1qWjBLX2Q3SU9OQzY3QlBSU0lZUFBRSHBhbXZIR2oxMWlhOWN0Mm50MHZCTHZGWmN5MmE0SExuZWJySGJUaVpDeUNkMzNfT1hEOWstRkVoM0hTMVE2cXBlUGxHc1JRcGFB?oc=5)
+
+---
 
 ### [Gesundheit: Wie wird eine Demenz-Diagnose gestellt?](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5)
 
