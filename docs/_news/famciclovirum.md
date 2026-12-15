@@ -63,13 +63,13 @@ Quelle: [Heute](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjBod21mb3J
 
 ---
 
-### [Chlordioxid bei Long Covid ist gefährlich statt eine echte Therapie.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWS1ZVFRJS1gtYmc0cXlrdW9BOUw1THZVMUg3OWloa3ozR1pFS0RQZ2NxY0hkTl94WlR1RThpMVNBVnQ5OGRPMy03ckZlMmNkUzRsZDhwU2NaVTNDbEN5dGVxQ2h1SVVqd0VXR1JuMnc3M21GY3BrdmZrdF9NWHhfOGM5cXNJTnFIYmluc093SW9ITWtvaXowVnRoUQ?oc=5)
+### [Chlordioxid bei Long Covid — gefährlich statt echte Therapie](https://news.google.com/rss/articles/CBMibEFVX3lxTFBpR3hMQkJQYTZrVUhSdk1HNC1DNmxwQ2Z6YW9PMDF6THlHUnotZ0x0dnJKS0tZWkFwZHh1TmpVT1FCTGdrTkZWOXlNeURQb1F4ZjB2ZWpTOGdXeDlYYjk1MWplYktzVl81NE55Vg?oc=5)
 
 2026-12-14 <span class="news-indication-tag">Long Covid</span>
 
 <span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
 
-Quelle: [Heute](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWS1ZVFRJS1gtYmc0cXlrdW9BOUw1THZVMUg3OWloa3ozR1pFS0RQZ2NxY0hkTl94WlR1RThpMVNBVnQ5OGRPMy03ckZlMmNkUzRsZDhwU2NaVTNDbEN5dGVxQ2h1SVVqd0VXR1JuMnc3M21GY3BrdmZrdF9NWHhfOGM5cXNJTnFIYmluc093SW9ITWtvaXowVnRoUQ?oc=5) · [Quarks](https://news.google.com/rss/articles/CBMibEFVX3lxTFBpR3hMQkJQYTZrVUhSdk1HNC1DNmxwQ2Z6YW9PMDF6THlHUnotZ0x0dnJKS0tZWkFwZHh1TmpVT1FCTGdrTkZWOXlNeURQb1F4ZjB2ZWpTOGdXeDlYYjk1MWplYktzVl81NE55Vg?oc=5)
+Quelle: [Quarks](https://news.google.com/rss/articles/CBMibEFVX3lxTFBpR3hMQkJQYTZrVUhSdk1HNC1DNmxwQ2Z6YW9PMDF6THlHUnotZ0x0dnJKS0tZWkFwZHh1TmpVT1FCTGdrTkZWOXlNeURQb1F4ZjB2ZWpTOGdXeDlYYjk1MWplYktzVl81NE55Vg?oc=5)
 
 ---
 

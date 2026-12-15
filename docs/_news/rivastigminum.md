@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigminum?">
-<strong>Rivastigminum</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigminum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigminum mit 
 <p><a href="{{ '/drugs/rivastigminum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (11)
+
+### [Big Pharma im Alzheimer-Wettlauf: Leqembi verzögert, aber heilt nicht](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzRCVUs0T1oxa2pPanpsQ2FQTXlyekNaWG43RGk3Qkc2MUx4SkNxVmduZzlVUXMzS0ZldWotRGZfN2s1eXQ2ckttN1d4NFVTUFllYlNlRVNCUl9valp3aGRXQnAtYTN6dmNPSGN1dUxkSWU1VVFiSXRNQU1yRVpveldyc3lkQkZrdFYtaEN0a2UxRGhKd1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Alzheimer</span>
+
+<span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzRCVUs0T1oxa2pPanpsQ2FQTXlyekNaWG43RGk3Qkc2MUx4SkNxVmduZzlVUXMzS0ZldWotRGZfN2s1eXQ2ckttN1d4NFVTUFllYlNlRVNCUl9valp3aGRXQnAtYTN6dmNPSGN1dUxkSWU1VVFiSXRNQU1yRVpveldyc3lkQkZrdFYtaEN0a2UxRGhKd1E?oc=5)
+
+---
 
 ### [Inuspherese bei Long Covid, ME/CFS, Alzheimer und Parkinson: Therapieansätze in der Umweltmedizin](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG5TN1JsQnZZbTJDaFlKTWJoTzJjRDhSSGpKVENaWjFoazdoQ1g2XzBCTDNNVE9MQWhCMVJicTBEQ19yRko4SE05dmhRbzBvUllncDF3S2R1V2NVZFIyMGdkZ3c1N2NLeVEtQlBQd0x1V0dtaW1qWjBLX2Q3SU9OQzY3QlBSU0lZUFBRSHBhbXZIR2oxMWlhOWN0Mm50MHZCTHZGWmN5MmE0SExuZWJySGJUaVpDeUNkMzNfT1hEOWstRkVoM0hTMVE2cXBlUGxHc1JRcGFB?oc=5)
 

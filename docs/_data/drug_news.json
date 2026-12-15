@@ -185,8 +185,8 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -526,12 +526,12 @@
     {
       "url": "/news/cytarabinum/",
       "title": "Nachrichten zu Cytarabinum",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     },
     {
       "url": "/news/neuroblastoma/",
@@ -661,12 +661,12 @@
     {
       "url": "/news/docetaxelum/",
       "title": "Nachrichten zu Docetaxelum",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     }
   ],
   "/drugs/doravirinum/": [
@@ -830,12 +830,12 @@
     {
       "url": "/news/entecavirum/",
       "title": "Nachrichten zu Entecavirum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -884,16 +884,28 @@
       "count": 2
     }
   ],
+  "/drugs/etelcalcetidum/": [
+    {
+      "url": "/news/etelcalcetidum/",
+      "title": "Nachrichten zu Etelcalcetidum",
+      "count": 2
+    },
+    {
+      "url": "/news/varicose-disease/",
+      "title": "Nachrichten zu Krampfadern (varicose disease)",
+      "count": 2
+    }
+  ],
   "/drugs/everolimusum/": [
     {
       "url": "/news/everolimusum/",
       "title": "Nachrichten zu Everolimusum",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     },
     {
       "url": "/news/liposarcoma/",
@@ -941,24 +953,24 @@
     {
       "url": "/news/galantaminum/",
       "title": "Nachrichten zu Galantaminum",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/glecaprevir/": [
     {
       "url": "/news/glecaprevir/",
       "title": "Nachrichten zu Glecaprevir",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -1025,8 +1037,8 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -1060,6 +1072,18 @@
     {
       "url": "/news/liposarcoma/",
       "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
+    }
+  ],
+  "/drugs/indometacinum/": [
+    {
+      "url": "/news/indometacinum/",
+      "title": "Nachrichten zu Indometacinum",
+      "count": 1
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "Nachrichten zu Kinderrheuma (juvenile idiopathic arthritis)",
       "count": 1
     }
   ],
@@ -1151,24 +1175,24 @@
     {
       "url": "/news/lenalidomidum/",
       "title": "Nachrichten zu Lenalidomidum",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     }
   ],
   "/drugs/lenvatinibum/": [
     {
       "url": "/news/lenvatinibum/",
       "title": "Nachrichten zu Lenvatinibum",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     },
     {
       "url": "/news/liposarcoma/",
@@ -1488,12 +1512,12 @@
     {
       "url": "/news/ofatumumabum/",
       "title": "Nachrichten zu Ofatumumabum",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     }
   ],
   "/drugs/olanzapinum/": [
@@ -1524,12 +1548,12 @@
     {
       "url": "/news/oxaliplatinum/",
       "title": "Nachrichten zu Oxaliplatinum",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     }
   ],
   "/drugs/oxazepamum/": [
@@ -1577,24 +1601,24 @@
     {
       "url": "/news/panobinostatum/",
       "title": "Nachrichten zu Panobinostatum",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     }
   ],
   "/drugs/pazopanibum/": [
     {
       "url": "/news/pazopanibum/",
       "title": "Nachrichten zu Pazopanibum",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     },
     {
       "url": "/news/liposarcoma/",
@@ -1630,12 +1654,12 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Nachrichten zu Pibrentasvir",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -1658,6 +1682,18 @@
       "url": "/news/dermatitis/",
       "title": "Nachrichten zu dermatitis",
       "count": 2
+    }
+  ],
+  "/drugs/piroxicamum/": [
+    {
+      "url": "/news/piroxicamum/",
+      "title": "Nachrichten zu Piroxicamum",
+      "count": 1
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "Nachrichten zu Kinderrheuma (juvenile idiopathic arthritis)",
+      "count": 1
     }
   ],
   "/drugs/pitavastatinum/": [
@@ -1853,12 +1889,12 @@
     {
       "url": "/news/regorafenibum/",
       "title": "Nachrichten zu Regorafenibum",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     },
     {
       "url": "/news/liposarcoma/",
@@ -1940,12 +1976,12 @@
     {
       "url": "/news/rivastigminum/",
       "title": "Nachrichten zu Rivastigminum",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/glaucoma/",
@@ -2073,12 +2109,12 @@
     {
       "url": "/news/sofosbuvirum/",
       "title": "Nachrichten zu Sofosbuvirum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -2136,12 +2172,12 @@
     {
       "url": "/news/sunitinibum/",
       "title": "Nachrichten zu Sunitinibum",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     },
     {
       "url": "/news/liposarcoma/",
@@ -2177,12 +2213,12 @@
     {
       "url": "/news/telbivudinum/",
       "title": "Nachrichten zu Telbivudinum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -2239,6 +2275,18 @@
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 5
+    }
+  ],
+  "/drugs/teprotumumabum/": [
+    {
+      "url": "/news/teprotumumabum/",
+      "title": "Nachrichten zu Teprotumumabum",
+      "count": 2
+    },
+    {
+      "url": "/news/varicose-disease/",
+      "title": "Nachrichten zu Krampfadern (varicose disease)",
+      "count": 2
     }
   ],
   "/drugs/terazosinum/": [
@@ -2398,6 +2446,18 @@
       "count": 2
     }
   ],
+  "/drugs/tretinoinum/": [
+    {
+      "url": "/news/tretinoinum/",
+      "title": "Nachrichten zu Tretinoinum",
+      "count": 1
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "Nachrichten zu Kinderrheuma (juvenile idiopathic arthritis)",
+      "count": 1
+    }
+  ],
   "/drugs/trifarotenum/": [
     {
       "url": "/news/trifarotenum/",
@@ -2482,12 +2542,12 @@
     {
       "url": "/news/vandetanibum/",
       "title": "Nachrichten zu Vandetanibum",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Onkologie (cancer)",
-      "count": 45
+      "title": "Nachrichten zu Krebs (cancer)",
+      "count": 50
     },
     {
       "url": "/news/renal-carcinoma/",
@@ -2499,12 +2559,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Nachrichten zu Velpatasvir",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -2545,12 +2605,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Nachrichten zu Voxilaprevir",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Nachrichten zu Hepatitis C (hepatitis c virus infection)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bendamustinum. 10 vorhergesagte Indikationen."
 permalink: /news/bendamustinum/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Bendamustinum
@@ -43,6 +43,86 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bendamustinum mit 
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Krebs besiegt – Italien-Europameister Acerbi tritt zurück](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1RwMUJIVVlHMnRZX0Z3Rkk2UGNYVXUzSzQxQlVRSm9lVHg1MDlsMDBlVGdBY3FIYVZOYmJXdEcwNlJLUTBYS2gzb0lFa0JqcGRuVHQxMTB3U19NanZTZEF5bUsyWnpuSWlrWkE5UF9vVVhVZnJjdDZxbERuQmFQMjBQU3Y1RTNyOUUtQ3lFN3h1MTFiUHB0X0xWVVFHeGh3NHh3dGJyUWhwZmNYSFU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Blick](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1RwMUJIVVlHMnRZX0Z3Rkk2UGNYVXUzSzQxQlVRSm9lVHg1MDlsMDBlVGdBY3FIYVZOYmJXdEcwNlJLUTBYS2gzb0lFa0JqcGRuVHQxMTB3U19NanZTZEF5bUsyWnpuSWlrWkE5UF9vVVhVZnJjdDZxbERuQmFQMjBQU3Y1RTNyOUUtQ3lFN3h1MTFiUHB0X0xWVVFHeGh3NHh3dGJyUWhwZmNYSFU?oc=5)
+
+---
+
+### [Diagnose Krebs: Rocklegende Toni Krahl sagt Tournee ab - Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT29oWEEtc0Z0NUI2RXRpUnA1ZjM5UHVDRjc2bzFkb2NnTF9NMVJvY0NyUEd3ZjQzY0dDMDhvVGVvcXk1cVpSNHk4QzB1akdtVXhwanBKMkxaQ3J5X0FWMDJMWXlENTJwM2taQlR1aEhKbGU0U213UnRHVXAxaFNmNmZfM1BaS1dHenhkZkdzUjR5OHBnMEtmQ3Qwa2ZYSDNRYWxLczRn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT29oWEEtc0Z0NUI2RXRpUnA1ZjM5UHVDRjc2bzFkb2NnTF9NMVJvY0NyUEd3ZjQzY0dDMDhvVGVvcXk1cVpSNHk4QzB1akdtVXhwanBKMkxaQ3J5X0FWMDJMWXlENTJwM2taQlR1aEhKbGU0U213UnRHVXAxaFNmNmZfM1BaS1dHenhkZkdzUjR5OHBnMEtmQ3Qwa2ZYSDNRYWxLczRn?oc=5)
+
+---
+
+### [Toni Krahl an Krebs erkrankt - ARD Mediathek](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHV3NHMtOGcxMW9QUVVnbURPcXhpYkVNclJoSUxoV3luYlNtdVE4aVFxN3JEVG13NTlJYXotQVRGZW5mdWZNVm9lZU81Um1ZMzZHMXZseFJCM2pIbzlLcmFiVzBpR2J5aFk4bXZuZzlzTGd6SmhIcU1mUVVkUmdxN2c3SDR6Nl9aNnp2a0s0MVBtNGcxVjVoSUtxNDhDODZadExLZXNxaDZ4dkhCT3RtWUVVZ05KcmgxQzh1X1NUN0JaSDNFZHR4c1BMSXIxZFlFN19KMkJrQ3poNU5BNUNIekF4SnhnOXk4YVJvZjhFTjFqQ0FBREM0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHV3NHMtOGcxMW9QUVVnbURPcXhpYkVNclJoSUxoV3luYlNtdVE4aVFxN3JEVG13NTlJYXotQVRGZW5mdWZNVm9lZU81Um1ZMzZHMXZseFJCM2pIbzlLcmFiVzBpR2J5aFk4bXZuZzlzTGd6SmhIcU1mUVVkUmdxN2c3SDR6Nl9aNnp2a0s0MVBtNGcxVjVoSUtxNDhDODZadExLZXNxaDZ4dkhCT3RtWUVVZ05KcmgxQzh1X1NUN0JaSDNFZHR4c1BMSXIxZFlFN19KMkJrQ3poNU5BNUNIekF4SnhnOXk4YVJvZjhFTjFqQ0FBREM0?oc=5)
+
+---
+
+### [Grails Krebs-Bluttest erhält US-Zulassung](https://news.google.com/rss/articles/CBMid0FVX3lxTE5IRXlydFl1cFBMaXFpMjRVTmp6aUNyc3pldDQ4bmpJS0hCOVg2NWxVamRhdk5TNlVtbDlLa3NHbWpiTWRfUlMxWTdkb3ZaY3ZRSC1MWDA1QWF4QXdjRE1vTnFyeTlqOHZ4VWVJcUlzR2RaYXRxWHNj?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5IRXlydFl1cFBMaXFpMjRVTmp6aUNyc3pldDQ4bmpJS0hCOVg2NWxVamRhdk5TNlVtbDlLa3NHbWpiTWRfUlMxWTdkb3ZaY3ZRSC1MWDA1QWF4QXdjRE1vTnFyeTlqOHZ4VWVJcUlzR2RaYXRxWHNj?oc=5)
+
+---
+
+### [Grail Aktie: FDA lässt Galleri als Multi-Krebs-Bluttest zu](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3c3SWlfMF9sV0tRa3BldmpDYXFJTXp1WEFpWUtkNkxDRlh6amRfRlRReGZ2SFF3dGktaElyZlRuRXB6R3JDOTVDVDB0ZDBydmFGZENmdkpKWlhEQUMzM2g3VTFjenZ6cUtoUkMxRDBVOUxTYWJqdFVITUxBMzI4SUYwVld1OVRQNjZZSWlqV2FRMFk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Goldesel.de](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3c3SWlfMF9sV0tRa3BldmpDYXFJTXp1WEFpWUtkNkxDRlh6amRfRlRReGZ2SFF3dGktaElyZlRuRXB6R3JDOTVDVDB0ZDBydmFGZENmdkpKWlhEQUMzM2g3VTFjenZ6cUtoUkMxRDBVOUxTYWJqdFVITUxBMzI4SUYwVld1OVRQNjZZSWlqV2FRMFk?oc=5) · [Goldesel.de](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHlLdFgyN25pUWo2Mk05Yi13bmhsQmhDTktwWVdwb3YyLWRlcW1PeUFWVE0wQS1YTkk1X2h0RHJnblpWb3AxcVh2bU5vcmlmRnRtMU9YdVV3LUhRcDBpQlJOLS1aNGtMbkg2N014MWM4WF9GbDF2amhLNTJpZ1JDSEVJMk9SMElaOTNrbDlR?oc=5)
+
+---
+
+### [Krebs bei Katy Karrenbauer: So geht es ihr nach der ersten Chemotherapie](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGthXzdWeW53Q0NoWDVDOTlPU0VnVjhONWRBcVhsam1aUnIyRGExckl2Q2ZFaUFpWjFlNXZYSVVNS1lMOFhBODg4X2tBcjVvTV96eUpfVVZ4b2s1VTBSSkJtWTVCSTdETGlfVW9GUGR2MHlrREZyeFlhTHVDQmNMWGNwN3JkcWd1VUYwLTBlVVFFQVF0Y2k2ay12ZktrenlIRnlPZGhfZ2d2NFp6aU5XX0lNS3BSZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGthXzdWeW53Q0NoWDVDOTlPU0VnVjhONWRBcVhsam1aUnIyRGExckl2Q2ZFaUFpWjFlNXZYSVVNS1lMOFhBODg4X2tBcjVvTV96eUpfVVZ4b2s1VTBSSkJtWTVCSTdETGlfVW9GUGR2MHlrREZyeFlhTHVDQmNMWGNwN3JkcWd1VUYwLTBlVVFFQVF0Y2k2ay12ZktrenlIRnlPZGhfZ2d2NFp6aU5XX0lNS3BSZw?oc=5)
+
+---
+
+### ["Hört auf mit Rauchen!": Ex-City-Sänger Toni Krahl hat Krebs](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWVidGYxRzMyUktmUnNqTmlSdzZlN3lZZTNMTVNMcFd2Rmw1eUcta0xpcFB4dFZJaUlyMmd6bEhSNHZoUDdyYW51UFBSVFdxVEdmYktkekVaa3ZzQ3Npbm5fWXZCLWt5eXNUZjRoRkVpQ3FVNTNKd1hjd2FwbXo1Umppcks?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWVidGYxRzMyUktmUnNqTmlSdzZlN3lZZTNMTVNMcFd2Rmw1eUcta0xpcFB4dFZJaUlyMmd6bEhSNHZoUDdyYW51UFBSVFdxVEdmYktkekVaa3ZzQ3Npbm5fWXZCLWt5eXNUZjRoRkVpQ3FVNTNKd1hjd2FwbXo1Umppcks?oc=5)
+
+---
+
+### [Transmutex, «auf dem Weg über die Atomabfälle zum Kampf gegen den Krebs» - Le Temps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQlk0a3FiS0dReEJWSlZOMW5NWktxejJBbTFZakFXZjlsUDNpMTlkTXhwUC1GVHlCMDloR3JEYm95LVFuNlZNcFZlUHVGOVlQUWNoR2RydkEyUTFMTGRKSlA5ZHZmOTkySWs4TXRTMTRpeVZOWVN1UHZ2VWFYcjdwalVYclppMF9IQWowamZlcnZQWDMzenFSUGpaTTMwd25pWTdZaXlyei1LZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Le Temps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQlk0a3FiS0dReEJWSlZOMW5NWktxejJBbTFZakFXZjlsUDNpMTlkTXhwUC1GVHlCMDloR3JEYm95LVFuNlZNcFZlUHVGOVlQUWNoR2RydkEyUTFMTGRKSlA5ZHZmOTkySWs4TXRTMTRpeVZOWVN1UHZ2VWFYcjdwalVYclppMF9IQWowamZlcnZQWDMzenFSUGpaTTMwd25pWTdZaXlyei1LZw?oc=5)
+
+---
 
 ### [Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung](https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5)
 
@@ -461,86 +541,6 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUx
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUzVTZnRpU1dUOE56RW5EbWRRRVBqMWNhNmZPWktnbjRBc2MtdXpuWUVtMWhRdFZ6XzYyWGNDSURFbFVqUXBKWXZCT1FOSXZON1ViWEU1ZkRpX0pDNkJkeFE5S3dkLUFRemdn?oc=5)
-
----
-
-### [Krebs-Schock mit 19: Mecklenburger Azubi kämpft in Schwerin um sein Leben - Ostsee Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVNZWjE1Y0YyUWt3VjMwMDRqNHRRRVgzb19NcHFOZU1mTmJuajRnLXJmSDNUY0gxVnA2SHBUMXpGZVBkVFc3alVOLUhhNVFESUpaWDhEblRDb2wtUDhIcXpjZXEyWDZiUExMdk53dlVGRVVkY2RueExCZ0x2Uk5nSnA0TVluM1FfVE8zdjNBekR6aDFJVEJIc0tJVnR4QW5OZlN1aHFOSlYySENURjRmTFc4eDZKRUoxNHEwZWtHejdSMVRSZFVQNjRQN1dHcURzQU10ZjlacTlTb0s5MXVHZFFfZDlxNk3SAYMCQVVfeXFMUG53UVRxUnNiQUwtYWFhMGRlVXdVRmVEN2hhTHBBUUU1T1JjLWwzUDZuRGRSUzBCQXEtY3lrYm1peWc0QXhOMFdfQmhCUzdOb1BQd1kyeWpkLWctUUFPZDVuaXBCU0pENm1qbWoweWFuUFhjWFB0Si0zZmNfZnl0RHZvRlZKOE1mQnNDd3hiTWZ0dlJUOE9KYVlmMS11TktuUnBYR1NpcGF6Uk5XaFRyZVBwX3ZkNTdFYTFfT0U2cjFNYW9NR000VTZMRWt6TVlvRnlWUWpvWHFIMWR2QlVtVzNjbkktT1JXRmtYQ0ZVZUZVci0wQkJ1WHVrbktKRldxTC0tYw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Ostsee Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVNZWjE1Y0YyUWt3VjMwMDRqNHRRRVgzb19NcHFOZU1mTmJuajRnLXJmSDNUY0gxVnA2SHBUMXpGZVBkVFc3alVOLUhhNVFESUpaWDhEblRDb2wtUDhIcXpjZXEyWDZiUExMdk53dlVGRVVkY2RueExCZ0x2Uk5nSnA0TVluM1FfVE8zdjNBekR6aDFJVEJIc0tJVnR4QW5OZlN1aHFOSlYySENURjRmTFc4eDZKRUoxNHEwZWtHejdSMVRSZFVQNjRQN1dHcURzQU10ZjlacTlTb0s5MXVHZFFfZDlxNk3SAYMCQVVfeXFMUG53UVRxUnNiQUwtYWFhMGRlVXdVRmVEN2hhTHBBUUU1T1JjLWwzUDZuRGRSUzBCQXEtY3lrYm1peWc0QXhOMFdfQmhCUzdOb1BQd1kyeWpkLWctUUFPZDVuaXBCU0pENm1qbWoweWFuUFhjWFB0Si0zZmNfZnl0RHZvRlZKOE1mQnNDd3hiTWZ0dlJUOE9KYVlmMS11TktuUnBYR1NpcGF6Uk5XaFRyZVBwX3ZkNTdFYTFfT0U2cjFNYW9NR000VTZMRWt6TVlvRnlWUWpvWHFIMWR2QlVtVzNjbkktT1JXRmtYQ0ZVZUZVci0wQkJ1WHVrbktKRldxTC0tYw?oc=5)
-
----
-
-### [Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
-
----
-
-### [Neuroblastom: Studie zeigt neuen Ansatz im Kampf gegen Krebs - 5 Minuten](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZqc0l4UG5kaXlrUldheTE3QV92WUIyWUVIVWtpQ3Zzd1pzZkRHbzlrUUVKVHZkQmpHYy1abkJqenhhTThOVlBIZnB4M01mNVFXbk1sNjhqSHR2amEwWjcySzJzN0NhaDdKaEx5RjJ1WWMyWXdHNDJJbjJnQVNGM18zRlVBYTExSHRReW9CMjNLZ182cER0UWRZenB3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Krebs</span> <span class="news-indication-tag">Neuroblastom</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [5 Minuten](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZqc0l4UG5kaXlrUldheTE3QV92WUIyWUVIVWtpQ3Zzd1pzZkRHbzlrUUVKVHZkQmpHYy1abkJqenhhTThOVlBIZnB4M01mNVFXbk1sNjhqSHR2amEwWjcySzJzN0NhaDdKaEx5RjJ1WWMyWXdHNDJJbjJnQVNGM18zRlVBYTExSHRReW9CMjNLZ182cER0UWRZenB3?oc=5)
-
----
-
-### [Gute Nachrichten von Sarah Kuttner: Ihr Tumor ist geschrumpft](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
-
----
-
-### [Apathie und blaue Flecken erwiesen sich als Symptome einer Leukämie. Der 6-jährige Filip braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTGhVZWlDdW1rQzdRQU1pc1ByZll4MkxNSF9ER2FXbmt1d0o1SkJvTmFmY3hNdFdmdXNRZ0JIWDNqYVNPWkhUVWZWcnNOYlZHQUFKaFdXN0VnaElSTDl0ZFMtOW1PQXJrMFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTGhVZWlDdW1rQzdRQU1pc1ByZll4MkxNSF9ER2FXbmt1d0o1SkJvTmFmY3hNdFdmdXNRZ0JIWDNqYVNPWkhUVWZWcnNOYlZHQUFKaFdXN0VnaElSTDl0ZFMtOW1PQXJrMFE?oc=5)
-
----
-
-### [Der vierjährige Natan kämpft gegen akute Leukämie. Die Erkrankung des jüngsten Sohnes stellt die ganze Familie vor eine enorme Herausforderung - Cancer Fighters](https://news.google.com/rss/articles/CBMid0FVX3lxTE9SRGJjQW5CelVpWnB5VTRwRWxGNHRCelEtWFVxb1o1RHpmbmtCUDRQMzU3ZUU1Mk52eDY2U1YyaGVCTWdqSkpteTBqRzBtSlVsZDVmeGwwc3Y4a0o2d3NkbmZjUVlfU1EyMjRqc1NMRUZ5QUhQNEVB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMid0FVX3lxTE9SRGJjQW5CelVpWnB5VTRwRWxGNHRCelEtWFVxb1o1RHpmbmtCUDRQMzU3ZUU1Mk52eDY2U1YyaGVCTWdqSkpteTBqRzBtSlVsZDVmeGwwc3Y4a0o2d3NkbmZjUVlfU1EyMjRqc1NMRUZ5QUhQNEVB?oc=5)
-
----
-
-### [Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tumor</span> <span class="news-indication-tag">Eileiterschwangerschaft</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
-
----
-
-### [Petosemtamab: hohes Ansprechren bei metastasiertem Darmkrebs - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTJkdnpXcnhLekRJTlBsbkdMdk8ybDhwN2JQQkdpdEhfbDY5UDY0NTlTY0JQODhRY2twcUItUnNyWW9IYjM3M09hRThva3pvSDN2bmtQVUVtc253ejhFc2dKd1BfcUVvbFNROHBrZUdvb3pUa2FhOHdIVTVqUnRFbTJ0c0hTVHdMQTI0LWN5NXhSalVOOXBzREliNkU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTJkdnpXcnhLekRJTlBsbkdMdk8ybDhwN2JQQkdpdEhfbDY5UDY0NTlTY0JQODhRY2twcUItUnNyWW9IYjM3M09hRThva3pvSDN2bmtQVUVtc253ejhFc2dKd1BfcUVvbFNROHBrZUdvb3pUa2FhOHdIVTVqUnRFbTJ0c0hTVHdMQTI0LWN5NXhSalVOOXBzREliNkU?oc=5)
 
 ---
 

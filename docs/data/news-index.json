@@ -1,15 +1,769 @@
 {
-  "generated": "2026-12-15T05:41:51.320919+00:00",
-  "count": 240,
+  "generated": "2026-12-15T22:06:26.499772+00:00",
+  "count": 253,
   "news": [
     {
-      "id": "83d9c8e4d018",
-      "title": "Inuspherese bei Long Covid, ME/CFS, Alzheimer und Parkinson: Therapieansätze in der Umweltmedizin",
-      "published": "2026-12-14T18:33:16+00:00",
+      "id": "6cd278eb0fd8",
+      "title": "Krebs besiegt – Italien-Europameister Acerbi tritt zurück",
+      "published": "2026-12-15T20:31:05+00:00",
       "sources": [
         {
-          "name": "businessportal24",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG5TN1JsQnZZbTJDaFlKTWJoTzJjRDhSSGpKVENaWjFoazdoQ1g2XzBCTDNNVE9MQWhCMVJicTBEQ19yRko4SE05dmhRbzBvUllncDF3S2R1V2NVZFIyMGdkZ3c1N2NLeVEtQlBQd0x1V0dtaW1qWjBLX2Q3SU9OQzY3QlBSU0lZUFBRSHBhbXZIR2oxMWlhOWN0Mm50MHZCTHZGWmN5MmE0SExuZWJySGJUaVpDeUNkMzNfT1hEOWstRkVoM0hTMVE2cXBlUGxHc1JRcGFB?oc=5"
+          "name": "Blick",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1RwMUJIVVlHMnRZX0Z3Rkk2UGNYVXUzSzQxQlVRSm9lVHg1MDlsMDBlVGdBY3FIYVZOYmJXdEcwNlJLUTBYS2gzb0lFa0JqcGRuVHQxMTB3U19NanZTZEF5bUsyWnpuSWlrWkE5UF9vVVhVZnJjdDZxbERuQmFQMjBQU3Y1RTNyOUUtQ3lFN3h1MTFiUHB0X0xWVVFHeGh3NHh3dGJyUWhwZmNYSFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da0334cc3264",
+      "title": "Krampfadern, schwere und geschwollene Beine - was hilft wirklich? - AMEOS Gruppe",
+      "published": "2026-12-15T19:49:20+00:00",
+      "sources": [
+        {
+          "name": "AMEOS Gruppe",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21FRW9xRWY2bE1KenVueVNaS1JOMXowM3FLSlZyU0l1T3V2dVJaQkpVRklQY2xSMWkzcGxhckJDTGpHLXc3Tl9paGZFejczQWctdGMwZS1vZFlMZEVYb2VUQzBzRDh5cWp5czd1ZV9pc1NzUUplQ0ZuSGNSaDl2ODJuX1pMSE12ZEdab0tPUDdkdmp5ZW5qTm9pR0cwLUxjOEJYZmVwVDFQbWhBd2h6WjRENXkyQ0VRYzVPcVpmdlVlc1JJMXpQQTdKUmE0Rkt3cUtzalVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "varicose disease",
+          "keyword": "Krampfadern",
+          "related_drugs": [
+            {
+              "slug": "etelcalcetidum",
+              "name": "Etelcalcetidum",
+              "url": "/drugs/etelcalcetidum/"
+            },
+            {
+              "slug": "teprotumumabum",
+              "name": "Teprotumumabum",
+              "url": "/drugs/teprotumumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19efaf60a439",
+      "title": "Diagnose Krebs: Rocklegende Toni Krahl sagt Tournee ab - Leipziger Zeitung",
+      "published": "2026-12-15T18:50:00+00:00",
+      "sources": [
+        {
+          "name": "Leipziger Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT29oWEEtc0Z0NUI2RXRpUnA1ZjM5UHVDRjc2bzFkb2NnTF9NMVJvY0NyUEd3ZjQzY0dDMDhvVGVvcXk1cVpSNHk4QzB1akdtVXhwanBKMkxaQ3J5X0FWMDJMWXlENTJwM2taQlR1aEhKbGU0U213UnRHVXAxaFNmNmZfM1BaS1dHenhkZkdzUjR5OHBnMEtmQ3Qwa2ZYSDNRYWxLczRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ca9e6816bac",
+      "title": "Toni Krahl an Krebs erkrankt - ARD Mediathek",
+      "published": "2026-12-15T16:53:02+00:00",
+      "sources": [
+        {
+          "name": "ARD Mediathek",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHV3NHMtOGcxMW9QUVVnbURPcXhpYkVNclJoSUxoV3luYlNtdVE4aVFxN3JEVG13NTlJYXotQVRGZW5mdWZNVm9lZU81Um1ZMzZHMXZseFJCM2pIbzlLcmFiVzBpR2J5aFk4bXZuZzlzTGd6SmhIcU1mUVVkUmdxN2c3SDR6Nl9aNnp2a0s0MVBtNGcxVjVoSUtxNDhDODZadExLZXNxaDZ4dkhCT3RtWUVVZ05KcmgxQzh1X1NUN0JaSDNFZHR4c1BMSXIxZFlFN19KMkJrQ3poNU5BNUNIekF4SnhnOXk4YVJvZjhFTjFqQ0FBREM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "006234907bcf",
+      "title": "Grails Krebs-Bluttest erhält US-Zulassung",
+      "published": "2026-12-15T16:35:26+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IRXlydFl1cFBMaXFpMjRVTmp6aUNyc3pldDQ4bmpJS0hCOVg2NWxVamRhdk5TNlVtbDlLa3NHbWpiTWRfUlMxWTdkb3ZaY3ZRSC1MWDA1QWF4QXdjRE1vTnFyeTlqOHZ4VWVJcUlzR2RaYXRxWHNj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "406282086bc1",
+      "title": "Grail Aktie: FDA lässt Galleri als Multi-Krebs-Bluttest zu",
+      "published": "2026-12-15T16:26:45+00:00",
+      "sources": [
+        {
+          "name": "Goldesel.de",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3c3SWlfMF9sV0tRa3BldmpDYXFJTXp1WEFpWUtkNkxDRlh6amRfRlRReGZ2SFF3dGktaElyZlRuRXB6R3JDOTVDVDB0ZDBydmFGZENmdkpKWlhEQUMzM2g3VTFjenZ6cUtoUkMxRDBVOUxTYWJqdFVITUxBMzI4SUYwVld1OVRQNjZZSWlqV2FRMFk?oc=5"
+        },
+        {
+          "name": "Goldesel.de",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHlLdFgyN25pUWo2Mk05Yi13bmhsQmhDTktwWVdwb3YyLWRlcW1PeUFWVE0wQS1YTkk1X2h0RHJnblpWb3AxcVh2bU5vcmlmRnRtMU9YdVV3LUhRcDBpQlJOLS1aNGtMbkg2N014MWM4WF9GbDF2amhLNTJpZ1JDSEVJMk9SMElaOTNrbDlR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e1eeddaca1f",
+      "title": "Krebs bei Katy Karrenbauer: So geht es ihr nach der ersten Chemotherapie",
+      "published": "2026-12-15T16:10:43+00:00",
+      "sources": [
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGthXzdWeW53Q0NoWDVDOTlPU0VnVjhONWRBcVhsam1aUnIyRGExckl2Q2ZFaUFpWjFlNXZYSVVNS1lMOFhBODg4X2tBcjVvTV96eUpfVVZ4b2s1VTBSSkJtWTVCSTdETGlfVW9GUGR2MHlrREZyeFlhTHVDQmNMWGNwN3JkcWd1VUYwLTBlVVFFQVF0Y2k2ay12ZktrenlIRnlPZGhfZ2d2NFp6aU5XX0lNS3BSZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e8654dd7492",
+      "title": "\"Hört auf mit Rauchen!\": Ex-City-Sänger Toni Krahl hat Krebs",
+      "published": "2026-12-15T15:02:54+00:00",
+      "sources": [
+        {
+          "name": "n-tv.de",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWVidGYxRzMyUktmUnNqTmlSdzZlN3lZZTNMTVNMcFd2Rmw1eUcta0xpcFB4dFZJaUlyMmd6bEhSNHZoUDdyYW51UFBSVFdxVEdmYktkekVaa3ZzQ3Npbm5fWXZCLWt5eXNUZjRoRkVpQ3FVNTNKd1hjd2FwbXo1Umppcks?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc44ac6751a5",
+      "title": "Transmutex, «auf dem Weg über die Atomabfälle zum Kampf gegen den Krebs» - Le Temps",
+      "published": "2026-12-15T14:59:14+00:00",
+      "sources": [
+        {
+          "name": "Le Temps",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQlk0a3FiS0dReEJWSlZOMW5NWktxejJBbTFZakFXZjlsUDNpMTlkTXhwUC1GVHlCMDloR3JEYm95LVFuNlZNcFZlUHVGOVlQUWNoR2RydkEyUTFMTGRKSlA5ZHZmOTkySWs4TXRTMTRpeVZOWVN1UHZ2VWFYcjdwalVYclppMF9IQWowamZlcnZQWDMzenFSUGpaTTMwd25pWTdZaXlyei1LZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05a93ed94e03",
+      "title": "Big Pharma im Alzheimer-Wettlauf: Leqembi verzögert, aber heilt nicht",
+      "published": "2026-12-15T08:44:15+00:00",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzRCVUs0T1oxa2pPanpsQ2FQTXlyekNaWG43RGk3Qkc2MUx4SkNxVmduZzlVUXMzS0ZldWotRGZfN2s1eXQ2ckttN1d4NFVTUFllYlNlRVNCUl9valp3aGRXQnAtYTN6dmNPSGN1dUxkSWU1VVFiSXRNQU1yRVpveldyc3lkQkZrdFYtaEN0a2UxRGhKd1E?oc=5"
         }
       ],
       "keywords": [
@@ -18,128 +772,77 @@
           "name": "alzheimer disease",
           "keyword": "Alzheimer",
           "related_drugs": []
-        },
+        }
+      ]
+    },
+    {
+      "id": "b6aae0cc25d7",
+      "title": "Krampfadern: Eine stille Krankheit mit hohem Risiko für gefährliche Komplikationen.",
+      "published": "2026-12-14T12:21:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUJsVWZuRm1xZ1pSbzFFVm9DUGltSGpSWm5xaTl4bXdaYTZlc1FkZmFabTNPd09CZi1Gb05SNFpEMjllS3BZWkpWY0ZHc1p6RU1fUVltQlRFWEFUdTJseGpzUzNOdmx5OVd5ZlpxMUJvUloxZUNtMXFoMlU0em4xaThRRnRrbHdUS052aUpEYlJOck1W?oc=5"
+        }
+      ],
+      "keywords": [
         {
           "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid",
+          "name": "varicose disease",
+          "keyword": "Krampfadern",
           "related_drugs": [
             {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
+              "slug": "etelcalcetidum",
+              "name": "Etelcalcetidum",
+              "url": "/drugs/etelcalcetidum/"
             },
             {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
+              "slug": "teprotumumabum",
+              "name": "Teprotumumabum",
+              "url": "/drugs/teprotumumabum/"
             }
           ]
         }
       ]
     },
     {
-      "id": "abf468426721",
-      "title": "Chlordioxid bei Long Covid ist gefährlich statt eine echte Therapie.",
+      "id": "0472720f304d",
+      "title": "Hepatitis C erhöht Leberkrebsrisiko drastisch: Warum viele Infizierte keine Therapie erhalten - Frankfurter Rundschau",
+      "published": "2026-12-14T10:54:18+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXlGT3NHNDZqS19ZT3RvTE1NZWhUYmJQQld5TTAzR2lqS21OTWVaUC1uQlpCV1dtWXpDZWUxaTFRU0dlckxhOTI0X01OYW9UTnFmaDVCQmdTOVF1UGJKbmVaYUlmMWdiLThTYkJSUkdiaVlfUk5VM0k2NXRCaVBYUlp2eFBSQi1KQVdROFN0OG5SZkZqNkFSRmExbXUzdWNiV2ZnQ2ptbm1hcHNjaVRPNjJadnpyZXdEZEVjY0Y2VkhiNzMyRk9aZkVINENuV010UVI4RlNfcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "Hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ae89a0f9ebe",
+      "title": "Chlordioxid bei Long Covid — gefährlich statt echte Therapie",
       "published": "2026-12-14T05:33:58+00:00",
       "sources": [
         {
-          "name": "Heute",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWS1ZVFRJS1gtYmc0cXlrdW9BOUw1THZVMUg3OWloa3ozR1pFS0RQZ2NxY0hkTl94WlR1RThpMVNBVnQ5OGRPMy03ckZlMmNkUzRsZDhwU2NaVTNDbEN5dGVxQ2h1SVVqd0VXR1JuMnc3M21GY3BrdmZrdF9NWHhfOGM5cXNJTnFIYmluc093SW9ITWtvaXowVnRoUQ?oc=5"
-        },
-        {
           "name": "Quarks",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpR3hMQkJQYTZrVUhSdk1HNC1DNmxwQ2Z6YW9PMDF6THlHUnotZ0x0dnJKS0tZWkFwZHh1TmpVT1FCTGdrTkZWOXlNeURQb1F4ZjB2ZWpTOGdXeDlYYjk1MWplYktzVl81NE55Vg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "01aab0a49910",
-      "title": "Behörden warnen – Falsches Wundermittel gegen Long Covid ist Gift",
-      "published": "2026-12-14T10:45:00+00:00",
-      "sources": [
-        {
-          "name": "Heute",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjBod21mb3JLbHF4c21kUjd3UVRoRUJKYjNXQnhZVkRRQktLTHd3QzVOTXBEUjhDSlp5RHNhNHNJSjhBS1lDci1YSmV2Rm9HY1gzVWlqWnNHYXdrOEVMNkk5d1FWOXFseGFSZ216ZzUtd1RXQW15aXJfQW5CYjZsUTJERnFvUWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f8e4858be02b",
-      "title": "Patienten mit Long Covid, Rheuma und Herzproblemen",
-      "published": "2026-12-13T21:33:09+00:00",
-      "sources": [
-        {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ2pub2RIZmJCLTBFY1M4b0dkclpXeGRKOFJWczl0UFd3bmttOS10SmthMERVWTdkNnNjXy1KeUlURmhfR3ZiSHVfZFFvd0x2b3pNTy1Sa0oxQTBneWR0YWFnWnlxbDBaTjA5TTBMN2tHZko3TlJicW5lQ1dnbGl3emJsTUlUWXJGRE4wRjlyMnpvT0ttZC10dUNZT1dxU0tUS25aeFZJZzU1dEhDa0ZjS3JFOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0d6a92589fac",
-      "title": "Novo Nordisk Aktie: NIH will Semaglutid gegen Long Covid prüfen - Börse Express",
-      "published": "2026-12-13T16:59:04+00:00",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPejMzRDlseWtNVTVEcG9lTFpwblJFUEVSMDhGdUE2cVlqMzd0LU92TXJRLTBxRzBTSm41aVZEWEJfNmFkRFpJc202ZzBhRWFxamM3YVJNYWRFTS1La05OUWtZNE1oT19VZFRSZXJ5UW92T01Bc3RMenBtVkJldnI2azlnSjBOeFZudXZJbmc3UGZrNklpNUVaaVlDNUIwcWdaT3IxUnNaRktuWkJDQnRGTnJrMExNUQ?oc=5"
         }
       ],
       "keywords": [
@@ -267,6 +970,212 @@
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f70dd632f446",
+      "title": "Vorschau: Die Ernährungs-Docs • Adipositas, Gastritis, Kinderrheuma - ARD Mediathek",
+      "published": "2026-12-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "ARD Mediathek",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yVkxBaml3bnV1d2RxU2U3V3JTTklLQzczNVV6cmU5MUZ5OVNtV2xRU2cwSVNfdXlaUjM4b3M5b2I4Ynd0d1RaU1FJS0JSdXR3TDhHa3hsV1M4N2tPZ3J0ZFpDY2cxUkxtX2pNVm03ekpyZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "juvenile idiopathic arthritis",
+          "keyword": "Kinderrheuma",
+          "related_drugs": [
+            {
+              "slug": "indometacinum",
+              "name": "Indometacinum",
+              "url": "/drugs/indometacinum/"
+            },
+            {
+              "slug": "piroxicamum",
+              "name": "Piroxicamum",
+              "url": "/drugs/piroxicamum/"
+            },
+            {
+              "slug": "tretinoinum",
+              "name": "Tretinoinum",
+              "url": "/drugs/tretinoinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b64a20b65b21",
+      "title": "Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.",
+      "published": "2026-12-09T03:57:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83d9c8e4d018",
+      "title": "Inuspherese bei Long Covid, ME/CFS, Alzheimer und Parkinson: Therapieansätze in der Umweltmedizin",
+      "published": "2026-12-14T18:33:16+00:00",
+      "sources": [
+        {
+          "name": "businessportal24",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG5TN1JsQnZZbTJDaFlKTWJoTzJjRDhSSGpKVENaWjFoazdoQ1g2XzBCTDNNVE9MQWhCMVJicTBEQ19yRko4SE05dmhRbzBvUllncDF3S2R1V2NVZFIyMGdkZ3c1N2NLeVEtQlBQd0x1V0dtaW1qWjBLX2Q3SU9OQzY3QlBSU0lZUFBRSHBhbXZIR2oxMWlhOWN0Mm50MHZCTHZGWmN5MmE0SExuZWJySGJUaVpDeUNkMzNfT1hEOWstRkVoM0hTMVE2cXBlUGxHc1JRcGFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01aab0a49910",
+      "title": "Behörden warnen – Falsches Wundermittel gegen Long Covid ist Gift",
+      "published": "2026-12-14T10:45:00+00:00",
+      "sources": [
+        {
+          "name": "Heute",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjBod21mb3JLbHF4c21kUjd3UVRoRUJKYjNXQnhZVkRRQktLTHd3QzVOTXBEUjhDSlp5RHNhNHNJSjhBS1lDci1YSmV2Rm9HY1gzVWlqWnNHYXdrOEVMNkk5d1FWOXFseGFSZ216ZzUtd1RXQW15aXJfQW5CYjZsUTJERnFvUWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8e4858be02b",
+      "title": "Patienten mit Long Covid, Rheuma und Herzproblemen",
+      "published": "2026-12-13T21:33:09+00:00",
+      "sources": [
+        {
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ2pub2RIZmJCLTBFY1M4b0dkclpXeGRKOFJWczl0UFd3bmttOS10SmthMERVWTdkNnNjXy1KeUlURmhfR3ZiSHVfZFFvd0x2b3pNTy1Sa0oxQTBneWR0YWFnWnlxbDBaTjA5TTBMN2tHZko3TlJicW5lQ1dnbGl3emJsTUlUWXJGRE4wRjlyMnpvT0ttZC10dUNZT1dxU0tUS25aeFZJZzU1dEhDa0ZjS3JFOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0d6a92589fac",
+      "title": "Novo Nordisk Aktie: NIH will Semaglutid gegen Long Covid prüfen - Börse Express",
+      "published": "2026-12-13T16:59:04+00:00",
+      "sources": [
+        {
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPejMzRDlseWtNVTVEcG9lTFpwblJFUEVSMDhGdUE2cVlqMzd0LU92TXJRLTBxRzBTSm41aVZEWEJfNmFkRFpJc202ZzBhRWFxamM3YVJNYWRFTS1La05OUWtZNE1oT19VZFRSZXJ5UW92T01Bc3RMenBtVkJldnI2azlnSjBOeFZudXZJbmc3UGZrNklpNUVaaVlDNUIwcWdaT3IxUnNaRktuWkJDQnRGTnJrMExNUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
             }
           ]
         }
@@ -4995,51 +5904,6 @@
           "name": "diabetes mellitus",
           "keyword": "Diabetes",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b64a20b65b21",
-      "title": "Gesundheitsnachrichten-Update vom 9. Dezember: Warnung vor dem Risiko von Leberkrebs bei Menschen mit chronischer Hepatitis B.",
-      "published": "2026-12-09T03:57:36+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdEFiWWRjZVJfcnJXU3JwMlVVd3hGeGRoT244VEV1NWlla08zNkdKczYtcmVCOGFLa2E3OW5malllN1dudFFQdmFfSlJfVmxWTWVKbWJ1Sk4yVTRpMjdqUkhOMGYxNTJ4SFBOc2lSS1ZOV3ljZmdkT3dPcER3T0lnbmFDOEo2SU1OVkdNZkNfaGRteU1HcVlZNkhrMVVrYnZtbmpDTWRYZDF4Y2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "Hepatitis B",
-          "related_drugs": [
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvirum",
-              "name": "Sofosbuvirum",
-              "url": "/drugs/sofosbuvirum/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
         }
       ]
     },

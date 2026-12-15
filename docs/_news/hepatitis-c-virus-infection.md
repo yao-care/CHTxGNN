@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hepatitis C (hepatitis c virus infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hepatitis C (hepatitis c virus infection). 7 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hepatitis C (hepatitis c virus infection). 8 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 # Nachrichten zu Hepatitis C (hepatitis c virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis C (hepatitis c virus infection)?">
-<strong>Hepatitis C (hepatitis c virus infection)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Hepatitis C (hepatitis c virus infection)</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hepatitis C“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (8)
+
+### [Hepatitis C erhöht Leberkrebsrisiko drastisch: Warum viele Infizierte keine Therapie erhalten - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXlGT3NHNDZqS19ZT3RvTE1NZWhUYmJQQld5TTAzR2lqS21OTWVaUC1uQlpCV1dtWXpDZWUxaTFRU0dlckxhOTI0X01OYW9UTnFmaDVCQmdTOVF1UGJKbmVaYUlmMWdiLThTYkJSUkdiaVlfUk5VM0k2NXRCaVBYUlp2eFBSQi1KQVdROFN0OG5SZkZqNkFSRmExbXUzdWNiV2ZnQ2ptbm1hcHNjaVRPNjJadnpyZXdEZEVjY0Y2VkhiNzMyRk9aZkVINENuV010UVI4RlNfcw?oc=5)
+
+2026-12-14
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXlGT3NHNDZqS19ZT3RvTE1NZWhUYmJQQld5TTAzR2lqS21OTWVaUC1uQlpCV1dtWXpDZWUxaTFRU0dlckxhOTI0X01OYW9UTnFmaDVCQmdTOVF1UGJKbmVaYUlmMWdiLThTYkJSUkdiaVlfUk5VM0k2NXRCaVBYUlp2eFBSQi1KQVdROFN0OG5SZkZqNkFSRmExbXUzdWNiV2ZnQ2ptbm1hcHNjaVRPNjJadnpyZXdEZEVjY0Y2VkhiNzMyRk9aZkVINENuV010UVI4RlNfcw?oc=5)
+
+---
 
 ### [Gilead Sciences-Aktie: Quartalszahlen, HIV-Geschäft übertrifft Prognose, Hepatitis C-Sparte enttäuscht! - Aktienanalyse](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdy1QOWNhWkZtT2lfTldiTTNaV1ppYnZRVWVHY0hRbGp6S1F1b3R1YVdLRTlzODJTczg1ay1mbHdJeVNGVS0yQUV4OXdCT2wtbkpRdG5Kbi1vMkoyWE5ZWGY3SGNDdVE5YjMtUXlXLUhOM3U3dWM0RkRDNjNZT2pMWVU4bHNXNXVHM2dDdUhrZ05uaFJILWgtMC1UMjFmMnNZcGJoVWdlWk8zQkRsRG82T092MHBIc0s1T2szVUVKLTlibm53eFZEOW5RRWdhb2g5dFlGeEtBWkZuLW1sTkJ2RzI3WDh0SGxib0pLR2FOcXFFRGtIMHln?oc=5)
 
