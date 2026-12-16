@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-16T20:03:28.134559+00:00",
-  "total_count": 340,
-  "matched_count": 294,
+  "last_updated": "2026-12-16T21:57:29.335501+00:00",
+  "total_count": 339,
+  "matched_count": 296,
   "news": [
     {
       "id": "3adf997682d5",
@@ -12,6 +12,19 @@
         {
           "name": "Presseportal",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RTEN4SDRISGNya1lKS3dKeUhXa0FkUlFyMXpvQTZTM1U1THRVMVV5Zi0xVUlLQlFzT0hLaUNvNVY5RVNuZ0dQb1BuTDNtbFpOQ2FHZFl3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8f17974bc158",
+      "title": "Elektronische Beipackzettel : Einführung der ePI beginnt mit Impfstoffen - Pharmazeutische Zeitung",
+      "published": "2026-12-16T16:30:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX0FLbE0wUHRxb01lRlR0VW9TNjBVQkdzYnNJLWFmNHpyYVVoWk5pY0YxbFlXX1BPNktXdnRvTHJLT213ZUFJZzRzcWlXWHUyS2pMWG1WRGpnblM3bEZxdUh4NEktOHh2RHRlcUkwVjlMM2NQa0xvcnNYZDM5U1RIcXBrYlRJWlZQQ19ockdGMXlESTRO?oc=5"
         }
       ],
       "matched_keywords": []
@@ -56,14 +69,14 @@
       "matched_keywords": []
     },
     {
-      "id": "f1ba1fe5b00a",
-      "title": "Wie die Abnehmspritze das Verlangen nach Alkohol dämpft und gegen Fettleber hilft",
-      "published": "2026-12-16T14:03:00+00:00",
-      "summary": "Wie die Abnehmspritze das Verlangen nach Alkohol dämpft und gegen Fettleber hilft&nbsp;&nbsp;Spiegel",
+      "id": "b60c71c4b683",
+      "title": "„Noch hochgefährlich“ - Lebenslang und Einweisung für Linzer Amokläufer - Kronen Zeitung",
+      "published": "2026-12-16T14:08:00+00:00",
+      "summary": "„Noch hochgefährlich“ - Lebenslang und Einweisung für Linzer Amokläufer&nbsp;&nbsp;Kronen Zeitung",
       "sources": [
         {
-          "name": "Spiegel",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWs2RmlJVmg4Zjd1NUw1OU9VTnc3X0kzeWVyUjUwS0d6eENYbVktckhNLVE0ekh1dmJkS0hZNHktSEx1MjhucnZVWlE5TjdlTWRRNFB3cXo4TDlBSklYWEt3R2JoNFZxRHFJcVBzdGRKWVVIVWFYbFdndUZBaHlEb0o3c2VoWnZIaEtXcjd6VEFIMzJJUUc3bnBR?oc=5"
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhWjRCMDZTUkZWamVXOVJEUGtZS29DVTBDT0FZMnYzbVpyUzQzMnJNbGtnTmpGLWNmUHppWjVKVHhmUQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -108,23 +121,30 @@
       "matched_keywords": []
     },
     {
-      "id": "8006532725a0",
-      "title": "Alzheimer vor 65: Hörprobleme treten schon Jahre vor der Diagnose häufiger auf",
-      "published": "2026-12-16T10:03:00+00:00",
-      "summary": "",
+      "id": "17dd0a0db34a",
+      "title": "Mordprozess Linz: Gutachterin attestiert Zurechnungsfähigkeit",
+      "published": "2026-12-16T10:41:12+00:00",
+      "summary": "Mordprozess Linz: Gutachterin attestiert Zurechnungsfähigkeit&nbsp;&nbsp;austria.com",
       "sources": [
         {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDNxaWJNNUhnSnNZT0hQc0NvaWRhRzJwM01DMXRfNlUxMjh4aVd5SXZCNm9IYThwcjRVYW9LT2tnOXB0Mk4yX0FCYS1HRjJTN29Kb1I2ZFJfU0FBdHFoU25QREVBSGg3dWxoeGxsLXVtaktzRHpXU2hJbXZqY3FMeC1HQ01KNk9JVkt4UnBoa1JIX2NQU29oSzMtS2U3aG9VbTJvbW1nNEpzSV9SZG5jbF9idw?oc=5"
+          "name": "austria.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFBZWnBHWnItaUZwTlJGZHo2Vm1JMVNYQXdBVEpNNE9YbkhucFA5RzRVXzVEM0F2NFV0eEZDcVJsVFhmeEpkV21od1lTR1JLN1Z2NmdKRTdYUmdfNjFfMVpSM0FlMEhDcmFaQnBMNXVGaTNrTkh3SHhoUWpwS09ZSGp3b19mRlVuVGg3S2F5WVdiWkNaQU05Q2ZjS1VMNWM3UGhWcw?oc=5"
         }
       ],
-      "matched_keywords": [
+      "matched_keywords": []
+    },
+    {
+      "id": "c142ca178c27",
+      "title": "Mordprozess in Linz: Gutachterin widerspricht Angeklagtem - NÖN.at - Niederösterreichische Nachrichten",
+      "published": "2026-12-16T10:06:00+00:00",
+      "summary": "Mordprozess in Linz: Gutachterin widerspricht Angeklagtem&nbsp;&nbsp;NÖN.at - Niederösterreichische Nachrichten",
+      "sources": [
         {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Alzheimer"
+          "name": "NÖN.at - Niederösterreichische Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYzQxMzU3cXFWN0w2ZlA2ZXlWWkdibkZRZTFjXzN2TkoyVnZGT2toQ3lWRFowdjh2RWdWcU1jWjE0dThjZWFBT2NhZ2drTVd1S09pN1NxeGw4UDlOM3Q1cEdpRXctdmFLM3JmaE5WSUJwUHA1aWJ5TzdZQTJwWFM5SXZpbmpYVFJaLTJCN2NqSVZyVmlRbnFHUmFXZUs2M1NVTnZPSkZ1Ul8wMGI1RjB0SDY3YlNDcTJ1Uk9mUXBfTHVId0V2c2pIak1lYkU?oc=5"
         }
-      ]
+      ],
+      "matched_keywords": []
     },
     {
       "id": "906c531babaf",
@@ -135,19 +155,6 @@
         {
           "name": "aponet.de",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWlcyWlNMU1lqbG9rbjVFa191bTRoOUdxYWVOWDBSanNxREViNGlCNDZ4VndWbmlIaVluLW5iYVpveHJyVGNtN3dsTE5yMTRIVkJNckgtLWloMU5EaGhBWTdPUUdMZ0hSOUN1SVFGci1rWHVGaHQwM0FESFRqZFIxZWpZSEVXZXlKaFlYeEktcTJZWHR3UDdiVC1hOXh6YmRRaGZwOU90b2d5VllzOVZNZA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "07a1ef7371ca",
-      "title": "Anti-Zentromer-Antikörper: Sklerodermie-Testwerte - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T09:56:09+00:00",
-      "summary": "Anti-Zentromer-Antikörper: Sklerodermie-Testwerte&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFUwbDdXSmZXcXFtaExMeHotLWtfYWthOFpja2JqcFhhYTZISTdaeTNpeDVHVE1rTElMdGVIVEtmME1TdW5zMGlqY3VmM3BfMDhGZ1hMY2xXUEtHcFVROWpRVUJkeTRMSzMyNlFkVkw0SEJpc0ZnNndsNnRtVHlkOW9fdXB2Ymlib0Rz?oc=5"
         }
       ],
       "matched_keywords": []
@@ -172,8 +179,8 @@
       ]
     },
     {
-      "id": "003717b82a6e",
-      "title": "Maria Lamas soll EMA-Direktorin werden - Deutsche Apotheker Zeitung, DAZ",
+      "id": "1cf8c3a73702",
+      "title": "Europäische Arzneimittel-Agentur: Maria Lamas soll Direktorin werden - Deutsche Apotheker Zeitung, DAZ",
       "published": "2026-12-16T07:44:00+00:00",
       "summary": "",
       "sources": [
@@ -185,17 +192,23 @@
       "matched_keywords": []
     },
     {
-      "id": "c8c7be06628c",
-      "title": "Müde im Job: Was schlechter Schlaf Unternehmen kostet - kununu News",
-      "published": "2026-12-16T06:00:00+00:00",
-      "summary": "Müde im Job: Was schlechter Schlaf Unternehmen kostet&nbsp;&nbsp;kununu News",
+      "id": "c38cb70b674d",
+      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
+      "published": "2026-12-16T07:07:04+00:00",
+      "summary": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen&nbsp;&nbsp;healthcare-in-europe.com",
       "sources": [
         {
-          "name": "kununu News",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGYxSW0zWmVlLTNBU1lGNFJqQzhMQ3ZVS3dyMGZvUzBLN1k5YlI0T0h3dHY2anVudFBQLTIyRUdVMWQ5TmdnRURWdDRBUHFuRjZ6elVxY3ZEb255a1NBQ1daQVRJMURXVnQwaUlzdEw1eVNlX1lXbTZRcWxRalRVcjBVN3k?oc=5"
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD"
+        }
+      ]
     },
     {
       "id": "e3968f947589",
@@ -206,6 +219,19 @@
         {
           "name": "Euronews",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYkpSejdFYmNmWmZjVjRSb3FydVR1d210b2VlT0RWUkhuenkyZ2daZzFKNWFmdUVaNG9KWW93Z2VqUWdydFNva05zcXpoYXJxTE1YNHVFdjQ4U2pZdzdxVE9ld0xhTjFYTnlsVWZqNlpKekw3OVV5U0VGRDFuRmt3Y1BLV19qZVZZd2hwenQ4RjdiLURfeUJ5dWYwa0VjZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e4adeb745f5a",
+      "title": "Fachliche Weisungen §§ 11–11b SGB II – Einkommen",
+      "published": "2026-12-16T04:26:16+00:00",
+      "summary": "Fachliche Weisungen §§ 11–11b SGB II – Einkommen&nbsp;&nbsp;FragDenStaat",
+      "sources": [
+        {
+          "name": "FragDenStaat",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVVlSDFfVjFzek5OMmhvdVZCUHNOQW13ampxTkZVaUV4V3B0clc2T21ZUFlyV21qaWt1TVRfczF2Nml5WC1Sdm1YN2FsdEszUk1DSzMxSXZTeVJVUDYxWjF0c3VfUjFBQ1NQVzlmTW0zdnVKejJoajhqR1F4bDVrSTNOOU5iQ3NB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -224,19 +250,6 @@
       "matched_keywords": []
     },
     {
-      "id": "5f9151457080",
-      "title": "ResMed Aktie: Nidra erhält Leitlinien-Unterstützung und SLEEP-Auszeichnung",
-      "published": "2026-12-16T00:15:00+00:00",
-      "summary": "ResMed Aktie: Nidra erhält Leitlinien-Unterstützung und SLEEP-Auszeichnung&nbsp;&nbsp;Goldesel.de",
-      "sources": [
-        {
-          "name": "Goldesel.de",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWF9ZU2gzV01ad1Z0Y3ZiZC0xbjZPYmxEV0tDLUE4LWR5TF93SFNVcjExOFp3UnQ4QnI1aTBIVDZGeUc3d2xodWNZenlQRnJPOWNHcDYxaklWSS1EQk44ZERHcFpRbl9fQk82eXdqQTQ5VG1DTjg1MVltWDVuMThaYnVJRWd0THhOZ09QWi15Qm9hbm1wUV9OU0cwbXlYczJxMVR4QXNaMXk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f865c18b6e75",
       "title": "Hausapotheken rund um die Welt: Was sie über Menschen und ihre Gesundheit verraten",
       "published": "2026-12-15T22:12:00+00:00",
@@ -250,6 +263,32 @@
       "matched_keywords": []
     },
     {
+      "id": "64a5a14e877e",
+      "title": "Rose - Eine unvergessliche Reise nach Paris im Cineplex Lörrach",
+      "published": "2026-12-15T16:45:04+00:00",
+      "summary": "Rose - Eine unvergessliche Reise nach Paris im Cineplex Lörrach&nbsp;&nbsp;www.cineplex.de",
+      "sources": [
+        {
+          "name": "www.cineplex.de",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3hqYjRKZ3lXM0RCeWh5SnBjVmN1WFZKX2JnNmlnSW0xWkxmSmExVE8yLTF0cVdBLTZCaDNHcno2QUdFbFNIUHJyalo4M3NkQlZ1SjNoUzFtUm1ELTE2Mjc2RDFpS3RTazQ3QXc4VHR3N3RRckxTT0ZZcUxBRkxzRS1EQjQ2MkU1bTFaU2VlTEc3N3VNeEJhZUV2TFd3UWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a729bf33e004",
+      "title": "Prozess am Landgericht Mönchengladbach: Angeklagter (24) gesteht Auto-Diebstähle und Eingriff in Straßenverkehr - RP Online",
+      "published": "2026-12-15T16:13:00+00:00",
+      "summary": "Prozess am Landgericht Mönchengladbach: Angeklagter (24) gesteht Auto-Diebstähle und Eingriff in Straßenverkehr&nbsp;&nbsp;RP Online",
+      "sources": [
+        {
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUEVNSEhEOHJjY3Rvc0g2czBIYnI4Z0lrRkQyMzgtRlFIcXNYckZfekNMZ3BGYzhGSFBBZTM1dHdSbUpWVWxSV2h1ZFI4UmtDa1FNR3hHT2h1TlZpckpnZTFacTVoS2xFZDREcUFMSEVoUHJsSi1OSlUtRFE0Um9jLUNaTWI0SmNoeWtRV29nZ3lUVWo2ZmRkbm9Wd2N1eGJSUU1rNkpIbTlwQmdYcGtYeldINGFwRlBMVlZYSFRNZ0d1bkVMVmdnblhOMmNZMy1oX2tlOXBB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "51a04d8bcb8b",
       "title": "Strukturreform der GKV: Experten legen 76 Empfehlungen für stabile Beiträge vor",
       "published": "2026-12-15T15:37:51+00:00",
@@ -258,32 +297,6 @@
         {
           "name": "T-Online",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN01BZXBCaDU5ZkVKM05EV2xXcFcySmhZNE9UQWhTZ1VPc2dKbzliODgxRUE3bGdNR2RpaUJQVFA3S3dGaWhjMHpFNnczZXdHVEU3Yktxc0xySGZnRHdRTXdYbkptaVNIamhhQ0VXc04wZkl1ZEhVV01kdjd6SXlLTE9TUlZsbHFYT01mbVc4U3k4S1QtYTRGaVZFdmJ0Z29aZWM3eGdQSExKb0lRVVMtMVFvSXhudVk4Qnd6THFXQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8e76df515eab",
-      "title": "Am besten ein Implantat: Die ungewöhnliche Studie „Patient Beethoven“",
-      "published": "2026-12-15T13:37:37+00:00",
-      "summary": "Am besten ein Implantat: Die ungewöhnliche Studie „Patient Beethoven“&nbsp;&nbsp;Merkur",
-      "sources": [
-        {
-          "name": "Merkur",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWEtSZG1kR3dLeTFLR3Jja1NjeUtMRTVGdG1JY29IZlk1aE5JWThLRDdmWDZ3b2Vlam52X1BESlpwY1pDeWM4UkpJQXZfUk1nSTBfTWdxQ0c0MjlTVzFUSWVCTzBYQ3JrU0Y0UWZ2R29DNnh2d1doRi1WWUY0ZDlpbFUtMkNBeW1kZWpOd3BhNlV5bzZpRHE0cWNpbFVfUmxXTjh2U1hKazRFemFFQ1pCTEFGaXM4azVXUzJNTG81RUlqc0czWmc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7ab3808c6a8b",
-      "title": "Warum frieren manche Menschen ständig? Mit fünf einfachen Methoden härten Sie den Körper ab",
-      "published": "2026-12-15T13:05:40+00:00",
-      "summary": "Warum frieren manche Menschen ständig? Mit fünf einfachen Methoden härten Sie den Körper ab&nbsp;&nbsp;Merkur",
-      "sources": [
-        {
-          "name": "Merkur",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRHZ2Uy04ZHZ3V1lJaW56NlVneEtXZk56OC1lRHpPbTh2eFlhOVBHN0pndmFlbTA2am5fUnplTXliQ1pETUNqdlFEOURtaGZPT1FDWFIxa3JieU9MYzV5d01IdVh4SG5xYVljaUFQbHdYdi1GbDNsODM3S1g1Z3ljZlZLbU9oQ0xzSkFiY28zanRSbW5fM091OHRaMXdSNWZTbTZEZ2pB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -328,25 +341,6 @@
       "matched_keywords": []
     },
     {
-      "id": "a12c7add616f",
-      "title": "Hoffnung für Millionen Betroffene: Long Covid bald über Blut-Biomarker diagnostizierbar?",
-      "published": "2026-12-15T10:59:08+00:00",
-      "summary": "Hoffnung für Millionen Betroffene: Long Covid bald über Blut-Biomarker diagnostizierbar?&nbsp;&nbsp;GMX",
-      "sources": [
-        {
-          "name": "GMX",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDdnRTVfWm4tVnM4Z1NaV1djZ0VlZnczNm8tcF9RNHQxYUU4M0RkWV8xVUE3OUtxdU9aVVYzSlJ5cnhMUGN0ejRyOXRnT1U1YXZ4NEE4OXhUdUlVUGx5bHBkbDBBMTR2MWswX0xwSkJHbFR0RnNvUmlSZWhtTUlQLWFsbTlZNU5YSXREeTh4dVBaQS1TX1RUM1V3QU1lVk9YRmJCTjdtMmswUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid"
-        }
-      ]
-    },
-    {
       "id": "6c37e120814a",
       "title": "Zwei-Klassen-Medizin bei Terminen: Kassen fordern mutige Reformen für 75 Millionen Versicherte - Frankfurter Rundschau",
       "published": "2026-12-15T08:43:52+00:00",
@@ -386,6 +380,38 @@
       "matched_keywords": []
     },
     {
+      "id": "00f06f117ff4",
+      "title": "Norucholsäure: Spüleffekt für die Gallengänge - Pharmazeutische Zeitung",
+      "published": "2026-12-14T15:20:00+00:00",
+      "summary": "Norucholsäure: Spüleffekt für die Gallengänge&nbsp;&nbsp;Pharmazeutische Zeitung",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzQ1Szd0NldyZVBiNFNQTzNVNG1EaUNzSk9lM0dnVXFxTUk5OXVqTVprS3U1dTdOajZhemZpSnhPUUFSNUZtX0RnT00zT3NDSk96dzduR0lrMmhHLUtIa1F6YkJTVjQ1a25Sd0lKX3c0WldEXzlnbVNpR1B1cTJHb0F5T0xDWVk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0ddf88b9b00b",
+      "title": "Mit Messer an Neuköllner Bushaltestelle auf Fremden eingestochen Angreifer leidet unter Schizophrenie – Gericht weist ihn in forensische Psychiatrie ein",
+      "published": "2026-12-14T14:03:07+00:00",
+      "summary": "Mit Messer an Neuköllner Bushaltestelle auf Fremden eingestochen Angreifer leidet unter Schizophrenie – Gericht weist ihn in forensische Psychiatrie ein&nbsp;&nbsp;Tagesspiegel",
+      "sources": [
+        {
+          "name": "Tagesspiegel",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQjJ3bjR3SThXTW93ek44X1hXd3VPRktFN2ZORzhydGRhWUwtOS13OTVjVkxNbW51ZGNzOVFzNGU5Szc1WjVOQlBQdEU0dUs5ZHZkczNBN3ZPbVFyc2hnUnMyczdNbTVtUnBMSXMxSVlpZGREV0Q3MDlxc09tZllTWnZwTUMzdUxoR21TTlJqUnRoQVdkbzNqRnVaR0ZfRThnLXZpQ0VqR1BaMDM0QzVzSG1jRkpaS19TYW5SQ21Lamw2QzVrU0RnSTdTY0h0QTM1LVVjekVWeHozd2EyS2hjRlctcmhtQ04tVXFKM0x0SXI1bTBnM0pjRTlNWjZiRGQ4TW03VDFmaUhFQWZPclluNFVxYXRhTmVGWDhKb2Y3Vy1YNDJZTnZr?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie"
+        }
+      ]
+    },
+    {
       "id": "11f60437b4c5",
       "title": "Cholesterin trotz Medikamenten zu hoch? Neuer Wirkstoff macht Hoffnung",
       "published": "2026-12-14T13:42:23+00:00",
@@ -394,19 +420,6 @@
         {
           "name": "aponet.de",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1E5cFBsT2xVMmc4TFA2XzJ2ZG5HdldHd1c0dGZLMjF0QWZFZll0aXhneWFRUUp2ME15TFE3TTV6OVhRbGZLT0Qxc0JXZFNkdy1JOUZuWnNXdS1zN3NqTU11LWtaTllqaG12V0U3cjRMVTE4YUhTTGRTbGdReU9sQmhIY2kwanIyaHlQVVQ5aVNuLWVWLU0tWGJqRkg1WDVkOUlSaG01SjQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0c6c5d0e593f",
-      "title": "BofA stuft United Therapeutics auf „Buy“ hoch – Tyvaso-IPF-Markteinführung und Ausblick auf 2027 überzeugen",
-      "published": "2026-12-14T11:40:00+00:00",
-      "summary": "BofA stuft United Therapeutics auf „Buy“ hoch – Tyvaso-IPF-Markteinführung und Ausblick auf 2027 überzeugen&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdy1UQ3MzWTZZWV9NTEE4NzFBTFFiWHJkck10S0w0ZFFyb3dNWVQwTXZlZVBhVG9xSXRyNldtdlVVdFFhT3JpTUVOb2hRVWZtaWNGcC1KY0F0RmYwYmNNNlFIOTNtMk9EYmhCWHRrLTBpdnJONVNHQy12YmR1SW82VHhMdEtLUlJjVzBmQWctcUdhRl83dEliMFdYaVBCLVZ5NlJRUXQyYXlxMjFIbUpLbk5pd0dDSTNhUUQwU0VjckJZUVlfQ1JZbkhuSXRBS2JIcndRaUJjWThRT0JmQ2puZWwzUk9Jd2kxSVNKTTd2aVBnWUk?oc=5"
         }
       ],
       "matched_keywords": []
@@ -425,19 +438,6 @@
       "matched_keywords": []
     },
     {
-      "id": "d52ef73300f6",
-      "title": "Frieren Sie? Mit diesen Tipps wird Ihnen im Winter schnell wieder warm",
-      "published": "2026-12-14T08:38:00+00:00",
-      "summary": "Frieren Sie? Mit diesen Tipps wird Ihnen im Winter schnell wieder warm&nbsp;&nbsp;CHIP",
-      "sources": [
-        {
-          "name": "CHIP",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWUI3QlVubnJrMkE2WWpjQkdSUFRxaWRlb0gxbUlrNGNJRF8tUGFFRzd4RTdHbG9fdWNWaHJQYjFBTFZ1dmo0LVlSbjdxZTBqZF8tSVhST3NTVnItMUZnbWxrRkw5ay0xc2tNWGJFblVpdWtQbDZnTHp6d3dJeExMc3BZLUpSd1VsODV5UEhrZ0NaWGxhWVphQm00RnZHNG5jY2p0SmZyaXgxYkhfUms1U2o4dWZzaGlUS2pPMWlUUjZYUnhYdmQwcXFrZjV2QW5YUmFqSy14WmRGQXdlU0cwT2xHWDNKRENRTTFz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "d3af73966602",
       "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen",
       "published": "2026-12-14T08:00:00+00:00",
@@ -451,27 +451,14 @@
       "matched_keywords": []
     },
     {
-      "id": "3af0120f706b",
-      "title": "Qasem Al-Keldi erhält den RLS-Nachwuchsforscherpreis 2026",
-      "published": "2026-12-14T05:02:00+00:00",
-      "summary": "Qasem Al-Keldi erhält den RLS-Nachwuchsforscherpreis 2026&nbsp;&nbsp;openPR.de",
+      "id": "3c3248b27912",
+      "title": "Verdauung: Wie das Zusammenspiel von Leber, Magen, Darm, Bauchspeicheldrüse, Galle uns gesund hält",
+      "published": "2026-12-13T19:19:00+00:00",
+      "summary": "Verdauung: Wie das Zusammenspiel von Leber, Magen, Darm, Bauchspeicheldrüse, Galle uns gesund hält&nbsp;&nbsp;Spiegel",
       "sources": [
         {
-          "name": "openPR.de",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWg0cTJuenpkREFPU29ZRVllWmpBdlJTMEczVkg1NFI1UjN1YWk2b0FGYTBjVjhJVFRIZGxwU3I0VHF6WnpucG9iMzJ5VHdhaFk3emdXN0FpMUoxYVpSeUxTbFFmRjFOREtza1g2Ung1d2F2cVNPR0tWNEgxZHp1bFk1dE9Tc0tHZEgyY3l3MlVMUHU4OFpsNVFnWElORm8?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b74cd3ece2c0",
-      "title": "Novartis bleibt kaufenswert",
-      "published": "2026-12-13T17:59:12+00:00",
-      "summary": "Novartis bleibt kaufenswert&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ILVVIa2k4R292SVJVbWNWTEdlbHJqdlhmVTFESEI1YzNRM3ItVzU5STkyb29yY0Z0R0ZfUVFZcjF5RERxQkNiQ3VkRVRXN01FVUtaRmdSOFNsN0VVVGJ1SnRSdi1JTjNFR2VVY2lDejJ6emFseGFXTWJyd2ZETFU?oc=5"
+          "name": "Spiegel",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmF3QVo0ZXA5YWVOQ05JSUZEN0g3LTZ1UjhtUXNGQzNDQS1LUjZGNUNOMzVTM1FSdmVQT2pMME5xTHVuck5EdnpaNnVOcG5wTVNwZ1dkRm5vWWNSNXJEbVg1RVJDSXY2NEhYYVpsNHBMRHpLcUk5VFFwTDlMYjlDOUVYVFJLOTA3YVNYamZadUNOZG5iYnJjT1NBUQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -496,6 +483,38 @@
       ]
     },
     {
+      "id": "e3f7a602b6c2",
+      "title": "Meine Königin – Residenztheater München – Claudia Bossard bringt Caren Jeß' tierisches Schizophrenie-Stück zur Uraufführung",
+      "published": "2026-12-13T08:14:55+00:00",
+      "summary": "Meine Königin – Residenztheater München – Claudia Bossard bringt Caren Jeß' tierisches Schizophrenie-Stück zur Uraufführung&nbsp;&nbsp;Nachtkritik.de",
+      "sources": [
+        {
+          "name": "Nachtkritik.de",
+          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPSVRKV2FqZTB0NXN6S3p5N1VwMzFEY0U3eHJyUG9MRkV5VkZ0WE5MZS00UzdWcGt4R0J3Sl9Zc25YSllVd1BQQzJPSl8yU19mejBjLXJ1NDdYVWZwSC1iUWhBYkFZdnRVWWdlMDBfVjZNc1owd1BVLVZ3b0pBTVA2bkZhd3NHeVYwTzVlQXc0S3U3Q3JGb1dOeWl3dXBaMGZ6YTN3OHpyZ2FyN3JCcEVCdERiZXpMOUEyWVVxYzZoQTJIa2lsdUpwLUx5RWlZZUVzY1cxZzJ6NEZyTVBCYl8yR0Z2V0NTbXJQUm9WQ2sxdVotdHQ4VWNkblUwSGNHbEQwVng4bTR2emZZNE85aThaZWpoeDRYQ2RuSUlTbndod0lnNzExaGQ5S0p0SV9JRThOQ3c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie"
+        }
+      ]
+    },
+    {
+      "id": "7b06262a465f",
+      "title": "Nach Messerangriff in Melsungen: Täter muss in Psychiatrie – „eine Gefahr für Menschen“",
+      "published": "2026-12-12T16:00:00+00:00",
+      "summary": "Nach Messerangriff in Melsungen: Täter muss in Psychiatrie – „eine Gefahr für Menschen“&nbsp;&nbsp;HNA",
+      "sources": [
+        {
+          "name": "HNA",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcXh5TDY3S0Q2Tml6VmQwNkNnWUt1Mi1xbTVueGpLY3EwMlk2YjVRYWc0ai1DSnBnbnhjdFo5SjFUUGJnWGRnR3lSdFBuck91MzR2VGRhQ0U1ZDRfQXJ1SExSbTBKY2VpZjdVX0ZFNnFFTnRsSEJubUZvTGJjUV9mNEZHZHJBTzBPd2pzR0NybGhZVjRleENqaGtOUkNrbFUyclBYeXc3ZDdiSzV5REd1emhxb3ZUUjNU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "dea575a7fceb",
       "title": "Cholesterinsenker: Statine könnten die Gefäße auf doppelte Weise schützen",
       "published": "2026-12-12T09:13:00+00:00",
@@ -509,88 +528,30 @@
       "matched_keywords": []
     },
     {
-      "id": "68adad8f0bee",
-      "title": "L-Glutamin – Wirkung, Anwendung und Risiken im Überblick",
-      "published": "2026-12-11T13:18:27+00:00",
-      "summary": "L-Glutamin – Wirkung, Anwendung und Risiken im Überblick&nbsp;&nbsp;FITBOOK",
+      "id": "f3c1e3603b98",
+      "title": "Nach Überfall in Elz: Tankstellenräuber muss drei Jahre ins Gefängnis",
+      "published": "2026-12-11T14:00:00+00:00",
+      "summary": "Nach Überfall in Elz: Tankstellenräuber muss drei Jahre ins Gefängnis&nbsp;&nbsp;Mittelhessen",
       "sources": [
         {
-          "name": "FITBOOK",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWXZYRUl6Nzg5V3k3cVllYURMcW9UNmxxUUpucE51MXVfZXVXZFB0eXdYd0dwSXJuS29KX0pWbEM3RlFwaDNycU1QU0xtZ1FPLXgwU3B2QUgwVHdGWUtTdkUxdVdUZFNhNnQ2UWZwYXpjX0FQZUR0aVlFT1R4V0lfRS1ZUEsyZ0RDczh3WHUxUUotZk16QXhNdUlyMWRWRmdnWndTdE9VTXF2QlB2aFBTeU9VU2p6dkFSbE41R0pB?oc=5"
+          "name": "Mittelhessen",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLXhNbl83NW1JbWMwb3JMYUVQWFhKeWNMLUd1MzJxemlmUkotSGE0NUpycmJoMlV6U0dWQXpyalI3UlgxNExvY3FwY3dzVWd3SVR6b1FTbV9BV183MTEyZHFrNHZuaTFwR1VHTkNmUlQxeGpZbFg3ZUNzZ1VzOXFPMUVSYnpvRmw2SmZ2b2xOaTBSNU9fLXJGZWNlM1hYcE9tZm96ZzRNQjduWEdJNFpINjd6bmp2UktCLXRiQ3k1R0VBU0drbTdIbUd3YVR0U1g4WjdEWnRvSmFubWtBVWF6VURJSXY2aG1xMkY4?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "9660d2efb2d2",
-      "title": "Chardan nimmt United Therapeutics mit „Buy“ auf – Kursziel 880 US-Dollar",
-      "published": "2026-12-11T11:18:00+00:00",
-      "summary": "Chardan nimmt United Therapeutics mit „Buy“ auf – Kursziel 880 US-Dollar&nbsp;&nbsp;Investing.com",
+      "id": "e5e9e59f2bb3",
+      "title": "Die 17 besten kostenlosen CAD-Programme für 3D-Modelle – Übersicht 2026",
+      "published": "2026-12-10T04:03:37+00:00",
+      "summary": "Die 17 besten kostenlosen CAD-Programme für 3D-Modelle – Übersicht 2026&nbsp;&nbsp;3Druck.com",
       "sources": [
         {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZUUwUkdUeUVDOWpHV2lLRi1ia3A4Nm5mcWxlSkgwRXFMRE1WZ1RqeTRBS0ZwV2JZWlN5SkdpR3pVN2FjSzU5RXg5RS1iOTVDdm1TNlhOd3k0UXdpbVRnTEU4Z201S1RLdnNGZE9JUDctZTg0NWZDWDdIa2xtYVpKQ0dsOXkxQTU1UU5pSnM1TFh5ZjFEaExLeDd4UjBJX2FGdm5Wbm9MdTI0bVJlaXhlLWhBbGprdkJzNE1DTXVDWnhuYW1mc1E?oc=5"
+          "name": "3Druck.com",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JVkkyRXNfbGpKQ25oOVk2blR2RUY2anNhc2RWcHg1VzhqNVc5djNkZndWQWZrRHpnQzVUOGp6TVE4VUVoODNqclpUVDdjZU8xNnloT0MzemE3RWNSYmZwMUVsajBWSTkwVTMyN1ota3BidktkSjU3dXhR?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "7121deb24b0d",
-      "title": "Diphtherie: Muss ich meine Impfung auffrischen? Wer jetzt gefährdet ist und was die Todesfälle bedeuten",
-      "published": "2026-12-10T19:36:37+00:00",
-      "summary": "Diphtherie: Muss ich meine Impfung auffrischen? Wer jetzt gefährdet ist und was die Todesfälle bedeuten&nbsp;&nbsp;Nacionale",
-      "sources": [
-        {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0ZTLUFYeDhlNy1DMDRianRlVV9BdVlsVDFNOWpIU3RPeXJUZW9TcG90bEZiNlVmUmo5alNjSnpHdkh4OWlXTXpuWmVQaHd6TmU0R3ZpRU13WUxMdU9kVnJ2R2RMZlNUdTNqd2tFdGlKRDlSVVRwY3drM1pvaVNFNlZwRExfcDh6RnEteGlwZEowNlE4MTVxN1paS3A3NTZqQWxBYzU0NA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "46a7a1eaf60f",
-      "title": "Diphtherie: Gift von Bakterium kann noch Wochen später das Herz schädigen - Apotheken Umschau",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "Diphtherie: Gift von Bakterium kann noch Wochen später das Herz schädigen&nbsp;&nbsp;Apotheken Umschau",
-      "sources": [
-        {
-          "name": "Apotheken Umschau",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbUFtTFVfZ2FpaDFuc1B4aC05bE96bGtWQy1iUUxtMDRRWVc4LTFndTdPazRuYzNib2tMTHZYTzRNd3o1MmRkM1lMTVkzTV9yYkRHUGNyUlFPUXVsbXF4SUNVem9uTHAyc2QxUFJxR2VNSTNYOUxrZHItWF80NjFmUnJYTktfVVprd1R6bUlJUzdVODdkQktLN09WZG92NTBLbTdhcnNsWm5pdFRvMzVpVjFuRzFYTWZtMWxZZTVmQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "708382931b6a",
-      "title": "Krank: Cheyenne Ochsenknecht und Sohn Matteo liegen flach",
-      "published": "2026-12-09T22:10:00+00:00",
-      "summary": "Krank: Cheyenne Ochsenknecht und Sohn Matteo liegen flach&nbsp;&nbsp;Promiflash",
-      "sources": [
-        {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUhpbVlubkU4WjhGMHhKaHZ2Z3JyMUp2ME1KNlJ4SGZqV3BScGMtVERjNzJsRVdtaGNPeFFpOGctTlcwQlo2VTlyc1d4Mmp2cVpDSEpkZEc0cDlGYXVNbEY4cVN2SEVwZVZlV29FT0xlQzlJRGpEenkzclJ2R21YVVFjMFNmOEFfR2xZUkt3M0VEZDkxNW8zTzd3bnd0VXBtWXROMXdn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7015852ccb8c",
-      "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft",
-      "published": "2026-12-09T20:31:48+00:00",
-      "summary": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft&nbsp;&nbsp;Tages-Anzeiger",
-      "sources": [
-        {
-          "name": "Tages-Anzeiger",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlsM0F4ZXZJTkFDLW9GeTlVeUI1X0xhUHFldExUSWU1QmdjVGxyTkZEXzAzakV3LUgzSHVKeDFSbHhNUlYydDVPOHFsZ1JNY1FVRzhvLVpJNEllY3Y3VHpuNmttaUFWc1g0M2JVbi00d3UydERxaUpPOXpqZFdTcDVlU1puekVGajdPQWZWTGtyeFZiZEgxcmZtNGllVFMy?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "irritable bowel syndrome",
-          "keyword": "Reizdarm"
-        }
-      ]
     },
     {
       "id": "8e87ed6701ec",
@@ -695,6 +656,63 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "8006532725a0",
+      "title": "Alzheimer vor 65: Hörprobleme treten schon Jahre vor der Diagnose häufiger auf",
+      "published": "2026-12-16T10:03:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDNxaWJNNUhnSnNZT0hQc0NvaWRhRzJwM01DMXRfNlUxMjh4aVd5SXZCNm9IYThwcjRVYW9LT2tnOXB0Mk4yX0FCYS1HRjJTN29Kb1I2ZFJfU0FBdHFoU25QREVBSGg3dWxoeGxsLXVtaktzRHpXU2hJbXZqY3FMeC1HQ01KNk9JVkt4UnBoa1JIX2NQU29oSzMtS2U3aG9VbTJvbW1nNEpzSV9SZG5jbF9idw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer"
+        }
+      ]
+    },
+    {
+      "id": "a12c7add616f",
+      "title": "Hoffnung für Millionen Betroffene: Long Covid bald über Blut-Biomarker diagnostizierbar?",
+      "published": "2026-12-15T10:59:08+00:00",
+      "summary": "Hoffnung für Millionen Betroffene: Long Covid bald über Blut-Biomarker diagnostizierbar?&nbsp;&nbsp;GMX",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDdnRTVfWm4tVnM4Z1NaV1djZ0VlZnczNm8tcF9RNHQxYUU4M0RkWV8xVUE3OUtxdU9aVVYzSlJ5cnhMUGN0ejRyOXRnT1U1YXZ4NEE4OXhUdUlVUGx5bHBkbDBBMTR2MWswX0xwSkJHbFR0RnNvUmlSZWhtTUlQLWFsbTlZNU5YSXREeTh4dVBaQS1TX1RUM1V3QU1lVk9YRmJCTjdtMmswUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid"
+        }
+      ]
+    },
+    {
+      "id": "7015852ccb8c",
+      "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft",
+      "published": "2026-12-09T20:31:48+00:00",
+      "summary": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft&nbsp;&nbsp;Tages-Anzeiger",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlsM0F4ZXZJTkFDLW9GeTlVeUI1X0xhUHFldExUSWU1QmdjVGxyTkZEXzAzakV3LUgzSHVKeDFSbHhNUlYydDVPOHFsZ1JNY1FVRzhvLVpJNEllY3Y3VHpuNmttaUFWc1g0M2JVbi00d3UydERxaUpPOXpqZFdTcDVlU1puekVGajdPQWZWTGtyeFZiZEgxcmZtNGllVFMy?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "Reizdarm"
+        }
+      ]
     },
     {
       "id": "e3d8b5e25270",
@@ -978,25 +996,6 @@
           "type": "indication",
           "name": "depression",
           "keyword": "depression"
-        }
-      ]
-    },
-    {
-      "id": "c38cb70b674d",
-      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
-      "published": "2026-12-16T07:07:04+00:00",
-      "summary": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen&nbsp;&nbsp;healthcare-in-europe.com",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD"
         }
       ]
     },

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rotigotinum?">
-<strong>Rotigotinum</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Rotigotinum</strong> hat derzeit <strong>24 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rotigotinum mit de
 <p><a href="{{ '/drugs/rotigotinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (24)
 
 ### [Termin: Selbshilfegruppe für Erwachsene mit ADHS (OSPE e.V.)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KcWhoSVVOd25hVU9ZUHVuMXFkNExaN0FyNENfZkl3ajVKT3FUX3NRUlFDa3ZLbVdkdVpVREVBTjhTeDc5bWZVWHpjY0RzVUMwVVg2dmVmZ29TbHM?oc=5)
 
@@ -134,6 +134,16 @@ Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeF
 
 ---
 
+### [Mit Messer an Neuköllner Bushaltestelle auf Fremden eingestochen Angreifer leidet unter Schizophrenie – Gericht weist ihn in forensische Psychiatrie ein](https://news.google.com/rss/articles/CBMipwJBVV95cUxPQjJ3bjR3SThXTW93ek44X1hXd3VPRktFN2ZORzhydGRhWUwtOS13OTVjVkxNbW51ZGNzOVFzNGU5Szc1WjVOQlBQdEU0dUs5ZHZkczNBN3ZPbVFyc2hnUnMyczdNbTVtUnBMSXMxSVlpZGREV0Q3MDlxc09tZllTWnZwTUMzdUxoR21TTlJqUnRoQVdkbzNqRnVaR0ZfRThnLXZpQ0VqR1BaMDM0QzVzSG1jRkpaS19TYW5SQ21Lamw2QzVrU0RnSTdTY0h0QTM1LVVjekVWeHozd2EyS2hjRlctcmhtQ04tVXFKM0x0SXI1bTBnM0pjRTlNWjZiRGQ4TW03VDFmaUhFQWZPclluNFVxYXRhTmVGWDhKb2Y3Vy1YNDJZTnZr?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [Tagesspiegel](https://news.google.com/rss/articles/CBMipwJBVV95cUxPQjJ3bjR3SThXTW93ek44X1hXd3VPRktFN2ZORzhydGRhWUwtOS13OTVjVkxNbW51ZGNzOVFzNGU5Szc1WjVOQlBQdEU0dUs5ZHZkczNBN3ZPbVFyc2hnUnMyczdNbTVtUnBMSXMxSVlpZGREV0Q3MDlxc09tZllTWnZwTUMzdUxoR21TTlJqUnRoQVdkbzNqRnVaR0ZfRThnLXZpQ0VqR1BaMDM0QzVzSG1jRkpaS19TYW5SQ21Lamw2QzVrU0RnSTdTY0h0QTM1LVVjekVWeHozd2EyS2hjRlctcmhtQ04tVXFKM0x0SXI1bTBnM0pjRTlNWjZiRGQ4TW03VDFmaUhFQWZPclluNFVxYXRhTmVGWDhKb2Y3Vy1YNDJZTnZr?oc=5)
+
+---
+
 ### [ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus](https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5)
 
 2026-12-13 <span class="news-indication-tag">ADHS</span>
@@ -141,6 +151,16 @@ Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeF
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
 
 Quelle: [T-Online](https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5)
+
+---
+
+### [Meine Königin – Residenztheater München – Claudia Bossard bringt Caren Jeß' tierisches Schizophrenie-Stück zur Uraufführung](https://news.google.com/rss/articles/CBMisgJBVV95cUxPSVRKV2FqZTB0NXN6S3p5N1VwMzFEY0U3eHJyUG9MRkV5VkZ0WE5MZS00UzdWcGt4R0J3Sl9Zc25YSllVd1BQQzJPSl8yU19mejBjLXJ1NDdYVWZwSC1iUWhBYkFZdnRVWWdlMDBfVjZNc1owd1BVLVZ3b0pBTVA2bkZhd3NHeVYwTzVlQXc0S3U3Q3JGb1dOeWl3dXBaMGZ6YTN3OHpyZ2FyN3JCcEVCdERiZXpMOUEyWVVxYzZoQTJIa2lsdUpwLUx5RWlZZUVzY1cxZzJ6NEZyTVBCYl8yR0Z2V0NTbXJQUm9WQ2sxdVotdHQ4VWNkblUwSGNHbEQwVng4bTR2emZZNE85aThaZWpoeDRYQ2RuSUlTbndod0lnNzExaGQ5S0p0SV9JRThOQ3c?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [Nachtkritik.de](https://news.google.com/rss/articles/CBMisgJBVV95cUxPSVRKV2FqZTB0NXN6S3p5N1VwMzFEY0U3eHJyUG9MRkV5VkZ0WE5MZS00UzdWcGt4R0J3Sl9Zc25YSllVd1BQQzJPSl8yU19mejBjLXJ1NDdYVWZwSC1iUWhBYkFZdnRVWWdlMDBfVjZNc1owd1BVLVZ3b0pBTVA2bkZhd3NHeVYwTzVlQXc0S3U3Q3JGb1dOeWl3dXBaMGZ6YTN3OHpyZ2FyN3JCcEVCdERiZXpMOUEyWVVxYzZoQTJIa2lsdUpwLUx5RWlZZUVzY1cxZzJ6NEZyTVBCYl8yR0Z2V0NTbXJQUm9WQ2sxdVotdHQ4VWNkblUwSGNHbEQwVng4bTR2emZZNE85aThaZWpoeDRYQ2RuSUlTbndod0lnNzExaGQ5S0p0SV9JRThOQ3c?oc=5)
 
 ---
 

@@ -1,26 +1,7 @@
 {
-  "generated": "2026-12-16T20:03:28.379679+00:00",
-  "count": 294,
+  "generated": "2026-12-16T21:57:29.536398+00:00",
+  "count": 296,
   "news": [
-    {
-      "id": "8006532725a0",
-      "title": "Alzheimer vor 65: Hörprobleme treten schon Jahre vor der Diagnose häufiger auf",
-      "published": "2026-12-16T10:03:00+00:00",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDNxaWJNNUhnSnNZT0hQc0NvaWRhRzJwM01DMXRfNlUxMjh4aVd5SXZCNm9IYThwcjRVYW9LT2tnOXB0Mk4yX0FCYS1HRjJTN29Kb1I2ZFJfU0FBdHFoU25QREVBSGg3dWxoeGxsLXVtaktzRHpXU2hJbXZqY3FMeC1HQ01KNk9JVkt4UnBoa1JIX2NQU29oSzMtS2U3aG9VbTJvbW1nNEpzSV9SZG5jbF9idw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Alzheimer",
-          "related_drugs": []
-        }
-      ]
-    },
     {
       "id": "17741eb014fc",
       "title": "Migräne während der Periode: Medikament beugt Attacken vor",
@@ -97,30 +78,65 @@
       ]
     },
     {
-      "id": "a12c7add616f",
-      "title": "Hoffnung für Millionen Betroffene: Long Covid bald über Blut-Biomarker diagnostizierbar?",
-      "published": "2026-12-15T10:59:08+00:00",
+      "id": "c38cb70b674d",
+      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
+      "published": "2026-12-16T07:07:04+00:00",
       "sources": [
         {
-          "name": "GMX",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDdnRTVfWm4tVnM4Z1NaV1djZ0VlZnczNm8tcF9RNHQxYUU4M0RkWV8xVUE3OUtxdU9aVVYzSlJ5cnhMUGN0ejRyOXRnT1U1YXZ4NEE4OXhUdUlVUGx5bHBkbDBBMTR2MWswX0xwSkJHbFR0RnNvUmlSZWhtTUlQLWFsbTlZNU5YSXREeTh4dVBaQS1TX1RUM1V3QU1lVk9YRmJCTjdtMmswUQ?oc=5"
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
           "related_drugs": [
             {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
+              "slug": "travoprostum",
+              "name": "Travoprostum",
+              "url": "/drugs/travoprostum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ddf88b9b00b",
+      "title": "Mit Messer an Neuköllner Bushaltestelle auf Fremden eingestochen Angreifer leidet unter Schizophrenie – Gericht weist ihn in forensische Psychiatrie ein",
+      "published": "2026-12-14T14:03:07+00:00",
+      "sources": [
+        {
+          "name": "Tagesspiegel",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQjJ3bjR3SThXTW93ek44X1hXd3VPRktFN2ZORzhydGRhWUwtOS13OTVjVkxNbW51ZGNzOVFzNGU5Szc1WjVOQlBQdEU0dUs5ZHZkczNBN3ZPbVFyc2hnUnMyczdNbTVtUnBMSXMxSVlpZGREV0Q3MDlxc09tZllTWnZwTUMzdUxoR21TTlJqUnRoQVdkbzNqRnVaR0ZfRThnLXZpQ0VqR1BaMDM0QzVzSG1jRkpaS19TYW5SQ21Lamw2QzVrU0RnSTdTY0h0QTM1LVVjekVWeHozd2EyS2hjRlctcmhtQ04tVXFKM0x0SXI1bTBnM0pjRTlNWjZiRGQ4TW03VDFmaUhFQWZPclluNFVxYXRhTmVGWDhKb2Y3Vy1YNDJZTnZr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptinum",
+              "name": "Bromocriptinum",
+              "url": "/drugs/bromocriptinum/"
             },
             {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
             }
           ]
         }
@@ -176,6 +192,95 @@
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e3f7a602b6c2",
+      "title": "Meine Königin – Residenztheater München – Claudia Bossard bringt Caren Jeß' tierisches Schizophrenie-Stück zur Uraufführung",
+      "published": "2026-12-13T08:14:55+00:00",
+      "sources": [
+        {
+          "name": "Nachtkritik.de",
+          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPSVRKV2FqZTB0NXN6S3p5N1VwMzFEY0U3eHJyUG9MRkV5VkZ0WE5MZS00UzdWcGt4R0J3Sl9Zc25YSllVd1BQQzJPSl8yU19mejBjLXJ1NDdYVWZwSC1iUWhBYkFZdnRVWWdlMDBfVjZNc1owd1BVLVZ3b0pBTVA2bkZhd3NHeVYwTzVlQXc0S3U3Q3JGb1dOeWl3dXBaMGZ6YTN3OHpyZ2FyN3JCcEVCdERiZXpMOUEyWVVxYzZoQTJIa2lsdUpwLUx5RWlZZUVzY1cxZzJ6NEZyTVBCYl8yR0Z2V0NTbXJQUm9WQ2sxdVotdHQ4VWNkblUwSGNHbEQwVng4bTR2emZZNE85aThaZWpoeDRYQ2RuSUlTbndod0lnNzExaGQ5S0p0SV9JRThOQ3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptinum",
+              "name": "Bromocriptinum",
+              "url": "/drugs/bromocriptinum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8006532725a0",
+      "title": "Alzheimer vor 65: Hörprobleme treten schon Jahre vor der Diagnose häufiger auf",
+      "published": "2026-12-16T10:03:00+00:00",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDNxaWJNNUhnSnNZT0hQc0NvaWRhRzJwM01DMXRfNlUxMjh4aVd5SXZCNm9IYThwcjRVYW9LT2tnOXB0Mk4yX0FCYS1HRjJTN29Kb1I2ZFJfU0FBdHFoU25QREVBSGg3dWxoeGxsLXVtaktzRHpXU2hJbXZqY3FMeC1HQ01KNk9JVkt4UnBoa1JIX2NQU29oSzMtS2U3aG9VbTJvbW1nNEpzSV9SZG5jbF9idw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a12c7add616f",
+      "title": "Hoffnung für Millionen Betroffene: Long Covid bald über Blut-Biomarker diagnostizierbar?",
+      "published": "2026-12-15T10:59:08+00:00",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDdnRTVfWm4tVnM4Z1NaV1djZ0VlZnczNm8tcF9RNHQxYUU4M0RkWV8xVUE3OUtxdU9aVVYzSlJ5cnhMUGN0ejRyOXRnT1U1YXZ4NEE4OXhUdUlVUGx5bHBkbDBBMTR2MWswX0xwSkJHbFR0RnNvUmlSZWhtTUlQLWFsbTlZNU5YSXREeTh4dVBaQS1TX1RUM1V3QU1lVk9YRmJCTjdtMmswUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
             }
           ]
         }
@@ -622,31 +727,6 @@
           "name": "depression",
           "keyword": "depression",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "c38cb70b674d",
-      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
-      "published": "2026-12-16T07:07:04+00:00",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprostum",
-              "name": "Travoprostum",
-              "url": "/drugs/travoprostum/"
-            }
-          ]
         }
       ]
     },
