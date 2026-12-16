@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Entacaponum. 10 vorhergesagte Indikationen."
 permalink: /news/entacaponum/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Entacaponum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Entacaponum?">
-<strong>Entacaponum</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Entacaponum</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Entacaponum mit de
 <p><a href="{{ '/drugs/entacaponum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (23)
+## Verwandte Nachrichten (29)
+
+### [Deutschlandchef Arnaud Sauret: Erst Mediamarkt, jetzt Ikea – Decathlons ungewöhnlicher Deutschland-Plan](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYnVFUVl6VGxRZXdKNDN6b2c5amlVbU9vTUpWZjVDeUJaVFhzcXhjSmluRU1yaER0Ujgya2JFek9hRG9sTkRFUGUxV0dxSzkzREVuQ3VOYXBNR3B2cjl0RnZRLUxuWE9acXRnR29XelY4VmR1djRYMkQtN0d0Sy1NdllFeVJVOHhNTGU1QWlrTXlWWEVINGU5d29Jek10cDc1dnNZUEZTR1R3OVFROTcxcVdqX3VwRjVaYlRWM213ZXFMTkpOX1E3ak9FWXZvbW0wQThMWHJzRlFVN1ozSEJDcDVtMUJvelBkdnB4ZG1jNWVfU2NfWV9XWg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [WELT](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYnVFUVl6VGxRZXdKNDN6b2c5amlVbU9vTUpWZjVDeUJaVFhzcXhjSmluRU1yaER0Ujgya2JFek9hRG9sTkRFUGUxV0dxSzkzREVuQ3VOYXBNR3B2cjl0RnZRLUxuWE9acXRnR29XelY4VmR1djRYMkQtN0d0Sy1NdllFeVJVOHhNTGU1QWlrTXlWWEVINGU5d29Jek10cDc1dnNZUEZTR1R3OVFROTcxcVdqX3VwRjVaYlRWM213ZXFMTkpOX1E3ak9FWXZvbW0wQThMWHJzRlFVN1ozSEJDcDVtMUJvelBkdnB4ZG1jNWVfU2NfWV9XWg?oc=5)
+
+---
+
+### [Gegen Niederlande um den Gruppensieg: Bundestrainer Gaugisch - "Haben einen Plan"](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYVQtZ05PQU5PVDZDSjZOSEwwZW9pdkFjMlh1VUNMSlJmaTZkTm12bTdNSzVKeXlpbXJkckxFT2RrdmczQnVIWTVyc250enBheTAtMUlGWlkwSVk3c1Y4d2VXRzhXMC14TkVVQXpHRHViRXFnTUtNRXpaY1N4RjhXeHU4TVV1c2FZdF9NVl9WSFJLMjhzNENPMHRydjd4VDRBeUs0UHpJcWhWa2t4LWZMTnd5U1N1TzdxazhQY3hCYVVyYmYzM29DYjJFVGYxT25QcWRWdjJ3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [sportschau.de](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYVQtZ05PQU5PVDZDSjZOSEwwZW9pdkFjMlh1VUNMSlJmaTZkTm12bTdNSzVKeXlpbXJkckxFT2RrdmczQnVIWTVyc250enBheTAtMUlGWlkwSVk3c1Y4d2VXRzhXMC14TkVVQXpHRHViRXFnTUtNRXpaY1N4RjhXeHU4TVV1c2FZdF9NVl9WSFJLMjhzNENPMHRydjd4VDRBeUs0UHpJcWhWa2t4LWZMTnd5U1N1TzdxazhQY3hCYVVyYmYzM29DYjJFVGYxT25QcWRWdjJ3?oc=5)
+
+---
+
+### [Deutschlands Zukunft: Der zynische Plan hinter der Demokratie-Rettungs-Propaganda](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQlpPUFYtQUtDZ3RSRUFMVVAxSHpraWhraE04SUNoWW0tWEhydG9VaURKZ2lPNVpMcjAyODJISVNXLVY3Tzk1N1cyNUtBRnRiWURyaG0wYjVvTlktN01GalZYaXduaVNvX2hGczkwT0dPMHZuLW1VZ25xZ1NweUJFdWFaaVVwV3FsQVJIdldyYkkxN2toUk5TRjZXTXZoUGRpLXFDNVhyb3pmdkNlcXotUU5jRGRfSVVNeVpHeVBWX1JQUmJSMTRjZURLdmdKNjlkcFN1VVVPRHo0Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [WELT](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQlpPUFYtQUtDZ3RSRUFMVVAxSHpraWhraE04SUNoWW0tWEhydG9VaURKZ2lPNVpMcjAyODJISVNXLVY3Tzk1N1cyNUtBRnRiWURyaG0wYjVvTlktN01GalZYaXduaVNvX2hGczkwT0dPMHZuLW1VZ25xZ1NweUJFdWFaaVVwV3FsQVJIdldyYkkxN2toUk5TRjZXTXZoUGRpLXFDNVhyb3pmdkNlcXotUU5jRGRfSVVNeVpHeVBWX1JQUmJSMTRjZURLdmdKNjlkcFN1VVVPRHo0Zw?oc=5)
+
+---
+
+### [Experten-Vorschläge: Der große Plan für alle Kassenpatienten](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTTA1d3o2cGp3NkdtZllkaXpiSHFRZ3BiOGJaRlpDWk8wemVHRWdONUYyUzh4akVING9URXMxaEYxbTJWNWZHcTBVVGZZbEJGbzktbzd0MGZCT0VXeVBybW1CcmZ4SHYwbGNTM09sdGxzSVZTZm1uZlM2Wl9FeHdmWnQ2X0VFMERENGRNSE9kaW1xN2lwWXJ0eThKVFNQU09oQXlBNFJHMkpqSlVMVnpHOWt3N1RtamhMajVycG54SQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTTA1d3o2cGp3NkdtZllkaXpiSHFRZ3BiOGJaRlpDWk8wemVHRWdONUYyUzh4akVING9URXMxaEYxbTJWNWZHcTBVVGZZbEJGbzktbzd0MGZCT0VXeVBybW1CcmZ4SHYwbGNTM09sdGxzSVZTZm1uZlM2Wl9FeHdmWnQ2X0VFMERENGRNSE9kaW1xN2lwWXJ0eThKVFNQU09oQXlBNFJHMkpqSlVMVnpHOWt3N1RtamhMajVycG54SQ?oc=5)
+
+---
+
+### [Wuhan Raycus Fiber Laser Technologies Co., Ltd. legt Plan zur Gewinnausschüttung für das dritte Quartal vor - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOb1draV9jZ3QzeGVWTldzRURPNWhrN2NWQV85T3EyZ3c3MzJDZVRsS1R1Vnp0SGVPUHFCV2ZNalh1dTZfVkpNeXh2Z2Y4SnV3RUh0Qk5SOERTcWlPdEVjcFFSR01sRkt0NnN5Nnl1eWwwanF0R3NVc08weUdPZVY5aDRSTjJXVTFHbElsUktTbU1TODR3T3NKdHAxRjRFTFNxVkhubTRZSzZCN3M4bWRFNkFvVExaRXdNRnk2TjktVGhXVTdOTzRBb2RqbWRFbkVfOWRzb0hpY0VSWDBQWkEtOFVnVkJxQXBwR3ZEUzJaUXpLSWFOLWdZSw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOb1draV9jZ3QzeGVWTldzRURPNWhrN2NWQV85T3EyZ3c3MzJDZVRsS1R1Vnp0SGVPUHFCV2ZNalh1dTZfVkpNeXh2Z2Y4SnV3RUh0Qk5SOERTcWlPdEVjcFFSR01sRkt0NnN5Nnl1eWwwanF0R3NVc08weUdPZVY5aDRSTjJXVTFHbElsUktTbU1TODR3T3NKdHAxRjRFTFNxVkhubTRZSzZCN3M4bWRFNkFvVExaRXdNRnk2TjktVGhXVTdOTzRBb2RqbWRFbkVfOWRzb0hpY0VSWDBQWkEtOFVnVkJxQXBwR3ZEUzJaUXpLSWFOLWdZSw?oc=5)
+
+---
+
+### [Europa unterstützt Plan zur Stärkung der Autonomie und Entwicklung eines bemannten Raumfahrzeugs - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVDBuNDV1UW13dG9mNklUXzRYSjJVNTdzMkhpa3pVdUZLV1F2Q0FaQWFCc0puOEtWaDYxUzF3dElLek1MTUwwaHdiUVhNQm82NnhZTFJtcUdsNC1TZjNxSGdiS0pFeTk5cjBXSmVRb3JkZ2VnX3dJMTNMS3NMYnU3ZzRxVDJPXzU4dzdvWGkzMld0c3ZMY2FBRG5PTGtIY01EOFNsalFVU1luWEhTNUREX2dicWM4Z0tyQ3g2TkdVaVRlZ2NpYUQ4WU5RQV9RQWJKNWVGQ3pfNUZRVVk1U0VoTTRPbnp6MzJCeU1rS2NmOEUyMlBpMnJn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVDBuNDV1UW13dG9mNklUXzRYSjJVNTdzMkhpa3pVdUZLV1F2Q0FaQWFCc0puOEtWaDYxUzF3dElLek1MTUwwaHdiUVhNQm82NnhZTFJtcUdsNC1TZjNxSGdiS0pFeTk5cjBXSmVRb3JkZ2VnX3dJMTNMS3NMYnU3ZzRxVDJPXzU4dzdvWGkzMld0c3ZMY2FBRG5PTGtIY01EOFNsalFVU1luWEhTNUREX2dicWM4Z0tyQ3g2TkdVaVRlZ2NpYUQ4WU5RQV9RQWJKNWVGQ3pfNUZRVVk1U0VoTTRPbnp6MzJCeU1rS2NmOEUyMlBpMnJn?oc=5)
+
+---
+
+### [Episkin: Einblicke in die Hautfabrik hinter den Longevity-Plan von L’Oréal](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMVNIT0g1MENKNzZyV19FdjBaQkFqb3pwNXlQTlhuOUVMMklycDFjOU1DNTE1bk91QzIxa3E1c05rM2VqZW1ZY3JGTzZRN2Q2YzhxbnlzaXoxczFoYjlRVDhvcUlDRndsZlpIYjlqY3hvdHRoWXZoUDR5RjV3VU1hYzJLdHljalJpX2FzNVFwRmVub2l3TzgyMTJOTGsxdmp2UVU3NTdUN3lkY3pZTjM5MUYwWjdaM05NN1pBb2t6R3MzVGFQcFZfUW1ERjV1MGd1SlM2cUhoNVFBVnNfWEg1SXZn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [Handelsblatt](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMVNIT0g1MENKNzZyV19FdjBaQkFqb3pwNXlQTlhuOUVMMklycDFjOU1DNTE1bk91QzIxa3E1c05rM2VqZW1ZY3JGTzZRN2Q2YzhxbnlzaXoxczFoYjlRVDhvcUlDRndsZlpIYjlqY3hvdHRoWXZoUDR5RjV3VU1hYzJLdHljalJpX2FzNVFwRmVub2l3TzgyMTJOTGsxdmp2UVU3NTdUN3lkY3pZTjM5MUYwWjdaM05NN1pBb2t6R3MzVGFQcFZfUW1ERjV1MGd1SlM2cUhoNVFBVnNfWEg1SXZn?oc=5)
+
+---
 
 ### [Darts-WM: Luke Littler bläst gewagten Plan nach Auftaktmatch ab](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnVoak9XTzBEZjdFZWJINEswMjdaOTB2ZUo5bUlfajNPeEYwcGRveHpHdWppS2xJS1pTQUtDZUpCZHBPSUhKdHpJQkFXUnhZdXVpOGhkRTRPVGpXc3IzV3Npb3lpOHRldjVObHFHSUUwV0pBQzBINDVvR1lnMFduTkE3T0tFanA3S2I1RlF5MHBDRnZ1ZkJRU0E3Q19UbEhPV1ppWQ?oc=5)
 
@@ -221,16 +291,6 @@ Quelle: [www.cineplex.de](https://news.google.com/rss/articles/CBMic0FVX3lxTE1lS
 <span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
 
 Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcE80UjRKU3pTV1NEOVJmVjVMZDBaV2F0NWI5SjZDaml4NVpza3YtS255ZmhWbWFEXzJWMDh2VUFld09HTzNIMjN6VmVGYVRFQ3VMZGVZTXNVLWZJY1NOS3lTcHJuMnJmanhpZ1piUUpPTTJQMjNLODk4S3JqYktlbWd6Z3ItajlxcVctWTI2ZDBWVDJuV1dBNUhVOExvYjhkRWlSYlF6SWlxNlBvVzNpcDBycXZDX3hWR1F0anU4M08yT3VWWTE0WllETjFVNk84bjk1TVdwRGJKTHJTSGR6aUZjYjZ3X2RFM0JTcHBVa2N2Q1UweW93?oc=5)
-
----
-
-### [Deutschlands Zukunft: Der zynische Plan hinter der Demokratie-Rettungs-Propaganda](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQlpPUFYtQUtDZ3RSRUFMVVAxSHpraWhraE04SUNoWW0tWEhydG9VaURKZ2lPNVpMcjAyODJISVNXLVY3Tzk1N1cyNUtBRnRiWURyaG0wYjVvTlktN01GalZYaXduaVNvX2hGczkwT0dPMHZuLW1VZ25xZ1NweUJFdWFaaVVwV3FsQVJIdldyYkkxN2toUk5TRjZXTXZoUGRpLXFDNVhyb3pmdkNlcXotUU5jRGRfSVVNeVpHeVBWX1JQUmJSMTRjZURLdmdKNjlkcFN1VVVPRHo0Zw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
-
-Quelle: [WELT](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQlpPUFYtQUtDZ3RSRUFMVVAxSHpraWhraE04SUNoWW0tWEhydG9VaURKZ2lPNVpMcjAyODJISVNXLVY3Tzk1N1cyNUtBRnRiWURyaG0wYjVvTlktN01GalZYaXduaVNvX2hGczkwT0dPMHZuLW1VZ25xZ1NweUJFdWFaaVVwV3FsQVJIdldyYkkxN2toUk5TRjZXTXZoUGRpLXFDNVhyb3pmdkNlcXotUU5jRGRfSVVNeVpHeVBWX1JQUmJSMTRjZURLdmdKNjlkcFN1VVVPRHo0Zw?oc=5)
 
 ---
 

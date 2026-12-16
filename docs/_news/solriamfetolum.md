@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Solriamfetolum. 10 vorhergesagte Indikationen."
 permalink: /news/solriamfetolum/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Solriamfetolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Solriamfetolum?">
-<strong>Solriamfetolum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Solriamfetolum</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Solriamfetolum mit
 <li>specific developmental disorder</li>
 <li>variably protease-sensitive prionopathy</li>
 <li>multiple system atrophy</li>
-<li>postural orthostatic tachycardia syndrome</li>
+<li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>disorder of peroxisomal alpha-, beta- and omega-oxidation</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/solriamfetolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (10)
+
+### [Daniel Negreanu’s WSOP Paradise Vlog 2026: Bomb Pots, Player of the Year & more Kabrhel! (Day 12)](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQk9fajFhY1RCMnVHb2MwejlXd0tBczZHYWNfTGo4cU9uX1YyUF9mMDRmT3ZUYnozZzlhVFZwWE83bmVDUmFPNUE1OU1Ga2dpNDBYODU4Z000c1RIeXNjWTBiM0luNUoyaGZPaHVhQ01lNjhTRGJyQjRuT095UlZBM2l2TQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Bezug: “POTS” → vorhergesagte Indikation „postural orthostatic tachycardia syndrome“ (L5)</span>
+
+Quelle: [Pokerexklusiv](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQk9fajFhY1RCMnVHb2MwejlXd0tBczZHYWNfTGo4cU9uX1YyUF9mMDRmT3ZUYnozZzlhVFZwWE83bmVDUmFPNUE1OU1Ga2dpNDBYODU4Z000c1RIeXNjWTBiM0luNUoyaGZPaHVhQ01lNjhTRGJyQjRuT095UlZBM2l2TQ?oc=5)
+
+---
 
 ### [ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus](https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5)
 

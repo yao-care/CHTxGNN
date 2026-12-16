@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Pankreatitis (pancreatitis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Pankreatitis (pancreatitis). 1 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Pankreatitis (pancreatitis). 2 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Pankreatitis (pancreatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pankreatitis (pancreatitis)?">
-<strong>Pankreatitis (pancreatitis)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Pankreatitis (pancreatitis)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Pankreatitis“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Akute Pankreatitis durch Gallensteine ​​verursacht; zusätzliche Eierstockzyste bei jungem Mädchen entdeckt.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeDgwZF94S2I1cTNST0lCdGRWYTFuSGZabjFGRTFtbkZWRTJLY1puMEZmTDBMVk1TMzUtMmx1ZXNHQkVPb0UwUVVHVTlzWWVCdGF5YU5XczRfMHpRMVBOX0JfMVE1SGY1SU9WMUpoUzR0TExMOVFuZlBUVWlrWnFhT0RlWWhGRnEyMnEwLWwyTndJLWozVTlKNDFR?oc=5)
+
+2026-12-14
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeDgwZF94S2I1cTNST0lCdGRWYTFuSGZabjFGRTFtbkZWRTJLY1puMEZmTDBMVk1TMzUtMmx1ZXNHQkVPb0UwUVVHVTlzWWVCdGF5YU5XczRfMHpRMVBOX0JfMVE1SGY1SU9WMUpoUzR0TExMOVFuZlBUVWlrWnFhT0RlWWhGRnEyMnEwLWwyTndJLWozVTlKNDFR?oc=5)
+
+---
 
 ### [Pro und Contra: Plexus-coeliacus-Blockade bei Chronischer Pankreatitis - Biermann Medizin](https://news.google.com/rss/articles/CBMinwFBVV95cUxObjkxZUtmTHBCNkZQcElycFpLdklHNk5WbU40MFlvMjFwNy1mbjR6dG5GVWU1UEVOWWtHZ0REdHN1eUJ4NFdSZExHcXh6bEo1RUhKdjRPeGd3cUYwOHV6NHNCbTFLSnQ5cnc5eTkzZmVyRUZ0U0VSNmVSejRhNXpwVGluc1lESEVaS0ZtSXY3QUdJRXRobi1lajlfOU9oVUE?oc=5)
 

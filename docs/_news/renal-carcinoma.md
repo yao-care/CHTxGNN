@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Nierenkrebs (renal carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Nierenkrebs (renal carcinoma). 5 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Nierenkrebs (renal carcinoma). 7 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Nierenkrebs (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Nierenkrebs (renal carcinoma)?">
-<strong>Nierenkrebs (renal carcinoma)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Nierenkrebs (renal carcinoma)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Nierenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (7)
+
+### [Telix Pharmaceuticals reicht FDA-Antrag für Kandidaten zur Nierenkrebs-Bildgebung erneut ein - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUENKNmh6QnlmdEo3U29zWjBmREtGODlmcC1oSjVYVjBCbE1KX2NwbURGcEtVcXpSU1lOZGlCMXd4amNoTkJwVnRyemlYMmhKWWhDQVkxeHphNS1LMTVNRUNVVTA5Y1NlVlVGR1RHQmdSWl9ZcHc1YkZYMlBrYjFoa011aV9aUFUySjdObEZTZm42Qm1vbi1iTHFrbE81amxYQ1E5M2NueEp2MVhsUktRMy15c1k5V3lnclAwV2E4SUhiMUFuVUdEcXRDandqZ29wRjRNbjg4QmtaTVdPWnkta1hVZFpBUjhsQW5oMm5WdjM?oc=5)
+
+2026-12-15
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUENKNmh6QnlmdEo3U29zWjBmREtGODlmcC1oSjVYVjBCbE1KX2NwbURGcEtVcXpSU1lOZGlCMXd4amNoTkJwVnRyemlYMmhKWWhDQVkxeHphNS1LMTVNRUNVVTA5Y1NlVlVGR1RHQmdSWl9ZcHc1YkZYMlBrYjFoa011aV9aUFUySjdObEZTZm42Qm1vbi1iTHFrbE81amxYQ1E5M2NueEp2MVhsUktRMy15c1k5V3lnclAwV2E4SUhiMUFuVUdEcXRDandqZ29wRjRNbjg4QmtaTVdPWnkta1hVZFpBUjhsQW5oMm5WdjM?oc=5)
+
+---
+
+### [Forschung: Neues KI-Tool hilft bei der Erkennung von Nierenkrebs mittels CT-Scans.](https://news.google.com/rss/articles/CBMingFBVV95cUxOdlJRdS1EeUY5WWVvN1BoblgtSEF4WE44WS1UdkRCOFB0a0N5cW9vb3JrdHVjMG0tSUFTUlNUQlduQlM2Y1VSZVQ2M0hxc1lRb0hocGVaY2dlRmR5clJzVENqZ2liTHdYWTJSeVhuREVZNjBJX2RDUi1yQWFXLU5NU29ldTBuNzNEU0FPbzNWVjlRVEU3VFpST0ZrMGREQQ?oc=5)
+
+2026-12-14
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOdlJRdS1EeUY5WWVvN1BoblgtSEF4WE44WS1UdkRCOFB0a0N5cW9vb3JrdHVjMG0tSUFTUlNUQlduQlM2Y1VSZVQ2M0hxc1lRb0hocGVaY2dlRmR5clJzVENqZ2liTHdYWTJSeVhuREVZNjBJX2RDUi1yQWFXLU5NU29ldTBuNzNEU0FPbzNWVjlRVEU3VFpST0ZrMGREQQ?oc=5)
+
+---
 
 ### [Nierenkrebs: KI könnte CT-Screening erleichtern – News - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnZoT2NtRVNaUExPajM1TnJDZmFRbHFtNjVHT2V4UWZkV1dKcW9rckx4enktN2llX1BqTFU1emhqUnZoSTJVNThRSlptY3hDSUE3TnpVLUhVZ0xVdUNkWHE0N0FXXzd1SUdvYlo2ZDVZVmpzSUtGeTFJSDJ3dTI2NUdTNTR6S2FHUHZLVm1OSjN5NmJMVDRNalpuUGhtTzlZZlhYRGt3Q2QzN2N4NGpMNlpveC1WQQ?oc=5)
 

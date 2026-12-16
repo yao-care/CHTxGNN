@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Krebs (cancer). 50 Beiträge, 17 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Krebs (cancer)
@@ -61,6 +61,22 @@ Quelle: [Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUx
 
 ---
 
+### [Amaroq Therapeutics ernennt die ehemalige Takeda-Onkologie-Führungskraft Dr. Rachael Brake zur CEO, um die Entwicklung präziser Krebsmedikamente voranzutreiben, die auf das regulatorische Genom abzielen - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
+
+2026-12-15
+
+Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
+
+---
+
+### [Isili, Weihnachten in der Onkologie am Freitag für die „Humanisierung der Pflege“ - L'Unione Sarda](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmhfS2RZMHBRdXdYYmVldWZDckswZVBOdDdrS19GdmRsbnY0T1BBVjRFVUIwLXFrQzU3VTc0WGFjS2s2YlQ0NURweEpBOE44WnpCRXFFbzZvRVF6T2pZRENpV0tmcUNpUHdkLWxWMVBmMG8tQzVpdUVKOG55eVR6YjRORjhpTEU2eGNSUDNkRmRLLWFLSVllMnhzM201b3Bndk1lS1JqRWFXbXJhemtqT3RmVzN5RG9pc2FHMXFmSWhCcVBYLXfSAc4BQVVfeXFMTVVYbGpFckRteVhTLVlmZXZYQzJnWmtoa3diZnpkY0VXVUJNdnhKTE9GaXF0M3JiM3lMNi1CZU1FdWVreFA2X1g4UkFzNjc3alRlRklYRG9WaUdjTG9wUXowYzVWQUNHbVpGUzdFdzVnc1pVdEw4eDJkLTBFTnBjM29BV1hUZkktb1hDeWROTTc4STB2WFRCSzBCNHZpSnRfZmJWSFNPMy10R001NTNfQ3dpcVVaVmZuNnprM1F1cUVnQlpjMDdUVWJRTzNvYkE?oc=5)
+
+2026-12-15
+
+Quelle: [L'Unione Sarda](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmhfS2RZMHBRdXdYYmVldWZDckswZVBOdDdrS19GdmRsbnY0T1BBVjRFVUIwLXFrQzU3VTc0WGFjS2s2YlQ0NURweEpBOE44WnpCRXFFbzZvRVF6T2pZRENpV0tmcUNpUHdkLWxWMVBmMG8tQzVpdUVKOG55eVR6YjRORjhpTEU2eGNSUDNkRmRLLWFLSVllMnhzM201b3Bndk1lS1JqRWFXbXJhemtqT3RmVzN5RG9pc2FHMXFmSWhCcVBYLXfSAc4BQVVfeXFMTVVYbGpFckRteVhTLVlmZXZYQzJnWmtoa3diZnpkY0VXVUJNdnhKTE9GaXF0M3JiM3lMNi1CZU1FdWVreFA2X1g4UkFzNjc3alRlRklYRG9WaUdjTG9wUXowYzVWQUNHbVpGUzdFdzVnc1pVdEw4eDJkLTBFTnBjM29BV1hUZkktb1hDeWROTTc4STB2WFRCSzBCNHZpSnRfZmJWSFNPMy10R001NTNfQ3dpcVVaVmZuNnprM1F1cUVnQlpjMDdUVWJRTzNvYkE?oc=5)
+
+---
+
 ### [Toni Krahl an Krebs erkrankt - ARD Mediathek](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHV3NHMtOGcxMW9QUVVnbURPcXhpYkVNclJoSUxoV3luYlNtdVE4aVFxN3JEVG13NTlJYXotQVRGZW5mdWZNVm9lZU81Um1ZMzZHMXZseFJCM2pIbzlLcmFiVzBpR2J5aFk4bXZuZzlzTGd6SmhIcU1mUVVkUmdxN2c3SDR6Nl9aNnp2a0s0MVBtNGcxVjVoSUtxNDhDODZadExLZXNxaDZ4dkhCT3RtWUVVZ05KcmgxQzh1X1NUN0JaSDNFZHR4c1BMSXIxZFlFN19KMkJrQ3poNU5BNUNIekF4SnhnOXk4YVJvZjhFTjFqQ0FBREM0?oc=5)
 
 2026-12-15
@@ -106,6 +122,30 @@ Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWVidGYxR
 2026-12-15
 
 Quelle: [Le Temps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQlk0a3FiS0dReEJWSlZOMW5NWktxejJBbTFZakFXZjlsUDNpMTlkTXhwUC1GVHlCMDloR3JEYm95LVFuNlZNcFZlUHVGOVlQUWNoR2RydkEyUTFMTGRKSlA5ZHZmOTkySWs4TXRTMTRpeVZOWVN1UHZ2VWFYcjdwalVYclppMF9IQWowamZlcnZQWDMzenFSUGpaTTMwd25pWTdZaXlyei1LZw?oc=5)
+
+---
+
+### [Roche Holding-Aktie: Chugai schließt KI-Lizenzdeal in der Onkologie - AD HOC NEWS](https://news.google.com/rss/articles/CBMiygFBVV95cUxOR0UwVmpRWjlDRVhQUk01YTZaOHA2WTBpOTBNSzN1Z0xKWmNlOGpkdTZvNThuUkZsSHZtYXlNeWdHcU1RbUliUTNTTlFDMkFXdUNWVkRDQWtMcXl2LUFLOUlVZkJYTlQyUnktYW5EZ1hIeXJ2NmJ3b19KRzJSNVVCeVU4STRnamZqRHJOTUs4RTBoTGZnS3VKVzZXZWNiMUx0aERUTUpKbm04cmhUdU5aUmxzX0w1V253cEZZbEVRYmtCZXN1MmU3QVBR?oc=5)
+
+2026-12-15
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiygFBVV95cUxOR0UwVmpRWjlDRVhQUk01YTZaOHA2WTBpOTBNSzN1Z0xKWmNlOGpkdTZvNThuUkZsSHZtYXlNeWdHcU1RbUliUTNTTlFDMkFXdUNWVkRDQWtMcXl2LUFLOUlVZkJYTlQyUnktYW5EZ1hIeXJ2NmJ3b19KRzJSNVVCeVU4STRnamZqRHJOTUs4RTBoTGZnS3VKVzZXZWNiMUx0aERUTUpKbm04cmhUdU5aUmxzX0w1V253cEZZbEVRYmtCZXN1MmU3QVBR?oc=5)
+
+---
+
+### [NDMM: Mehr Flexibilität bei der Therapieplanung mit IsaVRd - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUUyTks0MTRsZkZ2d3FCYktRYjIyT09OR2tCTXY4TlBsU0pXVUVSa3pwNDg1NkhrZVcxdjRiUE1RcG8yd3NNNTdGZm1wWXd1cUR4emtvWDdxQkFZbVAtZXlYX2RrcnItRm1iY21QSUo2MkwtMTZxYVRlV3QwOHBGZVM0V2QwbjZuVG85d0J4bmxCakdteUhYbGxTLWpDSzRvWnhR?oc=5)
+
+2026-12-15
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUUyTks0MTRsZkZ2d3FCYktRYjIyT09OR2tCTXY4TlBsU0pXVUVSa3pwNDg1NkhrZVcxdjRiUE1RcG8yd3NNNTdGZm1wWXd1cUR4emtvWDdxQkFZbVAtZXlYX2RrcnItRm1iY21QSUo2MkwtMTZxYVRlV3QwOHBGZVM0V2QwbjZuVG85d0J4bmxCakdteUhYbGxTLWpDSzRvWnhR?oc=5)
+
+---
+
+### [Moderne Supportivtherapie – quo vadis? - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkMtSzhuTDFmZHlGZVlkRmI4Y2FiOERxMUkzbGtzZ1ptUnExRWZTYVJfZUJTVnozbGx3elNtUGQ4cU5nUlJCeUFPNTVCZlVURnhyaEJDbTVYMVFNNHFpR3BBaV9mMC00eUdjVER5Nkd0QURtQzZfOHUyUVRockRnTGxUWC1PTjgtY0tSb3h3?oc=5)
+
+2026-12-15
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkMtSzhuTDFmZHlGZVlkRmI4Y2FiOERxMUkzbGtzZ1ptUnExRWZTYVJfZUJTVnozbGx3elNtUGQ4cU5nUlJCeUFPNTVCZlVURnhyaEJDbTVYMVFNNHFpR3BBaV9mMC00eUdjVER5Nkd0QURtQzZfOHUyUVRockRnTGxUWC1PTjgtY0tSb3h3?oc=5)
 
 ---
 
@@ -402,46 +442,6 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUx
 2026-12-03
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUzVTZnRpU1dUOE56RW5EbWRRRVBqMWNhNmZPWktnbjRBc2MtdXpuWUVtMWhRdFZ6XzYyWGNDSURFbFVqUXBKWXZCT1FOSXZON1ViWEU1ZkRpX0pDNkJkeFE5S3dkLUFRemdn?oc=5)
-
----
-
-### [Krebs-Schock mit 19: Mecklenburger Azubi kämpft in Schwerin um sein Leben - Ostsee Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVNZWjE1Y0YyUWt3VjMwMDRqNHRRRVgzb19NcHFOZU1mTmJuajRnLXJmSDNUY0gxVnA2SHBUMXpGZVBkVFc3alVOLUhhNVFESUpaWDhEblRDb2wtUDhIcXpjZXEyWDZiUExMdk53dlVGRVVkY2RueExCZ0x2Uk5nSnA0TVluM1FfVE8zdjNBekR6aDFJVEJIc0tJVnR4QW5OZlN1aHFOSlYySENURjRmTFc4eDZKRUoxNHEwZWtHejdSMVRSZFVQNjRQN1dHcURzQU10ZjlacTlTb0s5MXVHZFFfZDlxNk3SAYMCQVVfeXFMUG53UVRxUnNiQUwtYWFhMGRlVXdVRmVEN2hhTHBBUUU1T1JjLWwzUDZuRGRSUzBCQXEtY3lrYm1peWc0QXhOMFdfQmhCUzdOb1BQd1kyeWpkLWctUUFPZDVuaXBCU0pENm1qbWoweWFuUFhjWFB0Si0zZmNfZnl0RHZvRlZKOE1mQnNDd3hiTWZ0dlJUOE9KYVlmMS11TktuUnBYR1NpcGF6Uk5XaFRyZVBwX3ZkNTdFYTFfT0U2cjFNYW9NR000VTZMRWt6TVlvRnlWUWpvWHFIMWR2QlVtVzNjbkktT1JXRmtYQ0ZVZUZVci0wQkJ1WHVrbktKRldxTC0tYw?oc=5)
-
-2026-12-03
-
-Quelle: [Ostsee Zeitung](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVNZWjE1Y0YyUWt3VjMwMDRqNHRRRVgzb19NcHFOZU1mTmJuajRnLXJmSDNUY0gxVnA2SHBUMXpGZVBkVFc3alVOLUhhNVFESUpaWDhEblRDb2wtUDhIcXpjZXEyWDZiUExMdk53dlVGRVVkY2RueExCZ0x2Uk5nSnA0TVluM1FfVE8zdjNBekR6aDFJVEJIc0tJVnR4QW5OZlN1aHFOSlYySENURjRmTFc4eDZKRUoxNHEwZWtHejdSMVRSZFVQNjRQN1dHcURzQU10ZjlacTlTb0s5MXVHZFFfZDlxNk3SAYMCQVVfeXFMUG53UVRxUnNiQUwtYWFhMGRlVXdVRmVEN2hhTHBBUUU1T1JjLWwzUDZuRGRSUzBCQXEtY3lrYm1peWc0QXhOMFdfQmhCUzdOb1BQd1kyeWpkLWctUUFPZDVuaXBCU0pENm1qbWoweWFuUFhjWFB0Si0zZmNfZnl0RHZvRlZKOE1mQnNDd3hiTWZ0dlJUOE9KYVlmMS11TktuUnBYR1NpcGF6Uk5XaFRyZVBwX3ZkNTdFYTFfT0U2cjFNYW9NR000VTZMRWt6TVlvRnlWUWpvWHFIMWR2QlVtVzNjbkktT1JXRmtYQ0ZVZUZVci0wQkJ1WHVrbktKRldxTC0tYw?oc=5)
-
----
-
-### [Die Leukämie hat ihre Pläne unterbrochen, aber ihr nicht die Träume genommen. Hilf der 17-jährigen Natalia, ihre Gesundheit und Selbstständigkeit zurückzugewinnen - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
-
-2026-12-02
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdVNUTlBFUDdaRkktai1vaFExeWZ3T21YN3N6ZG5nckhEa19wbTVfbVF1bG5QbDg0YmpvaE5GcWEwLUt5dm9jSnJBbXozcXNET0Q1elJzdGFQVHI0N0tSc2VnaUQ5cmZYWDFr?oc=5)
-
----
-
-### [Neuroblastom: Studie zeigt neuen Ansatz im Kampf gegen Krebs - 5 Minuten](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZqc0l4UG5kaXlrUldheTE3QV92WUIyWUVIVWtpQ3Zzd1pzZkRHbzlrUUVKVHZkQmpHYy1abkJqenhhTThOVlBIZnB4M01mNVFXbk1sNjhqSHR2amEwWjcySzJzN0NhaDdKaEx5RjJ1WWMyWXdHNDJJbjJnQVNGM18zRlVBYTExSHRReW9CMjNLZ182cER0UWRZenB3?oc=5)
-
-2026-12-02
-
-Quelle: [5 Minuten](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZqc0l4UG5kaXlrUldheTE3QV92WUIyWUVIVWtpQ3Zzd1pzZkRHbzlrUUVKVHZkQmpHYy1abkJqenhhTThOVlBIZnB4M01mNVFXbk1sNjhqSHR2amEwWjcySzJzN0NhaDdKaEx5RjJ1WWMyWXdHNDJJbjJnQVNGM18zRlVBYTExSHRReW9CMjNLZ182cER0UWRZenB3?oc=5)
-
----
-
-### [Gute Nachrichten von Sarah Kuttner: Ihr Tumor ist geschrumpft](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
-
-2026-12-02
-
-Quelle: [WEB.DE](https://news.google.com/rss/articles/CBMimwFBVV95cUxORUxyRUl2SE9FRFRtajk4M3M0SUpwaUNNRmNpU3NISHhSSENXcDA1YnBGMDU3dm1vcTJMX2VSLTNVWXdkREZqRWptR25obmlHRG1odEFwbWdUaXBZUHphTmhZRW9ERGhwX1lEdmplaldzS0FWVGNIaldic0VnMUlsdEJpMUpRMDNPV0VqVVdYVmZFWHBEc1VTNGE3QQ?oc=5)
-
----
-
-### [Apathie und blaue Flecken erwiesen sich als Symptome einer Leukämie. Der 6-jährige Filip braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTGhVZWlDdW1rQzdRQU1pc1ByZll4MkxNSF9ER2FXbmt1d0o1SkJvTmFmY3hNdFdmdXNRZ0JIWDNqYVNPWkhUVWZWcnNOYlZHQUFKaFdXN0VnaElSTDl0ZFMtOW1PQXJrMFE?oc=5)
-
-2026-12-02
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTGhVZWlDdW1rQzdRQU1pc1ByZll4MkxNSF9ER2FXbmt1d0o1SkJvTmFmY3hNdFdmdXNRZ0JIWDNqYVNPWkhUVWZWcnNOYlZHQUFKaFdXN0VnaElSTDl0ZFMtOW1PQXJrMFE?oc=5)
 
 ---
 

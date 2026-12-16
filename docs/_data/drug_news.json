@@ -628,6 +628,18 @@
       "count": 1
     }
   ],
+  "/drugs/dexmethylphenidatum/": [
+    {
+      "url": "/news/dexmethylphenidatum/",
+      "title": "Nachrichten zu Dexmethylphenidatum",
+      "count": 1
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/diazepamum/": [
     {
       "url": "/news/diazepamum/",
@@ -808,12 +820,12 @@
     {
       "url": "/news/entacaponum/",
       "title": "Nachrichten zu Entacaponum",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
-      "count": 20
+      "count": 26
     },
     {
       "url": "/news/myelitis/",
@@ -1151,12 +1163,12 @@
     {
       "url": "/news/lanadelumabum/",
       "title": "Nachrichten zu Lanadelumabum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pancreatitis/",
       "title": "Nachrichten zu Pankreatitis (pancreatitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/latanoprostum/": [
@@ -1855,12 +1867,12 @@
     {
       "url": "/news/rasagilinum/",
       "title": "Nachrichten zu Rasagilinum",
-      "count": 22
+      "count": 28
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
-      "count": 20
+      "count": 26
     },
     {
       "url": "/news/myelitis/",
@@ -2051,12 +2063,12 @@
     {
       "url": "/news/safinamidum/",
       "title": "Nachrichten zu Safinamidum",
-      "count": 22
+      "count": 28
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
-      "count": 20
+      "count": 26
     },
     {
       "url": "/news/myelitis/",
@@ -2131,12 +2143,17 @@
     {
       "url": "/news/solriamfetolum/",
       "title": "Nachrichten zu Solriamfetolum",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
       "count": 9
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
+      "count": 1
     }
   ],
   "/drugs/sorafenibum/": [
@@ -2368,12 +2385,12 @@
     {
       "url": "/news/tolcaponum/",
       "title": "Nachrichten zu Tolcaponum",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)",
-      "count": 20
+      "count": 26
     },
     {
       "url": "/news/myelitis/",
@@ -2499,6 +2516,18 @@
       "count": 5
     }
   ],
+  "/drugs/tyrosine/": [
+    {
+      "url": "/news/tyrosine/",
+      "title": "Nachrichten zu Tyrosine",
+      "count": 1
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/upadacitinibum/": [
     {
       "url": "/news/upadacitinibum/",
@@ -2552,7 +2581,7 @@
     {
       "url": "/news/renal-carcinoma/",
       "title": "Nachrichten zu Nierenkrebs (renal carcinoma)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/velpatasvir/": [

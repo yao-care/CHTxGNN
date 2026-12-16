@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Idelalisibum. 6 vorhergesagte Indikationen."
 permalink: /news/idelalisibum/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Idelalisibum
@@ -57,6 +57,26 @@ Quelle: [Blick](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1R
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT29oWEEtc0Z0NUI2RXRpUnA1ZjM5UHVDRjc2bzFkb2NnTF9NMVJvY0NyUEd3ZjQzY0dDMDhvVGVvcXk1cVpSNHk4QzB1akdtVXhwanBKMkxaQ3J5X0FWMDJMWXlENTJwM2taQlR1aEhKbGU0U213UnRHVXAxaFNmNmZfM1BaS1dHenhkZkdzUjR5OHBnMEtmQ3Qwa2ZYSDNRYWxLczRn?oc=5)
+
+---
+
+### [Amaroq Therapeutics ernennt die ehemalige Takeda-Onkologie-Führungskraft Dr. Rachael Brake zur CEO, um die Entwicklung präziser Krebsmedikamente voranzutreiben, die auf das regulatorische Genom abzielen - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
+
+---
+
+### [Isili, Weihnachten in der Onkologie am Freitag für die „Humanisierung der Pflege“ - L'Unione Sarda](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmhfS2RZMHBRdXdYYmVldWZDckswZVBOdDdrS19GdmRsbnY0T1BBVjRFVUIwLXFrQzU3VTc0WGFjS2s2YlQ0NURweEpBOE44WnpCRXFFbzZvRVF6T2pZRENpV0tmcUNpUHdkLWxWMVBmMG8tQzVpdUVKOG55eVR6YjRORjhpTEU2eGNSUDNkRmRLLWFLSVllMnhzM201b3Bndk1lS1JqRWFXbXJhemtqT3RmVzN5RG9pc2FHMXFmSWhCcVBYLXfSAc4BQVVfeXFMTVVYbGpFckRteVhTLVlmZXZYQzJnWmtoa3diZnpkY0VXVUJNdnhKTE9GaXF0M3JiM3lMNi1CZU1FdWVreFA2X1g4UkFzNjc3alRlRklYRG9WaUdjTG9wUXowYzVWQUNHbVpGUzdFdzVnc1pVdEw4eDJkLTBFTnBjM29BV1hUZkktb1hDeWROTTc4STB2WFRCSzBCNHZpSnRfZmJWSFNPMy10R001NTNfQ3dpcVVaVmZuNnprM1F1cUVnQlpjMDdUVWJRTzNvYkE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [L'Unione Sarda](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmhfS2RZMHBRdXdYYmVldWZDckswZVBOdDdrS19GdmRsbnY0T1BBVjRFVUIwLXFrQzU3VTc0WGFjS2s2YlQ0NURweEpBOE44WnpCRXFFbzZvRVF6T2pZRENpV0tmcUNpUHdkLWxWMVBmMG8tQzVpdUVKOG55eVR6YjRORjhpTEU2eGNSUDNkRmRLLWFLSVllMnhzM201b3Bndk1lS1JqRWFXbXJhemtqT3RmVzN5RG9pc2FHMXFmSWhCcVBYLXfSAc4BQVVfeXFMTVVYbGpFckRteVhTLVlmZXZYQzJnWmtoa3diZnpkY0VXVUJNdnhKTE9GaXF0M3JiM3lMNi1CZU1FdWVreFA2X1g4UkFzNjc3alRlRklYRG9WaUdjTG9wUXowYzVWQUNHbVpGUzdFdzVnc1pVdEw4eDJkLTBFTnBjM29BV1hUZkktb1hDeWROTTc4STB2WFRCSzBCNHZpSnRfZmJWSFNPMy10R001NTNfQ3dpcVVaVmZuNnprM1F1cUVnQlpjMDdUVWJRTzNvYkE?oc=5)
 
 ---
 
@@ -117,6 +137,36 @@ Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWVidGYxR
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [Le Temps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQlk0a3FiS0dReEJWSlZOMW5NWktxejJBbTFZakFXZjlsUDNpMTlkTXhwUC1GVHlCMDloR3JEYm95LVFuNlZNcFZlUHVGOVlQUWNoR2RydkEyUTFMTGRKSlA5ZHZmOTkySWs4TXRTMTRpeVZOWVN1UHZ2VWFYcjdwalVYclppMF9IQWowamZlcnZQWDMzenFSUGpaTTMwd25pWTdZaXlyei1LZw?oc=5)
+
+---
+
+### [Roche Holding-Aktie: Chugai schließt KI-Lizenzdeal in der Onkologie - AD HOC NEWS](https://news.google.com/rss/articles/CBMiygFBVV95cUxOR0UwVmpRWjlDRVhQUk01YTZaOHA2WTBpOTBNSzN1Z0xKWmNlOGpkdTZvNThuUkZsSHZtYXlNeWdHcU1RbUliUTNTTlFDMkFXdUNWVkRDQWtMcXl2LUFLOUlVZkJYTlQyUnktYW5EZ1hIeXJ2NmJ3b19KRzJSNVVCeVU4STRnamZqRHJOTUs4RTBoTGZnS3VKVzZXZWNiMUx0aERUTUpKbm04cmhUdU5aUmxzX0w1V253cEZZbEVRYmtCZXN1MmU3QVBR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiygFBVV95cUxOR0UwVmpRWjlDRVhQUk01YTZaOHA2WTBpOTBNSzN1Z0xKWmNlOGpkdTZvNThuUkZsSHZtYXlNeWdHcU1RbUliUTNTTlFDMkFXdUNWVkRDQWtMcXl2LUFLOUlVZkJYTlQyUnktYW5EZ1hIeXJ2NmJ3b19KRzJSNVVCeVU4STRnamZqRHJOTUs4RTBoTGZnS3VKVzZXZWNiMUx0aERUTUpKbm04cmhUdU5aUmxzX0w1V253cEZZbEVRYmtCZXN1MmU3QVBR?oc=5)
+
+---
+
+### [NDMM: Mehr Flexibilität bei der Therapieplanung mit IsaVRd - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUUyTks0MTRsZkZ2d3FCYktRYjIyT09OR2tCTXY4TlBsU0pXVUVSa3pwNDg1NkhrZVcxdjRiUE1RcG8yd3NNNTdGZm1wWXd1cUR4emtvWDdxQkFZbVAtZXlYX2RrcnItRm1iY21QSUo2MkwtMTZxYVRlV3QwOHBGZVM0V2QwbjZuVG85d0J4bmxCakdteUhYbGxTLWpDSzRvWnhR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUUyTks0MTRsZkZ2d3FCYktRYjIyT09OR2tCTXY4TlBsU0pXVUVSa3pwNDg1NkhrZVcxdjRiUE1RcG8yd3NNNTdGZm1wWXd1cUR4emtvWDdxQkFZbVAtZXlYX2RrcnItRm1iY21QSUo2MkwtMTZxYVRlV3QwOHBGZVM0V2QwbjZuVG85d0J4bmxCakdteUhYbGxTLWpDSzRvWnhR?oc=5)
+
+---
+
+### [Moderne Supportivtherapie – quo vadis? - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkMtSzhuTDFmZHlGZVlkRmI4Y2FiOERxMUkzbGtzZ1ptUnExRWZTYVJfZUJTVnozbGx3elNtUGQ4cU5nUlJCeUFPNTVCZlVURnhyaEJDbTVYMVFNNHFpR3BBaV9mMC00eUdjVER5Nkd0QURtQzZfOHUyUVRockRnTGxUWC1PTjgtY0tSb3h3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkMtSzhuTDFmZHlGZVlkRmI4Y2FiOERxMUkzbGtzZ1ptUnExRWZTYVJfZUJTVnozbGx3elNtUGQ4cU5nUlJCeUFPNTVCZlVURnhyaEJDbTVYMVFNNHFpR3BBaV9mMC00eUdjVER5Nkd0QURtQzZfOHUyUVRockRnTGxUWC1PTjgtY0tSb3h3?oc=5)
 
 ---
 
@@ -487,56 +537,6 @@ Quelle: [Informat.ro](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYR
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1CTjFTRXBaaGowU0xLOS0wRDZGSldoWE9jbU96R2loa045cmdGMXpWNWM1dDNjcXFyS21zWl9WUENFb0poS0plOHdCOTJVUGo3T0NSUm1LNGhEODQ1cE1Jb2dteGpUUXpqbUhTRTY0VFROUUhLWDFnSE93enBTZmpLWWY0OFBrWW01SnhNV3BvYkpz?oc=5)
-
----
-
-### [Kanzler Merz am Finger operiert – gutartiger Tumor entfernt - Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtYTgxZzJTXzg0cGFsQm9iZGFUaTNocHJaU2xXaUhocTQ4b0ZPSjlaVURuLXJBbGFLSjBPRVBMYXNZOHRqZnVSNXI1dnRIb1Iyd3pDY0VKd25TX3F0WUlSbm9ISE1LS3Q2dUdNd19QLWJ1OVV4TDBjaTJSaG9ETHY4UWM0ZndFU053X3VQd1R3Q2FqbnRmRVpXaXVPaEYzakE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTJtYTgxZzJTXzg0cGFsQm9iZGFUaTNocHJaU2xXaUhocTQ4b0ZPSjlaVURuLXJBbGFLSjBPRVBMYXNZOHRqZnVSNXI1dnRIb1Iyd3pDY0VKd25TX3F0WUlSbm9ISE1LS3Q2dUdNd19QLWJ1OVV4TDBjaTJSaG9ETHY4UWM0ZndFU053X3VQd1R3Q2FqbnRmRVpXaXVPaEYzakE?oc=5)
-
----
-
-### [Kanzler Merz operiert: Gutartiger Tumor am Finger entfernt - Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [Berliner Zeitung](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5) · [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BZWhwOHcxSGI1eC1zYXlhaFE2bVRJNkRxcFVLNVFFSkc4U2gxWkpzM3N6eGpBeW4wamlKcThqSlNfZw?oc=5)
-
----
-
-### [Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRl9PcHJrUkNVdnQyU2ZnbFR6MV9wamp4bXRqalllQ3ZoZXljNl9ONE8yTHhtc2Njd1VhcjhRWGNTb2t1UGZadmFsLTBfYnlPUllmajAxQlhlald1MjJKdTBuOEJ4SndmNF93OHpyQlF1RGlDdm9wYms1ekx2RWdIaF81bjdYVVQ2ZVRtalNOVUowX3p2b3drdG4wWGF0aHBVYzVUd1pFcGY1MHJRZWNOYXE0SlhuVjlpZXVPWkFQQVQwdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRl9PcHJrUkNVdnQyU2ZnbFR6MV9wamp4bXRqalllQ3ZoZXljNl9ONE8yTHhtc2Njd1VhcjhRWGNTb2t1UGZadmFsLTBfYnlPUllmajAxQlhlald1MjJKdTBuOEJ4SndmNF93OHpyQlF1RGlDdm9wYms1ekx2RWdIaF81bjdYVVQ2ZVRtalNOVUowX3p2b3drdG4wWGF0aHBVYzVUd1pFcGY1MHJRZWNOYXE0SlhuVjlpZXVPWkFQQVQwdw?oc=5)
-
----
-
-### [Studien-Highlights vom ESMO 2026 - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjRjT191NGdNeUxGWV8yd01NVUdIaXNoRzdzOFN2WEdiRDBXTmxzRGpmRTE0X0hXaGlVdHVJRUwtbU5rVkpqcXdyckJ3MmotVEZxLW9TV18tWHZPVW9GYmlING82akJVd1pRa0tnMi1pY1haSXlOM19YWG5aLS0xa3dST2hoNkNaWVh2QU4yWVNWOTByQTl3Tl9FRGJEWmlMM1h4cUQ4NEJ2R2c?oc=5)
-
----
-
-### [Die Leukämie ist zurück und hat ihm erneut seine unbeschwerte Kindheit genommen. Der 12-jährige Kuba braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUzVTZnRpU1dUOE56RW5EbWRRRVBqMWNhNmZPWktnbjRBc2MtdXpuWUVtMWhRdFZ6XzYyWGNDSURFbFVqUXBKWXZCT1FOSXZON1ViWEU1ZkRpX0pDNkJkeFE5S3dkLUFRemdn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUzVTZnRpU1dUOE56RW5EbWRRRVBqMWNhNmZPWktnbjRBc2MtdXpuWUVtMWhRdFZ6XzYyWGNDSURFbFVqUXBKWXZCT1FOSXZON1ViWEU1ZkRpX0pDNkJkeFE5S3dkLUFRemdn?oc=5)
 
 ---
 
