@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Akne (acne)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Akne (acne). 3 Beiträge, 14 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Akne (acne). 4 Beiträge, 14 verwandte Arzneimittel."
 permalink: /news/acne/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Akne (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Akne (acne)?">
-<strong>Akne (acne)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
+<strong>Akne (acne)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Akne“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [4 Schritte zu einer umfassenden Akne-Hautpflege mit den Kosmetikexperten von Trioderma.](https://news.google.com/rss/articles/CBMingFBVV95cUxPSlZraWdQRnNxMDhkczdNSG9sWWcwcGtud0tBc0pYWmVYMVhBc1I2eURWelRFWFVSb3NWTUNHUV9RMndPZEoyNDAzUC1hMk9tUTdvQVVtbWlzTkgtdDkwV2Y4MEV3bzVreDhfT0xpWEZwZFpSaExYQTR2blBGSFZRaUxGWVhwNXBtODd1T0h2SE5BLTUyM2w3Q0I1ZVZrdw?oc=5)
+
+2026-12-15
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPSlZraWdQRnNxMDhkczdNSG9sWWcwcGtud0tBc0pYWmVYMVhBc1I2eURWelRFWFVSb3NWTUNHUV9RMndPZEoyNDAzUC1hMk9tUTdvQVVtbWlzTkgtdDkwV2Y4MEV3bzVreDhfT0xpWEZwZFpSaExYQTR2blBGSFZRaUxGWVhwNXBtODd1T0h2SE5BLTUyM2w3Q0I1ZVZrdw?oc=5)
+
+---
 
 ### [Pflege für fettige, zu Akne neigende und empfindliche Haut: Was zeichnet dieses Trioderma-Duo aus?](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2ZpOTVZcllrR0xvTlZCWllTQjNqRWljT2VlM1NOb2RpNVpFX3pDU2lGMzNfYkNkUnVrYUcyU1FqakVBZUNBdGhCUWd6TGoyVTEtaXNWMk5HR3NlUmhfUFcwRVJOZzNmLXNkb3NfSm1wLXlaOWNNczZHV05DdWdHTG1NTW91QnloRzNlOGFpRWFUdw?oc=5)
 

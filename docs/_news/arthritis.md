@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Arthrose (arthritis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Arthrose (arthritis). 2 Beiträge, 9 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Arthrose (arthritis). 3 Beiträge, 9 verwandte Arzneimittel."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Arthrose (arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Arthrose (arthritis)?">
-<strong>Arthrose (arthritis)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
+<strong>Arthrose (arthritis)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Arthrose“ und l
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Vorschau: aktiv und gesund • Medfluencer / Rheumatoide Arthritis / Was ist Glück? / ADHS bei Erwachsenen - ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5)
+
+2026-12-16
+
+Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5)
+
+---
 
 ### [Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Travoprostum. 10 vorhergesagte Indikationen."
 permalink: /news/travoprostum/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Travoprostum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Travoprostum?">
-<strong>Travoprostum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Travoprostum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Travoprostum mit d
 <li>angiodysplasia of stomach</li>
 <li>blue toe syndrome</li>
 <li>lymphangiectasis</li>
-<li>idiopathic spontaneous coronary artery dissection</li>
+<li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
 <li>hemangioendothelioma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/travoprostum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen](https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5)
+
+2026-12-16 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Bezug: “SCAD” → vorhergesagte Indikation „idiopathic spontaneous coronary artery dissection“ (L5)</span>
+
+Quelle: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5)
+
+---
 
 ### [Glaukom: Viele Patienten fühlen sich schlecht aufgeklärt](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5)
 

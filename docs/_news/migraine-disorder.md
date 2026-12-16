@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Migräne (migraine disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Migräne (migraine disorder). 5 Beiträge, 13 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Migräne (migraine disorder). 6 Beiträge, 13 verwandte Arzneimittel."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Migräne (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Migräne (migraine disorder)?">
-<strong>Migräne (migraine disorder)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 13 verwandte Arzneimittel.
+<strong>Migräne (migraine disorder)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 13 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Migräne“ und l
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Migräne während der Periode: Medikament könnte Attacken vorbeugen](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+2026-12-16
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+---
 
 ### [Hormonelle Dynamik beeinflusst den Verlauf der Migräne](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3djQU9hMThDSnJGUFdOVFhVUWFKckp1REIxVjEzZmhCaFFOdmhxY0FxSnRhMG5uSnBTOHlhZ3JJMmYzNE02Vlh4X2ozVDdTbVhjc0dxZllsUTYzRGFyWVhHYlFDdDB2OExfSnJFTWx6bUE1NkVCbGFYaDRZTXBYcXg5WWdrU1hWLVY4TllBOGl6MWR3TzhpTFVlYVdKNFNJeENB?oc=5)
 

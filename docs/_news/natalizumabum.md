@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Natalizumabum. 5 vorhergesagte Indikationen."
 permalink: /news/natalizumabum/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Natalizumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Natalizumabum?">
-<strong>Natalizumabum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Natalizumabum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Natalizumabum mit 
 <p><a href="{{ '/drugs/natalizumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
 
 ### [Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
 
@@ -46,6 +46,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Natalizumabum mit 
 <span class="news-basis">Bezug: “Schuppenflechte” → vorhergesagte Indikation „psoriasis“ (L5)</span>
 
 Quelle: [WELT](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
+
+---
+
+### [Das Geheimnis von hartnäckigem, wiederkehrendem Ekzem und Psoriasis entschlüsseln.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTzhCbUpXRGhQMTk2VFRvNlBmRWw5TjRwa3poT0p0MGNLTVlOMlFYQVQwR2EwVE9HWlVaZm80U3AxOVBLR0VvU0J4QnV0ajdRNUdfWlQ3Q3BFTHVYbFRzQ2VxeWtWX1dCbHVsUnBkNVJUTktsSUZ4TmtiY2NuMndENQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Bezug: “psoriasis” → vorhergesagte Indikation „psoriasis“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTzhCbUpXRGhQMTk2VFRvNlBmRWw5TjRwa3poT0p0MGNLTVlOMlFYQVQwR2EwVE9HWlVaZm80U3AxOVBLR0VvU0J4QnV0ajdRNUdfWlQ3Q3BFTHVYbFRzQ2VxeWtWX1dCbHVsUnBkNVJUTktsSUZ4TmtiY2NuMndENQ?oc=5)
 
 ---
 

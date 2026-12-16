@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ustekinumabum. 10 vorhergesagte Indikationen."
 permalink: /news/ustekinumabum/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Ustekinumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ustekinumabum?">
-<strong>Ustekinumabum</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Ustekinumabum</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ustekinumabum mit 
 <p><a href="{{ '/drugs/ustekinumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (10)
+
+### [Vorschau: aktiv und gesund • Medfluencer / Rheumatoide Arthritis / Was ist Glück? / ADHS bei Erwachsenen - ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “arthritis” → ursprüngliche Indikation</span>
+
+Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5)
+
+---
 
 ### [Die Haut vergisst nicht – warum Neurodermitis und Schuppenflechte immer wieder aufflammen](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
 
@@ -51,6 +61,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ustekinumabum mit 
 <span class="news-basis">Bezug: “Schuppenflechte” → ursprüngliche Indikation</span>
 
 Quelle: [WELT](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUlgydXJrYU9jOG56Q3pNNVc3YzVoNnpJM3ctQURmSkZxTzF0WERSa2JLOG0yTmhtQ0JmUVh4ZzZFeWZ6QjA2TF9oejZRUmwxaFJvbkUtdHZ6LWlCNHpPNl9OUnkwQlRiMEc3ZDQ4RW13V3laQTlYT3QzMTJlZWRMSzBOTExmaHhWTjFJbHBuVzh4TkNsQ045TmRGYlNieDUybnB0SldBeV9JLTVKWFBheUVzRU9idDkyMFNNSU9BWHpaYkhyUFltaV93N0ZTSHVieC1BeXQtMzVaVGc0YnViS3ozQ0tjc1hVZG1v?oc=5)
+
+---
+
+### [Das Geheimnis von hartnäckigem, wiederkehrendem Ekzem und Psoriasis entschlüsseln.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTzhCbUpXRGhQMTk2VFRvNlBmRWw5TjRwa3poT0p0MGNLTVlOMlFYQVQwR2EwVE9HWlVaZm80U3AxOVBLR0VvU0J4QnV0ajdRNUdfWlQ3Q3BFTHVYbFRzQ2VxeWtWX1dCbHVsUnBkNVJUTktsSUZ4TmtiY2NuMndENQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Bezug: “psoriasis” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTzhCbUpXRGhQMTk2VFRvNlBmRWw5TjRwa3poT0p0MGNLTVlOMlFYQVQwR2EwVE9HWlVaZm80U3AxOVBLR0VvU0J4QnV0ajdRNUdfWlQ3Q3BFTHVYbFRzQ2VxeWtWX1dCbHVsUnBkNVJUTktsSUZ4TmtiY2NuMndENQ?oc=5)
 
 ---
 

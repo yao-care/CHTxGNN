@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rotigotinum. 10 vorhergesagte Indikationen."
 permalink: /news/rotigotinum/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Rotigotinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rotigotinum?">
-<strong>Rotigotinum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Rotigotinum</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rotigotinum mit de
 <p><a href="{{ '/drugs/rotigotinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (22)
+
+### [Termin: Selbshilfegruppe für Erwachsene mit ADHS (OSPE e.V.)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KcWhoSVVOd25hVU9ZUHVuMXFkNExaN0FyNENfZkl3ajVKT3FUX3NRUlFDa3ZLbVdkdVpVREVBTjhTeDc5bWZVWHpjY0RzVUMwVVg2dmVmZ29TbHM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [ED-live](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KcWhoSVVOd25hVU9ZUHVuMXFkNExaN0FyNENfZkl3ajVKT3FUX3NRUlFDa3ZLbVdkdVpVREVBTjhTeDc5bWZVWHpjY0RzVUMwVVg2dmVmZ29TbHM?oc=5)
+
+---
+
+### ["WaPo Berlin"-Star Marie Nasemann erhielt erst mit 34 ihre ADHS-Diagnose](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnI3MWxRZms3UHhYMTUtSjRUTkY4TGtEaXRDcWRqOFV2aWpCYm5JSUJyTk1FNVg3RmhfTWxMVFptdDctYjFFTVI0bXpvRVU2TnRsaS15cHVwNF9yN0taQ0JyVnd0a2FhSVg4TjdVcDhDSGNGZ3REQjRac1dhRElaa04zamk0MDlfVmI0bGttbWdYWDdzU0hLYjhkd2ZQYWk5Rkk3VHlRR1I2Y21XRFpvcnZKM2RCdWRSbHJTQXNTeTBBN0NC?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnI3MWxRZms3UHhYMTUtSjRUTkY4TGtEaXRDcWRqOFV2aWpCYm5JSUJyTk1FNVg3RmhfTWxMVFptdDctYjFFTVI0bXpvRVU2TnRsaS15cHVwNF9yN0taQ0JyVnd0a2FhSVg4TjdVcDhDSGNGZ3REQjRac1dhRElaa04zamk0MDlfVmI0bGttbWdYWDdzU0hLYjhkd2ZQYWk5Rkk3VHlRR1I2Y21XRFpvcnZKM2RCdWRSbHJTQXNTeTBBN0NC?oc=5)
+
+---
+
+### [Vorschau: aktiv und gesund • Medfluencer / Rheumatoide Arthritis / Was ist Glück? / ADHS bei Erwachsenen - ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5)
+
+---
+
+### [Drastischer Anstieg bei Verschreibungen von Medikamenten gegen ADHS bei Erwachsenen: Zahl der Patienten zwischen 40 und 49 Jahren in zwei Jahren um rund 50 Prozent gestiegen](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkbWpwdUNjY1gtNDU5Y1R4WVpDSlF0Zk5tZGw3OGhrZkpvaFNweGV4RzBMdXU5SUZBN1NHTU83MFkxQTI1WjdMOTREOWlqeGFlcDJ2UnVXYVo0VWdlT0RDOA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [재경일보](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkbWpwdUNjY1gtNDU5Y1R4WVpDSlF0Zk5tZGw3OGhrZkpvaFNweGV4RzBMdXU5SUZBN1NHTU83MFkxQTI1WjdMOTREOWlqeGFlcDJ2UnVXYVo0VWdlT0RDOA?oc=5)
+
+---
+
+### [ADHS schmälert Bildungsvorsprung selbst bei Kindern reicher Eltern - Yahoo Nachrichten](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNU0zODQxQV9xeVF6UDhGNFM2OW5uNmUtTFhHMFhYV3RmeHItUFlqVHA3SkdqdHhyUVBKTzdOZFFVc05mYUtGMVNsalRxdEJFc19tNndkUlAwMzFBZ0FiWjcwalpXNnZsZ3pGc2V0NkRUUUc4cERaeUg3Z2VZZDVaTTdIWnAzbndfdWtfVEp3SmpKTVpBZnBKTlF2Q3lZY2hRVlE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [Yahoo Nachrichten](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNU0zODQxQV9xeVF6UDhGNFM2OW5uNmUtTFhHMFhYV3RmeHItUFlqVHA3SkdqdHhyUVBKTzdOZFFVc05mYUtGMVNsalRxdEJFc19tNndkUlAwMzFBZ0FiWjcwalpXNnZsZ3pGc2V0NkRUUUc4cERaeUg3Z2VZZDVaTTdIWnAzbndfdWtfVEp3SmpKTVpBZnBKTlF2Q3lZY2hRVlE?oc=5)
+
+---
+
+### [ADHS in der Beziehung: Warum kann mein Partner nicht normal mit mir reden?](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFQwWnNTalRnY2s2SHYtUkRXS0M0UlZ1MHViQVdobkdrUjg3YzNLMUxVOEJrTXRBblVrZzRvUG1CeFI2MFNsMHFieDRwZkpSbnA2QmpvNEY1bFJxZ1Y4YVZvcXVXN1FPcFdWTXpwam9PbkZpM09IcTN1NTBVaUF4Ynh1SmdTTkhUMUFQZ25ZanN0eUNTQzl6Q2JoM1c1aWRxcUtRM3J2R3lKOU5BV3RpMnR3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFQwWnNTalRnY2s2SHYtUkRXS0M0UlZ1MHViQVdobkdrUjg3YzNLMUxVOEJrTXRBblVrZzRvUG1CeFI2MFNsMHFieDRwZkpSbnA2QmpvNEY1bFJxZ1Y4YVZvcXVXN1FPcFdWTXpwam9PbkZpM09IcTN1NTBVaUF4Ynh1SmdTTkhUMUFQZ25ZanN0eUNTQzl6Q2JoM1c1aWRxcUtRM3J2R3lKOU5BV3RpMnR3?oc=5)
+
+---
+
+### [Drei Gründer wollen den Alltag mit ADHS erleichtern](https://news.google.com/rss/articles/CBMiYkFVX3lxTE03cXU0OHdCVmlCUE1vcGxKcVAwZHlQRGNNdDlWMlBXY1hNaHNVdGg1b3lGOXA0RFZ1X3N2cXo2RUJmSUhZS0FURFNkQ2Y0V1M2U0dNdXFsY0h3LWNudzZ6b0ln?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [StartupValley](https://news.google.com/rss/articles/CBMiYkFVX3lxTE03cXU0OHdCVmlCUE1vcGxKcVAwZHlQRGNNdDlWMlBXY1hNaHNVdGg1b3lGOXA0RFZ1X3N2cXo2RUJmSUhZS0FURFNkQ2Y0V1M2U0dNdXFsY0h3LWNudzZ6b0ln?oc=5)
+
+---
+
+### [Immer mehr ADHS-Medikamente: Besonders starke Zunahme bei erwachsenen Frauen](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVUFHc0pkNlJMY3h6WGhkYl85WTU2ZHJfaUZucXY5SEs4QjF6emhPN3ZTWHF3bGp1YUFJQ0pFbGVHLWVzd0hFSlZCZHNzLWJJMUZlazBMdXJ0WG5yek5mQ0hEZHFoSjQ5cHJkS044VnFyemtsSVdDX2ZoYlUwdlpIVjJBbUdjdDQ5MU5QS3hVUTA1dDlMeGp2QWV2bU82LXVQZGZncmpSYWsyMGs1WmJkQ0dQLVI0VW5RbmxXVXNjX3g3Y2VXdF9QMlVuMzdrRTZ2b18xRVZZcw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVUFHc0pkNlJMY3h6WGhkYl85WTU2ZHJfaUZucXY5SEs4QjF6emhPN3ZTWHF3bGp1YUFJQ0pFbGVHLWVzd0hFSlZCZHNzLWJJMUZlazBMdXJ0WG5yek5mQ0hEZHFoSjQ5cHJkS044VnFyemtsSVdDX2ZoYlUwdlpIVjJBbUdjdDQ5MU5QS3hVUTA1dDlMeGp2QWV2bU82LXVQZGZncmpSYWsyMGs1WmJkQ0dQLVI0VW5RbmxXVXNjX3g3Y2VXdF9QMlVuMzdrRTZ2b18xRVZZcw?oc=5)
+
+---
+
+### [ADHS-Medikamente: Verordnungen verdoppelt - Apotheke Adhoc](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFpXd0pHRnQtTlowQ2VGZ2kwQ0JnU2NGcWtPZlAxLWZNRGd0VXVOLUtzMl9Kd2hqMXA4LXJwWHlZUGh0N2xrZHZrVUowR3g5SXpHcFFHRGVSWTY2ZXlwcFpxUVRXcThoUGNsaUNPYUFjRmhqN182bXRyUmFWQ0pOZW1RWDQzMkdaSFVUa1cwWmNpZjFDUUtsbU0tdk9BV0tncUE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L5)</span>
+
+Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFpXd0pHRnQtTlowQ2VGZ2kwQ0JnU2NGcWtPZlAxLWZNRGd0VXVOLUtzMl9Kd2hqMXA4LXJwWHlZUGh0N2xrZHZrVUowR3g5SXpHcFFHRGVSWTY2ZXlwcFpxUVRXcThoUGNsaUNPYUFjRmhqN182bXRyUmFWQ0pOZW1RWDQzMkdaSFVUa1cwWmNpZjFDUUtsbU0tdk9BV0tncUE?oc=5)
+
+---
 
 ### [ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus](https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5)
 
