@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Long Covid (sequela of covid-19)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 18 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 19 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Long Covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Long Covid (sequela of covid-19)?">
-<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long Covid“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (18)
+## Verwandte Nachrichten (19)
+
+### [Hoffnung für Millionen Betroffene: Long Covid bald über Blut-Biomarker diagnostizierbar?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDdnRTVfWm4tVnM4Z1NaV1djZ0VlZnczNm8tcF9RNHQxYUU4M0RkWV8xVUE3OUtxdU9aVVYzSlJ5cnhMUGN0ejRyOXRnT1U1YXZ4NEE4OXhUdUlVUGx5bHBkbDBBMTR2MWswX0xwSkJHbFR0RnNvUmlSZWhtTUlQLWFsbTlZNU5YSXREeTh4dVBaQS1TX1RUM1V3QU1lVk9YRmJCTjdtMmswUQ?oc=5)
+
+2026-12-15
+
+Quelle: [GMX](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDdnRTVfWm4tVnM4Z1NaV1djZ0VlZnczNm8tcF9RNHQxYUU4M0RkWV8xVUE3OUtxdU9aVVYzSlJ5cnhMUGN0ejRyOXRnT1U1YXZ4NEE4OXhUdUlVUGx5bHBkbDBBMTR2MWswX0xwSkJHbFR0RnNvUmlSZWhtTUlQLWFsbTlZNU5YSXREeTh4dVBaQS1TX1RUM1V3QU1lVk9YRmJCTjdtMmswUQ?oc=5)
+
+---
 
 ### [Inuspherese bei Long Covid, ME/CFS, Alzheimer und Parkinson: Therapieansätze in der Umweltmedizin](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG5TN1JsQnZZbTJDaFlKTWJoTzJjRDhSSGpKVENaWjFoazdoQ1g2XzBCTDNNVE9MQWhCMVJicTBEQ19yRko4SE05dmhRbzBvUllncDF3S2R1V2NVZFIyMGdkZ3c1N2NLeVEtQlBQd0x1V0dtaW1qWjBLX2Q3SU9OQzY3QlBSU0lZUFBRSHBhbXZIR2oxMWlhOWN0Mm50MHZCTHZGWmN5MmE0SExuZWJySGJUaVpDeUNkMzNfT1hEOWstRkVoM0hTMVE2cXBlUGxHc1JRcGFB?oc=5)
 

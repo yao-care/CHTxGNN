@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T12:55:17.689712+00:00",
-  "count": 293,
+  "generated": "2026-12-16T20:03:28.379679+00:00",
+  "count": 294,
   "news": [
     {
       "id": "8006532725a0",
@@ -22,8 +22,8 @@
       ]
     },
     {
-      "id": "a9f3fdb1b4d3",
-      "title": "Migräne während der Periode: Medikament könnte Attacken vorbeugen",
+      "id": "17741eb014fc",
+      "title": "Migräne während der Periode: Medikament beugt Attacken vor",
       "published": "2026-12-16T09:27:39+00:00",
       "sources": [
         {
@@ -91,6 +91,131 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a12c7add616f",
+      "title": "Hoffnung für Millionen Betroffene: Long Covid bald über Blut-Biomarker diagnostizierbar?",
+      "published": "2026-12-15T10:59:08+00:00",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDdnRTVfWm4tVnM4Z1NaV1djZ0VlZnczNm8tcF9RNHQxYUU4M0RkWV8xVUE3OUtxdU9aVVYzSlJ5cnhMUGN0ejRyOXRnT1U1YXZ4NEE4OXhUdUlVUGx5bHBkbDBBMTR2MWswX0xwSkJHbFR0RnNvUmlSZWhtTUlQLWFsbTlZNU5YSXREeTh4dVBaQS1TX1RUM1V3QU1lVk9YRmJCTjdtMmswUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2a6ff1e8637",
+      "title": "ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus",
+      "published": "2026-12-13T09:28:04+00:00",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7015852ccb8c",
+      "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft",
+      "published": "2026-12-09T20:31:48+00:00",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlsM0F4ZXZJTkFDLW9GeTlVeUI1X0xhUHFldExUSWU1QmdjVGxyTkZEXzAzakV3LUgzSHVKeDFSbHhNUlYydDVPOHFsZ1JNY1FVRzhvLVpJNEllY3Y3VHpuNmttaUFWc1g0M2JVbi00d3UydERxaUpPOXpqZFdTcDVlU1puekVGajdPQWZWTGtyeFZiZEgxcmZtNGllVFMy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "Reizdarm",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            },
+            {
+              "slug": "tropicamidum",
+              "name": "Tropicamidum",
+              "url": "/drugs/tropicamidum/"
             }
           ]
         }
@@ -421,61 +546,6 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a2a6ff1e8637",
-      "title": "ADHS-Medikamente: Verschreibungen verdoppeln sich – eine Gruppe sticht heraus",
-      "published": "2026-12-13T09:28:04+00:00",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmVmTFFBeFZGNHlKc1BMWVhWejdWaEx5ZGJnTHpVWlltOGdrVHdtSE4tbXp0OVkzNFJPX1UtZU5ybVRiVXNBZmwwYmFqNE5CZjlETWpTdEx3djZHYjIwMjVpMF81dGZLaU11TjNPb0VHYmpQenpHcEZWME5nZ0tjZkF1YlRwUFdULWRmVTZLeWloQWd5bUFlN0w0NlVZUDBWaVRubDRjQXZmM0NjSERtbHNpcHdzbXRaSXZfVEowUUc2dXNmenc2UzQ1cw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -6933,46 +7003,6 @@
               "slug": "ustekinumabum",
               "name": "Ustekinumabum",
               "url": "/drugs/ustekinumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7015852ccb8c",
-      "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft",
-      "published": "2026-12-09T20:31:48+00:00",
-      "sources": [
-        {
-          "name": "Tages-Anzeiger",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlsM0F4ZXZJTkFDLW9GeTlVeUI1X0xhUHFldExUSWU1QmdjVGxyTkZEXzAzakV3LUgzSHVKeDFSbHhNUlYydDVPOHFsZ1JNY1FVRzhvLVpJNEllY3Y3VHpuNmttaUFWc1g0M2JVbi00d3UydERxaUpPOXpqZFdTcDVlU1puekVGajdPQWZWTGtyeFZiZEgxcmZtNGllVFMy?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "irritable bowel syndrome",
-          "keyword": "Reizdarm",
-          "related_drugs": [
-            {
-              "slug": "amylmetacresol",
-              "name": "Amylmetacresol",
-              "url": "/drugs/amylmetacresol/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "CISATRACURIUM",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            },
-            {
-              "slug": "tropicamidum",
-              "name": "Tropicamidum",
-              "url": "/drugs/tropicamidum/"
             }
           ]
         }
