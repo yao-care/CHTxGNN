@@ -15,12 +15,17 @@
     {
       "url": "/news/acetazolamidum/",
       "title": "Nachrichten zu Acetazolamidum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Glaukom (glaucoma)",
       "count": 3
+    },
+    {
+      "url": "/news/intestinal-obstruction/",
+      "title": "Nachrichten zu Darmverschluss (intestinal obstruction)",
+      "count": 1
     },
     {
       "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
@@ -965,12 +970,12 @@
     {
       "url": "/news/galantaminum/",
       "title": "Nachrichten zu Galantaminum",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/glecaprevir/": [
@@ -1988,12 +1993,12 @@
     {
       "url": "/news/rivastigminum/",
       "title": "Nachrichten zu Rivastigminum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/glaucoma/",
@@ -2080,16 +2085,28 @@
     {
       "url": "/news/salbutamolum/",
       "title": "Nachrichten zu Salbutamolum",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/common-cold/",
       "title": "Nachrichten zu Erkältung (common cold)",
-      "count": 5
+      "count": 10
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
+      "count": 1
+    }
+  ],
+  "/drugs/serine/": [
+    {
+      "url": "/news/serine/",
+      "title": "Nachrichten zu Serine",
+      "count": 1
+    },
+    {
+      "url": "/news/intestinal-obstruction/",
+      "title": "Nachrichten zu Darmverschluss (intestinal obstruction)",
       "count": 1
     }
   ],
@@ -2356,12 +2373,12 @@
     {
       "url": "/news/thiopentalum/",
       "title": "Nachrichten zu Thiopentalum",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)",
-      "count": 8
+      "title": "Nachrichten zu Drogenmissbrauch (substance abuse/dependence)",
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",

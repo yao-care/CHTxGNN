@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)"
+title: "Nachrichten zu Drogenmissbrauch (substance abuse/dependence)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Drogenabhängigkeit (substance abuse/dependence). 8 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Drogenmissbrauch (substance abuse/dependence). 13 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
-# Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)
+# Nachrichten zu Drogenmissbrauch (substance abuse/dependence)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Drogenabhängigkeit (substance abuse/dependence)?">
-<strong>Drogenabhängigkeit (substance abuse/dependence)</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Drogenmissbrauch (substance abuse/dependence)?">
+<strong>Drogenmissbrauch (substance abuse/dependence)</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenabhängigkeit“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenmissbrauch“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,47 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenabhängigke
 </ul>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (13)
+
+### [An Giang errichtet einen „Schutzschild“ gegen Drogenmissbrauch an Schulen.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQX3V1cE1oQVVZYUhBM3pmdGRYWUNYT2xhOE8xWkxwcmJnTm5jNGZJd0F5MUo2YjhnRTFNbnlIcDlpWE9MMGdfMXYxYi1US3dMOHVDaHRNZnNldHBWVVZYYTE5OFBqdFNUTWM0aTRiaF9yaTlJelV5THNXc2NhMzR0U2J3XzZIc0lGaVhTUlVBWFg?oc=5)
+
+2026-12-16
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQX3V1cE1oQVVZYUhBM3pmdGRYWUNYT2xhOE8xWkxwcmJnTm5jNGZJd0F5MUo2YjhnRTFNbnlIcDlpWE9MMGdfMXYxYi1US3dMOHVDaHRNZnNldHBWVVZYYTE5OFBqdFNUTWM0aTRiaF9yaTlJelV5THNXc2NhMzR0U2J3XzZIc0lGaVhTUlVBWFg?oc=5)
+
+---
+
+### [Vietnamesische Küstenwache: Gemeinsam einen „Schutzschild“ gegen Drogenmissbrauch an Schulen errichten.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcUFTNWk5REVIbkR6N2hCNzRna2NDWUtPTk9nXzRBckpyTWRMNFBwQ2REeHcyZW43d25yYkVWNFVKT0lJRVcydnRkZE9SMlFuQmU1RVp0RUFYY1g3dVNGUEk0YWdmU05ucGJBSmtielRqWUlFemZ3WlBsTnQ3Y25xTkdpYjZqbE5tYy0zeGpiTktsbDYyYzhGOE51SHEzN1ZVZHk3R0lLVQ?oc=5)
+
+2026-12-16
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOcUFTNWk5REVIbkR6N2hCNzRna2NDWUtPTk9nXzRBckpyTWRMNFBwQ2REeHcyZW43d25yYkVWNFVKT0lJRVcydnRkZE9SMlFuQmU1RVp0RUFYY1g3dVNGUEk0YWdmU05ucGJBSmtielRqWUlFemZ3WlBsTnQ3Y25xTkdpYjZqbE5tYy0zeGpiTktsbDYyYzhGOE51SHEzN1ZVZHk3R0lLVQ?oc=5)
+
+---
+
+### [Die Kommune O Lam beugt Drogenmissbrauch proaktiv vor und bekämpft ihn.](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVTVZeXdQNHlkSXJGYW8zaTFvLXE4dUtSdUNTWjNlcFZFZ0RWa1pOTnJub1hsSEZ3WFA3N09FMjEzTDFxeTRZMHMxTWVJMklFSDJVLVB0aFA5eGQwRzdveDNXNDRMeGdrTVZWSG1HNEkxNjhzY1d6Y0RCNkdqMkVJRmRR?oc=5)
+
+2026-12-15
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxQVTVZeXdQNHlkSXJGYW8zaTFvLXE4dUtSdUNTWjNlcFZFZ0RWa1pOTnJub1hsSEZ3WFA3N09FMjEzTDFxeTRZMHMxTWVJMklFSDJVLVB0aFA5eGQwRzdveDNXNDRMeGdrTVZWSG1HNEkxNjhzY1d6Y0RCNkdqMkVJRmRR?oc=5)
+
+---
+
+### [Viele Lösungsansätze zur Prävention von Drogenmissbrauch.](https://news.google.com/rss/articles/CBMiakFVX3lxTE4xUVc1eVJZR2pfX1dDbnowNl9BRXpKV3dKamgxLV9sRGxDa2VRaDhQV1p4bTl4aTRMTm5tX2otOThodnNQREtaOWwzUXd0ZkJmaE53ZGkwaTV5RjN4dXY3UXJmbEpReFgxLVE?oc=5)
+
+2026-12-15
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE4xUVc1eVJZR2pfX1dDbnowNl9BRXpKV3dKamgxLV9sRGxDa2VRaDhQV1p4bTl4aTRMTm5tX2otOThodnNQREtaOWwzUXd0ZkJmaE53ZGkwaTV5RjN4dXY3UXJmbEpReFgxLVE?oc=5)
+
+---
+
+### [An Giang Jugendliche schließen sich zusammen, um Drogenmissbrauch an Schulen zu bekämpfen.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0JFeEFXUHF3cmxYOWl4dklaNmVwRktzeDlwTEwzVTEtMGMySURFejI0MlRIdUl5eXJrVEhiUUMySHpuUmxLSVFUX0UzdlRmbmJKcE5tMWZPd0owZzVNcEdiTEQxX0RDYWpINm1Xa3lzR2VnYW01Ql9YQW0yZ010QXhxZDR0SWhf?oc=5)
+
+2026-12-14
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0JFeEFXUHF3cmxYOWl4dklaNmVwRktzeDlwTEwzVTEtMGMySURFejI0MlRIdUl5eXJrVEhiUUMySHpuUmxLSVFUX0UzdlRmbmJKcE5tMWZPd0owZzVNcEdiTEQxX0RDYWpINm1Xa3lzR2VnYW01Ql9YQW0yZ010QXhxZDR0SWhf?oc=5)
+
+---
 
 ### [Nghe An eröffnet Menschen, die sich von Drogenabhängigkeit erholen, den Weg zur Rehabilitation durch die Schaffung von Lebensgrundlagen.](https://news.google.com/rss/articles/CBMikwFBVV95cUxORFBHRnNQd0NON2NDN0ZoYjNfUTRBSWdFREg1dkVpOUlMVG04OEZELXF2TXhMWTRENUNqX2x6VHg5eWtVX2trUGxVcFJ3b2syeVlTLVJVS0VWWGdWalJVZnRJQmo0bUhPYUx2Mld3dmhNcjN0S1QzMzdZdGlkeEhYQW9HWDhEUnpiaDhLbjh5M3hmYTg?oc=5)
 

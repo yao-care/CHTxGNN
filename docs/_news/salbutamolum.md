@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Salbutamolum. 8 vorhergesagte Indikationen."
 permalink: /news/salbutamolum/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Nachrichten zu Salbutamolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Salbutamolum?">
-<strong>Salbutamolum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Salbutamolum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <p><a href="{{ '/drugs/salbutamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (11)
+
+### [Richtig schnäuzen bei Erkältung: So schützt du Nebenhöhlen und Ohren - upday News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFd0cm5DUUQ2TEZRR0dNTG9CZlBJczliNDM4SmFJcC1NNjQ5czFUbFM2dnB2OFEtTUY3ODNZQ3ZGZWZJRVBtOEtYZFlVU1FLR0dqVldnRjFpb1dWaE92TkYtbGFkTTJvbzlsdnVIbW42d0xaTGNMSWJ2V1JhX3dYZi1LMHRYV1JSX2JFQ09ZQUU5NzhkcmhoZm5wY1lWMlBTY1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [upday News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFd0cm5DUUQ2TEZRR0dNTG9CZlBJczliNDM4SmFJcC1NNjQ5czFUbFM2dnB2OFEtTUY3ODNZQ3ZGZWZJRVBtOEtYZFlVU1FLR0dqVldnRjFpb1dWaE92TkYtbGFkTTJvbzlsdnVIbW42d0xaTGNMSWJ2V1JhX3dYZi1LMHRYV1JSX2JFQ09ZQUU5NzhkcmhoZm5wY1lWMlBTY1E?oc=5)
+
+---
+
+### [Die saisonale Grippe ist nicht einfach nur eine gewöhnliche Erkältung.](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IejRyc3hnVUZOY2FTZjF2UlFPU2puV1RkQWhSeTdWTVcwN2VnVGM0T09MV1JzM2RoY1h2amtrZmxjYk84dmdGVjRLNWMyV2I0ZUttVWx0eDB0SVE5aE1SRGVZR1pUTjQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IejRyc3hnVUZOY2FTZjF2UlFPU2puV1RkQWhSeTdWTVcwN2VnVGM0T09MV1JzM2RoY1h2amtrZmxjYk84dmdGVjRLNWMyV2I0ZUttVWx0eDB0SVE5aE1SRGVZR1pUTjQ?oc=5)
+
+---
+
+### [Erkältung und Grippe werden durch Viren verursacht, betonen NHS und WHO - upday News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNNnJuQzVrUzZKV2g0VE5TNFZNVFpUSXVSRmNvSGhiRC1JU0VmR2pXdng0Y2xzdy1kZFo5aU9pejlTajlNUFVfZVpMeDJjOHJXZTJadmp4alcxdVlmZzlrdjNwTmtQNG40LVZMbTFYZk1XUHhheWNTNERLaVBQdFZjSlQ2N3pSd2pETzYzSGp4My1yc1RIWVV5X0VzeXFFSU8waTBKWmVR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [upday News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNNnJuQzVrUzZKV2g0VE5TNFZNVFpUSXVSRmNvSGhiRC1JU0VmR2pXdng0Y2xzdy1kZFo5aU9pejlTajlNUFVfZVpMeDJjOHJXZTJadmp4alcxdVlmZzlrdjNwTmtQNG40LVZMbTFYZk1XUHhheWNTNERLaVBQdFZjSlQ2N3pSd2pETzYzSGp4My1yc1RIWVV5X0VzeXFFSU8waTBKWmVR?oc=5)
+
+---
+
+### [Jakob Dusek kämpft sich trotz Erkältung auf Weltcup-Rang vier - NÖN.at - Niederösterreichische Nachrichten](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdkdwTVNQZTVxelE2eUNpLVptMkpnaGZvd1EtcHVER1VHUl9FNUJyRWgtWWt5Q2RXQUVIbnlIM3lfWm5NQTd2U1FickNXNTRVbkRuMWNNbE1kMmw4OWpMSnZtdTR6a1I3OXB5WUJsT0lzZGJUSm5MbjdnTlhrVmdSOHdnVTZYYkxaSldNVU9Wc3hERGg5WEpVQXJENDFDSFYwSThoajM5eVZjLVpWaThhNk1UaEtpcTNLdzdtZF93?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [NÖN.at - Niederösterreichische Nachrichten](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdkdwTVNQZTVxelE2eUNpLVptMkpnaGZvd1EtcHVER1VHUl9FNUJyRWgtWWt5Q2RXQUVIbnlIM3lfWm5NQTd2U1FickNXNTRVbkRuMWNNbE1kMmw4OWpMSnZtdTR6a1I3OXB5WUJsT0lzZGJUSm5MbjdnTlhrVmdSOHdnVTZYYkxaSldNVU9Wc3hERGg5WEpVQXJENDFDSFYwSThoajM5eVZjLVpWaThhNk1UaEtpcTNLdzdtZF93?oc=5)
+
+---
+
+### [Erkältung: Warmes Bier als Immun-Booster? Dr. Riedl erklärt Wirkung - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlFkekN4NER4dmtYSURVb3AzVTNHRFlpMW50SGtzTm56QXlCSktOTVdKcGRyTzY2cjMzTTAtRWJvYVJaVTgtZExIWnRjV29rNGl1bjhmSXd5UDdHUjg4RVYwQ0J3R2VkSnZNdkVvMmVmbDBiRENrVm1pMVZxY2lVSTJEYTlrZjZ1TzI1YVhxM0FsSjRTaTIwQU1EdkZvZ1dPN2ZvakFQcHR2dzhiLVVLTG5vQTVMV1JTbUxVUmNVVlBaclJqWlVrMUxR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlFkekN4NER4dmtYSURVb3AzVTNHRFlpMW50SGtzTm56QXlCSktOTVdKcGRyTzY2cjMzTTAtRWJvYVJaVTgtZExIWnRjV29rNGl1bjhmSXd5UDdHUjg4RVYwQ0J3R2VkSnZNdkVvMmVmbDBiRENrVm1pMVZxY2lVSTJEYTlrZjZ1TzI1YVhxM0FsSjRTaTIwQU1EdkZvZ1dPN2ZvakFQcHR2dzhiLVVLTG5vQTVMV1JTbUxVUmNVVlBaclJqWlVrMUxR?oc=5)
+
+---
 
 ### [Fließschnupfen bei Erkältung oder Allergie bekämpfen: Tipps für eine freie Nase](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOHJmQjNRTjk2WWdrX2tWZjhkY1dHX1lfbVNQX0E2c2ZXdHNqZDI3dHF1NE85d3V1Z290VzcwRS10YllqRU9CbTBZUzl5MVNjbkxRdXFkdXFaamFaWTQtVWFLTnNaOEdpNlFXZkFkbHVoNzdza0poRVU3cU4zUHhJOVl0c3JldVNhYWtRWm1EZHEyeDlVLWtrUWF0X2lKMW5EaTl4YWxvLTY3RU55Wk56VS0xbzFCeHVmRDhtMHJzWnA3SnFDRVRjLXRNcjEzTGpQRU9qbTJoQm5xeFZnT3FtYmIzZTE3bFZlZ25VWQ?oc=5)
 

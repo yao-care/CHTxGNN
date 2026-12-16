@@ -1,486 +1,590 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-16T09:57:15.327466+00:00",
-  "count": 32,
+  "fetched_at": "2026-12-16T12:53:50.707016+00:00",
+  "count": 40,
   "queries": [
-    "spastische Tetraplegie",
-    "spermatozytisches Seminom",
-    "spermatozytärer Tumor",
-    "spinozerebelläre Ataxie",
-    "spontane Koronararteriendissektion",
-    "stiller Hirninfarkt",
-    "telogenes Effluvium",
-    "thrombotisch-thrombozytopenische Purpura",
-    "thrombozytopenische Purpura",
-    "thyreotoxische periodische Paralyse",
-    "transient ischemic attack",
-    "transiente Ticstörung",
-    "tricuspid valve prolapse",
-    "trigeminoautonome Kopfschmerzen",
-    "trockene Augen",
-    "umschriebene Entwicklungsstörung",
-    "urogenitale Schistosomiasis",
-    "vaginale Atrophie",
-    "vasospastische Angina",
-    "venöse Thromboembolie",
-    "vorübergehende Ticstörung",
-    "vulvar melanoma",
-    "xanthogranulomatöse Pyelonephritis",
-    "xanthomatosis",
-    "zentronukleäre Myopathie",
-    "zerebelläre Ataxie",
-    "zerebrales Aneurysma",
-    "zerebrovaskuläre Erkrankung",
-    "zervikale Bandscheibendegeneration",
-    "zirrhotische Kardiomyopathie",
-    "zyklische Neutropenie",
-    "zystisches Teratom",
-    "Ösophagus-Candidose",
-    "Ösophaguserkrankung",
-    "Ösophagusvarizen ohne Blutung",
-    "Ösophagusvarizenblutung",
-    "16p11.2-Deletion",
-    "16p11.2-Mikrodeletionssyndrom",
-    "ACE-Hemmer-induziertes Angioödem",
-    "ADA-Mangel",
-    "ADA-SCID",
-    "ADHS",
-    "AL-Amyloidose",
-    "ALK-positives grosszelliges B-Zell-Lymphom",
-    "Aarskog-Scott-Syndrom",
-    "Aarskog-Syndrom",
-    "Abdominalschwangerschaft",
-    "Achlorhydrie",
-    "Acne keloidalis nuchae",
-    "Acne vulgaris",
-    "Adenokarzinom des Dickdarms",
-    "Adenokarzinom des Lig. uteri",
-    "Adenosarkom",
-    "Adenosquamöses Gallenblasenkarzinom",
-    "Adulte Polyglucosan-Körper-Krankheit",
-    "Aggressive systemische Mastozytose",
-    "Agoraphobie",
-    "Akne",
-    "Aknekeloid",
-    "Akromesomele Dysplasie Typ Campailla-Martinelli"
+    "Chagas-Kardiomyopathie",
+    "Chemotherapie-induzierte Mukositis",
+    "Cholesterinester-Speicherkrankheit",
+    "Cholesterinester-Transferprotein-Mangel",
+    "Cholesteringranulom",
+    "Chondroides Hamartom",
+    "Chondrom",
+    "Chondromyxoidfibrom",
+    "Chorionkarzinom",
+    "Choroideremie",
+    "Chronische Hepatitis-C-Virus-Infektion",
+    "Chronische Hepatitis-C-Virusinfektion",
+    "Chronische Polyarthritis",
+    "Colobomatöses Mikrophthalmie-rhizomele-Dysplasie-Syndrom",
+    "Conjunctivitis lignosa",
+    "Conjunctivitis vernalis",
+    "Cystinose",
+    "Cytomegalie",
+    "Da-Costa-Syndrom",
+    "Darmverschluss",
+    "Dauererektion",
+    "Dentitio difficilis",
+    "Dermoidzyste",
+    "Diffuse Sklerodermie",
+    "Diffuse kutane Leishmaniose",
+    "Drehkrankheit",
+    "Drogenabhängigkeit",
+    "Drogenmissbrauch",
+    "Ductus-thyreoglossus-Zyste",
+    "Dumping-Syndrom",
+    "Dunbar-Syndrom",
+    "Duodenalatresie",
+    "Duodenalobstruktion",
+    "Duodenalstenose",
+    "Duodenalulkus",
+    "Dupuytren-Kontraktur",
+    "Dupuytrensche Kontraktur",
+    "Dysautonomie",
+    "Dyspepsie",
+    "Dysthymie",
+    "Eileiterschwangerschaft",
+    "Ein- und Durchschlafstörungen",
+    "Einschlusskörperchenmyositis",
+    "Einschlusskörpermyositis",
+    "Einwärtsschielen",
+    "Ektomesenchymom",
+    "Ektothrix-Infektionskrankheit",
+    "Ektotrix-Infektionskrankheit",
+    "Enchondrom",
+    "Enddarmentzündung",
+    "Endometriumpolyp",
+    "Entzündliche Erkrankung der Gebärmutter",
+    "Erhöhtes Plasmazink",
+    "Erkrankung der Gallengänge",
+    "Erkrankung der Gallenwege",
+    "Erkrankung der Nasenhöhle",
+    "Erkrankung der Orbitaregion",
+    "Erkrankung des autonomen Nervensystems",
+    "Erkältung",
+    "Erworbenes Angioödem"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "08c6dcafb0ee",
-      "title": "AC Immune: Mit frischem Kapital Richtung Parkinson - transkript.de",
-      "published": "2026-12-10T15:02:03+00:00",
-      "summary": "AC Immune: Mit frischem Kapital Richtung Parkinson&nbsp;&nbsp;transkript.de",
+      "id": "81ff18f12f1b",
+      "title": "Wasserperlen: Gefahr für Kleinkinder und was zu tun ist - Produktwarnung.eu",
+      "published": "2026-12-15T22:21:21+00:00",
+      "summary": "Wasserperlen: Gefahr für Kleinkinder und was zu tun ist&nbsp;&nbsp;Produktwarnung.eu",
       "sources": [
         {
-          "name": "transkript.de",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmNMYUhhVEpKTS1TSUowTTBfWHRGbkJzQXd3R2ViRE1tRXBUcWc2bE1EM3pKbENEWTU0NXhPcHI4NTFQeTFRc05CNUg2ajVpN0g1c1lmc0syaG1nU1hQTDB0U0xNSy1CZVFRb0NPQzUxRVlLZGN1NXZYUVo0RENTcXYySVFvSnBjSm51Z1B3?oc=5"
+          "name": "Produktwarnung.eu",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yY280UjZDZUFmWU1PNTVyakNqUDQtd3RhNUtELW9LZ3FqR2NiNFUzRGFOQjBmdWU1MnFkcUtSd1BlWXNDY3RxaHlvS1F5d0dZWGpoaHk3UkVJa080RmFIR2huTGNINHhPOEw4?oc=5"
         }
       ],
-      "query": "spinozerebelläre Ataxie"
+      "query": "Darmverschluss"
     },
     {
-      "id": "c38cb70b674d",
-      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen - healthcare-in-europe.com",
-      "published": "2026-12-16T07:07:04+00:00",
-      "summary": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen&nbsp;&nbsp;healthcare-in-europe.com",
+      "id": "f6df035e4f21",
+      "title": "Mobiles Ecmo-Ärzteteam aus Münster rettet Dean Beyer (24) nach Darmverschluss das Leben - Die Glocke",
+      "published": "2026-12-14T18:30:00+00:00",
+      "summary": "Mobiles Ecmo-Ärzteteam aus Münster rettet Dean Beyer (24) nach Darmverschluss das Leben&nbsp;&nbsp;Die Glocke",
       "sources": [
         {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
+          "name": "Die Glocke",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYld5dEREVDZtVUZ1YURkVkI4WFZFeDlUcHItQ0tTX2RIY0lnMG1TYVFrUmpsaU14X0VYbFVkY3Rrb0pJMmNPOGd1LUNtN2xUclZJdlNBV2FsMWZIR2x1LXJUXzVqbl9UMExzWmVoWXN1UFd2bDlnNmFLdHFGeE51VkNqMktQWVlKYjJHWHN1V2R4cU1lVEZLeWNXdlA3RWN6dFN3VzJCMV9oS1FIcy1PWmdaVWwyLXQ5VVh2WkVQa3lBbG1fU1JZSE5Hemc2NTV3MEQtblQxa2dhQ0hmeEpYMF9FOHJ0OGlVQktfbEVtMTNOUQ?oc=5"
         }
       ],
-      "query": "spontane Koronararteriendissektion"
+      "query": "Darmverschluss"
     },
     {
-      "id": "91edb1842b9f",
-      "title": "Asymmetrie des Mundes nach dem Aufwachen: Ärzte warnen davor, dass dieses Phänomen in der kalten Jahreszeit häufig vorkommt. - Vietnam.vn",
-      "published": "2026-12-15T06:19:44+00:00",
-      "summary": "Asymmetrie des Mundes nach dem Aufwachen: Ärzte warnen davor, dass dieses Phänomen in der kalten Jahreszeit häufig vorkommt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWEpxY0paSUhwYUZEeFd2cE9CN2tzek9FREkyMzZRTTRqNjRMbTVpUlI2anR1a0RXYjl6YXBydjBlLVI3WkUzVU5ZRlAwcHFNM0FDT2NjdmFhUE1XdVlPWUxlUFdDUzQ5VXpMMF9BWFlWTld0QmVSSHNMaVFlVGU3cWlMVjZZUkp0cUo1em10SUN6TnF3U2xqVGhPcXVXZw?oc=5"
-        }
-      ],
-      "query": "trockene Augen"
-    },
-    {
-      "id": "f602ac4d34f8",
-      "title": "SSA Antikörper Positiv: Ergebnisse, Risiken und nächste Schritte - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "SSA Antikörper Positiv: Ergebnisse, Risiken und nächste Schritte&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDFvRnBYV0pKOFJCMkhNZHZZQmlxQUtEMnlfVFhWZ0dpdUpCbi16VWNxQ2VFRm5wWF9SdHNmNUhETF9NbVFpODFoc2ExaUo4SzZaODFDNGVtSW5jMjBUUVhOVVlqWHhlb0hTWU1ZYWRWQVNGSmh4MVhyQ0lnSENmUXdsX3B6azh4eXg0amMxVVBJVGM?oc=5"
-        }
-      ],
-      "query": "trockene Augen"
-    },
-    {
-      "id": "688863b17d79",
-      "title": "Hinweise zur Anwendung von künstlichen Tränen und Vitaminpräparaten bei übermäßigem Tränenfluss. - Vietnam.vn",
-      "published": "2026-12-12T02:09:57+00:00",
-      "summary": "Hinweise zur Anwendung von künstlichen Tränen und Vitaminpräparaten bei übermäßigem Tränenfluss.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9c42cd1eb2cb",
+      "title": "Akute Pankreatitis durch Gallensteine ​​verursacht; zusätzliche Eierstockzyste bei jungem Mädchen entdeckt. - Vietnam.vn",
+      "published": "2026-12-14T08:02:30+00:00",
+      "summary": "Akute Pankreatitis durch Gallensteine ​​verursacht; zusätzliche Eierstockzyste bei jungem Mädchen entdeckt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0ZyYVRFOTY4aXd3MUYyMW1NSHhzNTdCNWdCVFE3V2gxQ1pxb0FKVl9vZ1NqWVZxWEVBTHoxOWhrUWRxeWxTTFJKOGM2LXN2TzFvZ3BGaWdrZmNIN3htY213amFKcDJJV3BsY3J4SnhyVFFTdDM3Wk1IdzR6ODh2OEtqMDNlcjB4T01EVi0ySmNTTGpTZFNVS1ZTQWJmdGJFOUFMVG1XVkI?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeDgwZF94S2I1cTNST0lCdGRWYTFuSGZabjFGRTFtbkZWRTJLY1puMEZmTDBMVk1TMzUtMmx1ZXNHQkVPb0UwUVVHVTlzWWVCdGF5YU5XczRfMHpRMVBOX0JfMVE1SGY1SU9WMUpoUzR0TExMOVFuZlBUVWlrWnFhT0RlWWhGRnEyMnEwLWwyTndJLWozVTlKNDFR?oc=5"
         }
       ],
-      "query": "trockene Augen"
+      "query": "Dermoidzyste"
     },
     {
-      "id": "8bc47819335b",
-      "title": "Diese schweren Augenerkrankungen sollten Sie kennen - BILD",
-      "published": "2026-12-11T14:41:12+00:00",
-      "summary": "Diese schweren Augenerkrankungen sollten Sie kennen&nbsp;&nbsp;BILD",
+      "id": "583f083e5416",
+      "title": "Tay Ninh: 22 weitere medizinische Einrichtungen wurden in die Liste derjenigen aufgenommen, die zur Feststellung des Drogenabhängigkeitsstatus berechtigt sind. - Vietnam.vn",
+      "published": "2026-12-16T09:36:38+00:00",
+      "summary": "Tay Ninh: 22 weitere medizinische Einrichtungen wurden in die Liste derjenigen aufgenommen, die zur Feststellung des Drogenabhängigkeitsstatus berechtigt sind.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbGFJNVhFckkyalZsZjVTOVd2b2JLX0QtdjNoOWgzelBsS254MzdQRkFNQWFIRVZBc01NUnAyaXJmMks4bXl5MUZlZUl3SWVnZ0hMMTAtVDBUM3h0TE9UVzNUR3ZuU2FCVmtFSnZzQi13eXN2UkExZkl2d0JSdU9BU3F4bkxpenpDZ3ZxbWpCOUItZnZQZnF4eEVSNnVDWGxieTQ3N0YyTk1WU2lFeGZqbXNDS0RPM25W?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUNZLUYzNEtaa2pPR240N2hhcWtHZHV4UDRJVHFWOFVocno2eVU4N21iaUs2MEZMYm1fbVI0aVVMdW9zQV9MNXRWenEzczQtTE5LZ1hXZ3dYZlVEenB5b0xXY2t4ZF95ZWZFYlR0UXM5dzNWQjVlMW1uYWc1UEp1bFlHemx6VllKbXNPRFRWSWdFNi01YVdzdW5VQl9MZnh0Q3VBUlJCOExWV2VDODN6Rk8xUV9mSGptNFE?oc=5"
         }
       ],
-      "query": "trockene Augen"
+      "query": "Drogenabhängigkeit"
     },
     {
-      "id": "15cfff3d1852",
-      "title": "Trockene Augen im Winter: Diese Augentropfen empfiehlt die Stiftung Warentest - wmn.de",
-      "published": "2026-12-11T14:09:30+00:00",
-      "summary": "Trockene Augen im Winter: Diese Augentropfen empfiehlt die Stiftung Warentest&nbsp;&nbsp;wmn.de",
+      "id": "0f5d9d95c252",
+      "title": "Drogen in Kurdistan: Eine Herausforderung für die gesamte Gesellschaft - ANF News (Deutsch)",
+      "published": "2026-12-15T08:22:00+00:00",
+      "summary": "Drogen in Kurdistan: Eine Herausforderung für die gesamte Gesellschaft&nbsp;&nbsp;ANF News (Deutsch)",
       "sources": [
         {
-          "name": "wmn.de",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUVBEXzcxUmp3Y2s1NUQ4dERGTnN4WWRyMmpyYnZGMmVrVHRiOG9JVDB3dVJCNXRneUZ2alpqd0l0SU5qWUhZSTZuWFNQcDBqVTZ0c3BtUjZLa0l2VHBvMHp1QThleHpZeW1DOEduMGp4cFZad3A3WjliSnRPR3N0VFprMXRXVnRZcnBwSFdVaF9TUFdIMF9uT05vSEx5QUJIUGpKTXN0MXJleTVxUkVibklNMEtaRkpUaUdoVU5ydTZwaXBMTGd6VA?oc=5"
+          "name": "ANF News (Deutsch)",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWlRbi1FY2lscXBSMEpxX2FPTzBJcS1yUVE1T2Rmbno4X2MzZjF5STFDV2Z0YjBtLS1xSEhpSzYwU3h5ZGR1aXNpd29SZnl5LUQ2OVlGM20yc2hFZUh0UUxqcm1EZ2x6MWNUa28xdlpzNGFkU1NsV3pqLU13SW1FZWx1aWMwRWRZZF8zRVMtNWVsWFFhZ3g2WUVpUXQwbjZSRHNac3Q5VUNqajAtNVRPS2FKbDY?oc=5"
         }
       ],
-      "query": "trockene Augen"
+      "query": "Drogenabhängigkeit"
     },
     {
-      "id": "0f0e0aabf5ae",
-      "title": "Optimales Raumklima im Winter: So hoch sollte die Luftfeuchtigkeit in den Wohnräumen sein - SOL.DE",
-      "published": "2026-12-11T12:59:06+00:00",
-      "summary": "Optimales Raumklima im Winter: So hoch sollte die Luftfeuchtigkeit in den Wohnräumen sein&nbsp;&nbsp;SOL.DE",
+      "id": "dd0c3c6b17e2",
+      "title": "Ausweitung des Rehabilitationsprozesses für diejenigen, die Fehler gemacht haben. - Vietnam.vn",
+      "published": "2026-12-14T07:39:38+00:00",
+      "summary": "Ausweitung des Rehabilitationsprozesses für diejenigen, die Fehler gemacht haben.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "SOL.DE",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQakRPdXlwOUpUWGlyTWYtT2Uya2FTdFRtbDl4X1k3ZHkyS1p6V1VXZUhPQU01T1czUDY2RzZQWDd1MkNGanZkSWRTWnhYMkpKVm5aSE1pb0UyWUY5NEI1Q1FPMzdqcUtOeWVSYkJZZ1ZUQXBTWjNQZHpPT3o4LThqYlIxT3RuRUNYVzBicjJBcGJudmx3dnlrNXhXeENPeG00bFMwWGsxWFdwN0pMdmJ5MXNTUGJkdTJkU0p3QmtJSW9SOVVQQmY4MEtxalVESWM?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY0dJdFV1dlVZdk9mNTZ6VF9FSmsxam9KR1BURlB4RnV4dWVzeHdqWW5mODNBZGRKUnlUT19NeXMxVE1kcVpxN0lwTDZGNTFQTUxnemNreURLUWVHa0JQUldTcEFlNGxUaXZEU0RfZ21YWUdCLTcwci1OVnktbzJrWVR1SW5VbnpwMFNYTg?oc=5"
         }
       ],
-      "query": "trockene Augen"
+      "query": "Drogenabhängigkeit"
     },
     {
-      "id": "1154e3103ae6",
-      "title": "Glaukom: Viele Patienten fühlen sich schlecht aufgeklärt - esanum",
-      "published": "2026-12-11T06:11:06+00:00",
-      "summary": "Glaukom: Viele Patienten fühlen sich schlecht aufgeklärt&nbsp;&nbsp;esanum",
+      "id": "a903ee791a8b",
+      "title": "Nghe An eröffnet Menschen, die sich von Drogenabhängigkeit erholen, den Weg zur Rehabilitation durch die Schaffung von Lebensgrundlagen. - Vietnam.vn",
+      "published": "2026-12-13T11:34:07+00:00",
+      "summary": "Nghe An eröffnet Menschen, die sich von Drogenabhängigkeit erholen, den Weg zur Rehabilitation durch die Schaffung von Lebensgrundlagen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "esanum",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFBHRnNQd0NON2NDN0ZoYjNfUTRBSWdFREg1dkVpOUlMVG04OEZELXF2TXhMWTRENUNqX2x6VHg5eWtVX2trUGxVcFJ3b2syeVlTLVJVS0VWWGdWalJVZnRJQmo0bUhPYUx2Mld3dmhNcjN0S1QzMzdZdGlkeEhYQW9HWDhEUnpiaDhLbjh5M3hmYTg?oc=5"
         }
       ],
-      "query": "trockene Augen"
+      "query": "Drogenabhängigkeit"
     },
     {
-      "id": "1f2d934acb42",
-      "title": "Ab wie vielen Dioptrien kann man die Augen lasern? Grazer Augenarzt erklärt, worauf es ankommt - MeinBezirk.at",
-      "published": "2026-12-10T08:31:00+00:00",
-      "summary": "Ab wie vielen Dioptrien kann man die Augen lasern? Grazer Augenarzt erklärt, worauf es ankommt&nbsp;&nbsp;MeinBezirk.at",
+      "id": "e4d7142121c4",
+      "title": "Vorzugskredite „ebnen den Weg“ für Menschen, die sich von einer Sucht erholen, um ihr Leben wieder aufzubauen. - Vietnam.vn",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Vorzugskredite „ebnen den Weg“ für Menschen, die sich von einer Sucht erholen, um ihr Leben wieder aufzubauen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "MeinBezirk.at",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcFZxemtnU3FCdlJYaTQtTC1ncmd6VV9kTTlyMW1nTkdwaGNvNUxzdDNPTWlPSkxmaDNEVHh3eEYxcnlkNVNKYVcwQjh1aW1KbmMxbHZhZldZRjRBODdDbDA0OTM2MFJITUc5NGtGQV93LUJ3RHhBMVZIWFJ4ejN2YjJ1LUtoRDlaLUhjSl95NGNkbVN4VkVCdXdQTjV5V2FPZDBNTU0yS2ZWZkFWcWxDM1p4RVJRVFYtQ04yRC12eE40SlIzTnRVVzF1eXRlY0hfcVdBNkozZjhWNmU0czZHamwyemoyRVl4MzVwRnBn?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYVlNOExlc0RaYzFKMl9XTDU2SFhMcUdKR1BMdklDYUYtSVVvVG9mSG1aNlhVa2c0TFRmWmRNZEhaOGx3Z0hCZ3pWNFloVGFrWXg1bHBaaC1HOGdBZm1hV2loTlk1OWR4dGw4R3JnUUxrWnJmTl81eXp1VHFwQ1l1eWJRbmpnTHFU?oc=5"
         }
       ],
-      "query": "trockene Augen"
+      "query": "Drogenabhängigkeit"
     },
     {
-      "id": "a6291e861e9c",
-      "title": "Vorsicht vor dem Economy-Class-Syndrom: So schützt man sich auf Fernreisen vor Thrombosen - Augsburger Allgemeine",
-      "published": "2026-12-09T17:01:02+00:00",
-      "summary": "Vorsicht vor dem Economy-Class-Syndrom: So schützt man sich auf Fernreisen vor Thrombosen&nbsp;&nbsp;Augsburger Allgemeine",
+      "id": "6e75227a0595",
+      "title": "Erste Entzugsklinik in Südtirol öffnet im Frühjahr - RaiNews",
+      "published": "2026-12-11T13:38:00+00:00",
+      "summary": "Erste Entzugsklinik in Südtirol öffnet im Frühjahr&nbsp;&nbsp;RaiNews",
+      "sources": [
+        {
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORE1XSGUtbDMtOUtManJwVndLR0ZGaE9NdUtiOGp0cHhNaldOUmJ2RmVDZ2dUQldWY0NyOVloUWlTV01SNTd2UHFqYW1UTlZmLV9BQ3RqV2MweTYyRWs2YUpsRDV6RmxUTTMyb0RBMDF6b0p0aWl3alJ5WUVNMXRxeW9jdlJDY2F1aWptTlBuUmhvRTVZZFdyd1dJQnB6eGp5U0FTNDBpODRwazNKRmQ0N0pSRWZ1NVdfZ1A4TGFYUElKeXk5NF9kek9MNzEwTnFSWDZPN2VVcmxhalJzX01ZMtIB5gFBVV95cUxQQlRCRExDd3g1V1JFYUdaRnJCdVF4ak5URGJFWHAtTjkwY09pNHhxRF9qLTJaTHR0S1VLWVhiWW1VU0tIV2hxX2pjZDBpS3hrZzRncmFvemd4WlRHTmxrZ3J2bnNZX2lmNkp5TG5POVd0TEpvZVVHZFNVam82WV93Rk1JTGZSNjlzX244WWNyQ1hqQWplM0t6dnBsakFZenp0dTVFd3lNOGRPMGNDLXFTZVVLa18zck9IdjdSYjVpeDhmSDQwa2lhVklib25GcGhlV0RvWlRraW82NkZaaVZuTmh1ZWwyZw?oc=5"
+        }
+      ],
+      "query": "Drogenabhängigkeit"
+    },
+    {
+      "id": "5c81ce97dbb0",
+      "title": "Königin Letizia und Königin Sofia trafen sich zum ersten Mal seit zehn Jahren bei einem seltenen gemeinsamen Auftritt - Histoires Royales",
+      "published": "2026-12-11T13:14:07+00:00",
+      "summary": "Königin Letizia und Königin Sofia trafen sich zum ersten Mal seit zehn Jahren bei einem seltenen gemeinsamen Auftritt&nbsp;&nbsp;Histoires Royales",
+      "sources": [
+        {
+          "name": "Histoires Royales",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeWVtdDN5R1V6alZzck9Nczk5OFNRVDJiXzh5Nl81eTREaW9BNnN4UXEtc3pta2F2dzJnUDhILTV4Q3U2RW9PUUE3Q2pCQVBMcnJocXIwNGU2dUc1bm51Y2M5T2Y5cFJDZEZXd2RuVjBYZGpyTWJQLWpBcnFVNFhlTGk4WUQwbVF5TUx0RnQ5Z1E1aHJZZmlfNndxSjBGY3JoSGplM2trX0VpMVU2SzRVcFZPUTFIZll2SHdSMzdheFB2WTNNN1RVT2dzSFl0dWVlcmFqRnQ1SmxoaVpJSTgtRmhyb2ZQQQ?oc=5"
+        }
+      ],
+      "query": "Drogenabhängigkeit"
+    },
+    {
+      "id": "848d07e14896",
+      "title": "Ehemalige Lehrer in der Provinz Ha Tinh verbreiteten die Lesekultur durch das Prinzip „4 Gemeinsam“. - Vietnam.vn",
+      "published": "2026-12-10T09:39:20+00:00",
+      "summary": "Ehemalige Lehrer in der Provinz Ha Tinh verbreiteten die Lesekultur durch das Prinzip „4 Gemeinsam“.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2JrdHFwNEQ3aVpBYTVBTjlxNmsyYV9fVDZfTHUyVElObDB6dXdISVVvbGtUaTNLc28zMkZRdzZsZXY1N2xBek40NldSSWpJdTAwRFdoTEg0QmxsUk90QmdPSWUyUU5taWJzTGRoQ1BHZGl1ZTNtTHF0WFZzUkFhaXI5SzdZRTlRS2o3amJsM01zRXVG?oc=5"
+        }
+      ],
+      "query": "Drogenabhängigkeit"
+    },
+    {
+      "id": "178dbea96e00",
+      "title": "TikTok-Video nennt angebliche Drogen-Hotspots in Aichach-Friedberg – was ist da dran? - Augsburger Allgemeine",
+      "published": "2026-12-10T05:08:30+00:00",
+      "summary": "TikTok-Video nennt angebliche Drogen-Hotspots in Aichach-Friedberg – was ist da dran?&nbsp;&nbsp;Augsburger Allgemeine",
       "sources": [
         {
           "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRDNIQzlGRk5MdDVvUGJVN0hfRDdEclFHb2dHVU1oaTNCMnN5ZDRzSUJWUHIya2tBeDNCMGVhcUdoYmVzWU15M1c2cXp6azBpSVN2UzRGQTl3UHNoQzd0dlY3akdBa3YydmtTVjdsSnh1eVc0aThEOGdCdkhsUTBTcS1XR2U0elZZdElYa2dMZ19YaEZUOG9fei03aUFMbUZEcFlVeTVld29fM3FzRllpVEhlWVc2cjB0OG5kd3F4WlhpWmgtdl90VFhleG9oc1RLaEgw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNajBlQ1JqUHR5Q1NKVVBWczlpQmNtNFAycGt3WkZzbmN0NUFFeTU3aXFLeXpoWWtZbF9RYXVWd0tlRXI5dWRmXzhvcWJLdnVDLXkxTnkxOElsa1drUnBzYmYwRnNwTi05TFJSd0FIaHlwMjZ2LXZzZUZkOXpoX3dCOVlhWXlqYTZsSEgtS2ZDRGprNDFXR0xnZUpQSkJwTl9SQWJQeUtmM3liRUFYRUdEWHhpbWxlYmpGWkFsX052bDNsT0YtS3dvblVyc0gyU2hDQS13ZThmblYxeFZs?oc=5"
         }
       ],
-      "query": "venöse Thromboembolie"
+      "query": "Drogenabhängigkeit"
     },
     {
-      "id": "67021e384ece",
-      "title": "Die Behörden von Can Tho griffen umgehend bei einem 17 Monate alten Jungen mit einer seltenen Galen-Gefäßfehlbildung ein. - Vietnam.vn",
-      "published": "2026-12-09T15:50:28+00:00",
-      "summary": "Die Behörden von Can Tho griffen umgehend bei einem 17 Monate alten Jungen mit einer seltenen Galen-Gefäßfehlbildung ein.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7a96b839b1da",
+      "title": "Die Küstenwache steht weiterhin an der Seite der ethnischen und religiösen Gemeinschaften in Ha Tinh. - Vietnam.vn",
+      "published": "2026-12-16T09:48:37+00:00",
+      "summary": "Die Küstenwache steht weiterhin an der Seite der ethnischen und religiösen Gemeinschaften in Ha Tinh.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0JENEdaMFlwWjNrSGFFeVpqbDhKQlgzZlNRMUxkWC02SGZ4UXZ3c1ZfbmxQcmZBeVpCd1l0YTh2X2RjYzBPNWxhWWl6Q0FobHhtZ0RiM3Rsb1RnbGNXSXVPQndWaFBjOGltZUFidUxvQmxra19KOVkyR2RxdEdESDBTc01uMExLWW1mLUxCMjRYNG40X2xQcm9sNGhMZHFJWEduV2RWUUY3QQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHlIUEZ0LXhNZDdhOVRZVTc0NHVkLUVzanNHZ3NfOWdFY2ZHS2pTYVVnZlNIaVdfUXc2dnM0MUl4MXZIemZXQktCa0k0TVFEUkF2Y1ZLYzVETU9TZEsycnEwWlVDSWpKNVA2N3JNZTlSa1dGcFdtNmIzckpuQjgxZURZVlhFZGF3Zk8yeTZWUU9MbG1uZ2hoOVN6ZzQtR1p3TTNr?oc=5"
         }
       ],
-      "query": "zerebrovaskuläre Erkrankung"
+      "query": "Drogenmissbrauch"
     },
     {
-      "id": "3d83afb5f358",
-      "title": "Termin: Selbshilfegruppe für Erwachsene mit ADHS (OSPE e.V.) - ED-live",
-      "published": "2026-12-16T06:11:11+00:00",
-      "summary": "Termin: Selbshilfegruppe für Erwachsene mit ADHS (OSPE e.V.)&nbsp;&nbsp;ED-live",
-      "sources": [
-        {
-          "name": "ED-live",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KcWhoSVVOd25hVU9ZUHVuMXFkNExaN0FyNENfZkl3ajVKT3FUX3NRUlFDa3ZLbVdkdVpVREVBTjhTeDc5bWZVWHpjY0RzVUMwVVg2dmVmZ29TbHM?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "793c06f2fc63",
-      "title": "\"WaPo Berlin\"-Star Marie Nasemann erhielt erst mit 34 ihre ADHS-Diagnose - Joyn",
-      "published": "2026-12-16T05:29:46+00:00",
-      "summary": "\"WaPo Berlin\"-Star Marie Nasemann erhielt erst mit 34 ihre ADHS-Diagnose&nbsp;&nbsp;Joyn",
-      "sources": [
-        {
-          "name": "Joyn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnI3MWxRZms3UHhYMTUtSjRUTkY4TGtEaXRDcWRqOFV2aWpCYm5JSUJyTk1FNVg3RmhfTWxMVFptdDctYjFFTVI0bXpvRVU2TnRsaS15cHVwNF9yN0taQ0JyVnd0a2FhSVg4TjdVcDhDSGNGZ3REQjRac1dhRElaa04zamk0MDlfVmI0bGttbWdYWDdzU0hLYjhkd2ZQYWk5Rkk3VHlRR1I2Y21XRFpvcnZKM2RCdWRSbHJTQXNTeTBBN0NC?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "2ecf8c74d20e",
-      "title": "Vorschau: aktiv und gesund • Medfluencer / Rheumatoide Arthritis / Was ist Glück? / ADHS bei Erwachsenen - ARD Mediathek",
-      "published": "2026-12-16T03:39:35+00:00",
-      "summary": "Vorschau: aktiv und gesund • Medfluencer / Rheumatoide Arthritis / Was ist Glück? / ADHS bei Erwachsenen&nbsp;&nbsp;ARD Mediathek",
-      "sources": [
-        {
-          "name": "ARD Mediathek",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "9e2b9fee970f",
-      "title": "Missbrauch von „Lernmedikamenten“ unterbinden: Strengere Kriterien für ADHD-Verschreibungen - 재경일보",
-      "published": "2026-12-16T03:20:28+00:00",
-      "summary": "Missbrauch von „Lernmedikamenten“ unterbinden: Strengere Kriterien für ADHD-Verschreibungen&nbsp;&nbsp;재경일보",
-      "sources": [
-        {
-          "name": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nMnJXOVBxTnJEQ1hraHBxRU90WG5UcExOUjRSM1RRdWJtOG1qdGxCMHg0TzhQTE45ZklrUGlJMUhzYnliZWJ1bEdOLXJPSUdTS3V6V2FKVFA2NHhNR1N5Rg?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "fdfb5b7ea01d",
-      "title": "Drastischer Anstieg bei Verschreibungen von Medikamenten gegen ADHS bei Erwachsenen: Zahl der Patienten zwischen 40 und 49 Jahren in zwei Jahren um rund 50 Prozent gestiegen - 재경일보",
-      "published": "2026-12-15T22:15:00+00:00",
-      "summary": "Drastischer Anstieg bei Verschreibungen von Medikamenten gegen ADHS bei Erwachsenen: Zahl der Patienten zwischen 40 und 49 Jahren in zwei Jahren um rund 50 Prozent gestiegen&nbsp;&nbsp;재경일보",
-      "sources": [
-        {
-          "name": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkbWpwdUNjY1gtNDU5Y1R4WVpDSlF0Zk5tZGw3OGhrZkpvaFNweGV4RzBMdXU5SUZBN1NHTU83MFkxQTI1WjdMOTREOWlqeGFlcDJ2UnVXYVo0VWdlT0RDOA?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "e2af32a38dee",
-      "title": "ADHS schmälert Bildungsvorsprung selbst bei Kindern reicher Eltern - Yahoo Nachrichten",
-      "published": "2026-12-15T14:46:26+00:00",
-      "summary": "ADHS schmälert Bildungsvorsprung selbst bei Kindern reicher Eltern&nbsp;&nbsp;Yahoo Nachrichten",
-      "sources": [
-        {
-          "name": "Yahoo Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNU0zODQxQV9xeVF6UDhGNFM2OW5uNmUtTFhHMFhYV3RmeHItUFlqVHA3SkdqdHhyUVBKTzdOZFFVc05mYUtGMVNsalRxdEJFc19tNndkUlAwMzFBZ0FiWjcwalpXNnZsZ3pGc2V0NkRUUUc4cERaeUg3Z2VZZDVaTTdIWnAzbndfdWtfVEp3SmpKTVpBZnBKTlF2Q3lZY2hRVlE?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "023a9f19a41b",
-      "title": "ADHS in der Beziehung: Warum kann mein Partner nicht normal mit mir reden? - STERN.de",
-      "published": "2026-12-15T10:22:00+00:00",
-      "summary": "ADHS in der Beziehung: Warum kann mein Partner nicht normal mit mir reden?&nbsp;&nbsp;STERN.de",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFQwWnNTalRnY2s2SHYtUkRXS0M0UlZ1MHViQVdobkdrUjg3YzNLMUxVOEJrTXRBblVrZzRvUG1CeFI2MFNsMHFieDRwZkpSbnA2QmpvNEY1bFJxZ1Y4YVZvcXVXN1FPcFdWTXpwam9PbkZpM09IcTN1NTBVaUF4Ynh1SmdTTkhUMUFQZ25ZanN0eUNTQzl6Q2JoM1c1aWRxcUtRM3J2R3lKOU5BV3RpMnR3?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "bb717425de0b",
-      "title": "Drei Gründer wollen den Alltag mit ADHS erleichtern - StartupValley",
-      "published": "2026-12-15T08:00:16+00:00",
-      "summary": "Drei Gründer wollen den Alltag mit ADHS erleichtern&nbsp;&nbsp;StartupValley",
-      "sources": [
-        {
-          "name": "StartupValley",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03cXU0OHdCVmlCUE1vcGxKcVAwZHlQRGNNdDlWMlBXY1hNaHNVdGg1b3lGOXA0RFZ1X3N2cXo2RUJmSUhZS0FURFNkQ2Y0V1M2U0dNdXFsY0h3LWNudzZ6b0ln?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "a33a582b1f6b",
-      "title": "Immer mehr ADHS-Medikamente: Besonders starke Zunahme bei erwachsenen Frauen - EU-Schwerbehinderung",
-      "published": "2026-12-15T02:10:00+00:00",
-      "summary": "Immer mehr ADHS-Medikamente: Besonders starke Zunahme bei erwachsenen Frauen&nbsp;&nbsp;EU-Schwerbehinderung",
-      "sources": [
-        {
-          "name": "EU-Schwerbehinderung",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVUFHc0pkNlJMY3h6WGhkYl85WTU2ZHJfaUZucXY5SEs4QjF6emhPN3ZTWHF3bGp1YUFJQ0pFbGVHLWVzd0hFSlZCZHNzLWJJMUZlazBMdXJ0WG5yek5mQ0hEZHFoSjQ5cHJkS044VnFyemtsSVdDX2ZoYlUwdlpIVjJBbUdjdDQ5MU5QS3hVUTA1dDlMeGp2QWV2bU82LXVQZGZncmpSYWsyMGs1WmJkQ0dQLVI0VW5RbmxXVXNjX3g3Y2VXdF9QMlVuMzdrRTZ2b18xRVZZcw?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "f09aa459cd8a",
-      "title": "ADHS-Medikamente: Verordnungen verdoppelt - Apotheke Adhoc",
-      "published": "2026-12-14T14:28:48+00:00",
-      "summary": "ADHS-Medikamente: Verordnungen verdoppelt&nbsp;&nbsp;Apotheke Adhoc",
-      "sources": [
-        {
-          "name": "Apotheke Adhoc",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFpXd0pHRnQtTlowQ2VGZ2kwQ0JnU2NGcWtPZlAxLWZNRGd0VXVOLUtzMl9Kd2hqMXA4LXJwWHlZUGh0N2xrZHZrVUowR3g5SXpHcFFHRGVSWTY2ZXlwcFpxUVRXcThoUGNsaUNPYUFjRmhqN182bXRyUmFWQ0pOZW1RWDQzMkdaSFVUa1cwWmNpZjFDUUtsbU0tdk9BV0tncUE?oc=5"
-        }
-      ],
-      "query": "ADHS"
-    },
-    {
-      "id": "40b71738a3f9",
-      "title": "Immix Biopharma meldet 89 % Komplettremission in CAR-T-Studie zu Amyloidose - Investing.com",
-      "published": "2026-12-14T17:42:00+00:00",
-      "summary": "Immix Biopharma meldet 89 % Komplettremission in CAR-T-Studie zu Amyloidose&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeEtMX0d4ejVudWNyNk9oTjgxRERiRTN1ZzAxN0J4U3hYZmt6ZHE5UWhaZXVRTjRkcndvb1hjTmtFTkx0eFRXTUNLNkhKNDE1Mm9lVllCbzNFeWVEMmZJT1pZNlhTRTBaUl9JLTd4TEZ5V3NzTi1WdlFpQXdLYmtocjNBU2ZPMzRCNmxKdWlXcVJVYlkyWjdFdk4yYkhFZUNsUEFqX2hqekp6dGlxNm9NLUlUNG1hQzdyU2F5d2J0a20wNWtURzVF?oc=5"
-        }
-      ],
-      "query": "AL-Amyloidose"
-    },
-    {
-      "id": "f0ec2bef9d24",
-      "title": "Pack Rat: Krimiserie mit Eric McCormack bei Acorn TV - mit Episodenguide zur Serie - Serienjunkies",
-      "published": "2026-12-14T22:04:55+00:00",
-      "summary": "Pack Rat: Krimiserie mit Eric McCormack bei Acorn TV - mit Episodenguide zur Serie&nbsp;&nbsp;Serienjunkies",
-      "sources": [
-        {
-          "name": "Serienjunkies",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00ZXRyMUplZnoxc2haUGdkcGIydmdWT281T2gyQjJoc2xPSEljbmF3RUhMUWhBbktDel90RzlEcXI1YjNrRHl3NWpjRXVPQlU?oc=5"
-        }
-      ],
-      "query": "Agoraphobie"
-    },
-    {
-      "id": "268ee8c6eafd",
-      "title": "4 Schritte zu einer umfassenden Akne-Hautpflege mit den Kosmetikexperten von Trioderma. - Vietnam.vn",
-      "published": "2026-12-15T13:30:48+00:00",
-      "summary": "4 Schritte zu einer umfassenden Akne-Hautpflege mit den Kosmetikexperten von Trioderma.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e3d8b5e25270",
+      "title": "An Giang errichtet einen „Schutzschild“ gegen Drogenmissbrauch an Schulen. - Vietnam.vn",
+      "published": "2026-12-16T09:02:53+00:00",
+      "summary": "An Giang errichtet einen „Schutzschild“ gegen Drogenmissbrauch an Schulen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlZraWdQRnNxMDhkczdNSG9sWWcwcGtud0tBc0pYWmVYMVhBc1I2eURWelRFWFVSb3NWTUNHUV9RMndPZEoyNDAzUC1hMk9tUTdvQVVtbWlzTkgtdDkwV2Y4MEV3bzVreDhfT0xpWEZwZFpSaExYQTR2blBGSFZRaUxGWVhwNXBtODd1T0h2SE5BLTUyM2w3Q0I1ZVZrdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX3V1cE1oQVVZYUhBM3pmdGRYWUNYT2xhOE8xWkxwcmJnTm5jNGZJd0F5MUo2YjhnRTFNbnlIcDlpWE9MMGdfMXYxYi1US3dMOHVDaHRNZnNldHBWVVZYYTE5OFBqdFNUTWM0aTRiaF9yaTlJelV5THNXc2NhMzR0U2J3XzZIc0lGaVhTUlVBWFg?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "Drogenmissbrauch"
     },
     {
-      "id": "48127763b979",
-      "title": "Sonoma Pharmaceuticals-Aktie: Gewaltiger Sprung voraus? - sharedeals.de",
-      "published": "2026-12-14T12:07:13+00:00",
-      "summary": "Sonoma Pharmaceuticals-Aktie: Gewaltiger Sprung voraus?&nbsp;&nbsp;sharedeals.de",
-      "sources": [
-        {
-          "name": "sharedeals.de",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQVVWU2VDOFNCWTFiS294VFBXajBWT0VpWUEtUWMxcG01ZmRFWkVreTlSTVJZc2hXWmVnLUtVVDk5bkhzM3d6ZlFfa1NkclVKUU5nbHl2VndYSXF4ejBRTTA5cDlqYThORFZERVMtTl96aXFhOElRZy01YzRtVmtQMjRqUWVhQ0k?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "c5e9f41e4896",
-      "title": "Zendaya: Das ist das Geheimnis hinter jedem ihrer Wow-Auftritte - GALA.de",
-      "published": "2026-12-12T17:30:00+00:00",
-      "summary": "Zendaya: Das ist das Geheimnis hinter jedem ihrer Wow-Auftritte&nbsp;&nbsp;GALA.de",
-      "sources": [
-        {
-          "name": "GALA.de",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNXgtTjNyaTE0OTJWdXNuU0NjQ0tQai1tWHhOMEZsZk1uZlJWbFFWUWhINUZuRFE3Y0JFYzFLM1VkY2pRcU5DeG1KVlkzbG0yX2hhbjVQMjhWZ2pEYXoxM29zWWkyNWUxYVkzalFyZXl6SV9fQm9lX0VfbmxsS3liZ2Q4R3Z1VHhaN2xpOUxDT05jZ05ncFR4NWo3YmFnemJ2TkRZN0w1VW1zZjBTSmgxbzd1RllISklBeUtXMnE4QW9LVFNROWxEZEtJRWM?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "fec55dc209e2",
-      "title": "Neue Studie: Kurze Videos schwächen Selbstkontrolle und Gehirnleistung - Kurdistan TV",
-      "published": "2026-12-11T13:49:54+00:00",
-      "summary": "Neue Studie: Kurze Videos schwächen Selbstkontrolle und Gehirnleistung&nbsp;&nbsp;Kurdistan TV",
-      "sources": [
-        {
-          "name": "Kurdistan TV",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxNzlQRmJVOFd1RXRpTTNJMW82aENmajVoWHFZWkZkWFBXZndzYm9wcHVzMFNONHlXWFFLdVozbnhRWDJfeVBRU2l2WlVHSldCaUVpVkJTVi1jTC0tZ25ZdFNiXzVSdw?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "d837f93acc4b",
-      "title": "Als das Mädchen eine Freundin wegen eines Furunkels zum Arzt begleitete, entdeckte sie überrascht ungewöhnliche Anzeichen auf ihrer eigenen Haut. - Vietnam.vn",
-      "published": "2026-12-11T12:49:47+00:00",
-      "summary": "Als das Mädchen eine Freundin wegen eines Furunkels zum Arzt begleitete, entdeckte sie überrascht ungewöhnliche Anzeichen auf ihrer eigenen Haut.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8110907e1725",
+      "title": "Vietnamesische Küstenwache: Gemeinsam einen „Schutzschild“ gegen Drogenmissbrauch an Schulen errichten. - Vietnam.vn",
+      "published": "2026-12-16T00:16:23+00:00",
+      "summary": "Vietnamesische Küstenwache: Gemeinsam einen „Schutzschild“ gegen Drogenmissbrauch an Schulen errichten.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnhja2lhYl8yRnNVVkM2Z1RWSjVKY3U1bmJscXNNTk5hUE1GR1d1YzREY0oweHFNNjFrYXhEQTZZUXAyd29mVDBlX3lab3JZS0hlRWtRWC0tbDg0SkpPOXNCVEh6aXhoeWxVOUl3QXFFTlRmTVJKMkNqUmpVZGptM2R1RkUwSTJ0VENQdlRSNWpVYVVhSWxlMllCT2o5VEN4a2dzZDZoQWM0SWJfazY3LW5CaDM0T0FFNm40?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcUFTNWk5REVIbkR6N2hCNzRna2NDWUtPTk9nXzRBckpyTWRMNFBwQ2REeHcyZW43d25yYkVWNFVKT0lJRVcydnRkZE9SMlFuQmU1RVp0RUFYY1g3dVNGUEk0YWdmU05ucGJBSmtielRqWUlFemZ3WlBsTnQ3Y25xTkdpYjZqbE5tYy0zeGpiTktsbDYyYzhGOE51SHEzN1ZVZHk3R0lLVQ?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "Drogenmissbrauch"
     },
     {
-      "id": "cfd1c5633fac",
-      "title": "Das ist die beste Lichtmaske für schönere Haut - BILD",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "Das ist die beste Lichtmaske für schönere Haut&nbsp;&nbsp;BILD",
+      "id": "24ee4ec24391",
+      "title": "Stärkung der Kommunikation über Rechtshilfe im Bereich Drogenprävention und -bekämpfung für junge Menschen. - Vietnam.vn",
+      "published": "2026-12-15T13:31:15+00:00",
+      "summary": "Stärkung der Kommunikation über Rechtshilfe im Bereich Drogenprävention und -bekämpfung für junge Menschen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVN3VkliekJCdFFYVGlrdzEyek04NERsMGhrbXZYcmQ5Y1NKY0dvdnBKLTBBa0JXR1MyX19hdDYyeHhEY0xoYWtPSU43X3YyUlpzVnh2UjMzLVB6ejhlZ19LS2ZkT3phRXJBOXlhTnc0b2xURkZFMk9xV3ZQZTZTUEhldUhIcHI4eU12R0RlTVpLRS1xYVhOTXBfQTh1YjZVU01qV2s5Y3hLdjNmR05qMU1Kbw?oc=5"
+        }
+      ],
+      "query": "Drogenmissbrauch"
+    },
+    {
+      "id": "1e784b4d722a",
+      "title": "Drogenhandel frühzeitig verhindern, Frieden in allen Gebieten von Nghe An aufrechterhalten. - Vietnam.vn",
+      "published": "2026-12-15T11:33:28+00:00",
+      "summary": "Drogenhandel frühzeitig verhindern, Frieden in allen Gebieten von Nghe An aufrechterhalten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWdXVFJoOXpSbTBYVVR1ek9ieFZwYzJyclpHRWR3TjVhQzYtMGg2LUVDNVhSajVlNWY3X1VnaTFJREpoWExOV0FWN0UwVDRyYXR2cTFkal8zNnIyUDY1c2FRRGl4S1JIWnFmeldRamN5SFB3N3hYLVN0X2NMQWViSGFoalFnRVk?oc=5"
+        }
+      ],
+      "query": "Drogenmissbrauch"
+    },
+    {
+      "id": "6cbe3ef98eae",
+      "title": "Die Kommune O Lam beugt Drogenmissbrauch proaktiv vor und bekämpft ihn. - Vietnam.vn",
+      "published": "2026-12-15T05:08:53+00:00",
+      "summary": "Die Kommune O Lam beugt Drogenmissbrauch proaktiv vor und bekämpft ihn.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVTVZeXdQNHlkSXJGYW8zaTFvLXE4dUtSdUNTWjNlcFZFZ0RWa1pOTnJub1hsSEZ3WFA3N09FMjEzTDFxeTRZMHMxTWVJMklFSDJVLVB0aFA5eGQwRzdveDNXNDRMeGdrTVZWSG1HNEkxNjhzY1d6Y0RCNkdqMkVJRmRR?oc=5"
+        }
+      ],
+      "query": "Drogenmissbrauch"
+    },
+    {
+      "id": "3610ebe7d73c",
+      "title": "Viele Lösungsansätze zur Prävention von Drogenmissbrauch. - Vietnam.vn",
+      "published": "2026-12-15T03:35:49+00:00",
+      "summary": "Viele Lösungsansätze zur Prävention von Drogenmissbrauch.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xUVc1eVJZR2pfX1dDbnowNl9BRXpKV3dKamgxLV9sRGxDa2VRaDhQV1p4bTl4aTRMTm5tX2otOThodnNQREtaOWwzUXd0ZkJmaE53ZGkwaTV5RjN4dXY3UXJmbEpReFgxLVE?oc=5"
+        }
+      ],
+      "query": "Drogenmissbrauch"
+    },
+    {
+      "id": "144cb4e2e7fc",
+      "title": "Den Schülern Fähigkeiten vermitteln, um das Eindringen von Drogen in Schulen zu verhindern. - Vietnam.vn",
+      "published": "2026-12-14T16:22:43+00:00",
+      "summary": "Den Schülern Fähigkeiten vermitteln, um das Eindringen von Drogen in Schulen zu verhindern.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaEZtUkNqRnh3anFkT0Mta2ZWbkFLeHBEVzlkdkdURU1rRWdJQ01UOUZ0aGd5bXMyVEpPbkNpT2tiNEY4M1dIUjhDa1FueTBDbW1UVEVWb1FZT0hBLVEtLTRWMW0tWk5NSkpKdFMzR3VRNDZkalZpbHZfVTE5UEFlZHlWSEoyZjQ?oc=5"
+        }
+      ],
+      "query": "Drogenmissbrauch"
+    },
+    {
+      "id": "f1e43da4195f",
+      "title": "Drogenprävention in Schulen – Aufbau eines „Schutzschildes“ gegen das Bewusstsein. - Vietnam.vn",
+      "published": "2026-12-14T12:20:09+00:00",
+      "summary": "Drogenprävention in Schulen – Aufbau eines „Schutzschildes“ gegen das Bewusstsein.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUZTTURMTzNMbzVoVHF3VlNZdTA0eTVzNmM3c1FPbjZYbUJzZERQRXhYbndoMHJfdWVWMzJoRm14NF81QlhDS2R6WVJhcFJyMDJPRXpGS3czTm15akkxNUtMVWZMOVFaVTNaZ2lubUJwYUV2MUZWRHZYc09pc0I2cjZZVGp6cjNaSnAxT3c4U09ONDcw?oc=5"
+        }
+      ],
+      "query": "Drogenmissbrauch"
+    },
+    {
+      "id": "70ac274b0b32",
+      "title": "An Giang Jugendliche schließen sich zusammen, um Drogenmissbrauch an Schulen zu bekämpfen. - Vietnam.vn",
+      "published": "2026-12-14T04:03:17+00:00",
+      "summary": "An Giang Jugendliche schließen sich zusammen, um Drogenmissbrauch an Schulen zu bekämpfen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0JFeEFXUHF3cmxYOWl4dklaNmVwRktzeDlwTEwzVTEtMGMySURFejI0MlRIdUl5eXJrVEhiUUMySHpuUmxLSVFUX0UzdlRmbmJKcE5tMWZPd0owZzVNcEdiTEQxX0RDYWpINm1Xa3lzR2VnYW01Ql9YQW0yZ010QXhxZDR0SWhf?oc=5"
+        }
+      ],
+      "query": "Drogenmissbrauch"
+    },
+    {
+      "id": "bbcf694c4000",
+      "title": "Dave Mustaine will das Megadeth-Aus noch abwenden - Metal Hammer",
+      "published": "2026-12-11T11:04:33+00:00",
+      "summary": "Dave Mustaine will das Megadeth-Aus noch abwenden&nbsp;&nbsp;Metal Hammer",
+      "sources": [
+        {
+          "name": "Metal Hammer",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRG1wY3RRYURIblZZZ3BaR19lRWhUckZ0c2pmZFJKLTVoM2xhRi12X1R5OHktTEpXQ3lDYXhXQXg5bmp5eTRTdTdkOUQ0dUI3ZFExNUNsOVZjSkd4aFZqV3FJSmo1aHBnQmZKMHh1QnNwV01xbzRKV0ZzelhvNXpRZG5rQVl6VVk?oc=5"
+        }
+      ],
+      "query": "Dupuytren-Kontraktur"
+    },
+    {
+      "id": "db5a0ce7e9e1",
+      "title": "Warum sind Melatonin-Gummibärchen für Kinder gefährlich, Professor Lücke? - Ärzte Zeitung",
+      "published": "2026-12-15T11:27:49+00:00",
+      "summary": "Warum sind Melatonin-Gummibärchen für Kinder gefährlich, Professor Lücke?&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLXVfQ19LeE13YkJWZ0VScUQyY0c4QmNsaVhoUEpwR3I3Y1pPaGVtQUxfdUZTMWE1VG5YZmo2cjRkaHdsYUZOblRGY0VCSF9QWnlEenB3azQtSWRycUFiU3JnNTdhVUp2WDFUeEl3eGlaNExtWU5NYkpOMDlmamxpYW42S3ZlMkxlTGlKWUxTSDNQcDZUMnk3YkNXSlE5UUZYRjJyTjhhZGZ3MFJYdUNzTUZqU3Rlb1FhdEt3aDI0UXFRUXc?oc=5"
+        }
+      ],
+      "query": "Ein- und Durchschlafstörungen"
+    },
+    {
+      "id": "a84e03c5c1a0",
+      "title": "Warnung vor Schlafwandel-Episoden, die durch Stress ausgelöst werden und selbstverletzend sein können. - Vietnam.vn",
+      "published": "2026-12-14T12:11:22+00:00",
+      "summary": "Warnung vor Schlafwandel-Episoden, die durch Stress ausgelöst werden und selbstverletzend sein können.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNajNCQkJIdW5fY1pZS3ZpYURCbXJVVEc2dERlMU11b3JMT1hDS2JZRkFScThSVmI2YzhkcGljWDQ0MUNja3dERmZHR3dJTnhUUkJ4NTFQaXVjWS1KTFVILTBKa1lLeV9ldF9EYUFsT0ZZVEdGZnhsQlZzbTVpY0d0bmRfeTNaUHdJMmw4MndOWmhPZWxmOHF4eEtSYmhWMkk?oc=5"
+        }
+      ],
+      "query": "Ein- und Durchschlafstörungen"
+    },
+    {
+      "id": "4ecbaf25adb5",
+      "title": "Die Frau litt unter lang anhaltender Schlaflosigkeit und erlebte wiederholt Episoden von Schlafwandeln. - Vietnam.vn",
+      "published": "2026-12-14T10:41:15+00:00",
+      "summary": "Die Frau litt unter lang anhaltender Schlaflosigkeit und erlebte wiederholt Episoden von Schlafwandeln.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFNKQXFFdzVjWER5WF9qT1NLRHBhaW9Eajdjc0dKYUdpc2kzOEZrdk8waW4tNkZpaWNNeV91TDN6d3B3ZlJZR0wtXzkyNUdTWUNoN29fOVpFM0V3WDFNZ1RlSC03Z1Y3Q25leHhTQklsaUhZY1FPUEw4MkVUZERCYmxKZ1M4aEU?oc=5"
+        }
+      ],
+      "query": "Ein- und Durchschlafstörungen"
+    },
+    {
+      "id": "bf47269780e3",
+      "title": "Schlaf – die Grundlage für Gesundheit und Lebensqualität. - Vietnam.vn",
+      "published": "2026-12-13T11:34:49+00:00",
+      "summary": "Schlaf – die Grundlage für Gesundheit und Lebensqualität.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkJDVEpFVEhqakx6QlBIeUhQYjlZWTBHYjd0d0ZlZW1SYVJMQnBUUTdoUUVXM0VybHNucXhzOTVDWl9BSVVEbXMtZFBjc2oxMXc3akNiYTcxRnk3SlA5ZklibzR3bUNxSmp3LTJ1d0FFMEE4a1o4c0F3YVYzRnNkaA?oc=5"
+        }
+      ],
+      "query": "Ein- und Durchschlafstörungen"
+    },
+    {
+      "id": "4fb5456746fb",
+      "title": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie - medonline",
+      "published": "2026-12-10T15:25:00+00:00",
+      "summary": "Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie&nbsp;&nbsp;medonline",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5"
+        }
+      ],
+      "query": "Ein- und Durchschlafstörungen"
+    },
+    {
+      "id": "d098473096e7",
+      "title": "Habe ich eine Winterdepression? Experte aus OWL erklärt Symptome, Ursachen & Hilfe - Neue Westfälische",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "Habe ich eine Winterdepression? Experte aus OWL erklärt Symptome, Ursachen & Hilfe&nbsp;&nbsp;Neue Westfälische",
+      "sources": [
+        {
+          "name": "Neue Westfälische",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQajFBcWY3QjI2ZWdsdHc2VEFmcHRJbWIyOWpzUjQwLWdUUWRDdFpXYm1oNEE2R3lDU2twTm1XU1dwYUwzd3lKTWlud3BuVDdIOFlHalFHQ2FkTTdtLXl5Zy1BUEZBMTZ4ZURaSkw1TjZxNmFYc3E0VTduVG1qTFJMQ1RHRkdVaTlRdlNSUC03N1pOaG9ZN2pSNXBYSXVoUER5S3Z1MWNiMWptOGRaclh3dHlQaklFclo4Snd3SUc0aVpydFFmWjRPOC0wQUdTNVZDREtDUzk2MUdKQllYRzNhaEVHVVZ4eTQ?oc=5"
+        }
+      ],
+      "query": "Ein- und Durchschlafstörungen"
+    },
+    {
+      "id": "4bad22f11653",
+      "title": "Schadensminimierung oder neues Geschäftsmodell? - medonline",
+      "published": "2026-12-09T14:31:40+00:00",
+      "summary": "Schadensminimierung oder neues Geschäftsmodell?&nbsp;&nbsp;medonline",
+      "sources": [
+        {
+          "name": "medonline",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXo5eHgxaGtyeUNzaWEyV3JfM1BCRHhnV3RvcmpPbFhjT0FKUXpHdjhkMVFKYkNfMmVoZzdkdC1LX3gtQXFJV3QtU3ZFX3dDbTI3eHFlT0RsYmdYYm03ZHdfeWFZVXl4dVQ2UjdvRmg2a1I4TlNGWWl4T2ZpMUd2RFNXb2JKMnhQRnJxaTZvQkI3c2swd1JROHVKNEtmeTBFUGc?oc=5"
+        }
+      ],
+      "query": "Ein- und Durchschlafstörungen"
+    },
+    {
+      "id": "56ae21bd6a17",
+      "title": "Landkreis Harburg: Grippewelle steht noch bevor – Impfen und Vorbeugen schützt - Lüne-Blog",
+      "published": "2026-12-16T09:02:00+00:00",
+      "summary": "Landkreis Harburg: Grippewelle steht noch bevor – Impfen und Vorbeugen schützt&nbsp;&nbsp;Lüne-Blog",
+      "sources": [
+        {
+          "name": "Lüne-Blog",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kUDdlQk8yYXFDMTFEaklEeDViUnBBSzVPa2d2RjIyWUFvTXUwdW5lblNhclA5blBoVVhhaXZCM0JQLVc4ZlkxdlJhdjNoaEVBMGR0RG5Ub2lsd2xxUW1EZVJRZ3BNVGVNLWxKbl9kUV9ZOGNLLVotRGNrcXpXZw?oc=5"
+        }
+      ],
+      "query": "Erkältung"
+    },
+    {
+      "id": "7015cd8f9660",
+      "title": "Richtig schnäuzen bei Erkältung: So schützt du Nebenhöhlen und Ohren - upday News",
+      "published": "2026-12-16T07:58:37+00:00",
+      "summary": "Richtig schnäuzen bei Erkältung: So schützt du Nebenhöhlen und Ohren&nbsp;&nbsp;upday News",
+      "sources": [
+        {
+          "name": "upday News",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFd0cm5DUUQ2TEZRR0dNTG9CZlBJczliNDM4SmFJcC1NNjQ5czFUbFM2dnB2OFEtTUY3ODNZQ3ZGZWZJRVBtOEtYZFlVU1FLR0dqVldnRjFpb1dWaE92TkYtbGFkTTJvbzlsdnVIbW42d0xaTGNMSWJ2V1JhX3dYZi1LMHRYV1JSX2JFQ09ZQUU5NzhkcmhoZm5wY1lWMlBTY1E?oc=5"
+        }
+      ],
+      "query": "Erkältung"
+    },
+    {
+      "id": "47802889d947",
+      "title": "Die saisonale Grippe ist nicht einfach nur eine gewöhnliche Erkältung. - Vietnam.vn",
+      "published": "2026-12-15T14:19:43+00:00",
+      "summary": "Die saisonale Grippe ist nicht einfach nur eine gewöhnliche Erkältung.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IejRyc3hnVUZOY2FTZjF2UlFPU2puV1RkQWhSeTdWTVcwN2VnVGM0T09MV1JzM2RoY1h2amtrZmxjYk84dmdGVjRLNWMyV2I0ZUttVWx0eDB0SVE5aE1SRGVZR1pUTjQ?oc=5"
+        }
+      ],
+      "query": "Erkältung"
+    },
+    {
+      "id": "044e3c12870b",
+      "title": "ANZEIGE: Neue Studie: Erkältungsviren lassen sich weggurgeln! - BILD",
+      "published": "2026-12-15T10:23:53+00:00",
+      "summary": "ANZEIGE: Neue Studie: Erkältungsviren lassen sich weggurgeln!&nbsp;&nbsp;BILD",
       "sources": [
         {
           "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uTEdpNm5KcE8taFZyNjVoanFRT1ZtSTdfUVlnYnk2YWxSVklJb0ZvbEdMR0VoZjB1Tk1tNjVDeEVUS1Z6ZXl6VF9iVzFUbUtaZWpvUVNvcUtPb1JqalpxenMwd1pYTG94Wmt5a0JSYw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb2RWNDd2M3E0a1ZwVVQxZVpXRTJ2dG1TTUZaaHdvNWZsaHFKLTFJQ0oxUU5HRDBhNDFIWEhDZEUxaUJyNElUSjhhVU9zUjVBR3FXa3hEMWREc3oxUWd3Z3FTVzNKTFllSUh5U1BNSHZuSWF1elhRMVMtQmlVYmpZUUhEcmZ3WGZXX0JEUDRITnhoY01FRlFUMmZOME1YT0VuZ3F2ejYtQ3VJdTVzZXAxb3c0c1FQZFF1bDFHSkVpV0U?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "Erkältung"
     },
     {
-      "id": "03c4c019ac20",
-      "title": "Das Geheimnis von hartnäckigem, wiederkehrendem Ekzem und Psoriasis entschlüsseln. - Vietnam.vn",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "Das Geheimnis von hartnäckigem, wiederkehrendem Ekzem und Psoriasis entschlüsseln.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5839bb3ae210",
+      "title": "Grippewelle im Landkreis Harburg beginnt – Gesundheitsamt rät zur Impfung - seevetal-aktuell.de",
+      "published": "2026-12-15T07:25:00+00:00",
+      "summary": "Grippewelle im Landkreis Harburg beginnt – Gesundheitsamt rät zur Impfung&nbsp;&nbsp;seevetal-aktuell.de",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTzhCbUpXRGhQMTk2VFRvNlBmRWw5TjRwa3poT0p0MGNLTVlOMlFYQVQwR2EwVE9HWlVaZm80U3AxOVBLR0VvU0J4QnV0ajdRNUdfWlQ3Q3BFTHVYbFRzQ2VxeWtWX1dCbHVsUnBkNVJUTktsSUZ4TmtiY2NuMndENQ?oc=5"
+          "name": "seevetal-aktuell.de",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTjlidE1WV1ZWVC1fcTkxeUREZmROemJNNUczUHFvLVpqVm5wTXVwbWpNeC0tQ2R1R3dkUkx1X2x6LWNuaUQwckw4SDdjN1NUa2cxNFBhaWd0MmtyVDlxTUI5UXZ4YnJyWkE4Qmx2VENvMlJ6Z005ZWdVMGtUSnR0eWN2WGxQNG10LXRTbjVmMlRoOGpsNlNuMGZNOGxub1BjZUpLTjYxZU94cTQyRUtlMTdR?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "Erkältung"
     },
     {
-      "id": "5727702f5d27",
-      "title": "LED-Maske bei Aldi Süd zum Preis von 49,99 Euro im Angebot - CHIP",
-      "published": "2026-12-10T06:02:00+00:00",
-      "summary": "LED-Maske bei Aldi Süd zum Preis von 49,99 Euro im Angebot&nbsp;&nbsp;CHIP",
+      "id": "aa4fe4b0288c",
+      "title": "Erkältung und Grippe werden durch Viren verursacht, betonen NHS und WHO - upday News",
+      "published": "2026-12-15T05:19:14+00:00",
+      "summary": "Erkältung und Grippe werden durch Viren verursacht, betonen NHS und WHO&nbsp;&nbsp;upday News",
       "sources": [
         {
-          "name": "CHIP",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeVVEdkFiU283S25LQWxvZkxKVHJ6LVVUTXBLdWc2VWFRelV0MUcxTGlvc1dITU5WS3NSRG14Vk9HOXZiS3lWRVY2Wkxfb25VajZwYTRRaWJsb01yekRwWFFtNWZyV094WkpUYUFlNktrcHYwdDMwaERFX29sSWRGeEZ1QlpVV1pxMjNvQkEyeEZ0RFc3cWRYUGNrQk5lR0V5QnNmT3pxSzJvRGduLXJMQnE5OTZyVVRKY2QxVldtTWF0dDFtNXpBcDlpcHFlSGE3eFpCdjF5bw?oc=5"
+          "name": "upday News",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNnJuQzVrUzZKV2g0VE5TNFZNVFpUSXVSRmNvSGhiRC1JU0VmR2pXdng0Y2xzdy1kZFo5aU9pejlTajlNUFVfZVpMeDJjOHJXZTJadmp4alcxdVlmZzlrdjNwTmtQNG40LVZMbTFYZk1XUHhheWNTNERLaVBQdFZjSlQ2N3pSd2pETzYzSGp4My1yc1RIWVV5X0VzeXFFSU8waTBKWmVR?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "Erkältung"
+    },
+    {
+      "id": "685a8dd6ea62",
+      "title": "Folge 265: Was hilft gegen hartnäckigen Husten? - RTL+",
+      "published": "2026-12-15T01:18:59+00:00",
+      "summary": "Folge 265: Was hilft gegen hartnäckigen Husten?&nbsp;&nbsp;RTL+",
+      "sources": [
+        {
+          "name": "RTL+",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHB5NWRFRlFPMVNzOFFQYlFlTENTdm52dG9OREYwZ0NnYkdYZk42YzBUUHZrOEVGMXRfSGhsU3RNcjkxcGNqRGEtNkFFT0x1OGlTREFxNmhIaVJULTZEb1hZYW4wRjNtVF92alljeUZWODNMa3ZQbnJobXdWQjFZTm9ZZDMyOUFNV0hTd0dmRkZqYVRCTlBncVZLeXIzOHAxN1d0a01KVTh2VThIam44VQ?oc=5"
+        }
+      ],
+      "query": "Erkältung"
+    },
+    {
+      "id": "fc9552669c70",
+      "title": "Jakob Dusek kämpft sich trotz Erkältung auf Weltcup-Rang vier - NÖN.at - Niederösterreichische Nachrichten",
+      "published": "2026-12-14T13:00:00+00:00",
+      "summary": "Jakob Dusek kämpft sich trotz Erkältung auf Weltcup-Rang vier&nbsp;&nbsp;NÖN.at - Niederösterreichische Nachrichten",
+      "sources": [
+        {
+          "name": "NÖN.at - Niederösterreichische Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdkdwTVNQZTVxelE2eUNpLVptMkpnaGZvd1EtcHVER1VHUl9FNUJyRWgtWWt5Q2RXQUVIbnlIM3lfWm5NQTd2U1FickNXNTRVbkRuMWNNbE1kMmw4OWpMSnZtdTR6a1I3OXB5WUJsT0lzZGJUSm5MbjdnTlhrVmdSOHdnVTZYYkxaSldNVU9Wc3hERGg5WEpVQXJENDFDSFYwSThoajM5eVZjLVpWaThhNk1UaEtpcTNLdzdtZF93?oc=5"
+        }
+      ],
+      "query": "Erkältung"
+    },
+    {
+      "id": "ed9b7be78750",
+      "title": "Erkältung: Warmes Bier als Immun-Booster? Dr. Riedl erklärt Wirkung - Hamburger Abendblatt",
+      "published": "2026-12-14T11:32:00+00:00",
+      "summary": "Erkältung: Warmes Bier als Immun-Booster? Dr. Riedl erklärt Wirkung&nbsp;&nbsp;Hamburger Abendblatt",
+      "sources": [
+        {
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlFkekN4NER4dmtYSURVb3AzVTNHRFlpMW50SGtzTm56QXlCSktOTVdKcGRyTzY2cjMzTTAtRWJvYVJaVTgtZExIWnRjV29rNGl1bjhmSXd5UDdHUjg4RVYwQ0J3R2VkSnZNdkVvMmVmbDBiRENrVm1pMVZxY2lVSTJEYTlrZjZ1TzI1YVhxM0FsSjRTaTIwQU1EdkZvZ1dPN2ZvakFQcHR2dzhiLVVLTG5vQTVMV1JTbUxVUmNVVlBaclJqWlVrMUxR?oc=5"
+        }
+      ],
+      "query": "Erkältung"
+    },
+    {
+      "id": "b1c7f73faa2d",
+      "title": "Wie krank ist Wolfsburg? Ärzte zur aktuellen Lage bei Grippe und Erkältungen - WAZ-ONLINE.de",
+      "published": "2026-12-14T11:21:51+00:00",
+      "summary": "Wie krank ist Wolfsburg? Ärzte zur aktuellen Lage bei Grippe und Erkältungen&nbsp;&nbsp;WAZ-ONLINE.de",
+      "sources": [
+        {
+          "name": "WAZ-ONLINE.de",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTjBWQ016VVlTZlV6bmhEcG9VeGRPQkk5SWpyLTgxbkhJeHlSR1YzTkYwU28xMFZuTkpraVdnM0RBVzJsQXlrazA2eWRiNE5NVTYwMzcyZDFiSDNmV1RBOERYY1I5ME5lVnA5UGFJdGlaQ0hISUU5SEQ3TUFHbFQyN0NrbmNsZHVrdGFhd282R2taVDdmTG5xZmU0UkhxMEJ0YjR6Y2hkTndMQzY4Y0hFYUNEWEFrd0N1aUNJZmtRaEw4QWlpcnhHR3dvQURYZlVDZWx5MUtCaS03RkhKUVo1SGFBenRNX3JU0gGEAkFVX3lxTE1JR2RKWHhuZHFYVWxRdDk0VW5Rc1NZajBESE9ELXlpMEZleW5kSkZESHBxVWl6Q1MtY041SDBkaTJCYlhJSy1kOUwzbHBObXBUQnc4aUpIOEdEWEdGaDJPN3dSVGZZam5Dc0pmMmNHa1RheVZxejhvQkRfNWc0RE9mbFlleXE0cy12T0N4Y2drTW54NjkySmFoQUJHcXZ3SFZIcEtMcUZZMk05eVdNWXFFRzR5ai1OSnZ5X0dnVEVMMDNDV2htY3U5dXF3SlZkQTlRaTFzNm8yV3R4eU1ESkUtWlBxZU5XanNZQUVQNmpOMFlQRHVjV1BKODBVYVdiWjEtZzBx?oc=5"
+        }
+      ],
+      "query": "Erkältung"
     }
   ]
 }
