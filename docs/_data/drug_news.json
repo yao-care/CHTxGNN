@@ -150,12 +150,17 @@
     {
       "url": "/news/atomoxetinum/",
       "title": "Nachrichten zu Atomoxetinum",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 5
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/atorvastatinum/": [
@@ -353,12 +358,17 @@
     {
       "url": "/news/camphor/",
       "title": "Nachrichten zu Camphor",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 6
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/caplacizumabum/": [
@@ -377,7 +387,7 @@
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/carfilzomibum/",
@@ -934,12 +944,17 @@
     {
       "url": "/news/famciclovirum/",
       "title": "Nachrichten zu Famciclovirum",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "Nachrichten zu Long-Covid (sequela of covid-19)",
       "count": 27
+    },
+    {
+      "url": "/news/chickenpox/",
+      "title": "Nachrichten zu Windpocken (chickenpox)",
+      "count": 1
     }
   ],
   "/drugs/finasteridum/": [
@@ -1033,7 +1048,7 @@
     {
       "url": "/news/guanfacinum/",
       "title": "Nachrichten zu Guanfacinum",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1044,6 +1059,11 @@
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 5
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/idelalisibum/": [
@@ -1108,12 +1128,12 @@
     {
       "url": "/news/ipilimumabum/",
       "title": "Nachrichten zu Ipilimumabum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/irbesartanum/": [
@@ -1452,7 +1472,7 @@
     {
       "url": "/news/morphinum/",
       "title": "Nachrichten zu Morphinum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1463,6 +1483,11 @@
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
       "count": 5
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/moxonidinum/": [
@@ -1671,12 +1696,12 @@
     {
       "url": "/news/pembrolizumabum/",
       "title": "Nachrichten zu Pembrolizumabum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/pibrentasvir/": [
@@ -2122,6 +2147,18 @@
       "count": 1
     }
   ],
+  "/drugs/siltuximabum/": [
+    {
+      "url": "/news/siltuximabum/",
+      "title": "Nachrichten zu Siltuximabum",
+      "count": 1
+    },
+    {
+      "url": "/news/autosomal-dominant-familial-periodic-fever/",
+      "title": "Nachrichten zu TRAPS (autosomal dominant familial periodic fever)",
+      "count": 1
+    }
+  ],
   "/drugs/simvastatinum/": [
     {
       "url": "/news/simvastatinum/",
@@ -2385,7 +2422,7 @@
     {
       "url": "/news/thiopentalum/",
       "title": "Nachrichten zu Thiopentalum",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/substance-abusedependence/",
@@ -2396,6 +2433,11 @@
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 6
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/tocilizumabum/": [
@@ -2448,12 +2490,12 @@
     {
       "url": "/news/trametinibum/",
       "title": "Nachrichten zu Trametinibum",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/melanoma/",
       "title": "Nachrichten zu Melanom (melanoma)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/travoprostum/": [

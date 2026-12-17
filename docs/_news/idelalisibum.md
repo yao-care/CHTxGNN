@@ -40,6 +40,46 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Idelalisibum mit d
 
 ## Verwandte Nachrichten (50)
 
+### [Fischöl gegen Krebs? Studie zeigt überraschende Wirkung von Omega-3-Fettsäuren - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
+
+---
+
+### [Ein 20-jähriger Mann entdeckt nach tagelangen Brustschmerzen einen seltenen, bösartigen Tumor.](https://news.google.com/rss/articles/CBMingFBVV95cUxNSmN2dUJCMTFrdkVUWkY2TDRlcTBjRFRtbzlwQWNhWTdWa1lDTl9YVFBmRWhsSUQwS2hteEROTjN6UWhtRUdHb0RwTmJSZzFlSEhkZHlnZmU3VGJUSHVmVF9jbVQ1RWJ4cFZYSElrMDFHWE5QaFNMUnpVVXp1X0NvUVI3Q2VnUDZNaEZPRDM1eG5yeTVjY0xsdXA4Rzlxdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNSmN2dUJCMTFrdkVUWkY2TDRlcTBjRFRtbzlwQWNhWTdWa1lDTl9YVFBmRWhsSUQwS2hteEROTjN6UWhtRUdHb0RwTmJSZzFlSEhkZHlnZmU3VGJUSHVmVF9jbVQ1RWJ4cFZYSElrMDFHWE5QaFNMUnpVVXp1X0NvUVI3Q2VnUDZNaEZPRDM1eG5yeTVjY0xsdXA4Rzlxdw?oc=5)
+
+---
+
+### [Krebs auf der Spur – mit einem Pieks](https://news.google.com/rss/articles/CBMib0FVX3lxTE43Ympxc0tZVC1zYmpXSXlkR2VyN0twZF9hMU96MTRNUXVGQnZiN2trYmI4SEVzbTllNExPT3VVdDd2ZjNYQzFuQmxlcG5JbjlRSWNzXzBTbW5zbzh4QTU3eXdVb05NS1d6WWZvZDNWONIBdEFVX3lxTFBWZWxCVGk1YTdVeEp5Yk1wNmNnNXpEcVBHZnRRZDc1QUk1WkxTXzJxWkRLajNXc0xDQjRGZ1RsVG9fck84ZzJ2d3ljUHNZVnRqVF9lQmhBUlBoTkxaQTdnUXllclRpWGRjbDBIX19FM0tZeVJ2?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [SZ.de](https://news.google.com/rss/articles/CBMib0FVX3lxTE43Ympxc0tZVC1zYmpXSXlkR2VyN0twZF9hMU96MTRNUXVGQnZiN2trYmI4SEVzbTllNExPT3VVdDd2ZjNYQzFuQmxlcG5JbjlRSWNzXzBTbW5zbzh4QTU3eXdVb05NS1d6WWZvZDNWONIBdEFVX3lxTFBWZWxCVGk1YTdVeEp5Yk1wNmNnNXpEcVBHZnRRZDc1QUk1WkxTXzJxWkRLajNXc0xDQjRGZ1RsVG9fck84ZzJ2d3ljUHNZVnRqVF9lQmhBUlBoTkxaQTdnUXllclRpWGRjbDBIX19FM0tZeVJ2?oc=5)
+
+---
+
+### [Krebs wurde in einem Muttermal in einer empfindlichen Körperregion entdeckt; die neunmonatige Behandlung kostete 700 Millionen VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
+
+---
+
 ### [Krebs besiegt – Italien-Europameister Acerbi tritt zurück](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1RwMUJIVVlHMnRZX0Z3Rkk2UGNYVXUzSzQxQlVRSm9lVHg1MDlsMDBlVGdBY3FIYVZOYmJXdEcwNlJLUTBYS2gzb0lFa0JqcGRuVHQxMTB3U19NanZTZEF5bUsyWnpuSWlrWkE5UF9vVVhVZnJjdDZxbERuQmFQMjBQU3Y1RTNyOUUtQ3lFN3h1MTFiUHB0X0xWVVFHeGh3NHh3dGJyUWhwZmNYSFU?oc=5)
 
 2026-12-15 <span class="news-indication-tag">Krebs</span>
@@ -497,46 +537,6 @@ Quelle: [GALA.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBe
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5)
-
----
-
-### [Statt der ersehnten Fahrradtour mit Papa – Krankenhaus und der Kampf gegen Leukämie. Der 6-jährige Olek braucht eine Knochenmarktransplantation - Cancer Fighters](https://news.google.com/rss/articles/CBMidEFVX3lxTE04RDdOWWtZblZmNnpQNHQ0Q2R3MTctM1JwUkZkZjlXTnpMZTNMQkd5aDIwNkN2STJpY0FiaHNSRGtPX0FBeXdZeFRLWWtuYno0bVJHcHBDLU9hVGtrcy13em56ZHRwbVg3VGY0MExwNzdRa3hH?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMidEFVX3lxTE04RDdOWWtZblZmNnpQNHQ0Q2R3MTctM1JwUkZkZjlXTnpMZTNMQkd5aDIwNkN2STJpY0FiaHNSRGtPX0FBeXdZeFRLWWtuYno0bVJHcHBDLU9hVGtrcy13em56ZHRwbVg3VGY0MExwNzdRa3hH?oc=5)
-
----
-
-### [Krebs-Doku: Prinzessin Kate spricht über Krankheit und Familie](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXhGMFJhb3VlUHhYQ2RlODJNd2o3SDMweHAtTklVYk5pX2xuMVBZM0RfU1VSNy1KZ21TVGowVHcyT1pyTFZteXpSUTZQSDM2TWZ2VHhRb2xYc1MwbExRcFBpZ2FQR2RGOU1XMnhvRzJNcXpacGwxaUw5eEZiZVdsbmEtZzR3SlJ6Yjk2UDhQMzBhZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [VOL.AT](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXhGMFJhb3VlUHhYQ2RlODJNd2o3SDMweHAtTklVYk5pX2xuMVBZM0RfU1VSNy1KZ21TVGowVHcyT1pyTFZteXpSUTZQSDM2TWZ2VHhRb2xYc1MwbExRcFBpZ2FQR2RGOU1XMnhvRzJNcXpacGwxaUw5eEZiZVdsbmEtZzR3SlJ6Yjk2UDhQMzBhZw?oc=5)
-
----
-
-### [Giro-Etappensieger ist an Krebs erkrankt](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTZ6NWNQZ3FGZmRhOTVpREJiV0RHdTBicWpIUTJEVzR1c2J5S0U0UVZVaWdZMEYxMGRMbEI0LWV5QnVISk9IUE0wMWhHMjFzUEU3Zk1YSUtLcFlGdHlWUmNZREhGMW5JTDFUa2RvTWdMUm9UZDlQRVRDbVJNSFRJT1JhSXlabUFIZ1EtTzZNY3RQaVpiUXpMMTdBQVZVX28?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [Blick](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTZ6NWNQZ3FGZmRhOTVpREJiV0RHdTBicWpIUTJEVzR1c2J5S0U0UVZVaWdZMEYxMGRMbEI0LWV5QnVISk9IUE0wMWhHMjFzUEU3Zk1YSUtLcFlGdHlWUmNZREhGMW5JTDFUa2RvTWdMUm9UZDlQRVRDbVJNSFRJT1JhSXlabUFIZ1EtTzZNY3RQaVpiUXpMMTdBQVZVX28?oc=5)
-
----
-
-### [Cannabisrauchen verursacht wahrscheinlich Krebs, sagt Krebsforschungsagentur der WHO - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPazNZNTdFMHFiNGxvRUFUaXEwVnRQV3U1MlNzMTNkRDVpa1hIWGFGeFdUVGZpY2ZCS1NiUnNRaVZxMWZfbEJTeUJEaDNONVlhTjVLVnR2Qy1WM1FaVEUtcDVoUkxySlhFSDNycnV1RFh1TGtCazA2UHNqNzgzdkIyODBWVzBMZG1ZYUlXS2ZtcEpjY1hLYmRXX2dWVGt2UWRVSGc3Smg4NFY1WjJnb2hQRVYxRlNtQXVmdGdlZnRSYVJqSDBqRGhReW56ZmRXb2E2Q2NNdTJNbFhJR1pxUVpYRDUxNA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L2)</span>
-
-Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPazNZNTdFMHFiNGxvRUFUaXEwVnRQV3U1MlNzMTNkRDVpa1hIWGFGeFdUVGZpY2ZCS1NiUnNRaVZxMWZfbEJTeUJEaDNONVlhTjVLVnR2Qy1WM1FaVEUtcDVoUkxySlhFSDNycnV1RFh1TGtCazA2UHNqNzgzdkIyODBWVzBMZG1ZYUlXS2ZtcEpjY1hLYmRXX2dWVGt2UWRVSGc3Smg4NFY1WjJnb2hQRVYxRlNtQXVmdGdlZnRSYVJqSDBqRGhReW56ZmRXb2E2Q2NNdTJNbFhJR1pxUVpYRDUxNA?oc=5)
 
 ---
 

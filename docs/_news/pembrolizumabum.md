@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pembrolizumabum. 9 vorhergesagte Indikationen."
 permalink: /news/pembrolizumabum/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Pembrolizumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pembrolizumabum?">
-<strong>Pembrolizumabum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Pembrolizumabum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pembrolizumabum mi
 <p><a href="{{ '/drugs/pembrolizumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Krebsüberlebensrate in Italien verbessert sich: Warum trotzdem mehr Melanom-Fälle auftreten - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0xrdVRtR0FPWDNzUEQwelgza2ZFX2FZMnRpVmhXOW1MMXBQNlowdG44R3FpY1NUY2V3dFVQRXFDdkVmeDFXallPVXlwdW1ZdXN1STQ1X2dCSnZSWE1jMHJqOHVEMXBocnFGTWRiQ1Y5ZW5JcVg0MHJqUmRQR1Rud2VIMnNqN3NTRVV6OGtuUmNKNF9YR29vdjNXNTZ3amdJTkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Melanom</span>
+
+<span class="news-basis">Bezug: “Melanom” → ursprüngliche Indikation</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0xrdVRtR0FPWDNzUEQwelgza2ZFX2FZMnRpVmhXOW1MMXBQNlowdG44R3FpY1NUY2V3dFVQRXFDdkVmeDFXallPVXlwdW1ZdXN1STQ1X2dCSnZSWE1jMHJqOHVEMXBocnFGTWRiQ1Y5ZW5JcVg0MHJqUmRQR1Rud2VIMnNqN3NTRVV6OGtuUmNKNF9YR29vdjNXNTZ3amdJTkE?oc=5)
+
+---
 
 ### [IDEAYA Biosciences gibt die FDA-Zulassung des neuen Arzneimittels Darovasertib in Kombination mit Crizotinib für Patienten mit metastasiertem Uveamelanom bekannt. - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMirgJBVV95cUxQbzhLX0RidlJzQl9iQmZWaWRGd2ZzNm03MHl4UmNDLWs5Q2poUjlJTnJEZ2tnU2M2bTJpcVFoMmxBNmNPN0h3SFVwODhyWGNGemlGZ2Iwb1dQdkQ4dEhYc1RDWjFOQWRkNnB4VVN3ZFJKNUZBYXdOWUE3YTIyU0xISzljOHg4ZS1TSGZUVWNxUnFZX1ZBcG0tV2RESUVXWmJlYm92eG5BdkFBR0MycWZJVDZ6cmFWY1BXZk5BZTVmZ19xMWx2eXZmQm4zTnZFY2hVd2k4WDc0T1RZcGItak9PRHdmMzI1UDY0WUdqRVhSQnJDZm9Obm55alVlLVBlaXh5WDQzNEF4LXlFRVQ5YXQ1NFpFZWVEb0VNWmdLazNkdmgwWFVtd0ZBQ3g0VGhkUQ?oc=5)
 

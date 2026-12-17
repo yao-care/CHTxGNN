@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Guanfacinum. 7 vorhergesagte Indikationen."
 permalink: /news/guanfacinum/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Guanfacinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Guanfacinum?">
-<strong>Guanfacinum</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Guanfacinum</strong> hat derzeit <strong>24 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Guanfacinum mit de
 <p><a href="{{ '/drugs/guanfacinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (23)
+## Verwandte Nachrichten (24)
 
 ### [Termin: Selbshilfegruppe für Erwachsene mit ADHS (OSPE e.V.)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KcWhoSVVOd25hVU9ZUHVuMXFkNExaN0FyNENfZkl3ajVKT3FUX3NRUlFDa3ZLbVdkdVpVREVBTjhTeDc5bWZVWHpjY0RzVUMwVVg2dmVmZ29TbHM?oc=5)
 
@@ -108,6 +108,16 @@ Quelle: [STERN.de](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFQwWnNT
 <span class="news-basis">Bezug: “ADHS” → ursprüngliche Indikation</span>
 
 Quelle: [StartupValley](https://news.google.com/rss/articles/CBMiYkFVX3lxTE03cXU0OHdCVmlCUE1vcGxKcVAwZHlQRGNNdDlWMlBXY1hNaHNVdGg1b3lGOXA0RFZ1X3N2cXo2RUJmSUhZS0FURFNkQ2Y0V1M2U0dNdXFsY0h3LWNudzZ6b0ln?oc=5)
+
+---
+
+### [Tourette-​Betroffener: Viel Er­folg mit Sau­ri­er „Ticco“ - Die Rheinpfalz](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Bezug: “Tourette” → vorhergesagte Indikation „Tourette syndrome“ (L5)</span>
+
+Quelle: [Die Rheinpfalz](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5)
 
 ---
 

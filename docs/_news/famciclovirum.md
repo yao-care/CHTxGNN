@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Famciclovirum?">
-<strong>Famciclovirum</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Famciclovirum</strong> hat derzeit <strong>28 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Famciclovirum mit 
 <li>malignant pleural mesothelioma</li>
 <li>AIDS-related disorder</li>
 <li>malignant epithelioid mesothelioma</li>
-<li>chickenpox</li>
+<li class="indication-matched">chickenpox<span class="indication-tag">📰 Windpocken</span></li>
 <li>sarcomatoid mesothelioma</li>
 <li>malignant visceral pleura tumor</li>
 </ul></li>
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Famciclovirum mit 
 <p><a href="{{ '/drugs/famciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (27)
+## Verwandte Nachrichten (28)
 
 ### [Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln](https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzB5TzFLYWY0M3g0ZUY1ZzhhQ3dqcTludFFrRkJvT3lKanpiX1EwdDB0WTh4MEJuQzRROE5yclBYRGFHSm9ha3MzaXN0WXFFaHJzNTZNRFhObVYzOVd4Sl9jV1RUNVJJS3RXTWRPeXRRR0o0M0xZUWY1WHFIOUl1WmhrZEM3eWZidjdmeXpZRE5MY2NQdFRKZGNJX21XUF9DUkgtZWJZUGI3OWxMdWNr?oc=5)
 
@@ -260,6 +260,16 @@ Quelle: [Oberhessische Presse](https://news.google.com/rss/articles/CBMihgJBVV95
 <span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
 
 Quelle: [Börse Express](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVURUVGFFVXpJczhoM3NUb19VV2JsVXdTcGh4WEhHbUFsX0R0S0RVOFQ2Y2toRDhVdFhld0pLVU9SRTB6RER0ZWR2cFJCWVJZOUFXTHlONjU5Rl8zOTZTVU51blBISGFCNjJBek45ZnhGajJCYk9tVWotZ2lSUm0tX2dFWnJ4TnhKQkNnbks0NHRuX2pnTGVxWDFzR3ViTVU?oc=5)
+
+---
+
+### [Eltern sparen 150 Euro - Schutz vor Windpocken bald im Kinderimpfprogramm - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE83c09vTlNxaDNQTENudHA2UlozUm5GdE1fRkI2RU9WWHcwMzBoWlFxdHo1bzIwLWpnN25WMEo2QTFxZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Windpocken</span>
+
+<span class="news-basis">Bezug: “Windpocken” → vorhergesagte Indikation „chickenpox“ (L5)</span>
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE83c09vTlNxaDNQTENudHA2UlozUm5GdE1fRkI2RU9WWHcwMzBoWlFxdHo1bzIwLWpnN25WMEo2QTFxZw?oc=5)
 
 ---
 
