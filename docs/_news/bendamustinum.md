@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bendamustinum. 10 vorhergesagte Indikationen."
 permalink: /news/bendamustinum/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Bendamustinum
@@ -71,6 +71,16 @@ Quelle: [Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUx
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
 
 Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
+
+---
+
+### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Hodgkin-Lymphom</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1); “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkins lymphoma“ (L5)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
 
 ---
 
@@ -171,6 +181,26 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMiowFBVV95cUx
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
 
 Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkMtSzhuTDFmZHlGZVlkRmI4Y2FiOERxMUkzbGtzZ1ptUnExRWZTYVJfZUJTVnozbGx3elNtUGQ4cU5nUlJCeUFPNTVCZlVURnhyaEJDbTVYMVFNNHFpR3BBaV9mMC00eUdjVER5Nkd0QURtQzZfOHUyUVRockRnTGxUWC1PTjgtY0tSb3h3?oc=5)
+
+---
+
+### [Krebs im Rampenlicht: Wenn Prominente ihre Diagnose teilen - Fränkischer Tag](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYW5yNk54UHRtMlM0VlU2ZnBhWWVwNWczMmFlRzNIZkVCc2N3TG5sdzVDbzFRT2tDMDdKaWUyOEJHN1gzaFpfR0tSZ251NzdxSG00OWxCT25SdmZFa1d4Nl9WU3k2TjdzeHZnaUlPRlU3VGlta2dDNEJ4MXJ2aXh1SVR1c0xENkFpcmM1ZFNUOUh4QnpDWHB3ZVJ5OFdONWMtWHBNLXJVQ0FkYkcxbllEekJxTTJ1OHppX0tOYlhiTXV1OWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Fränkischer Tag](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYW5yNk54UHRtMlM0VlU2ZnBhWWVwNWczMmFlRzNIZkVCc2N3TG5sdzVDbzFRT2tDMDdKaWUyOEJHN1gzaFpfR0tSZ251NzdxSG00OWxCT25SdmZFa1d4Nl9WU3k2TjdzeHZnaUlPRlU3VGlta2dDNEJ4MXJ2aXh1SVR1c0xENkFpcmM1ZFNUOUh4QnpDWHB3ZVJ5OFdONWMtWHBNLXJVQ0FkYkcxbllEekJxTTJ1OHppX0tOYlhiTXV1OWc?oc=5)
+
+---
+
+### [Krebs: Sarah Kuttner zeigt ihre Chemotherapie öffentlich - AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Quelle: [Blick](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTZ6NWNQZ3F
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
 
 Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPazNZNTdFMHFiNGxvRUFUaXEwVnRQV3U1MlNzMTNkRDVpa1hIWGFGeFdUVGZpY2ZCS1NiUnNRaVZxMWZfbEJTeUJEaDNONVlhTjVLVnR2Qy1WM1FaVEUtcDVoUkxySlhFSDNycnV1RFh1TGtCazA2UHNqNzgzdkIyODBWVzBMZG1ZYUlXS2ZtcEpjY1hLYmRXX2dWVGt2UWRVSGc3Smg4NFY1WjJnb2hQRVYxRlNtQXVmdGdlZnRSYVJqSDBqRGhReW56ZmRXb2E2Q2NNdTJNbFhJR1pxUVpYRDUxNA?oc=5)
-
----
-
-### [Das Rauchen von Cannabis verursacht wahrscheinlich Krebs, so die Forschungsagentur der WHO](https://news.google.com/rss/articles/CBMid0FVX3lxTE9GQ1VCRURaZ0l1M2JsSFlicm1ScnhrWC1Xa3JkMlVqZGlSS2lsQmdUNDRDOWVWM2dpNUFDOGhTVkp0RXJmRlQzaHBUR21MaEY0eWpDMWszODhhQUhLYUluZjJDdFdFRUlKWVlHOUJuVlR4Z2lXWElr?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9GQ1VCRURaZ0l1M2JsSFlicm1ScnhrWC1Xa3JkMlVqZGlSS2lsQmdUNDRDOWVWM2dpNUFDOGhTVkp0RXJmRlQzaHBUR21MaEY0eWpDMWszODhhQUhLYUluZjJDdFdFRUlKWVlHOUJuVlR4Z2lXWElr?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2YkhIaXl1VHR2NEFUQ1BfbnBqdTQwQTBLenJDSnJScVhGQnZYejV3cElVVzlfWGd4TVRXeGpsWWNONFliSkpJc3BWbzdiVzhBOGh2QWlaUkk1OTQ1WjREdmQ3Y3lNdzhpLTA5QlluT3BqeERfZFBWSQ?oc=5)
-
----
-
-### [Der deutsche Bundeskanzler Friedrich Merz wurde an der linken Hand operiert, um einen gutartigen Tumor zu entfernen.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYRTR4c093YXBJYVdCT281Z3ZJQU5tTEcyRWFpWGszXzJBYU1kMU0yc2hOSm1nem9vdXBJcVFHd0hFLTBFeE12UHV3NE92WG9RVjg4WnA0clJUVnpyYlI0NUR6aTktVFQ3X21tOVhON1RpbnNGSzc0WEJaUFlQOWpMWEdWazRYNG1DZTRnRWhMMFA2WkMzY0RNNE5TRXhsOGJWOW5SYVVZOC0zZWc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Informat.ro](https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYRTR4c093YXBJYVdCT281Z3ZJQU5tTEcyRWFpWGszXzJBYU1kMU0yc2hOSm1nem9vdXBJcVFHd0hFLTBFeE12UHV3NE92WG9RVjg4WnA0clJUVnpyYlI0NUR6aTktVFQ3X21tOVhON1RpbnNGSzc0WEJaUFlQOWpMWEdWazRYNG1DZTRnRWhMMFA2WkMzY0RNNE5TRXhsOGJWOW5SYVVZOC0zZWc?oc=5)
-
----
-
-### [Blaulicht gegen Tumor-DNA: Photocure-Aktie nach US-Urologiekongress gefragt Neue Studiendaten](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1CTjFTRXBaaGowU0xLOS0wRDZGSldoWE9jbU96R2loa045cmdGMXpWNWM1dDNjcXFyS21zWl9WUENFb0poS0plOHdCOTJVUGo3T0NSUm1LNGhEODQ1cE1Jb2dteGpUUXpqbUhTRTY0VFROUUhLWDFnSE93enBTZmpLWWY0OFBrWW01SnhNV3BvYkpz?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1CTjFTRXBaaGowU0xLOS0wRDZGSldoWE9jbU96R2loa045cmdGMXpWNWM1dDNjcXFyS21zWl9WUENFb0poS0plOHdCOTJVUGo3T0NSUm1LNGhEODQ1cE1Jb2dteGpUUXpqbUhTRTY0VFROUUhLWDFnSE93enBTZmpLWWY0OFBrWW01SnhNV3BvYkpz?oc=5)
 
 ---
 

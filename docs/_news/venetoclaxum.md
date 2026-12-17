@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Venetoclaxum. 6 vorhergesagte Indikationen."
 permalink: /news/venetoclaxum/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Venetoclaxum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Venetoclaxum?">
-<strong>Venetoclaxum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Venetoclaxum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Venetoclaxum mit d
 <p><a href="{{ '/drugs/venetoclaxum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Hodgkin-Lymphom</span>
+
+<span class="news-basis">Bezug: “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L5)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
+
+---
 
 ### [Non-Hodgkin-Lymphom: Rituximab verlängert die Überlebenszeit](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
 

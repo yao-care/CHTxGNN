@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Amlodipinum. 9 vorhergesagte Indikationen."
 permalink: /news/amlodipinum/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Amlodipinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Amlodipinum?">
-<strong>Amlodipinum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Amlodipinum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Amlodipinum mit de
 <p><a href="{{ '/drugs/amlodipinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (4)
+
+### [Hirnblutung! Tierschützer und TV-Star Alex Panknin stirbt während Dreharbeiten](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWRkU05zSEZPSXh6OF9fQUI3czZfX2xudzNMTmRpZ2hCTGo4YkF4ZnQwQ0RwRUV6MG00LUN6eDJjSm1LR1cwSGstMmpGNlgwYjhhUF9aOExITzZ5NTJrb0J2YnI3bUlpMWZOM19BWGF2M3EtZjBFYWR0RmI1VHFDcGpkb2JMalRHSDNSQWQtRE40ODlUVllhcFJrNG9GM2FWV2dMRW1TRFNWZm9hd3M4QXVlSW5FYkhiQU8tc0xZcGI5SDd3a25z?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [TAG24](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWRkU05zSEZPSXh6OF9fQUI3czZfX2xudzNMTmRpZ2hCTGo4YkF4ZnQwQ0RwRUV6MG00LUN6eDJjSm1LR1cwSGstMmpGNlgwYjhhUF9aOExITzZ5NTJrb0J2YnI3bUlpMWZOM19BWGF2M3EtZjBFYWR0RmI1VHFDcGpkb2JMalRHSDNSQWQtRE40ODlUVllhcFJrNG9GM2FWV2dMRW1TRFNWZm9hd3M4QXVlSW5FYkhiQU8tc0xZcGI5SDd3a25z?oc=5)
+
+---
+
+### [Noch nicht bei 100 Prozent – Kitz-Sieger nach Hirnblutung: "Habe immer noch Zweifel"](https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2MxVmJYWXU1MXNFWGp2WnhXblVxUXlOMl8ybVhBU2NOd3RLRjE4R0ItZHdTY1NWZlJtTTA2MS1rcDc1NjByVVVqZUM2SU41Znd3OHFGZ2cxLVkxRHZuUGNRZ1dUOEhqUnVNR05Vb1VyYVg3emFGcnBrSm5sMElHb20xc3c1V0NRLVlhVkh3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2MxVmJYWXU1MXNFWGp2WnhXblVxUXlOMl8ybVhBU2NOd3RLRjE4R0ItZHdTY1NWZlJtTTA2MS1rcDc1NjByVVVqZUM2SU41Znd3OHFGZ2cxLVkxRHZuUGNRZ1dUOEhqUnVNR05Vb1VyYVg3emFGcnBrSm5sMElHb20xc3c1V0NRLVlhVkh3?oc=5)
+
+---
+
+### [Beliebte Greifswalder Späti-Betreiberin erleidet Hirnblutung - ihr Lebenswerk steht vor dem Aus - Ostsee Zeitung](https://news.google.com/rss/articles/CBMiowJBVV95cUxNek5KdDlsbmNjVW9tWlRVLUZiTFBUUFlFRnpVajNROTRoR0tSSnVxVC1lQS1CRFNuMUwyY1BYbHYxN0RBRFppY2djR05IY2VMcTFCT0p2S1ZReDhndEZOc0RRWnVrQ1YySndxZVBQUVRmV3VVRE9WUEl4eEg1VGdCTmJSQmlsSWRkUzBFUS1vdGZEM0Z4X0haMWZOY0tGdEJqZEtvSVZPMUI0UERWQVM2MjZBNjZRN0VIaDVGMjVqM2RXMnRodkUxOVA5el9fZi1GS041NDQ5RXM0Sm5CbWtvVUZvdDZhcHlWbUJLbURVbTlGeFFHMEZLd3VURUpiZlhGUFZLRzNFaVJOdG11SzV3THhLOXJ0cmJGSEF5MkRMNW5QNVHSAb8CQVVfeXFMTUlwOGxzTW1mXzBHenlwRk1lUlpzSG43YmlMcnd1RVBiVDlEYzJ1Vm5VNTR0V0xvVVpxNjlJdTgtSWpwTmxFR2RadENoc3lCUFJIZDhkSW9ZNXJTUWR4Q2k4ZHdPdUxZUlBYdm40MXo1U1JIejVHQnJEYk83VFkxUFJuX1pFWmFzRXY4TXk5QURXMU05dlRjRjJhcmwzaVctYllmVEVMQU5qTUV1c2ZUdkdOWllTNVprMERyMUU1Uzl1NFJuUkpKVzRuRndXbFZpWmY1LWIwWkFPWDBQRXNMYWFPTF9NLVVWUUFNN3otak9EeEIzbDdYbkVxd3IyNmdiRmtQNDNsdFlDYjVrOGNEMUtQZHJhc3RZN21FeGpzQk9aRk4wbkY5Q25JcUQ4WnQ2MURxVnY3WFZhMTRrNzAyVQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Ostsee Zeitung](https://news.google.com/rss/articles/CBMiowJBVV95cUxNek5KdDlsbmNjVW9tWlRVLUZiTFBUUFlFRnpVajNROTRoR0tSSnVxVC1lQS1CRFNuMUwyY1BYbHYxN0RBRFppY2djR05IY2VMcTFCT0p2S1ZReDhndEZOc0RRWnVrQ1YySndxZVBQUVRmV3VVRE9WUEl4eEg1VGdCTmJSQmlsSWRkUzBFUS1vdGZEM0Z4X0haMWZOY0tGdEJqZEtvSVZPMUI0UERWQVM2MjZBNjZRN0VIaDVGMjVqM2RXMnRodkUxOVA5el9fZi1GS041NDQ5RXM0Sm5CbWtvVUZvdDZhcHlWbUJLbURVbTlGeFFHMEZLd3VURUpiZlhGUFZLRzNFaVJOdG11SzV3THhLOXJ0cmJGSEF5MkRMNW5QNVHSAb8CQVVfeXFMTUlwOGxzTW1mXzBHenlwRk1lUlpzSG43YmlMcnd1RVBiVDlEYzJ1Vm5VNTR0V0xvVVpxNjlJdTgtSWpwTmxFR2RadENoc3lCUFJIZDhkSW9ZNXJTUWR4Q2k4ZHdPdUxZUlBYdm40MXo1U1JIejVHQnJEYk83VFkxUFJuX1pFWmFzRXY4TXk5QURXMU05dlRjRjJhcmwzaVctYllmVEVMQU5qTUV1c2ZUdkdOWllTNVprMERyMUU1Uzl1NFJuUkpKVzRuRndXbFZpWmY1LWIwWkFPWDBQRXNMYWFPTF9NLVVWUUFNN3otak9EeEIzbDdYbkVxd3IyNmdiRmtQNDNsdFlDYjVrOGNEMUtQZHJhc3RZN21FeGpzQk9aRk4wbkY5Q25JcUQ4WnQ2MURxVnY3WFZhMTRrNzAyVQ?oc=5)
+
+---
 
 ### [Schwerer E-Scooter-Unfall: Wie Joel aus Gaulsheim eine Gehirnblutung überlebte - Allgemeine Zeitung](https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1RXZXlKTHo0eU5MSUxLR2pCWmdGQWdtX2daNXBYQm1NaDlfdHA1cEZkY3FZdXdzVjNmZTBQei00NUROV3Q5TGVDZ3JRZ1ZZNS0zN1pOaE1RU0U1LUYzTl94M25wcC1ZWDZGTlkxSlFocWRBTEdWQUZtVXBzcllFVmdtVFNOOFRDdHlzYUo3SU0zT3p6dG0wV0g3OXNFMEwzMEJycg?oc=5)
 

@@ -126,12 +126,12 @@
     {
       "url": "/news/amlodipinum/",
       "title": "Nachrichten zu Amlodipinum",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)",
-      "count": 1
+      "title": "Nachrichten zu Hirnblutung (intracerebral hemorrhage)",
+      "count": 4
     }
   ],
   "/drugs/amylmetacresol/": [
@@ -201,7 +201,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/benralizumabum/": [
@@ -254,12 +254,12 @@
     {
       "url": "/news/bimatoprostum/",
       "title": "Nachrichten zu Bimatoprostum",
-      "count": 7
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
@@ -666,12 +666,12 @@
     {
       "url": "/news/diazoxidum/",
       "title": "Nachrichten zu Diazoxidum",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/docetaxelum/": [
@@ -702,12 +702,12 @@
     {
       "url": "/news/dorzolamidum/",
       "title": "Nachrichten zu Dorzolamidum",
-      "count": 9
+      "count": 15
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/glaucoma/",
@@ -946,12 +946,12 @@
     {
       "url": "/news/finasteridum/",
       "title": "Nachrichten zu Finasteridum",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/fluvastatinum/": [
@@ -1065,7 +1065,7 @@
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/iloprostum/": [
@@ -1329,7 +1329,7 @@
     {
       "url": "/news/methotrexatum/",
       "title": "Nachrichten zu Methotrexatum",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/psoriasis/",
@@ -1337,14 +1337,26 @@
       "count": 5
     },
     {
-      "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 3
     },
     {
-      "url": "/news/hodgkins-lymphoma/",
-      "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 2
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
+      "count": 3
+    }
+  ],
+  "/drugs/micafunginum/": [
+    {
+      "url": "/news/micafunginum/",
+      "title": "Nachrichten zu Micafunginum",
+      "count": 1
+    },
+    {
+      "url": "/news/urinary-tract-infection/",
+      "title": "Nachrichten zu Harnwegsinfektion (urinary tract infection)",
+      "count": 1
     }
   ],
   "/drugs/midazolamum/": [
@@ -1387,12 +1399,12 @@
     {
       "url": "/news/minoxidilum/",
       "title": "Nachrichten zu Minoxidilum",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/moclobemidum/": [
@@ -1457,12 +1469,12 @@
     {
       "url": "/news/moxonidinum/",
       "title": "Nachrichten zu Moxonidinum",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/natalizumabum/": [
@@ -1647,12 +1659,12 @@
     {
       "url": "/news/pegaspargasum/",
       "title": "Nachrichten zu Pegaspargasum",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/pembrolizumabum/": [
@@ -1855,17 +1867,17 @@
     {
       "url": "/news/ramiprilum/",
       "title": "Nachrichten zu Ramiprilum",
-      "count": 3
+      "count": 6
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Nachrichten zu Hirnblutung (intracerebral hemorrhage)",
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
-    },
-    {
-      "url": "/news/intracerebral-hemorrhage/",
-      "title": "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)",
-      "count": 1
     }
   ],
   "/drugs/rasagilinum/": [
@@ -2235,12 +2247,12 @@
     {
       "url": "/news/tamsulosinum/",
       "title": "Nachrichten zu Tamsulosinum",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/telbivudinum/": [
@@ -2269,17 +2281,17 @@
     {
       "url": "/news/telmisartanum/",
       "title": "Nachrichten zu Telmisartanum",
-      "count": 3
+      "count": 6
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Nachrichten zu Hirnblutung (intracerebral hemorrhage)",
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
-    },
-    {
-      "url": "/news/intracerebral-hemorrhage/",
-      "title": "Nachrichten zu Gehirnblutung (intracerebral hemorrhage)",
-      "count": 1
     }
   ],
   "/drugs/tenofovirum/": [
@@ -2303,12 +2315,12 @@
     {
       "url": "/news/tenoxicamum/",
       "title": "Nachrichten zu Tenoxicamum",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 5
+      "count": 11
     }
   ],
   "/drugs/teprotumumabum/": [
@@ -2327,17 +2339,17 @@
     {
       "url": "/news/terazosinum/",
       "title": "Nachrichten zu Terazosinum",
+      "count": 17
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 6
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 5
     }
   ],
   "/drugs/tetracyclinum/": [
@@ -2632,12 +2644,12 @@
     {
       "url": "/news/venetoclaxum/",
       "title": "Nachrichten zu Venetoclaxum",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/vortioxetinum/": [
