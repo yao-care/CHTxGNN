@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Diazepamum. 10 vorhergesagte Indikationen."
 permalink: /news/diazepamum/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Diazepamum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Diazepamum?">
-<strong>Diazepamum</strong> hat derzeit <strong>24 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Diazepamum</strong> hat derzeit <strong>31 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Diazepamum mit den
 <p><a href="{{ '/drugs/diazepamum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (24)
+## Verwandte Nachrichten (31)
+
+### [Marie Nasemann erhält erst mit 34 Jahren ihre ADHS-Diagnose](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHh1MnZUTHBmVzFya1RzZmp3WE4yVVFpckJZc2RNZkZFVF9WUWFpOTM3Nms1TFJjaGtlUkQyb2Y3REhsaXZPUlBkQlRNQ0ItNTBmX1c1SUVQYnZPdEc3RlVuMFlzaGNaeFdxbkhlSnplTEFxRk9lM2JtTnhMWXFsTVh3dU5QUnpRb2xMRC1ETlpxR0JLaXVxckFqdERmeGVhMFRpbGZfNnJzY0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [Promiflash](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHh1MnZUTHBmVzFya1RzZmp3WE4yVVFpckJZc2RNZkZFVF9WUWFpOTM3Nms1TFJjaGtlUkQyb2Y3REhsaXZPUlBkQlRNQ0ItNTBmX1c1SUVQYnZPdEc3RlVuMFlzaGNaeFdxbkhlSnplTEFxRk9lM2JtTnhMWXFsTVh3dU5QUnpRb2xMRC1ETlpxR0JLaXVxckFqdERmeGVhMFRpbGZfNnJzY0U?oc=5)
+
+---
+
+### [Studie der Uni Helsinki: Kinder aus Akademikerfamilien verlieren durch ADHS ihren Vorsprung - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNkRtN05xQlp6MWN1NG5JZkxHSUY5eFkxdm4yX3hJR3RjWXRzdWF5Z3AtR2RDcnRJWVNTb2VKelhQUWQwc1ZpSUNUVEI1MktXWmNHQlBIbXNtYzIxQmVOdXMyNENQTjdLSjU5dnFSYldkSXpEVTkyeDlXLWt1RENUeENHM1EtSGVJZmw4TGZsUDBuNzc3ODU4QlAwZmVsaXZ4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNkRtN05xQlp6MWN1NG5JZkxHSUY5eFkxdm4yX3hJR3RjWXRzdWF5Z3AtR2RDcnRJWVNTb2VKelhQUWQwc1ZpSUNUVEI1MktXWmNHQlBIbXNtYzIxQmVOdXMyNENQTjdLSjU5dnFSYldkSXpEVTkyeDlXLWt1RENUeENHM1EtSGVJZmw4TGZsUDBuNzc3ODU4QlAwZmVsaXZ4?oc=5)
+
+---
+
+### [Darts-WM: Martin Schindler spricht offen über ADHS](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ0VWaHJZdEoyM01XR0hvb0V3bC13WWRvWmV6VGRtOXB0T3I0ZWpvUXNPSFdwQnFqTTdaZ2NNM3FiZlktSi1GZDZ0RzBpNnpERWVmOXpiMVVJTDFHMUtldkt6Rkd0bWowZkZ0WlptWktkWlBvbEE5RmF3SW9aZDhyWk9jMUxZRXh6aGlYendIN0F3V3pJNkExaXlLV1FoNEh1bHZYSWtZSGV3czhDY0dBUl9jRFZvMjAtUExxbkZwUnV2QQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [MOPO](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ0VWaHJZdEoyM01XR0hvb0V3bC13WWRvWmV6VGRtOXB0T3I0ZWpvUXNPSFdwQnFqTTdaZ2NNM3FiZlktSi1GZDZ0RzBpNnpERWVmOXpiMVVJTDFHMUtldkt6Rkd0bWowZkZ0WlptWktkWlBvbEE5RmF3SW9aZDhyWk9jMUxZRXh6aGlYendIN0F3V3pJNkExaXlLV1FoNEh1bHZYSWtZSGV3czhDY0dBUl9jRFZvMjAtUExxbkZwUnV2QQ?oc=5)
+
+---
+
+### [ADHS als "Superpower"? Warum sich Ex-GNTM-Kandidatin Marie Nasemann für diese Aussage entschuldigt](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQi1ucENnYndvN1gxTElBV0RTanIzNHpmOExiZ05jNUNHa01nSmJzZnVDTUQ4bGhUa2ZPNlVZdUQxMm9nclhmR19KUjhkZTBZbVFHMDFvT3IyNWhsZk5lek9YUkRKN0ZyRGx5RndScmJra1JpbHRQTHlaamlFTmJOX0lETWx1UGNYMXFDdDBiQVVmVUN2MndNQTJlcXpWbXE3SWROYWt0bnd2M0E1NXBBMDYxUmdNa2Y5Z0VhZVNaNUhnbU5qYzFJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQi1ucENnYndvN1gxTElBV0RTanIzNHpmOExiZ05jNUNHa01nSmJzZnVDTUQ4bGhUa2ZPNlVZdUQxMm9nclhmR19KUjhkZTBZbVFHMDFvT3IyNWhsZk5lek9YUkRKN0ZyRGx5RndScmJra1JpbHRQTHlaamlFTmJOX0lETWx1UGNYMXFDdDBiQVVmVUN2MndNQTJlcXpWbXE3SWROYWt0bnd2M0E1NXBBMDYxUmdNa2Y5Z0VhZVNaNUhnbU5qYzFJ?oc=5)
+
+---
+
+### [ADHS-Club Münster: Hier muss man sich nicht erklären](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0lwazRFLU5xc3E3RmFpbmpDSWNVRVRPeE81bHJZTF81S3RqSmtkTW5XY2F0UUNmTnBiVkwtek9KNjRWc2JzTzdhRlIxQWt4aEhlMlFHRDZzVThUMzZMa1lBOFNLVjRUT0x0dVhmWGRIcE01N3pMWTdaM2FPSEcwNTEwdjRRbWlFNVptTDZCbTRtSERJNEFZdjR3S3NUb0hpNUZPcUprUVVlY3dZVlB1YnJ0MVd2YUh2NmlENnRjeVVvV1p0X01abnM3Y9IBygFBVV95cUxQaXZqek5CTE9YRWh6Z3o1OUEwVDFvZlZPZ3kzeUtWQlNRSzRKWFN2N3RuNzBldGZDQ19aUDU1cTZkWmNjRXZNWkpBS0pGalFtRDJ4VUxTVkIyRnFiV1kzX3FpY0dkWmQyUEQ2cTdWOC1zdE53MnMzNExkenJuNmtscWdXSGxTdzhMajh1czdCSExnVDlGUGVBZkxHT1hWVkpqMmNKVnBZRklBMm92T1pqcTAzR0xjZzdaS2Jfd3dYbFdLVU5wRlZDRE1R?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [WDR](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0lwazRFLU5xc3E3RmFpbmpDSWNVRVRPeE81bHJZTF81S3RqSmtkTW5XY2F0UUNmTnBiVkwtek9KNjRWc2JzTzdhRlIxQWt4aEhlMlFHRDZzVThUMzZMa1lBOFNLVjRUT0x0dVhmWGRIcE01N3pMWTdaM2FPSEcwNTEwdjRRbWlFNVptTDZCbTRtSERJNEFZdjR3S3NUb0hpNUZPcUprUVVlY3dZVlB1YnJ0MVd2YUh2NmlENnRjeVVvV1p0X01abnM3Y9IBygFBVV95cUxQaXZqek5CTE9YRWh6Z3o1OUEwVDFvZlZPZ3kzeUtWQlNRSzRKWFN2N3RuNzBldGZDQ19aUDU1cTZkWmNjRXZNWkpBS0pGalFtRDJ4VUxTVkIyRnFiV1kzX3FpY0dkWmQyUEQ2cTdWOC1zdE53MnMzNExkenJuNmtscWdXSGxTdzhMajh1czdCSExnVDlGUGVBZkxHT1hWVkpqMmNKVnBZRklBMm92T1pqcTAzR0xjZzdaS2Jfd3dYbFdLVU5wRlZDRE1R?oc=5) · [WDR](https://news.google.com/rss/articles/CBMizAFBVV95cUxQLTVBMWJJV3g3S1h1d0pYRVBSRmJXNEYtM2g2ekZHMzROQWltVWxHUFRVbDZBdXlpN0lWUmdUaWZpQXJkNmtDS21hekdESlZmQ2FoTUY3NFRBZFltSDc2b09jRTdpYXBKcFlfWDFMbXdPc1o5Ym80NUs2b1lwTDJfbjhNSURPVkRGb2hTY3ZzMS1idzV3MUxOeTBqWUJxVkV6LWFNSmJQa3diQnNlZ19VWkU2N0lIS0s1YTNzRmNEaGhibHlMekIwQTVVcHfSAcsBQVVfeXFMTWwzM055TjNOYzFqTUhjYVFGbFpMNkpoNFBXSTk0WFFFZmpsVVY0WGt4QnZFa1lCZGZxSUZnNkI3NWNmZUJPeG9kMVBZRmo4Z3lOeWFaRkRJRWw0ZVBfNTQ5N2kyTlJ0azh4UlA3YkxYN0ctU19OM1YycVN5RzYyRGdGbUdiVVV1VTdoT1NwbW5oTzc1Z0dTQU5TU0hxeUhZWVRnUk5qM2JzVU5UaVRMR0dWWHNsQWh5SXViRUNiQ2FnVDVmaVlEbUpaTFk?oc=5)
+
+---
+
+### [Für Sandra Horstkötter ist der ADHS-Club ein Ort, an dem sie sich verstanden fühlt](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGxRNDFHaDJ3UERmTzFOaEdzcVcyQjUzTzlEZGdfbjJITmhzejV1cFJTczlTOUo3VklCRXdMV2I5eHRwRHlVX0tVZkJFQmoxU0NCb1lDUF9rajFBMzg1ZXVjWk5zTkkzMVlUREo5WkZuQkpmd2MwUVZjN0NzSmo1Q1JBN21LcjNxT2fSAYgBQVVfeXFMUHNCTXlRRHJ0VzNKSWFJX0hYYTN0SDRnU3ZWUjRlU0dnTEFSN1JYTE1HTmVUUVA4ZjBTQ3B3eGx5aEttYlN3T3VkRWdfVzMxamFaY0Y0blRNd3Q1NzRORVRnU0VKR0xNWC1POFIwQUxpZVp4dmk1d1M3dkNnZ3RRRkhzMks5OFFxSw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [WDR](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGxRNDFHaDJ3UERmTzFOaEdzcVcyQjUzTzlEZGdfbjJITmhzejV1cFJTczlTOUo3VklCRXdMV2I5eHRwRHlVX0tVZkJFQmoxU0NCb1lDUF9rajFBMzg1ZXVjWk5zTkkzMVlUREo5WkZuQkpmd2MwUVZjN0NzSmo1Q1JBN21LcjNxT2fSAYgBQVVfeXFMUHNCTXlRRHJ0VzNKSWFJX0hYYTN0SDRnU3ZWUjRlU0dnTEFSN1JYTE1HTmVUUVA4ZjBTQ3B3eGx5aEttYlN3T3VkRWdfVzMxamFaY0Y0blRNd3Q1NzRORVRnU0VKR0xNWC1POFIwQUxpZVp4dmk1d1M3dkNnZ3RRRkhzMks5OFFxSw?oc=5)
+
+---
+
+### [Marie Nasemann räumt Fehler im Umgang mit ihrer ADHS-Diagnose ein](https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0pRU21ucDI4RkZSVThEeGRPNnF3QWk2M1VZajJBcEFQLU54aDNac1g3SENmMVVsTnJOWmFmbUlzWTBLNC0wcVBZSldEWmg3ZVhCSUVYNUVfMmRkemZFX3lIakV6WnVTTDQ1UTJkcWR5TEZaMzlSdGh2cTBrNU5SRWZ0ZVRkcmRwVDJkTS1ESDJYdlptUEVtODRHV3o2djN5NlJWMmxFSjc3bzB1?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [Prisma](https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0pRU21ucDI4RkZSVThEeGRPNnF3QWk2M1VZajJBcEFQLU54aDNac1g3SENmMVVsTnJOWmFmbUlzWTBLNC0wcVBZSldEWmg3ZVhCSUVYNUVfMmRkemZFX3lIakV6WnVTTDQ1UTJkcWR5TEZaMzlSdGh2cTBrNU5SRWZ0ZVRkcmRwVDJkTS1ESDJYdlptUEVtODRHV3o2djN5NlJWMmxFSjc3bzB1?oc=5)
+
+---
 
 ### [Termin: Selbshilfegruppe für Erwachsene mit ADHS (OSPE e.V.)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KcWhoSVVOd25hVU9ZUHVuMXFkNExaN0FyNENfZkl3ajVKT3FUX3NRUlFDa3ZLbVdkdVpVREVBTjhTeDc5bWZVWHpjY0RzVUMwVVg2dmVmZ29TbHM?oc=5)
 

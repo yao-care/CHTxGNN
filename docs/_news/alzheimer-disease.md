@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Alzheimer (alzheimer disease)"
+title: "Nachrichten zu Demenz (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Alzheimer (alzheimer disease). 11 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 12 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-17
 ---
 
-# Nachrichten zu Alzheimer (alzheimer disease)
+# Nachrichten zu Demenz (alzheimer disease)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Alzheimer (alzheimer disease)?">
-<strong>Alzheimer (alzheimer disease)</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Demenz (alzheimer disease)?">
+<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Alzheimer“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Alzheimer“ und 
 </ul>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (12)
+
+### [Ultrafeine Luftpartikel erhöhen das Risiko, an Demenz zu sterben](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ20wUWpYeTVTcXFKRVZrVXRCQXVMNlhEbWdncnExQm45cjJfRE5la2lfN19rTThzVTB4dlZpaEdNeWpPOHdleEFLVk0wMkZKRUNwNWJRelFEc3lTZGVPcE9yaDB1cWtTZGV3RXJTT2tpc0hBTlk3Q3lLLTRuRnNEa1BzaUxnYmhFWU9wRjdTSVR6aXE1TkZHZU5HZ0k4VmVCUUlN?oc=5)
+
+2026-12-16
+
+Quelle: [Scinexx](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ20wUWpYeTVTcXFKRVZrVXRCQXVMNlhEbWdncnExQm45cjJfRE5la2lfN19rTThzVTB4dlZpaEdNeWpPOHdleEFLVk0wMkZKRUNwNWJRelFEc3lTZGVPcE9yaDB1cWtTZGV3RXJTT2tpc0hBTlk3Q3lLLTRuRnNEa1BzaUxnYmhFWU9wRjdTSVR6aXE1TkZHZU5HZ0k4VmVCUUlN?oc=5)
+
+---
 
 ### [Alzheimer vor 65: Hörprobleme treten schon Jahre vor der Diagnose häufiger auf](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDNxaWJNNUhnSnNZT0hQc0NvaWRhRzJwM01DMXRfNlUxMjh4aVd5SXZCNm9IYThwcjRVYW9LT2tnOXB0Mk4yX0FCYS1HRjJTN29Kb1I2ZFJfU0FBdHFoU25QREVBSGg3dWxoeGxsLXVtaktzRHpXU2hJbXZqY3FMeC1HQ01KNk9JVkt4UnBoa1JIX2NQU29oSzMtS2U3aG9VbTJvbW1nNEpzSV9SZG5jbF9idw?oc=5)
 

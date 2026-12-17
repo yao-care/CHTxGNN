@@ -220,6 +220,16 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMijgFBVV95cUx
 
 ---
 
+### [Mateusz potrzebuje leku, by móc przejść przeszczep szpiku! - Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE95Wi1XdWRoMGExUlBBX0FaUnJZMmVxRWNzb2NIYTRKX1JaVm9sZm9aazIwbWVhNl9RX2tNMUo4RTFUYVJuQ1R6VHU3ZTV1RjVBTzZUamFFZ3ZOUDJXY0szTWFzQ3dFWHhmRkZLdlB3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE95Wi1XdWRoMGExUlBBX0FaUnJZMmVxRWNzb2NIYTRKX1JaVm9sZm9aazIwbWVhNl9RX2tNMUo4RTFUYVJuQ1R6VHU3ZTV1RjVBTzZUamFFZ3ZOUDJXY0szTWFzQ3dFWHhmRkZLdlB3?oc=5)
+
+---
+
 ### [Krebs im Rampenlicht: Wenn Prominente ihre Diagnose teilen - Fränkischer Tag](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYW5yNk54UHRtMlM0VlU2ZnBhWWVwNWczMmFlRzNIZkVCc2N3TG5sdzVDbzFRT2tDMDdKaWUyOEJHN1gzaFpfR0tSZ251NzdxSG00OWxCT25SdmZFa1d4Nl9WU3k2TjdzeHZnaUlPRlU3VGlta2dDNEJ4MXJ2aXh1SVR1c0xENkFpcmM1ZFNUOUh4QnpDWHB3ZVJ5OFdONWMtWHBNLXJVQ0FkYkcxbllEekJxTTJ1OHppX0tOYlhiTXV1OWc?oc=5)
 
 2026-12-14 <span class="news-indication-tag">Krebs</span>
@@ -527,16 +537,6 @@ Quelle: [VOL.AT](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXhGMFJhb3
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
 
 Quelle: [Blick](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTZ6NWNQZ3FGZmRhOTVpREJiV0RHdTBicWpIUTJEVzR1c2J5S0U0UVZVaWdZMEYxMGRMbEI0LWV5QnVISk9IUE0wMWhHMjFzUEU3Zk1YSUtLcFlGdHlWUmNZREhGMW5JTDFUa2RvTWdMUm9UZDlQRVRDbVJNSFRJT1JhSXlabUFIZ1EtTzZNY3RQaVpiUXpMMTdBQVZVX28?oc=5)
-
----
-
-### [Cannabisrauchen verursacht wahrscheinlich Krebs, sagt Krebsforschungsagentur der WHO - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPazNZNTdFMHFiNGxvRUFUaXEwVnRQV3U1MlNzMTNkRDVpa1hIWGFGeFdUVGZpY2ZCS1NiUnNRaVZxMWZfbEJTeUJEaDNONVlhTjVLVnR2Qy1WM1FaVEUtcDVoUkxySlhFSDNycnV1RFh1TGtCazA2UHNqNzgzdkIyODBWVzBMZG1ZYUlXS2ZtcEpjY1hLYmRXX2dWVGt2UWRVSGc3Smg4NFY1WjJnb2hQRVYxRlNtQXVmdGdlZnRSYVJqSDBqRGhReW56ZmRXb2E2Q2NNdTJNbFhJR1pxUVpYRDUxNA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
-
-Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPazNZNTdFMHFiNGxvRUFUaXEwVnRQV3U1MlNzMTNkRDVpa1hIWGFGeFdUVGZpY2ZCS1NiUnNRaVZxMWZfbEJTeUJEaDNONVlhTjVLVnR2Qy1WM1FaVEUtcDVoUkxySlhFSDNycnV1RFh1TGtCazA2UHNqNzgzdkIyODBWVzBMZG1ZYUlXS2ZtcEpjY1hLYmRXX2dWVGt2UWRVSGc3Smg4NFY1WjJnb2hQRVYxRlNtQXVmdGdlZnRSYVJqSDBqRGhReW56ZmRXb2E2Q2NNdTJNbFhJR1pxUVpYRDUxNA?oc=5)
 
 ---
 

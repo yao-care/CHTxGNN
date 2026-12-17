@@ -224,6 +224,16 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMijgFBVV95cUx
 
 ---
 
+### [Mateusz potrzebuje leku, by móc przejść przeszczep szpiku! - Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE95Wi1XdWRoMGExUlBBX0FaUnJZMmVxRWNzb2NIYTRKX1JaVm9sZm9aazIwbWVhNl9RX2tNMUo4RTFUYVJuQ1R6VHU3ZTV1RjVBTzZUamFFZ3ZOUDJXY0szTWFzQ3dFWHhmRkZLdlB3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE95Wi1XdWRoMGExUlBBX0FaUnJZMmVxRWNzb2NIYTRKX1JaVm9sZm9aazIwbWVhNl9RX2tNMUo4RTFUYVJuQ1R6VHU3ZTV1RjVBTzZUamFFZ3ZOUDJXY0szTWFzQ3dFWHhmRkZLdlB3?oc=5)
+
+---
+
 ### [Krebs im Rampenlicht: Wenn Prominente ihre Diagnose teilen - Fränkischer Tag](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYW5yNk54UHRtMlM0VlU2ZnBhWWVwNWczMmFlRzNIZkVCc2N3TG5sdzVDbzFRT2tDMDdKaWUyOEJHN1gzaFpfR0tSZ251NzdxSG00OWxCT25SdmZFa1d4Nl9WU3k2TjdzeHZnaUlPRlU3VGlta2dDNEJ4MXJ2aXh1SVR1c0xENkFpcmM1ZFNUOUh4QnpDWHB3ZVJ5OFdONWMtWHBNLXJVQ0FkYkcxbllEekJxTTJ1OHppX0tOYlhiTXV1OWc?oc=5)
 
 2026-12-14 <span class="news-indication-tag">Krebs</span>
@@ -531,16 +541,6 @@ Quelle: [Kreiszeitung Wesermarsch](https://news.google.com/rss/articles/CBMixwFB
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
 
 Quelle: [GALA.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5)
-
----
-
-### [Vergrößerte Lymphknoten erwiesen sich als Symptom einer fortgeschrittenen Krebserkrankung. Der 2-jährige Leon kämpft gegen ein Neuroblastom im IV. Stadium - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Neuroblastom</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5)
 
 ---
 

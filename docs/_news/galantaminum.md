@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Galantaminum?">
-<strong>Galantaminum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Galantaminum</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Galantaminum mit d
 <p><a href="{{ '/drugs/galantaminum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (12)
+
+### [Ultrafeine Luftpartikel erhöhen das Risiko, an Demenz zu sterben](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ20wUWpYeTVTcXFKRVZrVXRCQXVMNlhEbWdncnExQm45cjJfRE5la2lfN19rTThzVTB4dlZpaEdNeWpPOHdleEFLVk0wMkZKRUNwNWJRelFEc3lTZGVPcE9yaDB1cWtTZGV3RXJTT2tpc0hBTlk3Q3lLLTRuRnNEa1BzaUxnYmhFWU9wRjdTSVR6aXE1TkZHZU5HZ0k4VmVCUUlN?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [Scinexx](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ20wUWpYeTVTcXFKRVZrVXRCQXVMNlhEbWdncnExQm45cjJfRE5la2lfN19rTThzVTB4dlZpaEdNeWpPOHdleEFLVk0wMkZKRUNwNWJRelFEc3lTZGVPcE9yaDB1cWtTZGV3RXJTT2tpc0hBTlk3Q3lLLTRuRnNEa1BzaUxnYmhFWU9wRjdTSVR6aXE1TkZHZU5HZ0k4VmVCUUlN?oc=5)
+
+---
 
 ### [Alzheimer vor 65: Hörprobleme treten schon Jahre vor der Diagnose häufiger auf](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDNxaWJNNUhnSnNZT0hQc0NvaWRhRzJwM01DMXRfNlUxMjh4aVd5SXZCNm9IYThwcjRVYW9LT2tnOXB0Mk4yX0FCYS1HRjJTN29Kb1I2ZFJfU0FBdHFoU25QREVBSGg3dWxoeGxsLXVtaktzRHpXU2hJbXZqY3FMeC1HQ01KNk9JVkt4UnBoa1JIX2NQU29oSzMtS2U3aG9VbTJvbW1nNEpzSV9SZG5jbF9idw?oc=5)
 

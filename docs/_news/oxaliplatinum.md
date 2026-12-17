@@ -218,6 +218,16 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMijgFBVV95cUx
 
 ---
 
+### [Mateusz potrzebuje leku, by móc przejść przeszczep szpiku! - Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE95Wi1XdWRoMGExUlBBX0FaUnJZMmVxRWNzb2NIYTRKX1JaVm9sZm9aazIwbWVhNl9RX2tNMUo4RTFUYVJuQ1R6VHU3ZTV1RjVBTzZUamFFZ3ZOUDJXY0szTWFzQ3dFWHhmRkZLdlB3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Malignes Pleuramesotheliom (malignant pleural mesothelioma)“ (L2)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE95Wi1XdWRoMGExUlBBX0FaUnJZMmVxRWNzb2NIYTRKX1JaVm9sZm9aazIwbWVhNl9RX2tNMUo4RTFUYVJuQ1R6VHU3ZTV1RjVBTzZUamFFZ3ZOUDJXY0szTWFzQ3dFWHhmRkZLdlB3?oc=5)
+
+---
+
 ### [Krebs im Rampenlicht: Wenn Prominente ihre Diagnose teilen - Fränkischer Tag](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYW5yNk54UHRtMlM0VlU2ZnBhWWVwNWczMmFlRzNIZkVCc2N3TG5sdzVDbzFRT2tDMDdKaWUyOEJHN1gzaFpfR0tSZ251NzdxSG00OWxCT25SdmZFa1d4Nl9WU3k2TjdzeHZnaUlPRlU3VGlta2dDNEJ4MXJ2aXh1SVR1c0xENkFpcmM1ZFNUOUh4QnpDWHB3ZVJ5OFdONWMtWHBNLXJVQ0FkYkcxbllEekJxTTJ1OHppX0tOYlhiTXV1OWc?oc=5)
 
 2026-12-14 <span class="news-indication-tag">Krebs</span>
@@ -525,16 +535,6 @@ Quelle: [Blick](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTZ6NWNQZ3F
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Malignes Pleuramesotheliom (malignant pleural mesothelioma)“ (L2)</span>
 
 Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPazNZNTdFMHFiNGxvRUFUaXEwVnRQV3U1MlNzMTNkRDVpa1hIWGFGeFdUVGZpY2ZCS1NiUnNRaVZxMWZfbEJTeUJEaDNONVlhTjVLVnR2Qy1WM1FaVEUtcDVoUkxySlhFSDNycnV1RFh1TGtCazA2UHNqNzgzdkIyODBWVzBMZG1ZYUlXS2ZtcEpjY1hLYmRXX2dWVGt2UWRVSGc3Smg4NFY1WjJnb2hQRVYxRlNtQXVmdGdlZnRSYVJqSDBqRGhReW56ZmRXb2E2Q2NNdTJNbFhJR1pxUVpYRDUxNA?oc=5)
-
----
-
-### [Das Rauchen von Cannabis verursacht wahrscheinlich Krebs, so die Forschungsagentur der WHO](https://news.google.com/rss/articles/CBMid0FVX3lxTE9GQ1VCRURaZ0l1M2JsSFlicm1ScnhrWC1Xa3JkMlVqZGlSS2lsQmdUNDRDOWVWM2dpNUFDOGhTVkp0RXJmRlQzaHBUR21MaEY0eWpDMWszODhhQUhLYUluZjJDdFdFRUlKWVlHOUJuVlR4Z2lXWElr?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Malignes Pleuramesotheliom (malignant pleural mesothelioma)“ (L2)</span>
-
-Quelle: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9GQ1VCRURaZ0l1M2JsSFlicm1ScnhrWC1Xa3JkMlVqZGlSS2lsQmdUNDRDOWVWM2dpNUFDOGhTVkp0RXJmRlQzaHBUR21MaEY0eWpDMWszODhhQUhLYUluZjJDdFdFRUlKWVlHOUJuVlR4Z2lXWElr?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMieEFVX3lxTFA2YkhIaXl1VHR2NEFUQ1BfbnBqdTQwQTBLenJDSnJScVhGQnZYejV3cElVVzlfWGd4TVRXeGpsWWNONFliSkpJc3BWbzdiVzhBOGh2QWlaUkk1OTQ1WjREdmQ3Y3lNdzhpLTA5QlluT3BqeERfZFBWSQ?oc=5)
 
 ---
 
