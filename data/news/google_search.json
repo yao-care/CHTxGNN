@@ -1,71 +1,214 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-16T21:55:36.841699+00:00",
-  "count": 14,
+  "fetched_at": "2026-12-17T02:48:14.963636+00:00",
+  "count": 20,
   "queries": [
-    "Rhabdoid-Tumor-Prädispositionssyndrom",
-    "Rhabdoider Tumor",
-    "Rhabdoidtumor",
-    "Rhabdomyosarcoma",
-    "Rheumatoide Nodulose",
-    "Richter-Syndrom",
-    "Richter-Transformation",
-    "Riesenpapillenkonjunktivitis",
-    "Rippenfellkrebs",
-    "Rosazea-Bindehautentzündung",
-    "Rosazea-Konjunktivitis",
-    "Rückenmarksentzündung",
-    "SA-Block",
-    "SCAD",
-    "SCLC",
-    "SIV-Infektion",
-    "SSSS",
-    "Salmonelleninfektion",
-    "Salmonellenvergiftung",
-    "Salmonellose",
-    "Sanfilippo-Syndrom",
-    "Sarkoglykanopathie",
-    "Scheidenpilz",
-    "Scheidentrockenheit in den Wechseljahren",
-    "Scheie-Syndrom",
-    "Schenkelblock",
-    "Schilddrüsenhormonresistenz",
-    "Schilddrüsenüberfunktion",
-    "Schizoide Persönlichkeitsstörung",
-    "Schizophrenie",
-    "Schizotype Persönlichkeitsstörung",
-    "Schizotypische Persönlichkeitsstörung",
-    "Schlafkrankheit Narkolepsie",
-    "Schlafstörungen",
-    "Schlaganfallerkrankung",
-    "Schubförmig remittierende Multiple Sklerose",
-    "Schuppenflechte",
-    "Schwangerschaftsvergiftung",
-    "Schwannom",
-    "Schwere kongenitale Neutropenie",
-    "Schwere nicht-proliferative diabetische Retinopathie",
-    "Schwere nichtproliferative diabetische Retinopathie",
-    "Seborrhoische Dermatitis",
-    "Seborrhoische Keratose",
-    "Seborrhoisches Ekzem",
-    "Sehnenentzündung",
-    "Septische Arthritis",
-    "Septumdefekt",
-    "Seromukotympanon",
-    "Serpinopathie mit toxischer Serpin-Polymerisation",
-    "Sicca-Syndrom",
-    "Sichelzell-Beta-Thalassämie",
-    "Sick-Sinus-Syndrom",
-    "Simian-Immundefizienz-Virus-Infektion",
-    "Simian-Immundefizienzvirus-Infektion",
-    "Simiane Immundefizienzvirus-Infektion",
-    "Sinusknotenerkrankung",
-    "Sinusknotensyndrom",
-    "Sklerosierende Cholangitis",
-    "Solides pseudopapilläres Pankreaskarzinom"
+    "orthostatischer Tremor",
+    "panuveitis",
+    "paranasal sinus neoplasm",
+    "paranoide Persönlichkeitsstörung",
+    "peptisches Ulkus",
+    "perforiertes Magengeschwür",
+    "periodische Lähmung",
+    "persistierende fetale Zirkulation",
+    "persistierende pulmonale Hypertonie des Neugeborenen",
+    "phobische Störung",
+    "plantare Fibromatose",
+    "polyartikuläre juvenile idiopathische Arthritis",
+    "postinfektiöses Syndrom",
+    "postmenopausale Osteoporose",
+    "posturales Tachykardiesyndrom",
+    "posturales orthostatisches Tachykardiesyndrom",
+    "primäre Amyloidose",
+    "primäre Hyperoxalurie",
+    "primäres kutanes B-Zell-Lymphom",
+    "primäres pulmonales Lymphom",
+    "pulmonary arteriovenous malformation",
+    "reifer Star",
+    "renal hypoplasia",
+    "renaler Diabetes insipidus",
+    "respiratorische Insuffizienz",
+    "rheumatoide Vaskulitis",
+    "sarkomatoides Mesotheliom",
+    "schmerzhafte Neuropathie",
+    "schmerzhafte Polyneuropathie",
+    "schubförmige MS",
+    "schwangerschaftsassoziierte Osteoporose",
+    "schwarzer Hautkrebs",
+    "schwere Präeklampsie",
+    "scleroderma",
+    "septikämische Pest",
+    "septische Pest",
+    "seröse Otitis media",
+    "sinoatrialer Block",
+    "sinuatrialer Block",
+    "sinusoidales Obstruktionssyndrom",
+    "solid-pseudopapilläre Neoplasie",
+    "spastische Tetraparese",
+    "spastische Tetraplegie",
+    "spermatozytisches Seminom",
+    "spermatozytärer Tumor",
+    "spinozerebelläre Ataxie",
+    "spontane Koronararteriendissektion",
+    "stiller Hirninfarkt",
+    "telogenes Effluvium",
+    "thrombotisch-thrombozytopenische Purpura",
+    "thrombozytopenische Purpura",
+    "thyreotoxische periodische Paralyse",
+    "transient ischemic attack",
+    "transiente Ticstörung",
+    "tricuspid valve prolapse",
+    "trigeminoautonome Kopfschmerzen",
+    "trockene Augen",
+    "umschriebene Entwicklungsstörung",
+    "urogenitale Schistosomiasis",
+    "vaginale Atrophie"
   ],
-  "failed": 4,
+  "failed": 0,
   "news": [
+    {
+      "id": "d7f21856daf1",
+      "title": "Gefährlicher Straftäter aus Bremen: Half sein Umfeld bei der Flucht? - buten un binnen",
+      "published": "2026-12-10T08:13:18+00:00",
+      "summary": "Gefährlicher Straftäter aus Bremen: Half sein Umfeld bei der Flucht?&nbsp;&nbsp;buten un binnen",
+      "sources": [
+        {
+          "name": "buten un binnen",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ0IwbDFPX25EcHo4cUtuTFdlVVREWlZRcktGdzlxOVlnU2hBa2lZRFRYRVRjSWNTd3BsVTI5RTFWNDBpOVljLURfQkVkc2tXaU8teUVOQURNRmV6Y0pkc2M1SVFHN09ySFY0bzM2bERfN2l4UE5xb2NSeU5wQUt0WGZoSTgzZVl4QnZ2aGlEYW0?oc=5"
+        }
+      ],
+      "query": "paranoide Persönlichkeitsstörung"
+    },
+    {
+      "id": "2f0ce2fd9ede",
+      "title": "Schüsse auf Polizisten hinter Tür: Wie psychisch krank ist der Angeklagte? - WP | Westfalenpost",
+      "published": "2026-12-10T05:03:00+00:00",
+      "summary": "Schüsse auf Polizisten hinter Tür: Wie psychisch krank ist der Angeklagte?&nbsp;&nbsp;WP | Westfalenpost",
+      "sources": [
+        {
+          "name": "WP | Westfalenpost",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOXAyNUotcWpmSW1FMENTVElCd2lHcGNwMDRhYUVnVllxWW5KMWhTS0lqaFpra1hkbngzNUM2bnNvOEN1WXVOTXhBTkwtaElPTVltLTh0dTBZUmcxNFAybE4xemh5bUtYTVg3NUVqUTVyS19ZUV81Wkh6cFF6clVpS0NjczhBcnV1Q1lHUmMwZXlqQTB3c05STTZ2M1FmTFhITHFyNHpNc3dCdExEcWNDTVpQZHlsWXpYUkZGaDFHU3hXQVEzZFpsWQ?oc=5"
+        }
+      ],
+      "query": "paranoide Persönlichkeitsstörung"
+    },
+    {
+      "id": "123ef729e63a",
+      "title": "Novo Nordisk und das NIH starten eine Studie mit einem Inhaltsstoff eines Gewichtsverlustmedikaments für Long Covid. - Quartz auf Deutsch",
+      "published": "2026-12-11T13:35:27+00:00",
+      "summary": "Novo Nordisk und das NIH starten eine Studie mit einem Inhaltsstoff eines Gewichtsverlustmedikaments für Long Covid.&nbsp;&nbsp;Quartz auf Deutsch",
+      "sources": [
+        {
+          "name": "Quartz auf Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vRW5OVGo1ZTMxdTcxbEhsWU1LZjMwUHo1MzNPS1ZBMUwtUG5LY20yRUs2bDFFSXRGelJfT0xMbTU5ZTBhTTRTX2thMTBTblRod3NHRDVVajFNWHBFYXB1dEFPSUYzRXBLQl9CRU5YMVVLWEs3R3BTUHBn?oc=5"
+        }
+      ],
+      "query": "posturales orthostatisches Tachykardiesyndrom"
+    },
+    {
+      "id": "b351bc5d7837",
+      "title": "Die Kombination aus frühzeitiger Behandlung und Prävention ist unerlässlich, um besser auf die Belastungen durch Denguefieber reagieren zu können. - Vietnam.vn",
+      "published": "2026-12-15T13:05:16+00:00",
+      "summary": "Die Kombination aus frühzeitiger Behandlung und Prävention ist unerlässlich, um besser auf die Belastungen durch Denguefieber reagieren zu können.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWm1ONVRNcTJsR2xtTTRyakE1ci00VHdlYTlETERXWVdtM09DTGZiM09udzhVbi13Tm5YODdYc3lIbXZsNmZvY2hVNHNzc1lpMERQT2xIc1RMWlhzX0lBMVhUa0o5cEFLaHR1OVNEWEU0eTZwRUtDR2pQYTg1ZkhzdzlZWmxRZWppU0JCYl9ocHJCSEtzcTNCR3JBa1BiVjBhU3dEYVdpM1pQb3FoemN2THhHcUcyYWh4amkwOTRrVlZ4dU0?oc=5"
+        }
+      ],
+      "query": "respiratorische Insuffizienz"
+    },
+    {
+      "id": "bde4b79b54c0",
+      "title": "Das Gesundheitsministerium aktualisiert die Richtlinien für die Diagnose und Behandlung von Denguefieber. - Vietnam.vn",
+      "published": "2026-12-15T04:11:52+00:00",
+      "summary": "Das Gesundheitsministerium aktualisiert die Richtlinien für die Diagnose und Behandlung von Denguefieber.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTndzNVphYkptWEhyWWxPdzZvNVRqTmFwLTAyZTN0T0xJRXZXMW8yVnFfaW9VanNiSDRvYU92UmpFc1hSWVVGa3BjQ1ZyMUJPS0FMRG5URkQ5akFoQ2ZDY3ZMTGNMZWRBS3lsVVlMTU5KX0x0S0UxNDBPbjhwMlpxZm9QVkhKdjRDR2FxNnB1RDFlTm01NkFLaA?oc=5"
+        }
+      ],
+      "query": "respiratorische Insuffizienz"
+    },
+    {
+      "id": "2d9d1ac076f4",
+      "title": "„MS-Buddy“: KI trifft MS-Wissen, AMSEL e.V., Story - lifePR",
+      "published": "2026-12-14T08:20:00+00:00",
+      "summary": "„MS-Buddy“: KI trifft MS-Wissen, AMSEL e.V., Story&nbsp;&nbsp;lifePR",
+      "sources": [
+        {
+          "name": "lifePR",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRHp3X1FGR2dXcG1MWUVDYkwxS3RGaEh3U05ybmdJMUU4a3A5NTlaQ284cVdqTzBLYU9YY3hQd2dMVXRMdnZZZzNDbjcyNXFtQ0xCNHozSUZ4WklmcVhoUXlwU3hZQmFuS0VjcmJGVjhSZ2xQLWdjZUtUdl9fcjVuYXZkZFRNRTI5TkZZOHBJNklNcGtMT0o1Yi1ZbENtejZyTWtHMzN0NzBDVFFpVFhtTTBEbFlvcklRTmdBbndmRWFCUm5TTlNYTU1NR1Ayc3RROGtEdVBta0FwUUdyM1BqeTJQUTNaYjc0RDhrVTYzX1YtMnNfZWM5VzhPcWpRd1FrVmFoVw?oc=5"
+        }
+      ],
+      "query": "schubförmige MS"
+    },
+    {
+      "id": "58ee033e139b",
+      "title": "Patrice Aminati spricht über Ex-Partner Daniel - WEB.DE",
+      "published": "2026-12-16T12:11:56+00:00",
+      "summary": "Patrice Aminati spricht über Ex-Partner Daniel&nbsp;&nbsp;WEB.DE",
+      "sources": [
+        {
+          "name": "WEB.DE",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTc2Z0lMRGJmWXk2SGVPdEQ2YVFuaWtHX0VTYUcwWkktNEtQV2ZNdm14TG1sRFh0OGs5eVJkbW84MjFCYTZNRFpfSFoxVnY4Y3NUb0FxNjhYVFRzTHN1b2plcEJ1WW1raEJ2QkNlZmZVcGFCNG5scmQwSlpnVE5BMm56NDZBTGVOcHRXY1ZVd3piNWtmb3BlSg?oc=5"
+        }
+      ],
+      "query": "schwarzer Hautkrebs"
+    },
+    {
+      "id": "3bce4618bbd1",
+      "title": "\"Ich wünsche mir viel Zeit, viel Leben\" - GALA.de",
+      "published": "2026-12-16T10:05:00+00:00",
+      "summary": "\"Ich wünsche mir viel Zeit, viel Leben\"&nbsp;&nbsp;GALA.de",
+      "sources": [
+        {
+          "name": "GALA.de",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeEdHNTJKZ2F5UkRibVFZNUIyS3p4XzN6UjNQeVpzd1FkRVNEU3EtQUo1dkxGdW1maGpzT1JKWmpKcV9wSzk1RFFobENDOWNrYmozN3R6ZXJMVTFFOENuNmJCVHZkRDNPMGgzekVqaFBoVnpJeXhFY21tYjZoTDdFa2hOMTBod2UtU3NCY21heERTSndPRnVUVzhPaHozVlYzODgwMlphYW5iZDV2WGd4S1lNZG5wMC1nYlJSdA?oc=5"
+        }
+      ],
+      "query": "schwarzer Hautkrebs"
+    },
+    {
+      "id": "220630608a75",
+      "title": "Keine von zehn Hautkrebs-Apps erkennt gefährliche Muttermale zuverlässig - Forschung und Wissen",
+      "published": "2026-12-10T06:56:28+00:00",
+      "summary": "Keine von zehn Hautkrebs-Apps erkennt gefährliche Muttermale zuverlässig&nbsp;&nbsp;Forschung und Wissen",
+      "sources": [
+        {
+          "name": "Forschung und Wissen",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcVB5R2syUFVQcWlUdERVSVoyRmVEWjBhU1g5N1dtZ3VITGxfSUg0Ml9HVG50QWRiVlJTWjdJVV9Ud3g1NEozdC1LWXB0NXVPNlp6YzJQSlRGU21pR1p4OTZmd3UwZWdheWRpZkZaelJzRE5wYjI3YkpiRlFaSDFGaU50S2ZIc1pqeVZ4RDlEb0JQZlZJcFBHU0dmWjhEallZX1BLTjJreFE3bndZQ0xMWExwNDdmTWR1ZFphZzlndUROUWYwZzhCVUVpZmNSd2RXWTFDVmxCOA?oc=5"
+        }
+      ],
+      "query": "schwarzer Hautkrebs"
+    },
+    {
+      "id": "448f370ab7f1",
+      "title": "Arginin verringert Amyloid-Aggregation in Tiermodellen - Denkstrom",
+      "published": "2026-12-16T11:14:00+00:00",
+      "summary": "Arginin verringert Amyloid-Aggregation in Tiermodellen&nbsp;&nbsp;Denkstrom",
+      "sources": [
+        {
+          "name": "Denkstrom",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS1RyQVJqWXJVakNTNUJnUlkwTlpYTDUyTkwxRjBuM1JvcUZUcHhPTEdISUIzbTM3akI3LWxIVFhld1hVTG5GNi1EVTc4UjlVdDhnYTdSSm50U05jZm01cF9UN2ZnYVZDbFNqaC15QUpZeWpWZ0xzZXNlNGpCWEFCSnV5OWJhbHNNZHVBaTdB?oc=5"
+        }
+      ],
+      "query": "spinozerebelläre Ataxie"
+    },
+    {
+      "id": "08c6dcafb0ee",
+      "title": "AC Immune: Mit frischem Kapital Richtung Parkinson - transkript.de",
+      "published": "2026-12-10T15:02:03+00:00",
+      "summary": "AC Immune: Mit frischem Kapital Richtung Parkinson&nbsp;&nbsp;transkript.de",
+      "sources": [
+        {
+          "name": "transkript.de",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmNMYUhhVEpKTS1TSUowTTBfWHRGbkJzQXd3R2ViRE1tRXBUcWc2bE1EM3pKbENEWTU0NXhPcHI4NTFQeTFRc05CNUg2ajVpN0g1c1lmc0syaG1nU1hQTDB0U0xNSy1CZVFRb0NPQzUxRVlLZGN1NXZYUVo0RENTcXYySVFvSnBjSm51Z1B3?oc=5"
+        }
+      ],
+      "query": "spinozerebelläre Ataxie"
+    },
     {
       "id": "c38cb70b674d",
       "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen - healthcare-in-europe.com",
@@ -77,176 +220,111 @@
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
         }
       ],
-      "query": "SCAD"
+      "query": "spontane Koronararteriendissektion"
     },
     {
-      "id": "e5e9e59f2bb3",
-      "title": "Die 17 besten kostenlosen CAD-Programme für 3D-Modelle – Übersicht 2026 - 3Druck.com",
-      "published": "2026-12-10T04:03:37+00:00",
-      "summary": "Die 17 besten kostenlosen CAD-Programme für 3D-Modelle – Übersicht 2026&nbsp;&nbsp;3Druck.com",
+      "id": "91edb1842b9f",
+      "title": "Asymmetrie des Mundes nach dem Aufwachen: Ärzte warnen davor, dass dieses Phänomen in der kalten Jahreszeit häufig vorkommt. - Vietnam.vn",
+      "published": "2026-12-15T06:19:44+00:00",
+      "summary": "Asymmetrie des Mundes nach dem Aufwachen: Ärzte warnen davor, dass dieses Phänomen in der kalten Jahreszeit häufig vorkommt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "3Druck.com",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JVkkyRXNfbGpKQ25oOVk2blR2RUY2anNhc2RWcHg1VzhqNVc5djNkZndWQWZrRHpnQzVUOGp6TVE4VUVoODNqclpUVDdjZU8xNnloT0MzemE3RWNSYmZwMUVsajBWSTkwVTMyN1ota3BidktkSjU3dXhR?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWEpxY0paSUhwYUZEeFd2cE9CN2tzek9FREkyMzZRTTRqNjRMbTVpUlI2anR1a0RXYjl6YXBydjBlLVI3WkUzVU5ZRlAwcHFNM0FDT2NjdmFhUE1XdVlPWUxlUFdDUzQ5VXpMMF9BWFlWTld0QmVSSHNMaVFlVGU3cWlMVjZZUkp0cUo1em10SUN6TnF3U2xqVGhPcXVXZw?oc=5"
         }
       ],
-      "query": "SCAD"
+      "query": "trockene Augen"
     },
     {
-      "id": "e4adeb745f5a",
-      "title": "Fachliche Weisungen §§ 11–11b SGB II – Einkommen - FragDenStaat",
-      "published": "2026-12-16T04:26:16+00:00",
-      "summary": "Fachliche Weisungen §§ 11–11b SGB II – Einkommen&nbsp;&nbsp;FragDenStaat",
+      "id": "f602ac4d34f8",
+      "title": "SSA Antikörper Positiv: Ergebnisse, Risiken und nächste Schritte - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "SSA Antikörper Positiv: Ergebnisse, Risiken und nächste Schritte&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "FragDenStaat",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVVlSDFfVjFzek5OMmhvdVZCUHNOQW13ampxTkZVaUV4V3B0clc2T21ZUFlyV21qaWt1TVRfczF2Nml5WC1Sdm1YN2FsdEszUk1DSzMxSXZTeVJVUDYxWjF0c3VfUjFBQ1NQVzlmTW0zdnVKejJoajhqR1F4bDVrSTNOOU5iQ3NB?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDFvRnBYV0pKOFJCMkhNZHZZQmlxQUtEMnlfVFhWZ0dpdUpCbi16VWNxQ2VFRm5wWF9SdHNmNUhETF9NbVFpODFoc2ExaUo4SzZaODFDNGVtSW5jMjBUUVhOVVlqWHhlb0hTWU1ZYWRWQVNGSmh4MVhyQ0lnSENmUXdsX3B6azh4eXg0amMxVVBJVGM?oc=5"
         }
       ],
-      "query": "SSSS"
+      "query": "trockene Augen"
     },
     {
-      "id": "b60c71c4b683",
-      "title": "„Noch hochgefährlich“ - Lebenslang und Einweisung für Linzer Amokläufer - Kronen Zeitung",
-      "published": "2026-12-16T14:08:00+00:00",
-      "summary": "„Noch hochgefährlich“ - Lebenslang und Einweisung für Linzer Amokläufer&nbsp;&nbsp;Kronen Zeitung",
+      "id": "688863b17d79",
+      "title": "Hinweise zur Anwendung von künstlichen Tränen und Vitaminpräparaten bei übermäßigem Tränenfluss. - Vietnam.vn",
+      "published": "2026-12-12T02:09:57+00:00",
+      "summary": "Hinweise zur Anwendung von künstlichen Tränen und Vitaminpräparaten bei übermäßigem Tränenfluss.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhWjRCMDZTUkZWamVXOVJEUGtZS29DVTBDT0FZMnYzbVpyUzQzMnJNbGtnTmpGLWNmUHppWjVKVHhmUQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0ZyYVRFOTY4aXd3MUYyMW1NSHhzNTdCNWdCVFE3V2gxQ1pxb0FKVl9vZ1NqWVZxWEVBTHoxOWhrUWRxeWxTTFJKOGM2LXN2TzFvZ3BGaWdrZmNIN3htY213amFKcDJJV3BsY3J4SnhyVFFTdDM3Wk1IdzR6ODh2OEtqMDNlcjB4T01EVi0ySmNTTGpTZFNVS1ZTQWJmdGJFOUFMVG1XVkI?oc=5"
         }
       ],
-      "query": "Schizophrenie"
+      "query": "trockene Augen"
     },
     {
-      "id": "17dd0a0db34a",
-      "title": "Mordprozess Linz: Gutachterin attestiert Zurechnungsfähigkeit - austria.com",
-      "published": "2026-12-16T10:41:12+00:00",
-      "summary": "Mordprozess Linz: Gutachterin attestiert Zurechnungsfähigkeit&nbsp;&nbsp;austria.com",
+      "id": "8bc47819335b",
+      "title": "Diese schweren Augenerkrankungen sollten Sie kennen - BILD",
+      "published": "2026-12-11T14:41:12+00:00",
+      "summary": "Diese schweren Augenerkrankungen sollten Sie kennen&nbsp;&nbsp;BILD",
       "sources": [
         {
-          "name": "austria.com",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFBZWnBHWnItaUZwTlJGZHo2Vm1JMVNYQXdBVEpNNE9YbkhucFA5RzRVXzVEM0F2NFV0eEZDcVJsVFhmeEpkV21od1lTR1JLN1Z2NmdKRTdYUmdfNjFfMVpSM0FlMEhDcmFaQnBMNXVGaTNrTkh3SHhoUWpwS09ZSGp3b19mRlVuVGg3S2F5WVdiWkNaQU05Q2ZjS1VMNWM3UGhWcw?oc=5"
+          "name": "BILD",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbGFJNVhFckkyalZsZjVTOVd2b2JLX0QtdjNoOWgzelBsS254MzdQRkFNQWFIRVZBc01NUnAyaXJmMks4bXl5MUZlZUl3SWVnZ0hMMTAtVDBUM3h0TE9UVzNUR3ZuU2FCVmtFSnZzQi13eXN2UkExZkl2d0JSdU9BU3F4bkxpenpDZ3ZxbWpCOUItZnZQZnF4eEVSNnVDWGxieTQ3N0YyTk1WU2lFeGZqbXNDS0RPM25W?oc=5"
         }
       ],
-      "query": "Schizophrenie"
+      "query": "trockene Augen"
     },
     {
-      "id": "c142ca178c27",
-      "title": "Mordprozess in Linz: Gutachterin widerspricht Angeklagtem - NÖN.at - Niederösterreichische Nachrichten",
-      "published": "2026-12-16T10:06:00+00:00",
-      "summary": "Mordprozess in Linz: Gutachterin widerspricht Angeklagtem&nbsp;&nbsp;NÖN.at - Niederösterreichische Nachrichten",
+      "id": "15cfff3d1852",
+      "title": "Trockene Augen im Winter: Diese Augentropfen empfiehlt die Stiftung Warentest - wmn.de",
+      "published": "2026-12-11T14:09:30+00:00",
+      "summary": "Trockene Augen im Winter: Diese Augentropfen empfiehlt die Stiftung Warentest&nbsp;&nbsp;wmn.de",
       "sources": [
         {
-          "name": "NÖN.at - Niederösterreichische Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYzQxMzU3cXFWN0w2ZlA2ZXlWWkdibkZRZTFjXzN2TkoyVnZGT2toQ3lWRFowdjh2RWdWcU1jWjE0dThjZWFBT2NhZ2drTVd1S09pN1NxeGw4UDlOM3Q1cEdpRXctdmFLM3JmaE5WSUJwUHA1aWJ5TzdZQTJwWFM5SXZpbmpYVFJaLTJCN2NqSVZyVmlRbnFHUmFXZUs2M1NVTnZPSkZ1Ul8wMGI1RjB0SDY3YlNDcTJ1Uk9mUXBfTHVId0V2c2pIak1lYkU?oc=5"
+          "name": "wmn.de",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUVBEXzcxUmp3Y2s1NUQ4dERGTnN4WWRyMmpyYnZGMmVrVHRiOG9JVDB3dVJCNXRneUZ2alpqd0l0SU5qWUhZSTZuWFNQcDBqVTZ0c3BtUjZLa0l2VHBvMHp1QThleHpZeW1DOEduMGp4cFZad3A3WjliSnRPR3N0VFprMXRXVnRZcnBwSFdVaF9TUFdIMF9uT05vSEx5QUJIUGpKTXN0MXJleTVxUkVibklNMEtaRkpUaUdoVU5ydTZwaXBMTGd6VA?oc=5"
         }
       ],
-      "query": "Schizophrenie"
+      "query": "trockene Augen"
     },
     {
-      "id": "64a5a14e877e",
-      "title": "Rose - Eine unvergessliche Reise nach Paris im Cineplex Lörrach - www.cineplex.de",
-      "published": "2026-12-15T16:45:04+00:00",
-      "summary": "Rose - Eine unvergessliche Reise nach Paris im Cineplex Lörrach&nbsp;&nbsp;www.cineplex.de",
+      "id": "0f0e0aabf5ae",
+      "title": "Optimales Raumklima im Winter: So hoch sollte die Luftfeuchtigkeit in den Wohnräumen sein - SOL.DE",
+      "published": "2026-12-11T12:59:06+00:00",
+      "summary": "Optimales Raumklima im Winter: So hoch sollte die Luftfeuchtigkeit in den Wohnräumen sein&nbsp;&nbsp;SOL.DE",
       "sources": [
         {
-          "name": "www.cineplex.de",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3hqYjRKZ3lXM0RCeWh5SnBjVmN1WFZKX2JnNmlnSW0xWkxmSmExVE8yLTF0cVdBLTZCaDNHcno2QUdFbFNIUHJyalo4M3NkQlZ1SjNoUzFtUm1ELTE2Mjc2RDFpS3RTazQ3QXc4VHR3N3RRckxTT0ZZcUxBRkxzRS1EQjQ2MkU1bTFaU2VlTEc3N3VNeEJhZUV2TFd3UWc?oc=5"
+          "name": "SOL.DE",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQakRPdXlwOUpUWGlyTWYtT2Uya2FTdFRtbDl4X1k3ZHkyS1p6V1VXZUhPQU01T1czUDY2RzZQWDd1MkNGanZkSWRTWnhYMkpKVm5aSE1pb0UyWUY5NEI1Q1FPMzdqcUtOeWVSYkJZZ1ZUQXBTWjNQZHpPT3o4LThqYlIxT3RuRUNYVzBicjJBcGJudmx3dnlrNXhXeENPeG00bFMwWGsxWFdwN0pMdmJ5MXNTUGJkdTJkU0p3QmtJSW9SOVVQQmY4MEtxalVESWM?oc=5"
         }
       ],
-      "query": "Schizophrenie"
+      "query": "trockene Augen"
     },
     {
-      "id": "a729bf33e004",
-      "title": "Prozess am Landgericht Mönchengladbach: Angeklagter (24) gesteht Auto-Diebstähle und Eingriff in Straßenverkehr - RP Online",
-      "published": "2026-12-15T16:13:00+00:00",
-      "summary": "Prozess am Landgericht Mönchengladbach: Angeklagter (24) gesteht Auto-Diebstähle und Eingriff in Straßenverkehr&nbsp;&nbsp;RP Online",
+      "id": "1154e3103ae6",
+      "title": "Glaukom: Viele Patienten fühlen sich schlecht aufgeklärt - esanum",
+      "published": "2026-12-11T06:11:06+00:00",
+      "summary": "Glaukom: Viele Patienten fühlen sich schlecht aufgeklärt&nbsp;&nbsp;esanum",
       "sources": [
         {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUEVNSEhEOHJjY3Rvc0g2czBIYnI4Z0lrRkQyMzgtRlFIcXNYckZfekNMZ3BGYzhGSFBBZTM1dHdSbUpWVWxSV2h1ZFI4UmtDa1FNR3hHT2h1TlZpckpnZTFacTVoS2xFZDREcUFMSEVoUHJsSi1OSlUtRFE0Um9jLUNaTWI0SmNoeWtRV29nZ3lUVWo2ZmRkbm9Wd2N1eGJSUU1rNkpIbTlwQmdYcGtYeldINGFwRlBMVlZYSFRNZ0d1bkVMVmdnblhOMmNZMy1oX2tlOXBB?oc=5"
+          "name": "esanum",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVVpMNjFOVlg3Ml9wSEhGNzV0dHltV1hvVjctR1FtQ0YtdDhmVGN0a1FYekFVR215QTBSUWhKV3E3YUFjQ3VaT0YtWUR2VmZ0TFZUX3pTQ1ZoemxIYVpKNFNnYjE2aXI5bm5kM2NwcWpiZ2o3cDlPYkN4TjNFUXBBWklnVHN1dWlqN3VWZjVKUUV6eUpJSW10Qm5GOUh4MkkyZWRXZTlPYk5LV21KSVdhRGpuRUc1Tnkyd2QyRUpFRWFQRURtX1NaNkJjUEFoVHNtUQ?oc=5"
         }
       ],
-      "query": "Schizophrenie"
+      "query": "trockene Augen"
     },
     {
-      "id": "0ddf88b9b00b",
-      "title": "Mit Messer an Neuköllner Bushaltestelle auf Fremden eingestochen Angreifer leidet unter Schizophrenie – Gericht weist ihn in forensische Psychiatrie ein - Tagesspiegel",
-      "published": "2026-12-14T14:03:07+00:00",
-      "summary": "Mit Messer an Neuköllner Bushaltestelle auf Fremden eingestochen Angreifer leidet unter Schizophrenie – Gericht weist ihn in forensische Psychiatrie ein&nbsp;&nbsp;Tagesspiegel",
+      "id": "1f2d934acb42",
+      "title": "Ab wie vielen Dioptrien kann man die Augen lasern? Grazer Augenarzt erklärt, worauf es ankommt - MeinBezirk.at",
+      "published": "2026-12-10T08:31:00+00:00",
+      "summary": "Ab wie vielen Dioptrien kann man die Augen lasern? Grazer Augenarzt erklärt, worauf es ankommt&nbsp;&nbsp;MeinBezirk.at",
       "sources": [
         {
-          "name": "Tagesspiegel",
-          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQjJ3bjR3SThXTW93ek44X1hXd3VPRktFN2ZORzhydGRhWUwtOS13OTVjVkxNbW51ZGNzOVFzNGU5Szc1WjVOQlBQdEU0dUs5ZHZkczNBN3ZPbVFyc2hnUnMyczdNbTVtUnBMSXMxSVlpZGREV0Q3MDlxc09tZllTWnZwTUMzdUxoR21TTlJqUnRoQVdkbzNqRnVaR0ZfRThnLXZpQ0VqR1BaMDM0QzVzSG1jRkpaS19TYW5SQ21Lamw2QzVrU0RnSTdTY0h0QTM1LVVjekVWeHozd2EyS2hjRlctcmhtQ04tVXFKM0x0SXI1bTBnM0pjRTlNWjZiRGQ4TW03VDFmaUhFQWZPclluNFVxYXRhTmVGWDhKb2Y3Vy1YNDJZTnZr?oc=5"
+          "name": "MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcFZxemtnU3FCdlJYaTQtTC1ncmd6VV9kTTlyMW1nTkdwaGNvNUxzdDNPTWlPSkxmaDNEVHh3eEYxcnlkNVNKYVcwQjh1aW1KbmMxbHZhZldZRjRBODdDbDA0OTM2MFJITUc5NGtGQV93LUJ3RHhBMVZIWFJ4ejN2YjJ1LUtoRDlaLUhjSl95NGNkbVN4VkVCdXdQTjV5V2FPZDBNTU0yS2ZWZkFWcWxDM1p4RVJRVFYtQ04yRC12eE40SlIzTnRVVzF1eXRlY0hfcVdBNkozZjhWNmU0czZHamwyemoyRVl4MzVwRnBn?oc=5"
         }
       ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "e3f7a602b6c2",
-      "title": "Meine Königin – Residenztheater München – Claudia Bossard bringt Caren Jeß' tierisches Schizophrenie-Stück zur Uraufführung - Nachtkritik.de",
-      "published": "2026-12-13T08:14:55+00:00",
-      "summary": "Meine Königin – Residenztheater München – Claudia Bossard bringt Caren Jeß' tierisches Schizophrenie-Stück zur Uraufführung&nbsp;&nbsp;Nachtkritik.de",
-      "sources": [
-        {
-          "name": "Nachtkritik.de",
-          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPSVRKV2FqZTB0NXN6S3p5N1VwMzFEY0U3eHJyUG9MRkV5VkZ0WE5MZS00UzdWcGt4R0J3Sl9Zc25YSllVd1BQQzJPSl8yU19mejBjLXJ1NDdYVWZwSC1iUWhBYkFZdnRVWWdlMDBfVjZNc1owd1BVLVZ3b0pBTVA2bkZhd3NHeVYwTzVlQXc0S3U3Q3JGb1dOeWl3dXBaMGZ6YTN3OHpyZ2FyN3JCcEVCdERiZXpMOUEyWVVxYzZoQTJIa2lsdUpwLUx5RWlZZUVzY1cxZzJ6NEZyTVBCYl8yR0Z2V0NTbXJQUm9WQ2sxdVotdHQ4VWNkblUwSGNHbEQwVng4bTR2emZZNE85aThaZWpoeDRYQ2RuSUlTbndod0lnNzExaGQ5S0p0SV9JRThOQ3c?oc=5"
-        }
-      ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "7b06262a465f",
-      "title": "Nach Messerangriff in Melsungen: Täter muss in Psychiatrie – „eine Gefahr für Menschen“ - HNA",
-      "published": "2026-12-12T16:00:00+00:00",
-      "summary": "Nach Messerangriff in Melsungen: Täter muss in Psychiatrie – „eine Gefahr für Menschen“&nbsp;&nbsp;HNA",
-      "sources": [
-        {
-          "name": "HNA",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcXh5TDY3S0Q2Tml6VmQwNkNnWUt1Mi1xbTVueGpLY3EwMlk2YjVRYWc0ai1DSnBnbnhjdFo5SjFUUGJnWGRnR3lSdFBuck91MzR2VGRhQ0U1ZDRfQXJ1SExSbTBKY2VpZjdVX0ZFNnFFTnRsSEJubUZvTGJjUV9mNEZHZHJBTzBPd2pzR0NybGhZVjRleENqaGtOUkNrbFUyclBYeXc3ZDdiSzV5REd1emhxb3ZUUjNU?oc=5"
-        }
-      ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "f3c1e3603b98",
-      "title": "Nach Überfall in Elz: Tankstellenräuber muss drei Jahre ins Gefängnis - Mittelhessen",
-      "published": "2026-12-11T14:00:00+00:00",
-      "summary": "Nach Überfall in Elz: Tankstellenräuber muss drei Jahre ins Gefängnis&nbsp;&nbsp;Mittelhessen",
-      "sources": [
-        {
-          "name": "Mittelhessen",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLXhNbl83NW1JbWMwb3JMYUVQWFhKeWNMLUd1MzJxemlmUkotSGE0NUpycmJoMlV6U0dWQXpyalI3UlgxNExvY3FwY3dzVWd3SVR6b1FTbV9BV183MTEyZHFrNHZuaTFwR1VHTkNmUlQxeGpZbFg3ZUNzZ1VzOXFPMUVSYnpvRmw2SmZ2b2xOaTBSNU9fLXJGZWNlM1hYcE9tZm96ZzRNQjduWEdJNFpINjd6bmp2UktCLXRiQ3k1R0VBU0drbTdIbUd3YVR0U1g4WjdEWnRvSmFubWtBVWF6VURJSXY2aG1xMkY4?oc=5"
-        }
-      ],
-      "query": "Schizophrenie"
-    },
-    {
-      "id": "00f06f117ff4",
-      "title": "Norucholsäure: Spüleffekt für die Gallengänge - Pharmazeutische Zeitung",
-      "published": "2026-12-14T15:20:00+00:00",
-      "summary": "Norucholsäure: Spüleffekt für die Gallengänge&nbsp;&nbsp;Pharmazeutische Zeitung",
-      "sources": [
-        {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzQ1Szd0NldyZVBiNFNQTzNVNG1EaUNzSk9lM0dnVXFxTUk5OXVqTVprS3U1dTdOajZhemZpSnhPUUFSNUZtX0RnT00zT3NDSk96dzduR0lrMmhHLUtIa1F6YkJTVjQ1a25Sd0lKX3c0WldEXzlnbVNpR1B1cTJHb0F5T0xDWVk?oc=5"
-        }
-      ],
-      "query": "Sklerosierende Cholangitis"
-    },
-    {
-      "id": "3c3248b27912",
-      "title": "Verdauung: Wie das Zusammenspiel von Leber, Magen, Darm, Bauchspeicheldrüse, Galle uns gesund hält - Spiegel",
-      "published": "2026-12-13T19:19:00+00:00",
-      "summary": "Verdauung: Wie das Zusammenspiel von Leber, Magen, Darm, Bauchspeicheldrüse, Galle uns gesund hält&nbsp;&nbsp;Spiegel",
-      "sources": [
-        {
-          "name": "Spiegel",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmF3QVo0ZXA5YWVOQ05JSUZEN0g3LTZ1UjhtUXNGQzNDQS1LUjZGNUNOMzVTM1FSdmVQT2pMME5xTHVuck5EdnpaNnVOcG5wTVNwZ1dkRm5vWWNSNXJEbVg1RVJDSXY2NEhYYVpsNHBMRHpLcUk5VFFwTDlMYjlDOUVYVFJLOTA3YVNYamZadUNOZG5iYnJjT1NBUQ?oc=5"
-        }
-      ],
-      "query": "Sklerosierende Cholangitis"
+      "query": "trockene Augen"
     }
   ]
 }
