@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bezlotoxumabum. 10 vorhergesagte Indikationen."
 permalink: /news/bezlotoxumabum/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Bezlotoxumabum
@@ -54,13 +54,13 @@ Quelle: [RaiNews](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRzN3Mk51V
 
 ---
 
-### [Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals - Südtirol News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkFrazBTWHZwV2U5bDI1VEFPemREZ3dtYXZyWHFuZmd2RjNJRHowcWNhRHBRZzZhYWZnUFJmY2RPUV9jMll4WTJBODVLZ1ZwUWt5Y3BWX01hLVEtNnVvSElPRmZFMFhQNHpGbUN5YzFzTVEzSlkycnRJcFhZNVA1b0lkd0gxTElSeHdsR0VXaDdKRUtoZTRWcHRHWU5mSWNl?oc=5)
+### [Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFIyTnQtbVNXSTRLWU4zcXNXNzN5d3ZHYktJSWVDcElHdEExaVRrQkR2RVV2RnNkLWloMFRNX2F3eWlBUVdxUjY5aDJJd250SDNaN0pMZ2RWYWt5QXdqOENGM1kyUUVVeUttdllkWjEzTTdQQUZFQW5lZnBDQ0FMSFhFdUJYLWxMS2VRalhpYXlCajRmRDBrTzMyY09JeUVHaUZKWk5nYW5EUUI3dE1wbi1pdVNuaTh2UEFEY3RhbGdFMk0?oc=5)
 
 2026-12-11 <span class="news-indication-tag">MALS</span>
 
 <span class="news-basis">Bezug: “MALS” → vorhergesagte Indikation „celiac trunk compression syndrome“ (L5)</span>
 
-Quelle: [Südtirol News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkFrazBTWHZwV2U5bDI1VEFPemREZ3dtYXZyWHFuZmd2RjNJRHowcWNhRHBRZzZhYWZnUFJmY2RPUV9jMll4WTJBODVLZ1ZwUWt5Y3BWX01hLVEtNnVvSElPRmZFMFhQNHpGbUN5YzFzTVEzSlkycnRJcFhZNVA1b0lkd0gxTElSeHdsR0VXaDdKRUtoZTRWcHRHWU5mSWNl?oc=5)
+Quelle: [stol.it](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFIyTnQtbVNXSTRLWU4zcXNXNzN5d3ZHYktJSWVDcElHdEExaVRrQkR2RVV2RnNkLWloMFRNX2F3eWlBUVdxUjY5aDJJd250SDNaN0pMZ2RWYWt5QXdqOENGM1kyUUVVeUttdllkWjEzTTdQQUZFQW5lZnBDQ0FMSFhFdUJYLWxMS2VRalhpYXlCajRmRDBrTzMyY09JeUVHaUZKWk5nYW5EUUI3dE1wbi1pdVNuaTh2UEFEY3RhbGdFMk0?oc=5) · [Südtirol News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkFrazBTWHZwV2U5bDI1VEFPemREZ3dtYXZyWHFuZmd2RjNJRHowcWNhRHBRZzZhYWZnUFJmY2RPUV9jMll4WTJBODVLZ1ZwUWt5Y3BWX01hLVEtNnVvSElPRmZFMFhQNHpGbUN5YzFzTVEzSlkycnRJcFhZNVA1b0lkd0gxTElSeHdsR0VXaDdKRUtoZTRWcHRHWU5mSWNl?oc=5)
 
 ---
 

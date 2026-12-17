@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tolcaponum. 10 vorhergesagte Indikationen."
 permalink: /news/tolcaponum/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Tolcaponum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tolcaponum?">
-<strong>Tolcaponum</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Tolcaponum</strong> hat derzeit <strong>30 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tolcaponum mit den
 <p><a href="{{ '/drugs/tolcaponum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (29)
+## Verwandte Nachrichten (30)
 
 ### [Deutschlandchef Arnaud Sauret: Erst Mediamarkt, jetzt Ikea – Decathlons ungewöhnlicher Deutschland-Plan](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYnVFUVl6VGxRZXdKNDN6b2c5amlVbU9vTUpWZjVDeUJaVFhzcXhjSmluRU1yaER0Ujgya2JFek9hRG9sTkRFUGUxV0dxSzkzREVuQ3VOYXBNR3B2cjl0RnZRLUxuWE9acXRnR29XelY4VmR1djRYMkQtN0d0Sy1NdllFeVJVOHhNTGU1QWlrTXlWWEVINGU5d29Jek10cDc1dnNZUEZTR1R3OVFROTcxcVdqX3VwRjVaYlRWM213ZXFMTkpOX1E3ak9FWXZvbW0wQThMWHJzRlFVN1ozSEJDcDVtMUJvelBkdnB4ZG1jNWVfU2NfWV9XWg?oc=5)
 
@@ -111,6 +111,16 @@ Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi9wFBVV
 <span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
 
 Quelle: [Handelsblatt](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMVNIT0g1MENKNzZyV19FdjBaQkFqb3pwNXlQTlhuOUVMMklycDFjOU1DNTE1bk91QzIxa3E1c05rM2VqZW1ZY3JGTzZRN2Q2YzhxbnlzaXoxczFoYjlRVDhvcUlDRndsZlpIYjlqY3hvdHRoWXZoUDR5RjV3VU1hYzJLdHljalJpX2FzNVFwRmVub2l3TzgyMTJOTGsxdmp2UVU3NTdUN3lkY3pZTjM5MUYwWjdaM05NN1pBb2t6R3MzVGFQcFZfUW1ERjV1MGd1SlM2cUhoNVFBVnNfWEg1SXZn?oc=5)
+
+---
+
+### [Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Demenz</span> <span class="news-indication-tag">Lewy-Body-Demenz</span>
+
+<span class="news-basis">Bezug: “Lewy-Body-Demenz” → vorhergesagte Indikation „Lewy body dementia“ (L5)</span>
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5)
 
 ---
 

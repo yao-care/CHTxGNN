@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T08:49:15.122840+00:00",
+  "fetched_at": "2026-12-17T10:31:51.650547+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -74,16 +74,6 @@
       }
     },
     {
-      "id": "7f0f888df8b2",
-      "title": "Cooke-Nachfolge: María Lamas soll neue EMA-Chefin werden - Pharmazeutische Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZW5tTWVHVWtoZjBZbS12ZlptbVJIb2FJY2FmR2RCY3NGekZNeXoyS2FfblBZdnFJakt5NUFoU295aENQWTZGNnlsRlVNWXlmOWtjVVZiTDJXcjFpNEItWllwWXo5cTIwS21CNFEyZlZfTHF0OWhDMmVZenpURDVRYWFscTlhZ3ppclpjX3VTWQ?oc=5",
-      "published": "2026-12-16T13:50:43+00:00",
-      "source": {
-        "name": "Pharmazeutische Zeitung",
-        "url": "https://www.pharmazeutische-zeitung.de"
-      }
-    },
-    {
       "id": "62359a83d4ac",
       "title": "Arzneimittelmarkt in Deutschland: Analyse der Arzneimittelausgaben - vfa. Die forschenden Pharma-Unternehmen",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQlhtenAxN1hGNE9LX3hMemlaSDRGcy1XN2xpVEt3cTlhcDl2akpxZWo4bjY1N0RNVGRlRG5pSnBFUVA0V1l4WWc3QmxNc2ExRVIxU3RZQldOcVZpbVJEak9tZFFQNFJQUUdJcmluYzY2YzV3M01qdjkxY3pvTVBGUWstMHJJVGtjR0JQcWhiTDNjejA?oc=5",
@@ -91,6 +81,16 @@
       "source": {
         "name": "vfa. Die forschenden Pharma-Unternehmen",
         "url": "https://www.vfa.de"
+      }
+    },
+    {
+      "id": "7f0f888df8b2",
+      "title": "Cooke-Nachfolge: María Lamas soll neue EMA-Chefin werden - Pharmazeutische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZW5tTWVHVWtoZjBZbS12ZlptbVJIb2FJY2FmR2RCY3NGekZNeXoyS2FfblBZdnFJakt5NUFoU295aENQWTZGNnlsRlVNWXlmOWtjVVZiTDJXcjFpNEItWllwWXo5cTIwS21CNFEyZlZfTHF0OWhDMmVZenpURDVRYWFscTlhZ3ppclpjX3VTWQ?oc=5",
+      "published": "2026-12-16T13:50:43+00:00",
+      "source": {
+        "name": "Pharmazeutische Zeitung",
+        "url": "https://www.pharmazeutische-zeitung.de"
       }
     },
     {
@@ -114,23 +114,13 @@
       }
     },
     {
-      "id": "d3af73966602",
-      "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5",
-      "published": "2026-12-14T08:00:00+00:00",
+      "id": "fc220bff44cb",
+      "title": "Was wir aus 3.000 Jahren Schlafgeschichte lernen können - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlZWSFhJTVlNdkY5a2Q4WWo5ZlBMRHBtbnJYQjZnS1ozcGFwNjNsaHpTbjctQVcxOVJsb1JMSU5PZ3JLQ0FwUExqQk1XTVVwY1lSNF9rOEJQREdSVXNtVzJBOW9GTjF2cERud1VHWGQ2cm5KNS15ZWtPVmpzRXA1ellVSzVjWmtGTk54UWx0VVV4VVNvdlE?oc=5",
+      "published": "2026-12-17T09:35:00+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "8ec98c2488df",
-      "title": "Jahreswechsel: Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - Handelsblatt",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbFpkbS12OV9DNXhkQ1ZtU1ZxSXZQRm9sZEwteUJ3Qm5HajlwWTQ2R0ViQzB6S294dXhISFRiT1I2U3Q0Smczam9yQ2ctVGN2blJUX3dGVUxvcGVZMzExOTAyOWx1WnR2dXMzbHpFLXlMclFOdkJEWkNUN052d1RXQ2ltaTc0N25WbjVianQ3V1VtZE9kQ2o0dlVUWG8zVm5Sc1Y2LU1TV3lmOVlncFh6MnBaZXVoeXpKSDNSTFF6YjdQRXR2WDNweUN3?oc=5",
-      "published": "2026-12-16T01:14:05+00:00",
-      "source": {
-        "name": "Handelsblatt",
-        "url": "https://www.handelsblatt.com"
       }
     },
     {
@@ -174,6 +164,16 @@
       }
     },
     {
+      "id": "d3af73966602",
+      "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
+      }
+    },
+    {
       "id": "17741eb014fc",
       "title": "Migräne während der Periode: Medikament beugt Attacken vor - aponet.de",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5",
@@ -214,6 +214,16 @@
       }
     },
     {
+      "id": "8ec98c2488df",
+      "title": "Jahreswechsel: Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - Handelsblatt",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbFpkbS12OV9DNXhkQ1ZtU1ZxSXZQRm9sZEwteUJ3Qm5HajlwWTQ2R0ViQzB6S294dXhISFRiT1I2U3Q0Smczam9yQ2ctVGN2blJUX3dGVUxvcGVZMzExOTAyOWx1WnR2dXMzbHpFLXlMclFOdkJEWkNUN052d1RXQ2ltaTc0N25WbjVianQ3V1VtZE9kQ2o0dlVUWG8zVm5Sc1Y2LU1TV3lmOVlncFh6MnBaZXVoeXpKSDNSTFF6YjdQRXR2WDNweUN3?oc=5",
+      "published": "2026-12-16T01:14:05+00:00",
+      "source": {
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com"
+      }
+    },
+    {
       "id": "1eac53daf7ff",
       "title": "Kommentar zu dm-med: Zwei Shops, eine große Verwechslung - Pharmazeutische Zeitung",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUpSTkR2YmN6OXpGTk42R1EwTFF2VmdlTDBabldOa0FUX2FRWTFZeEtJZnNIaUc2eW1vTUM3ZVZ2U0FmcnlTdXBQZHZDdHVsVTFORS14LVkzYnhVMklEWHNiemktYlpKMTRNSWkzVUtKNXQyRzAxRTBPTmZaWFhMMWxqWGxTNm5YM0E?oc=5",
@@ -234,26 +244,6 @@
       }
     },
     {
-      "id": "db9927b7ec1a",
-      "title": "Lieferengpässe bei versorgungskritischen Arzneimitteln nehmen zu - gesundheit adhoc",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUFRcGotRHdONk1zb0JFNk9hSWFwaVNYbkd5TTl6QjAwQ3JKNnBYYUpFZWFSbURTeUo1TFVhQkdDdWtwZENSWUhySTFoWG9DclNzZFdMX3RhV212aHg2RDA0MnJrcDlYV2tPRU1jLV9hSVBwWW5pUi1WSzRud0ZhS05mV2xmd1lVRnV3OVJtNXl4cDM2YllUY0JEdGlBYms?oc=5",
-      "published": "2026-12-16T14:20:24+00:00",
-      "source": {
-        "name": "gesundheit adhoc",
-        "url": "https://www.gesundheit-adhoc.de"
-      }
-    },
-    {
-      "id": "877e3b430c13",
-      "title": "Notdienst-Apotheken in Nordrhein sichern über die Feiertage die Arzneimittelversorgung - Presseportal",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0waHJDdXdYVTRJcGF4NExQbjVkMThUS3FKLTVHR0xQcjEzSDZ1em1Ta216TVl0Uzc1WFBIOFNtNEtqQjJtaEJPQkZnUlJvQ3FBWlpvYk0wdw?oc=5",
-      "published": "2026-12-16T13:16:56+00:00",
-      "source": {
-        "name": "Presseportal",
-        "url": "https://www.presseportal.de"
-      }
-    },
-    {
       "id": "075a40db361f",
       "title": "Medikamente auf Reisen: Das darf ins Handgepäck - ADAC",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmdDVl81RGdjdDZRNXNXSlRFTVhOSVpSQUlwUTlUelB6bnNFcVFRV09lQ2czNTdja0RsNHJVck00Y2hFVHZUM3kyaTRWOVZXWHQ0M182TVJrcGNGcUxtS1pFaU8wczRRRFRycTVmZnFmWE1lQ2g1eVVNekNQd3pSWWFHMnc1anVBY3plbTNB?oc=5",
@@ -261,6 +251,16 @@
       "source": {
         "name": "ADAC",
         "url": "https://www.adac.de"
+      }
+    },
+    {
+      "id": "db9927b7ec1a",
+      "title": "Lieferengpässe bei versorgungskritischen Arzneimitteln nehmen zu - gesundheit adhoc",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUFRcGotRHdONk1zb0JFNk9hSWFwaVNYbkd5TTl6QjAwQ3JKNnBYYUpFZWFSbURTeUo1TFVhQkdDdWtwZENSWUhySTFoWG9DclNzZFdMX3RhV212aHg2RDA0MnJrcDlYV2tPRU1jLV9hSVBwWW5pUi1WSzRud0ZhS05mV2xmd1lVRnV3OVJtNXl4cDM2YllUY0JEdGlBYms?oc=5",
+      "published": "2026-12-16T14:20:24+00:00",
+      "source": {
+        "name": "gesundheit adhoc",
+        "url": "https://www.gesundheit-adhoc.de"
       }
     },
     {
@@ -301,6 +301,16 @@
       "source": {
         "name": "Euronews.com",
         "url": "https://de.euronews.com"
+      }
+    },
+    {
+      "id": "877e3b430c13",
+      "title": "Notdienst-Apotheken in Nordrhein sichern über die Feiertage die Arzneimittelversorgung - Presseportal",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0waHJDdXdYVTRJcGF4NExQbjVkMThUS3FKLTVHR0xQcjEzSDZ1em1Ta216TVl0Uzc1WFBIOFNtNEtqQjJtaEJPQkZnUlJvQ3FBWlpvYk0wdw?oc=5",
+      "published": "2026-12-16T13:16:56+00:00",
+      "source": {
+        "name": "Presseportal",
+        "url": "https://www.presseportal.de"
       }
     },
     {
@@ -674,6 +684,16 @@
       }
     },
     {
+      "id": "db5e5ef8605c",
+      "title": "Erektionshilfe und Mittel gegen Haarausfall: Diese Medikamente werden illegal importiert - Watson",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0M1cmM4b29qcFV1d2h5eEY2ZXhTenBrYm1kUE83ZlQ2YlBIcDhDdDZXRjBmUWsxYjg1czBOMDBZeEVtSkF2cXFvOXJwSjI2YWZfUW4zV1hjQ0EtdUo1a3VoS0NyYzAtZHpKdEtscHExMThHWGlrRGtXYkhUNG4wQURLa2dvZWlkTmcwczE4ZU5CR3E2ZEJYUUdvQTg4R08yaWJaNURyREVuMVZMWldleE1uQVVhZTYzSkk3R3RLWVQ0UQ?oc=5",
+      "published": "2026-02-17T08:00:00+00:00",
+      "source": {
+        "name": "Watson",
+        "url": "https://www.watson.ch"
+      }
+    },
+    {
       "id": "02e9917bea66",
       "title": "EU-Einigung: Mehr wichtige Medikamente in Europa herstellen - DW.com",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTGxHSlhmSS0tbUNKdG15NEVzRzYzYllEUnAzUEU3ak53czRHVWlKdTZrRGFDMk1MUThPUjdPTnBGVENqd3d2Q1VSdWhJVXppWDF4NWh0aEJJaXJlVTlnV0VoZVFkRHNSM3p6NVZXNjNwWHk5YkxSUWR2RGZKcmp3Y2U5REY0U3dRZFJLeHFtQk9wb2Y3RUVOaVBlMlJhZ29Rck000gGjAUFVX3lxTE1rTW00WXFBajZxbTJOS1NLckhVbXFBSzh1NE96QTEydTN1YjZnaFFNcV8xblZGM29hdTZQUHc4V3YzQ1pwcTlaVVBhZDVqMExLMTlYVzZ6TmM4ZUdsUm5TLXpPNmk1R3V4UktvaV93cWttNFpVX0VEZlZnUllSQkhyUlZmeTBJcU0zUEVSZTgxdzFWUnFNRk9CYVljN0Jhd0ZXUFk?oc=5",
@@ -714,16 +734,6 @@
       }
     },
     {
-      "id": "e21e174e9cc9",
-      "title": "Darum solltest du am besten nie Medikamente im Internet bestellen - Watson",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUVaSmpJaVRmRG54VloyamwwNHBvb09mSllSTFQxejNCYkM4dmtoVEh0dk5qR0NOOVRlOERLWlhNNnVsVTh6RTRnTUlzbWdwNHBLTjVTTmctMHZITHpuM3RybTN2TU41LTFlSjFlalcxS3hndVowV0NUQVVsUjVrNXhOem92NFZsQ2hlZnRsV1VlRW4wYUJLVGRHY2stUDhWQnl0OTVHRVgweHNCaS12V3Z2MVhUb2hZUVE?oc=5",
-      "published": "2026-04-14T07:00:00+00:00",
-      "source": {
-        "name": "Watson",
-        "url": "https://www.watson.ch"
-      }
-    },
-    {
       "id": "da9244502f14",
       "title": "Überhöhte Medikamentenpreise – das wollen die Parteien - Beobachter",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdXNUSmw1VU0zS19TZ3JqTWcwSVBMSExkMkIwUzVWNXpFX1Nuck5iU3NmRUJWS09PREZrcXd5U1Zva24wTHVDYU9fZzhaNXNBWFZzWnNfczRIOUxsR2k0WW9QdXBuX3VNbWR1REVkSTBaRWtkOXcxVWFpT3RKNzBDYy05dWx3TzhaNmVZSmdxc0VUWXAzUTFOdHVkdFg0RUVM?oc=5",
@@ -741,6 +751,16 @@
       "source": {
         "name": "PublicEye",
         "url": "https://www.publiceye.ch"
+      }
+    },
+    {
+      "id": "e21e174e9cc9",
+      "title": "Darum solltest du am besten nie Medikamente im Internet bestellen - Watson",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUVaSmpJaVRmRG54VloyamwwNHBvb09mSllSTFQxejNCYkM4dmtoVEh0dk5qR0NOOVRlOERLWlhNNnVsVTh6RTRnTUlzbWdwNHBLTjVTTmctMHZITHpuM3RybTN2TU41LTFlSjFlalcxS3hndVowV0NUQVVsUjVrNXhOem92NFZsQ2hlZnRsV1VlRW4wYUJLVGRHY2stUDhWQnl0OTVHRVgweHNCaS12V3Z2MVhUb2hZUVE?oc=5",
+      "published": "2026-04-14T07:00:00+00:00",
+      "source": {
+        "name": "Watson",
+        "url": "https://www.watson.ch"
       }
     },
     {
@@ -804,6 +824,16 @@
       }
     },
     {
+      "id": "f9904349d8ae",
+      "title": "Verfügung des Bundes - Diverse Medikamente werden ab dem 1. Dezember billiger - SRF",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXzRIcG5NZDV5Q0RibVBFbENfQ1U3bXVOYUZlQ21Db19oczRnWnI2WDQxV3ctejlKVFluMGlPVVZ4QTFyZk9MemRBeC1vYnRmYUZaUnFCVFBraU1FMUVyMndxRzYzSURUZFpvUVFlNFhORTJUYWhRSjQtZlB5d2x3Q1BpdjhRTGE4YjNjNUUtOTNtMEg2eHZQMXBvQ1dwUGRRMjhXWFFIdzYwTzg?oc=5",
+      "published": "2023-11-02T07:00:00+00:00",
+      "source": {
+        "name": "SRF",
+        "url": "https://www.srf.ch"
+      }
+    },
+    {
       "id": "ae01424b6ad2",
       "title": "Kritische Arzneimittel wieder stärker in Europa produzieren - baden-wuerttemberg.de",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSjMzcWVqRjE1TVZWbUdQLWFEMnBYcGN3WEFDaWQzVGN5YUNRWTk1dXdzYm53bGRCOEVMbnpPZWZEQ3dQdzFzNXJ0OVJac1owMFJERW1hc2Mzbk5yNkluNGhWazY5STVzdWR3Yjd5dlR3WEkySEdEOWotSndjWDZhQ09qUHVJbzZOa2hCeDA5blZ5cENQV08tWWVZSHVzNURfa1ZwNWxJNFNaYTVnRUVmRnhPMDF3WmlkcldXMFJmdlVjWEZzeGRTSUQzN2hpWjdl?oc=5",
@@ -831,6 +861,16 @@
       "source": {
         "name": "Avenir Suisse",
         "url": "https://www.avenir-suisse.ch"
+      }
+    },
+    {
+      "id": "0d877deab3c8",
+      "title": "Usbekistan will Bezahlbarkeit von Medikamenten auf der Ebene der primären Gesundheitsversorgung verbessern - World Health Organization (WHO)",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHcxc3ZFWkhLcWVKS3RfWW5xSUZBUFVCQkdxb1pGZGlqai1UWjE1S2s3cG5KMEJCdjFPQ0hQZnc4X0o4bVVSTHhKZURfeWRXb01vNkkzUG5CcGQ0YlZXZjZSQXBfdHVBc0l1S0MzdHBBejJUMVJTQURsS0ZQdG9HVkczVFZXdjNKZWgzZmhGdnpVdl9oZHUzRjRYOXRWLUFWTC1ZR2tBVy04NWtrM2lpYVlKNEw1eUl4TWpqT0JGZUxpdnBRbmJIUk5peENtS1VJRG1sdzR6bw?oc=5",
+      "published": "2024-11-26T08:00:00+00:00",
+      "source": {
+        "name": "World Health Organization (WHO)",
+        "url": "https://www.who.int"
       }
     },
     {
@@ -864,16 +904,6 @@
       }
     },
     {
-      "id": "0d877deab3c8",
-      "title": "Usbekistan will Bezahlbarkeit von Medikamenten auf der Ebene der primären Gesundheitsversorgung verbessern - World Health Organization (WHO)",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHcxc3ZFWkhLcWVKS3RfWW5xSUZBUFVCQkdxb1pGZGlqai1UWjE1S2s3cG5KMEJCdjFPQ0hQZnc4X0o4bVVSTHhKZURfeWRXb01vNkkzUG5CcGQ0YlZXZjZSQXBfdHVBc0l1S0MzdHBBejJUMVJTQURsS0ZQdG9HVkczVFZXdjNKZWgzZmhGdnpVdl9oZHUzRjRYOXRWLUFWTC1ZR2tBVy04NWtrM2lpYVlKNEw1eUl4TWpqT0JGZUxpdnBRbmJIUk5peENtS1VJRG1sdzR6bw?oc=5",
-      "published": "2024-11-26T08:00:00+00:00",
-      "source": {
-        "name": "World Health Organization (WHO)",
-        "url": "https://www.who.int"
-      }
-    },
-    {
       "id": "b224df61319b",
       "title": "Der Herstellerabschlag im Reformstress - Verband der Ersatzkassen e. V.",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeXdkMXpjQVBJRzhyd1dCOVloSFpjc1cyNkczZjlHYl9QMlR4aFUwN1JLc3laQ0JWd0cwTWY4cmRnMGhDbE1vTzl3ODBNR2pQR0VLM0pJa2luTURVNGZOOXJlWlFGNG5ybFZkamI2WTlpOEZ1WjNTd19lcWJDdy1vU3V1RVI0TnRUSmNJVEphZkJYbnc?oc=5",
@@ -881,16 +911,6 @@
       "source": {
         "name": "Verband der Ersatzkassen e. V.",
         "url": "https://www.vdek.com"
-      }
-    },
-    {
-      "id": "589f73ebbe50",
-      "title": "Gefahr im Medizinschrank: Medikamente richtig lagern - Beobachter",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmZlMUpuMmk2ZlgydlZVUUFRcUYyS1lZbC11S29ET3ZqdTc2cVFTcTU1OEpiQkpIN2VXVGt1akhzdDNTc2NoSkhzUmlxU0FIOVdTQk5Xd0hnbThxcDBDVFJZOE1RMTN1MUl4dXFHUVRFbnJwVC16U2t3TTEzanZnWVZVN3Fnd1NWZE45YmRCeGdKbjh1Nmo0S01R?oc=5",
-      "published": "2024-07-24T07:00:00+00:00",
-      "source": {
-        "name": "Beobachter",
-        "url": "https://www.beobachter.ch"
       }
     },
     {
@@ -904,6 +924,16 @@
       }
     },
     {
+      "id": "589f73ebbe50",
+      "title": "Gefahr im Medizinschrank: Medikamente richtig lagern - Beobachter",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmZlMUpuMmk2ZlgydlZVUUFRcUYyS1lZbC11S29ET3ZqdTc2cVFTcTU1OEpiQkpIN2VXVGt1akhzdDNTc2NoSkhzUmlxU0FIOVdTQk5Xd0hnbThxcDBDVFJZOE1RMTN1MUl4dXFHUVRFbnJwVC16U2t3TTEzanZnWVZVN3Fnd1NWZE45YmRCeGdKbjh1Nmo0S01R?oc=5",
+      "published": "2024-07-24T07:00:00+00:00",
+      "source": {
+        "name": "Beobachter",
+        "url": "https://www.beobachter.ch"
+      }
+    },
+    {
       "id": "02ce2ab45ee6",
       "title": "Warum gefälschte Medikamente die Gesundheit schädigen und doch ertragreich sind - FAZ",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNUFJaWQ2QlJYdFE2aTV6MnE5WTB5MFA3WTd5MTJta2MtUHVMUWlQRUFzQmNMUi1VYlVUMWNDUnlKOVBoT0lBWGZBMFY3QjZCMHVVZ0phYUZUajhRbF9WcjRWV04wM1E0dWoyallrU3BNd3gxY0I2UUw3aWFhb2ljME5mN2NyZUN2THVqWGt0OHQ5dHc5YkN2UndLMHBfc2FEYnQ1bHN1cTVkeXFOX2VESUtBSUlOZXlITnVFRzk5ZDBYTWxPY0VvX05tWmZiNzMySE9fcDJWdkJEMkZGT2xSeXRLVQ?oc=5",
@@ -911,16 +941,6 @@
       "source": {
         "name": "FAZ",
         "url": "https://www.faz.net"
-      }
-    },
-    {
-      "id": "a83af48a47d9",
-      "title": "«Lehnen solche Rabatte ab»: Roche Schweiz Chefin Katharina Gasser im Interview - Aargauer Zeitung",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc3pnZFJvM1VwNEhmMERZbWRzLUkyczRrQ2VtTXZwSVVxMVZINGN1X1g5RFp2dUthWXpQTWxmSVdxd2VxWkNUdEVnU0xTQndlenhQOVZtbVVqQ1M0WFRPcUtIbWxvQUc3Tzk3YVJvLWR1Mk9Vd0VkQ1BhVUtGcHBic212R1AtNC1PMDAya0MtejlYT2NVZmhkY1h5TUNqX1ctSEJoS28xMjdyQzE4RTQ0cTVvZWJyYkc3UXR5ZDNfZVppcXdzSlZuMk5PT2FGNXRjR0EwYzR3dmstaWMwSlNhYVA0eTdXS0JiWi1R?oc=5",
-      "published": "2025-03-19T07:00:00+00:00",
-      "source": {
-        "name": "Aargauer Zeitung",
-        "url": "https://www.aargauerzeitung.ch"
       }
     },
     {
@@ -964,16 +984,6 @@
       }
     },
     {
-      "id": "a598e20130ca",
-      "title": "Long-COVID: Diese vier Medikamente können Ärzte jetzt verordnen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2thN0RySWEzc0xJQjEtOXFJVExqVi1YeWd3M2JheDFINmxZekJSM2Ntb3p5eXdCYjc4THFxLUF1V1NQVGNMWnBrQVc4R0YyVkxPNzdlUldDNndUcEJOeGNzYUNxTUplQ19MSm5mM0RmdnpVcjZrbTdJNHVONWJpX2MxblJraXYzOTNpZTF6cFE5OWpsZVVZS1RjbG82RHVIc0E?oc=5",
-      "published": "2026-04-13T07:00:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "601b340ed7f9",
       "title": "Medikamentenpreise: Die Schweiz erwägt geheime Absprachen mit der Pharmaindustrie ‒ das steckt dahinter - SWI swissinfo.ch",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZDdfXzRWblZ6YjNpdFhWcTNlUEc4dUR0UXota2R4d0pkSWNYX0NaZGdTMTBQYVdEckFCb0VyeDFZX0dabWdsWFNZYVNlSlo5RUoyR0lPQlFTTVNEaEZRZ1lSSWt2SzBZR2x2ak9GaUN0Zi1sbE1kR292M2o5bWVHZDBiM0ttUlM4RVJwanU2RDJUdnFwM0JiQ3dSS1ZQYlB4UnVrVm5yMW1kOUZEQUN3?oc=5",
@@ -984,23 +994,13 @@
       }
     },
     {
-      "id": "11cdd0be15c8",
-      "title": "Wie viel darf Gesundheit kosten? Streit um Medikamentenpreise eskaliert - WirtschaftsWoche",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEkzamFzeFFHZEk3NjFIbFJmYjZvajlGOVMtcHo3aUZsWFlvdkcyMzFTODZXZFM1dWhNWU1lT3FVVDk4dlduRjBqV2paSEFVbkE2YWktMVJIanA4U3J2QW1rMnFtOUljc0pXb2hEbVNSWkxYdGlkRHRMRGE3aGpSYjlrU0FzN0RjN1dhWkJWZldkUmVpbm9xbXpSZmR3b0xGR2ZXQmdvVVZ4bWh5bmVNbkdOOU1rNEdiZElEc0NEeDE3LXpqVkE?oc=5",
-      "published": "2026-04-16T07:00:00+00:00",
+      "id": "a598e20130ca",
+      "title": "Long-COVID: Diese vier Medikamente können Ärzte jetzt verordnen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2thN0RySWEzc0xJQjEtOXFJVExqVi1YeWd3M2JheDFINmxZekJSM2Ntb3p5eXdCYjc4THFxLUF1V1NQVGNMWnBrQVc4R0YyVkxPNzdlUldDNndUcEJOeGNzYUNxTUplQ19MSm5mM0RmdnpVcjZrbTdJNHVONWJpX2MxblJraXYzOTNpZTF6cFE5OWpsZVVZS1RjbG82RHVIc0E?oc=5",
+      "published": "2026-04-13T07:00:00+00:00",
       "source": {
-        "name": "WirtschaftsWoche",
-        "url": "https://www.wiwo.de"
-      }
-    },
-    {
-      "id": "affe2b7a079a",
-      "title": "Effizienzpotenziale von Innovationen für das Gesundheitswesen - Prognos AG",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2drTnd3WjU2a0lFTFpWYWxxOVFubGR6cFNQMzlDdUFyM25rV1c0OVlGWnBUcTd1NU5CWmluaVZUZUtmSHpkNU1qTmtONmprVmNFbVVVMVV0Snp1TjBLWUt1eHdhMGowXy1HeW5EM2V1Z2tIVUgzSWpMVllBVVp1OERSUkRaM1VGbnhGbw?oc=5",
-      "published": "2025-11-04T08:00:00+00:00",
-      "source": {
-        "name": "Prognos AG",
-        "url": "https://www.prognos.com"
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     }
   ]

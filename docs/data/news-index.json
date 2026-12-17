@@ -1,7 +1,654 @@
 {
-  "generated": "2026-12-17T08:50:50.215736+00:00",
-  "count": 309,
+  "generated": "2026-12-17T10:33:17.848315+00:00",
+  "count": 319,
   "news": [
+    {
+      "id": "c102e0a97861",
+      "title": "Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln",
+      "published": "2026-12-17T07:30:02+00:00",
+      "sources": [
+        {
+          "name": "TAG24",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzB5TzFLYWY0M3g0ZUY1ZzhhQ3dqcTludFFrRkJvT3lKanpiX1EwdDB0WTh4MEJuQzRROE5yclBYRGFHSm9ha3MzaXN0WXFFaHJzNTZNRFhObVYzOVd4Sl9jV1RUNVJJS3RXTWRPeXRRR0o0M0xZUWY1WHFIOUl1WmhrZEM3eWZidjdmeXpZRE5MY2NQdFRKZGNJX21XUF9DUkgtZWJZUGI3OWxMdWNr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "446f16ac5d79",
+      "title": "Long Covid sichtbar machen: Weihnachtsbaum-Aktion in Olten rückt Betroffene in den Fokus. - Oltner Tagblatt",
+      "published": "2026-12-17T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "Oltner Tagblatt",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdEg0VDktbDU3RDVOd0xhMllrYkxaWjZpdWMtQXN2bUVqWnJyazM3THNoWURSeS16d3hBbktaYUlRcUFIbTd5RDhLOThDZnA3QW1lcWhKajJMRmJtMFZJWC1Jcm9UNjc0TjIxTkxzREl6ZDAwX0JvMVJ2OTdMQ0dfQU45OEpGdm11WHFWeUZjdnNxSGxFUGxzaU5IZC1GbjlEX01idVg5WVVkV21KcXBVU2VnaDY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "370941709ee9",
+      "title": "Long Covid and ME/CFS: New AKH Clinic, Old Criticism",
+      "published": "2026-12-16T16:03:17+00:00",
+      "sources": [
+        {
+          "name": "Vienna.at",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQnBKcVQ2bEpuZDlzWkpxX09sZU5wNUJOam4zQWZzQXoyZmJKODRtRjJnUDNtaVd0aXJyd29JM3NvOW5ySk94c2NLaW1id0loTWw4ZnZEWFYxWlZvMVVZOGRhbThUdk1ud3Fzd0ZBNjZZSk9qSV91YVYyLVM3VmhBU05ORVAtWTJ2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90c92deb2abc",
+      "title": "Long Covid und ME/CFS: Neue AKH-Ambulanz, alte Kritik",
+      "published": "2026-12-16T16:01:14+00:00",
+      "sources": [
+        {
+          "name": "vienna.at",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNekRBaG40VzMwUXdzVUV6RHdsWWM4UjkwczBMUW9HQVhGSnRBTGw3YVo0TTQ3cWJNeFVFZmd0S0tWZU94bV9GclFqbWZ2RWlKTU5hX0laRUNFNElfM1Q0allWbGxnWXpBU1lCZ2dhOUxzbVdTdWItNHZxSHYxVDQtVmxQQWlTQXlhdFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "191e46f7e4b8",
+      "title": "Gekippte Long-Covid-Ambulanz im AKH nun doch genehmigt",
+      "published": "2026-12-16T11:56:25+00:00",
+      "sources": [
+        {
+          "name": "DiePresse.com",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkRTdkFFUl8xRjF0Y1dlSW5GLTFKT1lKTTl0OU4zZVFRLWYtSjNkN0Jma2tSZE0zczBRazRZaVBObFE2dVI4QmgwalN6WFR3djg4V3lUMlpWTWFrcUF2TDMxM3ljelQ5SUM4YVUxd01LaEF5R1NaSFFaN2lGZzBUTEQxbVhadWo3bnBKRUJuazFPQ2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c2b016bc4d0",
+      "title": "AKH-Psychiatrie: Gekippte Long-Covid-Ambulanz in neuer Form - Salzburger Nachrichten",
+      "published": "2026-12-16T08:33:00+00:00",
+      "sources": [
+        {
+          "name": "Salzburger Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYS1wWE9lLXFZaTRjWHlkQ3d6VGs2TzFuN3RKR1d6T3ZmVTV2Tk01SzFQSWljbkh2Y0N5ckQ5QW5KQlRPWnVKUl9VYzdpdFBKYjYtTmtoYXBYS0J5UGFCSDN6Y29GcGxpSkc3VHMtcUVXTkg1b3hBcUVSTzRoRVdJUTNNdDlONjJGRzk2SXFwY0ZndUxfZjJaTHkwZlF1OHdEM3VyT3IyZERQU01o?oc=5"
+        },
+        {
+          "name": "Kurier",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdFU5WE1wWlZ1WGlrSENyMmpaOGF0bXRiRzBUVFZSNXNCUWJXZUVUcV9BM0VQZ3lkZHNlTkdNSUVKTWNZaW9mM0Z6Y2FEd21obWthcTVQbjYzX3hJX3EwbWFlOUxMZTc5M2NNWGhXOVUya1hvRURmV2t5aEFTYjZlOU03aEs2aWpwSlFRZEd3ZUpNWWN2OEhGOXk1ZEQ3c0NseTlhOFBCTm5TbjhIVWdVMldMM0s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17741eb014fc",
+      "title": "Migräne während der Periode: Medikament beugt Attacken vor",
+      "published": "2026-12-16T09:27:39+00:00",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clopidogrelum",
+              "name": "Clopidogrelum",
+              "url": "/drugs/clopidogrelum/"
+            },
+            {
+              "slug": "dapoxetinum",
+              "name": "Dapoxetinum",
+              "url": "/drugs/dapoxetinum/"
+            },
+            {
+              "slug": "doxazosinum",
+              "name": "Doxazosinum",
+              "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "pregabalinum",
+              "name": "Pregabalinum",
+              "url": "/drugs/pregabalinum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6df0731939d",
+      "title": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten",
+      "published": "2026-12-16T09:12:00+00:00",
+      "sources": [
+        {
+          "name": "geo.de",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0cf908275135",
+      "title": "Long-Covid-Ambulanz in neuer Form bewilligt",
+      "published": "2026-12-16T08:41:25+00:00",
+      "sources": [
+        {
+          "name": "wien.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NcDJXdVVqb0pXOVozRzZlZmFKeDR2RkY4Q0NDMkpCMWlhLU0tSVBDOGJqUXlidFR2SU54QkczaGN3TGtHbW1DMVNRSG0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "58db53ef2511",
+      "title": "Long Covid und ME/ CFS: AKH-Ambulanz setzt auf Antidepressiva und Ketamin - AD HOC NEWS",
+      "published": "2026-12-16T06:18:35+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVd5ZmtYZ0dhSHBoanhrQ1NuNVNVVWxOc0hoVmpFQ2o3cEtPRXpnOHpVWURuRC15ZEEwdlU5VUU1NzUwQkVNajhNUndNTjFDajVlRGRNNktBbVBKM0UwMEFNSDl3T0hSU18yUEZrT195bkZxUWVyUDBha2dXZnRweEgxYzRpNG9adVdfcU5jMFF2TTd3RVl3TklHS0N4a2hhd2FpOWZCNFZJa3A5SVpJS3VOQk1aZmI5OGp2dQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da0334cc3264",
+      "title": "Krampfadern, schwere und geschwollene Beine - was hilft wirklich? - AMEOS Gruppe",
+      "published": "2026-12-15T19:49:20+00:00",
+      "sources": [
+        {
+          "name": "AMEOS Gruppe",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21FRW9xRWY2bE1KenVueVNaS1JOMXowM3FLSlZyU0l1T3V2dVJaQkpVRklQY2xSMWkzcGxhckJDTGpHLXc3Tl9paGZFejczQWctdGMwZS1vZFlMZEVYb2VUQzBzRDh5cWp5czd1ZV9pc1NzUUplQ0ZuSGNSaDl2ODJuX1pMSE12ZEdab0tPUDdkdmp5ZW5qTm9pR0cwLUxjOEJYZmVwVDFQbWhBd2h6WjRENXkyQ0VRYzVPcVpmdlVlc1JJMXpQQTdKUmE0Rkt3cUtzalVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "varicose disease",
+          "keyword": "Krampfadern",
+          "related_drugs": [
+            {
+              "slug": "etelcalcetidum",
+              "name": "Etelcalcetidum",
+              "url": "/drugs/etelcalcetidum/"
+            },
+            {
+              "slug": "teprotumumabum",
+              "name": "Teprotumumabum",
+              "url": "/drugs/teprotumumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10524540051a",
+      "title": "Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt - Kronen Zeitung",
+      "published": "2026-12-15T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "Lewy-Body-Demenz",
+          "related_drugs": [
+            {
+              "slug": "entacaponum",
+              "name": "Entacaponum",
+              "url": "/drugs/entacaponum/"
+            },
+            {
+              "slug": "tolcaponum",
+              "name": "Tolcaponum",
+              "url": "/drugs/tolcaponum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b6aae0cc25d7",
+      "title": "Krampfadern: Eine stille Krankheit mit hohem Risiko für gefährliche Komplikationen.",
+      "published": "2026-12-14T12:21:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUJsVWZuRm1xZ1pSbzFFVm9DUGltSGpSWm5xaTl4bXdaYTZlc1FkZmFabTNPd09CZi1Gb05SNFpEMjllS3BZWkpWY0ZHc1p6RU1fUVltQlRFWEFUdTJseGpzUzNOdmx5OVd5ZlpxMUJvUloxZUNtMXFoMlU0em4xaThRRnRrbHdUS052aUpEYlJOck1W?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "varicose disease",
+          "keyword": "Krampfadern",
+          "related_drugs": [
+            {
+              "slug": "etelcalcetidum",
+              "name": "Etelcalcetidum",
+              "url": "/drugs/etelcalcetidum/"
+            },
+            {
+              "slug": "teprotumumabum",
+              "name": "Teprotumumabum",
+              "url": "/drugs/teprotumumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T11:48:55+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c44609f7e29",
+      "title": "Wieder stündliche Zugverbindungen zwischen Mals und Meran",
+      "published": "2026-12-11T15:39:00+00:00",
+      "sources": [
+        {
+          "name": "RaiNews",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRzN3Mk51V2FmcnlsUmM2R3A0T213UXZNaFJ5YVNNU01GR2pCdWpSU3AzY0NBVGRLbkJPWVgzOXBFYW1SS0hpSWxFSDVqbmgxdk9LTzJJNDk2YUxTN1NHOHhsejRiZXVQY0xBbUFHQ29XSlFwbTVUcDRYWWh6WkN0V2hCSXhLeU1iN3I4NUVTNFUzNVFTSUI1UzZlU2Mzd1ZrV1YwcjliMHFCV2lJLWhKb2hnYy1sRXlydnI4MmE4TDA1VmttaWRqQW4zWTRGc0xXQnVBSTI3Z2RYYzVWMmdWSjQ2WU9ORnROR0HSAe8BQVVfeXFMTV9UNEw0S3ZCWjJ4b1BSVFBSN2k5TnltQWIxM2Y1NHRmV1VFRzBySHhBeHVTZUFnV0E4UlkxMGlEaVpYOTdGQ1Y1S1lqRVlCWmYwZFhIRUhORkZFQnhvRWdWZEtMbWZESmZmSzJzRDNZX2hscjA1TEc1ZHN0N0lnYXNyXy15dXZWRUR1b2RET0pUZWJBdXdJRG81VlVfY3BibUd4eUJTT3VqaXMxOU5fSFE2Y0hZbGtncFp6OHpkelgzMVRVVGFRLTNaUG9iTjBMU2w5ZGh0QUlUdjVYMVRibTJGbDVFaVVwTzNPclRJSkk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "MALS",
+          "related_drugs": [
+            {
+              "slug": "bezlotoxumabum",
+              "name": "Bezlotoxumabum",
+              "url": "/drugs/bezlotoxumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "49b5ca57610f",
+      "title": "Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals",
+      "published": "2026-12-11T14:42:32+00:00",
+      "sources": [
+        {
+          "name": "stol.it",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFIyTnQtbVNXSTRLWU4zcXNXNzN5d3ZHYktJSWVDcElHdEExaVRrQkR2RVV2RnNkLWloMFRNX2F3eWlBUVdxUjY5aDJJd250SDNaN0pMZ2RWYWt5QXdqOENGM1kyUUVVeUttdllkWjEzTTdQQUZFQW5lZnBDQ0FMSFhFdUJYLWxMS2VRalhpYXlCajRmRDBrTzMyY09JeUVHaUZKWk5nYW5EUUI3dE1wbi1pdVNuaTh2UEFEY3RhbGdFMk0?oc=5"
+        },
+        {
+          "name": "Südtirol News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkFrazBTWHZwV2U5bDI1VEFPemREZ3dtYXZyWHFuZmd2RjNJRHowcWNhRHBRZzZhYWZnUFJmY2RPUV9jMll4WTJBODVLZ1ZwUWt5Y3BWX01hLVEtNnVvSElPRmZFMFhQNHpGbUN5YzFzTVEzSlkycnRJcFhZNVA1b0lkd0gxTElSeHdsR0VXaDdKRUtoZTRWcHRHWU5mSWNl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "MALS",
+          "related_drugs": [
+            {
+              "slug": "bezlotoxumabum",
+              "name": "Bezlotoxumabum",
+              "url": "/drugs/bezlotoxumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "531cfa3328d7",
+      "title": "Impfstoff gegen Lyme-Borreliose bei Pferden bedingt zugelassen",
+      "published": "2026-12-11T13:34:47+00:00",
+      "sources": [
+        {
+          "name": "ProPferd.at",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObko3NTFPVG1fSnpLXzNjNjQ5T295ejg4SDNRQmxhTjdjZU9BUThZTkY1LVVQeEIyVk1nSm5SV0lpWmhuczVTbWtLbzhHSF9JcXktLWJQZm9qdWw1X0VZSFhLNDZzWmlhX2Z4V2NZUlRSNWhJdlRmZlZCRjRRLXFvNXFENllvQUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose",
+          "related_drugs": [
+            {
+              "slug": "meropenemum",
+              "name": "Meropenemum",
+              "url": "/drugs/meropenemum/"
+            },
+            {
+              "slug": "pyrazinamidum",
+              "name": "Pyrazinamidum",
+              "url": "/drugs/pyrazinamidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6451f0fbe682",
+      "title": "Magengeschwür – einfach erklärt",
+      "published": "2026-12-11T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "stol.it",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvejVxSTVKRld5ek43eU1DeDc5Y0ltSUN4am41cHhfVFNQcURrUUYxcnNQNjZtSmZZZzhBMU1jSDBseTZ5NmhlTjVlY2hpLTJFVGNDWGIzbXlUOVNxOXJxMHgzaFEzNnZXTS1iTi1PdU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "Magengeschwür",
+          "related_drugs": [
+            {
+              "slug": "oxybutyninum",
+              "name": "Oxybutyninum",
+              "url": "/drugs/oxybutyninum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed1ab4986744",
+      "title": "Gesundheit: Wie wird eine Demenz-Diagnose gestellt?",
+      "published": "2026-12-11T02:22:04+00:00",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5701e00a1751",
+      "title": "Dr. Bush spricht über Lyme-Borreliose - MSD Manuals",
+      "published": "2026-12-10T12:28:56+00:00",
+      "sources": [
+        {
+          "name": "MSD Manuals",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGJzemFINFJEbGxzR1h1MlpnajB4R1FUS2tXQ050bjZobGJrZEh4SEx3bTZKRnpNWFJEVldlMmhHRW9qTVpTTDl5RDRwbGRMbzlKQVByNEVkdTMydWd3WEtGR0F0X1MyUTExWEQzYlFNZEpsU2tzeDhKTHN1c0NuLS03b1U5NktWa3pRcVdPVjhuXzZvdVlEZWp4Yk1UMG1sbGZyTnlyZ3ByZWxjMnVKUm5R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose",
+          "related_drugs": [
+            {
+              "slug": "meropenemum",
+              "name": "Meropenemum",
+              "url": "/drugs/meropenemum/"
+            },
+            {
+              "slug": "pyrazinamidum",
+              "name": "Pyrazinamidum",
+              "url": "/drugs/pyrazinamidum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "00b4bc81494c",
       "title": "Hirnblutung! Tierschützer und TV-Star Alex Panknin stirbt während Dreharbeiten",
@@ -177,81 +824,6 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "17741eb014fc",
-      "title": "Migräne während der Periode: Medikament beugt Attacken vor",
-      "published": "2026-12-16T09:27:39+00:00",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migräne",
-          "related_drugs": [
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "CISATRACURIUM",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clopidogrelum",
-              "name": "Clopidogrelum",
-              "url": "/drugs/clopidogrelum/"
-            },
-            {
-              "slug": "dapoxetinum",
-              "name": "Dapoxetinum",
-              "url": "/drugs/dapoxetinum/"
-            },
-            {
-              "slug": "doxazosinum",
-              "name": "Doxazosinum",
-              "url": "/drugs/doxazosinum/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "morphinum",
-              "name": "Morphinum",
-              "url": "/drugs/morphinum/"
-            },
-            {
-              "slug": "prasugrelum",
-              "name": "Prasugrelum",
-              "url": "/drugs/prasugrelum/"
-            },
-            {
-              "slug": "pregabalinum",
-              "name": "Pregabalinum",
-              "url": "/drugs/pregabalinum/"
-            },
-            {
-              "slug": "terazosinum",
-              "name": "Terazosinum",
-              "url": "/drugs/terazosinum/"
-            },
-            {
-              "slug": "thiopentalum",
-              "name": "Thiopentalum",
-              "url": "/drugs/thiopentalum/"
             }
           ]
         }
@@ -864,61 +1436,6 @@
               "slug": "micafunginum",
               "name": "Micafunginum",
               "url": "/drugs/micafunginum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T11:48:55+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -3174,36 +3691,6 @@
       ]
     },
     {
-      "id": "da0334cc3264",
-      "title": "Krampfadern, schwere und geschwollene Beine - was hilft wirklich? - AMEOS Gruppe",
-      "published": "2026-12-15T19:49:20+00:00",
-      "sources": [
-        {
-          "name": "AMEOS Gruppe",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21FRW9xRWY2bE1KenVueVNaS1JOMXowM3FLSlZyU0l1T3V2dVJaQkpVRklQY2xSMWkzcGxhckJDTGpHLXc3Tl9paGZFejczQWctdGMwZS1vZFlMZEVYb2VUQzBzRDh5cWp5czd1ZV9pc1NzUUplQ0ZuSGNSaDl2ODJuX1pMSE12ZEdab0tPUDdkdmp5ZW5qTm9pR0cwLUxjOEJYZmVwVDFQbWhBd2h6WjRENXkyQ0VRYzVPcVpmdlVlc1JJMXpQQTdKUmE0Rkt3cUtzalVn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "varicose disease",
-          "keyword": "Krampfadern",
-          "related_drugs": [
-            {
-              "slug": "etelcalcetidum",
-              "name": "Etelcalcetidum",
-              "url": "/drugs/etelcalcetidum/"
-            },
-            {
-              "slug": "teprotumumabum",
-              "name": "Teprotumumabum",
-              "url": "/drugs/teprotumumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "19efaf60a439",
       "title": "Diagnose Krebs: Rocklegende Toni Krahl sagt Tournee ab - Leipziger Zeitung",
       "published": "2026-12-15T18:50:00+00:00",
@@ -3857,36 +4344,6 @@
       ]
     },
     {
-      "id": "b6aae0cc25d7",
-      "title": "Krampfadern: Eine stille Krankheit mit hohem Risiko für gefährliche Komplikationen.",
-      "published": "2026-12-14T12:21:30+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUJsVWZuRm1xZ1pSbzFFVm9DUGltSGpSWm5xaTl4bXdaYTZlc1FkZmFabTNPd09CZi1Gb05SNFpEMjllS3BZWkpWY0ZHc1p6RU1fUVltQlRFWEFUdTJseGpzUzNOdmx5OVd5ZlpxMUJvUloxZUNtMXFoMlU0em4xaThRRnRrbHdUS052aUpEYlJOck1W?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "varicose disease",
-          "keyword": "Krampfadern",
-          "related_drugs": [
-            {
-              "slug": "etelcalcetidum",
-              "name": "Etelcalcetidum",
-              "url": "/drugs/etelcalcetidum/"
-            },
-            {
-              "slug": "teprotumumabum",
-              "name": "Teprotumumabum",
-              "url": "/drugs/teprotumumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f70dd632f446",
       "title": "Vorschau: Die Ernährungs-Docs • Adipositas, Gastritis, Kinderrheuma - ARD Mediathek",
       "published": "2026-12-09T08:00:00+00:00",
@@ -4112,86 +4569,6 @@
       ]
     },
     {
-      "id": "9c44609f7e29",
-      "title": "Wieder stündliche Zugverbindungen zwischen Mals und Meran",
-      "published": "2026-12-11T15:39:00+00:00",
-      "sources": [
-        {
-          "name": "RaiNews",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRzN3Mk51V2FmcnlsUmM2R3A0T213UXZNaFJ5YVNNU01GR2pCdWpSU3AzY0NBVGRLbkJPWVgzOXBFYW1SS0hpSWxFSDVqbmgxdk9LTzJJNDk2YUxTN1NHOHhsejRiZXVQY0xBbUFHQ29XSlFwbTVUcDRYWWh6WkN0V2hCSXhLeU1iN3I4NUVTNFUzNVFTSUI1UzZlU2Mzd1ZrV1YwcjliMHFCV2lJLWhKb2hnYy1sRXlydnI4MmE4TDA1VmttaWRqQW4zWTRGc0xXQnVBSTI3Z2RYYzVWMmdWSjQ2WU9ORnROR0HSAe8BQVVfeXFMTV9UNEw0S3ZCWjJ4b1BSVFBSN2k5TnltQWIxM2Y1NHRmV1VFRzBySHhBeHVTZUFnV0E4UlkxMGlEaVpYOTdGQ1Y1S1lqRVlCWmYwZFhIRUhORkZFQnhvRWdWZEtMbWZESmZmSzJzRDNZX2hscjA1TEc1ZHN0N0lnYXNyXy15dXZWRUR1b2RET0pUZWJBdXdJRG81VlVfY3BibUd4eUJTT3VqaXMxOU5fSFE2Y0hZbGtncFp6OHpkelgzMVRVVGFRLTNaUG9iTjBMU2w5ZGh0QUlUdjVYMVRibTJGbDVFaVVwTzNPclRJSkk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "celiac trunk compression syndrome",
-          "keyword": "MALS",
-          "related_drugs": [
-            {
-              "slug": "bezlotoxumabum",
-              "name": "Bezlotoxumabum",
-              "url": "/drugs/bezlotoxumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b48c6b0dadcf",
-      "title": "Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals - Südtirol News",
-      "published": "2026-12-11T14:42:32+00:00",
-      "sources": [
-        {
-          "name": "Südtirol News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkFrazBTWHZwV2U5bDI1VEFPemREZ3dtYXZyWHFuZmd2RjNJRHowcWNhRHBRZzZhYWZnUFJmY2RPUV9jMll4WTJBODVLZ1ZwUWt5Y3BWX01hLVEtNnVvSElPRmZFMFhQNHpGbUN5YzFzTVEzSlkycnRJcFhZNVA1b0lkd0gxTElSeHdsR0VXaDdKRUtoZTRWcHRHWU5mSWNl?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "celiac trunk compression syndrome",
-          "keyword": "MALS",
-          "related_drugs": [
-            {
-              "slug": "bezlotoxumabum",
-              "name": "Bezlotoxumabum",
-              "url": "/drugs/bezlotoxumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "531cfa3328d7",
-      "title": "Impfstoff gegen Lyme-Borreliose bei Pferden bedingt zugelassen",
-      "published": "2026-12-11T13:34:47+00:00",
-      "sources": [
-        {
-          "name": "ProPferd.at",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObko3NTFPVG1fSnpLXzNjNjQ5T295ejg4SDNRQmxhTjdjZU9BUThZTkY1LVVQeEIyVk1nSm5SV0lpWmhuczVTbWtLbzhHSF9JcXktLWJQZm9qdWw1X0VZSFhLNDZzWmlhX2Z4V2NZUlRSNWhJdlRmZlZCRjRRLXFvNXFENllvQUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "Borreliose",
-          "related_drugs": [
-            {
-              "slug": "meropenemum",
-              "name": "Meropenemum",
-              "url": "/drugs/meropenemum/"
-            },
-            {
-              "slug": "pyrazinamidum",
-              "name": "Pyrazinamidum",
-              "url": "/drugs/pyrazinamidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c9be4c3d835e",
       "title": "Vinschger Bahn: Ab 13. Dezember wieder Direktzüge Meran–Mals | Alle News | News | Südtiroler Landesverwaltung - News | Südtiroler Landesverwaltung",
       "published": "2026-12-11T12:59:00+00:00",
@@ -4211,80 +4588,6 @@
               "slug": "bezlotoxumabum",
               "name": "Bezlotoxumabum",
               "url": "/drugs/bezlotoxumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6451f0fbe682",
-      "title": "Magengeschwür – einfach erklärt",
-      "published": "2026-12-11T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "stol.it",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvejVxSTVKRld5ek43eU1DeDc5Y0ltSUN4am41cHhfVFNQcURrUUYxcnNQNjZtSmZZZzhBMU1jSDBseTZ5NmhlTjVlY2hpLTJFVGNDWGIzbXlUOVNxOXJxMHgzaFEzNnZXTS1iTi1PdU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "Magengeschwür",
-          "related_drugs": [
-            {
-              "slug": "oxybutyninum",
-              "name": "Oxybutyninum",
-              "url": "/drugs/oxybutyninum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ed1ab4986744",
-      "title": "Gesundheit: Wie wird eine Demenz-Diagnose gestellt?",
-      "published": "2026-12-11T02:22:04+00:00",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBrbjNQVHYwRE91Skc1OVJtX09TMTZJbjAxa0RIc01HV3k5cmJPWlA0TmM5TkhSNHVTRVdkRnBaRlYzTlRXZ2w0aFlWSDBJYWJaMENnTHhBd0YwOWt5Smx0bEozUDYxcHVOWnpQOWt1SmdjYmVzRHh6MEd0WlZ6Ry0zOTVTRmlnd3haUW5ZWEVaZFRqbW5kZ3JFUUtodkgwTUJVeVV5ZkI4dTMtVU5zd056Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5701e00a1751",
-      "title": "Dr. Bush spricht über Lyme-Borreliose - MSD Manuals",
-      "published": "2026-12-10T12:28:56+00:00",
-      "sources": [
-        {
-          "name": "MSD Manuals",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGJzemFINFJEbGxzR1h1MlpnajB4R1FUS2tXQ050bjZobGJrZEh4SEx3bTZKRnpNWFJEVldlMmhHRW9qTVpTTDl5RDRwbGRMbzlKQVByNEVkdTMydWd3WEtGR0F0X1MyUTExWEQzYlFNZEpsU2tzeDhKTHN1c0NuLS03b1U5NktWa3pRcVdPVjhuXzZvdVlEZWp4Yk1UMG1sbGZyTnlyZ3ByZWxjMnVKUm5R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "Borreliose",
-          "related_drugs": [
-            {
-              "slug": "meropenemum",
-              "name": "Meropenemum",
-              "url": "/drugs/meropenemum/"
-            },
-            {
-              "slug": "pyrazinamidum",
-              "name": "Pyrazinamidum",
-              "url": "/drugs/pyrazinamidum/"
             }
           ]
         }

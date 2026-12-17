@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Famciclovirum. 9 vorhergesagte Indikationen."
 permalink: /news/famciclovirum/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nachrichten zu Famciclovirum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Famciclovirum?">
-<strong>Famciclovirum</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Famciclovirum</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Famciclovirum mit 
 <p><a href="{{ '/drugs/famciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (19)
+## Verwandte Nachrichten (27)
+
+### [Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln](https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzB5TzFLYWY0M3g0ZUY1ZzhhQ3dqcTludFFrRkJvT3lKanpiX1EwdDB0WTh4MEJuQzRROE5yclBYRGFHSm9ha3MzaXN0WXFFaHJzNTZNRFhObVYzOVd4Sl9jV1RUNVJJS3RXTWRPeXRRR0o0M0xZUWY1WHFIOUl1WmhrZEM3eWZidjdmeXpZRE5MY2NQdFRKZGNJX21XUF9DUkgtZWJZUGI3OWxMdWNr?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Long-Covid</span>
+
+<span class="news-basis">Bezug: “Long-Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [TAG24](https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzB5TzFLYWY0M3g0ZUY1ZzhhQ3dqcTludFFrRkJvT3lKanpiX1EwdDB0WTh4MEJuQzRROE5yclBYRGFHSm9ha3MzaXN0WXFFaHJzNTZNRFhObVYzOVd4Sl9jV1RUNVJJS3RXTWRPeXRRR0o0M0xZUWY1WHFIOUl1WmhrZEM3eWZidjdmeXpZRE5MY2NQdFRKZGNJX21XUF9DUkgtZWJZUGI3OWxMdWNr?oc=5)
+
+---
+
+### [Long Covid sichtbar machen: Weihnachtsbaum-Aktion in Olten rückt Betroffene in den Fokus. - Oltner Tagblatt](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdEg0VDktbDU3RDVOd0xhMllrYkxaWjZpdWMtQXN2bUVqWnJyazM3THNoWURSeS16d3hBbktaYUlRcUFIbTd5RDhLOThDZnA3QW1lcWhKajJMRmJtMFZJWC1Jcm9UNjc0TjIxTkxzREl6ZDAwX0JvMVJ2OTdMQ0dfQU45OEpGdm11WHFWeUZjdnNxSGxFUGxzaU5IZC1GbjlEX01idVg5WVVkV21KcXBVU2VnaDY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Oltner Tagblatt](https://news.google.com/rss/articles/CBMitAFBVV95cUxOdEg0VDktbDU3RDVOd0xhMllrYkxaWjZpdWMtQXN2bUVqWnJyazM3THNoWURSeS16d3hBbktaYUlRcUFIbTd5RDhLOThDZnA3QW1lcWhKajJMRmJtMFZJWC1Jcm9UNjc0TjIxTkxzREl6ZDAwX0JvMVJ2OTdMQ0dfQU45OEpGdm11WHFWeUZjdnNxSGxFUGxzaU5IZC1GbjlEX01idVg5WVVkV21KcXBVU2VnaDY?oc=5)
+
+---
+
+### [Long Covid and ME/CFS: New AKH Clinic, Old Criticism](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQnBKcVQ2bEpuZDlzWkpxX09sZU5wNUJOam4zQWZzQXoyZmJKODRtRjJnUDNtaVd0aXJyd29JM3NvOW5ySk94c2NLaW1id0loTWw4ZnZEWFYxWlZvMVVZOGRhbThUdk1ud3Fzd0ZBNjZZSk9qSV91YVYyLVM3VmhBU05ORVAtWTJ2?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Vienna.at](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQnBKcVQ2bEpuZDlzWkpxX09sZU5wNUJOam4zQWZzQXoyZmJKODRtRjJnUDNtaVd0aXJyd29JM3NvOW5ySk94c2NLaW1id0loTWw4ZnZEWFYxWlZvMVVZOGRhbThUdk1ud3Fzd0ZBNjZZSk9qSV91YVYyLVM3VmhBU05ORVAtWTJ2?oc=5)
+
+---
+
+### [Long Covid und ME/CFS: Neue AKH-Ambulanz, alte Kritik](https://news.google.com/rss/articles/CBMiigFBVV95cUxNekRBaG40VzMwUXdzVUV6RHdsWWM4UjkwczBMUW9HQVhGSnRBTGw3YVo0TTQ3cWJNeFVFZmd0S0tWZU94bV9GclFqbWZ2RWlKTU5hX0laRUNFNElfM1Q0allWbGxnWXpBU1lCZ2dhOUxzbVdTdWItNHZxSHYxVDQtVmxQQWlTQXlhdFE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [vienna.at](https://news.google.com/rss/articles/CBMiigFBVV95cUxNekRBaG40VzMwUXdzVUV6RHdsWWM4UjkwczBMUW9HQVhGSnRBTGw3YVo0TTQ3cWJNeFVFZmd0S0tWZU94bV9GclFqbWZ2RWlKTU5hX0laRUNFNElfM1Q0allWbGxnWXpBU1lCZ2dhOUxzbVdTdWItNHZxSHYxVDQtVmxQQWlTQXlhdFE?oc=5)
+
+---
+
+### [Gekippte Long-Covid-Ambulanz im AKH nun doch genehmigt](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkRTdkFFUl8xRjF0Y1dlSW5GLTFKT1lKTTl0OU4zZVFRLWYtSjNkN0Jma2tSZE0zczBRazRZaVBObFE2dVI4QmgwalN6WFR3djg4V3lUMlpWTWFrcUF2TDMxM3ljelQ5SUM4YVUxd01LaEF5R1NaSFFaN2lGZzBUTEQxbVhadWo3bnBKRUJuazFPQ2s?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Long-Covid</span>
+
+<span class="news-basis">Bezug: “Long-Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [DiePresse.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkRTdkFFUl8xRjF0Y1dlSW5GLTFKT1lKTTl0OU4zZVFRLWYtSjNkN0Jma2tSZE0zczBRazRZaVBObFE2dVI4QmgwalN6WFR3djg4V3lUMlpWTWFrcUF2TDMxM3ljelQ5SUM4YVUxd01LaEF5R1NaSFFaN2lGZzBUTEQxbVhadWo3bnBKRUJuazFPQ2s?oc=5)
+
+---
+
+### [Long-Covid-Ambulanz in neuer Form bewilligt](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NcDJXdVVqb0pXOVozRzZlZmFKeDR2RkY4Q0NDMkpCMWlhLU0tSVBDOGJqUXlidFR2SU54QkczaGN3TGtHbW1DMVNRSG0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Long-Covid</span>
+
+<span class="news-basis">Bezug: “Long-Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [wien.ORF.at](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NcDJXdVVqb0pXOVozRzZlZmFKeDR2RkY4Q0NDMkpCMWlhLU0tSVBDOGJqUXlidFR2SU54QkczaGN3TGtHbW1DMVNRSG0?oc=5)
+
+---
+
+### [AKH-Psychiatrie: Gekippte Long-Covid-Ambulanz in neuer Form - Salzburger Nachrichten](https://news.google.com/rss/articles/CBMirAFBVV95cUxPYS1wWE9lLXFZaTRjWHlkQ3d6VGs2TzFuN3RKR1d6T3ZmVTV2Tk01SzFQSWljbkh2Y0N5ckQ5QW5KQlRPWnVKUl9VYzdpdFBKYjYtTmtoYXBYS0J5UGFCSDN6Y29GcGxpSkc3VHMtcUVXTkg1b3hBcUVSTzRoRVdJUTNNdDlONjJGRzk2SXFwY0ZndUxfZjJaTHkwZlF1OHdEM3VyT3IyZERQU01o?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Long-Covid</span>
+
+<span class="news-basis">Bezug: “Long-Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Salzburger Nachrichten](https://news.google.com/rss/articles/CBMirAFBVV95cUxPYS1wWE9lLXFZaTRjWHlkQ3d6VGs2TzFuN3RKR1d6T3ZmVTV2Tk01SzFQSWljbkh2Y0N5ckQ5QW5KQlRPWnVKUl9VYzdpdFBKYjYtTmtoYXBYS0J5UGFCSDN6Y29GcGxpSkc3VHMtcUVXTkg1b3hBcUVSTzRoRVdJUTNNdDlONjJGRzk2SXFwY0ZndUxfZjJaTHkwZlF1OHdEM3VyT3IyZERQU01o?oc=5) · [Kurier](https://news.google.com/rss/articles/CBMitAFBVV95cUxNdFU5WE1wWlZ1WGlrSENyMmpaOGF0bXRiRzBUVFZSNXNCUWJXZUVUcV9BM0VQZ3lkZHNlTkdNSUVKTWNZaW9mM0Z6Y2FEd21obWthcTVQbjYzX3hJX3EwbWFlOUxMZTc5M2NNWGhXOVUya1hvRURmV2t5aEFTYjZlOU03aEs2aWpwSlFRZEd3ZUpNWWN2OEhGOXk1ZEQ3c0NseTlhOFBCTm5TbjhIVWdVMldMM0s?oc=5)
+
+---
+
+### [Long Covid und ME/ CFS: AKH-Ambulanz setzt auf Antidepressiva und Ketamin - AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVd5ZmtYZ0dhSHBoanhrQ1NuNVNVVWxOc0hoVmpFQ2o3cEtPRXpnOHpVWURuRC15ZEEwdlU5VUU1NzUwQkVNajhNUndNTjFDajVlRGRNNktBbVBKM0UwMEFNSDl3T0hSU18yUEZrT195bkZxUWVyUDBha2dXZnRweEgxYzRpNG9adVdfcU5jMFF2TTd3RVl3TklHS0N4a2hhd2FpOWZCNFZJa3A5SVpJS3VOQk1aZmI5OGp2dQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVd5ZmtYZ0dhSHBoanhrQ1NuNVNVVWxOc0hoVmpFQ2o3cEtPRXpnOHpVWURuRC15ZEEwdlU5VUU1NzUwQkVNajhNUndNTjFDajVlRGRNNktBbVBKM0UwMEFNSDl3T0hSU18yUEZrT195bkZxUWVyUDBha2dXZnRweEgxYzRpNG9adVdfcU5jMFF2TTd3RVl3TklHS0N4a2hhd2FpOWZCNFZJa3A5SVpJS3VOQk1aZmI5OGp2dQ?oc=5)
+
+---
 
 ### [Hoffnung für Millionen Betroffene: Long Covid bald über Blut-Biomarker diagnostizierbar?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaDdnRTVfWm4tVnM4Z1NaV1djZ0VlZnczNm8tcF9RNHQxYUU4M0RkWV8xVUE3OUtxdU9aVVYzSlJ5cnhMUGN0ejRyOXRnT1U1YXZ4NEE4OXhUdUlVUGx5bHBkbDBBMTR2MWswX0xwSkJHbFR0RnNvUmlSZWhtTUlQLWFsbTlZNU5YSXREeTh4dVBaQS1TX1RUM1V3QU1lVk9YRmJCTjdtMmswUQ?oc=5)
 
