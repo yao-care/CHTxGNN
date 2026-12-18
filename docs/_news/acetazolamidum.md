@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Acetazolamidum. 10 vorhergesagte Indikationen."
 permalink: /news/acetazolamidum/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Acetazolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Acetazolamidum?">
-<strong>Acetazolamidum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Acetazolamidum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <p><a href="{{ '/drugs/acetazolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
 
 ### [Mobiles Ecmo-Ärzteteam aus Münster rettet Dean Beyer (24) nach Darmverschluss das Leben - Die Glocke](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYld5dEREVDZtVUZ1YURkVkI4WFZFeDlUcHItQ0tTX2RIY0lnMG1TYVFrUmpsaU14X0VYbFVkY3Rrb0pJMmNPOGd1LUNtN2xUclZJdlNBV2FsMWZIR2x1LXJUXzVqbl9UMExzWmVoWXN1UFd2bDlnNmFLdHFGeE51VkNqMktQWVlKYjJHWHN1V2R4cU1lVEZLeWNXdlA3RWN6dFN3VzJCMV9oS1FIcy1PWmdaVWwyLXQ5VVh2WkVQa3lBbG1fU1JZSE5Hemc2NTV3MEQtblQxa2dhQ0hmeEpYMF9FOHJ0OGlVQktfbEVtMTNOUQ?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <span class="news-basis">Bezug: “Darmverschluss” → vorhergesagte Indikation „intestinal obstruction“ (L5)</span>
 
 Quelle: [Die Glocke](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYld5dEREVDZtVUZ1YURkVkI4WFZFeDlUcHItQ0tTX2RIY0lnMG1TYVFrUmpsaU14X0VYbFVkY3Rrb0pJMmNPOGd1LUNtN2xUclZJdlNBV2FsMWZIR2x1LXJUXzVqbl9UMExzWmVoWXN1UFd2bDlnNmFLdHFGeE51VkNqMktQWVlKYjJHWHN1V2R4cU1lVEZLeWNXdlA3RWN6dFN3VzJCMV9oS1FIcy1PWmdaVWwyLXQ5VVh2WkVQa3lBbG1fU1JZSE5Hemc2NTV3MEQtblQxa2dhQ0hmeEpYMF9FOHJ0OGlVQktfbEVtMTNOUQ?oc=5)
+
+---
+
+### [BioMarin Pharmaceutical Inc. erhält FDA-Zulassung zur Ausweitung der Behandlung mit POMBILITI und OPFOLDA auf Jugendliche ab 12 Jahren mit spät einsetzender Pompe-Krankheit - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaGpzM3p2VFp3N0FJUDRlTEs4aGZOaXZVVUdHTm1HR19lbUw0Snlobnl0aHFOLUV5Zk1tRVprVldieENnTnU0QlpiSlhsYzNsaDB3Rm9CZWJOam9KSW5oOXE0eFFzTmFxS0hoX3MxeTdTVjFrdHdteEZxNTY1Xy0yNHh4eXhaMGlRU1FEczNnWUpONkQ0NV9TTnFrRWlPMWRSYmJyMHZHNEJnVTdERnBEeXZYcjJkcXVUeE45bDV3LTlZUTFxNU5BbFhlVE9qR01OQW40UHZJQ3ozVHRyLWpIU2pTQmpXcG9wOVgtNFBkYllQQ1FoZnpBU0dB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Pompe-Krankheit</span>
+
+<span class="news-basis">Bezug: “Pompe-Krankheit” → vorhergesagte Indikation „glycogen storage disease due to acid maltase deficiency, late-onset“ (L5)</span>
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaGpzM3p2VFp3N0FJUDRlTEs4aGZOaXZVVUdHTm1HR19lbUw0Snlobnl0aHFOLUV5Zk1tRVprVldieENnTnU0QlpiSlhsYzNsaDB3Rm9CZWJOam9KSW5oOXE0eFFzTmFxS0hoX3MxeTdTVjFrdHdteEZxNTY1Xy0yNHh4eXhaMGlRU1FEczNnWUpONkQ0NV9TTnFrRWlPMWRSYmJyMHZHNEJnVTdERnBEeXZYcjJkcXVUeE45bDV3LTlZUTFxNU5BbFhlVE9qR01OQW40UHZJQ3ozVHRyLWpIU2pTQmpXcG9wOVgtNFBkYllQQ1FoZnpBU0dB?oc=5)
 
 ---
 

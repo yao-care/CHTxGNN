@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Long-Covid (sequela of covid-19)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Long-Covid (sequela of covid-19). 27 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Long-Covid (sequela of covid-19). 31 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Long-Covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Long-Covid (sequela of covid-19)?">
-<strong>Long-Covid (sequela of covid-19)</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Long-Covid (sequela of covid-19)</strong> hat derzeit <strong>31 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long-Covid“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (27)
+## Verwandte Nachrichten (31)
+
+### [Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNWRnTFNjSWNGSUF2N0VINjNac3V3U2k5OFBfcVR2SmlhSWU3TGxzNnRlQjE3QzFWRW82Yl9NNDl6MVBTQXJFQW9tUE5TMmpQdWRxRjBOaU5kS2tzMzViTnlPQUpLYXA1c3hVLTZVOXhIMTNKS2NPMFk2d0pkVkZVVWFWUGJtT1U5aW4taUI3bTZ0VDNRZ2kxTVFrdGdKVE1Gc2FWUFlFMG5KczRPX0dldjdPRXYzQVpTc0dV?oc=5)
+
+2026-12-17
+
+Quelle: [TAG24](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNWRnTFNjSWNGSUF2N0VINjNac3V3U2k5OFBfcVR2SmlhSWU3TGxzNnRlQjE3QzFWRW82Yl9NNDl6MVBTQXJFQW9tUE5TMmpQdWRxRjBOaU5kS2tzMzViTnlPQUpLYXA1c3hVLTZVOXhIMTNKS2NPMFk2d0pkVkZVVWFWUGJtT1U5aW4taUI3bTZ0VDNRZ2kxTVFrdGdKVE1Gc2FWUFlFMG5KczRPX0dldjdPRXYzQVpTc0dV?oc=5)
+
+---
 
 ### [Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln](https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzB5TzFLYWY0M3g0ZUY1ZzhhQ3dqcTludFFrRkJvT3lKanpiX1EwdDB0WTh4MEJuQzRROE5yclBYRGFHSm9ha3MzaXN0WXFFaHJzNTZNRFhObVYzOVd4Sl9jV1RUNVJJS3RXTWRPeXRRR0o0M0xZUWY1WHFIOUl1WmhrZEM3eWZidjdmeXpZRE5MY2NQdFRKZGNJX21XUF9DUkgtZWJZUGI3OWxMdWNr?oc=5)
 
@@ -73,6 +81,14 @@ Quelle: [DiePresse.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkR
 
 ---
 
+### [AKH-Psychiatrie: Gekippte Long-Covid-Ambulanz in neuer Form - NÖN.at - Niederösterreichische Nachrichten](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSFNKWllGS0IxTUZ0SWt6cTZ6aEpFbk9LZ0w3V1ZpYW5UT0x4SUpGRjIxWldseGdTcWNkYnVtUE41cnNNQ29QY1dBd0hYLXNYU0dOSEdCczJrWEFxdW82RUFFYkZ0bzJjSGFnZDBxS3hCVEtNa3E0TXZQa0gyNDcxTzBFSF85YTIzYmR2Tm1DdndGOWZvVjduc3pfRk5WXzJ4Rk9NR2xBNmFDUjA4bEJzTEdqWXg1SDFoTG1lejhTVFM2bWRTM3p4UGRJUDhweThE?oc=5)
+
+2026-12-16
+
+Quelle: [NÖN.at - Niederösterreichische Nachrichten](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSFNKWllGS0IxTUZ0SWt6cTZ6aEpFbk9LZ0w3V1ZpYW5UT0x4SUpGRjIxWldseGdTcWNkYnVtUE41cnNNQ29QY1dBd0hYLXNYU0dOSEdCczJrWEFxdW82RUFFYkZ0bzJjSGFnZDBxS3hCVEtNa3E0TXZQa0gyNDcxTzBFSF85YTIzYmR2Tm1DdndGOWZvVjduc3pfRk5WXzJ4Rk9NR2xBNmFDUjA4bEJzTEdqWXg1SDFoTG1lejhTVFM2bWRTM3p4UGRJUDhweThE?oc=5)
+
+---
+
 ### [Long-Covid-Ambulanz in neuer Form bewilligt](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NcDJXdVVqb0pXOVozRzZlZmFKeDR2RkY4Q0NDMkpCMWlhLU0tSVBDOGJqUXlidFR2SU54QkczaGN3TGtHbW1DMVNRSG0?oc=5)
 
 2026-12-16
@@ -89,11 +105,27 @@ Quelle: [Salzburger Nachrichten](https://news.google.com/rss/articles/CBMirAFBVV
 
 ---
 
+### [Post-Covid: Daniela Frühauf kämpfte sich zu neuer Belastbarkeit zurück](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnFCMUdTUndTMmVLcFZYMHZjeDU1MVhQU0FKU3lBbnczTGFnM3N6b3phdjRNS2dMbmdLUGFZcnVPX21WT082c041MEZ0blBPeGE5a1o2aG5USmJ1RmV1cHl3ekhzazlkZDlCUFFJaWgtRDJCc2FBd09RXzBDRHR4aGh5X0ZiNHlITV9VNVJvYXYzWGhndGJpeWlHNTNCYnNhMmc5WUNLVDZKUzVNVXJGOVBGYw?oc=5)
+
+2026-12-16
+
+Quelle: [Mittelhessen](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnFCMUdTUndTMmVLcFZYMHZjeDU1MVhQU0FKU3lBbnczTGFnM3N6b3phdjRNS2dMbmdLUGFZcnVPX21WT082c041MEZ0blBPeGE5a1o2aG5USmJ1RmV1cHl3ekhzazlkZDlCUFFJaWgtRDJCc2FBd09RXzBDRHR4aGh5X0ZiNHlITV9VNVJvYXYzWGhndGJpeWlHNTNCYnNhMmc5WUNLVDZKUzVNVXJGOVBGYw?oc=5)
+
+---
+
 ### [Long Covid und ME/ CFS: AKH-Ambulanz setzt auf Antidepressiva und Ketamin - AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVd5ZmtYZ0dhSHBoanhrQ1NuNVNVVWxOc0hoVmpFQ2o3cEtPRXpnOHpVWURuRC15ZEEwdlU5VUU1NzUwQkVNajhNUndNTjFDajVlRGRNNktBbVBKM0UwMEFNSDl3T0hSU18yUEZrT195bkZxUWVyUDBha2dXZnRweEgxYzRpNG9adVdfcU5jMFF2TTd3RVl3TklHS0N4a2hhd2FpOWZCNFZJa3A5SVpJS3VOQk1aZmI5OGp2dQ?oc=5)
 
 2026-12-16
 
 Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVd5ZmtYZ0dhSHBoanhrQ1NuNVNVVWxOc0hoVmpFQ2o3cEtPRXpnOHpVWURuRC15ZEEwdlU5VUU1NzUwQkVNajhNUndNTjFDajVlRGRNNktBbVBKM0UwMEFNSDl3T0hSU18yUEZrT195bkZxUWVyUDBha2dXZnRweEgxYzRpNG9adVdfcU5jMFF2TTd3RVl3TklHS0N4a2hhd2FpOWZCNFZJa3A5SVpJS3VOQk1aZmI5OGp2dQ?oc=5)
+
+---
+
+### [AKH-Psychiatrie: Gekippte Long-Covid-Ambulanz in neuer Form - Kleine Zeitung](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzl3Ym9SVWlHYXhUeFlIOGFwVFBVTnN0cGkzUUNCclJ6eWVqYV9LRl8xUFYtQnRKTmNxcFZhbUJEZFROSnBjazdxOGY5R18yUnFPNzRaQ0hSelNva0pUSW1lYlVpS2VnRXJZbHV5LTBvc05fUWVRWC03akN5MDltNTQ2Q1ZOc0daUXpzeDY2QUZBTEZUNXNjNGp0b2stNjRHZE4wclhkSQ?oc=5)
+
+2026-12-15
+
+Quelle: [Kleine Zeitung](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzl3Ym9SVWlHYXhUeFlIOGFwVFBVTnN0cGkzUUNCclJ6eWVqYV9LRl8xUFYtQnRKTmNxcFZhbUJEZFROSnBjazdxOGY5R18yUnFPNzRaQ0hSelNva0pUSW1lYlVpS2VnRXJZbHV5LTBvc05fUWVRWC03akN5MDltNTQ2Q1ZOc0daUXpzeDY2QUZBTEZUNXNjNGp0b2stNjRHZE4wclhkSQ?oc=5)
 
 ---
 

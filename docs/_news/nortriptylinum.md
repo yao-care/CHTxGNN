@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Nortriptylinum. 2 vorhergesagte Indikationen."
 permalink: /news/nortriptylinum/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Nortriptylinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Nortriptylinum?">
-<strong>Nortriptylinum</strong> hat derzeit <strong>25 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Nortriptylinum</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Nortriptylinum mit
 <p><a href="{{ '/drugs/nortriptylinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (25)
+## Verwandte Nachrichten (26)
 
 ### [Marie Nasemann erhält erst mit 34 Jahren ihre ADHS-Diagnose](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHh1MnZUTHBmVzFya1RzZmp3WE4yVVFpckJZc2RNZkZFVF9WUWFpOTM3Nms1TFJjaGtlUkQyb2Y3REhsaXZPUlBkQlRNQ0ItNTBmX1c1SUVQYnZPdEc3RlVuMFlzaGNaeFdxbkhlSnplTEFxRk9lM2JtTnhMWXFsTVh3dU5QUnpRb2xMRC1ETlpxR0JLaXVxckFqdERmeGVhMFRpbGZfNnJzY0U?oc=5)
 
@@ -103,6 +103,16 @@ Quelle: [WDR](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGxRNDFHaDJ3U
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L3)</span>
 
 Quelle: [Prisma](https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0pRU21ucDI4RkZSVThEeGRPNnF3QWk2M1VZajJBcEFQLU54aDNac1g3SENmMVVsTnJOWmFmbUlzWTBLNC0wcVBZSldEWmg3ZVhCSUVYNUVfMmRkemZFX3lIakV6WnVTTDQ1UTJkcWR5TEZaMzlSdGh2cTBrNU5SRWZ0ZVRkcmRwVDJkTS1ESDJYdlptUEVtODRHV3o2djN5NlJWMmxFSjc3bzB1?oc=5)
+
+---
+
+### [Sie bekam ihre ADHS-Diagnose mit 61 Jahren: „Ich dachte, ich werde dement“](https://news.google.com/rss/articles/CBMisAFBVV95cUxNelBfQ3ctU0RsVGdSMEdJeFFrNVVvVXB4bHdoUENDYnp4cjdzb0RqZlhiM2huQWRVaVdNZUhmcld2dDNBMXptZ0VKbkNqNDRPanNnbmFiQ3pKYWt5c1FGT2pYbnhrSmxmekNSWnY1eEhrUTVlWmZWWkpXY3FmZGRmM1MtSmcwWnZwUzBlTXJDeG11cHpZbWhtNlpNUlVEY0RqTDFodXlsU0FTdFprSGQ1UA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L3)</span>
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMisAFBVV95cUxNelBfQ3ctU0RsVGdSMEdJeFFrNVVvVXB4bHdoUENDYnp4cjdzb0RqZlhiM2huQWRVaVdNZUhmcld2dDNBMXptZ0VKbkNqNDRPanNnbmFiQ3pKYWt5c1FGT2pYbnhrSmxmekNSWnY1eEhrUTVlWmZWWkpXY3FmZGRmM1MtSmcwWnZwUzBlTXJDeG11cHpZbWhtNlpNUlVEY0RqTDFodXlsU0FTdFprSGQ1UA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 25 Beiträge, 14 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 26 Beiträge, 14 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu ADHS (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>25 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (25)
+## Verwandte Nachrichten (26)
 
 ### [Marie Nasemann erhält erst mit 34 Jahren ihre ADHS-Diagnose](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHh1MnZUTHBmVzFya1RzZmp3WE4yVVFpckJZc2RNZkZFVF9WUWFpOTM3Nms1TFJjaGtlUkQyb2Y3REhsaXZPUlBkQlRNQ0ItNTBmX1c1SUVQYnZPdEc3RlVuMFlzaGNaeFdxbkhlSnplTEFxRk9lM2JtTnhMWXFsTVh3dU5QUnpRb2xMRC1ETlpxR0JLaXVxckFqdERmeGVhMFRpbGZfNnJzY0U?oc=5)
 
@@ -99,6 +99,14 @@ Quelle: [WDR](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGxRNDFHaDJ3U
 2026-12-16
 
 Quelle: [Prisma](https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0pRU21ucDI4RkZSVThEeGRPNnF3QWk2M1VZajJBcEFQLU54aDNac1g3SENmMVVsTnJOWmFmbUlzWTBLNC0wcVBZSldEWmg3ZVhCSUVYNUVfMmRkemZFX3lIakV6WnVTTDQ1UTJkcWR5TEZaMzlSdGh2cTBrNU5SRWZ0ZVRkcmRwVDJkTS1ESDJYdlptUEVtODRHV3o2djN5NlJWMmxFSjc3bzB1?oc=5)
+
+---
+
+### [Sie bekam ihre ADHS-Diagnose mit 61 Jahren: „Ich dachte, ich werde dement“](https://news.google.com/rss/articles/CBMisAFBVV95cUxNelBfQ3ctU0RsVGdSMEdJeFFrNVVvVXB4bHdoUENDYnp4cjdzb0RqZlhiM2huQWRVaVdNZUhmcld2dDNBMXptZ0VKbkNqNDRPanNnbmFiQ3pKYWt5c1FGT2pYbnhrSmxmekNSWnY1eEhrUTVlWmZWWkpXY3FmZGRmM1MtSmcwWnZwUzBlTXJDeG11cHpZbWhtNlpNUlVEY0RqTDFodXlsU0FTdFprSGQ1UA?oc=5)
+
+2026-12-16
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMisAFBVV95cUxNelBfQ3ctU0RsVGdSMEdJeFFrNVVvVXB4bHdoUENDYnp4cjdzb0RqZlhiM2huQWRVaVdNZUhmcld2dDNBMXptZ0VKbkNqNDRPanNnbmFiQ3pKYWt5c1FGT2pYbnhrSmxmekNSWnY1eEhrUTVlWmZWWkpXY3FmZGRmM1MtSmcwWnZwUzBlTXJDeG11cHpZbWhtNlpNUlVEY0RqTDFodXlsU0FTdFprSGQ1UA?oc=5)
 
 ---
 
