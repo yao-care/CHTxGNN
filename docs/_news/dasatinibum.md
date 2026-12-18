@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dasatinibum. 9 vorhergesagte Indikationen."
 permalink: /news/dasatinibum/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Dasatinibum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dasatinibum?">
-<strong>Dasatinibum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Dasatinibum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dasatinibum mit de
 <p><a href="{{ '/drugs/dasatinibum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (3)
+
+### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Ewing-Sarkom</span>
+
+<span class="news-basis">Bezug: “Ewing-Sarkom” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L5)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+---
+
+### [Ewing-Sarkom: Krebszellen nutzen ihren Stoffwechsel, um dem Immunsystem zu entkommen - Biermann Medizin](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdzAtUDFMYjMtQTl4OG9Ec1JsRXJERThyYWpLbmtYaDVoZ1B4Z19LTkRIYXQ4NFp0M3Z2TjFDUUdHdHhQN042Z0dUYnZTbkQtdjc3Qmc5WWp5eExGQzNUb0F2aEZ0VmVubmNwSWZ1T0JGNkktSnd4VE9GTGpGTGVZcTVQcmJCMmZYbXNXM1NGczR4ZWEzUzRLZDI2TFl1VkRvbkhHUUFsN2Nnc05HRnRmVw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Ewing-Sarkom</span>
+
+<span class="news-basis">Bezug: “Ewing-Sarkom” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L5)</span>
+
+Quelle: [Biermann Medizin](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdzAtUDFMYjMtQTl4OG9Ec1JsRXJERThyYWpLbmtYaDVoZ1B4Z19LTkRIYXQ4NFp0M3Z2TjFDUUdHdHhQN042Z0dUYnZTbkQtdjc3Qmc5WWp5eExGQzNUb0F2aEZ0VmVubmNwSWZ1T0JGNkktSnd4VE9GTGpGTGVZcTVQcmJCMmZYbXNXM1NGczR4ZWEzUzRLZDI2TFl1VkRvbkhHUUFsN2Nnc05HRnRmVw?oc=5)
+
+---
 
 ### [Iovance Biotherapeutics Inc gibt Behandlung des ersten Patienten mit dedifferenziertem Liposarkom in der zulassungsrelevanten Saratoga-Studie zu Lifileucel bekannt - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT2hoaTg1ZnRoRnFaYll5MTU4ZmQ0b2l2MEk2VWhfZ05PS3pQSmdKeDhGLUs1ZmxVSy1XNlAzOW1jRTV2OEhsSi1hemliamFjVkVQSjZ3Q3hQbmFrTEl5cExKdHhZb1M5dGtWYm12TmlBN002NlZ6RVBiU01rVUt2YTRPenFodDlVMVBUcFpJWTNrazhURFJYaUh5aGFkZFVnZEJBWHVLdWpkdEJaSEZraUJsNmJxdHYwS0dzc1dEOW9mQWtaLVRGdGFQaVFEX3g5S2FXSjlyUVlEbzBXcFhoRmFJZnlRRnIyVzBHRncwODZEWkNsOGF6Y3RR?oc=5)
 

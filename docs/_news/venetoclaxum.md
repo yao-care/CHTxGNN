@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Venetoclaxum. 6 vorhergesagte Indikationen."
 permalink: /news/venetoclaxum/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Venetoclaxum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Venetoclaxum?">
-<strong>Venetoclaxum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Venetoclaxum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Venetoclaxum mit d
 <p><a href="{{ '/drugs/venetoclaxum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (5)
+
+### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Ewing-Sarkom</span>
+
+<span class="news-basis">Bezug: “Ewing-Sarkom” → vorhergesagte Indikation „Ewing sarcoma“ (L5)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+---
+
+### [Ewing-Sarkom: Krebszellen nutzen ihren Stoffwechsel, um dem Immunsystem zu entkommen - Biermann Medizin](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdzAtUDFMYjMtQTl4OG9Ec1JsRXJERThyYWpLbmtYaDVoZ1B4Z19LTkRIYXQ4NFp0M3Z2TjFDUUdHdHhQN042Z0dUYnZTbkQtdjc3Qmc5WWp5eExGQzNUb0F2aEZ0VmVubmNwSWZ1T0JGNkktSnd4VE9GTGpGTGVZcTVQcmJCMmZYbXNXM1NGczR4ZWEzUzRLZDI2TFl1VkRvbkhHUUFsN2Nnc05HRnRmVw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Ewing-Sarkom</span>
+
+<span class="news-basis">Bezug: “Ewing-Sarkom” → vorhergesagte Indikation „Ewing sarcoma“ (L5)</span>
+
+Quelle: [Biermann Medizin](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdzAtUDFMYjMtQTl4OG9Ec1JsRXJERThyYWpLbmtYaDVoZ1B4Z19LTkRIYXQ4NFp0M3Z2TjFDUUdHdHhQN042Z0dUYnZTbkQtdjc3Qmc5WWp5eExGQzNUb0F2aEZ0VmVubmNwSWZ1T0JGNkktSnd4VE9GTGpGTGVZcTVQcmJCMmZYbXNXM1NGczR4ZWEzUzRLZDI2TFl1VkRvbkhHUUFsN2Nnc05HRnRmVw?oc=5)
+
+---
 
 ### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration). 1 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration). 3 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/fatty-acid-hydroxylase-associated-neurodegeneration/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu FAHN (fatty acid hydroxylase-associated neurodegeneration)?">
-<strong>FAHN (fatty acid hydroxylase-associated neurodegeneration)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>FAHN (fatty acid hydroxylase-associated neurodegeneration)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „FAHN“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (3)
+
+### ["Weihnachtszauber mit Marcus Fahn" in der Mediathek ansehen - TV Spielfilm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHk2U2hpbmxzSDQ3T0FIV0hxbVhFbmdCdUxYbUVJdm1sdUdFaXFxaTRGVmRoZ1Q2M2VORmt1M3I3cVNDNExhSGpQZnBtVzQ4SE9OSVQweDV3NkdjV0ZlWWljX25nbVdtZ0trSS1HMXZwbkxTdzItMmJCUTdTSzNmTWxzTHp2Rkg5ODQ0YUh1LWlIdmNEb19lTFRpU1FCeXct?oc=5)
+
+2026-12-16
+
+Quelle: [TV Spielfilm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHk2U2hpbmxzSDQ3T0FIV0hxbVhFbmdCdUxYbUVJdm1sdUdFaXFxaTRGVmRoZ1Q2M2VORmt1M3I3cVNDNExhSGpQZnBtVzQ4SE9OSVQweDV3NkdjV0ZlWWljX25nbVdtZ0trSS1HMXZwbkxTdzItMmJCUTdTSzNmTWxzTHp2Rkg5ODQ0YUh1LWlIdmNEb19lTFRpU1FCeXct?oc=5)
+
+---
 
 ### [Weihnachtszauber mit Marcus Fahn (S2/F6) im TV Programm: 14.12. - 21:00 - BR](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMHFicUZNajZHNEhpekg5S0N0OU1jWGJMRlp2NUU1YTZRSU9UNXdNY0VDSWozaFpreFN0cTFkTGRwUFBKUU1Ha3EwMTQyNFBveDVNYUQzRTZ4eXhlQzAzY3lJYUxVc19HYzFISkt5ZzAzdHI2U1VxdzRNbnpkOXFwUXp5MVJTV1hSOUZpeVpZdGhJYmo0TjNfb1lHNldRcmQ3SU5UaTdn?oc=5)
 
 2026-12-13
 
 Quelle: [HÖRZU](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMHFicUZNajZHNEhpekg5S0N0OU1jWGJMRlp2NUU1YTZRSU9UNXdNY0VDSWozaFpreFN0cTFkTGRwUFBKUU1Ha3EwMTQyNFBveDVNYUQzRTZ4eXhlQzAzY3lJYUxVc19HYzFISkt5ZzAzdHI2U1VxdzRNbnpkOXFwUXp5MVJTV1hSOUZpeVpZdGhJYmo0TjNfb1lHNldRcmQ3SU5UaTdn?oc=5)
+
+---
+
+### [Sternstunden - Marcus Fahn in der Spendenzentrale - hier anschauen - ARD Mediathek](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ2ttTTZkR1A0NTdxVWhVb3pJTG9hYXZwc1NMTGNxMmFSNDQ3UV9ISlJnM3lBRmhJRV9JVW13N3NpVzNwYnNkbzZYaUZvZjJuV3pQLWtpNFFDS1FLVVlLWU1ZVmp0LVVyazAxTkd1czlnUjRBWFd3dHBCXzZPaWZJTTFSNE5HeXZiNlY4WTRRTXk4Y3RjMlZHdGVuZWhTbHlqMzVUN1VxSlQ2TGRVX2JpLU0zOWRiSl80UHpRQmU5RjYtYVZoYzAxRjNHQkR5X2dGa0E?oc=5)
+
+2026-12-11
+
+Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ2ttTTZkR1A0NTdxVWhVb3pJTG9hYXZwc1NMTGNxMmFSNDQ3UV9ISlJnM3lBRmhJRV9JVW13N3NpVzNwYnNkbzZYaUZvZjJuV3pQLWtpNFFDS1FLVVlLWU1ZVmp0LVVyazAxTkd1czlnUjRBWFd3dHBCXzZPaWZJTTFSNE5HeXZiNlY4WTRRTXk4Y3RjMlZHdGVuZWhTbHlqMzVUN1VxSlQ2TGRVX2JpLU0zOWRiSl80UHpRQmU5RjYtYVZoYzAxRjNHQkR5X2dGa0E?oc=5)
 
 ---
 

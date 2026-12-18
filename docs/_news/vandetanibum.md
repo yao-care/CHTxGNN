@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanibum. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanibum/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Vandetanibum
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanibum mit d
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Ewing-Sarkom</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+---
 
 ### [Fischöl gegen Krebs? Studie zeigt überraschende Wirkung von Omega-3-Fettsäuren - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
 
@@ -271,6 +281,16 @@ Quelle: [Fränkischer Tag](https://news.google.com/rss/articles/CBMiwwFBVV95cUxP
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
+
+---
+
+### [Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Quelle: [WELT](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEpycXNaXy1v
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Nacionale](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFNFenI4ZFVEc0VpTjduZ256SkViVDlkYk9QcjdabERmVklUUFhXS1BscVRkUWs2ZGg4NUpKcl84RUhqRW92dUotMl9xeGhhUmZUTkxKRUp0LWFQMjV6SUdKS0RRVldYSlAzM1d2NTN3MGpfT2JSeVhpQ3dIaEM5VEY5cnZqUDd2bnppbjA5SDNOSHc?oc=5)
-
----
-
-### [Kanzler Merz an Hand operiert - gutartiger Tumor entfernt - Kreiszeitung Wesermarsch](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjdBQjEyNWxUMnpsM3FldlpIa20ySVBBcTNJbE9sZzVuNW9XVU03UlBfYzlocjYxZ0FybWlZYzFiM2lOQlZNQ1VDWjZ6QTltWE1ra0k5TS1vNVAwQ3FTeFZ6X1RzRVFUa1I2V2xxNXFKaXpiYThTZmdadDZ1T0FfZHNxRGJfZ252OGhPUE15akhiaW9uR1dmYUl5ZW9ZbnRTLXEwVGRRWTRXc2djeHNCUnZlTlk5bmdFbGZfM3o3eHVnTHZEMmVv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Kreiszeitung Wesermarsch](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjdBQjEyNWxUMnpsM3FldlpIa20ySVBBcTNJbE9sZzVuNW9XVU03UlBfYzlocjYxZ0FybWlZYzFiM2lOQlZNQ1VDWjZ6QTltWE1ra0k5TS1vNVAwQ3FTeFZ6X1RzRVFUa1I2V2xxNXFKaXpiYThTZmdadDZ1T0FfZHNxRGJfZ252OGhPUE15akhiaW9uR1dmYUl5ZW9ZbnRTLXEwVGRRWTRXc2djeHNCUnZlTlk5bmdFbGZfM3o3eHVnTHZEMmVv?oc=5)
-
----
-
-### [Sarah Kuttner: Moderatorin rechnet im April mit Krebs-OP](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [GALA.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5)
 
 ---
 

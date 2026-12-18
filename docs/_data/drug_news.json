@@ -464,12 +464,12 @@
     {
       "url": "/news/clobazamum/",
       "title": "Nachrichten zu Clobazamum",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Nachrichten zu FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -582,7 +582,12 @@
     {
       "url": "/news/dasatinibum/",
       "title": "Nachrichten zu Dasatinibum",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
+      "count": 2
     },
     {
       "url": "/news/liposarcoma/",
@@ -694,6 +699,11 @@
       "url": "/news/cancer/",
       "title": "Nachrichten zu Krebs (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
+      "count": 2
     }
   ],
   "/drugs/doravirinum/": [
@@ -920,6 +930,18 @@
     {
       "url": "/news/varicose-disease/",
       "title": "Nachrichten zu Krampfadern (varicose disease)",
+      "count": 2
+    }
+  ],
+  "/drugs/etoposidum/": [
+    {
+      "url": "/news/etoposidum/",
+      "title": "Nachrichten zu Etoposidum",
+      "count": 2
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
       "count": 2
     }
   ],
@@ -1395,12 +1417,12 @@
     {
       "url": "/news/miglustatum/",
       "title": "Nachrichten zu Miglustatum",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/fatty-acid-hydroxylase-associated-neurodegeneration/",
       "title": "Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/minocyclinum/": [
@@ -2122,12 +2144,12 @@
     {
       "url": "/news/salbutamolum/",
       "title": "Nachrichten zu Salbutamolum",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/common-cold/",
       "title": "Nachrichten zu Erkältung (common cold)",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2238,12 +2260,17 @@
     {
       "url": "/news/sulthiame/",
       "title": "Nachrichten zu Sulthiame",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
       "count": 3
+    },
+    {
+      "url": "/news/autonomic-nervous-system-disease/",
+      "title": "Nachrichten zu Dysautonomie (autonomic nervous system disease)",
+      "count": 1
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2686,12 +2713,29 @@
     {
       "url": "/news/venetoclaxum/",
       "title": "Nachrichten zu Venetoclaxum",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 3
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
+      "count": 2
+    }
+  ],
+  "/drugs/vinorelbinum/": [
+    {
+      "url": "/news/vinorelbinum/",
+      "title": "Nachrichten zu Vinorelbinum",
+      "count": 2
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
+      "count": 2
     }
   ],
   "/drugs/vortioxetinum/": [
@@ -2732,12 +2776,17 @@
     {
       "url": "/news/zanubrutinibum/",
       "title": "Nachrichten zu Zanubrutinibum",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/neuroblastoma/",
       "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
       "count": 3
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
+      "count": 2
     }
   ]
 }

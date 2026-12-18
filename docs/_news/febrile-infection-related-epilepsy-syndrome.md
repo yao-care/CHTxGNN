@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu FIRES (febrile infection-related epilepsy syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu FIRES (febrile infection-related epilepsy syndrome). 6 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu FIRES (febrile infection-related epilepsy syndrome). 11 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,53 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „FIRES“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (11)
 
-### [Sullivan fires on the rebound in Jamaica friendly](https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2VrUWlQQ0xNZ1g2ZEE1TF9nNGE5ME1vb2VpX2tEVHJfSlB1cFAxejNGUmp4UjFBb1dzS2RMbWM5WGVfZ25LblJ3UXdoYkJ3YjJtM25hWFBDUnlFb1MzVk9Oa1BJamE3bUotOXJkUDhVUWt6VEpDcHBjRWp0TU1ZVkJFbGRLTDgxQTllclB1QjBlSEduOVE?oc=5)
+### [‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”](https://news.google.com/rss/articles/CBMiakFVX3lxTFB6TXREVXBPVWlGYXJRZ3p5ODdKd3hoVzA1ckVRS2hsVzduMUt4Z1hKYVYwTlBvVkZreVdMNktaLWxTcFJHM3ZLVHJRb29EODJVWWhMYVQwSURyUmFKOXd5elU4bGFiYWxCdmc?oc=5)
+
+2026-12-16
+
+Quelle: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTFB6TXREVXBPVWlGYXJRZ3p5ODdKd3hoVzA1ckVRS2hsVzduMUt4Z1hKYVYwTlBvVkZreVdMNktaLWxTcFJHM3ZLVHJRb29EODJVWWhMYVQwSURyUmFKOXd5elU4bGFiYWxCdmc?oc=5)
+
+---
+
+### [CNN’s Kaitlan Collins Fires Back After Trump’s Wild G20 Summit Attack on Her](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LN2ZOam1hQTFodDdDWG9LdGJvRGtYREtveFo1aG9RdnZSdFI1Nmc0QkhXbnVPYjI3bWhXb0t4U2VXV0JXbG90R0dIWE9feUZVQjNZUU8wUWNoVFpxTzZ2bEVXazlzcGpibmc?oc=5)
+
+2026-12-16
+
+Quelle: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE1LN2ZOam1hQTFodDdDWG9LdGJvRGtYREtveFo1aG9RdnZSdFI1Nmc0QkhXbnVPYjI3bWhXb0t4U2VXV0JXbG90R0dIWE9feUZVQjNZUU8wUWNoVFpxTzZ2bEVXazlzcGpibmc?oc=5)
+
+---
+
+### [Jason Kelce Fires Back at Viral ‘Hot Mic’ Clip, Denies Trash-Talking Troy Aikman on ESPN](https://news.google.com/rss/articles/CBMiakFVX3lxTE5OY1NzdXFQa3NUNm9SamRGajNldi1ad2RfLVd1cm1ZODFhWlhTeFZhSDFQQ1VBXzFodU9zWDFJYnBPNkEwSVdLLV9lbUdidWtoLXVNMHJRak02WmRLX1lXZU01RjhIR0owbnc?oc=5)
+
+2026-12-15
+
+Quelle: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE5OY1NzdXFQa3NUNm9SamRGajNldi1ad2RfLVd1cm1ZODFhWlhTeFZhSDFQQ1VBXzFodU9zWDFJYnBPNkEwSVdLLV9lbUdidWtoLXVNMHJRak02WmRLX1lXZU01RjhIR0owbnc?oc=5)
+
+---
+
+### [Jeremie Boga fires in fourth goal against Udinese](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNzdackRLQmdrTHM0MkYzdHZPOUZtdGhSTEtWMTZsTzVYMkxZYmRGNG1KUEZxWnV2Z2Rmcjk4ejJ3YTNlTVFYRWZQbnNSYXI2NG9rbGVOQnpKMVBVUGphakNodjhFV01HRFdBQmsxUEgwdDNqeXdHcnAwZWpfSUp6VlBpZDV3N01pOGNkR0UwNWFQVFVVMEE?oc=5)
 
 2026-12-14
 
-Quelle: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2VrUWlQQ0xNZ1g2ZEE1TF9nNGE5ME1vb2VpX2tEVHJfSlB1cFAxejNGUmp4UjFBb1dzS2RMbWM5WGVfZ25LblJ3UXdoYkJ3YjJtM25hWFBDUnlFb1MzVk9Oa1BJamE3bUotOXJkUDhVUWt6VEpDcHBjRWp0TU1ZVkJFbGRLTDgxQTllclB1QjBlSEduOVE?oc=5)
+Quelle: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNzdackRLQmdrTHM0MkYzdHZPOUZtdGhSTEtWMTZsTzVYMkxZYmRGNG1KUEZxWnV2Z2Rmcjk4ejJ3YTNlTVFYRWZQbnNSYXI2NG9rbGVOQnpKMVBVUGphakNodjhFV01HRFdBQmsxUEgwdDNqeXdHcnAwZWpfSUp6VlBpZDV3N01pOGNkR0UwNWFQVFVVMEE?oc=5)
+
+---
+
+### [Sullivan fires on the rebound in Jamaica friendly](https://news.google.com/rss/articles/CBMilgFBVV95cUxQOEFZRlhtRS1Hb0NScDctT25zZk9WMUljNWlpT1FhZUdiY0FjNy1sUEY2QWhqSk40MUZIWDhJM0hIUEt5eTk4UjRFOGRReTBpY3QtMGZMTDhteXNXSVdaUkxvNTZwejNtQjhMWkFoWmprT2Vob3F0MXRWc3V0c0pxdklOOFlDSU9PMjRxbE94STdiRm54eUE?oc=5)
+
+2026-12-14
+
+Quelle: [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxQOEFZRlhtRS1Hb0NScDctT25zZk9WMUljNWlpT1FhZUdiY0FjNy1sUEY2QWhqSk40MUZIWDhJM0hIUEt5eTk4UjRFOGRReTBpY3QtMGZMTDhteXNXSVdaUkxvNTZwejNtQjhMWkFoWmprT2Vob3F0MXRWc3V0c0pxdklOOFlDSU9PMjRxbE94STdiRm54eUE?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirwFBVV95cUxOenRCeWk3VjFoYkJTenc1NkQydXRPWnlPWmxrVW0zV1hIdFdqUEpqckFrUEFya1BIekd6LUlUTmFuN3dRanVQSWZFWVM0TXdaVWpHVVZOXzcyZG4zMUpCNjFHSXpCZS1hdFQyMXJkR2Q0Z0JMVEIzUHFZYXh0MjA2bG83bDJMQlVlc0lzTDZsdmZMWHZRTW9NeWlVdGtLM0Q5aEtHSEVETTFQUWt4dHJv?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2VrUWlQQ0xNZ1g2ZEE1TF9nNGE5ME1vb2VpX2tEVHJfSlB1cFAxejNGUmp4UjFBb1dzS2RMbWM5WGVfZ25LblJ3UXdoYkJ3YjJtM25hWFBDUnlFb1MzVk9Oa1BJamE3bUotOXJkUDhVUWt6VEpDcHBjRWp0TU1ZVkJFbGRLTDgxQTllclB1QjBlSEduOVE?oc=5)
+
+---
+
+### [NuScale Fires Back at Romania Over “Substantial Risk.” Its Stock Is Down 83% in 2026](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjRZc1diLXoyM1I1aE5UcmlzLXJxVGhWcUc1QktaRFdObkxMU1ZHdG1uOFRDQ2JBTU9jMTRGa005Yzkwb2hIeWQtclkzS3A4dWdoSEd3MEo5VmowT1pZYzlxLThkWDlmUmJFUUtsb3pNaTh4MFBhWW1qZk5xdUp4ZGltSnp5Q0k0MjVCcElJMS1LSHY3RTVFWEdkYTEwMUR6SC1fd3RvWW56TGV5RXlz?oc=5)
+
+2026-12-12
+
+Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjRZc1diLXoyM1I1aE5UcmlzLXJxVGhWcUc1QktaRFdObkxMU1ZHdG1uOFRDQ2JBTU9jMTRGa005Yzkwb2hIeWQtclkzS3A4dWdoSEd3MEo5VmowT1pZYzlxLThkWDlmUmJFUUtsb3pNaTh4MFBhWW1qZk5xdUp4ZGltSnp5Q0k0MjVCcElJMS1LSHY3RTVFWEdkYTEwMUR6SC1fd3RvWW56TGV5RXlz?oc=5)
 
 ---
 
@@ -48,11 +88,11 @@ Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaD
 
 ---
 
-### [Pitchside: Alicia Cervantes fires Chivas Femenil in front against Rayadas](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkdfaC1nZ2xUVzZlLS1FRGZvdVltZVNPUEwtZDM3aUxOSHc0UlJseU52MDVSQzJvSmlDUmM4ZzV4TFpEZk1BVzQzOERzV2ZnSG9tT1A1aUZTUTd2SnBMSlZUWk10WERJREhJTmVsUHlJaklvcmNlT3BKbHIyQnZodmJ6ZmFPdHFYbDU4eGFJYkFfZ1JxYWRtdWozVERnWXAwRjRGcVZpOFFELU9ja1g1elZzWjM?oc=5)
+### [Pitchside: Alicia Cervantes fires Chivas Femenil in front against Rayadas](https://news.google.com/rss/articles/CBMitAFBVV95cUxQODdWZEdsQlZvRnlsLXpLZFBqTV9kM2xvcEFfSC1rQm5YRW1xVko5cEZKOG9OR1pEZG9GelhvX3lBaDY3WHFBVEhnVGQwR0hnTEJaQmtUZXAwZFlGSnNsY21yMXVlMjBzVkNaaUxTMEJjbWwxdS1WdkRmWm5pWjFQcFZKUGpBZ1lhZTMxLV9KaEJ1X3B6YmhEdVoxY0FOZUZWR3h1MkpZZHF0TzhFXzdkUGw3Ukc?oc=5)
 
 2026-12-11
 
-Quelle: [OneFootball](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkdfaC1nZ2xUVzZlLS1FRGZvdVltZVNPUEwtZDM3aUxOSHc0UlJseU52MDVSQzJvSmlDUmM4ZzV4TFpEZk1BVzQzOERzV2ZnSG9tT1A1aUZTUTd2SnBMSlZUWk10WERJREhJTmVsUHlJaklvcmNlT3BKbHIyQnZodmJ6ZmFPdHFYbDU4eGFJYkFfZ1JxYWRtdWozVERnWXAwRjRGcVZpOFFELU9ja1g1elZzWjM?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMitAFBVV95cUxQODdWZEdsQlZvRnlsLXpLZFBqTV9kM2xvcEFfSC1rQm5YRW1xVko5cEZKOG9OR1pEZG9GelhvX3lBaDY3WHFBVEhnVGQwR0hnTEJaQmtUZXAwZFlGSnNsY21yMXVlMjBzVkNaaUxTMEJjbWwxdS1WdkRmWm5pWjFQcFZKUGpBZ1lhZTMxLV9KaEJ1X3B6YmhEdVoxY0FOZUZWR3h1MkpZZHF0TzhFXzdkUGw3Ukc?oc=5)
+Quelle: [OneFootball](https://news.google.com/rss/articles/CBMitAFBVV95cUxQODdWZEdsQlZvRnlsLXpLZFBqTV9kM2xvcEFfSC1rQm5YRW1xVko5cEZKOG9OR1pEZG9GelhvX3lBaDY3WHFBVEhnVGQwR0hnTEJaQmtUZXAwZFlGSnNsY21yMXVlMjBzVkNaaUxTMEJjbWwxdS1WdkRmWm5pWjFQcFZKUGpBZ1lhZTMxLV9KaEJ1X3B6YmhEdVoxY0FOZUZWR3h1MkpZZHF0TzhFXzdkUGw3Ukc?oc=5)
 
 ---
 

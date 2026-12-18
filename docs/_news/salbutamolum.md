@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Salbutamolum. 8 vorhergesagte Indikationen."
 permalink: /news/salbutamolum/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Salbutamolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Salbutamolum?">
-<strong>Salbutamolum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Salbutamolum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <p><a href="{{ '/drugs/salbutamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (13)
+
+### [Erkältung verhindern: So trainieren Sie mit Bewegung Ihr Immunsystem](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeTdQUTh0YW16UjJTOVFwdERjY3dldFZRVXQxWDQzR0JnOVFCQ3F6VUp6dVR3OWptTnpIdFBMUmlnZDlWWndVT1JvalZCN3F1NEttV2ZNWnFjSnhVY0ZvM3dSSElBOWdOZG9HcWJiSFBWOHNMMXVCREZxWElQcmNqRFlBOGtWQ0VxUjhaLWpmS2VLU0J0OWRVSVJycDdTZm5iMzVOYXRpMldSVWpheFdyT1hsZ1d4NHZQRHYzZ3hSTVJHRnJZU0J6YUpZM0JZQ05fYlFvY01WWms?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [Spiegel](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeTdQUTh0YW16UjJTOVFwdERjY3dldFZRVXQxWDQzR0JnOVFCQ3F6VUp6dVR3OWptTnpIdFBMUmlnZDlWWndVT1JvalZCN3F1NEttV2ZNWnFjSnhVY0ZvM3dSSElBOWdOZG9HcWJiSFBWOHNMMXVCREZxWElQcmNqRFlBOGtWQ0VxUjhaLWpmS2VLU0J0OWRVSVJycDdTZm5iMzVOYXRpMldSVWpheFdyT1hsZ1d4NHZQRHYzZ3hSTVJHRnJZU0J6YUpZM0JZQ05fYlFvY01WWms?oc=5)
+
+---
+
+### [Erkältung, Grippe oder Infekt? Dieses Quiz prüft Ihr Wissen zur Krankheitssaison](https://news.google.com/rss/articles/CBMizAFBVV95cUxOT2RvWWwwWWJ0VHhfUWJjUXZHd3laMjUtQXZnNGVnR29VVEJnSUNyUjBsVTNmRTZ0N29TTG5ZSmQzelktUmptdks5aTdFTzBKNVZwOVlsZWkwOFpta0F0emx4VmNLVzhkbGRObEdpUnlZWThCMDh5TDdOLU5MUG43WXYtb0tONGZuS2h2dmNKXzhjcldwNjdSbks3RklrUHYyWXJSOEFMRE5SX1IwYmVIRkVqb0hpWGhLT2ozU1M0azhxX25oekRYWlZ4b1Y?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [T-Online](https://news.google.com/rss/articles/CBMizAFBVV95cUxOT2RvWWwwWWJ0VHhfUWJjUXZHd3laMjUtQXZnNGVnR29VVEJnSUNyUjBsVTNmRTZ0N29TTG5ZSmQzelktUmptdks5aTdFTzBKNVZwOVlsZWkwOFpta0F0emx4VmNLVzhkbGRObEdpUnlZWThCMDh5TDdOLU5MUG43WXYtb0tONGZuS2h2dmNKXzhjcldwNjdSbks3RklrUHYyWXJSOEFMRE5SX1IwYmVIRkVqb0hpWGhLT2ozU1M0azhxX25oekRYWlZ4b1Y?oc=5)
+
+---
 
 ### [Richtig schnäuzen bei Erkältung: So schützt du Nebenhöhlen und Ohren - upday News](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFd0cm5DUUQ2TEZRR0dNTG9CZlBJczliNDM4SmFJcC1NNjQ5czFUbFM2dnB2OFEtTUY3ODNZQ3ZGZWZJRVBtOEtYZFlVU1FLR0dqVldnRjFpb1dWaE92TkYtbGFkTTJvbzlsdnVIbW42d0xaTGNMSWJ2V1JhX3dYZi1LMHRYV1JSX2JFQ09ZQUU5NzhkcmhoZm5wY1lWMlBTY1E?oc=5)
 

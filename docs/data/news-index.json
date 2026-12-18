@@ -1,7 +1,767 @@
 {
-  "generated": "2026-12-17T21:31:00.521755+00:00",
-  "count": 336,
+  "generated": "2026-12-18T01:01:09.313396+00:00",
+  "count": 349,
   "news": [
+    {
+      "id": "c1fceecdba9c",
+      "title": "Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters",
+      "published": "2026-12-17T18:35:09+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "Ewing-Sarkom",
+          "related_drugs": [
+            {
+              "slug": "dasatinibum",
+              "name": "Dasatinibum",
+              "url": "/drugs/dasatinibum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "etoposidum",
+              "name": "Etoposidum",
+              "url": "/drugs/etoposidum/"
+            },
+            {
+              "slug": "venetoclaxum",
+              "name": "Venetoclaxum",
+              "url": "/drugs/venetoclaxum/"
+            },
+            {
+              "slug": "vinorelbinum",
+              "name": "Vinorelbinum",
+              "url": "/drugs/vinorelbinum/"
+            },
+            {
+              "slug": "zanubrutinibum",
+              "name": "Zanubrutinibum",
+              "url": "/drugs/zanubrutinibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39711b00366a",
+      "title": "Dysautonomie: Die unsichtbare Krankheit, von der Millionen Menschen weltweit betroffen sind - Stars Insider",
+      "published": "2026-12-17T11:45:00+00:00",
+      "sources": [
+        {
+          "name": "Stars Insider",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOXzlHWm9ZZXZlTldGeS01ZTFRVHljWWFMZlNwRGRSbjdjeUNPbVpEbkI0NVdyU1N2TTJWVlBWUkVZdVZxLWJmdnlwWWp4TWk5NTRxZHY5cFlnTURMdWVBQ3NOVjE2bDFITUxjZnVxWUtxRUlJUUFsc2xaWFB2UmxMaDBjTXVVUGV0UFVEWkMxeEs4RnBTaVRQWVoxdE1XbnJZRUkycWtPQWFrSU1hTlJKbXR2Yl82TVNYSEgwUjVabU9wczdUZ0pQWWkwaW5OdVNZeHd2M0Nn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autonomic nervous system disease",
+          "keyword": "Dysautonomie",
+          "related_drugs": [
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "606f322409fb",
+      "title": "Erkältung verhindern: So trainieren Sie mit Bewegung Ihr Immunsystem",
+      "published": "2026-12-17T04:30:00+00:00",
+      "sources": [
+        {
+          "name": "Spiegel",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeTdQUTh0YW16UjJTOVFwdERjY3dldFZRVXQxWDQzR0JnOVFCQ3F6VUp6dVR3OWptTnpIdFBMUmlnZDlWWndVT1JvalZCN3F1NEttV2ZNWnFjSnhVY0ZvM3dSSElBOWdOZG9HcWJiSFBWOHNMMXVCREZxWElQcmNqRFlBOGtWQ0VxUjhaLWpmS2VLU0J0OWRVSVJycDdTZm5iMzVOYXRpMldSVWpheFdyT1hsZ1d4NHZQRHYzZ3hSTVJHRnJZU0J6YUpZM0JZQ05fYlFvY01WWms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "Erkältung",
+          "related_drugs": [
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f3751dbde70",
+      "title": "Erkältung, Grippe oder Infekt? Dieses Quiz prüft Ihr Wissen zur Krankheitssaison",
+      "published": "2026-12-17T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT2RvWWwwWWJ0VHhfUWJjUXZHd3laMjUtQXZnNGVnR29VVEJnSUNyUjBsVTNmRTZ0N29TTG5ZSmQzelktUmptdks5aTdFTzBKNVZwOVlsZWkwOFpta0F0emx4VmNLVzhkbGRObEdpUnlZWThCMDh5TDdOLU5MUG43WXYtb0tONGZuS2h2dmNKXzhjcldwNjdSbks3RklrUHYyWXJSOEFMRE5SX1IwYmVIRkVqb0hpWGhLT2ozU1M0azhxX25oekRYWlZ4b1Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "Erkältung",
+          "related_drugs": [
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3dafac71a5d",
+      "title": "‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”",
+      "published": "2026-12-16T19:04:17+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6TXREVXBPVWlGYXJRZ3p5ODdKd3hoVzA1ckVRS2hsVzduMUt4Z1hKYVYwTlBvVkZreVdMNktaLWxTcFJHM3ZLVHJRb29EODJVWWhMYVQwSURyUmFKOXd5elU4bGFiYWxCdmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "86d2c6c92e4d",
+      "title": "CNN’s Kaitlan Collins Fires Back After Trump’s Wild G20 Summit Attack on Her",
+      "published": "2026-12-16T17:34:38+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LN2ZOam1hQTFodDdDWG9LdGJvRGtYREtveFo1aG9RdnZSdFI1Nmc0QkhXbnVPYjI3bWhXb0t4U2VXV0JXbG90R0dIWE9feUZVQjNZUU8wUWNoVFpxTzZ2bEVXazlzcGpibmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17741eb014fc",
+      "title": "Migräne während der Periode: Medikament beugt Attacken vor",
+      "published": "2026-12-16T09:27:39+00:00",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clopidogrelum",
+              "name": "Clopidogrelum",
+              "url": "/drugs/clopidogrelum/"
+            },
+            {
+              "slug": "dapoxetinum",
+              "name": "Dapoxetinum",
+              "url": "/drugs/dapoxetinum/"
+            },
+            {
+              "slug": "doxazosinum",
+              "name": "Doxazosinum",
+              "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "pregabalinum",
+              "name": "Pregabalinum",
+              "url": "/drugs/pregabalinum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7015cd8f9660",
+      "title": "Richtig schnäuzen bei Erkältung: So schützt du Nebenhöhlen und Ohren - upday News",
+      "published": "2026-12-16T07:58:37+00:00",
+      "sources": [
+        {
+          "name": "upday News",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFd0cm5DUUQ2TEZRR0dNTG9CZlBJczliNDM4SmFJcC1NNjQ5czFUbFM2dnB2OFEtTUY3ODNZQ3ZGZWZJRVBtOEtYZFlVU1FLR0dqVldnRjFpb1dWaE92TkYtbGFkTTJvbzlsdnVIbW42d0xaTGNMSWJ2V1JhX3dYZi1LMHRYV1JSX2JFQ09ZQUU5NzhkcmhoZm5wY1lWMlBTY1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "Erkältung",
+          "related_drugs": [
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b80e929fd693",
+      "title": "Ewing-Sarkom: Krebszellen nutzen ihren Stoffwechsel, um dem Immunsystem zu entkommen - Biermann Medizin",
+      "published": "2026-12-16T06:49:36+00:00",
+      "sources": [
+        {
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdzAtUDFMYjMtQTl4OG9Ec1JsRXJERThyYWpLbmtYaDVoZ1B4Z19LTkRIYXQ4NFp0M3Z2TjFDUUdHdHhQN042Z0dUYnZTbkQtdjc3Qmc5WWp5eExGQzNUb0F2aEZ0VmVubmNwSWZ1T0JGNkktSnd4VE9GTGpGTGVZcTVQcmJCMmZYbXNXM1NGczR4ZWEzUzRLZDI2TFl1VkRvbkhHUUFsN2Nnc05HRnRmVw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "Ewing-Sarkom",
+          "related_drugs": [
+            {
+              "slug": "dasatinibum",
+              "name": "Dasatinibum",
+              "url": "/drugs/dasatinibum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "etoposidum",
+              "name": "Etoposidum",
+              "url": "/drugs/etoposidum/"
+            },
+            {
+              "slug": "venetoclaxum",
+              "name": "Venetoclaxum",
+              "url": "/drugs/venetoclaxum/"
+            },
+            {
+              "slug": "vinorelbinum",
+              "name": "Vinorelbinum",
+              "url": "/drugs/vinorelbinum/"
+            },
+            {
+              "slug": "zanubrutinibum",
+              "name": "Zanubrutinibum",
+              "url": "/drugs/zanubrutinibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16e2d02ce7eb",
+      "title": "\"Weihnachtszauber mit Marcus Fahn\" in der Mediathek ansehen - TV Spielfilm",
+      "published": "2026-12-16T02:21:19+00:00",
+      "sources": [
+        {
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHk2U2hpbmxzSDQ3T0FIV0hxbVhFbmdCdUxYbUVJdm1sdUdFaXFxaTRGVmRoZ1Q2M2VORmt1M3I3cVNDNExhSGpQZnBtVzQ4SE9OSVQweDV3NkdjV0ZlWWljX25nbVdtZ0trSS1HMXZwbkxTdzItMmJCUTdTSzNmTWxzTHp2Rkg5ODQ0YUh1LWlIdmNEb19lTFRpU1FCeXct?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN",
+          "related_drugs": [
+            {
+              "slug": "miglustatum",
+              "name": "Miglustatum",
+              "url": "/drugs/miglustatum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3199412f79b7",
+      "title": "Jason Kelce Fires Back at Viral ‘Hot Mic’ Clip, Denies Trash-Talking Troy Aikman on ESPN",
+      "published": "2026-12-15T14:30:42+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OY1NzdXFQa3NUNm9SamRGajNldi1ad2RfLVd1cm1ZODFhWlhTeFZhSDFQQ1VBXzFodU9zWDFJYnBPNkEwSVdLLV9lbUdidWtoLXVNMHJRak02WmRLX1lXZU01RjhIR0owbnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc12b9f19c33",
+      "title": "Sullivan fires on the rebound in Jamaica friendly",
+      "published": "2026-12-14T02:58:21+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOEFZRlhtRS1Hb0NScDctT25zZk9WMUljNWlpT1FhZUdiY0FjNy1sUEY2QWhqSk40MUZIWDhJM0hIUEt5eTk4UjRFOGRReTBpY3QtMGZMTDhteXNXSVdaUkxvNTZwejNtQjhMWkFoWmprT2Vob3F0MXRWc3V0c0pxdklOOFlDSU9PMjRxbE94STdiRm54eUE?oc=5"
+        },
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOenRCeWk3VjFoYkJTenc1NkQydXRPWnlPWmxrVW0zV1hIdFdqUEpqckFrUEFya1BIekd6LUlUTmFuN3dRanVQSWZFWVM0TXdaVWpHVVZOXzcyZG4zMUpCNjFHSXpCZS1hdFQyMXJkR2Q0Z0JMVEIzUHFZYXh0MjA2bG83bDJMQlVlc0lzTDZsdmZMWHZRTW9NeWlVdGtLM0Q5aEtHSEVETTFQUWt4dHJv?oc=5"
+        },
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2VrUWlQQ0xNZ1g2ZEE1TF9nNGE5ME1vb2VpX2tEVHJfSlB1cFAxejNGUmp4UjFBb1dzS2RMbWM5WGVfZ25LblJ3UXdoYkJ3YjJtM25hWFBDUnlFb1MzVk9Oa1BJamE3bUotOXJkUDhVUWt6VEpDcHBjRWp0TU1ZVkJFbGRLTDgxQTllclB1QjBlSEduOVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7340d5fcd4f",
+      "title": "Jeremie Boga fires in fourth goal against Udinese",
+      "published": "2026-12-14T07:28:52+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNzdackRLQmdrTHM0MkYzdHZPOUZtdGhSTEtWMTZsTzVYMkxZYmRGNG1KUEZxWnV2Z2Rmcjk4ejJ3YTNlTVFYRWZQbnNSYXI2NG9rbGVOQnpKMVBVUGphakNodjhFV01HRFdBQmsxUEgwdDNqeXdHcnAwZWpfSUp6VlBpZDV3N01pOGNkR0UwNWFQVFVVMEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cdf8f282bfb",
+      "title": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung",
+      "published": "2026-12-13T04:06:02+00:00",
+      "sources": [
+        {
+          "name": "News.de",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "mantle cell lymphoma",
+          "keyword": "Mantelzell-Lymphom",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T11:48:55+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46bf53c86af7",
+      "title": "NuScale Fires Back at Romania Over “Substantial Risk.” Its Stock Is Down 83% in 2026",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjRZc1diLXoyM1I1aE5UcmlzLXJxVGhWcUc1QktaRFdObkxMU1ZHdG1uOFRDQ2JBTU9jMTRGa005Yzkwb2hIeWQtclkzS3A4dWdoSEd3MEo5VmowT1pZYzlxLThkWDlmUmJFUUtsb3pNaTh4MFBhWW1qZk5xdUp4ZGltSnp5Q0k0MjVCcElJMS1LSHY3RTVFWEdkYTEwMUR6SC1fd3RvWW56TGV5RXlz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f4ad9afe3dc",
+      "title": "Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters",
+      "published": "2026-12-11T18:27:36+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9318ba8b07e",
+      "title": "Sternstunden - Marcus Fahn in der Spendenzentrale - hier anschauen - ARD Mediathek",
+      "published": "2026-12-11T15:36:37+00:00",
+      "sources": [
+        {
+          "name": "ARD Mediathek",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ2ttTTZkR1A0NTdxVWhVb3pJTG9hYXZwc1NMTGNxMmFSNDQ3UV9ISlJnM3lBRmhJRV9JVW13N3NpVzNwYnNkbzZYaUZvZjJuV3pQLWtpNFFDS1FLVVlLWU1ZVmp0LVVyazAxTkd1czlnUjRBWFd3dHBCXzZPaWZJTTFSNE5HeXZiNlY4WTRRTXk4Y3RjMlZHdGVuZWhTbHlqMzVUN1VxSlQ2TGRVX2JpLU0zOWRiSl80UHpRQmU5RjYtYVZoYzAxRjNHQkR5X2dGa0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN",
+          "related_drugs": [
+            {
+              "slug": "miglustatum",
+              "name": "Miglustatum",
+              "url": "/drugs/miglustatum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caf9953d5db4",
+      "title": "Pitchside: Alicia Cervantes fires Chivas Femenil in front against Rayadas",
+      "published": "2026-12-11T07:39:55+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQODdWZEdsQlZvRnlsLXpLZFBqTV9kM2xvcEFfSC1rQm5YRW1xVko5cEZKOG9OR1pEZG9GelhvX3lBaDY3WHFBVEhnVGQwR0hnTEJaQmtUZXAwZFlGSnNsY21yMXVlMjBzVkNaaUxTMEJjbWwxdS1WdkRmWm5pWjFQcFZKUGpBZ1lhZTMxLV9KaEJ1X3B6YmhEdVoxY0FOZUZWR3h1MkpZZHF0TzhFXzdkUGw3Ukc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1fa759893494",
       "title": "Marie Nasemann erhält erst mit 34 Jahren ihre ADHS-Diagnose",
@@ -411,81 +1171,6 @@
       ]
     },
     {
-      "id": "17741eb014fc",
-      "title": "Migräne während der Periode: Medikament beugt Attacken vor",
-      "published": "2026-12-16T09:27:39+00:00",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migräne",
-          "related_drugs": [
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "CISATRACURIUM",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clopidogrelum",
-              "name": "Clopidogrelum",
-              "url": "/drugs/clopidogrelum/"
-            },
-            {
-              "slug": "dapoxetinum",
-              "name": "Dapoxetinum",
-              "url": "/drugs/dapoxetinum/"
-            },
-            {
-              "slug": "doxazosinum",
-              "name": "Doxazosinum",
-              "url": "/drugs/doxazosinum/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "morphinum",
-              "name": "Morphinum",
-              "url": "/drugs/morphinum/"
-            },
-            {
-              "slug": "prasugrelum",
-              "name": "Prasugrelum",
-              "url": "/drugs/prasugrelum/"
-            },
-            {
-              "slug": "pregabalinum",
-              "name": "Pregabalinum",
-              "url": "/drugs/pregabalinum/"
-            },
-            {
-              "slug": "terazosinum",
-              "name": "Terazosinum",
-              "url": "/drugs/terazosinum/"
-            },
-            {
-              "slug": "thiopentalum",
-              "name": "Thiopentalum",
-              "url": "/drugs/thiopentalum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "268ee8c6eafd",
       "title": "4 Schritte zu einer umfassenden Akne-Hautpflege mit den Kosmetikexperten von Trioderma.",
       "published": "2026-12-15T13:30:48+00:00",
@@ -665,61 +1350,6 @@
               "slug": "vandetanibum",
               "name": "Vandetanibum",
               "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T11:48:55+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -2822,31 +3452,6 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7015cd8f9660",
-      "title": "Richtig schnäuzen bei Erkältung: So schützt du Nebenhöhlen und Ohren - upday News",
-      "published": "2026-12-16T07:58:37+00:00",
-      "sources": [
-        {
-          "name": "upday News",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFd0cm5DUUQ2TEZRR0dNTG9CZlBJczliNDM4SmFJcC1NNjQ5czFUbFM2dnB2OFEtTUY3ODNZQ3ZGZWZJRVBtOEtYZFlVU1FLR0dqVldnRjFpb1dWaE92TkYtbGFkTTJvbzlsdnVIbW42d0xaTGNMSWJ2V1JhX3dYZi1LMHRYV1JSX2JFQ09ZQUU5NzhkcmhoZm5wY1lWMlBTY1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "Erkältung",
-          "related_drugs": [
-            {
-              "slug": "salbutamolum",
-              "name": "Salbutamolum",
-              "url": "/drugs/salbutamolum/"
             }
           ]
         }
@@ -5566,36 +6171,6 @@
       ]
     },
     {
-      "id": "0cdf8f282bfb",
-      "title": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung",
-      "published": "2026-12-13T04:06:02+00:00",
-      "sources": [
-        {
-          "name": "News.de",
-          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "mantle cell lymphoma",
-          "keyword": "Mantelzell-Lymphom",
-          "related_drugs": [
-            {
-              "slug": "bendamustinum",
-              "name": "Bendamustinum",
-              "url": "/drugs/bendamustinum/"
-            },
-            {
-              "slug": "idelalisibum",
-              "name": "Idelalisibum",
-              "url": "/drugs/idelalisibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "fb5d8ab2118d",
       "title": "Người bệnh gout biến dạng khớp, suy tuyến thượng thận do tự dùng thuốc",
       "published": "2026-12-11T16:01:56+00:00",
@@ -5866,31 +6441,6 @@
       ]
     },
     {
-      "id": "97960e634047",
-      "title": "Sullivan fires on the rebound in Jamaica friendly",
-      "published": "2026-12-14T02:50:21+00:00",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2VrUWlQQ0xNZ1g2ZEE1TF9nNGE5ME1vb2VpX2tEVHJfSlB1cFAxejNGUmp4UjFBb1dzS2RMbWM5WGVfZ25LblJ3UXdoYkJ3YjJtM25hWFBDUnlFb1MzVk9Oa1BJamE3bUotOXJkUDhVUWt6VEpDcHBjRWp0TU1ZVkJFbGRLTDgxQTllclB1QjBlSEduOVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazamum",
-              "name": "Clobazamum",
-              "url": "/drugs/clobazamum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7dfe217d3be7",
       "title": "Weihnachtszauber mit Marcus Fahn (S2/F6) im TV Programm: 14.12. - 21:00 - BR",
       "published": "2026-12-13T23:29:18+00:00",
@@ -5923,35 +6473,6 @@
         {
           "name": "ad-hoc-news.de",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaDBHNGNJYVRoUllBekRmUGNURTB3NWFjaGRYdGlzSGZ6VXplazlqZkZKU1dWdWFfOXVnckJnaFZ4bTNLMkw3M1pXQkJDcG5UMTlmSTBPeDlNc2RHX0s2amo2cVh3Wldxd3lqbGJSU1UtTXlOalRqd3JJRTRBUk5ZUzg2a1BFdnJ4MUxvUlUzY1VQSC01QmVzZ25uaU9OOEVfVzA5VW9lbWk0X1NvUV9jRzgzY3lzTl9IdWUxZEpULVZDME5aZ2xPZERVU3Jud3ZHUWhKYU1zTGZCdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazamum",
-              "name": "Clobazamum",
-              "url": "/drugs/clobazamum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4043a221fa99",
-      "title": "Pitchside: Alicia Cervantes fires Chivas Femenil in front against Rayadas",
-      "published": "2026-12-11T07:39:55+00:00",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkdfaC1nZ2xUVzZlLS1FRGZvdVltZVNPUEwtZDM3aUxOSHc0UlJseU52MDVSQzJvSmlDUmM4ZzV4TFpEZk1BVzQzOERzV2ZnSG9tT1A1aUZTUTd2SnBMSlZUWk10WERJREhJTmVsUHlJaklvcmNlT3BKbHIyQnZodmJ6ZmFPdHFYbDU4eGFJYkFfZ1JxYWRtdWozVERnWXAwRjRGcVZpOFFELU9ja1g1elZzWjM?oc=5"
-        },
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQODdWZEdsQlZvRnlsLXpLZFBqTV9kM2xvcEFfSC1rQm5YRW1xVko5cEZKOG9OR1pEZG9GelhvX3lBaDY3WHFBVEhnVGQwR0hnTEJaQmtUZXAwZFlGSnNsY21yMXVlMjBzVkNaaUxTMEJjbWwxdS1WdkRmWm5pWjFQcFZKUGpBZ1lhZTMxLV9KaEJ1X3B6YmhEdVoxY0FOZUZWR3h1MkpZZHF0TzhFXzdkUGw3Ukc?oc=5"
         }
       ],
       "keywords": [

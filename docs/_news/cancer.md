@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Krebs (cancer). 50 Beiträge, 17 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Krebs (cancer)
@@ -44,6 +44,14 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und list
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+2026-12-17
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
+
+---
 
 ### [Fischöl gegen Krebs? Studie zeigt überraschende Wirkung von Omega-3-Fettsäuren - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
 
@@ -210,6 +218,14 @@ Quelle: [Fränkischer Tag](https://news.google.com/rss/articles/CBMiwwFBVV95cUxP
 2026-12-14
 
 Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
+
+---
+
+### [Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
+
+2026-12-11
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
 
 ---
 
@@ -426,22 +442,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMidEFVX3lxTE04R
 2026-12-04
 
 Quelle: [VOL.AT](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXhGMFJhb3VlUHhYQ2RlODJNd2o3SDMweHAtTklVYk5pX2xuMVBZM0RfU1VSNy1KZ21TVGowVHcyT1pyTFZteXpSUTZQSDM2TWZ2VHhRb2xYc1MwbExRcFBpZ2FQR2RGOU1XMnhvRzJNcXpacGwxaUw5eEZiZVdsbmEtZzR3SlJ6Yjk2UDhQMzBhZw?oc=5)
-
----
-
-### [Giro-Etappensieger ist an Krebs erkrankt](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTZ6NWNQZ3FGZmRhOTVpREJiV0RHdTBicWpIUTJEVzR1c2J5S0U0UVZVaWdZMEYxMGRMbEI0LWV5QnVISk9IUE0wMWhHMjFzUEU3Zk1YSUtLcFlGdHlWUmNZREhGMW5JTDFUa2RvTWdMUm9UZDlQRVRDbVJNSFRJT1JhSXlabUFIZ1EtTzZNY3RQaVpiUXpMMTdBQVZVX28?oc=5)
-
-2026-12-04
-
-Quelle: [Blick](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTZ6NWNQZ3FGZmRhOTVpREJiV0RHdTBicWpIUTJEVzR1c2J5S0U0UVZVaWdZMEYxMGRMbEI0LWV5QnVISk9IUE0wMWhHMjFzUEU3Zk1YSUtLcFlGdHlWUmNZREhGMW5JTDFUa2RvTWdMUm9UZDlQRVRDbVJNSFRJT1JhSXlabUFIZ1EtTzZNY3RQaVpiUXpMMTdBQVZVX28?oc=5)
-
----
-
-### [Cannabisrauchen verursacht wahrscheinlich Krebs, sagt Krebsforschungsagentur der WHO - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPazNZNTdFMHFiNGxvRUFUaXEwVnRQV3U1MlNzMTNkRDVpa1hIWGFGeFdUVGZpY2ZCS1NiUnNRaVZxMWZfbEJTeUJEaDNONVlhTjVLVnR2Qy1WM1FaVEUtcDVoUkxySlhFSDNycnV1RFh1TGtCazA2UHNqNzgzdkIyODBWVzBMZG1ZYUlXS2ZtcEpjY1hLYmRXX2dWVGt2UWRVSGc3Smg4NFY1WjJnb2hQRVYxRlNtQXVmdGdlZnRSYVJqSDBqRGhReW56ZmRXb2E2Q2NNdTJNbFhJR1pxUVpYRDUxNA?oc=5)
-
-2026-12-04
-
-Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPazNZNTdFMHFiNGxvRUFUaXEwVnRQV3U1MlNzMTNkRDVpa1hIWGFGeFdUVGZpY2ZCS1NiUnNRaVZxMWZfbEJTeUJEaDNONVlhTjVLVnR2Qy1WM1FaVEUtcDVoUkxySlhFSDNycnV1RFh1TGtCazA2UHNqNzgzdkIyODBWVzBMZG1ZYUlXS2ZtcEpjY1hLYmRXX2dWVGt2UWRVSGc3Smg4NFY1WjJnb2hQRVYxRlNtQXVmdGdlZnRSYVJqSDBqRGhReW56ZmRXb2E2Q2NNdTJNbFhJR1pxUVpYRDUxNA?oc=5)
 
 ---
 

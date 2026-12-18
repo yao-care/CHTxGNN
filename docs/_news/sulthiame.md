@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sulthiame. 10 vorhergesagte Indikationen."
 permalink: /news/sulthiame/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Sulthiame
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sulthiame?">
-<strong>Sulthiame</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sulthiame</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sulthiame mit den 
 <li>familial mitral valve prolapse</li>
 <li>mitral valve prolapse (disease)</li>
 <li>MVP1</li>
-<li>autonomic nervous system disease</li>
+<li class="indication-matched">autonomic nervous system disease<span class="indication-tag">📰 Dysautonomie</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/sulthiame/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Dysautonomie: Die unsichtbare Krankheit, von der Millionen Menschen weltweit betroffen sind - Stars Insider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOXzlHWm9ZZXZlTldGeS01ZTFRVHljWWFMZlNwRGRSbjdjeUNPbVpEbkI0NVdyU1N2TTJWVlBWUkVZdVZxLWJmdnlwWWp4TWk5NTRxZHY5cFlnTURMdWVBQ3NOVjE2bDFITUxjZnVxWUtxRUlJUUFsc2xaWFB2UmxMaDBjTXVVUGV0UFVEWkMxeEs4RnBTaVRQWVoxdE1XbnJZRUkycWtPQWFrSU1hTlJKbXR2Yl82TVNYSEgwUjVabU9wczdUZ0pQWWkwaW5OdVNZeHd2M0Nn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Dysautonomie</span>
+
+<span class="news-basis">Bezug: “Dysautonomie” → vorhergesagte Indikation „autonomic nervous system disease“ (L5)</span>
+
+Quelle: [Stars Insider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOXzlHWm9ZZXZlTldGeS01ZTFRVHljWWFMZlNwRGRSbjdjeUNPbVpEbkI0NVdyU1N2TTJWVlBWUkVZdVZxLWJmdnlwWWp4TWk5NTRxZHY5cFlnTURMdWVBQ3NOVjE2bDFITUxjZnVxWUtxRUlJUUFsc2xaWFB2UmxMaDBjTXVVUGV0UFVEWkMxeEs4RnBTaVRQWVoxdE1XbnJZRUkycWtPQWFrSU1hTlJKbXR2Yl82TVNYSEgwUjVabU9wczdUZ0pQWWkwaW5OdVNZeHd2M0Nn?oc=5)
+
+---
 
 ### [Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlsM0F4ZXZJTkFDLW9GeTlVeUI1X0xhUHFldExUSWU1QmdjVGxyTkZEXzAzakV3LUgzSHVKeDFSbHhNUlYydDVPOHFsZ1JNY1FVRzhvLVpJNEllY3Y3VHpuNmttaUFWc1g0M2JVbi00d3UydERxaUpPOXpqZFdTcDVlU1puekVGajdPQWZWTGtyeFZiZEgxcmZtNGllVFMy?oc=5)
 
