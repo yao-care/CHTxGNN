@@ -1,486 +1,69 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-18T07:11:09.168668+00:00",
-  "count": 32,
+  "fetched_at": "2026-12-18T14:25:04.002935+00:00",
+  "count": 0,
   "queries": [
-    "Philadelphia-positive CML",
-    "Phobie",
-    "Phosphatdiabetes",
-    "Phthiriasis palpebrarum",
-    "Pityriasis lichenoides et varioliformis acuta",
-    "Plasmodium-falciparum-Malaria",
-    "Platzangst",
-    "Pleuraempyem",
-    "Pleurakarzinom",
-    "Pleurales adenomatoides Tumor",
-    "Pleuropulmonales Blastom",
-    "Pneumocystis-Pneumonie",
-    "Pneumocystose",
-    "Pneumokokken-Lungenentzündung",
-    "Pneumokokken-Pneumonie",
-    "Pneumozystose",
-    "Polyklonales Hyperviskositätssyndrom",
-    "Pompe-Krankheit",
-    "Posner-Schlossman-Syndrom",
-    "Post-Covid",
-    "Post-Covid-Syndrom",
-    "Postgastrektomiesyndrom",
-    "Postinfektiöse Neuralgie",
-    "Postinfektiöse Vaskulitis",
-    "Potter-Sequenz",
-    "Potter-Syndrom",
-    "Priapismus",
-    "Primäre Freisetzungsstörung der Thrombozyten",
-    "Primäre Thrombozyten-Freisetzungsstörung",
-    "Primäre Thrombozytenfreisetzungsstörung",
-    "Primäres Lungenlymphom",
-    "Primäres hereditäres Glaukom",
-    "Prinzmetal-Angina",
-    "Progerie-Kleinwuchs-pigmentierte-Nävi-Syndrom",
-    "Proktitis",
-    "Proktosigmoiditis",
-    "Prostata-Leiomyom",
-    "Prostatisches Urothel-Urethrakarzinom",
-    "Prothesenstomatitis",
-    "Prothrombinmangel",
-    "Prurigo simplex acuta",
-    "Präeklampsie",
-    "Präkanzerose",
-    "Prämaligne Neoplasie",
-    "Pseudo-Lennox-Syndrom",
-    "Pseudo-von-Willebrand-Krankheit",
-    "Pseudo-von-Willebrand-Syndrom",
-    "Pseudoachondroplasie",
-    "Pseudokrupp",
-    "Psychogene Bewegungsstörungen",
-    "Pulmonale Hypertonie",
-    "Pulmonale arterielle Hypertonie",
-    "Pulmonale arteriovenöse Malformation",
-    "Pulmonales Blastom",
-    "Pulmonalklappenerkrankung",
-    "Punktförmige epitheliale Keratokonjunktivitis",
-    "Purtilo-Syndrom",
-    "Pyruvatkinasemangel",
-    "Quincke-Ödem",
-    "RRMS"
+    "seröse Otitis media",
+    "sinoatrialer Block",
+    "sinuatrialer Block",
+    "sinusoidales Obstruktionssyndrom",
+    "solid-pseudopapilläre Neoplasie",
+    "spastische Tetraparese",
+    "spastische Tetraplegie",
+    "spermatozytisches Seminom",
+    "spermatozytärer Tumor",
+    "spinozerebelläre Ataxie",
+    "spontane Koronararteriendissektion",
+    "stiller Hirninfarkt",
+    "telogenes Effluvium",
+    "thrombotisch-thrombozytopenische Purpura",
+    "thrombozytopenische Purpura",
+    "thyreotoxische periodische Paralyse",
+    "transient ischemic attack",
+    "transiente Ticstörung",
+    "tricuspid valve prolapse",
+    "trigeminoautonome Kopfschmerzen",
+    "trockene Augen",
+    "umschriebene Entwicklungsstörung",
+    "urogenitale Schistosomiasis",
+    "vaginale Atrophie",
+    "vasospastische Angina",
+    "venöse Thromboembolie",
+    "vorübergehende Ticstörung",
+    "vulvar melanoma",
+    "xanthogranulomatöse Pyelonephritis",
+    "xanthomatosis",
+    "zentronukleäre Myopathie",
+    "zerebelläre Ataxie",
+    "zerebrales Aneurysma",
+    "zerebrovaskuläre Erkrankung",
+    "zervikale Bandscheibendegeneration",
+    "zirrhotische Kardiomyopathie",
+    "zyklische Neutropenie",
+    "zystisches Teratom",
+    "Ösophagus-Candidose",
+    "Ösophaguserkrankung",
+    "Ösophagusvarizen ohne Blutung",
+    "Ösophagusvarizenblutung",
+    "16p11.2-Deletion",
+    "16p11.2-Mikrodeletionssyndrom",
+    "ACE-Hemmer-induziertes Angioödem",
+    "ADA-Mangel",
+    "ADA-SCID",
+    "ADHS",
+    "AL-Amyloidose",
+    "ALK-positives grosszelliges B-Zell-Lymphom",
+    "Aarskog-Scott-Syndrom",
+    "Aarskog-Syndrom",
+    "Abdominalschwangerschaft",
+    "Achlorhydrie",
+    "Acne keloidalis nuchae",
+    "Acne vulgaris",
+    "Adenokarzinom des Dickdarms",
+    "Adenokarzinom des Lig. uteri",
+    "Adenosarkom",
+    "Adenosquamöses Gallenblasenkarzinom"
   ],
-  "failed": 0,
-  "news": [
-    {
-      "id": "1d9ee653b6b9",
-      "title": "Da hilft nur noch Glitzer: Zwei Bastel-Muffel trotzen kreativem Chaos in der Zwickauer Wichtelwerkstatt - Freie Presse",
-      "published": "2026-12-16T19:30:00+00:00",
-      "summary": "Da hilft nur noch Glitzer: Zwei Bastel-Muffel trotzen kreativem Chaos in der Zwickauer Wichtelwerkstatt&nbsp;&nbsp;Freie Presse",
-      "sources": [
-        {
-          "name": "Freie Presse",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWHptb2VfVHVqdFFXYktmVENZUVp6bDNOaXd5OXhGNlVzcS1QTHBTUzBDMVI1R3Nqc3g1QzZRYnlnTzU3NzZ5NVJ2WU50MnFDdnM4WlNqTkxjRHZHQll3WDYtQXdLNWNDY3ZnT2Q0NG9QUDM0dk15VEotU0VxZjdnYzE4N1FnUmRtT0YzV2U3ZFl4ZGpzSXowWHlVSEtoZG04cnBjbV8yblN1cGNxUTg2UE01MVY3M3A1alhnUHhyUVUwRDMyQlFXX2FZeVpmTVVoSmpRWVpsNE1zN2FxQ0lnbG81ZVlLdHBDTkV3UGpVeXZueWM?oc=5"
-        }
-      ],
-      "query": "Phobie"
-    },
-    {
-      "id": "4bec4eb3331d",
-      "title": "Autismus und Phobien: Angst, Schreck oder Reizüberflutung? - Steady",
-      "published": "2026-12-16T12:52:05+00:00",
-      "summary": "Autismus und Phobien: Angst, Schreck oder Reizüberflutung?&nbsp;&nbsp;Steady",
-      "sources": [
-        {
-          "name": "Steady",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNczJwNG5qbVFva0xKS2htMktsY3BvYmtIdUpET3FSZzZGN2d6eEEzMC1kVkdIUDZ4REc0cGVMcE8wbDl2Wmp1enRXWUQ3RWdDSWk5SVBVUXBpMmk5Y3R5STNCTmV2a0JJNERWMUNRTHF6U2xBZF9xdnVaWXVBREk4YUpKSG0?oc=5"
-        }
-      ],
-      "query": "Phobie"
-    },
-    {
-      "id": "9643c4a37e80",
-      "title": "Murdoch Mysteries - Auf den Spuren mysteriöser Mordfälle - tele.at",
-      "published": "2026-12-16T00:11:16+00:00",
-      "summary": "Murdoch Mysteries - Auf den Spuren mysteriöser Mordfälle&nbsp;&nbsp;tele.at",
-      "sources": [
-        {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0R5S0MwV3BBOHA3QnFfWnh4eVFmNFhPNVIycVVydHJrall6SzhaSnB5ZWVYbW1ZSk9XMXoyYkV3bXdfekR1dVZNdk9mRlZqVVg1U1BTTVdIVGhTeEpuY0RrNzlJVldMQVVaYnFmTkNwd1EzdlhFZzNVbUhQX0JLbWZBXzdFZVF5ejRjZzZ1eHdXLWdWeXNjNGJRTXRualp2WHpqWkNrSTk0R1pfaDhEQXhFa1k3R0YzT2c?oc=5"
-        }
-      ],
-      "query": "Phobie"
-    },
-    {
-      "id": "76b11930f9be",
-      "title": "EINLADUNG zur großen kath.net-Novene zur Muttergottes von Guadalupe - 4. bis 12. Dezember 2026 - kath.net",
-      "published": "2026-12-11T10:11:26+00:00",
-      "summary": "EINLADUNG zur großen kath.net-Novene zur Muttergottes von Guadalupe - 4. bis 12. Dezember 2026&nbsp;&nbsp;kath.net",
-      "sources": [
-        {
-          "name": "kath.net",
-          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9MdTdwS25SU2k1bExIR3dhZXlFLVF3cGlZZG1ZWFdCSkVsenhQLVpPd0JIdVEteFY1Vm50Q0hjcVU?oc=5"
-        }
-      ],
-      "query": "Phobie"
-    },
-    {
-      "id": "52167bec4fa3",
-      "title": "USA: Kaum Geburtenrückgang bei gläubigen Christen - kath.net",
-      "published": "2026-12-11T08:09:17+00:00",
-      "summary": "USA: Kaum Geburtenrückgang bei gläubigen Christen&nbsp;&nbsp;kath.net",
-      "sources": [
-        {
-          "name": "kath.net",
-          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE13a0RVTUF6OHZiY2lMcGFLQUlzTjZRZ2p2UmVCT25icjRfTGl0N1c4LVVIUkJKUklma201cU9PTDY?oc=5"
-        }
-      ],
-      "query": "Phobie"
-    },
-    {
-      "id": "b95568a38f78",
-      "title": "Beziehungssache: \"Prange 2 - Man ist ja jetzt Paar\" in der ARD - FAZ",
-      "published": "2026-12-15T16:33:01+00:00",
-      "summary": "Beziehungssache: \"Prange 2 - Man ist ja jetzt Paar\" in der ARD&nbsp;&nbsp;FAZ",
-      "sources": [
-        {
-          "name": "FAZ",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjRXd2ZLZk40a0huX2NRTkxyMW9HaU5LZ2VRcGs3dVYyaXJzSUU5dkFuVFZveUJGX1E3aFFGN1dwOG1rOFRnaFp3em9Xb2c2UzRBbWZWQ0U1ckJHMFZxLWJRaDZCREJWQ3B3RDRIQzBuTUFZZzdyeFlHUUdnUU5wZUdJWDAtSm9OOTBsQU1BNDBBQWdsRExxR0VpcUVJc1JHS3E2N0hNR3ZkeHp2UW9Tc1ZTNVJSeXRGQ25OUkkxMEM2WHpQOFV5aDZYWE8za0k1RGEzZG53?oc=5"
-        }
-      ],
-      "query": "Platzangst"
-    },
-    {
-      "id": "51fa6cdcb42b",
-      "title": "Dr. House - tele.at",
-      "published": "2026-12-14T18:08:18+00:00",
-      "summary": "Dr. House&nbsp;&nbsp;tele.at",
-      "sources": [
-        {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRW5TRzUtTlJmei1JTTBleEdQQVl5MnBjSzYxQ0JsUjZMWlF0ZXhDQnU2Wmtabnp5V2xJV1ZSbGhVaHZMdmRRUk95S3dmeE9XS1hTZEhKYUZJMDYxRUN1M1NUbWVwcnRyZFVsMHZ5WHJXTGROWnI2dzVPUGw3OFZfUlRn?oc=5"
-        }
-      ],
-      "query": "Platzangst"
-    },
-    {
-      "id": "b1464935643d",
-      "title": "Survival-Guide für Dresdens Striezelmarkt: Tipps zu Stoßzeiten, Toiletten und Orientierung - Sächsische Zeitung",
-      "published": "2026-12-11T13:35:42+00:00",
-      "summary": "Survival-Guide für Dresdens Striezelmarkt: Tipps zu Stoßzeiten, Toiletten und Orientierung&nbsp;&nbsp;Sächsische Zeitung",
-      "sources": [
-        {
-          "name": "Sächsische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZFdqdnc3MlRqWkw1bU0xMzAzY3YwNHozbWxfWWo4NmpvTDR5aUJINUh6bkVmSDNOZzBTS05UbDl2Z2hJaHAxUk0tSTVlZWU3X0tSWGc4N0h0VnA4TlV6ODljUXNJc3dqcTA3MWpRU3JTUXAzQkRXOVhhX0g5anZzMTlwc2I3cGtSdV9sMUtWQUVMSUd6cVlWbDdnTVZlbTgyNG9LUHUwdjdlS0d6OWF3QkstZXRUbHl4MGtWTXN6MVhMQWo3cTJVT2p0MENrNEYzWXMwYkxKU2dEVTdyV24tOVpoQmZXeEV5bUpPZVY4LTRDTXhVYlpsZdIBlAJBVV95cUxNbHpoRzNqM1d2NS1HdlFZNXF3ekVvZmczRXpnTEdjU2FHa3RBQktuZWt3ZmlpVWJkTmY5NjRKMHZvZTROLWRJRnRjczR4OTgzYnpQMzFQOVJLOGI4a2Z1emp5dmppbERxQ3pmQUZKOThyYnc2MmdwV1NGVU95NXBfSkwydlZKeHcxbk9sVTBFY0pwNzI4anh6MXZFYWxoUTJpVGc3cGVPdjRZMnZnOHpleFVqaHdYSmQ1aHU0R2tVakpCTXV4emFLTXlkYnNuOENKVTQtdFIwSkw2TUxzMG1icmtKd2JSSV9EbVdLZ3p2MTZtLV9IVjlQSHlDdnNQMjUwc1VKS1NxU1Jzb0dhZUFyVGJRMXM?oc=5"
-        }
-      ],
-      "query": "Platzangst"
-    },
-    {
-      "id": "9edba679edbf",
-      "title": "BioMarin-Aktie: FDA erweitert Pombiliti-Opfolda-Zulassung - AD HOC NEWS",
-      "published": "2026-12-15T03:55:55+00:00",
-      "summary": "BioMarin-Aktie: FDA erweitert Pombiliti-Opfolda-Zulassung&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWZGQjNINEl1SHZJRUJFZExvUTF5NXdDNnNTQXJlemZPdjhLX0tWdUlHNDl4YWdDSHhpdXpiSVphcEh1RTU4UGVxNWtLblNqX25tbkFUUFlDLWFFZjJsbV8zb1NfYkp0RFo3c0N1QzlQQzlONnhnUk5FU1lUUUVGckdOZDVUZ1R3NzgxbnpEVjgtQ0dnNnYzYUVSLU9lRk5KMTFUUE8tNkxUaTJvLXZzd1JvRklmdw?oc=5"
-        }
-      ],
-      "query": "Pompe-Krankheit"
-    },
-    {
-      "id": "bc9508e8f74e",
-      "title": "Pompe-Therapie von BioMarin erhält FDA-Zulassung für Jugendliche ab 12 Jahren - Securities.io",
-      "published": "2026-12-11T22:33:21+00:00",
-      "summary": "Pompe-Therapie von BioMarin erhält FDA-Zulassung für Jugendliche ab 12 Jahren&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQU5xbXhTQUQ5bkJrTVl6Z1VGd3VPZGNVMUJLNTJZcXVoXzE4ZWo0dUFsVFRsYVc4TXdLYVBacURWUml2NEEzbEk0c1NwYUN3VTJhUXpOaV9TS1lpWmtzWFpRNUZBYnB2VE02U1VfR0JyVzJaczBNdEZtaDVuM05ETW9rXzM3SjIzQ0VkbWxLQm1UdnJIRG0zUW9xNW00anF4Q2c?oc=5"
-        }
-      ],
-      "query": "Pompe-Krankheit"
-    },
-    {
-      "id": "f2e13d1e5ae3",
-      "title": "BioMarin Pharmaceutical Inc. erhält FDA-Zulassung zur Ausweitung der Behandlung mit POMBILITI und OPFOLDA auf Jugendliche ab 12 Jahren mit spät einsetzender Pompe-Krankheit - MarketScreener Deutschland",
-      "published": "2026-12-11T22:15:00+00:00",
-      "summary": "BioMarin Pharmaceutical Inc. erhält FDA-Zulassung zur Ausweitung der Behandlung mit POMBILITI und OPFOLDA auf Jugendliche ab 12 Jahren mit spät einsetzender Pompe-Krankheit&nbsp;&nbsp;MarketScreener Deutschland",
-      "sources": [
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaGpzM3p2VFp3N0FJUDRlTEs4aGZOaXZVVUdHTm1HR19lbUw0Snlobnl0aHFOLUV5Zk1tRVprVldieENnTnU0QlpiSlhsYzNsaDB3Rm9CZWJOam9KSW5oOXE0eFFzTmFxS0hoX3MxeTdTVjFrdHdteEZxNTY1Xy0yNHh4eXhaMGlRU1FEczNnWUpONkQ0NV9TTnFrRWlPMWRSYmJyMHZHNEJnVTdERnBEeXZYcjJkcXVUeE45bDV3LTlZUTFxNU5BbFhlVE9qR01OQW40UHZJQ3ozVHRyLWpIU2pTQmpXcG9wOVgtNFBkYllQQ1FoZnpBU0dB?oc=5"
-        }
-      ],
-      "query": "Pompe-Krankheit"
-    },
-    {
-      "id": "6bc052e12781",
-      "title": "Maatrubhumi Box Office Day 1 Advance Booking (Final): Records Salman Khan’s Lowest Opening-Day Pre-Sales Post-covid! - IMDb",
-      "published": "2026-12-17T14:24:40+00:00",
-      "summary": "Maatrubhumi Box Office Day 1 Advance Booking (Final): Records Salman Khan’s Lowest Opening-Day Pre-Sales Post-covid!&nbsp;&nbsp;IMDb",
-      "sources": [
-        {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56NXJ6em4wOEFSUEFFQVpRQl94WG84VXd5S0g0VWg4UElXaXNPX25iQmxISWk0c3pSSGJyRFhXWEpkNF95SzZFZnBYV05FS1VJV0E?oc=5"
-        }
-      ],
-      "query": "Post-Covid"
-    },
-    {
-      "id": "54237ec74813",
-      "title": "Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln - TAG24",
-      "published": "2026-12-17T14:05:01+00:00",
-      "summary": "Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln&nbsp;&nbsp;TAG24",
-      "sources": [
-        {
-          "name": "TAG24",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNWRnTFNjSWNGSUF2N0VINjNac3V3U2k5OFBfcVR2SmlhSWU3TGxzNnRlQjE3QzFWRW82Yl9NNDl6MVBTQXJFQW9tUE5TMmpQdWRxRjBOaU5kS2tzMzViTnlPQUpLYXA1c3hVLTZVOXhIMTNKS2NPMFk2d0pkVkZVVWFWUGJtT1U5aW4taUI3bTZ0VDNRZ2kxTVFrdGdKVE1Gc2FWUFlFMG5KczRPX0dldjdPRXYzQVpTc0dV?oc=5"
-        }
-      ],
-      "query": "Post-Covid"
-    },
-    {
-      "id": "191e46f7e4b8",
-      "title": "Gekippte Long-Covid-Ambulanz im AKH nun doch genehmigt - DiePresse.com",
-      "published": "2026-12-16T11:56:25+00:00",
-      "summary": "Gekippte Long-Covid-Ambulanz im AKH nun doch genehmigt&nbsp;&nbsp;DiePresse.com",
-      "sources": [
-        {
-          "name": "DiePresse.com",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkRTdkFFUl8xRjF0Y1dlSW5GLTFKT1lKTTl0OU4zZVFRLWYtSjNkN0Jma2tSZE0zczBRazRZaVBObFE2dVI4QmgwalN6WFR3djg4V3lUMlpWTWFrcUF2TDMxM3ljelQ5SUM4YVUxd01LaEF5R1NaSFFaN2lGZzBUTEQxbVhadWo3bnBKRUJuazFPQ2s?oc=5"
-        }
-      ],
-      "query": "Post-Covid"
-    },
-    {
-      "id": "6eaa505ff3a2",
-      "title": "AKH-Psychiatrie: Gekippte Long-Covid-Ambulanz in neuer Form - NÖN.at - Niederösterreichische Nachrichten",
-      "published": "2026-12-16T11:18:00+00:00",
-      "summary": "AKH-Psychiatrie: Gekippte Long-Covid-Ambulanz in neuer Form&nbsp;&nbsp;NÖN.at - Niederösterreichische Nachrichten",
-      "sources": [
-        {
-          "name": "NÖN.at - Niederösterreichische Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSFNKWllGS0IxTUZ0SWt6cTZ6aEpFbk9LZ0w3V1ZpYW5UT0x4SUpGRjIxWldseGdTcWNkYnVtUE41cnNNQ29QY1dBd0hYLXNYU0dOSEdCczJrWEFxdW82RUFFYkZ0bzJjSGFnZDBxS3hCVEtNa3E0TXZQa0gyNDcxTzBFSF85YTIzYmR2Tm1DdndGOWZvVjduc3pfRk5WXzJ4Rk9NR2xBNmFDUjA4bEJzTEdqWXg1SDFoTG1lejhTVFM2bWRTM3p4UGRJUDhweThE?oc=5"
-        }
-      ],
-      "query": "Post-Covid"
-    },
-    {
-      "id": "0cf908275135",
-      "title": "Long-Covid-Ambulanz in neuer Form bewilligt - wien.ORF.at",
-      "published": "2026-12-16T08:41:25+00:00",
-      "summary": "Long-Covid-Ambulanz in neuer Form bewilligt&nbsp;&nbsp;wien.ORF.at",
-      "sources": [
-        {
-          "name": "wien.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NcDJXdVVqb0pXOVozRzZlZmFKeDR2RkY4Q0NDMkpCMWlhLU0tSVBDOGJqUXlidFR2SU54QkczaGN3TGtHbW1DMVNRSG0?oc=5"
-        }
-      ],
-      "query": "Post-Covid"
-    },
-    {
-      "id": "f3888a13cad3",
-      "title": "Post-Covid: Daniela Frühauf kämpfte sich zu neuer Belastbarkeit zurück - Mittelhessen",
-      "published": "2026-12-16T08:30:00+00:00",
-      "summary": "Post-Covid: Daniela Frühauf kämpfte sich zu neuer Belastbarkeit zurück&nbsp;&nbsp;Mittelhessen",
-      "sources": [
-        {
-          "name": "Mittelhessen",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnFCMUdTUndTMmVLcFZYMHZjeDU1MVhQU0FKU3lBbnczTGFnM3N6b3phdjRNS2dMbmdLUGFZcnVPX21WT082c041MEZ0blBPeGE5a1o2aG5USmJ1RmV1cHl3ekhzazlkZDlCUFFJaWgtRDJCc2FBd09RXzBDRHR4aGh5X0ZiNHlITV9VNVJvYXYzWGhndGJpeWlHNTNCYnNhMmc5WUNLVDZKUzVNVXJGOVBGYw?oc=5"
-        }
-      ],
-      "query": "Post-Covid"
-    },
-    {
-      "id": "da031c1cde70",
-      "title": "AKH-Psychiatrie: Gekippte Long-Covid-Ambulanz in neuer Form - Kleine Zeitung",
-      "published": "2026-12-15T19:06:00+00:00",
-      "summary": "AKH-Psychiatrie: Gekippte Long-Covid-Ambulanz in neuer Form&nbsp;&nbsp;Kleine Zeitung",
-      "sources": [
-        {
-          "name": "Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzl3Ym9SVWlHYXhUeFlIOGFwVFBVTnN0cGkzUUNCclJ6eWVqYV9LRl8xUFYtQnRKTmNxcFZhbUJEZFROSnBjazdxOGY5R18yUnFPNzRaQ0hSelNva0pUSW1lYlVpS2VnRXJZbHV5LTBvc05fUWVRWC03akN5MDltNTQ2Q1ZOc0daUXpzeDY2QUZBTEZUNXNjNGp0b2stNjRHZE4wclhkSQ?oc=5"
-        }
-      ],
-      "query": "Post-Covid"
-    },
-    {
-      "id": "a3dda7bd6625",
-      "title": "Post-Covid am UKGM Marburg – diese psychischen Beschwerden treten am häufigsten auf - Oberhessische Presse",
-      "published": "2026-12-11T12:05:54+00:00",
-      "summary": "Post-Covid am UKGM Marburg – diese psychischen Beschwerden treten am häufigsten auf&nbsp;&nbsp;Oberhessische Presse",
-      "sources": [
-        {
-          "name": "Oberhessische Presse",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSHQ2dkdiQ1dZcUtHelVBZkNsbVlmVEQwZE9FeTd0WV9oRlRPOEQ5OXpHUXpUcVI4Mi1NaG5wVm9fdW9LTUtPOWpQejRxOHRtaGhpS1MwVVlXcU5RdE02RF9aQ19FMVVwNUdGRGY2eDRVX2FhVXlMUkc1Q0J3T1gwcTBpZllNTEM2aDVqc2p0enVuLUQzZDBLdXpDSmhMUWtqZUFzWEEtanRyUm9oNXFmQnBoaTJuN3pQWXFnOXFPNnVVT0NWWUgxdERZQVhzbkVTeU1pVG9uTk5icGJwQkFoaDU2NU5IeGRYT3VWYjVmN2p2d05kWnNtOGsxczlvN2dzVl9uamt30gGiAkFVX3lxTFBSZV9HWlA3MmRRWmFTcHhKc0padHVZMHZQU0dTV0RZX2sxZGZhaU54dUxqdnUtank5aWJTNnhuMG15OXB3SEJuLVluX2VqQ3MtdEJiT2tZanR4V0l1VVV6aGJhZEdjVDZ3eU5OUUVGMnlwREpFNnZiVkZHUkxOeDVKQ1pRUjJjdHc0RGphb3JmNUF3TUtuaUVvSkJKZHd3cGlISHZVMUtheW9MTzQ1MWVHbkJTeUY2dHVUZ2o1SVZGYWFreGZWSHh2SmRpVDhYMUpHc3ZnZVpGWTMyaUk0b3MzajVkOEJJLS1CSm9IRWNib0xNQ09XMlNHdnM3UWRhaDcycWRUNURHM0ktYXB3X2UwRE0yNWtNajZjdGt3bkhuc3d3?oc=5"
-        }
-      ],
-      "query": "Post-Covid"
-    },
-    {
-      "id": "79f4d26049d5",
-      "title": "Bundessozialgericht bestätigt hohe Hürden für Corona-Infektion als Arbeitsunfall - Ärzte Zeitung",
-      "published": "2026-12-11T10:05:17+00:00",
-      "summary": "Bundessozialgericht bestätigt hohe Hürden für Corona-Infektion als Arbeitsunfall&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU3JUdzdKakw4WFpLMGJwN3ZoZHhCZFh1YThsQzZmUzI4WWQ0UU5QNmhkQTJBV2txWkx6N294X1UwQ1NYRlBreWh5VGpET3g2RTd0WHBpOHRwS1pVSjFUY1loZEdsbWFMYkU1UVBYZ3hYSjdhbmMxV2d2TVB4dzdJZWcydHhua1AtTi1YelNrUzMwQlZjaFVmU3lfZWxxbEYtYm9QbGJ2X2RzSjFHTEVsc2lGN3hiQnU2R3Z5UXFSUHNsSHpZQkRvaHZtU2MzUXhG?oc=5"
-        }
-      ],
-      "query": "Post-Covid"
-    },
-    {
-      "id": "44e06395c9c0",
-      "title": "Gut 6,4 Millionen: Zahl pflegebedürftiger Menschen stark gestiegen - Ärzte Zeitung",
-      "published": "2026-12-17T13:22:23+00:00",
-      "summary": "Gut 6,4 Millionen: Zahl pflegebedürftiger Menschen stark gestiegen&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWJLSFhlWFR5SUJ6QjJiaktPZXdPNlJkNXd3WkI4NkloUkhoZUxVTE01U21Pakd1b0VJU09sYlpKT1BuTkxOLXRnaUpyRkY0VDhwNFdDcUxZN3JjZVdjTEtBZUdxRzREV0R0VVZKb1VwR0RvTVBkVmdJLVhIeFYwV1RsdzlBal9MdVpXdDVhRjF6cVdGTmtPUDNPUDd3YmJncktIeUc2LVpkZlFTanFaYl9KVFc?oc=5"
-        }
-      ],
-      "query": "Post-Covid-Syndrom"
-    },
-    {
-      "id": "3381d80aacd9",
-      "title": "Hamburger gründet Forschungsstiftung – für seinen an ME/CFS erkrankten Sohn - Hamburger Abendblatt",
-      "published": "2026-12-17T04:43:00+00:00",
-      "summary": "Hamburger gründet Forschungsstiftung – für seinen an ME/CFS erkrankten Sohn&nbsp;&nbsp;Hamburger Abendblatt",
-      "sources": [
-        {
-          "name": "Hamburger Abendblatt",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY2lSdEo4VmgtWldMT3lzcm5HYmxXcWdhZ0szVjdCRnlxR0NDT2xuVjgySmg1UHV3T0V0QTQ5TkJzc0dRcGwwSVZCWjdoa05sREIwcHF1SWRPNVI1RVlHcWpJUkxhamNYdUhhZWRaaVdaMG1MUWhxQWpKSF9xa3RxMW5zRUgxdEw5aWE3WFNod1hEcnBtMlFkQnA2R2lMRERfNlltcC1pTkhlcDRla0hobTE2WUxwREVEcGJVdllCSzM3UHFhcURwamZYUDdObHdPYktsUlJWc3EzS3Z2?oc=5"
-        }
-      ],
-      "query": "Post-Covid-Syndrom"
-    },
-    {
-      "id": "eb7e7c45042b",
-      "title": "Lara Diem zur Privatdozentin der Universität Luzern ernannt - Luzerner Kantonsspital",
-      "published": "2026-12-16T11:17:04+00:00",
-      "summary": "Lara Diem zur Privatdozentin der Universität Luzern ernannt&nbsp;&nbsp;Luzerner Kantonsspital",
-      "sources": [
-        {
-          "name": "Luzerner Kantonsspital",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSWx4RnBvUmgtUGxIM1hoVHJORVlkd2t0VFk2S3FiZE9NMWtBWW5makM3VjVLM2RyVTZZc2hEYUNtSmU0aGVvb0JpVVdRek51a1o5SVh4ZTQ5RmVSSnVsZGVPaENTNHdSNlNsSUg5TWVrcnBUdElqOHlETmlocVRJZFdpUWpXTU9XVk1PaGlhZnlDRDQ?oc=5"
-        }
-      ],
-      "query": "Post-Covid-Syndrom"
-    },
-    {
-      "id": "d1cf77d531a3",
-      "title": "Sie bekam ihre ADHS-Diagnose mit 61 Jahren: „Ich dachte, ich werde dement“ - STERN.de",
-      "published": "2026-12-16T10:56:00+00:00",
-      "summary": "Sie bekam ihre ADHS-Diagnose mit 61 Jahren: „Ich dachte, ich werde dement“&nbsp;&nbsp;STERN.de",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNelBfQ3ctU0RsVGdSMEdJeFFrNVVvVXB4bHdoUENDYnp4cjdzb0RqZlhiM2huQWRVaVdNZUhmcld2dDNBMXptZ0VKbkNqNDRPanNnbmFiQ3pKYWt5c1FGT2pYbnhrSmxmekNSWnY1eEhrUTVlWmZWWkpXY3FmZGRmM1MtSmcwWnZwUzBlTXJDeG11cHpZbWhtNlpNUlVEY0RqTDFodXlsU0FTdFprSGQ1UA?oc=5"
-        }
-      ],
-      "query": "Post-Covid-Syndrom"
-    },
-    {
-      "id": "5250c76c7db8",
-      "title": "Teilerfolg des BMG im Streit um Beschaffung teurer Corona-Schutzmasken - Ärzte Zeitung",
-      "published": "2026-12-15T15:22:54+00:00",
-      "summary": "Teilerfolg des BMG im Streit um Beschaffung teurer Corona-Schutzmasken&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnBOTW1YMGtUSFBNQl9WZG4zbVpIbjdUcTF3Q09TS0RGdDFNY0ZwY0FYWVBCSF9LV0JyblhCc2dRRm5Lb0dZTWNnejNjYjZpNjBka0o5STZNSkxwM2U4NGxacnkwNHlWbjc1cnlScVVXa1dGbnloaTVjdWlpemhRSlJYUlIteWZsMGlXYXZxSVdfMG4welkxZTE4ZFJKQ2NZX1lYWUxIa3pVOFp5bEcyeklkQ0JNdHQweXo0cmx2UQ?oc=5"
-        }
-      ],
-      "query": "Post-Covid-Syndrom"
-    },
-    {
-      "id": "fed232690a57",
-      "title": "723 Seiten Lesestoff für Linnemann: Regierungskommission spricht sich für Hausarztmodell und Eigenbeteiligung aus - Ärzte Zeitung",
-      "published": "2026-12-15T13:13:51+00:00",
-      "summary": "723 Seiten Lesestoff für Linnemann: Regierungskommission spricht sich für Hausarztmodell und Eigenbeteiligung aus&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdEtuNVdpQjR5UHV3Z3Z0bDNqTi1CUUZyNFZNdFlRTS1aclctRVVXaEtSN0FJdWtwcVVhVWJhMHFGUE9PLTBPX2NfcE55TnJ3N09mSHZ4TmFxQ0s2VXlaemNERWJqb1FFbDIwR09nQ3prcVdFWGNJbVYtWFF4bFNlT1doUHJmdERycVhiYWlTZEotR2ZhUC1NS1JmOGRiX2k0SnJiYlNJRlNtUFFVM1B4aVBZYmIwek1TZXI4VThEVHhXMEQyME8weDB4TlA5QkhGZjBSTE9UMXFBQnp2cXE3ZTFGUTg?oc=5"
-        }
-      ],
-      "query": "Post-Covid-Syndrom"
-    },
-    {
-      "id": "9f89874ee53f",
-      "title": "Schwangere Frau erleidet kurz vor dem errechneten Geburtstermin Krampfanfälle und fällt ins Koma: Rettungskräfte retten Mutter und Kind das Leben. - Vietnam.vn",
-      "published": "2026-12-18T05:53:49+00:00",
-      "summary": "Schwangere Frau erleidet kurz vor dem errechneten Geburtstermin Krampfanfälle und fällt ins Koma: Rettungskräfte retten Mutter und Kind das Leben.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEFSRTdmVHN4SXFvSE93Yk4tTGpYeWxMcUlRTWk5X1lHb0tuWmVGYkZiR2tOQjRlbjV4eFlqRzM2MVU1TXROM1RxQWlNRlZNUzJJeThPQk1yMXZENWt5bmRKRnB0U01QSGlZaVNUNmNjVnRKWU40V1lGQXdUWUd3b0t6Y2tNZGRsOVlUaHROMzhMX3RhZXRJQnJ2d3R6bG8?oc=5"
-        }
-      ],
-      "query": "Präeklampsie"
-    },
-    {
-      "id": "bbce080d3fa0",
-      "title": "Erhöhte mütterliche Glukosespiegel können über verstärktes Plazentawachstum das Präeklampsierisiko erhöhen - Biermann Medizin",
-      "published": "2026-12-17T11:01:04+00:00",
-      "summary": "Erhöhte mütterliche Glukosespiegel können über verstärktes Plazentawachstum das Präeklampsierisiko erhöhen&nbsp;&nbsp;Biermann Medizin",
-      "sources": [
-        {
-          "name": "Biermann Medizin",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVDMtS1VRc3ZjcmRhbHJUSTY4YUg2WUkxMWV2aXp3N2d1R1pFS1VBcEJDQU95b2FyYmZyM2dfa1ZOcWFEZXhQbUtTVUpMcGNyLWFOY2N3dU4zdXFFUmcxbXJhLUxjaVR2VU1Ha1FPYnhwcXdLYTZHVWZjOUpGam9Jbl9ndGZBWGZTOEM4eTFYbzJRX3pBOHU1QU1DV0Z0SGxEekNGcHVzcnFkclNwUWZRcXVVeGZmWk9HSlNB?oc=5"
-        }
-      ],
-      "query": "Präeklampsie"
-    },
-    {
-      "id": "ddd34a5e7260",
-      "title": "Lenalidomid: Warnhinweise werden erweitert - TARA24",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "Lenalidomid: Warnhinweise werden erweitert&nbsp;&nbsp;TARA24",
-      "sources": [
-        {
-          "name": "TARA24",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWm5ETmJVeTNCeFR3NE5FRm8yX2dUakdYMFlOU3FVdHY3LS1DZlBGN2JIZVM5dUNFcERBbnVPU2pCM2xIVFk5aWlHMFY0N2YtbTNMcVBnbW5VNmQ5VDhCMGVseVl2YkVnTE1iQ3FacjFWbUYxNThBLVJuQkRId1cxdWo2NFFFSXc?oc=5"
-        }
-      ],
-      "query": "Pulmonale Hypertonie"
-    },
-    {
-      "id": "4d7e940efb46",
-      "title": "Was zunächst für eine gewöhnliche Grippe gehalten wurde, entwickelte sich für einen 6-jährigen Jungen zu einer 38-tägigen ECMO-Behandlung. - Vietnam.vn",
-      "published": "2026-12-16T11:47:04+00:00",
-      "summary": "Was zunächst für eine gewöhnliche Grippe gehalten wurde, entwickelte sich für einen 6-jährigen Jungen zu einer 38-tägigen ECMO-Behandlung.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcWNSZFdKWnA3bVlpMU83QldhcU1TT0pyRkxrMThjU0NvQnQ4TnBOY21ueWVOQUlZdFd4em9ENXFEVk1aVzJCMDFvRlFzS2JlUjU5N3o1cUtaUm5zQTdzZkMxUVUwaXIwNGZKaDdqMFQ4bU9IdS1idlJIamZVbE1uQ0ZXeVdTaGRwQjg3RzZQUURaNDViaElQeHZ3?oc=5"
-        }
-      ],
-      "query": "Pulmonale Hypertonie"
-    },
-    {
-      "id": "07a1ef7371ca",
-      "title": "Anti-Zentromer-Antikörper: Sklerodermie-Testwerte - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T09:56:09+00:00",
-      "summary": "Anti-Zentromer-Antikörper: Sklerodermie-Testwerte&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFUwbDdXSmZXcXFtaExMeHotLWtfYWthOFpja2JqcFhhYTZISTdaeTNpeDVHVE1rTElMdGVIVEtmME1TdW5zMGlqY3VmM3BfMDhGZ1hMY2xXUEtHcFVROWpRVUJkeTRMSzMyNlFkVkw0SEJpc0ZnNndsNnRtVHlkOW9fdXB2Ymlib0Rz?oc=5"
-        }
-      ],
-      "query": "Pulmonale Hypertonie"
-    },
-    {
-      "id": "0c6c5d0e593f",
-      "title": "BofA stuft United Therapeutics auf „Buy“ hoch – Tyvaso-IPF-Markteinführung und Ausblick auf 2027 überzeugen - Investing.com",
-      "published": "2026-12-14T11:40:00+00:00",
-      "summary": "BofA stuft United Therapeutics auf „Buy“ hoch – Tyvaso-IPF-Markteinführung und Ausblick auf 2027 überzeugen&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdy1UQ3MzWTZZWV9NTEE4NzFBTFFiWHJkck10S0w0ZFFyb3dNWVQwTXZlZVBhVG9xSXRyNldtdlVVdFFhT3JpTUVOb2hRVWZtaWNGcC1KY0F0RmYwYmNNNlFIOTNtMk9EYmhCWHRrLTBpdnJONVNHQy12YmR1SW82VHhMdEtLUlJjVzBmQWctcUdhRl83dEliMFdYaVBCLVZ5NlJRUXQyYXlxMjFIbUpLbk5pd0dDSTNhUUQwU0VjckJZUVlfQ1JZbkhuSXRBS2JIcndRaUJjWThRT0JmQ2puZWwzUk9Jd2kxSVNKTTd2aVBnWUk?oc=5"
-        }
-      ],
-      "query": "Pulmonale Hypertonie"
-    }
-  ]
+  "failed": 60,
+  "news": []
 }
