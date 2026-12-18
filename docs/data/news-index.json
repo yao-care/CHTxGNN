@@ -1,7 +1,337 @@
 {
-  "generated": "2026-12-18T19:17:08.644446+00:00",
-  "count": 366,
+  "generated": "2026-12-18T23:07:02.773173+00:00",
+  "count": 373,
   "news": [
+    {
+      "id": "16ae94fa5c7f",
+      "title": "Telix-Aktie: BLA für Nierenkrebs-Diagnostikum erneut eingereicht - AD HOC NEWS",
+      "published": "2026-12-17T19:40:32+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGtHbXpSUXpIbDd0UXh0OGdubVVCdWhBVEUtRWFheEQ0N3Y4bWZCYVd3MWRiZ25RTTI0Z1U5TlZKSnhvRmFaYVJoQnc1aHlKWkl2YUZfXzl6eFBDUFREMFNrRVc2MVJDMzJ5cEg3cmZwSDRoeGVIMXdHeUR4aWRvQXl2RUNsWlJxRmdOSzU0UkVRc2FnMkNmQk9CU0tvVmJTR2l5X0Y2dVNCa3ZVUEhWVWNhOTVZWkN5bVI3NzMzTWtHMkFDdGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs",
+          "related_drugs": [
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c2f39925eec",
+      "title": "Heidelberg Pharma: Telix startet neuen FDA-Anlauf für Nierenkrebs-Diagnostikum",
+      "published": "2026-12-16T08:03:04+00:00",
+      "sources": [
+        {
+          "name": "4investors.de",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wanZQNmtkeklsUUhqaHRmRGZ6RHpjNmtSYS1RTklrdDFUVVBYNzY3ZEx5NEhiaklodjd0bDlMQXlFNVRJa243UzRQbG1keGEybGg0Z0RrQk5KdW5NWUozdVhpUkhHX2NHUGhJUHhkVGNfVGpYcFZ5R19KRFY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs",
+          "related_drugs": [
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31cbefb823b1",
+      "title": "Heidelberg Pharma: Telix reicht BLA für Nierenkrebs-Diagnostikum erneut bei FDA ein",
+      "published": "2026-12-16T08:03:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDFPdWMycW16MFFnQzExTG1KYmZEX0x4aGJwZXZldVB4SnYwa1RRdzRXbE9jMi1tRnZDTlNwa3l2SnMxakZuOTRXeFkyX3MySXZSVGVXMjVOTDdaUGZJR2Rndi1KWEdDWWxSQl9qMjM4a29GZS1GcFBqU1lLdHltVzNNdmROMnp5aHFpV0U2OFpkUmZwczduWHJVQVFaZmY2LUMwemZZZ3c1YnpXTmtNU2thVGlYcDVfejc4T3NtMVdGY003cHVPOEg2aU9wNERNQkpSSnpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs",
+          "related_drugs": [
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b9afd7d8c86",
+      "title": "Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.",
+      "published": "2026-12-16T03:57:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Karzinom",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6a0455e6f98",
+      "title": "Telix Pharmaceuticals reicht FDA-Antrag für Kandidaten zur Nierenkrebs-Bildgebung erneut ein - MarketScreener Deutschland",
+      "published": "2026-12-15T23:37:27+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ0NLUU4zWmxmUGh4T2ZDSDNob1ZpSlJfMHh3aXMtVzRoeTI0ZVg0Tm9jdHZyTmlWd3ZKWG5scE1QdTdJV0txQjl0dE5qNVRYZXREbkV1MTlEUlVZcGd5X2piU2p6a0RMMkRVWkpfbUdLa3c3ZGRCVlFCbWNQRHNYdS1ZNVBHSU8wNTNaUWRpLVdONW5uS2xJUlFkZWRiQlhicl9EbXMzY09FQmZvMFh1M3pBZVJhaXQ5VGF3dGR6bkcyYnd3Uy1yT2FBNmxCa2x4RjBqcWkxSm5NUHlWTXJnYUtNbXJJeG4wYXJsNDR4NzE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs",
+          "related_drugs": [
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bef9dd38dd80",
+      "title": "Klug entscheiden – 62/w mit benignem Nebenniereninzidentalom",
+      "published": "2026-12-14T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "springermedizin.de",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ1RKM2Rfb0hTenozanJfMDJMSWJRMjFsUjdJcWY5T2VuYS1mWFRXRGgtTFh0cExTbHlIZjlrRVd6WTU5dHZsSUdmOVY5OVEzYU5zT0R5MW9PU3o5VXFJelhqVko4YTFZbTBGck1jamdzd3FTUkJHRjNYV0tXTDNrT0x0WWNwOUtHMUNmTXN4T2RSSnZsVGlMQVhicnhweGc3SGtOeEpDckYyN3BpOU9CQlVvb0xCbkhCR0ZnREhDZmR0aFExY2pUal9oVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "benign neoplasm of adrenal gland",
+          "keyword": "Nebenniereninzidentalom",
+          "related_drugs": [
+            {
+              "slug": "imiglucerasum",
+              "name": "Imiglucerasum",
+              "url": "/drugs/imiglucerasum/"
+            },
+            {
+              "slug": "miglustatum",
+              "name": "Miglustatum",
+              "url": "/drugs/miglustatum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T11:48:55+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c2f8de85e0e",
+      "title": "Neue Haarausfall-Pille: Veradermics will Glatzen-Therapie",
+      "published": "2026-12-12T02:18:36+00:00",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wMUhQTXVacmxSa1R0Y20tSzBUZXNuVEdDbW1XRzdCelZoY2R2WVlRdkc4QTJxc0tJdFE3MGFiZ0tHeW9jQVRLOWJ4dzRDanp5NDBTQzVhTVd2RHlFN1BpdTlpYkJIOGpjUGQ2LWltdm1Mbzg0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "Haarausfall",
+          "related_drugs": [
+            {
+              "slug": "bimatoprostum",
+              "name": "Bimatoprostum",
+              "url": "/drugs/bimatoprostum/"
+            },
+            {
+              "slug": "diazoxidum",
+              "name": "Diazoxidum",
+              "url": "/drugs/diazoxidum/"
+            },
+            {
+              "slug": "dorzolamidum",
+              "name": "Dorzolamidum",
+              "url": "/drugs/dorzolamidum/"
+            },
+            {
+              "slug": "moxonidinum",
+              "name": "Moxonidinum",
+              "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "tamsulosinum",
+              "name": "Tamsulosinum",
+              "url": "/drugs/tamsulosinum/"
+            },
+            {
+              "slug": "tenoxicamum",
+              "name": "Tenoxicamum",
+              "url": "/drugs/tenoxicamum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9671e5ac8a15",
       "title": "Wegen Hepatitis-A-Infektion: Grundschule geschlossen - Apotheke Adhoc",
@@ -697,61 +1027,6 @@
               "slug": "micafunginum",
               "name": "Micafunginum",
               "url": "/drugs/micafunginum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T11:48:55+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }

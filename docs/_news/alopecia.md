@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Haarausfall (alopecia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Haarausfall (alopecia). 12 Beiträge, 9 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Haarausfall (alopecia). 13 Beiträge, 9 verwandte Arzneimittel."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Haarausfall (alopecia)?">
-<strong>Haarausfall (alopecia)</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
+<strong>Haarausfall (alopecia)</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Haarausfall“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (13)
 
 ### [Haarausfall im Alter von 24 Jahren](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
 
@@ -100,6 +100,14 @@ Quelle: [Investing.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOank
 2026-12-15
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjc1eExmWlZyNWpRb21hVEpqbWp6WjZ4NExITlpUalZjdmR2M3VwbFhFbHhXQUUwVzFFT2V2T3oxa1BlQTJEZ3RsLUsxQjRUazhuSndXeGt3eWQ3d05EZWxBdW9xeFJJLVY5SzhsX181cjdxRzc3cHpOdVVHTDl2Z1lVdUxFa3I2c09sRTU2MUlXRWtMNlIzdnhyNHpQRUE3NnRZVHpqVnlaUFFjSjZjWGJiM0tSV044?oc=5)
+
+---
+
+### [Neue Haarausfall-Pille: Veradermics will Glatzen-Therapie](https://news.google.com/rss/articles/CBMidEFVX3lxTE0wMUhQTXVacmxSa1R0Y20tSzBUZXNuVEdDbW1XRzdCelZoY2R2WVlRdkc4QTJxc0tJdFE3MGFiZ0tHeW9jQVRLOWJ4dzRDanp5NDBTQzVhTVd2RHlFN1BpdTlpYkJIOGpjUGQ2LWltdm1Mbzg0?oc=5)
+
+2026-12-12
+
+Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMidEFVX3lxTE0wMUhQTXVacmxSa1R0Y20tSzBUZXNuVEdDbW1XRzdCelZoY2R2WVlRdkc4QTJxc0tJdFE3MGFiZ0tHeW9jQVRLOWJ4dzRDanp5NDBTQzVhTVd2RHlFN1BpdTlpYkJIOGpjUGQ2LWltdm1Mbzg0?oc=5)
 
 ---
 

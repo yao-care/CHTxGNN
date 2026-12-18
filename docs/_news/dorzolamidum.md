@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dorzolamidum?">
-<strong>Dorzolamidum</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Dorzolamidum</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dorzolamidum mit d
 <p><a href="{{ '/drugs/dorzolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (18)
+## Verwandte Nachrichten (19)
 
 ### [Echte Storys, die jeder nahe gehen: "Hallo Grüner Star"](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
 
@@ -128,6 +128,16 @@ Quelle: [Investing.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOank
 <span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjc1eExmWlZyNWpRb21hVEpqbWp6WjZ4NExITlpUalZjdmR2M3VwbFhFbHhXQUUwVzFFT2V2T3oxa1BlQTJEZ3RsLUsxQjRUazhuSndXeGt3eWQ3d05EZWxBdW9xeFJJLVY5SzhsX181cjdxRzc3cHpOdVVHTDl2Z1lVdUxFa3I2c09sRTU2MUlXRWtMNlIzdnhyNHpQRUE3NnRZVHpqVnlaUFFjSjZjWGJiM0tSV044?oc=5)
+
+---
+
+### [Neue Haarausfall-Pille: Veradermics will Glatzen-Therapie](https://news.google.com/rss/articles/CBMidEFVX3lxTE0wMUhQTXVacmxSa1R0Y20tSzBUZXNuVEdDbW1XRzdCelZoY2R2WVlRdkc4QTJxc0tJdFE3MGFiZ0tHeW9jQVRLOWJ4dzRDanp5NDBTQzVhTVd2RHlFN1BpdTlpYkJIOGpjUGQ2LWltdm1Mbzg0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMidEFVX3lxTE0wMUhQTXVacmxSa1R0Y20tSzBUZXNuVEdDbW1XRzdCelZoY2R2WVlRdkc4QTJxc0tJdFE3MGFiZ0tHeW9jQVRLOWJ4dzRDanp5NDBTQzVhTVd2RHlFN1BpdTlpYkJIOGpjUGQ2LWltdm1Mbzg0?oc=5)
 
 ---
 

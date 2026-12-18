@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Terazosinum?">
-<strong>Terazosinum</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Terazosinum</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Terazosinum mit de
 <p><a href="{{ '/drugs/terazosinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (18)
+## Verwandte Nachrichten (19)
 
 ### [Haarausfall im Alter von 24 Jahren](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
 
@@ -131,6 +131,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjc1eE
 <span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
 
 Quelle: [medonline](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3djQU9hMThDSnJGUFdOVFhVUWFKckp1REIxVjEzZmhCaFFOdmhxY0FxSnRhMG5uSnBTOHlhZ3JJMmYzNE02Vlh4X2ozVDdTbVhjc0dxZllsUTYzRGFyWVhHYlFDdDB2OExfSnJFTWx6bUE1NkVCbGFYaDRZTXBYcXg5WWdrU1hWLVY4TllBOGl6MWR3TzhpTFVlYVdKNFNJeENB?oc=5)
+
+---
+
+### [Neue Haarausfall-Pille: Veradermics will Glatzen-Therapie](https://news.google.com/rss/articles/CBMidEFVX3lxTE0wMUhQTXVacmxSa1R0Y20tSzBUZXNuVEdDbW1XRzdCelZoY2R2WVlRdkc4QTJxc0tJdFE3MGFiZ0tHeW9jQVRLOWJ4dzRDanp5NDBTQzVhTVd2RHlFN1BpdTlpYkJIOGpjUGQ2LWltdm1Mbzg0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMidEFVX3lxTE0wMUhQTXVacmxSa1R0Y20tSzBUZXNuVEdDbW1XRzdCelZoY2R2WVlRdkc4QTJxc0tJdFE3MGFiZ0tHeW9jQVRLOWJ4dzRDanp5NDBTQzVhTVd2RHlFN1BpdTlpYkJIOGpjUGQ2LWltdm1Mbzg0?oc=5)
 
 ---
 

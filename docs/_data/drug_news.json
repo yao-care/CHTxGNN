@@ -259,12 +259,12 @@
     {
       "url": "/news/bimatoprostum/",
       "title": "Nachrichten zu Bimatoprostum",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/hypertension/",
@@ -681,12 +681,12 @@
     {
       "url": "/news/diazoxidum/",
       "title": "Nachrichten zu Diazoxidum",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/docetaxelum/": [
@@ -722,12 +722,12 @@
     {
       "url": "/news/dorzolamidum/",
       "title": "Nachrichten zu Dorzolamidum",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/glaucoma/",
@@ -1005,12 +1005,12 @@
     {
       "url": "/news/finasteridum/",
       "title": "Nachrichten zu Finasteridum",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/fluvastatinum/": [
@@ -1163,6 +1163,18 @@
     {
       "url": "/news/liposarcoma/",
       "title": "Nachrichten zu Liposarkom (liposarcoma)",
+      "count": 1
+    }
+  ],
+  "/drugs/imiglucerasum/": [
+    {
+      "url": "/news/imiglucerasum/",
+      "title": "Nachrichten zu Imiglucerasum",
+      "count": 1
+    },
+    {
+      "url": "/news/benign-neoplasm-of-adrenal-gland/",
+      "title": "Nachrichten zu Nebenniereninzidentalom (benign neoplasm of adrenal gland)",
       "count": 1
     }
   ],
@@ -1449,12 +1461,17 @@
     {
       "url": "/news/miglustatum/",
       "title": "Nachrichten zu Miglustatum",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/fatty-acid-hydroxylase-associated-neurodegeneration/",
       "title": "Nachrichten zu FAHN (fatty acid hydroxylase-associated neurodegeneration)",
       "count": 3
+    },
+    {
+      "url": "/news/benign-neoplasm-of-adrenal-gland/",
+      "title": "Nachrichten zu Nebenniereninzidentalom (benign neoplasm of adrenal gland)",
+      "count": 1
     }
   ],
   "/drugs/minocyclinum/": [
@@ -1473,12 +1490,12 @@
     {
       "url": "/news/minoxidilum/",
       "title": "Nachrichten zu Minoxidilum",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/moclobemidum/": [
@@ -1548,12 +1565,12 @@
     {
       "url": "/news/moxonidinum/",
       "title": "Nachrichten zu Moxonidinum",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/natalizumabum/": [
@@ -2363,12 +2380,12 @@
     {
       "url": "/news/tamsulosinum/",
       "title": "Nachrichten zu Tamsulosinum",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/telbivudinum/": [
@@ -2431,12 +2448,12 @@
     {
       "url": "/news/tenoxicamum/",
       "title": "Nachrichten zu Tenoxicamum",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/teprotumumabum/": [
@@ -2455,12 +2472,12 @@
     {
       "url": "/news/terazosinum/",
       "title": "Nachrichten zu Terazosinum",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2736,7 +2753,7 @@
     {
       "url": "/news/renal-carcinoma/",
       "title": "Nachrichten zu Nierenkrebs (renal carcinoma)",
-      "count": 7
+      "count": 11
     }
   ],
   "/drugs/velpatasvir/": [

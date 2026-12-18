@@ -104,6 +104,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOT
 
 ---
 
+### [Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Karzinom</span>
+
+<span class="news-basis">Bezug: “Karzinom” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5)
+
+---
+
 ### [Krebs besiegt – Italien-Europameister Acerbi tritt zurück](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1RwMUJIVVlHMnRZX0Z3Rkk2UGNYVXUzSzQxQlVRSm9lVHg1MDlsMDBlVGdBY3FIYVZOYmJXdEcwNlJLUTBYS2gzb0lFa0JqcGRuVHQxMTB3U19NanZTZEF5bUsyWnpuSWlrWkE5UF9vVVhVZnJjdDZxbERuQmFQMjBQU3Y1RTNyOUUtQ3lFN3h1MTFiUHB0X0xWVVFHeGh3NHh3dGJyUWhwZmNYSFU?oc=5)
 
 2026-12-15 <span class="news-indication-tag">Krebs</span>
@@ -531,16 +541,6 @@ Quelle: [Express](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0F2RVpFc
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
 
 Quelle: [WELT](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTXlIeU9NVkJRN2Q4Sks3djN4Ym1Genp3QUZtTDFLY1BBd29zcW5McWV3Mm4yNWl0Y19TT1J3YTVmR05qUF9sSGRFSnVPQzI1aUl3bllLZDJURUh0eTlxeW91eS1VeFFFdDBfWEhMYXpwdUdvNUFHeFZQcEhmVWxWOW9YRlJ3Y3pnbmwxQUdwRzQxbzFVTmJvNE91RkxUVjM3T3JGS3ltenA2bUVYVnhvY25LQmg0MVVoZFpwcWVEcTRsR2xEbEZiX0c3czlWVG11QVI3SFJBTmNqM2VFYjhlSWhkdjFiNkJjWHZTNUdUeC14Y29tZ2VuaWhR?oc=5)
-
----
-
-### [Prostatakrebs: „Ich wollte nicht mit Krebs herumlaufen“ – drei Gründe für seine OP](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEpycXNaXy1vRDlKaWxSdlEwRGt5WUhlelMtSXNfWEhyNjNYMTYxYmZ1MlEwYW9Rd2xLYlU0cU5CMGdHOXUtV2RmM2NNYU8tNE81VG5YYmxzbWFxVlF5dzIyemRTYVlSaGJyZXV0TXZtc1lLOUk3WTE2ZWFjS2VYcjBQbUhzMnJLdHNuUmhYcGxVb3B2bmZqckcxVmFRZFhfWXBESldnR0dTVEYwVl9TeGcyOENobmFQN294UzR2c2s4d0dqVHlMZXJKVjJjbTdHakFjd2Y0TS1GdmpV?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [WELT](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEpycXNaXy1vRDlKaWxSdlEwRGt5WUhlelMtSXNfWEhyNjNYMTYxYmZ1MlEwYW9Rd2xLYlU0cU5CMGdHOXUtV2RmM2NNYU8tNE81VG5YYmxzbWFxVlF5dzIyemRTYVlSaGJyZXV0TXZtc1lLOUk3WTE2ZWFjS2VYcjBQbUhzMnJLdHNuUmhYcGxVb3B2bmZqckcxVmFRZFhfWXBESldnR0dTVEYwVl9TeGcyOENobmFQN294UzR2c2s4d0dqVHlMZXJKVjJjbTdHakFjd2Y0TS1GdmpV?oc=5)
 
 ---
 
