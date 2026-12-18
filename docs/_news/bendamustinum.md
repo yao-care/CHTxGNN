@@ -44,6 +44,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bendamustinum mit 
 
 ## Verwandte Nachrichten (50)
 
+### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
+
+---
+
 ### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Ewing-Sarkom</span>
@@ -531,16 +541,6 @@ Quelle: [WELT](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTXlIeU9NVkJR
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
 
 Quelle: [WELT](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEpycXNaXy1vRDlKaWxSdlEwRGt5WUhlelMtSXNfWEhyNjNYMTYxYmZ1MlEwYW9Rd2xLYlU0cU5CMGdHOXUtV2RmM2NNYU8tNE81VG5YYmxzbWFxVlF5dzIyemRTYVlSaGJyZXV0TXZtc1lLOUk3WTE2ZWFjS2VYcjBQbUhzMnJLdHNuUmhYcGxVb3B2bmZqckcxVmFRZFhfWXBESldnR0dTVEYwVl9TeGcyOENobmFQN294UzR2c2s4d0dqVHlMZXJKVjJjbTdHakFjd2Y0TS1GdmpV?oc=5)
-
----
-
-### [Cannabisrauchen verursacht wahrscheinlich Krebs, sagt die Weltgesundheitsorganisation](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFNFenI4ZFVEc0VpTjduZ256SkViVDlkYk9QcjdabERmVklUUFhXS1BscVRkUWs2ZGg4NUpKcl84RUhqRW92dUotMl9xeGhhUmZUTkxKRUp0LWFQMjV6SUdKS0RRVldYSlAzM1d2NTN3MGpfT2JSeVhpQ3dIaEM5VEY5cnZqUDd2bnppbjA5SDNOSHc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Nacionale](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFNFenI4ZFVEc0VpTjduZ256SkViVDlkYk9QcjdabERmVklUUFhXS1BscVRkUWs2ZGg4NUpKcl84RUhqRW92dUotMl9xeGhhUmZUTkxKRUp0LWFQMjV6SUdKS0RRVldYSlAzM1d2NTN3MGpfT2JSeVhpQ3dIaEM5VEY5cnZqUDd2bnppbjA5SDNOSHc?oc=5)
 
 ---
 

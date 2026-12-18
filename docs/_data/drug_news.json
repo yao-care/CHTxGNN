@@ -15,12 +15,12 @@
     {
       "url": "/news/acetazolamidum/",
       "title": "Nachrichten zu Acetazolamidum",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 3
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 5
     },
     {
       "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
@@ -114,12 +114,12 @@
     {
       "url": "/news/amifampridinum/",
       "title": "Nachrichten zu Amifampridinum",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 3
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 5
     }
   ],
   "/drugs/amlodipinum/": [
@@ -195,7 +195,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -259,12 +259,12 @@
     {
       "url": "/news/bimatoprostum/",
       "title": "Nachrichten zu Bimatoprostum",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
@@ -276,12 +276,12 @@
     {
       "url": "/news/bosentanum/",
       "title": "Nachrichten zu Bosentanum",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
@@ -305,12 +305,12 @@
     {
       "url": "/news/cabergolinum/",
       "title": "Nachrichten zu Cabergolinum",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 3
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 5
     }
   ],
   "/drugs/cabozantinibum/": [
@@ -545,7 +545,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -681,12 +681,12 @@
     {
       "url": "/news/diazoxidum/",
       "title": "Nachrichten zu Diazoxidum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/docetaxelum/": [
@@ -697,7 +697,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -722,17 +722,17 @@
     {
       "url": "/news/dorzolamidum/",
       "title": "Nachrichten zu Dorzolamidum",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 3
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 5
     },
     {
       "url": "/news/respiratory-failure/",
@@ -867,7 +867,7 @@
     {
       "url": "/news/entecavirum/",
       "title": "Nachrichten zu Entecavirum",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -878,6 +878,16 @@
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 3
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
+      "count": 1
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -953,7 +963,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -979,16 +989,28 @@
       "count": 1
     }
   ],
+  "/drugs/fidaxomicinum/": [
+    {
+      "url": "/news/fidaxomicinum/",
+      "title": "Nachrichten zu Fidaxomicinum",
+      "count": 2
+    },
+    {
+      "url": "/news/hordeolum/",
+      "title": "Nachrichten zu Gerstenkorn (hordeolum)",
+      "count": 2
+    }
+  ],
   "/drugs/finasteridum/": [
     {
       "url": "/news/finasteridum/",
       "title": "Nachrichten zu Finasteridum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/fluvastatinum/": [
@@ -1007,19 +1029,19 @@
     {
       "url": "/news/galantaminum/",
       "title": "Nachrichten zu Galantaminum",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Demenz (alzheimer disease)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/glecaprevir/": [
     {
       "url": "/news/glecaprevir/",
       "title": "Nachrichten zu Glecaprevir",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1030,6 +1052,16 @@
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 3
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
+      "count": 1
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1096,7 +1128,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -1222,12 +1254,12 @@
     {
       "url": "/news/latanoprostum/",
       "title": "Nachrichten zu Latanoprostum",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 3
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 5
     }
   ],
   "/drugs/lenalidomidum/": [
@@ -1238,7 +1270,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -1250,7 +1282,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -1354,16 +1386,16 @@
     {
       "url": "/news/metamizole/",
       "title": "Nachrichten zu Metamizole",
-      "count": 12
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Nachrichten zu Migräne (migraine disorder)",
-      "count": 6
+      "count": 13
     },
     {
       "url": "/news/gout/",
       "title": "Nachrichten zu Gicht (gout)",
+      "count": 7
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 6
     }
   ],
@@ -1393,12 +1425,12 @@
     {
       "url": "/news/micafunginum/",
       "title": "Nachrichten zu Micafunginum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/urinary-tract-infection/",
-      "title": "Nachrichten zu Harnwegsinfektion (urinary tract infection)",
-      "count": 1
+      "title": "Nachrichten zu Blasenentzündung (urinary tract infection)",
+      "count": 2
     }
   ],
   "/drugs/midazolamum/": [
@@ -1441,12 +1473,12 @@
     {
       "url": "/news/minoxidilum/",
       "title": "Nachrichten zu Minoxidilum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/moclobemidum/": [
@@ -1516,12 +1548,12 @@
     {
       "url": "/news/moxonidinum/",
       "title": "Nachrichten zu Moxonidinum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/natalizumabum/": [
@@ -1592,7 +1624,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -1628,7 +1660,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -1681,7 +1713,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -1693,7 +1725,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -1730,7 +1762,7 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Nachrichten zu Pibrentasvir",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1741,6 +1773,16 @@
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 3
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
+      "count": 1
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1969,7 +2011,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -2052,17 +2094,17 @@
     {
       "url": "/news/rivastigminum/",
       "title": "Nachrichten zu Rivastigminum",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Demenz (alzheimer disease)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 3
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 5
     }
   ],
   "/drugs/ropinirolum/": [
@@ -2209,7 +2251,7 @@
     {
       "url": "/news/sofosbuvirum/",
       "title": "Nachrichten zu Sofosbuvirum",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -2220,6 +2262,16 @@
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 3
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
+      "count": 1
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2286,7 +2338,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -2311,12 +2363,12 @@
     {
       "url": "/news/tamsulosinum/",
       "title": "Nachrichten zu Tamsulosinum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/telbivudinum/": [
@@ -2379,12 +2431,12 @@
     {
       "url": "/news/tenoxicamum/",
       "title": "Nachrichten zu Tenoxicamum",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/teprotumumabum/": [
@@ -2403,12 +2455,12 @@
     {
       "url": "/news/terazosinum/",
       "title": "Nachrichten zu Terazosinum",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2529,12 +2581,12 @@
     {
       "url": "/news/travoprostum/",
       "title": "Nachrichten zu Travoprostum",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/glaucoma/",
-      "title": "Nachrichten zu Glaukom (glaucoma)",
-      "count": 3
+      "title": "Nachrichten zu Grüner Star (glaucoma)",
+      "count": 5
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -2678,7 +2730,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -2691,7 +2743,7 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Nachrichten zu Velpatasvir",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -2702,6 +2754,16 @@
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 3
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
+      "count": 1
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2754,7 +2816,7 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Nachrichten zu Voxilaprevir",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -2765,6 +2827,16 @@
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
       "count": 3
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Nachrichten zu Hepatitis-A-Infektion (hepatitis a virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "Nachrichten zu Hepatitis E (hepatitis e virus infection)",
+      "count": 1
     },
     {
       "url": "/news/hiv-infectious-disease/",

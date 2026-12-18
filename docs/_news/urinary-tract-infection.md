@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Harnwegsinfektion (urinary tract infection)"
+title: "Nachrichten zu Blasenentzündung (urinary tract infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Harnwegsinfektion (urinary tract infection). 1 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Blasenentzündung (urinary tract infection). 2 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# Nachrichten zu Harnwegsinfektion (urinary tract infection)
+# Nachrichten zu Blasenentzündung (urinary tract infection)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Harnwegsinfektion (urinary tract infection)?">
-<strong>Harnwegsinfektion (urinary tract infection)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenentzündung (urinary tract infection)?">
+<strong>Blasenentzündung (urinary tract infection)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Harnwegsinfektion“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenentzündung“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Harnwegsinfektion
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Erstaunliche Fakten zur Blasenentzündung: Manchmal sind Kondome schuld](https://news.google.com/rss/articles/CBMiygFBVV95cUxOOTJkdHFvNEtGdkQ2ZHVNTmdfdHhKSlBmM01NYmVkQ2RlWHM2VWU4OGhKZVNoaUl0RkZGZng2U3V2anJRTk5tcFFlU0dwUlhfRTE2TExaUU5hMDg4UmI1LWNVYlExaFZxM3FMS0ZydU1hSkliSXBWMU1NWjE4bU1nWE1BNl93TWhpRjUxVlVnN05ZWU81ZkNJT2d6Tmc5M1Zkek9pSXViNDNOYzNQaTBYQ3BZT2JhYThzSDNkWUh6NVB6YTFKOV9QYzRB?oc=5)
+
+2026-12-16
+
+Quelle: [T-Online](https://news.google.com/rss/articles/CBMiygFBVV95cUxOOTJkdHFvNEtGdkQ2ZHVNTmdfdHhKSlBmM01NYmVkQ2RlWHM2VWU4OGhKZVNoaUl0RkZGZng2U3V2anJRTk5tcFFlU0dwUlhfRTE2TExaUU5hMDg4UmI1LWNVYlExaFZxM3FMS0ZydU1hSkliSXBWMU1NWjE4bU1nWE1BNl93TWhpRjUxVlVnN05ZWU81ZkNJT2d6Tmc5M1Zkek9pSXViNDNOYzNQaTBYQ3BZT2JhYThzSDNkWUh6NVB6YTFKOV9QYzRB?oc=5)
+
+---
 
 ### [Leukozytenesterase im Urin: Harnwegsinfektion oder falsch-positives Ergebnis? - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOanF2cGxiQ0xWTm51anZZQU45RFdyTnJMcXJ1dnN2NXJIb3BpWHlqTkptMG1EYkFvSjFhYktiaG9PR0tnUUdfTVMxallCSk50QVNoTlF1cTBBY0JMWXVfMlk4eEJkeVp4b2pJMklTREZ3NDk4MUF6RmJqUXp2cUdDbWE3clJGTkJvOHFKOUViZ29YY0Z5RnlvOXY1TTZqV1BicTVJMHpxUWpsQQ?oc=5)
 

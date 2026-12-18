@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Gicht (gout)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Gicht (gout). 6 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Gicht (gout). 7 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/gout/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Gicht (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Gicht (gout)?">
-<strong>Gicht (gout)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Gicht (gout)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Gicht“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Die Kombination von traditioneller und moderner Medizin bei der Behandlung von Gicht und Schlaganfall.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUhOU1VKSlhSVDJNc0xqUE5IRmptRVpnZnBBNnNPS3lkTnpDSDd4TnFGcjd4VnZhZ0FaWlB0N1dfNW4xczZ4NGk1WXhuYlZCZERIYkxNNlprblNnNmFyX3pIOUpDdTBJMHhMOVFxLUpyOXo4VWZ4clVVeGtKN21iWV85d2MxbEFKTWtVRHljZTJSLXM?oc=5)
+
+2026-12-17
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUhOU1VKSlhSVDJNc0xqUE5IRmptRVpnZnBBNnNPS3lkTnpDSDd4TnFGcjd4VnZhZ0FaWlB0N1dfNW4xczZ4NGk1WXhuYlZCZERIYkxNNlprblNnNmFyX3pIOUpDdTBJMHhMOVFxLUpyOXo4VWZ4clVVeGtKN21iWV85d2MxbEFKTWtVRHljZTJSLXM?oc=5)
+
+---
 
 ### [Người bệnh gout biến dạng khớp, suy tuyến thượng thận do tự dùng thuốc](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTVmR2dzcVF6THFyVk9sTkFEREl3UWhVMzJSSENmam9ZaHhqYmowTFprcDZIczhlRDIwTjlKOFoyeTVRNUpqdElTY0c4SzJ6TFhuYWNzUTM1Wkl1TnhIT0JNRlJDMFlkSXRCcXRWc21hVXJmeDdxR3ZMbTN6bmFxQnlrZk56YW00d3Axa3FSU0JHYmtGV1dFWWNqdw?oc=5)
 

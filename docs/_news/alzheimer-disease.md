@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Demenz (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 12 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 13 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Demenz (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Demenz (alzheimer disease)?">
-<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und lis
 </ul>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (13)
 
 ### [Ultrafeine Luftpartikel erhöhen das Risiko, an Demenz zu sterben](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ20wUWpYeTVTcXFKRVZrVXRCQXVMNlhEbWdncnExQm45cjJfRE5la2lfN19rTThzVTB4dlZpaEdNeWpPOHdleEFLVk0wMkZKRUNwNWJRelFEc3lTZGVPcE9yaDB1cWtTZGV3RXJTT2tpc0hBTlk3Q3lLLTRuRnNEa1BzaUxnYmhFWU9wRjdTSVR6aXE1TkZHZU5HZ0k4VmVCUUlN?oc=5)
 
@@ -54,6 +54,14 @@ Quelle: [aponet.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDN
 2026-12-16
 
 Quelle: [geo.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5)
+
+---
+
+### [Glaukom und Demenz: Metaanalyse findet 21 Prozent höheres Risiko - AD HOC NEWS](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSktwU3dLTDRNNmZwUXpVeXJzS0hfcEVvY1Nlc0p5U0lINEZfU3NqTjlWM2t5d2M2cDdWMEVmWFNvTVdlWFZkVGxQMkRQWDc3cllMUjg2T0ZUcGFaNWc4T3BFM1F3WlZweEhIZGtuWERtS3FNRzBueEtQbWEteXJ0d3l3b0JOWVBHbHVxZnV0V09yRjJUNERQTGwzTDM4bi1aTzkzNE45RG1mOGl2T0hjMktfQQ?oc=5)
+
+2026-12-15
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSktwU3dLTDRNNmZwUXpVeXJzS0hfcEVvY1Nlc0p5U0lINEZfU3NqTjlWM2t5d2M2cDdWMEVmWFNvTVdlWFZkVGxQMkRQWDc3cllMUjg2T0ZUcGFaNWc4T3BFM1F3WlZweEhIZGtuWERtS3FNRzBueEtQbWEteXJ0d3l3b0JOWVBHbHVxZnV0V09yRjJUNERQTGwzTDM4bi1aTzkzNE45RG1mOGl2T0hjMktfQQ?oc=5)
 
 ---
 

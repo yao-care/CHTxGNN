@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dorzolamidum. 7 vorhergesagte Indikationen."
 permalink: /news/dorzolamidum/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nachrichten zu Dorzolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dorzolamidum?">
-<strong>Dorzolamidum</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Dorzolamidum</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dorzolamidum mit d
 <p><a href="{{ '/drugs/dorzolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (15)
+## Verwandte Nachrichten (18)
+
+### [Echte Storys, die jeder nahe gehen: "Hallo Grüner Star"](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Grüner Star</span>
+
+<span class="news-basis">Bezug: “Grüner Star” → ursprüngliche Indikation</span>
+
+Quelle: [Horizont](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
+
+---
+
+### [Haarausfall im Alter von 24 Jahren](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
+
+---
 
 ### [Absci-Aktie: H.C. Wainwright bekräftigt Kaufempfehlung nach Daten zu Haarausfall-Kandidat ABS-201 - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2s1UmREX1ZoajRXTy12TDVjckVCQjVUSEh0X3g1YW1mWjBwWmZkbDFudTc1WXZVZktNbWZaZ1Z2ZktrblRXTlRhZjBGQldPNXl4a2h6REVXbmtXdHdLa1hNVWRTazVNYmNXTGRFX1ZuRUhUM0VmeUpjVkdqalh0TTRFOW8yWUVGb05YX1EzTEp0Ti1LV1BmT0N0SExHSEJRWFA4NmFJZ0NPXzh5RDFtd3NHdjhGaE9Lc2RvUVpXZEp2WkEtbFVLQjlISFRGcHh2ZERwTnZHZDdiLWNYamw4QnFEVHk?oc=5)
 
@@ -51,13 +71,23 @@ Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi5AFBVV9
 
 ---
 
-### [Absci: BTIG hebt Kursziel nach Studiendaten zu Haarausfall auf 19 US-Dollar an](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS15bGJEbDNhdlFjSHM3Z3VGRXBjaWdad1VNOU1QbVRkUWlkTC1XazJJck4tR3lieFlKOW5qTEtRUGR5RnNTWHRHTVFDSmFHdXNycUp3N21QbmVRVmhPZjBaVFhKWGk1Z0FaNzNncGg0Q1pRQkJ5TnloeThNa3lSd3dfY1lpdmU3X2lHZEx2OV9xVFRiVUYxamUwNDRJU0FGZ3pWNWRNR0g0ekFub1ZYbFhRVDEtNzhWNktJcV8xTWFUY3Rkam10MnhnYzA5dUdh?oc=5)
+### [Absci: BTIG hebt Kursziel nach Studiendaten zu Haarausfall auf 19 US-Dollar an - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS15bGJEbDNhdlFjSHM3Z3VGRXBjaWdad1VNOU1QbVRkUWlkTC1XazJJck4tR3lieFlKOW5qTEtRUGR5RnNTWHRHTVFDSmFHdXNycUp3N21QbmVRVmhPZjBaVFhKWGk1Z0FaNzNncGg0Q1pRQkJ5TnloeThNa3lSd3dfY1lpdmU3X2lHZEx2OV9xVFRiVUYxamUwNDRJU0FGZ3pWNWRNR0g0ekFub1ZYbFhRVDEtNzhWNktJcV8xTWFUY3Rkam10MnhnYzA5dUdh?oc=5)
 
 2026-12-16 <span class="news-indication-tag">Haarausfall</span>
 
 <span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
 
-Quelle: [Investing.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS15bGJEbDNhdlFjSHM3Z3VGRXBjaWdad1VNOU1QbVRkUWlkTC1XazJJck4tR3lieFlKOW5qTEtRUGR5RnNTWHRHTVFDSmFHdXNycUp3N21QbmVRVmhPZjBaVFhKWGk1Z0FaNzNncGg0Q1pRQkJ5TnloeThNa3lSd3dfY1lpdmU3X2lHZEx2OV9xVFRiVUYxamUwNDRJU0FGZ3pWNWRNR0g0ekFub1ZYbFhRVDEtNzhWNktJcV8xTWFUY3Rkam10MnhnYzA5dUdh?oc=5)
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVS15bGJEbDNhdlFjSHM3Z3VGRXBjaWdad1VNOU1QbVRkUWlkTC1XazJJck4tR3lieFlKOW5qTEtRUGR5RnNTWHRHTVFDSmFHdXNycUp3N21QbmVRVmhPZjBaVFhKWGk1Z0FaNzNncGg0Q1pRQkJ5TnloeThNa3lSd3dfY1lpdmU3X2lHZEx2OV9xVFRiVUYxamUwNDRJU0FGZ3pWNWRNR0g0ekFub1ZYbFhRVDEtNzhWNktJcV8xTWFUY3Rkam10MnhnYzA5dUdh?oc=5)
+
+---
+
+### [Glaukom und Demenz: Metaanalyse findet 21 Prozent höheres Risiko - AD HOC NEWS](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSktwU3dLTDRNNmZwUXpVeXJzS0hfcEVvY1Nlc0p5U0lINEZfU3NqTjlWM2t5d2M2cDdWMEVmWFNvTVdlWFZkVGxQMkRQWDc3cllMUjg2T0ZUcGFaNWc4T3BFM1F3WlZweEhIZGtuWERtS3FNRzBueEtQbWEteXJ0d3l3b0JOWVBHbHVxZnV0V09yRjJUNERQTGwzTDM4bi1aTzkzNE45RG1mOGl2T0hjMktfQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Demenz</span> <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSktwU3dLTDRNNmZwUXpVeXJzS0hfcEVvY1Nlc0p5U0lINEZfU3NqTjlWM2t5d2M2cDdWMEVmWFNvTVdlWFZkVGxQMkRQWDc3cllMUjg2T0ZUcGFaNWc4T3BFM1F3WlZweEhIZGtuWERtS3FNRzBueEtQbWEteXJ0d3l3b0JOWVBHbHVxZnV0V09yRjJUNERQTGwzTDM4bi1aTzkzNE45RG1mOGl2T0hjMktfQQ?oc=5)
 
 ---
 

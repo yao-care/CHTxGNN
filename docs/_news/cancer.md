@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Krebs (cancer)"
+title: "Nachrichten zu Onkologie (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Krebs (cancer). 50 Beiträge, 17 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Onkologie (cancer). 50 Beiträge, 17 verwandte Arzneimittel."
 permalink: /news/cancer/
 last_modified_at: 2026-12-18
 ---
 
-# Nachrichten zu Krebs (cancer)
+# Nachrichten zu Onkologie (cancer)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Krebs (cancer)?">
-<strong>Krebs (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Onkologie (cancer)?">
+<strong>Onkologie (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,14 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und list
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
+
+2026-12-18
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
+
+---
 
 ### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
 
@@ -434,14 +442,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03N
 2026-12-04
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMidEFVX3lxTE04RDdOWWtZblZmNnpQNHQ0Q2R3MTctM1JwUkZkZjlXTnpMZTNMQkd5aDIwNkN2STJpY0FiaHNSRGtPX0FBeXdZeFRLWWtuYno0bVJHcHBDLU9hVGtrcy13em56ZHRwbVg3VGY0MExwNzdRa3hH?oc=5)
-
----
-
-### [Krebs-Doku: Prinzessin Kate spricht über Krankheit und Familie](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXhGMFJhb3VlUHhYQ2RlODJNd2o3SDMweHAtTklVYk5pX2xuMVBZM0RfU1VSNy1KZ21TVGowVHcyT1pyTFZteXpSUTZQSDM2TWZ2VHhRb2xYc1MwbExRcFBpZ2FQR2RGOU1XMnhvRzJNcXpacGwxaUw5eEZiZVdsbmEtZzR3SlJ6Yjk2UDhQMzBhZw?oc=5)
-
-2026-12-04
-
-Quelle: [VOL.AT](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXhGMFJhb3VlUHhYQ2RlODJNd2o3SDMweHAtTklVYk5pX2xuMVBZM0RfU1VSNy1KZ21TVGowVHcyT1pyTFZteXpSUTZQSDM2TWZ2VHhRb2xYc1MwbExRcFBpZ2FQR2RGOU1XMnhvRzJNcXpacGwxaUw5eEZiZVdsbmEtZzR3SlJ6Yjk2UDhQMzBhZw?oc=5)
 
 ---
 
