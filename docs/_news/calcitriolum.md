@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Calcitriolum. 5 vorhergesagte Indikationen."
 permalink: /news/calcitriolum/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Calcitriolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Calcitriolum?">
-<strong>Calcitriolum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Calcitriolum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Calcitriolum mit d
 <p><a href="{{ '/drugs/calcitriolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Verdacht auf Vitamin-D-Mangel: Warum Sie schnell handeln sollten](https://news.google.com/rss/articles/CBMihwFBVV95cUxORWkzaGtmcEw0RWRFaThkX29GbVQ1cEZjSUhmRkVlaHNvdlpkMDJrNWJVODV3Z09wQ0MtVGp2SFFhc2xlWFlOOC1TQmV4Qjh5MDNrN2c4UllYRTdLQTk0a3U5d2ZycnR5VExObEE2VWU2ZmNsSXl5ZVRDdEZFcXlJM1pLeE9XRFE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Vitamin-D-Mangel</span>
+
+<span class="news-basis">Bezug: “Vitamin-D-Mangel” → vorhergesagte Indikation „Obsoletes Vitamin-D-Mangel-Syndrom (obsolete vitamin D deficiency)“ (L5)</span>
+
+Quelle: [ZDFheute](https://news.google.com/rss/articles/CBMihwFBVV95cUxORWkzaGtmcEw0RWRFaThkX29GbVQ1cEZjSUhmRkVlaHNvdlpkMDJrNWJVODV3Z09wQ0MtVGp2SFFhc2xlWFlOOC1TQmV4Qjh5MDNrN2c4UllYRTdLQTk0a3U5d2ZycnR5VExObEE2VWU2ZmNsSXl5ZVRDdEZFcXlJM1pLeE9XRFE?oc=5)
+
+---
 
 ### [Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5)
 
