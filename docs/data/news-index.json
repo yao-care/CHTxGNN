@@ -1,27 +1,152 @@
 {
-  "generated": "2026-12-19T14:37:59.726947+00:00",
+  "generated": "2026-12-19T18:50:49.498446+00:00",
   "count": 387,
   "news": [
     {
-      "id": "692776f9551c",
-      "title": "HAYA Therapeutics schließt Teil 1 der Phase-1-Studie mit HTX-001 mit günstigem Sicherheitsprofil ab und verabreicht dem ersten Patienten mit nicht-obstruktiver hypertropher Kardiomyopathie (nHCM) die erste Dosis - Business Wire",
-      "published": "2026-12-16T15:19:00+00:00",
+      "id": "54237ec74813",
+      "title": "Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln",
+      "published": "2026-12-17T14:05:01+00:00",
       "sources": [
         {
-          "name": "Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lUW1oa0V1eFh5aHJzNjkyU0ZRRExEOFJkRkpCVElBY3pwWTVMRzN3SU4yUkk3YWR5OUV2RXdza3FvV2tzTmd2bF9ySGlGdHhjSHhiSDY5enppS0g4WWRMM0pyaEZ3akk?oc=5"
+          "name": "TAG24",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNWRnTFNjSWNGSUF2N0VINjNac3V3U2k5OFBfcVR2SmlhSWU3TGxzNnRlQjE3QzFWRW82Yl9NNDl6MVBTQXJFQW9tUE5TMmpQdWRxRjBOaU5kS2tzMzViTnlPQUpLYXA1c3hVLTZVOXhIMTNKS2NPMFk2d0pkVkZVVWFWUGJtT1U5aW4taUI3bTZ0VDNRZ2kxTVFrdGdKVE1Gc2FWUFlFMG5KczRPX0dldjdPRXYzQVpTc0dV?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "Kardiomyopathie",
+          "name": "sequela of covid-19",
+          "keyword": "Long-Covid",
           "related_drugs": [
             {
-              "slug": "acetazolamidum",
-              "name": "Acetazolamidum",
-              "url": "/drugs/acetazolamidum/"
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a26241e75624",
+      "title": "Verizon Communications-Aktie: FCC billigt POTS-Abschaltung - AD HOC NEWS",
+      "published": "2026-12-16T12:59:49+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONTcwYWExbWE1WEY3UEdYd3U5Nmp1a09WbENjWEl6V2JNNklFZWdvUURldThqaGZLOXF1LWJST0FqYUF1T0xZcEI4LXNFNzJEVnZYU3ZlV05COVkzTjlVZWVGZlZua3FKY2VXT0dtYkVMN3M1aHFySWdQWmFBcUs3YXNHaEVFLVRFdnZxdk5qUXlOTzJvd2g1clBYdi1BUzVGVzhONHJGNjR1d0Zyd0lISHZtd1hOWXZrUU9hXw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "dexmethylphenidatum",
+              "name": "Dexmethylphenidatum",
+              "url": "/drugs/dexmethylphenidatum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "191e46f7e4b8",
+      "title": "Gekippte Long-Covid-Ambulanz im AKH nun doch genehmigt",
+      "published": "2026-12-16T11:56:25+00:00",
+      "sources": [
+        {
+          "name": "DiePresse.com",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkRTdkFFUl8xRjF0Y1dlSW5GLTFKT1lKTTl0OU4zZVFRLWYtSjNkN0Jma2tSZE0zczBRazRZaVBObFE2dVI4QmgwalN6WFR3djg4V3lUMlpWTWFrcUF2TDMxM3ljelQ5SUM4YVUxd01LaEF5R1NaSFFaN2lGZzBUTEQxbVhadWo3bnBKRUJuazFPQ2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1cf77d531a3",
+      "title": "Sie bekam ihre ADHS-Diagnose mit 61 Jahren: „Ich dachte, ich werde dement“",
+      "published": "2026-12-16T10:56:00+00:00",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNelBfQ3ctU0RsVGdSMEdJeFFrNVVvVXB4bHdoUENDYnp4cjdzb0RqZlhiM2huQWRVaVdNZUhmcld2dDNBMXptZ0VKbkNqNDRPanNnbmFiQ3pKYWt5c1FGT2pYbnhrSmxmekNSWnY1eEhrUTVlWmZWWkpXY3FmZGRmM1MtSmcwWnZwUzBlTXJDeG11cHpZbWhtNlpNUlVEY0RqTDFodXlsU0FTdFprSGQ1UA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -97,6 +222,211 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cf908275135",
+      "title": "Long-Covid-Ambulanz in neuer Form bewilligt",
+      "published": "2026-12-16T08:41:25+00:00",
+      "sources": [
+        {
+          "name": "wien.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NcDJXdVVqb0pXOVozRzZlZmFKeDR2RkY4Q0NDMkpCMWlhLU0tSVBDOGJqUXlidFR2SU54QkczaGN3TGtHbW1DMVNRSG0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3888a13cad3",
+      "title": "Post-Covid: Daniela Frühauf kämpfte sich zu neuer Belastbarkeit zurück",
+      "published": "2026-12-16T08:30:00+00:00",
+      "sources": [
+        {
+          "name": "Mittelhessen",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnFCMUdTUndTMmVLcFZYMHZjeDU1MVhQU0FKU3lBbnczTGFnM3N6b3phdjRNS2dMbmdLUGFZcnVPX21WT082c041MEZ0blBPeGE5a1o2aG5USmJ1RmV1cHl3ekhzazlkZDlCUFFJaWgtRDJCc2FBd09RXzBDRHR4aGh5X0ZiNHlITV9VNVJvYXYzWGhndGJpeWlHNTNCYnNhMmc5WUNLVDZKUzVNVXJGOVBGYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Post-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da031c1cde70",
+      "title": "AKH-Psychiatrie: Gekippte Long-Covid-Ambulanz in neuer Form - Kleine Zeitung",
+      "published": "2026-12-15T19:06:00+00:00",
+      "sources": [
+        {
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzl3Ym9SVWlHYXhUeFlIOGFwVFBVTnN0cGkzUUNCclJ6eWVqYV9LRl8xUFYtQnRKTmNxcFZhbUJEZFROSnBjazdxOGY5R18yUnFPNzRaQ0hSelNva0pUSW1lYlVpS2VnRXJZbHV5LTBvc05fUWVRWC03akN5MDltNTQ2Q1ZOc0daUXpzeDY2QUZBTEZUNXNjNGp0b2stNjRHZE4wclhkSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc78041abde2",
+      "title": "Daniel Negreanu’s WSOP Paradise Vlog 2026: Bomb Pots, Player of the Year & more Kabrhel! (Day 12)",
+      "published": "2026-12-14T17:34:35+00:00",
+      "sources": [
+        {
+          "name": "Pokerexklusiv",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQk9fajFhY1RCMnVHb2MwejlXd0tBczZHYWNfTGo4cU9uX1YyUF9mMDRmT3ZUYnozZzlhVFZwWE83bmVDUmFPNUE1OU1Ga2dpNDBYODU4Z000c1RIeXNjWTBiM0luNUoyaGZPaHVhQ01lNjhTRGJyQjRuT095UlZBM2l2TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "dexmethylphenidatum",
+              "name": "Dexmethylphenidatum",
+              "url": "/drugs/dexmethylphenidatum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T11:48:55+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "692776f9551c",
+      "title": "HAYA Therapeutics schließt Teil 1 der Phase-1-Studie mit HTX-001 mit günstigem Sicherheitsprofil ab und verabreicht dem ersten Patienten mit nicht-obstruktiver hypertropher Kardiomyopathie (nHCM) die erste Dosis - Business Wire",
+      "published": "2026-12-16T15:19:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lUW1oa0V1eFh5aHJzNjkyU0ZRRExEOFJkRkpCVElBY3pwWTVMRzN3SU4yUkk3YWR5OUV2RXdza3FvV2tzTmd2bF9ySGlGdHhjSHhiSDY5enppS0g4WWRMM0pyaEZ3akk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "Kardiomyopathie",
+          "related_drugs": [
+            {
+              "slug": "acetazolamidum",
+              "name": "Acetazolamidum",
+              "url": "/drugs/acetazolamidum/"
             }
           ]
         }
@@ -267,61 +597,6 @@
               "slug": "telbivudinum",
               "name": "Telbivudinum",
               "url": "/drugs/telbivudinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T11:48:55+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -2338,66 +2613,6 @@
       ]
     },
     {
-      "id": "54237ec74813",
-      "title": "Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln",
-      "published": "2026-12-17T14:05:01+00:00",
-      "sources": [
-        {
-          "name": "TAG24",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNWRnTFNjSWNGSUF2N0VINjNac3V3U2k5OFBfcVR2SmlhSWU3TGxzNnRlQjE3QzFWRW82Yl9NNDl6MVBTQXJFQW9tUE5TMmpQdWRxRjBOaU5kS2tzMzViTnlPQUpLYXA1c3hVLTZVOXhIMTNKS2NPMFk2d0pkVkZVVWFWUGJtT1U5aW4taUI3bTZ0VDNRZ2kxTVFrdGdKVE1Gc2FWUFlFMG5KczRPX0dldjdPRXYzQVpTc0dV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long-Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "191e46f7e4b8",
-      "title": "Gekippte Long-Covid-Ambulanz im AKH nun doch genehmigt",
-      "published": "2026-12-16T11:56:25+00:00",
-      "sources": [
-        {
-          "name": "DiePresse.com",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkRTdkFFUl8xRjF0Y1dlSW5GLTFKT1lKTTl0OU4zZVFRLWYtSjNkN0Jma2tSZE0zczBRazRZaVBObFE2dVI4QmgwalN6WFR3djg4V3lUMlpWTWFrcUF2TDMxM3ljelQ5SUM4YVUxd01LaEF5R1NaSFFaN2lGZzBUTEQxbVhadWo3bnBKRUJuazFPQ2s?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long-Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6eaa505ff3a2",
       "title": "AKH-Psychiatrie: Gekippte Long-Covid-Ambulanz in neuer Form - NÖN.at - Niederösterreichische Nachrichten",
       "published": "2026-12-16T11:18:00+00:00",
@@ -2405,151 +2620,6 @@
         {
           "name": "NÖN.at - Niederösterreichische Nachrichten",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSFNKWllGS0IxTUZ0SWt6cTZ6aEpFbk9LZ0w3V1ZpYW5UT0x4SUpGRjIxWldseGdTcWNkYnVtUE41cnNNQ29QY1dBd0hYLXNYU0dOSEdCczJrWEFxdW82RUFFYkZ0bzJjSGFnZDBxS3hCVEtNa3E0TXZQa0gyNDcxTzBFSF85YTIzYmR2Tm1DdndGOWZvVjduc3pfRk5WXzJ4Rk9NR2xBNmFDUjA4bEJzTEdqWXg1SDFoTG1lejhTVFM2bWRTM3p4UGRJUDhweThE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long-Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d1cf77d531a3",
-      "title": "Sie bekam ihre ADHS-Diagnose mit 61 Jahren: „Ich dachte, ich werde dement“",
-      "published": "2026-12-16T10:56:00+00:00",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNelBfQ3ctU0RsVGdSMEdJeFFrNVVvVXB4bHdoUENDYnp4cjdzb0RqZlhiM2huQWRVaVdNZUhmcld2dDNBMXptZ0VKbkNqNDRPanNnbmFiQ3pKYWt5c1FGT2pYbnhrSmxmekNSWnY1eEhrUTVlWmZWWkpXY3FmZGRmM1MtSmcwWnZwUzBlTXJDeG11cHpZbWhtNlpNUlVEY0RqTDFodXlsU0FTdFprSGQ1UA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0cf908275135",
-      "title": "Long-Covid-Ambulanz in neuer Form bewilligt",
-      "published": "2026-12-16T08:41:25+00:00",
-      "sources": [
-        {
-          "name": "wien.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NcDJXdVVqb0pXOVozRzZlZmFKeDR2RkY4Q0NDMkpCMWlhLU0tSVBDOGJqUXlidFR2SU54QkczaGN3TGtHbW1DMVNRSG0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long-Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f3888a13cad3",
-      "title": "Post-Covid: Daniela Frühauf kämpfte sich zu neuer Belastbarkeit zurück",
-      "published": "2026-12-16T08:30:00+00:00",
-      "sources": [
-        {
-          "name": "Mittelhessen",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSnFCMUdTUndTMmVLcFZYMHZjeDU1MVhQU0FKU3lBbnczTGFnM3N6b3phdjRNS2dMbmdLUGFZcnVPX21WT082c041MEZ0blBPeGE5a1o2aG5USmJ1RmV1cHl3ekhzazlkZDlCUFFJaWgtRDJCc2FBd09RXzBDRHR4aGh5X0ZiNHlITV9VNVJvYXYzWGhndGJpeWlHNTNCYnNhMmc5WUNLVDZKUzVNVXJGOVBGYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Post-Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "da031c1cde70",
-      "title": "AKH-Psychiatrie: Gekippte Long-Covid-Ambulanz in neuer Form - Kleine Zeitung",
-      "published": "2026-12-15T19:06:00+00:00",
-      "sources": [
-        {
-          "name": "Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzl3Ym9SVWlHYXhUeFlIOGFwVFBVTnN0cGkzUUNCclJ6eWVqYV9LRl8xUFYtQnRKTmNxcFZhbUJEZFROSnBjazdxOGY5R18yUnFPNzRaQ0hSelNva0pUSW1lYlVpS2VnRXJZbHV5LTBvc05fUWVRWC03akN5MDltNTQ2Q1ZOc0daUXpzeDY2QUZBTEZUNXNjNGp0b2stNjRHZE4wclhkSQ?oc=5"
         }
       ],
       "keywords": [
@@ -5944,36 +6014,6 @@
       ]
     },
     {
-      "id": "7ae89a0f9ebe",
-      "title": "Chlordioxid bei Long Covid — gefährlich statt echte Therapie",
-      "published": "2026-12-14T05:33:58+00:00",
-      "sources": [
-        {
-          "name": "Quarks",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpR3hMQkJQYTZrVUhSdk1HNC1DNmxwQ2Z6YW9PMDF6THlHUnotZ0x0dnJKS0tZWkFwZHh1TmpVT1FCTGdrTkZWOXlNeURQb1F4ZjB2ZWpTOGdXeDlYYjk1MWplYktzVl81NE55Vg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "03c4c019ac20",
       "title": "Das Geheimnis von hartnäckigem, wiederkehrendem Ekzem und Psoriasis entschlüsseln.",
       "published": "2026-12-10T08:00:00+00:00",
@@ -6748,41 +6788,6 @@
               "slug": "vandetanibum",
               "name": "Vandetanibum",
               "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bc78041abde2",
-      "title": "Daniel Negreanu’s WSOP Paradise Vlog 2026: Bomb Pots, Player of the Year & more Kabrhel! (Day 12)",
-      "published": "2026-12-14T17:34:35+00:00",
-      "sources": [
-        {
-          "name": "Pokerexklusiv",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQk9fajFhY1RCMnVHb2MwejlXd0tBczZHYWNfTGo4cU9uX1YyUF9mMDRmT3ZUYnozZzlhVFZwWE83bmVDUmFPNUE1OU1Ga2dpNDBYODU4Z000c1RIeXNjWTBiM0luNUoyaGZPaHVhQ01lNjhTRGJyQjRuT095UlZBM2l2TQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
-          "related_drugs": [
-            {
-              "slug": "dexmethylphenidatum",
-              "name": "Dexmethylphenidatum",
-              "url": "/drugs/dexmethylphenidatum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            },
-            {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
             }
           ]
         }
