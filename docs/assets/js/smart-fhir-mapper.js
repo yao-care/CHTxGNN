@@ -69,6 +69,96 @@
     ['DEXTROSE', 'GLUCOSE']
   ];
 
+  // --- Swissmedic 的品項用拉丁文藥名（Simvastatinum、Metoprololi tartras、Acidum
+  // ascorbicum），EHR 送來的是國際通用名（simvastatin、metoprolol）。以下只把索引裡的
+  // 拉丁名還原成國際寫法當作額外查詢鍵；查詢字本身不做拉丁化。還原後若兩個藥得到同一個
+  // 鍵（例如同一成分的兩種鹽），lookupKey 會因為一鍵對到兩筆而判定查無，不會配錯藥。
+  const LATIN_MODIFIERS = new Set([
+    'ANHYDRICUM', 'ANHYDRICUS', 'MONOHYDRICUM', 'MONOHYDRICUS',
+    'DIHYDRICUM', 'DIHYDRICUS', 'TRIHYDRICUM', 'TRIHYDRICUS',
+    'HEMIHYDRICUM', 'HEMIHYDRICUS', 'HEMIHEPTAHYDRICUM',
+    'HYDRICUM', 'HYDRICUS', 'ADNR'
+  ]);
+  const LATIN_SALTS = new Set([
+    'HYDROCHLORIDUM', 'DIHYDROCHLORIDUM', 'HYDROBROMIDUM', 'BROMIDUM',
+    'CHLORIDUM', 'IODIDUM', 'SULFAS', 'HYDROGENOSULFAS', 'TARTRAS',
+    'HYDROGENOTARTRAS', 'SUCCINAS', 'MALEAS', 'FUMARAS', 'MESILAS',
+    'BESILAS', 'CITRAS', 'PHOSPHAS', 'DIHYDROGENOPHOSPHAS', 'ACETAS',
+    'NITRAS', 'LACTAS', 'GLUCONAS', 'STEARAS', 'THIOCYANAS', 'EMBONAS',
+    'PAMOAS', 'VALERAS', 'PROPIONAS', 'DIPROPIONAS', 'FUROAS',
+    'XINAFOAS', 'TOSILAS', 'MALAS', 'OROTAS', 'ASPARTAS', 'GLUTAMAS',
+    'NATRICUM', 'KALICUM', 'CALCICUM', 'MAGNESICUM', 'ZINCICUM'
+  ]);
+
+  // 單字的拉丁字尾：Simvastatinum→SIMVASTATIN、Acetazolamidum→ACETAZOLAMIDE。
+  // 兩種寫法都當候選，交給索引決定哪一個存在。
+  function deLatinWord(word) {
+    const out = [];
+    if (word.length > 4 && word.endsWith('UM')) {
+      const stem = word.slice(0, -2);
+      out.push(stem);
+      out.push(stem + 'E');
+    }
+    return out;
+  }
+
+  // 由索引裡的拉丁名產生國際寫法的候選鍵。
+  function latinKeys(key) {
+    const out = [];
+    const add = k => { if (k && k !== key && !out.includes(k)) out.push(k); };
+    let tokens = key.split(' ').filter(Boolean);
+    if (!tokens.length) return out;
+
+    // 結尾的水合物修飾語、鹽類字（可能連著好幾個）。-as 結尾的屬格鹽類字
+    // （pivalas、orotas…）只在前一個字是屬格 -i 時才認，避免誤砍藥名本身。
+    const isSalt = (tok, prev) =>
+      LATIN_SALTS.has(tok) ||
+      (/^[A-Z]{5,}AS$/.test(tok) && !!prev && prev.endsWith('I'));
+    let hadSalt = false;
+    for (;;) {
+      const last = tokens[tokens.length - 1];
+      const prev = tokens[tokens.length - 2];
+      if (tokens.length > 1 && LATIN_MODIFIERS.has(last)) { tokens = tokens.slice(0, -1); continue; }
+      if (tokens.length > 1 && isSalt(last, prev)) { tokens = tokens.slice(0, -1); hadSalt = true; continue; }
+      break;
+    }
+
+    // Acidum ascorbicum -> ASCORBIC ACID
+    if (tokens[0] === 'ACIDUM' && tokens.length > 1) {
+      const adj = tokens[1];
+      if (adj.endsWith('UM')) add(adj.slice(0, -2) + ' ACID');
+      return out;
+    }
+
+    // 屬格字尾 -i（Metoprololi tartras -> METOPROLOL），只在確實去掉鹽類字時才還原
+    let lastIdx = tokens.length - 1;
+    let genitive = false;
+    if (hadSalt) {
+      const head = tokens[lastIdx];
+      if (head.length > 5 && head.endsWith('I')) {
+        tokens = tokens.slice(0, lastIdx).concat(head.slice(0, -1));
+        genitive = true;
+      }
+      add(tokens.join(' '));
+    }
+
+    // 每個字都還原拉丁字尾（Insulinum glarginum -> INSULIN GLARGINE），
+    // 字數多時只處理最後一個字，避免候選爆量
+    const variants = tokens.map(t => [t].concat(deLatinWord(t)));
+    // 去掉屬格 -i 之後的字尾可能還少一個 e（Econazoli nitras -> ECONAZOLE）
+    if (genitive) variants[lastIdx].push(tokens[lastIdx] + 'E');
+    if (tokens.length <= 3) {
+      const build = (i, acc) => {
+        if (i === variants.length) { add(acc.join(' ')); return; }
+        for (const v of variants[i]) build(i + 1, acc.concat(v));
+      };
+      build(0, []);
+    } else {
+      for (const v of variants[lastIdx]) add(tokens.slice(0, lastIdx).concat(v).join(' '));
+    }
+    return out;
+  }
+
   // Counter-ion words: a name is never reduced to one of these alone
   // (e.g. "POTASSIUM CITRATE" must not become "POTASSIUM").
   const SALT_WORDS = new Set(SALT_SUFFIXES.map(s => s.trim()));
@@ -190,6 +280,11 @@
         const key = baseKey(drug.name);
         put(this.primaryIndex, key, drug);
         for (const k of derivedKeys(key)) put(this.derivedIndex, k, drug);
+        // 拉丁名還原成國際寫法（含鹽類去除後的再一次還原）
+        for (const k of latinKeys(key)) {
+          put(this.derivedIndex, k, drug);
+          for (const k2 of derivedKeys(k)) put(this.derivedIndex, k2, drug);
+        }
         for (const brand of (drug.brands || [])) put(this.brandIndex, baseKey(brand), drug);
       }
 
