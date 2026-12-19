@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ropinirolum. 10 vorhergesagte Indikationen."
 permalink: /news/ropinirolum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Ropinirolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ropinirolum?">
-<strong>Ropinirolum</strong> hat derzeit <strong>32 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Ropinirolum</strong> hat derzeit <strong>33 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ropinirolum mit de
 <p><a href="{{ '/drugs/ropinirolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (32)
+## Verwandte Nachrichten (33)
+
+### [Die Schizophrenie des Interventionisten Howard Lutnick](https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schizophrenie</span>
+
+<span class="news-basis">Bezug: “Schizophrenie” → vorhergesagte Indikation „schizophrenia“ (L5)</span>
+
+Quelle: [Börsen-Zeitung](https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5)
+
+---
 
 ### [Marie Nasemann erhält erst mit 34 Jahren ihre ADHS-Diagnose](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHh1MnZUTHBmVzFya1RzZmp3WE4yVVFpckJZc2RNZkZFVF9WUWFpOTM3Nms1TFJjaGtlUkQyb2Y3REhsaXZPUlBkQlRNQ0ItNTBmX1c1SUVQYnZPdEc3RlVuMFlzaGNaeFdxbkhlSnplTEFxRk9lM2JtTnhMWXFsTVh3dU5QUnpRb2xMRC1ETlpxR0JLaXVxckFqdERmeGVhMFRpbGZfNnJzY0U?oc=5)
 

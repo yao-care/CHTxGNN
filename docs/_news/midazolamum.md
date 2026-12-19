@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Midazolamum. 1 vorhergesagte Indikationen."
 permalink: /news/midazolamum/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Midazolamum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Midazolamum?">
-<strong>Midazolamum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Midazolamum</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,67 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Midazolamum mit de
 <p><a href="{{ '/drugs/midazolamum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (12)
+
+### [Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe](https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1JsZ2pyNXZubm4tX3BmaHNyM25ibkduWS1POFFzRHVGSVl4RXJobDhIWU51RTRkSHN3YWFjM2hPbFdLbmZPUVg2WGt4N0hibEJrNjBsS2xzY3lzeDhXM2ZEcDBETWtwUXhZb1FIR3V0R0JlckYxQWNna2JWdlZUNUl5WTVKRFlaQTg4azh1SWxWU3hlUTBOT3lwWjZXWWtmeWJaVVNUcXZyRkdUZk84bzhJVWp6U2RBZVQ1TzRR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L3)</span>
+
+Quelle: [Newsflash24](https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1JsZ2pyNXZubm4tX3BmaHNyM25ibkduWS1POFFzRHVGSVl4RXJobDhIWU51RTRkSHN3YWFjM2hPbFdLbmZPUVg2WGt4N0hibEJrNjBsS2xzY3lzeDhXM2ZEcDBETWtwUXhZb1FIR3V0R0JlckYxQWNna2JWdlZUNUl5WTVKRFlaQTg4azh1SWxWU3hlUTBOT3lwWjZXWWtmeWJaVVNUcXZyRkdUZk84bzhJVWp6U2RBZVQ1TzRR?oc=5)
+
+---
+
+### [Sechs Tipps gegen Müdigkeit und Schlafstörungen in der Weihnachtszeit - Gazeta Express](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZExpcFJCd2VSN2V2b0NFUVl4c1BzZHRtWXJpemJfTTBkd0c5NzZSdTF4TXFXeE83RUpKb0dUaUJQSHFGLUlYaWVvdnNicXlFX2lLWV9BcWVJV2xHckNLb0Fkc2NpckplWERiWXUzcVJGWXJKMzNmR0dELTNYbzctVnByQmU4d2w0MHc3MWFWT3V6aFFUbXRZaVZRQ2ZTRVRzNm13ZGhjdkhpVkxqOTBlVXM2SWlaVUFrU1pjM1BjZ1lIeGc0UkU2bg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L3)</span>
+
+Quelle: [Gazeta Express](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZExpcFJCd2VSN2V2b0NFUVl4c1BzZHRtWXJpemJfTTBkd0c5NzZSdTF4TXFXeE83RUpKb0dUaUJQSHFGLUlYaWVvdnNicXlFX2lLWV9BcWVJV2xHckNLb0Fkc2NpckplWERiWXUzcVJGWXJKMzNmR0dELTNYbzctVnByQmU4d2w0MHc3MWFWT3V6aFFUbXRZaVZRQ2ZTRVRzNm13ZGhjdkhpVkxqOTBlVXM2SWlaVUFrU1pjM1BjZ1lIeGc0UkU2bg?oc=5)
+
+---
+
+### [Schlafstörungen bei anhaltenden verletzungsbedingten Schmerzen - Biermann Medizin](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGFGbXk4OWJ5d3M4eEFIRDcxZm4wc1RpWUZWYUc3al9qa2dYRG14SGYyakIydmhUSDNTRXp6YWdqdkl1NmwwVXczX0cxV0RlSWVHdFdBdjMyLUg1UzZHR0FVNnBSSTlEcE94T19rQVcybEZXbTc4eUk0aUVoNEtueVN1MDhQb2hzSkRONGExY0hsU1RLYnZr?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L3)</span>
+
+Quelle: [Biermann Medizin](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGFGbXk4OWJ5d3M4eEFIRDcxZm4wc1RpWUZWYUc3al9qa2dYRG14SGYyakIydmhUSDNTRXp6YWdqdkl1NmwwVXczX0cxV0RlSWVHdFdBdjMyLUg1UzZHR0FVNnBSSTlEcE94T19rQVcybEZXbTc4eUk0aUVoNEtueVN1MDhQb2hzSkRONGExY0hsU1RLYnZr?oc=5)
+
+---
+
+### [Schlafstörungen - Quälende Nächte: Wenn Schlaf zur Belastung wird - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WZnhOMnFJQmtCWDFCSGFiOE1MclFoQ3N1OTh0WFdhT3MyM1RFdVMzb3FScVJxT2hhVWd6b0FTNW5HZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L3)</span>
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WZnhOMnFJQmtCWDFCSGFiOE1MclFoQ3N1OTh0WFdhT3MyM1RFdVMzb3FScVJxT2hhVWd6b0FTNW5HZw?oc=5)
+
+---
+
+### [Schlafgesundheit - Fast 40 Prozent der Menschen in der zweiten Lebenshälfte berichten von Schlafstörungen](https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnZ1WlNRenlyS3hqOTJTY212S2tJR2RjdmJTNDNtZjNVNlpZd2dZRk45MXdDeVBvTW9SZEVzWkZDM1JaQUp1Q09NeVlqRVB2MC1VZ1YzZUZjWklyeUZxWm9XdDFWVFh3MnZ4U0FIMmtfYnRUdmZsMHpTNVNxNnBUV01XUmZTRkgzSDZ0a1ZmWU94NXhBYVJuYUN2eEJwMnlBNXl6TU5WR2dRLVF6MHR0eV9mQ2w1LUVsSWdCdTVKYTJLelBXUWx3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L3)</span>
+
+Quelle: [Deutschlandfunk](https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnZ1WlNRenlyS3hqOTJTY212S2tJR2RjdmJTNDNtZjNVNlpZd2dZRk45MXdDeVBvTW9SZEVzWkZDM1JaQUp1Q09NeVlqRVB2MC1VZ1YzZUZjWklyeUZxWm9XdDFWVFh3MnZ4U0FIMmtfYnRUdmZsMHpTNVNxNnBUV01XUmZTRkgzSDZ0a1ZmWU94NXhBYVJuYUN2eEJwMnlBNXl6TU5WR2dRLVF6MHR0eV9mQ2w1LUVsSWdCdTVKYTJLelBXUWx3?oc=5)
+
+---
+
+### [Schlafstörungen: TCM-Präparat als Alternative zu Schlafmitteln](https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXEyY3FVajd2czc3enBsdVM3TWo3TUNZREw5QXJYRFBTa2ZaZi1KSmRPVGZBWWVKTDRKdUI1NDl4ZGFRaDhCZUtyTUFoVVp0N3RUWlB5aUZ5OWItSmJuenZZNGhDOTBPQjFUamtVZWtjcWlqTGdWbTRtWm05d2dUZGNhcXZLTVhrSUlFYjBvanhleTBKM0g1S3g5Z25KMkZOYV9WNV9xVE5HTms5UlNsZC1TNXlEbjQzNnpuQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L3)</span>
+
+Quelle: [Heilpraxis](https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXEyY3FVajd2czc3enBsdVM3TWo3TUNZREw5QXJYRFBTa2ZaZi1KSmRPVGZBWWVKTDRKdUI1NDl4ZGFRaDhCZUtyTUFoVVp0N3RUWlB5aUZ5OWItSmJuenZZNGhDOTBPQjFUamtVZWtjcWlqTGdWbTRtWm05d2dUZGNhcXZLTVhrSUlFYjBvanhleTBKM0g1S3g5Z25KMkZOYV9WNV9xVE5HTms5UlNsZC1TNXlEbjQzNnpuQQ?oc=5)
+
+---
 
 ### [Schlafstörungen im Ostalbkreis: Darum ist Beratung so wichtig - Schwäbische Post](https://news.google.com/rss/articles/CBMixgFBVV95cUxOblFla0Z0bmtMMFVzbU5sZjVkN1hrMkZocUR3MnhhQlktQS1ueFJHcjQzbFlvQms1bGEtd2VwMF9UQTVQQVlvbnBIeWR1d3lkQkk0TVZVaEhBVnExUDIzaTJuQXBuSTF6cXdPU1NraFBpOVBVU1pyTmZGNjRqaE1xRHl4ZFFFMHhXaU5mTHpmREJPU1h3Q1RKZEgzSkpUY1RtekdxbERXZFV5X0hoeEtFbm8ySWVxNFU3SE9Lc3AwMXBQT2JzX3c?oc=5)
 
