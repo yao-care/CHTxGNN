@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pitolisantum?">
-<strong>Pitolisantum</strong> hat derzeit <strong>40 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Pitolisantum</strong> hat derzeit <strong>43 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pitolisantum mit d
 <p><a href="{{ '/drugs/pitolisantum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (40)
+## Verwandte Nachrichten (43)
+
+### [„Dann etikettieren wir ihn mit ADHS, weil er nicht leisten kann, was wir von ihm verlangen“](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjBzNURjWWxaNFlPTVBCSmNUc2hzeENJcnBGbjMtbVpLQUg1SGhYTWVPZWp4N1M4RWFtWFlmcm9SV2s2SVg5VDJRWEFyaFRTUjdCaFZaT3doS2VJSWI2ZG5GeUFNNVJIUTVVXzNPcUJZYUQwcjVBdGUtaGxuSUlzdkRFMWpiZHZTdjBEOFNJMXRESkxndUZ0MUkxZ21XTTc1VWtLaktPTDI1Yk1iMzFKcmttRGhjMEtEQXB3NmdMSGFUUUpOQnBEU2pzYTVqOUtUaWhVekNqWkZOSGlOakZEa1RDUTNGQ3E3dXVaUHVOcTl1ZmFONkIwd2NEZlVFZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [WELT](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjBzNURjWWxaNFlPTVBCSmNUc2hzeENJcnBGbjMtbVpLQUg1SGhYTWVPZWp4N1M4RWFtWFlmcm9SV2s2SVg5VDJRWEFyaFRTUjdCaFZaT3doS2VJSWI2ZG5GeUFNNVJIUTVVXzNPcUJZYUQwcjVBdGUtaGxuSUlzdkRFMWpiZHZTdjBEOFNJMXRESkxndUZ0MUkxZ21XTTc1VWtLaktPTDI1Yk1iMzFKcmttRGhjMEtEQXB3NmdMSGFUUUpOQnBEU2pzYTVqOUtUaWhVekNqWkZOSGlOakZEa1RDUTNGQ3E3dXVaUHVOcTl1ZmFONkIwd2NEZlVFZw?oc=5)
+
+---
+
+### [ADHS als "Superpower"? Darum rudert Ex-GNTM-Kandidatin Marie Nasemann bei dieser Aussage zurück](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnR2TFc2S3dsdkczY1JOMkdXMUkwWG5ZZ1pxTDJlakg2Tjd2ZVN3SnRhYnAyT2ZfYi15TVEyM201SzAxRFNna056U2NHajJQMFI4MzhEWWtXd0xHSXlkckFBcXFiUmtQOHZIVzZXVHJ0Zy1Dd2MtbHZza3JUZUIyQ280MVZ1aG9aNFZTSkU2d3JBN0dXQ1N2eC13QjlISWNLSXhsangtRTN4VTBzV20tZjczWjdsS1VmMjd2MnZZcjQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnR2TFc2S3dsdkczY1JOMkdXMUkwWG5ZZ1pxTDJlakg2Tjd2ZVN3SnRhYnAyT2ZfYi15TVEyM201SzAxRFNna056U2NHajJQMFI4MzhEWWtXd0xHSXlkckFBcXFiUmtQOHZIVzZXVHJ0Zy1Dd2MtbHZza3JUZUIyQ280MVZ1aG9aNFZTSkU2d3JBN0dXQ1N2eC13QjlISWNLSXhsangtRTN4VTBzV20tZjczWjdsS1VmMjd2MnZZcjQ?oc=5)
+
+---
 
 ### [Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe](https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1JsZ2pyNXZubm4tX3BmaHNyM25ibkduWS1POFFzRHVGSVl4RXJobDhIWU51RTRkSHN3YWFjM2hPbFdLbmZPUVg2WGt4N0hibEJrNjBsS2xzY3lzeDhXM2ZEcDBETWtwUXhZb1FIR3V0R0JlckYxQWNna2JWdlZUNUl5WTVKRFlaQTg4azh1SWxWU3hlUTBOT3lwWjZXWWtmeWJaVVNUcXZyRkdUZk84bzhJVWp6U2RBZVQ1TzRR?oc=5)
 
@@ -44,6 +64,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pitolisantum mit d
 <span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
 
 Quelle: [Newsflash24](https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1JsZ2pyNXZubm4tX3BmaHNyM25ibkduWS1POFFzRHVGSVl4RXJobDhIWU51RTRkSHN3YWFjM2hPbFdLbmZPUVg2WGt4N0hibEJrNjBsS2xzY3lzeDhXM2ZEcDBETWtwUXhZb1FIR3V0R0JlckYxQWNna2JWdlZUNUl5WTVKRFlaQTg4azh1SWxWU3hlUTBOT3lwWjZXWWtmeWJaVVNUcXZyRkdUZk84bzhJVWp6U2RBZVQ1TzRR?oc=5)
+
+---
+
+### [ADHS und Demenz: Gibt es einen Zusammenhang? - Apotheken Umschau](https://news.google.com/rss/articles/CBMihAJBVV95cUxOSXpKTDM4VXpfSzY5TDBNbWJsTHl6S2MyMnI0TGpsejM1UDFNMjRtMDBwVmtDUEl0SExpZWtYeWNBT3ljUmd4QmZVVWZmV0plQ1l1ajBYaXFjR2RqZXYyNFozcV9fYWplWnpUd2I5aXNRM25oU0x5Wk1wZkZ5NF9Jd0ZUXzZocVZGeTV6R0VXN1dZUXRnSXFQNEs4UVVVVWs0cTRtcDlxRVQwTUJ3TEhValZfR0h1bjQyQVhGUk9DRGxFWkstdDBzMnJHRDZDLVJwY0pDLWxCd3MybXo0c0hpSEQwY1luLWM0ZWhpYVk3MHlQdkxjcEdMTkJsbUI3bjRUMHhzVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Demenz</span> <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [Apotheken Umschau](https://news.google.com/rss/articles/CBMihAJBVV95cUxOSXpKTDM4VXpfSzY5TDBNbWJsTHl6S2MyMnI0TGpsejM1UDFNMjRtMDBwVmtDUEl0SExpZWtYeWNBT3ljUmd4QmZVVWZmV0plQ1l1ajBYaXFjR2RqZXYyNFozcV9fYWplWnpUd2I5aXNRM25oU0x5Wk1wZkZ5NF9Jd0ZUXzZocVZGeTV6R0VXN1dZUXRnSXFQNEs4UVVVVWs0cTRtcDlxRVQwTUJ3TEhValZfR0h1bjQyQVhGUk9DRGxFWkstdDBzMnJHRDZDLVJwY0pDLWxCd3MybXo0c0hpSEQwY1luLWM0ZWhpYVk3MHlQdkxjcEdMTkJsbUI3bjRUMHhzVQ?oc=5)
 
 ---
 

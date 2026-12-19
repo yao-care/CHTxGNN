@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivastigminum. 1 vorhergesagte Indikationen."
 permalink: /news/rivastigminum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Rivastigminum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigminum?">
-<strong>Rivastigminum</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigminum</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigminum mit 
 <p><a href="{{ '/drugs/rivastigminum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (17)
+## Verwandte Nachrichten (18)
+
+### [ADHS und Demenz: Gibt es einen Zusammenhang? - Apotheken Umschau](https://news.google.com/rss/articles/CBMihAJBVV95cUxOSXpKTDM4VXpfSzY5TDBNbWJsTHl6S2MyMnI0TGpsejM1UDFNMjRtMDBwVmtDUEl0SExpZWtYeWNBT3ljUmd4QmZVVWZmV0plQ1l1ajBYaXFjR2RqZXYyNFozcV9fYWplWnpUd2I5aXNRM25oU0x5Wk1wZkZ5NF9Jd0ZUXzZocVZGeTV6R0VXN1dZUXRnSXFQNEs4UVVVVWs0cTRtcDlxRVQwTUJ3TEhValZfR0h1bjQyQVhGUk9DRGxFWkstdDBzMnJHRDZDLVJwY0pDLWxCd3MybXo0c0hpSEQwY1luLWM0ZWhpYVk3MHlQdkxjcEdMTkJsbUI3bjRUMHhzVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Demenz</span> <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [Apotheken Umschau](https://news.google.com/rss/articles/CBMihAJBVV95cUxOSXpKTDM4VXpfSzY5TDBNbWJsTHl6S2MyMnI0TGpsejM1UDFNMjRtMDBwVmtDUEl0SExpZWtYeWNBT3ljUmd4QmZVVWZmV0plQ1l1ajBYaXFjR2RqZXYyNFozcV9fYWplWnpUd2I5aXNRM25oU0x5Wk1wZkZ5NF9Jd0ZUXzZocVZGeTV6R0VXN1dZUXRnSXFQNEs4UVVVVWs0cTRtcDlxRVQwTUJ3TEhValZfR0h1bjQyQVhGUk9DRGxFWkstdDBzMnJHRDZDLVJwY0pDLWxCd3MybXo0c0hpSEQwY1luLWM0ZWhpYVk3MHlQdkxjcEdMTkJsbUI3bjRUMHhzVQ?oc=5)
+
+---
 
 ### [Echte Storys, die jeder nahe gehen: "Hallo Grüner Star"](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
 

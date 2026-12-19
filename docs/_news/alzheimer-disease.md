@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Demenz (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 13 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 14 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Demenz (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Demenz (alzheimer disease)?">
-<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und lis
 </ul>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (14)
+
+### [ADHS und Demenz: Gibt es einen Zusammenhang? - Apotheken Umschau](https://news.google.com/rss/articles/CBMihAJBVV95cUxOSXpKTDM4VXpfSzY5TDBNbWJsTHl6S2MyMnI0TGpsejM1UDFNMjRtMDBwVmtDUEl0SExpZWtYeWNBT3ljUmd4QmZVVWZmV0plQ1l1ajBYaXFjR2RqZXYyNFozcV9fYWplWnpUd2I5aXNRM25oU0x5Wk1wZkZ5NF9Jd0ZUXzZocVZGeTV6R0VXN1dZUXRnSXFQNEs4UVVVVWs0cTRtcDlxRVQwTUJ3TEhValZfR0h1bjQyQVhGUk9DRGxFWkstdDBzMnJHRDZDLVJwY0pDLWxCd3MybXo0c0hpSEQwY1luLWM0ZWhpYVk3MHlQdkxjcEdMTkJsbUI3bjRUMHhzVQ?oc=5)
+
+2026-12-18
+
+Quelle: [Apotheken Umschau](https://news.google.com/rss/articles/CBMihAJBVV95cUxOSXpKTDM4VXpfSzY5TDBNbWJsTHl6S2MyMnI0TGpsejM1UDFNMjRtMDBwVmtDUEl0SExpZWtYeWNBT3ljUmd4QmZVVWZmV0plQ1l1ajBYaXFjR2RqZXYyNFozcV9fYWplWnpUd2I5aXNRM25oU0x5Wk1wZkZ5NF9Jd0ZUXzZocVZGeTV6R0VXN1dZUXRnSXFQNEs4UVVVVWs0cTRtcDlxRVQwTUJ3TEhValZfR0h1bjQyQVhGUk9DRGxFWkstdDBzMnJHRDZDLVJwY0pDLWxCd3MybXo0c0hpSEQwY1luLWM0ZWhpYVk3MHlQdkxjcEdMTkJsbUI3bjRUMHhzVQ?oc=5)
+
+---
 
 ### [Ultrafeine Luftpartikel erhöhen das Risiko, an Demenz zu sterben](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ20wUWpYeTVTcXFKRVZrVXRCQXVMNlhEbWdncnExQm45cjJfRE5la2lfN19rTThzVTB4dlZpaEdNeWpPOHdleEFLVk0wMkZKRUNwNWJRelFEc3lTZGVPcE9yaDB1cWtTZGV3RXJTT2tpc0hBTlk3Q3lLLTRuRnNEa1BzaUxnYmhFWU9wRjdTSVR6aXE1TkZHZU5HZ0k4VmVCUUlN?oc=5)
 

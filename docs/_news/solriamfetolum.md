@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Solriamfetolum. 10 vorhergesagte Indikationen."
 permalink: /news/solriamfetolum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Solriamfetolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Solriamfetolum?">
-<strong>Solriamfetolum</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Solriamfetolum</strong> hat derzeit <strong>30 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Solriamfetolum mit
 <p><a href="{{ '/drugs/solriamfetolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (27)
+## Verwandte Nachrichten (30)
+
+### [„Dann etikettieren wir ihn mit ADHS, weil er nicht leisten kann, was wir von ihm verlangen“](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjBzNURjWWxaNFlPTVBCSmNUc2hzeENJcnBGbjMtbVpLQUg1SGhYTWVPZWp4N1M4RWFtWFlmcm9SV2s2SVg5VDJRWEFyaFRTUjdCaFZaT3doS2VJSWI2ZG5GeUFNNVJIUTVVXzNPcUJZYUQwcjVBdGUtaGxuSUlzdkRFMWpiZHZTdjBEOFNJMXRESkxndUZ0MUkxZ21XTTc1VWtLaktPTDI1Yk1iMzFKcmttRGhjMEtEQXB3NmdMSGFUUUpOQnBEU2pzYTVqOUtUaWhVekNqWkZOSGlOakZEa1RDUTNGQ3E3dXVaUHVOcTl1ZmFONkIwd2NEZlVFZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L1)</span>
+
+Quelle: [WELT](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjBzNURjWWxaNFlPTVBCSmNUc2hzeENJcnBGbjMtbVpLQUg1SGhYTWVPZWp4N1M4RWFtWFlmcm9SV2s2SVg5VDJRWEFyaFRTUjdCaFZaT3doS2VJSWI2ZG5GeUFNNVJIUTVVXzNPcUJZYUQwcjVBdGUtaGxuSUlzdkRFMWpiZHZTdjBEOFNJMXRESkxndUZ0MUkxZ21XTTc1VWtLaktPTDI1Yk1iMzFKcmttRGhjMEtEQXB3NmdMSGFUUUpOQnBEU2pzYTVqOUtUaWhVekNqWkZOSGlOakZEa1RDUTNGQ3E3dXVaUHVOcTl1ZmFONkIwd2NEZlVFZw?oc=5)
+
+---
+
+### [ADHS als "Superpower"? Darum rudert Ex-GNTM-Kandidatin Marie Nasemann bei dieser Aussage zurück](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnR2TFc2S3dsdkczY1JOMkdXMUkwWG5ZZ1pxTDJlakg2Tjd2ZVN3SnRhYnAyT2ZfYi15TVEyM201SzAxRFNna056U2NHajJQMFI4MzhEWWtXd0xHSXlkckFBcXFiUmtQOHZIVzZXVHJ0Zy1Dd2MtbHZza3JUZUIyQ280MVZ1aG9aNFZTSkU2d3JBN0dXQ1N2eC13QjlISWNLSXhsangtRTN4VTBzV20tZjczWjdsS1VmMjd2MnZZcjQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L1)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnR2TFc2S3dsdkczY1JOMkdXMUkwWG5ZZ1pxTDJlakg2Tjd2ZVN3SnRhYnAyT2ZfYi15TVEyM201SzAxRFNna056U2NHajJQMFI4MzhEWWtXd0xHSXlkckFBcXFiUmtQOHZIVzZXVHJ0Zy1Dd2MtbHZza3JUZUIyQ280MVZ1aG9aNFZTSkU2d3JBN0dXQ1N2eC13QjlISWNLSXhsangtRTN4VTBzV20tZjczWjdsS1VmMjd2MnZZcjQ?oc=5)
+
+---
+
+### [ADHS und Demenz: Gibt es einen Zusammenhang? - Apotheken Umschau](https://news.google.com/rss/articles/CBMihAJBVV95cUxOSXpKTDM4VXpfSzY5TDBNbWJsTHl6S2MyMnI0TGpsejM1UDFNMjRtMDBwVmtDUEl0SExpZWtYeWNBT3ljUmd4QmZVVWZmV0plQ1l1ajBYaXFjR2RqZXYyNFozcV9fYWplWnpUd2I5aXNRM25oU0x5Wk1wZkZ5NF9Jd0ZUXzZocVZGeTV6R0VXN1dZUXRnSXFQNEs4UVVVVWs0cTRtcDlxRVQwTUJ3TEhValZfR0h1bjQyQVhGUk9DRGxFWkstdDBzMnJHRDZDLVJwY0pDLWxCd3MybXo0c0hpSEQwY1luLWM0ZWhpYVk3MHlQdkxjcEdMTkJsbUI3bjRUMHhzVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Demenz</span> <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L1)</span>
+
+Quelle: [Apotheken Umschau](https://news.google.com/rss/articles/CBMihAJBVV95cUxOSXpKTDM4VXpfSzY5TDBNbWJsTHl6S2MyMnI0TGpsejM1UDFNMjRtMDBwVmtDUEl0SExpZWtYeWNBT3ljUmd4QmZVVWZmV0plQ1l1ajBYaXFjR2RqZXYyNFozcV9fYWplWnpUd2I5aXNRM25oU0x5Wk1wZkZ5NF9Jd0ZUXzZocVZGeTV6R0VXN1dZUXRnSXFQNEs4UVVVVWs0cTRtcDlxRVQwTUJ3TEhValZfR0h1bjQyQVhGUk9DRGxFWkstdDBzMnJHRDZDLVJwY0pDLWxCd3MybXo0c0hpSEQwY1luLWM0ZWhpYVk3MHlQdkxjcEdMTkJsbUI3bjRUMHhzVQ?oc=5)
+
+---
 
 ### [Marie Nasemann erhält erst mit 34 Jahren ihre ADHS-Diagnose](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHh1MnZUTHBmVzFya1RzZmp3WE4yVVFpckJZc2RNZkZFVF9WUWFpOTM3Nms1TFJjaGtlUkQyb2Y3REhsaXZPUlBkQlRNQ0ItNTBmX1c1SUVQYnZPdEc3RlVuMFlzaGNaeFdxbkhlSnplTEFxRk9lM2JtTnhMWXFsTVh3dU5QUnpRb2xMRC1ETlpxR0JLaXVxckFqdERmeGVhMFRpbGZfNnJzY0U?oc=5)
 
