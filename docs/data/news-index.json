@@ -1,7 +1,332 @@
 {
-  "generated": "2026-12-19T08:35:31.914589+00:00",
-  "count": 384,
+  "generated": "2026-12-19T14:37:59.726947+00:00",
+  "count": 387,
   "news": [
+    {
+      "id": "692776f9551c",
+      "title": "HAYA Therapeutics schließt Teil 1 der Phase-1-Studie mit HTX-001 mit günstigem Sicherheitsprofil ab und verabreicht dem ersten Patienten mit nicht-obstruktiver hypertropher Kardiomyopathie (nHCM) die erste Dosis - Business Wire",
+      "published": "2026-12-16T15:19:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lUW1oa0V1eFh5aHJzNjkyU0ZRRExEOFJkRkpCVElBY3pwWTVMRzN3SU4yUkk3YWR5OUV2RXdza3FvV2tzTmd2bF9ySGlGdHhjSHhiSDY5enppS0g4WWRMM0pyaEZ3akk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "Kardiomyopathie",
+          "related_drugs": [
+            {
+              "slug": "acetazolamidum",
+              "name": "Acetazolamidum",
+              "url": "/drugs/acetazolamidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17741eb014fc",
+      "title": "Migräne während der Periode: Medikament beugt Attacken vor",
+      "published": "2026-12-16T09:27:39+00:00",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clopidogrelum",
+              "name": "Clopidogrelum",
+              "url": "/drugs/clopidogrelum/"
+            },
+            {
+              "slug": "dapoxetinum",
+              "name": "Dapoxetinum",
+              "url": "/drugs/dapoxetinum/"
+            },
+            {
+              "slug": "doxazosinum",
+              "name": "Doxazosinum",
+              "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "pregabalinum",
+              "name": "Pregabalinum",
+              "url": "/drugs/pregabalinum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b9afd7d8c86",
+      "title": "Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.",
+      "published": "2026-12-16T03:57:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Karzinom",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab5aba8c04b7",
+      "title": "Metagenomi Therapeutics, Inc. präsentiert neue präklinische Daten zur Unterstützung der klinischen Entwicklung von MGX-001 als potenzielle einmalige Therapie für Hämophilie A - MarketScreener Schweiz",
+      "published": "2026-12-14T22:20:26+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZXNmWm1BcEZXQ1JfN2dzRFp0amxELTJ1YW9DdWExMkZrbHlnUzJWTU5MZy1Ua0RTNHhmcFh6N1k0a2FCNjdkV0tFYzBsSjRhenFWb2FQRGdSOUo4ZG5Ub2NZRVRMTmpiQ0pZQVg5MURGeFVUWWVTSTRfcjcxZHlSU3U2b3A0a3Q3ZnJiZU1ScUNLYlI1alYySFRKLWhIWVlNczE3aW9vVDhlQ2dac0k4cE9KcnV1MFVJeGJVQjBENUhGS21VcGpKOC1QNFlvSUJlYW1sZFY5WVpYMjdnam01NTlFX3lERUZPdV9samNyNFkwVUZHWVlneFZKZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "Hämophilie",
+          "related_drugs": [
+            {
+              "slug": "caplacizumabum",
+              "name": "Caplacizumabum",
+              "url": "/drugs/caplacizumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b93154395115",
+      "title": "Metagenomi präsentiert präklinische Daten zu Hämophilie-A-Kandidat MGX-001 auf ASH-Tagung",
+      "published": "2026-12-14T21:15:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblh2N3FQdi1OaVRsRVhBZ3IyakhOMF85eVlyN3BBUHQwX2VYRnpvY3N5NDc2TkZnQVhycFQ5QjFYRlJaWVdKZmY4MDNXc05LNUxJbVlBYS1OcXJMWWRUZDBRMUFYMEFwV1VVZGhjRDZaa0JYU3VzSGExeEVuSTVua2kwU1Q5WXhDRHRjdmVQR3pWa1ZHM0tZTzJjSV9FRjZXTEYxX2RVTmEtMUlpd0RFbkxMSnBmRkZCb3FobUtUeEN3YXgyeWhzM2hwbm5rQUp5WVBxRFViLUM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "Hämophilie",
+          "related_drugs": [
+            {
+              "slug": "caplacizumabum",
+              "name": "Caplacizumabum",
+              "url": "/drugs/caplacizumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0472720f304d",
+      "title": "Hepatitis C erhöht Leberkrebsrisiko drastisch: Warum viele Infizierte keine Therapie erhalten - Frankfurter Rundschau",
+      "published": "2026-12-14T10:54:18+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXlGT3NHNDZqS19ZT3RvTE1NZWhUYmJQQld5TTAzR2lqS21OTWVaUC1uQlpCV1dtWXpDZWUxaTFRU0dlckxhOTI0X01OYW9UTnFmaDVCQmdTOVF1UGJKbmVaYUlmMWdiLThTYkJSUkdiaVlfUk5VM0k2NXRCaVBYUlp2eFBSQi1KQVdROFN0OG5SZkZqNkFSRmExbXUzdWNiV2ZnQ2ptbm1hcHNjaVRPNjJadnpyZXdEZEVjY0Y2VkhiNzMyRk9aZkVINENuV010UVI4RlNfcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "Hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T11:48:55+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "33474fba7fc0",
       "title": "„Dann etikettieren wir ihn mit ADHS, weil er nicht leisten kann, was wir von ihm verlangen“",
@@ -453,81 +778,6 @@
       ]
     },
     {
-      "id": "17741eb014fc",
-      "title": "Migräne während der Periode: Medikament beugt Attacken vor",
-      "published": "2026-12-16T09:27:39+00:00",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migräne",
-          "related_drugs": [
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "CISATRACURIUM",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clopidogrelum",
-              "name": "Clopidogrelum",
-              "url": "/drugs/clopidogrelum/"
-            },
-            {
-              "slug": "dapoxetinum",
-              "name": "Dapoxetinum",
-              "url": "/drugs/dapoxetinum/"
-            },
-            {
-              "slug": "doxazosinum",
-              "name": "Doxazosinum",
-              "url": "/drugs/doxazosinum/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "morphinum",
-              "name": "Morphinum",
-              "url": "/drugs/morphinum/"
-            },
-            {
-              "slug": "prasugrelum",
-              "name": "Prasugrelum",
-              "url": "/drugs/prasugrelum/"
-            },
-            {
-              "slug": "pregabalinum",
-              "name": "Pregabalinum",
-              "url": "/drugs/pregabalinum/"
-            },
-            {
-              "slug": "terazosinum",
-              "name": "Terazosinum",
-              "url": "/drugs/terazosinum/"
-            },
-            {
-              "slug": "thiopentalum",
-              "name": "Thiopentalum",
-              "url": "/drugs/thiopentalum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "268ee8c6eafd",
       "title": "4 Schritte zu einer umfassenden Akne-Hautpflege mit den Kosmetikexperten von Trioderma.",
       "published": "2026-12-15T13:30:48+00:00",
@@ -707,61 +957,6 @@
               "slug": "vandetanibum",
               "name": "Vandetanibum",
               "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T11:48:55+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -1353,96 +1548,6 @@
           "name": "renal carcinoma",
           "keyword": "Nierenkrebs",
           "related_drugs": [
-            {
-              "slug": "vandetanibum",
-              "name": "Vandetanibum",
-              "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9b9afd7d8c86",
-      "title": "Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.",
-      "published": "2026-12-16T03:57:44+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Karzinom",
-          "related_drugs": [
-            {
-              "slug": "bendamustinum",
-              "name": "Bendamustinum",
-              "url": "/drugs/bendamustinum/"
-            },
-            {
-              "slug": "cytarabinum",
-              "name": "Cytarabinum",
-              "url": "/drugs/cytarabinum/"
-            },
-            {
-              "slug": "docetaxelum",
-              "name": "Docetaxelum",
-              "url": "/drugs/docetaxelum/"
-            },
-            {
-              "slug": "everolimusum",
-              "name": "Everolimusum",
-              "url": "/drugs/everolimusum/"
-            },
-            {
-              "slug": "idelalisibum",
-              "name": "Idelalisibum",
-              "url": "/drugs/idelalisibum/"
-            },
-            {
-              "slug": "lenalidomidum",
-              "name": "Lenalidomidum",
-              "url": "/drugs/lenalidomidum/"
-            },
-            {
-              "slug": "lenvatinibum",
-              "name": "Lenvatinibum",
-              "url": "/drugs/lenvatinibum/"
-            },
-            {
-              "slug": "ofatumumabum",
-              "name": "Ofatumumabum",
-              "url": "/drugs/ofatumumabum/"
-            },
-            {
-              "slug": "oxaliplatinum",
-              "name": "Oxaliplatinum",
-              "url": "/drugs/oxaliplatinum/"
-            },
-            {
-              "slug": "panobinostatum",
-              "name": "Panobinostatum",
-              "url": "/drugs/panobinostatum/"
-            },
-            {
-              "slug": "pazopanibum",
-              "name": "Pazopanibum",
-              "url": "/drugs/pazopanibum/"
-            },
-            {
-              "slug": "regorafenibum",
-              "name": "Regorafenibum",
-              "url": "/drugs/regorafenibum/"
-            },
-            {
-              "slug": "sunitinibum",
-              "name": "Sunitinibum",
-              "url": "/drugs/sunitinibum/"
-            },
             {
               "slug": "vandetanibum",
               "name": "Vandetanibum",
@@ -2202,36 +2307,6 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0472720f304d",
-      "title": "Hepatitis C erhöht Leberkrebsrisiko drastisch: Warum viele Infizierte keine Therapie erhalten - Frankfurter Rundschau",
-      "published": "2026-12-14T10:54:18+00:00",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXlGT3NHNDZqS19ZT3RvTE1NZWhUYmJQQld5TTAzR2lqS21OTWVaUC1uQlpCV1dtWXpDZWUxaTFRU0dlckxhOTI0X01OYW9UTnFmaDVCQmdTOVF1UGJKbmVaYUlmMWdiLThTYkJSUkdiaVlfUk5VM0k2NXRCaVBYUlp2eFBSQi1KQVdROFN0OG5SZkZqNkFSRmExbXUzdWNiV2ZnQ2ptbm1hcHNjaVRPNjJadnpyZXdEZEVjY0Y2VkhiNzMyRk9aZkVINENuV010UVI4RlNfcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis c virus infection",
-          "keyword": "Hepatitis C",
-          "related_drugs": [
-            {
-              "slug": "entecavirum",
-              "name": "Entecavirum",
-              "url": "/drugs/entecavirum/"
-            },
-            {
-              "slug": "telbivudinum",
-              "name": "Telbivudinum",
-              "url": "/drugs/telbivudinum/"
             }
           ]
         }

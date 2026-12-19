@@ -15,7 +15,7 @@
     {
       "url": "/news/acetazolamidum/",
       "title": "Nachrichten zu Acetazolamidum",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/glaucoma/",
@@ -26,6 +26,11 @@
       "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
       "title": "Nachrichten zu Pompe-Krankheit (glycogen storage disease due to acid maltase deficiency, late-onset)",
       "count": 2
+    },
+    {
+      "url": "/news/cardiomyopathy/",
+      "title": "Nachrichten zu Kardiomyopathie (cardiomyopathy)",
+      "count": 1
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -375,12 +380,12 @@
     {
       "url": "/news/caplacizumabum/",
       "title": "Nachrichten zu Caplacizumabum",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hemophilia/",
       "title": "Nachrichten zu Hämophilie (hemophilia)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/carfilzomibum/": [
@@ -809,12 +814,12 @@
     {
       "url": "/news/emicizumabum/",
       "title": "Nachrichten zu Emicizumabum",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/hemophilia/",
       "title": "Nachrichten zu Hämophilie (hemophilia)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/empagliflozinum/": [
