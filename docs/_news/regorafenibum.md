@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Regorafenibum. 8 vorhergesagte Indikationen."
 permalink: /news/regorafenibum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Regorafenibum
@@ -42,6 +42,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Regorafenibum mit 
 
 ## Verwandte Nachrichten (50)
 
+### [Johann Lafer „nur bedingt heilbar“: Star-Koch gibt Gesundheitsupdate – „Mit dem Krebs sterben“](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
+
+---
+
 ### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Onkologie</span>
@@ -49,6 +59,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Regorafenibum mit 
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
+
+---
+
+### [Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [HNA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Quelle: [WELT](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEpycXNaXy1v
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
 
 Quelle: [Nacionale](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFNFenI4ZFVEc0VpTjduZ256SkViVDlkYk9QcjdabERmVklUUFhXS1BscVRkUWs2ZGg4NUpKcl84RUhqRW92dUotMl9xeGhhUmZUTkxKRUp0LWFQMjV6SUdKS0RRVldYSlAzM1d2NTN3MGpfT2JSeVhpQ3dIaEM5VEY5cnZqUDd2bnppbjA5SDNOSHc?oc=5)
-
----
-
-### [Kanzler Merz an Hand operiert - gutartiger Tumor entfernt - Kreiszeitung Wesermarsch](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjdBQjEyNWxUMnpsM3FldlpIa20ySVBBcTNJbE9sZzVuNW9XVU03UlBfYzlocjYxZ0FybWlZYzFiM2lOQlZNQ1VDWjZ6QTltWE1ra0k5TS1vNVAwQ3FTeFZ6X1RzRVFUa1I2V2xxNXFKaXpiYThTZmdadDZ1T0FfZHNxRGJfZ252OGhPUE15akhiaW9uR1dmYUl5ZW9ZbnRTLXEwVGRRWTRXc2djeHNCUnZlTlk5bmdFbGZfM3o3eHVnTHZEMmVv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Kreiszeitung Wesermarsch](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjdBQjEyNWxUMnpsM3FldlpIa20ySVBBcTNJbE9sZzVuNW9XVU03UlBfYzlocjYxZ0FybWlZYzFiM2lOQlZNQ1VDWjZ6QTltWE1ra0k5TS1vNVAwQ3FTeFZ6X1RzRVFUa1I2V2xxNXFKaXpiYThTZmdadDZ1T0FfZHNxRGJfZ252OGhPUE15akhiaW9uR1dmYUl5ZW9ZbnRTLXEwVGRRWTRXc2djeHNCUnZlTlk5bmdFbGZfM3o3eHVnTHZEMmVv?oc=5)
-
----
-
-### [Sarah Kuttner: Moderatorin rechnet im April mit Krebs-OP](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [GALA.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5)
 
 ---
 

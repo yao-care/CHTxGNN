@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Acetazolamidum. 10 vorhergesagte Indikationen."
 permalink: /news/acetazolamidum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Acetazolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Acetazolamidum?">
-<strong>Acetazolamidum</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Acetazolamidum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <li>hypertrophic cardiomyopathy due to intensive athletic training</li>
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
-<li>cardiomyopathy</li>
+<li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 Kardiomyopathie</span></li>
 <li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 Darmverschluss</span></li>
 <li class="indication-matched">glycogen storage disease due to acid maltase deficiency, late-onset<span class="indication-tag">📰 Pompe-Krankheit</span></li>
 <li>unclassified intestinal pseudoobstruction</li>
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <p><a href="{{ '/drugs/acetazolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (9)
 
 ### [Echte Storys, die jeder nahe gehen: "Hallo Grüner Star"](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <span class="news-basis">Bezug: “Grüner Star” → ursprüngliche Indikation</span>
 
 Quelle: [Horizont](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
+
+---
+
+### [HAYA Therapeutics schließt Teil 1 der Phase-1-Studie mit HTX-001 mit günstigem Sicherheitsprofil ab und verabreicht dem ersten Patienten mit nicht-obstruktiver hypertropher Kardiomyopathie (nHCM) die erste Dosis - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lUW1oa0V1eFh5aHJzNjkyU0ZRRExEOFJkRkpCVElBY3pwWTVMRzN3SU4yUkk3YWR5OUV2RXdza3FvV2tzTmd2bF9ySGlGdHhjSHhiSDY5enppS0g4WWRMM0pyaEZ3akk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Kardiomyopathie</span>
+
+<span class="news-basis">Bezug: “Kardiomyopathie” → vorhergesagte Indikation „cardiomyopathy“ (L5)</span>
+
+Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lUW1oa0V1eFh5aHJzNjkyU0ZRRExEOFJkRkpCVElBY3pwWTVMRzN3SU4yUkk3YWR5OUV2RXdza3FvV2tzTmd2bF9ySGlGdHhjSHhiSDY5enppS0g4WWRMM0pyaEZ3akk?oc=5)
 
 ---
 

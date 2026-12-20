@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sofosbuvirum. 8 vorhergesagte Indikationen."
 permalink: /news/sofosbuvirum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Sofosbuvirum
@@ -42,13 +42,13 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sofosbuvirum mit d
 
 ## Verwandte Nachrichten (15)
 
-### [Wegen Hepatitis-A-Infektion: Grundschule geschlossen - Apotheke Adhoc](https://news.google.com/rss/articles/CBMirwFBVV95cUxQclVnUmJJaG9HOEVrUEpDcUNOSEcwTVRKRkpkZEhUSlBzUnI1RHlSdmpzZ3JtdW1KYTZhcVV1QzZDTUhNM25zTXNHUkJTMDl0S2Y5d1VvYTctQVlpd0p0Ulkyem5DQ2xiYUJ5OG9hZUd6cVJmU0NTbGJUZEVueFpCNngzRjk2VnB4Wnp0a2dtYnByWlJQcnVsNWNORzA5QTNHX2J2Z2JvQ1hQRmNaTnpj?oc=5)
+### [Die Behandlung und das Management von Hepatitis B und C auf die Ebene der Primärversorgung bringen: Von Pilotprojekten zur Ausweitung.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXRmSXlJdjFpaVJaUFJqUXU5aHpsb3h1VnpOTEVfTVdzcGJNY21Wcy1hTUc3dzBvS1psbFhxWG5kaW1FNHV1eU1BZ1o4T3VHTUJYNThTNlQ3UVNoWkxseHhYYVdndEo5VEN2YXc1N3BDNG80b1kzdUFsQU8taWZ1alIxd3RONHp0NFdrMUl2ZjFfRDlTa1dOaGVaTUY2U1BlVFZvZUhyVEM2S2IxTGc?oc=5)
 
-2026-12-18 <span class="news-indication-tag">Hepatitis-A-Infektion</span>
+2026-12-19 <span class="news-indication-tag">Hepatitis B</span>
 
-<span class="news-basis">Bezug: “Hepatitis-A-Infektion” → vorhergesagte Indikation „hepatitis A virus infection“ (L5)</span>
+<span class="news-basis">Bezug: “Hepatitis B” → vorhergesagte Indikation „Hepatitis-B-Virus-Infektion (hepatitis B virus infection)“ (L3)</span>
 
-Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMirwFBVV95cUxQclVnUmJJaG9HOEVrUEpDcUNOSEcwTVRKRkpkZEhUSlBzUnI1RHlSdmpzZ3JtdW1KYTZhcVV1QzZDTUhNM25zTXNHUkJTMDl0S2Y5d1VvYTctQVlpd0p0Ulkyem5DQ2xiYUJ5OG9hZUd6cVJmU0NTbGJUZEVueFpCNngzRjk2VnB4Wnp0a2dtYnByWlJQcnVsNWNORzA5QTNHX2J2Z2JvQ1hQRmNaTnpj?oc=5)
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXRmSXlJdjFpaVJaUFJqUXU5aHpsb3h1VnpOTEVfTVdzcGJNY21Wcy1hTUc3dzBvS1psbFhxWG5kaW1FNHV1eU1BZ1o4T3VHTUJYNThTNlQ3UVNoWkxseHhYYVdndEo5VEN2YXc1N3BDNG80b1kzdUFsQU8taWZ1alIxd3RONHp0NFdrMUl2ZjFfRDlTa1dOaGVaTUY2U1BlVFZvZUhyVEM2S2IxTGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Famciclovirum. 9 vorhergesagte Indikationen."
 permalink: /news/famciclovirum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Famciclovirum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Famciclovirum?">
-<strong>Famciclovirum</strong> hat derzeit <strong>32 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Famciclovirum</strong> hat derzeit <strong>31 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Famciclovirum mit 
 <p><a href="{{ '/drugs/famciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (32)
+## Verwandte Nachrichten (31)
 
 ### [Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNWRnTFNjSWNGSUF2N0VINjNac3V3U2k5OFBfcVR2SmlhSWU3TGxzNnRlQjE3QzFWRW82Yl9NNDl6MVBTQXJFQW9tUE5TMmpQdWRxRjBOaU5kS2tzMzViTnlPQUpLYXA1c3hVLTZVOXhIMTNKS2NPMFk2d0pkVkZVVWFWUGJtT1U5aW4taUI3bTZ0VDNRZ2kxTVFrdGdKVE1Gc2FWUFlFMG5KczRPX0dldjdPRXYzQVpTc0dV?oc=5)
 
@@ -190,16 +190,6 @@ Quelle: [businessportal24](https://news.google.com/rss/articles/CBMi1gFBVV95cUxN
 <span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
 
 Quelle: [Heute](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjBod21mb3JLbHF4c21kUjd3UVRoRUJKYjNXQnhZVkRRQktLTHd3QzVOTXBEUjhDSlp5RHNhNHNJSjhBS1lDci1YSmV2Rm9HY1gzVWlqWnNHYXdrOEVMNkk5d1FWOXFseGFSZ216ZzUtd1RXQW15aXJfQW5CYjZsUTJERnFvUWc?oc=5)
-
----
-
-### [Chlordioxid bei Long Covid — gefährlich statt echte Therapie](https://news.google.com/rss/articles/CBMibEFVX3lxTFBpR3hMQkJQYTZrVUhSdk1HNC1DNmxwQ2Z6YW9PMDF6THlHUnotZ0x0dnJKS0tZWkFwZHh1TmpVT1FCTGdrTkZWOXlNeURQb1F4ZjB2ZWpTOGdXeDlYYjk1MWplYktzVl81NE55Vg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Long Covid</span>
-
-<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
-
-Quelle: [Quarks](https://news.google.com/rss/articles/CBMibEFVX3lxTFBpR3hMQkJQYTZrVUhSdk1HNC1DNmxwQ2Z6YW9PMDF6THlHUnotZ0x0dnJKS0tZWkFwZHh1TmpVT1FCTGdrTkZWOXlNeURQb1F4ZjB2ZWpTOGdXeDlYYjk1MWplYktzVl81NE55Vg?oc=5)
 
 ---
 

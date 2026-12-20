@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency). 2 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency). 3 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vitamin-D-Mangel (obsolete vitamin d deficiency)?">
-<strong>Vitamin-D-Mangel (obsolete vitamin d deficiency)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Vitamin-D-Mangel (obsolete vitamin d deficiency)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Vitamin-D-Mangel�
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Verdacht auf Vitamin-D-Mangel: Warum Sie schnell handeln sollten](https://news.google.com/rss/articles/CBMihwFBVV95cUxORWkzaGtmcEw0RWRFaThkX29GbVQ1cEZjSUhmRkVlaHNvdlpkMDJrNWJVODV3Z09wQ0MtVGp2SFFhc2xlWFlOOC1TQmV4Qjh5MDNrN2c4UllYRTdLQTk0a3U5d2ZycnR5VExObEE2VWU2ZmNsSXl5ZVRDdEZFcXlJM1pLeE9XRFE?oc=5)
+
+2026-12-16
+
+Quelle: [ZDFheute](https://news.google.com/rss/articles/CBMihwFBVV95cUxORWkzaGtmcEw0RWRFaThkX29GbVQ1cEZjSUhmRkVlaHNvdlpkMDJrNWJVODV3Z09wQ0MtVGp2SFFhc2xlWFlOOC1TQmV4Qjh5MDNrN2c4UllYRTdLQTk0a3U5d2ZycnR5VExObEE2VWU2ZmNsSXl5ZVRDdEZFcXlJM1pLeE9XRFE?oc=5)
+
+---
 
 ### [Vitamin-D-Mangel wird mit Schlafstörungen bei älteren Erwachsenen in Verbindung gebracht.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbmhQSWFzUEd3UmJmT0dUU2l5eTlSeHZteDhpTDRLY2ZBRk1EVUdmQUNBOWo5dDloNDlhWG93MDczWlFvZkF0MjJDMjhOQXhmZmY2OEpISlhmREMwN1dVN3gwak9pblBITTU2OVJfMWt2NzdGODZnTE5zc3BPckVJN1M1MXUzRVYyZHRfSVBJQQ?oc=5)
 

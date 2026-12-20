@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tyrosine. 10 vorhergesagte Indikationen."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Nachrichten zu Tyrosine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tyrosine?">
-<strong>Tyrosine</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Tyrosine</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tyrosine mit den n
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Verizon Communications-Aktie: FCC billigt POTS-Abschaltung - AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxONTcwYWExbWE1WEY3UEdYd3U5Nmp1a09WbENjWEl6V2JNNklFZWdvUURldThqaGZLOXF1LWJST0FqYUF1T0xZcEI4LXNFNzJEVnZYU3ZlV05COVkzTjlVZWVGZlZua3FKY2VXT0dtYkVMN3M1aHFySWdQWmFBcUs3YXNHaEVFLVRFdnZxdk5qUXlOTzJvd2g1clBYdi1BUzVGVzhONHJGNjR1d0Zyd0lISHZtd1hOWXZrUU9hXw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Bezug: “POTS” → vorhergesagte Indikation „postural orthostatic tachycardia syndrome“ (L5)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxONTcwYWExbWE1WEY3UEdYd3U5Nmp1a09WbENjWEl6V2JNNklFZWdvUURldThqaGZLOXF1LWJST0FqYUF1T0xZcEI4LXNFNzJEVnZYU3ZlV05COVkzTjlVZWVGZlZua3FKY2VXT0dtYkVMN3M1aHFySWdQWmFBcUs3YXNHaEVFLVRFdnZxdk5qUXlOTzJvd2g1clBYdi1BUzVGVzhONHJGNjR1d0Zyd0lISHZtd1hOWXZrUU9hXw?oc=5)
+
+---
 
 ### [Daniel Negreanu’s WSOP Paradise Vlog 2026: Bomb Pots, Player of the Year & more Kabrhel! (Day 12)](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQk9fajFhY1RCMnVHb2MwejlXd0tBczZHYWNfTGo4cU9uX1YyUF9mMDRmT3ZUYnozZzlhVFZwWE83bmVDUmFPNUE1OU1Ga2dpNDBYODU4Z000c1RIeXNjWTBiM0luNUoyaGZPaHVhQ01lNjhTRGJyQjRuT095UlZBM2l2TQ?oc=5)
 

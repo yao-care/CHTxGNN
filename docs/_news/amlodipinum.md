@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Amlodipinum. 9 vorhergesagte Indikationen."
 permalink: /news/amlodipinum/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Amlodipinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Amlodipinum?">
-<strong>Amlodipinum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Amlodipinum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Amlodipinum mit de
 <p><a href="{{ '/drugs/amlodipinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Hirnblutung, Koma – Ski-Star hat über Rückkehr auf Sturz-Piste entschieden](https://news.google.com/rss/articles/CBMikwFBVV95cUxONDlvNlZidXl6dm9Ic21xbzkwVlhIenNiS0EwQ3htVjJwQWNBdXppOG8wNlBWeVNkNHVoUUhrMERNNkhoWFltTWJMdGFBZDdZUHNMUW1qNjBpLUJrdUd1Qm9oQUlzUmJFTnFjSVlsWUlTaTZsa0hEdHYtOFlEOTVFc0lINnJCcFBfUm5zS0VMdGd0eU0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMikwFBVV95cUxONDlvNlZidXl6dm9Ic21xbzkwVlhIenNiS0EwQ3htVjJwQWNBdXppOG8wNlBWeVNkNHVoUUhrMERNNkhoWFltTWJMdGFBZDdZUHNMUW1qNjBpLUJrdUd1Qm9oQUlzUmJFTnFjSVlsWUlTaTZsa0hEdHYtOFlEOTVFc0lINnJCcFBfUm5zS0VMdGd0eU0?oc=5)
+
+---
 
 ### [Hirnblutung! Tierschützer und TV-Star Alex Panknin stirbt während Dreharbeiten](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWRkU05zSEZPSXh6OF9fQUI3czZfX2xudzNMTmRpZ2hCTGo4YkF4ZnQwQ0RwRUV6MG00LUN6eDJjSm1LR1cwSGstMmpGNlgwYjhhUF9aOExITzZ5NTJrb0J2YnI3bUlpMWZOM19BWGF2M3EtZjBFYWR0RmI1VHFDcGpkb2JMalRHSDNSQWQtRE40ODlUVllhcFJrNG9GM2FWV2dMRW1TRFNWZm9hd3M4QXVlSW5FYkhiQU8tc0xZcGI5SDd3a25z?oc=5)
 
