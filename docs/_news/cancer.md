@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Onkologie (cancer). 50 Beiträge, 17 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Onkologie (cancer)
@@ -50,6 +50,14 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und 
 2026-12-18
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
+
+---
+
+### [Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
+
+2026-12-17
+
+Quelle: [HNA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
 
 ---
 
@@ -434,14 +442,6 @@ Quelle: [Kreiszeitung Wesermarsch](https://news.google.com/rss/articles/CBMixwFB
 2026-12-04
 
 Quelle: [GALA.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5)
-
----
-
-### [Vergrößerte Lymphknoten erwiesen sich als Symptom einer fortgeschrittenen Krebserkrankung. Der 2-jährige Leon kämpft gegen ein Neuroblastom im IV. Stadium - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5)
-
-2026-12-04
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5)
 
 ---
 

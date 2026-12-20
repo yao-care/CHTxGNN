@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T22:31:48.038928+00:00",
+  "fetched_at": "2026-12-20T01:25:46.455492+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -64,16 +64,6 @@
       }
     },
     {
-      "id": "125e902c12d4",
-      "title": "Wenn Krankenhäuser für den „Benzo“-Rausch beklaut werden - correctiv.org",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWm1lbHlwbV9tUWJMOGtUQjllN0wzM2dmQ2oyN044NVdOWHpDSHpNUDQ4V2s0eWhrdHpLQkYxSW53aGF0cVgzUm91dm9RUURtSk9zMmdzdEV6cDZjSnZZN3NRTzVVNF9lVnlMV0pNc2otLV9QdmFmRVNvREFkY21RSmR6NndhZ1NCSkhJWEtMYmhRZkNVOXhlWQ?oc=5",
-      "published": "2026-12-19T05:00:00+00:00",
-      "source": {
-        "name": "correctiv.org",
-        "url": "https://correctiv.org"
-      }
-    },
-    {
       "id": "a4ec0af5684a",
       "title": "Medienmitteilung: Die Bevölkerung erwartet einen besseren Zugang zu innovativen Medikamenten - https://www.interpharma.ch/",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT2tRMFJ5N2NvOFpVUkJxUXZfTXRGN2pJeVpYQVpmdHk0aFNNYTdoR3ZLY0tERmVNZ1JTaTdvQk8wV3F2S29Md1F3YUhtbkxLek5MNnVYcGRmQjdaVUc2UFpMSDlxaTRIb0tUTHJTUVhtVVVrN0gwUUZwLWwxR0Fya2tNUkFTUVJxbi1OY0NQZkxrMDBTYWcwQktJUktIeklTbC1QTVF1NmNQb1VaajVYc0RxU1NpSGVaNV83SmpEa3pPVlk?oc=5",
@@ -91,6 +81,16 @@
       "source": {
         "name": "CHIP",
         "url": "https://www.chip.de"
+      }
+    },
+    {
+      "id": "125e902c12d4",
+      "title": "Wenn Krankenhäuser für den „Benzo“-Rausch beklaut werden - correctiv.org",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWm1lbHlwbV9tUWJMOGtUQjllN0wzM2dmQ2oyN044NVdOWHpDSHpNUDQ4V2s0eWhrdHpLQkYxSW53aGF0cVgzUm91dm9RUURtSk9zMmdzdEV6cDZjSnZZN3NRTzVVNF9lVnlMV0pNc2otLV9QdmFmRVNvREFkY21RSmR6NndhZ1NCSkhJWEtMYmhRZkNVOXhlWQ?oc=5",
+      "published": "2026-12-19T05:00:00+00:00",
+      "source": {
+        "name": "correctiv.org",
+        "url": "https://correctiv.org"
       }
     },
     {
@@ -724,6 +724,16 @@
       }
     },
     {
+      "id": "a4a323e63c23",
+      "title": "Milliarden für die Gesundheit – Trotzdem fehlen Medikamente - SRF",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNmVDbjdmWTY3Ynd4cGh2b2lubldYalNXY0JwNEZMb2hQc0FOUGR6RUVNYzNkLUFPRjFVa1NKMEZRUWdFTVBjSWtWS2ZrSVZ1anFUZ0ZYcFZZU2Y1YmlidU1MaWNZUGQ2cWdyNmRpWXd5cWxBVGVzYmk1WjA4U0htTjEyNjFOeHFqenJtbDNDWE5yRVg2MHNDT3JDM3lzaFJudXZUNjNsVDhndEFVNGdoS20yRkNkeEFsMmw3WXZ1OHh4RC1RTXBnUGpkWHZXaXVKODA5YTR6akhHNEZiVUZHTURrcnlncUhuTzRXYkNB?oc=5",
+      "published": "2023-03-06T08:00:00+00:00",
+      "source": {
+        "name": "SRF",
+        "url": "https://www.srf.ch"
+      }
+    },
+    {
       "id": "da9244502f14",
       "title": "Überhöhte Medikamentenpreise – das wollen die Parteien - Beobachter",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdXNUSmw1VU0zS19TZ3JqTWcwSVBMSExkMkIwUzVWNXpFX1Nuck5iU3NmRUJWS09PREZrcXd5U1Zva24wTHVDYU9fZzhaNXNBWFZzWnNfczRIOUxsR2k0WW9QdXBuX3VNbWR1REVkSTBaRWtkOXcxVWFpT3RKNzBDYy05dWx3TzhaNmVZSmdxc0VUWXAzUTFOdHVkdFg0RUVM?oc=5",
@@ -741,16 +751,6 @@
       "source": {
         "name": "PublicEye",
         "url": "https://www.publiceye.ch"
-      }
-    },
-    {
-      "id": "a4a323e63c23",
-      "title": "Milliarden für die Gesundheit – Trotzdem fehlen Medikamente - SRF",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNmVDbjdmWTY3Ynd4cGh2b2lubldYalNXY0JwNEZMb2hQc0FOUGR6RUVNYzNkLUFPRjFVa1NKMEZRUWdFTVBjSWtWS2ZrSVZ1anFUZ0ZYcFZZU2Y1YmlidU1MaWNZUGQ2cWdyNmRpWXd5cWxBVGVzYmk1WjA4U0htTjEyNjFOeHFqenJtbDNDWE5yRVg2MHNDT3JDM3lzaFJudXZUNjNsVDhndEFVNGdoS20yRkNkeEFsMmw3WXZ1OHh4RC1RTXBnUGpkWHZXaXVKODA5YTR6akhHNEZiVUZHTURrcnlncUhuTzRXYkNB?oc=5",
-      "published": "2023-03-06T08:00:00+00:00",
-      "source": {
-        "name": "SRF",
-        "url": "https://www.srf.ch"
       }
     },
     {
@@ -904,16 +904,6 @@
       }
     },
     {
-      "id": "d021f55721db",
-      "title": "Innovative Medikamente: Bundesamt für Gesundheit in der Kritik - SRF",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ21uTXFkSVh6aGNJQU5kTWMtalV2cklqeWE1Ul9LSGlnTTNtMm9YcHotS3JVLUdnejIxQmozTEM0dzR0Z1lFMjBxT29iU1phLWhKRW5rQ2I4YXAyVXo1WHdaNXdXTDlRZmRNRzN0RWE4RTRiZWlVazZyb2p2R1ZMY0xtYXJoSmtYSURpY3d6RHYyQXUyeFJrS2dTNUxTUE9sWnNJY2UtLUF3V2haTm9qVGNTRGpPY2VHcHhiVi1kdHpXaFEyX2pSRnhua29OZVhPRU5IQ1IxR25vWTJZUjZFRlhSc2dPQ3Q4Z3UtTlVOX0FQZms?oc=5",
-      "published": "2024-08-30T07:00:00+00:00",
-      "source": {
-        "name": "SRF",
-        "url": "https://www.srf.ch"
-      }
-    },
-    {
       "id": "3440290c6435",
       "title": "SVR-Gutachten: Das Ende der Planbarkeit - Pharma Fakten",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BaVFzZDBFRjM5VWpVUkwwVXFBSzRTUWpTMG92cTNXYnpnRUdqTE93aWxMZXcwRExHdzBMNEtfZ3dXcDE3Q3NEcG1tNGVGMXcydnNJQVFPSG1sYWhPSmd5QTdwOWNWUFpuZzUxUE8zQXprUXFUaGNHZA?oc=5",
@@ -1001,6 +991,16 @@
       "source": {
         "name": "WirtschaftsWoche",
         "url": "https://www.wiwo.de"
+      }
+    },
+    {
+      "id": "8facb188a23e",
+      "title": "Erfassung von Medikationsfehlern in Deutschland – ein Workshopbericht - Springer Nature Link",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fWTFuNXg0ZS1CUjEteG1YbXJrLUI2TXRBR0djZ0VqUWZLRjdYUTJ0WFQ1Qy1DYzJRbHB1UXlvbzZTWWlKckRjcmZGRVp4MFJvdk5Wa1ZoWlVsXzF0WElONTFFbm9zUTZlQ1Q5TA?oc=5",
+      "published": "2025-12-17T08:00:00+00:00",
+      "source": {
+        "name": "Springer Nature Link",
+        "url": "https://link.springer.com"
       }
     }
   ]
