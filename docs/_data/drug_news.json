@@ -143,12 +143,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Nachrichten zu Amylmetacresol",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/atomoxetinum/": [
@@ -440,7 +440,7 @@
     {
       "url": "/news/cisatracurium/",
       "title": "Nachrichten zu CISATRACURIUM",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/migraine-disorder/",
@@ -450,7 +450,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/clindamycinum/": [
@@ -2334,12 +2334,12 @@
     {
       "url": "/news/sulthiame/",
       "title": "Nachrichten zu Sulthiame",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/autonomic-nervous-system-disease/",
@@ -2668,12 +2668,12 @@
     {
       "url": "/news/tropicamidum/",
       "title": "Nachrichten zu Tropicamidum",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tryptophan/": [
@@ -2697,12 +2697,17 @@
     {
       "url": "/news/tyrosine/",
       "title": "Nachrichten zu Tyrosine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
       "count": 2
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Nachrichten zu Schilddrüsenüberfunktion (hyperthyroidism)",
+      "count": 1
     }
   ],
   "/drugs/upadacitinibum/": [
@@ -2742,6 +2747,18 @@
       "url": "/news/dermatitis/",
       "title": "Nachrichten zu dermatitis",
       "count": 2
+    }
+  ],
+  "/drugs/valine/": [
+    {
+      "url": "/news/valine/",
+      "title": "Nachrichten zu Valine",
+      "count": 1
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Nachrichten zu Schilddrüsenüberfunktion (hyperthyroidism)",
+      "count": 1
     }
   ],
   "/drugs/vandetanibum/": [

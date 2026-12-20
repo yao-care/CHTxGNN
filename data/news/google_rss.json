@@ -1,18 +1,8 @@
 {
-  "fetched_at": "2026-12-20T07:04:44.377204+00:00",
+  "fetched_at": "2026-12-20T13:46:39.924290+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
-    {
-      "id": "0488b2ecfe3d",
-      "title": "Gesundheitsversorgung: Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente - STERN.de",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFBNWXJxdXZkWFM2T2pUeFNsOHIzV2Z1S05oVHoyTlFVd19sZjNMRC1RbEo3aHZQWUFWNXNidDQ1RUR1aFNzNHdDSThkWkRWVGJSTVBIZ3Z3WFFKS05tSWhOUVluWVFQeU92Ujc0cXNwWnpKNll3cFZfLUhlUkYwN1hLUUJDTXcycmhQb0JEWWZnMkhLa2FnbzlrbGNNSXo2dk1IQU9xZXluU2M5dFQ2a1ViODJXYlN3X2p0LW9URXBUZE1EZmZ5akVjYUEzNzViRWJ0cTRxYw?oc=5",
-      "published": "2026-12-20T02:00:07+00:00",
-      "source": {
-        "name": "STERN.de",
-        "url": "https://www.stern.de"
-      }
-    },
     {
       "id": "a11370bed06c",
       "title": "Umweltfolgen von Medikamenten: Nur ein Bruchteil dringt in die Haut ein - DIE ZEIT",
@@ -24,13 +14,13 @@
       }
     },
     {
-      "id": "c3363ffbae2b",
-      "title": "Gängiges Grippe-Medikament könnte mehr schaden als nutzen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1NjSlQ4aGs2VC1pdHg2dUJSdDhYSm4yaVh2Tm5sbDNBaFpCbjlBaFd2aWhzSUp4bFgyelVUcFIxOTRCZm1OODh6Wk1SbVcwc1RNSWRucUNzVzNpVHZ4R1RFZDdwdDV3M0ZRb0hBdFBMNkkwZ0Zva2FhTEx3d2dScDJZMXRXRUpQZG50UHRCX0t0RUJxR2JVd185dw?oc=5",
-      "published": "2026-12-17T10:32:55+00:00",
+      "id": "ce71edc3b0b1",
+      "title": "Gesundheitsversorgung: Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente - Handelsblatt",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQTdJN0pHbmxkLWRRV2ZQOHVLS2Q0bVRQcG9PaVo2VXBVVEQ0MFp6N1hPNHlYaFluVmRGX2R6QVpCOG44UnprcWp3Rmx0S0tKcHp5anVBX0NYQWZ5blRQa0tEWDMxbEx6SWtLTnRzc2hWaTFka0xkY0hac1JFZUd1dTk5TFpEczNBd0ROYnNDZllJNTI4NG9Hd2tuVzJrWTVOcHBIYnNURENFUUlNeFNJRmw5UXFSa3pRS0Q2S1Y4eV9TUGlQbnFrODM4dkVMWmdkbkh5ZzBNRUo0S1VTcE0yaQ?oc=5",
+      "published": "2026-12-20T02:00:07+00:00",
       "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com"
       }
     },
     {
@@ -41,6 +31,16 @@
       "source": {
         "name": "Council, European Union",
         "url": "https://www.consilium.europa.eu"
+      }
+    },
+    {
+      "id": "d3af73966602",
+      "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -64,16 +64,6 @@
       }
     },
     {
-      "id": "1d9728169c4a",
-      "title": "Medikamente, Zähne, Klinik: Wo Patienten ab 2027 deutlich mehr zahlen müssen - Nordbayern",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0lOVV9GeHpXQlhVMXFKUzFkc29TakNhVmNJMV9lNjZ6SFpuXzZaMVZLQXo1dWhDekxCaDRta0x1YkxpQjFDV2h6aTZJR0F5VXRQMjVVTmhMWWpTdW41YUdTcDV3a2FyZzg3UElFQjBBdG5pRXIxN1I2dlFGMXpSeQ?oc=5",
-      "published": "2026-12-20T04:00:00+00:00",
-      "source": {
-        "name": "Nordbayern",
-        "url": "https://www.nordbayern.de"
-      }
-    },
-    {
       "id": "a4ec0af5684a",
       "title": "Medienmitteilung: Die Bevölkerung erwartet einen besseren Zugang zu innovativen Medikamenten - https://www.interpharma.ch/",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT2tRMFJ5N2NvOFpVUkJxUXZfTXRGN2pJeVpYQVpmdHk0aFNNYTdoR3ZLY0tERmVNZ1JTaTdvQk8wV3F2S29Md1F3YUhtbkxLek5MNnVYcGRmQjdaVUc2UFpMSDlxaTRIb0tUTHJTUVhtVVVrN0gwUUZwLWwxR0Fya2tNUkFTUVJxbi1OY0NQZkxrMDBTYWcwQktJUktIeklTbC1QTVF1NmNQb1VaajVYc0RxU1NpSGVaNV83SmpEa3pPVlk?oc=5",
@@ -81,6 +71,26 @@
       "source": {
         "name": "https://www.interpharma.ch/",
         "url": "https://www.interpharma.ch"
+      }
+    },
+    {
+      "id": "e6b31c2878f0",
+      "title": "Größer werden um jeden Preis: Warum Teenager plötzlich ein Krebsmedikament einnehmen - CHIP",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbEE2bnY2VFh2djRBdzZtcFdibFpwaF9BQmVZWm85VXRuZG5VUEdUV29ZOEticHZxUzZybGdSUzFHbElnb3h3MWJ3NEFpRXRPdGdTcGwyNnNpei05VU5FY0FBNThCUHlsUjhrMmVra2dKMEk0a29ReEg0ZkNocjluMnJpc0tYOThja0FPbC1PMTVhLU1maWlxeHhwU0RWWG43SWx1clFrU3h2dDFNUjFnUU1uWnZ6UklDdmxlWGh4UVNHc3ZTY1FLYXpwSG9DN0NKclRYczVKQUh4Uk5adlNwanpuQktHZG1GbzZxemYwdVRNSWpMb0p0SEM1UlkzRWxMYlE?oc=5",
+      "published": "2026-12-18T18:50:00+00:00",
+      "source": {
+        "name": "CHIP",
+        "url": "https://www.chip.de"
+      }
+    },
+    {
+      "id": "67b656d60c58",
+      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - Deutsche Handwerks Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeVFQN1RiNW5lczZjal9QVTE4bV9zTE53cFFLcnZKQ1hHSnVQZENGUjNPaFlQdzVlX2ZFM29tQU1TdDNkenRKc1BQNmpIcFdwemhIeUV2Y2I2dW1IR1NjN09aVnd2LXhnaU9PV0FGazhuVUJjcVRlNTJpcFZsSHZIRm5NTVgwcTdBLTlGYkVndHJ4eUdRdWVYei14RDNrZkFycl8xVg?oc=5",
+      "published": "2026-12-16T14:16:25+00:00",
+      "source": {
+        "name": "Deutsche Handwerks Zeitung",
+        "url": "https://www.deutsche-handwerks-zeitung.de"
       }
     },
     {
@@ -104,13 +114,13 @@
       }
     },
     {
-      "id": "3cf12514ea30",
-      "title": "Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente - GN-Online",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLVNLeVd3b1lKRlI2QzNQMkY0MXRvMWJRY3F1THBGRFAzN0RBWmZITUlmYXppdjFkeXNZRXgyOVlCak9HR0d0YUctNnNHVHlpOGdSTkg3c0tMYkFfNV9zUkpyZ2w1SldXSXFMVnhCRkpabjRpSDFkam1YSnB1bWhfdWlNTmVYRno0ZXcwN2lHUW1IdWotTU1YcG1BM0p6WENEc2tUenR5Zk9UdjE2RjVLWGVFVXNERnlqZTFR?oc=5",
-      "published": "2026-12-20T02:01:00+00:00",
+      "id": "a9f15f9ff0cf",
+      "title": "Alexandru Rogobete genehmigt eine Verordnung zur Unterstützung der Arzneimittelproduktion in Rumänien und zur Verhinderung des Verschwindens günstiger Behandlungen - Informat.ro",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1VxUFdTTV9mVXRKRXdMRmF0WGl3R2hBZVBDbkNZMlJZM0x6RXhub2FkZEg0b21KSml6Uno0cVY0cEFvbm5qaV82NExkLTFBQlJlLUtkTTdSZHk2XzhzWlA2eGtCdFF2cGE1SFd3WGZWaHFNblJBejROR3lSTGkyMm1YNFVsQnQyV0l6QzVhUGNvLVhtZkVGcUtOU3U2bTZRZXNwNklybUxrOFZV?oc=5",
+      "published": "2026-12-20T09:44:34+00:00",
       "source": {
-        "name": "GN-Online",
-        "url": "https://www.gn-online.de"
+        "name": "Informat.ro",
+        "url": "https://informat.ro"
       }
     },
     {
@@ -124,10 +134,20 @@
       }
     },
     {
-      "id": "d3af73966602",
-      "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5",
-      "published": "2026-12-14T08:00:00+00:00",
+      "id": "3cf12514ea30",
+      "title": "Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente - GN-Online",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLVNLeVd3b1lKRlI2QzNQMkY0MXRvMWJRY3F1THBGRFAzN0RBWmZITUlmYXppdjFkeXNZRXgyOVlCak9HR0d0YUctNnNHVHlpOGdSTkg3c0tMYkFfNV9zUkpyZ2w1SldXSXFMVnhCRkpabjRpSDFkam1YSnB1bWhfdWlNTmVYRno0ZXcwN2lHUW1IdWotTU1YcG1BM0p6WENEc2tUenR5Zk9UdjE2RjVLWGVFVXNERnlqZTFR?oc=5",
+      "published": "2026-12-20T02:01:00+00:00",
+      "source": {
+        "name": "GN-Online",
+        "url": "https://www.gn-online.de"
+      }
+    },
+    {
+      "id": "6809d57ecbb1",
+      "title": "Abnehmspritze oder Magenverkleinerung: Womit nimmt man langfristig mehr ab? - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTEVWUUpoQmVFSFEtX3BKUTRNanQyci1DdDdseHJXM0JJcTBubzR2T2MzTl9uVlYyTFZMUDlQVm5zLW9ObTM0LU9MUEYwU0ZvdkZTM2s0YzV2X3U1S1dvUmZVVUVsbC1YMmcxU0hRRlJjRkk1SHZGQmFYVjE4czRGbXJtM0FERzN1MHlrTmNnNnpxLU9MODRjSUFGTUg2Mk5feVN3Qms0eTU4enBfM2c?oc=5",
+      "published": "2026-12-18T08:35:47+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
@@ -144,40 +164,20 @@
       }
     },
     {
-      "id": "906c531babaf",
-      "title": "Süßstoff kann Darmflora hemmen: Ein Antidepressivum verstärkte den Effekt - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWlcyWlNMU1lqbG9rbjVFa191bTRoOUdxYWVOWDBSanNxREViNGlCNDZ4VndWbmlIaVluLW5iYVpveHJyVGNtN3dsTE5yMTRIVkJNckgtLWloMU5EaGhBWTdPUUdMZ0hSOUN1SVFGci1rWHVGaHQwM0FESFRqZFIxZWpZSEVXZXlKaFlYeEktcTJZWHR3UDdiVC1hOXh6YmRRaGZwOU90b2d5VllzOVZNZA?oc=5",
-      "published": "2026-12-16T08:00:00+00:00",
+      "id": "8ac84ee8de67",
+      "title": "Wer Ibuprofen einnimmt, sollte diese neuen Warnhinweise im Beipackzettel kennen - CHIP",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTVlDS2lMSndoYkRHU2hPSHdKOThKVzEyazF2bW01RHczRk5RNEFVRmY1YW43dlhYNXNuOWdzeFN6S3ZjSXdKRE9HVEoxY1FiS0JtOHBoT3VULVlnb1UtMElDWkJOb3RHQmpTeXo2LUZ4UXViSmlZeWVTR201dzBzYTJlYjJnTk1hU1FlNlBhZjV1dk1FYzBnR3pwei1RdHdLWno3X29qRktPcUl3V1BhXzhWZEVwVnVvRUZ5emlFMHZHVGpMQ0NiVXVYTS1GMnBKQjZ4MXE0OHN2c1d3Qklqd2FNVUtiaFJxSDJVZDJUcEVSa19ST1M4?oc=5",
+      "published": "2026-12-18T05:00:00+00:00",
       "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
+        "name": "CHIP",
+        "url": "https://www.chip.de"
       }
     },
     {
-      "id": "6809d57ecbb1",
-      "title": "Abnehmspritze oder Magenverkleinerung: Womit nimmt man langfristig mehr ab? - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTEVWUUpoQmVFSFEtX3BKUTRNanQyci1DdDdseHJXM0JJcTBubzR2T2MzTl9uVlYyTFZMUDlQVm5zLW9ObTM0LU9MUEYwU0ZvdkZTM2s0YzV2X3U1S1dvUmZVVUVsbC1YMmcxU0hRRlJjRkk1SHZGQmFYVjE4czRGbXJtM0FERzN1MHlrTmNnNnpxLU9MODRjSUFGTUg2Mk5feVN3Qms0eTU4enBfM2c?oc=5",
-      "published": "2026-12-18T08:35:47+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "bca92ba8c84b",
-      "title": "Cholesterinsenker: Frühe Therapie zahlt sich jahrzehntelang aus - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYmJkMUpMWXZNSzdQYW9mSXo5LW1QbHJUYW0zM1BFbFFWWU83a3FNbDVGZFZkZDhadWd1N29DSDdqOUtrQXJJeUhoTVY2dHBJWFFJMy1lQ0Q3bm9VeUJRT012SjdNOEo5M3NCNktZRkxxZy1hOFV6N2Rlc2dOWWF4TTF1aVg5a3VJakVXaUFwa1h2dEhWdE5sZmktb2cyRExQ?oc=5",
-      "published": "2026-12-17T13:39:58+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
-      "id": "858786c29a47",
-      "title": "Medikamente beeinflussen die Darmflora – teils noch Jahre nach Absetzen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZTJyeDFFZy10cmFhLVl5b2hBZDlobmRDRFFXLUdTRUJ1VG9taWhUUVF4ZjJaQnduMGdHSlIyZmZ1ZG5PcFRJZ010UHJnN3MwLWVwSV9KUlhnOXdRdVVmVEk1TzdzOFlQdHFlQ09CVnRNV3pGcDV3cl91LW1GT1FBRy1scDRzNFNnYW44V1NLbU5oR29sQ2xQWmxrVXM0MFA0NDFMVHFmMlM?oc=5",
-      "published": "2026-12-02T08:00:00+00:00",
+      "id": "fc220bff44cb",
+      "title": "Was wir aus 3.000 Jahren Schlafgeschichte lernen können - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlZWSFhJTVlNdkY5a2Q4WWo5ZlBMRHBtbnJYQjZnS1ozcGFwNjNsaHpTbjctQVcxOVJsb1JMSU5PZ3JLQ0FwUExqQk1XTVVwY1lSNF9rOEJQREdSVXNtVzJBOW9GTjF2cERud1VHWGQ2cm5KNS15ZWtPVmpzRXA1ellVSzVjWmtGTk54UWx0VVV4VVNvdlE?oc=5",
+      "published": "2026-12-17T09:35:00+00:00",
       "source": {
         "name": "aponet.de",
         "url": "https://www.aponet.de"
@@ -194,16 +194,6 @@
       }
     },
     {
-      "id": "06062c00a855",
-      "title": "WANN WERDEN DIE MENSCHEN AUFHÖREN, MIT JEDER MAHLZEIT IHRE GESUNDHEIT UND IHR LEBEN ZU RISKIEREN? - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTUxRR2IxLUxZdlRvNW5kV2o1YXE2QUt6aGpfTkVRdFRoendVcmFZTjI5bktZcFVjdTNCRUNmT0xrZWd6bFRaZ2dQV1pZZ1ZEdTdnUXJKZjBfeTAtYWNoZjU3OFF2c0lzMDlpdF81ZUZ2aFNhMk9xZy1vSHRGRDFneWpjZkhTQmlwdklhSl9KRWhLR0dwNk9feG5PZFBIS0lFT2Q1QXZnN08?oc=5",
-      "published": "2026-12-17T15:45:25+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
-      }
-    },
-    {
       "id": "075a40db361f",
       "title": "Medikamente auf Reisen: Das darf ins Handgepäck - ADAC",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmdDVl81RGdjdDZRNXNXSlRFTVhOSVpSQUlwUTlUelB6bnNFcVFRV09lQ2czNTdja0RsNHJVck00Y2hFVHZUM3kyaTRWOVZXWHQ0M182TVJrcGNGcUxtS1pFaU8wczRRRFRycTVmZnFmWE1lQ2g1eVVNekNQd3pSWWFHMnc1anVBY3plbTNB?oc=5",
@@ -211,6 +201,16 @@
       "source": {
         "name": "ADAC",
         "url": "https://www.adac.de"
+      }
+    },
+    {
+      "id": "06062c00a855",
+      "title": "WANN WERDEN DIE MENSCHEN AUFHÖREN, MIT JEDER MAHLZEIT IHRE GESUNDHEIT UND IHR LEBEN ZU RISKIEREN? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTUxRR2IxLUxZdlRvNW5kV2o1YXE2QUt6aGpfTkVRdFRoendVcmFZTjI5bktZcFVjdTNCRUNmT0xrZWd6bFRaZ2dQV1pZZ1ZEdTdnUXJKZjBfeTAtYWNoZjU3OFF2c0lzMDlpdF81ZUZ2aFNhMk9xZy1vSHRGRDFneWpjZkhTQmlwdklhSl9KRWhLR0dwNk9feG5PZFBIS0lFT2Q1QXZnN08?oc=5",
+      "published": "2026-12-17T15:45:25+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -244,16 +244,6 @@
       }
     },
     {
-      "id": "83807cabee9c",
-      "title": "Das Gesundheitsministerium legt Wert auf Importe von Arzneimitteln und Medizinprodukten! - UMY",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zbjN4UnJlcVBxOFYxX29yUmo1VGNMTUJISExmYnkwT0JxUzd2Q3NvdFlobHl1TkNuVEM5OHY1UGxPT3Fia2l5S3ZETDJaNF9Wc0kzT1lKaGlpbUVFNW9xaFJVYW94UQ?oc=5",
-      "published": "2026-12-17T12:43:00+00:00",
-      "source": {
-        "name": "UMY",
-        "url": "https://www.umy.ac.id"
-      }
-    },
-    {
       "id": "53ec7145f0f3",
       "title": "Mehrheit spricht sich in Umfrage gegen höhere Zuzahlungen für Medikamente aus - brennessel magazin",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONEltRk1VVWhQMlNzaHNsT2hfN1Z5OUtWSnhxcElnNGtTWmtCM2xUQWpmenNMZEtfVnI1b0YtLWhBM09JSkplSWg1bXFLOHRhRDFFMkdreEFkTGpjUXVEa3NPODljYl9DbHEzRlJISGVoczRZa2NxSWNwNTRhZnBCWnIyd3RfRUFycWFJU1N0Ync2U0VRT0VoRVZueFF3VV8wRDA3eExlM3lmWms?oc=5",
@@ -264,13 +254,13 @@
       }
     },
     {
-      "id": "320584f70e30",
-      "title": "Bericht der Finanzkommission: Frontalangriff auf moderne Arzneimittelversorgung - gesundheit adhoc",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ29CT05QbDdRMU5YUnd6Y2J5aXpweWN4UFhFZHZJNEVqMUc5VmFnOXNuVnhJTkFLVEhGUUp4dmJGc1J5SEIxVVdhZmdPRHVHWUx1R09TcFlWZHF3RHZBTXZRTmtqZmtmWUMyM25rY3BVRXhtdXRwa29fTlc4MzlXazdaN2E5STd2SWQtVU1LdlBsVGZ2UVVXbXRYYzZ0bEc3MDEtMUU0UlM3RTdhNEUxTQ?oc=5",
-      "published": "2026-12-15T12:41:06+00:00",
+      "id": "83807cabee9c",
+      "title": "Das Gesundheitsministerium legt Wert auf Importe von Arzneimitteln und Medizinprodukten! - UMY",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zbjN4UnJlcVBxOFYxX29yUmo1VGNMTUJISExmYnkwT0JxUzd2Q3NvdFlobHl1TkNuVEM5OHY1UGxPT3Fia2l5S3ZETDJaNF9Wc0kzT1lKaGlpbUVFNW9xaFJVYW94UQ?oc=5",
+      "published": "2026-12-17T12:43:00+00:00",
       "source": {
-        "name": "gesundheit adhoc",
-        "url": "https://www.gesundheit-adhoc.de"
+        "name": "UMY",
+        "url": "https://www.umy.ac.id"
       }
     },
     {
@@ -284,13 +274,13 @@
       }
     },
     {
-      "id": "6439a573de86",
-      "title": "HIV: Wie Medikamente vor einer Ansteckung schützen - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnB5WnRUaE50V1FNMDNhM0VyYXZybTRHdUNFcU9jdEw5c3kwQ3BTeGpOTlJHWHJvNXlvejJINU9FRkp6MkRkQXg2RExfOXJNWjN2cno2Y0tseVpqWm5QUndTUEllRldsWTJ1MTlXN1UzM1laM2tPaHpPRlFLeHhlYXZMUnVkYjZtZFdNY0xVMA?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
+      "id": "320584f70e30",
+      "title": "Bericht der Finanzkommission: Frontalangriff auf moderne Arzneimittelversorgung - gesundheit adhoc",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ29CT05QbDdRMU5YUnd6Y2J5aXpweWN4UFhFZHZJNEVqMUc5VmFnOXNuVnhJTkFLVEhGUUp4dmJGc1J5SEIxVVdhZmdPRHVHWUx1R09TcFlWZHF3RHZBTXZRTmtqZmtmWUMyM25rY3BVRXhtdXRwa29fTlc4MzlXazdaN2E5STd2SWQtVU1LdlBsVGZ2UVVXbXRYYzZ0bEc3MDEtMUU0UlM3RTdhNEUxTQ?oc=5",
+      "published": "2026-12-15T12:41:06+00:00",
       "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
+        "name": "gesundheit adhoc",
+        "url": "https://www.gesundheit-adhoc.de"
       }
     },
     {
@@ -314,6 +304,16 @@
       }
     },
     {
+      "id": "572edda0c96b",
+      "title": "Essen und Gesundheit – die engen Beziehungen zwischen Lebensmitteln und Arzneimitteln in der Chinesischen Medizin - Springer Nature",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YR0F5TlNMd0lDSmh2cnF2M2d3WHlTRVFaNURNUDRjcXhQN2xIUERaUUpncDJNNGIzbjkwT3pSR3g5U0NIYzE1NUg2OERVekRNMWVaYTJDSWxwQ1NhZHFXYUotSnNiQVFqRlhaOQ?oc=5",
+      "published": "2026-10-23T07:00:00+00:00",
+      "source": {
+        "name": "Springer Nature",
+        "url": "https://link.springer.com"
+      }
+    },
+    {
       "id": "28b452c5f612",
       "title": "Modernes Epidemiegesetz noch immer ausständig - Der Rechnungshof",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHJLazZVamc0WVNLZ1BzYTc5ZVBzUk9tNUZaR2QwRjJHNXhMRzg0ZndkMXJkWWJWSEFUNEJMZW53bkw4RG1YeTkxWnVOWFcyXzRDZTdoT0lGNTNQRlN1TWdINkRmdFY4QWRFWU5LdmFOX0F3ZXRuWFFzWUd5QUwzWDRxaUR2VklrdHgxaXVkZU4yRGlQV18welpBZmx5WVlhMldmVU84WFM1cU1vR1Br?oc=5",
@@ -324,13 +324,13 @@
       }
     },
     {
-      "id": "572edda0c96b",
-      "title": "Essen und Gesundheit – die engen Beziehungen zwischen Lebensmitteln und Arzneimitteln in der Chinesischen Medizin - Springer Nature",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YR0F5TlNMd0lDSmh2cnF2M2d3WHlTRVFaNURNUDRjcXhQN2xIUERaUUpncDJNNGIzbjkwT3pSR3g5U0NIYzE1NUg2OERVekRNMWVaYTJDSWxwQ1NhZHFXYUotSnNiQVFqRlhaOQ?oc=5",
-      "published": "2026-10-23T07:00:00+00:00",
+      "id": "f57aa2a1f70e",
+      "title": "Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente - Vodafone live",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmZQMV9xYVRIUk9lMlJ6SlMyWmtqc1NfeVdpOU5CdTRoU1F4aklvcHdVOGR0R0k5S0VWQ1R6M0FzR3ZvU0tXWFBGcnoyMlNsMl9IU0dsaUVMYjAtWVRteU1BakxNaWtVM0xzSHBXWEhlZEVVMjFvMFZweXlRQ1FEZU4zQzJpVWZhTG9CS1R5UTk5b1hma2hIWWVJQU1MNFhNeVpFcmt1VzZjc3o4NFp6U21NR2Z3bmgzeUVR?oc=5",
+      "published": "2026-12-19T02:03:00+00:00",
       "source": {
-        "name": "Springer Nature",
-        "url": "https://link.springer.com"
+        "name": "Vodafone live",
+        "url": "https://live.vodafone.de"
       }
     },
     {
@@ -604,16 +604,6 @@
       }
     },
     {
-      "id": "d50850f44495",
-      "title": "Studie zeigt: Viele ältere Menschen haben Probleme bei der Einnahme ihrer Medikamente - aponet.de",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORXRObGctTUs4SkloQ3M4djlla1E5bWNZbGVVUldQYXY5TG8zZzVlVHRUanNRVWVJaU9yMnZNeF93Tkk1WmdmNGhmYWI5NWZQRVAzTlZ1RTlNeV9tOWNMVmRmY2h5T0MySkdSZTZlaWRRQzdXYU82VlZWOUxjMkU3Z1F6alRlUEZPRHpOSUtoVENYNGZjd0JVYnRUZ0QzUjBIa1VvZDFsdlJQZ0h4Y0xSMy1R?oc=5",
-      "published": "2026-06-26T07:00:00+00:00",
-      "source": {
-        "name": "aponet.de",
-        "url": "https://www.aponet.de"
-      }
-    },
-    {
       "id": "9fa13ce5acf5",
       "title": "Gesundheitspolitik: FKG-Vorschläge greifen zu kurz - vfa. Die forschenden Pharma-Unternehmen",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUjg5NnZRbzBkeGZJUTc4VXZzVzRvT0VDZnlNRmp4RndIZ2VuNUtycF9takkxRlJXLWk1MmxBcVlSMHd2QWotQ2pxSlZidHc3NDVUanVpNFF6SFI2c216Y2RvbHBxV051eV9HOTI0S1R0ZldsdFZfMlRZY2U4SUZVczJsa1Mxa2VLN1Utb2dNQ2tRTnZHNEo5bEQxSWM2UzRfRUJHQw?oc=5",
@@ -621,6 +611,16 @@
       "source": {
         "name": "vfa. Die forschenden Pharma-Unternehmen",
         "url": "https://www.vfa.de"
+      }
+    },
+    {
+      "id": "d50850f44495",
+      "title": "Studie zeigt: Viele ältere Menschen haben Probleme bei der Einnahme ihrer Medikamente - aponet.de",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORXRObGctTUs4SkloQ3M4djlla1E5bWNZbGVVUldQYXY5TG8zZzVlVHRUanNRVWVJaU9yMnZNeF93Tkk1WmdmNGhmYWI5NWZQRVAzTlZ1RTlNeV9tOWNMVmRmY2h5T0MySkdSZTZlaWRRQzdXYU82VlZWOUxjMkU3Z1F6alRlUEZPRHpOSUtoVENYNGZjd0JVYnRUZ0QzUjBIa1VvZDFsdlJQZ0h4Y0xSMy1R?oc=5",
+      "published": "2026-06-26T07:00:00+00:00",
+      "source": {
+        "name": "aponet.de",
+        "url": "https://www.aponet.de"
       }
     },
     {
@@ -744,12 +744,12 @@
       }
     },
     {
-      "id": "47afc2884d76",
-      "title": "Hitzewelle: Medikamente wie die Pille verlieren ihre Wirkung - geo.de",
+      "id": "7a99adaec5c0",
+      "title": "Hitzewelle: Medikamente wie die Pille verlieren ihre Wirkung - Geo.de",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlBGMHYwcEltMnpsU3BxSjY5LTdwcEVsQ2pSeDJNd3pwTS1OZ3JCWmpMYmVnaTg4R01KS2FGeWN3QmJwYzg2dEphb24yVlRKbnFKUGtlN2tMdkswbXRnQ1VqRUItTUtzaWhGNjgtNDE0YjlBTENHeG9acmFaRk84Q0hnamZXU2JRbkxLYmtnN1NWeVZjVFkxS09uRWFzVEI3WUtxbm5BbTdPLW1pcVdjYw?oc=5",
       "published": "2026-06-19T07:00:00+00:00",
       "source": {
-        "name": "geo.de",
+        "name": "Geo.de",
         "url": "https://www.geo.de"
       }
     },
@@ -804,16 +804,6 @@
       }
     },
     {
-      "id": "ee0848383f96",
-      "title": "Finger weg von zu viel Billig-Viagra: Zollbusse wird teuer - Beobachter",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYS1PamZ6Y2hzTFNUWjRGOTY0MGtnV3U2SFctNXVqelZsNXQzaEc4QzJNQjVqUjRhS0RELWFjWlM5am1ueUprc0h2THVVSzFDZ2ZTWkxBVm8yakV3YS1yb2pOWGxIeHNjczk4blJsWGlFOHlvUmdIenNhR2tWVDBBWmZ3WEo4ekpUWXJwazZXVV9IQXhRZjZuQnZBX3hGcWphVWhyaEhLVHNiNTdsczhQWlpJSklLWWxwanJ0QXl3cGN5N3JwQ1prSHpNQQ?oc=5",
-      "published": "2026-02-24T08:00:00+00:00",
-      "source": {
-        "name": "Beobachter",
-        "url": "https://www.beobachter.ch"
-      }
-    },
-    {
       "id": "bfaa55a07020",
       "title": "Lettland will im Einklang mit WHO-Empfehlungen den Zugang der Bevölkerung zu Arzneimitteln verbessern - World Health Organization (WHO)",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ0k1d1FLSG9YQWVIaVZLYzc3NlUzdURKM2FHc2tZR25lQlVMWFZxcndHM3hNbmRSMTRNZ1JWc2Y2WFpURWs2cDE1Mk5fdXpVb0pLbFFZc0RGSzNXajY2NC1sVlVlcXVkZ2RUeW9keW02UlYxMGFlU3FTVVo5a3RhV09KLTF3Qy01bnpxTGd1MHhOYW5fTURPLTVNa1cwZmM5by1zNmczdUZBVUZ0Ymtrd1hBVi04VS02V08zRkJucTVMSXZUR2Jtd3hZMVF1WkpXdnc?oc=5",
@@ -821,6 +811,16 @@
       "source": {
         "name": "World Health Organization (WHO)",
         "url": "https://www.who.int"
+      }
+    },
+    {
+      "id": "ee0848383f96",
+      "title": "Finger weg von zu viel Billig-Viagra: Zollbusse wird teuer - Beobachter",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYS1PamZ6Y2hzTFNUWjRGOTY0MGtnV3U2SFctNXVqelZsNXQzaEc4QzJNQjVqUjRhS0RELWFjWlM5am1ueUprc0h2THVVSzFDZ2ZTWkxBVm8yakV3YS1yb2pOWGxIeHNjczk4blJsWGlFOHlvUmdIenNhR2tWVDBBWmZ3WEo4ekpUWXJwazZXVV9IQXhRZjZuQnZBX3hGcWphVWhyaEhLVHNiNTdsczhQWlpJSklLWWxwanJ0QXl3cGN5N3JwQ1prSHpNQQ?oc=5",
+      "published": "2026-02-24T08:00:00+00:00",
+      "source": {
+        "name": "Beobachter",
+        "url": "https://www.beobachter.ch"
       }
     },
     {
@@ -974,16 +974,6 @@
       }
     },
     {
-      "id": "5d8c89f1b6f0",
-      "title": "Gesundheitsökonom Kugler: \"Wir bezahlen nur wirklich nützliche Medikamente\" - MDR.de",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDlDNjhEYjgwOHl4R3NZUWFqaEo4Qkd4OUZISDllZG9TcVJubHF1MnUwRVRPY2pZLWZFdlQzdktxelU5SktXdlBaSkIxcFJjN2dJUXJTYklvSFpOckcxSjdvRkxRM0RjRy0yUEtIRWVPWF9JZmNMc1d1NXFMWHFVajJ0LWY1cDh6Ql9aYmFUQnE4LVlGNUFIZW5IR0E5TU5nak5ESlB0d2hSU2U0UWJQeWRfZllHVkcyeGdMVi1uRlFFU25OV0dv?oc=5",
-      "published": "2026-04-26T07:00:00+00:00",
-      "source": {
-        "name": "MDR.de",
-        "url": "https://www.mdr.de"
-      }
-    },
-    {
       "id": "d9882fc31b6c",
       "title": "Medikamente werden bald bis zu 70 Prozent teurer - Beobachter",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ3NWRV90cUlESXREdHVPMmEwY1VxSnNUTFNRS1dmLWJ1WEdCSjl6RzVjaTdfYUNRRF9jWVZaSDZ4aFl5cnRMZmxlRUtGVVZ0YWJmd3NRZm5XRWp5d2NNcnVhZlBtaFpRRk9uV0xVNERHWE91ZnJOR2ZUS2lsQXJCSUhlbTUyT01ueGNvdFRIbXV0cEtvUmVaWg?oc=5",
@@ -991,6 +981,16 @@
       "source": {
         "name": "Beobachter",
         "url": "https://www.beobachter.ch"
+      }
+    },
+    {
+      "id": "5d8c89f1b6f0",
+      "title": "Gesundheitsökonom Kugler: \"Wir bezahlen nur wirklich nützliche Medikamente\" - MDR.de",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDlDNjhEYjgwOHl4R3NZUWFqaEo4Qkd4OUZISDllZG9TcVJubHF1MnUwRVRPY2pZLWZFdlQzdktxelU5SktXdlBaSkIxcFJjN2dJUXJTYklvSFpOckcxSjdvRkxRM0RjRy0yUEtIRWVPWF9JZmNMc1d1NXFMWHFVajJ0LWY1cDh6Ql9aYmFUQnE4LVlGNUFIZW5IR0E5TU5nak5ESlB0d2hSU2U0UWJQeWRfZllHVkcyeGdMVi1uRlFFU25OV0dv?oc=5",
+      "published": "2026-04-26T07:00:00+00:00",
+      "source": {
+        "name": "MDR.de",
+        "url": "https://www.mdr.de"
       }
     },
     {
