@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Onkologie (cancer)"
+title: "Nachrichten zu Krebs (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Onkologie (cancer). 50 Beiträge, 17 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Krebs (cancer). 50 Beiträge, 17 verwandte Arzneimittel."
 permalink: /news/cancer/
 last_modified_at: 2026-12-20
 ---
 
-# Nachrichten zu Onkologie (cancer)
+# Nachrichten zu Krebs (cancer)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Onkologie (cancer)?">
-<strong>Onkologie (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Krebs (cancer)?">
+<strong>Krebs (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,14 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und 
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Johann Lafer „nur bedingt heilbar“: Star-Koch gibt Gesundheitsupdate – „Mit dem Krebs sterben“](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
+
+2026-12-19
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
+
+---
 
 ### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
 
@@ -434,14 +442,6 @@ Quelle: [Nacionale](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFNFenI
 2026-12-04
 
 Quelle: [Kreiszeitung Wesermarsch](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjdBQjEyNWxUMnpsM3FldlpIa20ySVBBcTNJbE9sZzVuNW9XVU03UlBfYzlocjYxZ0FybWlZYzFiM2lOQlZNQ1VDWjZ6QTltWE1ra0k5TS1vNVAwQ3FTeFZ6X1RzRVFUa1I2V2xxNXFKaXpiYThTZmdadDZ1T0FfZHNxRGJfZ252OGhPUE15akhiaW9uR1dmYUl5ZW9ZbnRTLXEwVGRRWTRXc2djeHNCUnZlTlk5bmdFbGZfM3o3eHVnTHZEMmVv?oc=5)
-
----
-
-### [Sarah Kuttner: Moderatorin rechnet im April mit Krebs-OP](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5)
-
-2026-12-04
-
-Quelle: [GALA.de](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmNVcVNBeFNVMnlSOXdUM1dFbC00c3Bsa1VLeXVGdVE2bzkyVm1wWHJuaGhiRlVkV09aYkxpU2tSLTQ5TjdhRzUwNlBtX3FucWt2V0xlRWtORlVLWHpQTDBrTmJjdXF6Yjl5T1Vac0tkSndTZlpMSHktMi1NTGxHclZDTHdJQmR1b01ZUVVDeWRSSV9WOTR4OGhZLVJKUDljeEcw?oc=5)
 
 ---
 

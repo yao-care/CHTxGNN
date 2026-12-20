@@ -44,6 +44,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanibum mit d
 
 ## Verwandte Nachrichten (50)
 
+### [Johann Lafer „nur bedingt heilbar“: Star-Koch gibt Gesundheitsupdate – „Mit dem Krebs sterben“](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
+
+---
+
 ### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Onkologie</span>
@@ -531,16 +541,6 @@ Quelle: [MOPO](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZscTdzc0Ro
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Limmattaler Zeitung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUDRJMU8tV1pDWDBUOXVTTktxQXRIdnlqQUhTb2JqYURxMGpnOEVFMEpvNURLTTVlTGtFNXN3Wk9PZ3VCT0xwaWthM1daeFdxN18wZEVDRV9qdGpibDJaQm9PRENfQzRocnNBMHdwN19oXzJGVFlOcFQzUHgxT1lhNzJJRG93Q2tKUHVRcDRBdkVHdnRTZDg5OUx2Rnc4Vzd4dlc0Vjg4ZTJDRnFlMW1jRHppYWdRaGlJWWduQmVTTHhVZElWaHgzVGw5MFYzOGFPUWNjU1dYUGZWQ0RjU0w4?oc=5)
-
----
-
-### [Der 7-jährige Junge mit Krebs wird zu den Händen seiner Mutter und den Augen seiner Großmutter.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVWh5ZmM4S3pfQkM1THdIeFdEZnNNeWYzOVJuQzBnWEdUT2dlUWRQMnJmQnllMEhhNHVKMGN2S2lMeFp3TDJyOFFPbm5OQlN2ek82cDcyREczT1hhOHk1YnA1SDU5YTNnS3BRRFVlaWdHVjFxZU42eXBUWjAtb1QwZklrMGpRSjgtc2RWR204VFFNeWM?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVWh5ZmM4S3pfQkM1THdIeFdEZnNNeWYzOVJuQzBnWEdUT2dlUWRQMnJmQnllMEhhNHVKMGN2S2lMeFp3TDJyOFFPbm5OQlN2ek82cDcyREczT1hhOHk1YnA1SDU5YTNnS3BRRFVlaWdHVjFxZU42eXBUWjAtb1QwZklrMGpRSjgtc2RWR204VFFNeWM?oc=5)
 
 ---
 

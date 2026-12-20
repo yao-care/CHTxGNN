@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Telbivudinum. 9 vorhergesagte Indikationen."
 permalink: /news/telbivudinum/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Telbivudinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Telbivudinum?">
-<strong>Telbivudinum</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Telbivudinum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Telbivudinum mit d
 <p><a href="{{ '/drugs/telbivudinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (13)
+
+### [Die Behandlung und das Management von Hepatitis B und C auf die Ebene der Primärversorgung bringen: Von Pilotprojekten zur Ausweitung.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXRmSXlJdjFpaVJaUFJqUXU5aHpsb3h1VnpOTEVfTVdzcGJNY21Wcy1hTUc3dzBvS1psbFhxWG5kaW1FNHV1eU1BZ1o4T3VHTUJYNThTNlQ3UVNoWkxseHhYYVdndEo5VEN2YXc1N3BDNG80b1kzdUFsQU8taWZ1alIxd3RONHp0NFdrMUl2ZjFfRDlTa1dOaGVaTUY2U1BlVFZvZUhyVEM2S2IxTGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Hepatitis B</span>
+
+<span class="news-basis">Bezug: “Hepatitis B” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXRmSXlJdjFpaVJaUFJqUXU5aHpsb3h1VnpOTEVfTVdzcGJNY21Wcy1hTUc3dzBvS1psbFhxWG5kaW1FNHV1eU1BZ1o4T3VHTUJYNThTNlQ3UVNoWkxseHhYYVdndEo5VEN2YXc1N3BDNG80b1kzdUFsQU8taWZ1alIxd3RONHp0NFdrMUl2ZjFfRDlTa1dOaGVaTUY2U1BlVFZvZUhyVEM2S2IxTGc?oc=5)
+
+---
 
 ### [Hepatitis C erhöht Leberkrebsrisiko drastisch: Warum viele Infizierte keine Therapie erhalten - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXlGT3NHNDZqS19ZT3RvTE1NZWhUYmJQQld5TTAzR2lqS21OTWVaUC1uQlpCV1dtWXpDZWUxaTFRU0dlckxhOTI0X01OYW9UTnFmaDVCQmdTOVF1UGJKbmVaYUlmMWdiLThTYkJSUkdiaVlfUk5VM0k2NXRCaVBYUlp2eFBSQi1KQVdROFN0OG5SZkZqNkFSRmExbXUzdWNiV2ZnQ2ptbm1hcHNjaVRPNjJadnpyZXdEZEVjY0Y2VkhiNzMyRk9aZkVINENuV010UVI4RlNfcw?oc=5)
 

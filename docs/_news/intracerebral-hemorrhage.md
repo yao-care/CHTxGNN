@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hirnblutung (intracerebral hemorrhage)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hirnblutung (intracerebral hemorrhage). 4 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hirnblutung (intracerebral hemorrhage). 5 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Hirnblutung (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hirnblutung (intracerebral hemorrhage)?">
-<strong>Hirnblutung (intracerebral hemorrhage)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Hirnblutung (intracerebral hemorrhage)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hirnblutung“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Hirnblutung, Koma – Ski-Star hat über Rückkehr auf Sturz-Piste entschieden](https://news.google.com/rss/articles/CBMikwFBVV95cUxONDlvNlZidXl6dm9Ic21xbzkwVlhIenNiS0EwQ3htVjJwQWNBdXppOG8wNlBWeVNkNHVoUUhrMERNNkhoWFltTWJMdGFBZDdZUHNMUW1qNjBpLUJrdUd1Qm9oQUlzUmJFTnFjSVlsWUlTaTZsa0hEdHYtOFlEOTVFc0lINnJCcFBfUm5zS0VMdGd0eU0?oc=5)
+
+2026-12-20
+
+Quelle: [Heute](https://news.google.com/rss/articles/CBMikwFBVV95cUxONDlvNlZidXl6dm9Ic21xbzkwVlhIenNiS0EwQ3htVjJwQWNBdXppOG8wNlBWeVNkNHVoUUhrMERNNkhoWFltTWJMdGFBZDdZUHNMUW1qNjBpLUJrdUd1Qm9oQUlzUmJFTnFjSVlsWUlTaTZsa0hEdHYtOFlEOTVFc0lINnJCcFBfUm5zS0VMdGd0eU0?oc=5)
+
+---
 
 ### [Hirnblutung! Tierschützer und TV-Star Alex Panknin stirbt während Dreharbeiten](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWRkU05zSEZPSXh6OF9fQUI3czZfX2xudzNMTmRpZ2hCTGo4YkF4ZnQwQ0RwRUV6MG00LUN6eDJjSm1LR1cwSGstMmpGNlgwYjhhUF9aOExITzZ5NTJrb0J2YnI3bUlpMWZOM19BWGF2M3EtZjBFYWR0RmI1VHFDcGpkb2JMalRHSDNSQWQtRE40ODlUVllhcFJrNG9GM2FWV2dMRW1TRFNWZm9hd3M4QXVlSW5FYkhiQU8tc0xZcGI5SDd3a25z?oc=5)
 
