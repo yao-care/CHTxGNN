@@ -44,6 +44,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bendamustinum mit 
 
 ## Verwandte Nachrichten (50)
 
+### [„Ich brach in Tränen aus, als bei meinem einjährigen Sohn Krebs diagnostiziert wurde, aber wenn ich zusammenbreche, wer wird sich dann um ihn kümmern?“](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5)
+
+---
+
 ### [Nach Krebs-Schock: Torsten Sträter ist "durchtraumatisiert"](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzA0b25MdlUzbklxYXktSUFJZGF0MlN5S2laMkU5ZWFvaFlvbnFjM294WklJYUN0RXlZc0xwVU1iWFVYRWg3T3drNXl1Wi1qemlVVlEwOGFvSUpldnBBMHRraHB1SERBMjlONUpZVEthdjdDYlhnZVdaR21vTGxFbnZFTnFfQUQweTdWaWxBdWZZV3lQT09vcFlVcDg1YjdRSGd3V2Rlcw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">Krebs</span>
@@ -531,16 +541,6 @@ Quelle: [RTL+](https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllL
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
 
 Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMib0FVX3lxTE9YYjVOZm1EbGVqUmdVaFRiYnhaX0d4VXl4SDZQdkNORklDZ29HaVo4VGdsOGFjdFluRnN5Zk53cTRQeFgyNE01S0ZyLXpUb1pkQkRuUlBrYmR5MGtGSWlMVFJGUFNKVDNoSkJ6enB1WQ?oc=5)
-
----
-
-### [Krebs-Kampf verloren - Ex-Europameisterin verstirbt mit nur 34 Jahren - Kronen Zeitung](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiSFR3NXl0enUtb193OXJmUmlkVG9NMlBVMFZCSTBvT09nanZ0eTdOblN4THV3U3RqSUd5Q01GR2ozLVJUblFF?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiSFR3NXl0enUtb193OXJmUmlkVG9NMlBVMFZCSTBvT09nanZ0eTdOblN4THV3U3RqSUd5Q01GR2ozLVJUblFF?oc=5)
 
 ---
 

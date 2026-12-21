@@ -41,6 +41,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Docetaxelum mit de
 
 ## Verwandte Nachrichten (50)
 
+### [„Ich brach in Tränen aus, als bei meinem einjährigen Sohn Krebs diagnostiziert wurde, aber wenn ich zusammenbreche, wer wird sich dann um ihn kümmern?“](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5)
+
+---
+
 ### [Nach Krebs-Schock: Torsten Sträter ist "durchtraumatisiert"](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzA0b25MdlUzbklxYXktSUFJZGF0MlN5S2laMkU5ZWFvaFlvbnFjM294WklJYUN0RXlZc0xwVU1iWFVYRWg3T3drNXl1Wi1qemlVVlEwOGFvSUpldnBBMHRraHB1SERBMjlONUpZVEthdjdDYlhnZVdaR21vTGxFbnZFTnFfQUQweTdWaWxBdWZZV3lQT09vcFlVcDg1YjdRSGd3V2Rlcw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">Krebs</span>
@@ -528,16 +538,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMickFVX3lxTE95d
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
 
 Quelle: [varisano | Kliniken Frankfurt-Main-Taunus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQUFVOXJXTXhCQm4xVE01RG51dkYtME5VNV9zX1lDQ1YxYTFqQXdqQ2VPT082Tk02d3I1MkRuRm9UVFNTUVdwR2xzc0RtcnJySkMxa01ybV95aXV4SXhaNXk0WEhmSE52ZE1OaVZDTUVCZmVxS1RNcmRPOXE3MEwxeXJnS1BUa2VsNlFVOVRQdjZjOU51dGx1NS1BN0dzZ2hGZUdlU3pyRXloWVd2azZLbTZjT29yZklTX0MxQXJ0WnNPU3hEOVdzVEliYkluLTdaaXZfQg?oc=5)
-
----
-
-### [Prinzessin Kate mit emotionalen Worten: „Für alle, die ihr Leben durch Krebs verloren haben“](https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTIzdVMxUDEtOWtqQXV2YWliZmJtQXNhZ0lfTDBQQnFSVmlIMVZ5NFE1cVB4b09PX0Zub0xPRUVSWUIteTYyQ3MzMC1BTDRJZVgwUmxGMy1vWnpCdEw2eHRiUzhWZFN2UzZQREZGNzJaeGpnRUc2Nkd2b1ZIQzkwU0lTMC1HTWdINEhmenExVW9kZWVuZHpQN29MWnBCSnd1TXVKWG9NRDliUmZMZnRiYW9wU2RrQnZTRGU5MVNkbzR4TExjdm80OHJVWmU4SzBGak1tRA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Merkur](https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTIzdVMxUDEtOWtqQXV2YWliZmJtQXNhZ0lfTDBQQnFSVmlIMVZ5NFE1cVB4b09PX0Zub0xPRUVSWUIteTYyQ3MzMC1BTDRJZVgwUmxGMy1vWnpCdEw2eHRiUzhWZFN2UzZQREZGNzJaeGpnRUc2Nkd2b1ZIQzkwU0lTMC1HTWdINEhmenExVW9kZWVuZHpQN29MWnBCSnd1TXVKWG9NRDliUmZMZnRiYW9wU2RrQnZTRGU5MVNkbzR4TExjdm80OHJVWmU4SzBGak1tRA?oc=5)
 
 ---
 

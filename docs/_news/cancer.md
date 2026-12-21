@@ -45,6 +45,14 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und list
 
 ## Verwandte Nachrichten (50)
 
+### [„Ich brach in Tränen aus, als bei meinem einjährigen Sohn Krebs diagnostiziert wurde, aber wenn ich zusammenbreche, wer wird sich dann um ihn kümmern?“](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5)
+
+2026-12-20
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5)
+
+---
+
 ### [Nach Krebs-Schock: Torsten Sträter ist "durchtraumatisiert"](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzA0b25MdlUzbklxYXktSUFJZGF0MlN5S2laMkU5ZWFvaFlvbnFjM294WklJYUN0RXlZc0xwVU1iWFVYRWg3T3drNXl1Wi1qemlVVlEwOGFvSUpldnBBMHRraHB1SERBMjlONUpZVEthdjdDYlhnZVdaR21vTGxFbnZFTnFfQUQweTdWaWxBdWZZV3lQT09vcFlVcDg1YjdRSGd3V2Rlcw?oc=5)
 
 2026-12-20
@@ -434,14 +442,6 @@ Quelle: [varisano | Kliniken Frankfurt-Main-Taunus](https://news.google.com/rss/
 2026-12-08
 
 Quelle: [Merkur](https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTIzdVMxUDEtOWtqQXV2YWliZmJtQXNhZ0lfTDBQQnFSVmlIMVZ5NFE1cVB4b09PX0Zub0xPRUVSWUIteTYyQ3MzMC1BTDRJZVgwUmxGMy1vWnpCdEw2eHRiUzhWZFN2UzZQREZGNzJaeGpnRUc2Nkd2b1ZIQzkwU0lTMC1HTWdINEhmenExVW9kZWVuZHpQN29MWnBCSnd1TXVKWG9NRDliUmZMZnRiYW9wU2RrQnZTRGU5MVNkbzR4TExjdm80OHJVWmU4SzBGak1tRA?oc=5)
-
----
-
-### [Krebs im Dezember: Lange bleibt es nicht mehr, wie es ist](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZscTdzc0RoSHVwT3hZYTQ4ZFU0NWJTdlU5UlI1SGtxNF8wMEdja3FNZkMzNVVqTy1laWRSX2htQl9lRUg1QkFvT0ZzajVrcm9zTURRQ29GUXVabmRtWTBGRmphSC10N1RfdXItdk5Hd2RZSXdyeVoxT2FwR3JLOFhfMTg2LS1EUHh1Ul84T2tzV2xBcS05N3R4c0wtNE5NbTF4dDlyYjZ1RDJWNlE?oc=5)
-
-2026-12-08
-
-Quelle: [MOPO](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZscTdzc0RoSHVwT3hZYTQ4ZFU0NWJTdlU5UlI1SGtxNF8wMEdja3FNZkMzNVVqTy1laWRSX2htQl9lRUg1QkFvT0ZzajVrcm9zTURRQ29GUXVabmRtWTBGRmphSC10N1RfdXItdk5Hd2RZSXdyeVoxT2FwR3JLOFhfMTg2LS1EUHh1Ul84T2tzV2xBcS05N3R4c0wtNE5NbTF4dDlyYjZ1RDJWNlE?oc=5)
 
 ---
 

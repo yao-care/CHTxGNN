@@ -1,132 +1,127 @@
 {
-  "last_updated": "2026-12-21T02:41:08.456130+00:00",
+  "last_updated": "2026-12-21T09:40:53.537032+00:00",
   "total_count": 471,
-  "matched_count": 413,
+  "matched_count": 416,
   "news": [
     {
-      "id": "61b701a117d3",
-      "title": "\"Wünsche werden kleiner\": Torsten Sträter offen darüber, was seine Krebserkrankung veränderte",
-      "published": "2026-12-20T17:30:00+00:00",
-      "summary": "\"Wünsche werden kleiner\": Torsten Sträter offen darüber, was seine Krebserkrankung veränderte&nbsp;&nbsp;Joyn",
-      "sources": [
-        {
-          "name": "Joyn",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObzJmNlpaY0VsQ2dxT244YkJ5T0p2ZnNfNEw3bjVIdm8tVmx5NUc2VlpZNjZXVUhXVWZGNm05dUpHV0Y4VjkzTWVpekhIaVgtdXBSdHFrXzBPZ1Rvak1fdmZXOGpUODBNN3h0UXBCYk9JbjEtYWhDYkx0MHRqdmJZWnduN3Q5bjEycGlFSnpfOWoyZnVzUDlUenpEN3BnaTU0YUcwUm9FVkl2SGFITUpPaVFRaHFBTnlRNGNObU84bU5yWlVFb0E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "07a90c4ea5fe",
-      "title": "Nach Krebs-Schock: Torsten Sträter ist \"durchtraumatisiert\"",
-      "published": "2026-12-20T15:48:00+00:00",
-      "summary": "Nach Krebs-Schock: Torsten Sträter ist \"durchtraumatisiert\"&nbsp;&nbsp;Promiflash",
-      "sources": [
-        {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzA0b25MdlUzbklxYXktSUFJZGF0MlN5S2laMkU5ZWFvaFlvbnFjM294WklJYUN0RXlZc0xwVU1iWFVYRWg3T3drNXl1Wi1qemlVVlEwOGFvSUpldnBBMHRraHB1SERBMjlONUpZVEthdjdDYlhnZVdaR21vTGxFbnZFTnFfQUQweTdWaWxBdWZZV3lQT09vcFlVcDg1YjdRSGd3V2Rlcw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "81beaaff17c4",
-      "title": "So geht es Torsten Sträter ein Jahr nach Tumor-Schock: \"Bin durchtraumatisiert\"",
-      "published": "2026-12-20T15:20:02+00:00",
-      "summary": "So geht es Torsten Sträter ein Jahr nach Tumor-Schock: \"Bin durchtraumatisiert\"&nbsp;&nbsp;TAG24",
-      "sources": [
-        {
-          "name": "TAG24",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Tumor"
-        }
-      ]
-    },
-    {
-      "id": "5689dba71972",
-      "title": "Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben",
-      "published": "2026-12-20T13:04:50+00:00",
-      "summary": "Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben&nbsp;&nbsp;RiffReporter",
-      "sources": [
-        {
-          "name": "RiffReporter",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "895a8fcdd524",
-      "title": "Gesundheitsversorgung: Höhere Arznei-Zuzahlung nervt Kassenpatienten",
-      "published": "2026-12-20T11:20:00+00:00",
+      "id": "0468e0c90c15",
+      "title": "Umfrage zu GKV-Sparplänen: Mehrheit würde Zuzahlungen komplett abschaffen - Pharmazeutische Zeitung",
+      "published": "2026-12-21T08:30:08+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "WirtschaftsWoche",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmt0RGlIbi1NZlhSRTVseXhXSkFwWWhIUWpYTkEzMld6S05JQUQxVWxXQVlSN2ZQYjBCTUtsV3ZzczZZMF83M1FORWpZYkZPa1VXM2NBVkVGS1FmUTlTOTR3ZnNqQmhrWHJlUWcxOVNkQmdqNURJZk1FRkp5amgwN09ERXJIR2I2RVRpeDZYOTg3Nzg3dktHWEpNQkdNMzZ4bS11Rl9mbHNGUm5GNkhJX2ZIZjIyMC0tcXZtSmpqOWlDcmNmaHF2bjY1TFlkQjI2ZjVBQw?oc=5"
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTm5Zb1c0YVhsT0VDNEhkbDNxdkpaU3AxV2x5NFVuTExHWEZEeUE2dUxCeE50MGxJVkFFU3NWLUJmb1QyVjdLTlEwdEhBQTItSC1wNHdwOE9mMkxWTzZRREVodjNaeHpOeUdIcjk3eTRVM0FkN0hXb2w2RmxxYVZkVVEyQjFHU1NQbWhSbDhYU0RUbF9zTVlyTGN3?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b0576abd9de6",
-      "title": "Markus Krebs und weitere Comedy-Stars bringen Ischgl zum Lachen",
-      "published": "2026-12-20T10:52:38+00:00",
-      "summary": "Markus Krebs und weitere Comedy-Stars bringen Ischgl zum Lachen&nbsp;&nbsp;LokalKlick",
-      "sources": [
-        {
-          "name": "LokalKlick",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSzlBZWpQbXZkamE0ckVFS2JMRl84TlJEMDVPd05yWVhyczJlVW1Ba2t6ZDBrWEs1QjktZ2J0dFIzMjNWTTNlWUtSZHlYU2F1RDl3NU9TSDZFZzZtbEJkemFlVVg3bjhVZndXb3hvb1pNQ0pJYzV1UVVhbWloakoyYks5VllFODZlaWNXeXRsTmpHWl9YSFd5bU15d3VhUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "a9f15f9ff0cf",
-      "title": "Alexandru Rogobete genehmigt eine Verordnung zur Unterstützung der Arzneimittelproduktion in Rumänien und zur Verhinderung des Verschwindens günstiger Behandlungen",
-      "published": "2026-12-20T09:44:34+00:00",
+      "id": "3e5e0139aeef",
+      "title": "Mechanismen zur Reduzierung der finanziellen Belastung durch Medikamente für Patienten verbessern.",
+      "published": "2026-12-21T07:52:18+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Informat.ro",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1VxUFdTTV9mVXRKRXdMRmF0WGl3R2hBZVBDbkNZMlJZM0x6RXhub2FkZEg0b21KSml6Uno0cVY0cEFvbm5qaV82NExkLTFBQlJlLUtkTTdSZHk2XzhzWlA2eGtCdFF2cGE1SFd3WGZWaHFNblJBejROR3lSTGkyMm1YNFVsQnQyV0l6QzVhUGNvLVhtZkVGcUtOU3U2bTZRZXNwNklybUxrOFZV?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeldKcGZLclZhZTZQTVdzT2lNbExJMFlpUHVTYkkzZ2FQRHBFQ3BCRE1RX0MyME01MjkzQ3IyNmVURDdzMWlsOHVhVFRFaXE3VjdaeUFyRkJ3elpsVzlXbDl2UlptbkVKUW1MaHdObC1tRmRNNERwb1pJWEhYNFAtbnNpY2NPemN6a1V3QmFnSzg2OVRQZEs0?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "3f475c422584",
-      "title": "Mit der üblichen Taktik kommen Sie nicht weiter: Das erwartet das Sternzeichen Krebs im Jahr 2027 - Augsburger Allgemeine",
-      "published": "2026-12-20T05:31:35+00:00",
-      "summary": "Mit der üblichen Taktik kommen Sie nicht weiter: Das erwartet das Sternzeichen Krebs im Jahr 2027&nbsp;&nbsp;Augsburger Allgemeine",
+      "id": "1a2d3a7b975b",
+      "title": "Schwarze Pilzinfektion der Nasennebenhöhlen, Patient verliert das Sehvermögen auf einem Auge.",
+      "published": "2026-12-21T05:51:34+00:00",
+      "summary": "Schwarze Pilzinfektion der Nasennebenhöhlen, Patient verliert das Sehvermögen auf einem Auge.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZlF5aGZNUmhubnFabHExWER3ZVBlYnBldFV1UVprYVU5bHhhWTdadEkwem5Yb1RYamVLRUNPekhKdlBQQklrTGFNVENEV2haMm43VlVkT3lKQURKMlZQZVd1aXlITnVNT3h5MUdmdTdieHY5bjRHRTJoQXRxUWVieFpOVnNRZkRVMnRvZ0czS3dFRm5ydnhpQlJCeDFKSnlheTNGN2plNFRkci1RbElENmJnUUtfRnBCZFF5d3B0NUlHd09yRmMyclhXd2I3UWxVTkdsRmJhdXE0Y1hzZE85N2FOdmR2RWpUQy0wMDE4LTFMQ3hzTy1ZcHh3?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQzJhc1QyY1lPTjlrZ1N1amdqSDFDT1p2MUI1cE5PM3o1WUJEdE5wRy1IeVZrY2drMU95SV8wME1fMTVvakhOQXhGMVVBQmxTTjZPS3dkQkVyclVuVFliTDBzQ0tld3NWM3gtWjA1djg3d3N2LTBweHhfRjNMNUtJc2hvWTVTNkU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e1fa6e31fa59",
+      "title": "Aufgrund zweier ungewöhnlicher Symptome ließ sich das Mädchen untersuchen und es wurde festgestellt, dass sie an Nierenkrebs erkrankt war.",
+      "published": "2026-12-21T03:37:12+00:00",
+      "summary": "Aufgrund zweier ungewöhnlicher Symptome ließ sich das Mädchen untersuchen und es wurde festgestellt, dass sie an Nierenkrebs erkrankt war.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs"
+        }
+      ]
+    },
+    {
+      "id": "7262afbaca77",
+      "title": "Abnehmspritze allein reicht nicht: Welche Ernährung bei Wegovy, Ozempic und Co. richtig ist",
+      "published": "2026-12-21T03:35:25+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "RND.de",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOc2hTc0kzdXdzZGtCSlk2cUJNN0VaN0NiemZVdGtZdVNBV0NiSGlqY2V2b3dBQ19qZWpDTnNFM0lpV3FEZXV3dUdGVVpnTW9NM2tjV1ZQa0RJdEotMDJhWHF1N1lHM2xiSmtFVHFaRWwyS2l4Y3U1X1dvS1NlRENwcXNJNzh3RVlYSnFtWmhhSTNHWFJJbjZwOVYtZVlqa1ZCZVMzUm5oS0duOUo4VFBpVkgxMXV0cUVFZWNJX0hGVlItT0hLRlVEQXRjc0JCdVp2TV9CNnBJc1J4RGY5cHAxdkFxWmhTUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b1f761a15754",
+      "title": "Bei einer routinemäßigen Gesundheitsuntersuchung erfuhr die Frau überrascht, dass sie ein Meningeom hatte.",
+      "published": "2026-12-21T00:38:53+00:00",
+      "summary": "Bei einer routinemäßigen Gesundheitsuntersuchung erfuhr die Frau überrascht, dass sie ein Meningeom hatte.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYmhtaEpvX1ZuSENUY0tzNzJ5cEhPcWl3LUpWYWVjVll2Y3hybldPLThuTUJNR1JvSWFta3V6cUlzRUQycFBkdDVBZUplOEprS3FmZGZDbHFUbUpFSFBjTWVqcGM4RlprcDNCRFA4RWZWRExMSHlFWmhNSHpoWHk0azNxVFFQcVlqb2M2MEpCcEw4ZFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bfcafbe1a404",
+      "title": "Prostatakrebs: Mehr Klarheit über Rezidivrisiko mit Bildgebung plus Liquid Biopsy vor Operation - Biermann Medizin",
+      "published": "2026-12-21T00:36:07+00:00",
+      "summary": "Prostatakrebs: Mehr Klarheit über Rezidivrisiko mit Bildgebung plus Liquid Biopsy vor Operation&nbsp;&nbsp;Biermann Medizin",
+      "sources": [
+        {
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEJvY3JDNmNndzBuS1ZueUlvYXkwYjNjYmM1UDN6RGdvM3FQUTJMRkZmUEZCeG1nc3VHcFNmNlhYVGROX2U0TU1fRG9LSjBhR2lvemY1VldDTWI4bGVlV2Q4R3dSYjJfWnpDQVA4dmFiT01zdE1fUlB0UG5LMl9VV2d4RzRzQWFQMVB2dHVkRkcwZzB1UlhsVmlVV250akhTYk93RHRNUDFSaTVRZ1NCcnJibVlNQnNmWnpuTEhaTXp2QQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5a2e19a74c38",
+      "title": "„Rauchfrei im Mai“: Mitmachaktion soll zum Nichtrauchen motivieren - Deutsches Ärzteblatt",
+      "published": "2026-12-21T00:23:03+00:00",
+      "summary": "„Rauchfrei im Mai“: Mitmachaktion soll zum Nichtrauchen motivieren&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRTBXMEl3eEc1S01EZjktTnFzNFBha3ZuWUhsU1UwVFExZmRRRjZSZVhPRGJpcW03M1pmOTdjNkFPRzdvR3REcHVrRjVtQm5wbFloQkVuRjQ0ekVUaV94Q3JDWlFfeEZSZUJQSUVHZWxFSVJCM2ZVbkJ2UUVHOXdBU3c0Q3o0M3hYUlVXdmJhZ3RaYkpScXhpNXhoZFR4NkY0Zm1nc3dDc3d0cW1lVG5PMnRFaGVzenoydldDOXJUNFdtMW9yaXZmdW1CRm9sVDQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8c69358ed2aa",
+      "title": "„Ich brach in Tränen aus, als bei meinem einjährigen Sohn Krebs diagnostiziert wurde, aber wenn ich zusammenbreche, wer wird sich dann um ihn kümmern?“",
+      "published": "2026-12-20T23:48:50+00:00",
+      "summary": "„Ich brach in Tränen aus, als bei meinem einjährigen Sohn Krebs diagnostiziert wurde, aber wenn ich zusammenbreche, wer wird sich dann um ihn kümmern?“&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5"
         }
       ],
       "matched_keywords": [
@@ -136,6 +131,97 @@
           "keyword": "Krebs"
         }
       ]
+    },
+    {
+      "id": "fd6df68c1eb1",
+      "title": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann",
+      "published": "2026-12-20T21:45:15+00:00",
+      "summary": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann&nbsp;&nbsp;DerWesten",
+      "sources": [
+        {
+          "name": "DerWesten",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXlXUk1GVEpReVE1NDZKemNoTmE3QUtheGc0eTRHMWV4TWhqYmhKWHZqM0lfbU9ITDE3S01kOFJEajhVM20zZDRfZHdTWVpmZnBVb19JeXhINGJpcVlZYjZqSE0wdXRmMXpBNE5jUGd6ZHRPdXFNWV9seDkyQU90NUh6TXBQdmhmRFVweGNaazVZWnN4d0NyZDFFZUFzWFptSTJRVmt0bHZrU3lwMW1DY2N3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "89595e1aa56a",
+      "title": "Gesundheitsversorgung: Männergesundheit im Fokus - Deutsches Ärzteblatt",
+      "published": "2026-12-20T21:10:30+00:00",
+      "summary": "Gesundheitsversorgung: Männergesundheit im Fokus&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRWpnb2ViRlFBZEctN1hEX2tKbW0wTmZUWVRmNVVhTzZweEwxU2pWaklYWUFzZ1JXNFF6Ni1zRFNDQ2RtTzlYVlFmdkFTbUhRQ3FpNHY4R2tPQzRJS3kzX1pmRkFmeElvLTZXQXJKcElleDNCMUh5Q1VBWXNjQ0RUaTFVWU92VGJJblZVbzU2X2lTa3VZLWlFZlMxWlU3aFhIQ09mTS0tYVRraUs0R0NCejB3dTZwVGtoLTFv?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b93511bae286",
+      "title": "„Einfach eine gute Geschichte“: Schwer kranker Landwirt organisiert Lichterfahrt mit 100 Traktoren - Frankfurter Rundschau",
+      "published": "2026-12-20T16:56:31+00:00",
+      "summary": "„Einfach eine gute Geschichte“: Schwer kranker Landwirt organisiert Lichterfahrt mit 100 Traktoren&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZW9jb2dYeXRMRzhUQ1Rhd3g4Q2FuVDUwOVkyWG94UDRlbEJRc1hiRW9tTVd2RTJOM1hMZ3RJMFAyQ2FVOTFCSTFDaHhlS0o0WlFROTVBT2FXWE56Wjd0c3FVQ1J0am44Q0phSVNrNU5vbEZ4emlveXJETEl1LUxzMzRSd0hiWnZmZmZEajZOS2RGQXZXd1lUal9xbw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1d957feaa208",
+      "title": "Hochansteckende Krankheiten: 10 Beispiele und wie sie sich verbreiten",
+      "published": "2026-12-20T15:51:46+00:00",
+      "summary": "Hochansteckende Krankheiten: 10 Beispiele und wie sie sich verbreiten&nbsp;&nbsp;de.qz.com",
+      "sources": [
+        {
+          "name": "de.qz.com",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FSldOa3c4TnN3LXhZd0VFcmJYZU1UaW1jOXBKeHFOdlo1OXQyRWhFQXJfS3BibDlqUGRTS1NHOUNncHBaZ2ZNazFaeDhRRUpoLVVialFsOUMwaWdfaXVLLTRVVUxrWndaZEd6REVIQkJmLWJTRG5XVGh3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ee892bf01bd5",
+      "title": "Unerwartet wurde bei mir Leberkrebs diagnostiziert, obwohl meine Leberfunktion normal war.",
+      "published": "2026-12-20T13:18:36+00:00",
+      "summary": "Unerwartet wurde bei mir Leberkrebs diagnostiziert, obwohl meine Leberfunktion normal war.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0V5UU83ZWpvMTR0YVlJeVpLS0RRb1ZyNkEyMWJ6MHU3V3VCTEpzSl9faTRfQjlwaHlrU0lzdnBpZFBYT2RSSThVZmN6OE04dUlDR2V5U1JmVzB0dWtFdVpJUUstRGQxMk52WXhfeTZfNDJ0NkNCUlNvY0N5eXBBRGsxaEZGbmZRbWdsUWJ2WTVHUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f785381d8df4",
+      "title": "Krebsforschung - Tübinger Forschende machen überlebende Krebszellen sichtbar",
+      "published": "2026-12-20T12:24:39+00:00",
+      "summary": "Krebsforschung - Tübinger Forschende machen überlebende Krebszellen sichtbar&nbsp;&nbsp;Deutschlandfunk",
+      "sources": [
+        {
+          "name": "Deutschlandfunk",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb3ZYMWVFRlM1OUpYcEpzaUgtRnRpWDhZUXBpUkpqWFBYSVo3VVdzSTc2M2dGcEZxeXdHdEpIX2RqZjNnVy00ZDFhaFIxMWczMndQSkxkeFlsb0YySWQ2eG84Tk9wUmNyZ1JuMHNuYlZBTzg3dE13UlZWQnp3cTN5U2FMQ3VTNTI3RkNhSWlmN25SeGZPR0MxY1hjSFJwTmxhckpn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "36baf3ed6041",
+      "title": "HIV-Präexpositionsprophylaxe: Weiterhin extrabudgetär vergütet - Deutsches Ärzteblatt",
+      "published": "2026-12-20T10:40:46+00:00",
+      "summary": "HIV-Präexpositionsprophylaxe: Weiterhin extrabudgetär vergütet&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSUFNUGpCSHQ1QUxnT3VPVVZJakZTV2ZRcnZKSlFrSzRzbkFLaV9NRDhuUExfQ0lSLTVLbndIcXlPTUZoaF9OTDliMWJHOUVlemNXNWYwU1ZpNmZzNkpwNkNlSi14bFhSclFmc1ZsOUgwc0pmZmRSRnZsMHZPTHNVb2wzSFdfQUVQZHlXQjMxSG9GSUpxdUR6dFN3MmwwaXJQQ24xYnhzVnZMWHNkcEozc29KME00ZzduZFB1bnJmWElLWkF5c3lvdWZON3M0VTVw?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "53ec7145f0f3",
@@ -149,25 +235,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "d70680e9a79a",
-      "title": "Experten sagen, dass Magen-Darm-Krebs im Frühstadium vollständig heilbar ist.",
-      "published": "2026-12-20T03:56:11+00:00",
-      "summary": "Experten sagen, dass Magen-Darm-Krebs im Frühstadium vollständig heilbar ist.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3I2eWlzVWNYeFR6ZlJtLWtWRXZrVktFV1lYdXl2ZVFEaVJSLUdHTDhBbWJ4TGgxRWZpS1N2a1AxdEo1UnZnLUF5U2N2MjdXdGRrNW9oRHlGTVNaMC1nX1A4clMxSUt6cjV2eE1iU0tBNTFJWWlFQWxuSGszWGlyMFdaU0ptTGl4OVVxMWdGUzViNmFzOW9xQWpLV2NMUU54elE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
     },
     {
       "id": "3cf12514ea30",
@@ -191,87 +258,62 @@
       "matched_keywords": []
     },
     {
-      "id": "fe0e3aa7c799",
-      "title": "Steirerin (3) kämpft gegen Krebs: „Josie, du hast wieder einen Ball im Kopf“ - Kleine Zeitung",
-      "published": "2026-12-19T20:01:00+00:00",
-      "summary": "Steirerin (3) kämpft gegen Krebs: „Josie, du hast wieder einen Ball im Kopf“&nbsp;&nbsp;Kleine Zeitung",
+      "id": "e6beee66c5fc",
+      "title": "Die Tierärzte - Retter mit Herz im TV Programm: 20.12. - 07:15 - Radio Bremen TV",
+      "published": "2026-12-20T01:46:56+00:00",
+      "summary": "Die Tierärzte - Retter mit Herz im TV Programm: 20.12. - 07:15 - Radio Bremen TV&nbsp;&nbsp;HÖRZU",
       "sources": [
         {
-          "name": "Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVnE5cFNGbHJHUllpUVloUDBhbExsQWszZEp6NmVGS1ZiR04zc25QMUpydlIweklBLThwMXR2Wmx1dlYyc2dyd2N0cHVTODlCTXdBamRCZXA3SEFuMlFqQ1hLZ2tpRlpOV3BjQWwtWTdFSkVtQ1RRRjZKVzRiUzlXYmdFQjB6N3g5QU0tWlg1VVdkWngxd0lUVDY2aFBWNFdwS004S1JDaFpxVEZnRWZKbHd4NGxRSXQt?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "a45ce8d0017f",
-      "title": "Replik - Militärkommandant Dialer schießt scharf zurück - Kronen Zeitung",
-      "published": "2026-12-19T17:55:00+00:00",
-      "summary": "Replik - Militärkommandant Dialer schießt scharf zurück&nbsp;&nbsp;Kronen Zeitung",
-      "sources": [
-        {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5VOEZ0aHFMeURmTGVBdEcyTnZrdzZxTTJ5S3FrVmc2ejA4bTEzcE44R01id0ZaeFo3Q0cweDJYeTkyQQ?oc=5"
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVkxqZDZvLWdXdTJoVlhFRzhva093ZDY4NmZlTzFoWm1ZU0R3Y0xoVzdhQlFQSXItb0U4S3pSLWd0XzlQTGV2dFp3MEF5YnpIRm1WS0hldm95WjE4VDVUR3l3aTdFUkk1YUx6WFJqZWNESjRxUXM5SjNaTHBjLUgxNTFJRmlwcUNuTFlEb0JVVV8zOEFzUWdIN09sdGIxQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "82c400d5c853",
-      "title": "Krebs hat sein Leben verändert: Was Johann Lafer dieses Weihnachten anders macht - Abendzeitung München",
-      "published": "2026-12-19T17:46:00+00:00",
-      "summary": "Krebs hat sein Leben verändert: Was Johann Lafer dieses Weihnachten anders macht&nbsp;&nbsp;Abendzeitung München",
+      "id": "3141044691bc",
+      "title": "Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht - mgo medizin",
+      "published": "2026-12-19T22:30:52+00:00",
+      "summary": "Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht&nbsp;&nbsp;mgo medizin",
       "sources": [
         {
-          "name": "Abendzeitung München",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDk2MllqLU4wTEJPXzJZU0paZTlYNmhHNEJDcXA0VEx6dmtOTDJGMFlvdjROZ3liYjhaSXlLNElreFVQNkdiQ0pjV1ZHVkdVdHRoSG0wSUdmZWpIU0ZmX3ZMaExBQ1JGS0NUVWxWTEEyTUJNQlJwZmJmdTVFcUN4cjhfVUp6THZGbUxITFpIZmlVNmxMUDhKelBnV2t4QzFRLWRuamJFREY1ZXRTUm1KdnFSdGhXYmE3Nkx5Y0h6c1B6MmxBREctSE9hellSTHZqYXc?oc=5"
+          "name": "mgo medizin",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
+          "name": "vulvar neoplasm",
+          "keyword": "Vulvakarzinom"
         }
       ]
     },
     {
-      "id": "7353c9a671e4",
-      "title": "„Klubbb3“-Star bei Silberhochzeit von Willem-Alexander und Máxima",
-      "published": "2026-12-19T17:36:32+00:00",
-      "summary": "„Klubbb3“-Star bei Silberhochzeit von Willem-Alexander und Máxima&nbsp;&nbsp;Merkur.de",
+      "id": "da88871cc416",
+      "title": "Nach OP an der Wirbelsäule: Madonnas Ex-Freund Daniel Rossi ist gestorben",
+      "published": "2026-12-19T14:38:00+00:00",
+      "summary": "Nach OP an der Wirbelsäule: Madonnas Ex-Freund Daniel Rossi ist gestorben&nbsp;&nbsp;GALA.de",
       "sources": [
         {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVZCUGw0TU5nNEUyTnQwbzUxc1JhaHdrNEcwZ0dFQ2gyRVJSaE5DM2xpZV9qbVRwN2RoY3hnTWhDY3VDNjhHWFA2dUxIZlN4a1RNdzJxb3R4Q3RjX1Jqb3MwN0c2Z0lZVU5UdzN1WWcwS0p4dk9WQmNPZzhPRXljUW1ydWJWZ1JJd09JUWVjWjBSZUpyT3ZiNnVHcnRhWnRrc2labDA5VGZIbEpQaUE?oc=5"
+          "name": "GALA.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1YtdkE2TWZuX1NHOXpMRnVoRVBhRi0wNldISVk4STM3V3dFU1hoV0dGZnRRMmRubWQzSTlnNVFFeFluRkJQSW4tUmEyZ2VuZ1p4U2xTS0VjbVdFMGNIaUYzQk5UTVNFd2trT2I4czRiSDFWRy1OcHBSZzQ3QXZVLWNMTHlVeHZod3l4UmZ3SUNVS1FLTGY5SHRIZGoxbDBGM1dvN3pFaWg4ejZrLVlkZDlaQ19rUQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "da0c50b39e92",
-      "title": "Johann Lafer: Krebs-Chemo raubt TV-Koch den Geschmackssinn",
-      "published": "2026-12-19T16:07:03+00:00",
-      "summary": "Johann Lafer: Krebs-Chemo raubt TV-Koch den Geschmackssinn&nbsp;&nbsp;RTL.de",
+      "id": "144ea5c94441",
+      "title": "Neue LeBron-James-Biografie enthüllt beängstigenden Gesundheitsschreck in seiner ersten MVP-Saison - Lente Desportiva",
+      "published": "2026-12-19T14:00:00+00:00",
+      "summary": "Neue LeBron-James-Biografie enthüllt beängstigenden Gesundheitsschreck in seiner ersten MVP-Saison&nbsp;&nbsp;Lente Desportiva",
       "sources": [
         {
-          "name": "RTL.de",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTjU4cV9LLUJoT1ZRTWxlYkozTHBYZGNHTVQ3aVh2TVpIaEQtV1lUdU5jSU5rcThtcVJJR0Q0ZHQ3QW03dm81U1JkYm53LThPUEtYV0VQQ0U3Rk9sVFN1N2dMYVFDREVrZER2RFNuS212REpfVHFpUmZpckpkbjIySDVMTEtqZmRobkNvX3lVdl92cUN3aGw4ZGdKYjNmaUx6bEVPLTl4YnI?oc=5"
+          "name": "Lente Desportiva",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLXo5VURPbFVMWkpOenJvZVU4VGhvcWR2UjhKZ0YwZjIxM0xKT21LQ2N1NVA1cGQ4dmFQNXJKS0dfMVFMalRqX01xQzVUTEIxbHBmOEhTZndKcFEzeEduaExfYU1VWGVIUWZFRFpGRFVVXzljcTMwQ1AtYXV4V1FiTjdpUTluU2RfS1NMaWRCeGNnQ3NtTUJOVlYxV28xLTg5TXJLV1hKamt3U2FfVlctTVNrX25NaWRBd3QtcUdTc0VfNl9WNnNaaDZnVm8?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "468743898d78",
@@ -282,6 +324,45 @@
         {
           "name": "ANF News (Deutsch)",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSUtSdUcwNFgwdjFkOEctNVVjZmpxRUlnM0JzaFhEMGNzQ0pKQjA1NFBvQzNmdXg1SXBFS21BeV9YVXowT29LVTR5X1Z2Q3R4QWtrUmFZS3VZMHNmRkpuOE1wQ3V4TWk5TWRmSWN6b01JY0xDTGVFcERXZUhQeVJFakdweWdtdkpod0NtbXBmTThyQ2RBUDFyOEJITQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2fadcd322ffe",
+      "title": "Barrierefreiheit: Arztpraxen ohne Hindernisse - Deutsches Ärzteblatt",
+      "published": "2026-12-19T09:49:55+00:00",
+      "summary": "Barrierefreiheit: Arztpraxen ohne Hindernisse&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNDdOWFVwQ0lTZFNkb2E4aGJ5SmlZT2l2ZVlRNy1weEdrczNMY3FvWWlJMW5aM1ljWkhFeFp4bWJIY0JTSlVpWWNfWTlRZjhkYWJGQzJCYVZqcHFJcVVELXhOQ21UVHc1XzV5RzV3cFFWdWZScU9LWldNc3JOUjZYNWRJTzQ0ZzBrSWpFaTVLTTJ4T3Y2STZfSXdHbkVkNm9DZ1AwaEtIUi1qQkRnbExLY0dQSzFWUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9f8560ca04cc",
+      "title": "Vitamin D bei Kindern: Warum Sonne in Indien nicht vor Mangel schützt - AD HOC NEWS",
+      "published": "2026-12-19T08:04:11+00:00",
+      "summary": "Vitamin D bei Kindern: Warum Sonne in Indien nicht vor Mangel schützt&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOUh1ZU1jMVVvdXduM2RORFloNE5nZ2w1bzhXWjROM2h1MExyNERYVTk5TG1hcy1HUU82YlExTHRlb09TaWxjRFNoU19CYjVnOHZDZEZPejlyNlNXQ29ZZjYyN2JVMV9LZ3lPMmVvQmo5clZteWE4dWRuMzZjT3VRSElXU3lDSmlUbEtFTEVfenpMYy1ld0xsVmpqUmNySlQwNUtSSVNjelhzZ0NmQ1dkQTBoak1CcFJTWmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "87201284c288",
+      "title": "Vitamin D: Nur 10 bis 20 Prozent unseres Bedarfs decken wir über die Ernährung - warum ist das so?",
+      "published": "2026-12-19T08:00:00+00:00",
+      "summary": "Vitamin D: Nur 10 bis 20 Prozent unseres Bedarfs decken wir über die Ernährung - warum ist das so?&nbsp;&nbsp;Joyn",
+      "sources": [
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGE4WnZGZ3EtLXhrQlB3ZlVCVmZ6NjFubkxxYTZWNW5QMWhDLXo2b3JVcXVZVmFjRnRyd0NUUWJ3bE9kbEcxT01VMGlmcW43TzQyclVKY1hzdDF1UE91amJvcURHdHpPUS1zcVlpWDdpTTZ6SXkyblFFYTB3M3VKZjVrMnh5VkVNd0pKVFBHSUNMWDg2MnlBNXFFOWVtUDRUNFJ0TFBNcFc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -300,14 +381,14 @@
       "matched_keywords": []
     },
     {
-      "id": "763eb92fbeff",
-      "title": "Kräutergarten: Brennnessel im TV Programm: 22.12. - 19:25 - BonGusto",
-      "published": "2026-12-18T23:46:06+00:00",
-      "summary": "Kräutergarten: Brennnessel im TV Programm: 22.12. - 19:25 - BonGusto&nbsp;&nbsp;HÖRZU",
+      "id": "ed2ae50ca2c3",
+      "title": "Ich heirate eine Familie . . .",
+      "published": "2026-12-19T00:06:26+00:00",
+      "summary": "Ich heirate eine Familie . . .&nbsp;&nbsp;tele.at",
       "sources": [
         {
-          "name": "HÖRZU",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUjdQUmpFa3hfR2E5X04teUVoZjFfeTF1RlFFd1d1bkVqQ295TjJXb3g2WmRIaExMVnJ3VGNYQVU0bk11WHRfREJ0ZkdBazkyVGJPbGI5d0QydE1RZzV6Q3liaUxzLUZITkZEdVVPZVlLdzJFYU9RQUl5djhZVHR0Uw?oc=5"
+          "name": "tele.at",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmF0V2FnR3NoOG1UZUxOSk5SclhHOHFOc2xkelBici1FcGhvZUhqMlVHZnpUeUhpM0NVcC12b0pUV2lYdDR0aHBPMlRXN0VsYWxHNldaSWJrZFFKT3doVWo3MDlTdTNERWEtWExLR3ppYXI3S1FxOElnTXotdF83Rzd4Mzhodkt1YjN6T0xnQmh5OFV3VkE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -324,38 +405,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "e6b31c2878f0",
-      "title": "Größer werden um jeden Preis: Warum Teenager plötzlich ein Krebsmedikament einnehmen",
-      "published": "2026-12-18T18:50:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "CHIP",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbEE2bnY2VFh2djRBdzZtcFdibFpwaF9BQmVZWm85VXRuZG5VUEdUV29ZOEticHZxUzZybGdSUzFHbElnb3h3MWJ3NEFpRXRPdGdTcGwyNnNpei05VU5FY0FBNThCUHlsUjhrMmVra2dKMEk0a29ReEg0ZkNocjluMnJpc0tYOThja0FPbC1PMTVhLU1maWlxeHhwU0RWWG43SWx1clFrU3h2dDFNUjFnUU1uWnZ6UklDdmxlWGh4UVNHc3ZTY1FLYXpwSG9DN0NKclRYczVKQUh4Uk5adlNwanpuQktHZG1GbzZxemYwdVRNSWpMb0p0SEM1UlkzRWxMYlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e85d8f698aab",
-      "title": "Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben",
-      "published": "2026-12-18T15:31:23+00:00",
-      "summary": "Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben&nbsp;&nbsp;GMX",
-      "sources": [
-        {
-          "name": "GMX",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRjRpR1llbmNNU040QWpRTXBoMjg5aXo0UGR1QXg1SndnNFFaU01raDc4cW5LeldBOHRnVzhUMlVXdXg0VlVVR01aajhpaUZFeFFyb1VWVnhZbnpHNWRfX0h0SlNFV0x0akpaNHdvT2taMXNOQ3lrYnkwSndPcHM4V1ZjOGFYWHJteXJfZmlVdGFlNnpRX3VpVHNRVGh1Y0hJbkM0LQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz"
-        }
-      ]
     },
     {
       "id": "53c4106293fc",
@@ -384,32 +433,6 @@
       "matched_keywords": []
     },
     {
-      "id": "6809d57ecbb1",
-      "title": "Abnehmspritze oder Magenverkleinerung: Womit nimmt man langfristig mehr ab?",
-      "published": "2026-12-18T08:35:47+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTEVWUUpoQmVFSFEtX3BKUTRNanQyci1DdDdseHJXM0JJcTBubzR2T2MzTl9uVlYyTFZMUDlQVm5zLW9ObTM0LU9MUEYwU0ZvdkZTM2s0YzV2X3U1S1dvUmZVVUVsbC1YMmcxU0hRRlJjRkk1SHZGQmFYVjE4czRGbXJtM0FERzN1MHlrTmNnNnpxLU9MODRjSUFGTUg2Mk5feVN3Qms0eTU4enBfM2c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d7777adaa9d4",
-      "title": "Test: Die besten Kompressions­strümpfe",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Test: Die besten Kompressions­strümpfe&nbsp;&nbsp;FAZ",
-      "sources": [
-        {
-          "name": "FAZ",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkWE9XTGtrZnAxX2dQUmhLcFJ5WjdhX2J5by14VW5jUzdPY3cwX3AwbFVxcTNxNHE0VTBXNHI2ekFBOGdrbkwzRUdaamtYT09aRjZYSlhEV2RnY2RDb3ZFSEpvck9hc1FRY1lweUFrYzM0NGhzMUExWGtB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "8ac84ee8de67",
       "title": "Wer Ibuprofen einnimmt, sollte diese neuen Warnhinweise im Beipackzettel kennen",
       "published": "2026-12-18T05:00:00+00:00",
@@ -423,14 +446,14 @@
       "matched_keywords": []
     },
     {
-      "id": "06062c00a855",
-      "title": "WANN WERDEN DIE MENSCHEN AUFHÖREN, MIT JEDER MAHLZEIT IHRE GESUNDHEIT UND IHR LEBEN ZU RISKIEREN?",
-      "published": "2026-12-17T15:45:25+00:00",
-      "summary": "",
+      "id": "8347551f1a72",
+      "title": "Novo Nordisk Aktie: FDA gibt grünes Licht für Glemway - Börse Global",
+      "published": "2026-12-18T03:47:20+00:00",
+      "summary": "Novo Nordisk Aktie: FDA gibt grünes Licht für Glemway&nbsp;&nbsp;Börse Global",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTUxRR2IxLUxZdlRvNW5kV2o1YXE2QUt6aGpfTkVRdFRoendVcmFZTjI5bktZcFVjdTNCRUNmT0xrZWd6bFRaZ2dQV1pZZ1ZEdTdnUXJKZjBfeTAtYWNoZjU3OFF2c0lzMDlpdF81ZUZ2aFNhMk9xZy1vSHRGRDFneWpjZkhTQmlwdklhSl9KRWhLR0dwNk9feG5PZFBIS0lFT2Q1QXZnN08?oc=5"
+          "name": "Börse Global",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnZxR1pMNjZqTzY0Vm9tQ3Q4UjVNLWpNdmQwQUhCOGxibl9qTWI0OVNwV0U0RmNZZHlwVVEtcGk0RUZKbFEtbk9sRTMtNGIxUHZrN3VDenVUa0k3VjhZSXEtLUItVk1mOVlsenU5QVlFNlliWWlyalJkbndJblY1aGRUNlRVVXAtbXpGQkx2dlJoWnhU?oc=5"
         }
       ],
       "matched_keywords": []
@@ -449,14 +472,14 @@
       "matched_keywords": []
     },
     {
-      "id": "57a898dd2c0b",
-      "title": "Kanton Thurgau: 200'000 Franken für humanitäre Hilfsprojekte",
-      "published": "2026-12-17T13:07:54+00:00",
-      "summary": "Kanton Thurgau: 200'000 Franken für humanitäre Hilfsprojekte&nbsp;&nbsp;Nau.ch",
+      "id": "bf02316eff73",
+      "title": "Fallbericht: Unklare rektale Blutung bei Leberzirrhose - Medical Tribune",
+      "published": "2026-12-17T12:46:12+00:00",
+      "summary": "Fallbericht: Unklare rektale Blutung bei Leberzirrhose&nbsp;&nbsp;Medical Tribune",
       "sources": [
         {
-          "name": "Nau.ch",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHJxemI0bnc4NG9McnRZZl9RZU96TEtjbzZIS2dFRUNFV2JRQTdFTFROVGM4YTJxcjJGZGI0N29jRm5zNHNiV1cwYTgyR1Bva3JwWE9tUkJ3a1RnV3BiTzhycUV3akpuMFN0NjN5OTk5SUNneTRRSVRNREp6TXUxWDRCT1hOaTlFNWRLZlg4dTlyTDBkdVZfbWhsd2RDa2tnRlY1eGpOSC1Ic0Nq?oc=5"
+          "name": "Medical Tribune",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnh0OUNNb3E5S3p5aUxjTEFLdjlPeTZwQTlleGx2QlBJdjlxQ3hiYkk0Ymt2alpRX0hvU0RONGs2TkVyZW5ET2FUR1B1dHE3cFQxVVJ1THlWUC1fczh0cDJvVnN0cDVYOTBOSFpidC13Q3pJdm15cTNmTGlTdGljV3Q4MG9kR1VkMXVlLXpad3NpaXVUcEpGQUk5Zl9vQmhHNlBiZGNFNUFJOXdGOXpGaTlhWWNuTDdOUm5tLWs2dXZodDNTdDVjb1lORjh3RW42c2kyblVaSzFrSTJo?oc=5"
         }
       ],
       "matched_keywords": []
@@ -475,118 +498,40 @@
       "matched_keywords": []
     },
     {
-      "id": "3c651a1f8da2",
-      "title": "Verbesserung der pädiatrischen Expertise für Gesundheitseinrichtungen in der Provinz.",
-      "published": "2026-12-17T09:58:30+00:00",
-      "summary": "Verbesserung der pädiatrischen Expertise für Gesundheitseinrichtungen in der Provinz.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f70dd01ae63e",
+      "title": "Vitamin D und Magnesium: So wirken sie zusammen - Augsburger Allgemeine",
+      "published": "2026-12-17T05:08:37+00:00",
+      "summary": "Vitamin D und Magnesium: So wirken sie zusammen&nbsp;&nbsp;Augsburger Allgemeine",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGtiQVlvLVNjTWs5SFM3bDk1RkFPMVAwVEtHZzh1SGZuY0FYY3JLUGg4ME85YjIzWjZmQzRhUzFrWlM0SFRCWFZmWXA4M3d0U1ZaNlJGWU9kc3QybEswbUp1eW9TMW0zTkdjVnJ4eGtDQmxmX2ZHX2k0NWNkNXdwUVE0Q25EWTFMc2pybmtfeXcxSDMtUFIxb1Y1LVI3Q0hkUGc?oc=5"
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUTdjZlpib3Y3RHBGcF8yS2cyalBxRUpxT1hrWU5jYzRtVzgycUJuQmdoREhwdi01S3Fna2V6MTVab2w4RnF6dkwzSXZKR1o0SFhoSG5ZSTY4R3ZjZHBRQXl4VU4yWGxpQWl6VDd3VVJQVER2M1cteHVVYVpiZFhSRmE1SHgwOGE2YkE3VHJuSjRWYVpFVjFLMFRGQy1KbVB0U0xpTzFrZ1F1Vmc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "fc220bff44cb",
-      "title": "Was wir aus 3.000 Jahren Schlafgeschichte lernen können",
-      "published": "2026-12-17T09:35:00+00:00",
-      "summary": "",
+      "id": "a4b2a6967401",
+      "title": "Vitamin D im Winter: BfR rät Gesunden von pauschalen Präparaten ab - AD HOC NEWS",
+      "published": "2026-12-16T20:22:01+00:00",
+      "summary": "Vitamin D im Winter: BfR rät Gesunden von pauschalen Präparaten ab&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlZWSFhJTVlNdkY5a2Q4WWo5ZlBMRHBtbnJYQjZnS1ozcGFwNjNsaHpTbjctQVcxOVJsb1JMSU5PZ3JLQ0FwUExqQk1XTVVwY1lSNF9rOEJQREdSVXNtVzJBOW9GTjF2cERud1VHWGQ2cm5KNS15ZWtPVmpzRXA1ellVSzVjWmtGTk54UWx0VVV4VVNvdlE?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFdyWF81YXZwSGoyWlJLN1BiMHFJVDUyYlJmWm1ha2VYUkJXRmN5dTJzVVNpRU9WSXMwQzI1eWtUdTFRYWU5QzROSlIwdUhRdm16UzN6X1VCNnZsa1hBOGxGTnY3djYxbzliU0Y4VGstYzlYNnRVSldLZUNaaTh2amp2ZVVGSHplTUh5YXN4WG04c2hKb195dUY5YlZXMjlsVUZFQjZkbUJxTldSQzRsenVDRGZSZzA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "67ecaec594de",
-      "title": "Anhaltende Heiserkeit: Ein Warnzeichen für Kehlkopfkrebs.",
-      "published": "2026-12-17T09:18:31+00:00",
-      "summary": "Anhaltende Heiserkeit: Ein Warnzeichen für Kehlkopfkrebs.&nbsp;&nbsp;Vietnam.vn",
+      "id": "38229a09bdbb",
+      "title": "Ich bin Vitamin-D-Experte – diese tägliche Dosis braucht ihr mit 50 wirklich - Business Insider Deutschland",
+      "published": "2026-12-16T14:25:15+00:00",
+      "summary": "Ich bin Vitamin-D-Experte – diese tägliche Dosis braucht ihr mit 50 wirklich&nbsp;&nbsp;Business Insider Deutschland",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSWZkYndCdE5ZeDV0TmRqSVVJTTFvamN1MTRRWDdhclNzZ3ZXR0VENzI1V0JSWnB0M1A1cGFRVTZDTjlpUk1Mb3EyTFVEbjgwMURuX3ZLZzFEeFIwc21Vbm5WRmRUd1FKM09tdFpjdzd0UFJYZjFWMTBwaG9aMWd3V0xYVHYtdWZH?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "febefa67d73c",
-      "title": "Kida Ramadan: „Mein nächstes Ziel ist es, Bürgermeister von Berlin zu werden“ - Berliner Zeitung",
-      "published": "2026-12-17T07:00:00+00:00",
-      "summary": "Kida Ramadan: „Mein nächstes Ziel ist es, Bürgermeister von Berlin zu werden“&nbsp;&nbsp;Berliner Zeitung",
-      "sources": [
-        {
-          "name": "Berliner Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY2ZGYU8zQjNkT0VlNlhIQjlzS1hLMXZoUEZmN1NobDI2VUlyeVViVmdrcVlFRnZlOGF4VkpwbGFzV2pSTU9DOUJic2JfSzg4endjR29vXzlRc2VlNnNmWmlnUmwtdzBmcWtDZjRHTjhwNUtOUUVFNS1YcmV3aVh0dVV4eUJ6RjNWQllUYml2am1QdFE1Qm1vbmF3RDN4b1hGODZJeFlwUHZtTHNtbHlpVVdUYkJ3YUhjUllCOExLN1J3dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "53ca2a6c71cc",
-      "title": "Donald Trump krank?: Beunruhigende Beobachtung - diese Symptome sind alarmierend",
-      "published": "2026-12-17T05:45:00+00:00",
-      "summary": "Donald Trump krank?: Beunruhigende Beobachtung - diese Symptome sind alarmierend&nbsp;&nbsp;News.de",
-      "sources": [
-        {
-          "name": "News.de",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNnVXQ2VRMUpyRkZiRGxYYVd0SkVzbE9HY3cwSHQ1YnUzZkRLc2dkQ0JEdnRPZXhCZXhjY0FOSVRSUENyRnZYYU5fZDR2VWlyTmpfTTZWN1J1QU9wR0N2OGI5OU8yTkNwbjY2TmRaNFg5MTg4S3ZRLUlHS1pBNDJSNVNqQndtT0lqa1pNUXN0NEFsYlF5czNzak1JWHR5N2tVVHJ3ZHVybjYtWHc5SHZTOGQwd2V6NjFLS1lxbEZKQnV2SVU5dzVFZi1yenZJVXVXVnhyb3Vqb2ZsU1RuX3UwaGpRQnBIV3dzaVQ1YUtIU2ZkMXlkZ3U5cUEybw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d2cd76579c5f",
-      "title": "Afghanistan fünf Jahre nach der Macht-Übernahme der Taliban: Unterdrückung statt Freiheit",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "Afghanistan fünf Jahre nach der Macht-Übernahme der Taliban: Unterdrückung statt Freiheit&nbsp;&nbsp;SWR",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQjhrb1FzY21DQXdUcEoyVktDTFRIcUdoWGozWE5wTmZ0MkhYdldXazlHbWV2RUJzZ3B1TWFrdEtJZmFHYnlmV1YxZnlvSl9jSWZENFVvOTFtT3ZGMlV3by1SLXRQNkszSnJzeWRSSzFJSTM3TnNaWjNMdzBLVXh4V1prZW5hbnV2T1pFWV9LUGtOeEtIY0lUV0hmbE5PZGFhYWJ6YUZselh3NTAySXdndzhQRVVjTlVrSk14SEJXLTRSU01Fb01PNHVNd3RQMG9OV2c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1bf7c478bc75",
-      "title": "Apotheker fordern Bundesregierung zur Verteidigung der Arzneimittelpreisbindung auf",
-      "published": "2026-12-17T03:40:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "EU-Schwerbehinderung",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeUhtSk85OHZZVHdjS0VyX1NYUnRIaE1oZW9SMEc1N0pyMnpMWXVVcXgyRFMxQURQa1F6ZktsRlFUSnNOR1hHUFVMVDZSLTRQam43SWxvN0YzamRNeU1JaW54S2NKZGVMd0V0T1FEWE1NYkJtMFJfSGlZQlplRHhVWUFUUUxxRkw5NnFVQjV4V2JqaWpZWjZHci14QkJCTnJlS2l1b1FOMjNFVFZDM3JleUEzYldta1VRM0UxeGdkUFdTaE4tTFFBdm94V2F4Ml9hM01aV1lzN1Q0dUkxVWRXclZ3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "19760692e464",
-      "title": "Gesundheitsversorgung, Fonds für Privatpersonen gegen Wartelisten. Bartolazzi gegen Progressive - L'Unione Sarda",
-      "published": "2026-12-17T00:10:58+00:00",
-      "summary": "Gesundheitsversorgung, Fonds für Privatpersonen gegen Wartelisten. Bartolazzi gegen Progressive&nbsp;&nbsp;L'Unione Sarda",
-      "sources": [
-        {
-          "name": "L'Unione Sarda",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeE1kODExNzFYRnFSUmFPWHlWV2ltYVF3dGZiVVV0TlFnTTRQVTRMUDNrelBhVzdtdG9zU2xlQWtZaXNYbVNieWo3SVZTY2R6LWZGa21Rb3phRGRST2dmR1kzQjRKRk1TTTZPdEN2SmJfbWFjZlJ5bXludFpyOTJRbHFKQXNBRmpZSy1kMGtXRFBWeUE1M0RaWk9RbFg2MDVXX1Bhcl9QWHNJZEpKd3JOVTNVZWhFZTVjQ1BmaEpDUmlyc3ZETTFsWEY2Yjc1eE1DR1BWV0xqWW93UU5hX2RkOUhMREFjb1Z6YUNuUWQyU2o0X2V6S3h6VEZPejFDWDFJcWfSAYICQVVfeXFMTXhNZDgxMTcxWEZxUlJhT1h5VldpbWFRd3RmYlVVdE5RZ000UFU0TFAza3pQYVc3bXRvc1NsZUFrWWlzWG1TYnlqN0lWU2Nkei1mRmttUW96YURkUk9nZkdZM0I0SkZNU002T3RDdkpiX21hY2ZSeW15bnRacjkyUWxxSkFzQUZqWUstZDBrV0RQVnlBNTNEWlpPUWxYNjA1V19QYXJfUFhzSWRKSndyTlUzVWVoRWU1Y0NQZmhKQ1JpcnN2RE0xbFhGNmI3NXhNQ0dQVldMallvd1FOYV9kZDlITERBY29WemFDblFkMlNqNF9lekt4elRGT3oxQ1gxSXFn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f3e32e951ccf",
-      "title": "Nach der Fiebersaft-Krise droht der nächste Mangel: Arzneimittel werden knapper",
-      "published": "2026-12-16T15:31:31+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "T-Online",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLTUtZlowN3I4MG1rcGxOSVpEcmZNLWtFRkYxX3IxTmhkX2lEd1RsOUpramtFODNDZjRIUnI5NUZEY3pJZ1FSaUw3VGtWNDJzbFV4aGdFS0Z0SjNXYlpHVmd3QWIwbHpnYXEteHNtTmFQbDdSY2Zjbkprd1lIOTBvY0RydmlFSi1XR0c3ek1PRVhsa3FsalAyZGVSM3pJWDdDdDRqaFM1clB2eHlLd1JIZk9NWXJLTmJDVU5Ya2w4ekFCMVEybkYyQk13?oc=5"
+          "name": "Business Insider Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaDd6Wll6VG1tcS1yWWZmTHJHRjdJQ1R2OXNJUGk2UjcxcE1iMTNnTTBrTFVmSXVTTllGYWxvc1dQZExfSk5pOWRRUFVtMVF6ZmdJV3ZKTVpwTm5yeEp2OFU1UlZLbV9WTGtxdm1RN1hic1FXZE5nbFRkUlpSWHBhd2poQnVHb0htR0c0dGFIQ1NyMktkdGhNU2paT0xfZHp5bFBxaHo5bnBxT3RnMmg5enB4cWMtWDJwajUzcjB1S01WVWV1VUpZ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -600,19 +545,6 @@
         {
           "name": "gesundheit adhoc",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUFRcGotRHdONk1zb0JFNk9hSWFwaVNYbkd5TTl6QjAwQ3JKNnBYYUpFZWFSbURTeUo1TFVhQkdDdWtwZENSWUhySTFoWG9DclNzZFdMX3RhV212aHg2RDA0MnJrcDlYV2tPRU1jLV9hSVBwWW5pUi1WSzRud0ZhS05mV2xmd1lVRnV3OVJtNXl4cDM2YllUY0JEdGlBYms?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "67b656d60c58",
-      "title": "Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - Deutsche Handwerks Zeitung",
-      "published": "2026-12-16T14:16:25+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Deutsche Handwerks Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeVFQN1RiNW5lczZjal9QVTE4bV9zTE53cFFLcnZKQ1hHSnVQZENGUjNPaFlQdzVlX2ZFM29tQU1TdDNkenRKc1BQNmpIcFdwemhIeUV2Y2I2dW1IR1NjN09aVnd2LXhnaU9PV0FGazhuVUJjcVRlNTJpcFZsSHZIRm5NTVgwcTdBLTlGYkVndHJ4eUdRdWVYei14RDNrZkFycl8xVg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -644,33 +576,46 @@
       "matched_keywords": []
     },
     {
-      "id": "f173cef3bc2e",
-      "title": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten",
-      "published": "2026-12-16T09:12:00+00:00",
-      "summary": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten&nbsp;&nbsp;Geo.de",
+      "id": "b1a3880827e6",
+      "title": "Verdacht auf Vitamin-D-Mangel: Warum Sie schnell handeln sollten",
+      "published": "2026-12-16T08:05:00+00:00",
+      "summary": "Verdacht auf Vitamin-D-Mangel: Warum Sie schnell handeln sollten&nbsp;&nbsp;ZDFheute",
       "sources": [
         {
-          "name": "Geo.de",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5"
+          "name": "ZDFheute",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWkzaGtmcEw0RWRFaThkX29GbVQ1cEZjSUhmRkVlaHNvdlpkMDJrNWJVODV3Z09wQ0MtVGp2SFFhc2xlWFlOOC1TQmV4Qjh5MDNrN2c4UllYRTdLQTk0a3U5d2ZycnR5VExObEE2VWU2ZmNsSXl5ZVRDdEZFcXlJM1pLeE9XRFE?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz"
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "Vitamin-D-Mangel"
         }
       ]
     },
     {
-      "id": "90a64814e46b",
-      "title": "Tambotatug Pelitecan verlängert Überleben bei rezidiviertem kleinzelligem Bronchialkarzinom - Gelbe Liste",
-      "published": "2026-12-16T08:48:05+00:00",
-      "summary": "Tambotatug Pelitecan verlängert Überleben bei rezidiviertem kleinzelligem Bronchialkarzinom&nbsp;&nbsp;Gelbe Liste",
+      "id": "e1aec2a97221",
+      "title": "Sparpläne für Krankenkassen: Was sich für Versicherte ändern könnte | Volle Kanne",
+      "published": "2026-12-16T08:05:00+00:00",
+      "summary": "Sparpläne für Krankenkassen: Was sich für Versicherte ändern könnte | Volle Kanne&nbsp;&nbsp;ZDFheute",
       "sources": [
         {
-          "name": "Gelbe Liste",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTFBHTURMdUl2bHBiWEhFd1VINjlJNjVDUVJkVjdUZXdBWWZiQ2VoNUZuNFFyWG14QzVOYzJ2SFNSVFpWY1FHSndONE42Z193elFmd0ZGeTZhZ00xOGVfX1RyQndLMzhGaDRGeE5WMFZ1OHM0bDA5bURhY2NnVGZ1clI0ZXZTNFNUVlFTUEFTUkQzU256UHRWOVNnUVQwU0J1?oc=5"
+          "name": "ZDFheute",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY09QR3NfU1Z2eWcwRUI0dXpIcE1sQkQ4emVlaGNxdTZwS1JRbGx2aDNWekxPazh3cnVITWVUT3NiOHAxM3R1T1U0MktMaldhN1BuUzVtZUxfWVV6LUNrN3NyWXJwQVlGRzIxeU4tY1VsQmxVSGJJNVlVdnl5RGQyY0tkZEdFOE5LMzBCTU1DV2w0QnVzR2dOVmM3Z2d6WWNGc3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3b35b1562e14",
+      "title": "Vitamin-D-Bluttest: 25-OH vs. aktives D erklärt - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Vitamin-D-Bluttest: 25-OH vs. aktives D erklärt&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOUWhTRWNNMXVKQ1RfTkFUU3Judkw3N2lqd2s2Zno3dkhfMmN4QUV2ZXFHRmJhbDEwUEN5TmZPRmVJOWpHZEJzbkFLNjNQMlBQdzE4UFp5WTRlT01LYlY5WlgySUxLeERoM0JGREhRVzZSeG1CTEpkdWZ5WQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -689,14 +634,14 @@
       "matched_keywords": []
     },
     {
-      "id": "4fa5d5f2709c",
-      "title": "The Big Bang Theory",
-      "published": "2026-12-16T03:41:49+00:00",
-      "summary": "The Big Bang Theory&nbsp;&nbsp;tele.at",
+      "id": "a07ac6d6398a",
+      "title": "Jahreswechsel: Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird - DIE ZEIT",
+      "published": "2026-12-16T01:14:05+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaW91dkhNWGpHZVh3TzdNS1d6Y1dycDhCVEF5Z05qQ0tHTzlvZk1WUE56Zm96WjA2d2tPN2FRZDhvVEQ2bE1yb2RBUFFXSWNfWG5JRERtUE1TN0xnRHBwNEJVcHlzeWlsZC1fUXF4ZWV0TTJvVmpSaGVadG43dW1sVkRoQ0JnSFNLWk9rdkZtNG5RbDJRQm1PRA?oc=5"
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVDNJckRnb1pMVG1ISktQNnd3VDg1NXpfVkVETEhsdThuR0ZPdE52UnRyak9qSEVtQVBwQ0EwQzhWc09VczdUWHNOSFM2OG1GUEZ6MmZMSFp4MWhBbWg3eF9idklSUmpwaXNsVkozbDFUTGNxcnYxWmhzSEFVVUdwTEhxTGpGYW5RZWRYS0NfWFVtQQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -715,77 +660,6 @@
       "matched_keywords": []
     },
     {
-      "id": "f865c18b6e75",
-      "title": "Hausapotheken rund um die Welt: Was sie über Menschen und ihre Gesundheit verraten",
-      "published": "2026-12-15T22:12:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "woman.at",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVHA0NnRleHZPdDRURmFoRTNZNnpoVVc2V1hlOHNUYnpaOUtqblFwb1VpaENVNTlOckhpWTl4UDRfQUJvNlJYOE9wMDlQdUtZWFFHRzJQQ3YwZHNmX3RyekhtbG1QRnRRcXdsTmRNSWY0VUU4WGFsZ1hQLXNVZmFPOWZUZUZHUVNiX3VJaHJFUm12VGhycUhXQmlyUjI3czdpWmhSLWVqTExmRjNDVXlvOEluXy0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "da0334cc3264",
-      "title": "Krampfadern, schwere und geschwollene Beine - was hilft wirklich? - AMEOS Gruppe",
-      "published": "2026-12-15T19:49:20+00:00",
-      "summary": "Krampfadern, schwere und geschwollene Beine - was hilft wirklich?&nbsp;&nbsp;AMEOS Gruppe",
-      "sources": [
-        {
-          "name": "AMEOS Gruppe",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21FRW9xRWY2bE1KenVueVNaS1JOMXowM3FLSlZyU0l1T3V2dVJaQkpVRklQY2xSMWkzcGxhckJDTGpHLXc3Tl9paGZFejczQWctdGMwZS1vZFlMZEVYb2VUQzBzRDh5cWp5czd1ZV9pc1NzUUplQ0ZuSGNSaDl2ODJuX1pMSE12ZEdab0tPUDdkdmp5ZW5qTm9pR0cwLUxjOEJYZmVwVDFQbWhBd2h6WjRENXkyQ0VRYzVPcVpmdlVlc1JJMXpQQTdKUmE0Rkt3cUtzalVn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "varicose disease",
-          "keyword": "Krampfadern"
-        }
-      ]
-    },
-    {
-      "id": "ff1fe6dff488",
-      "title": "Viele Konflikte, wenig Konsequenz - Aachener Zeitung",
-      "published": "2026-12-15T16:42:36+00:00",
-      "summary": "Viele Konflikte, wenig Konsequenz&nbsp;&nbsp;Aachener Zeitung",
-      "sources": [
-        {
-          "name": "Aachener Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTRTczdnTU5IM04yZWU3TXBpQ3NoMWpxWjdVYUNvM01fQVlvRUJUcURXajd0a1lXb1c4emxIX2otQm1YVEE2clI5ZTJXeW5vRHJEUC13YVJOT2xUek1EQXhKWXBEOWpRS3ZNa2lWQW9ZQ083NXpuajF2VVQ2MXNDb3NCb3pGSHRQVEtzMklNdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5b7197169306",
-      "title": "Kinderdemenz: Elias und die Hilfe für seine Familie",
-      "published": "2026-12-15T16:38:13+00:00",
-      "summary": "Kinderdemenz: Elias und die Hilfe für seine Familie&nbsp;&nbsp;WAZ",
-      "sources": [
-        {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGh5QmJ6MVZUckoyUEp6aVpad3E5NTB2eXlqQm13eFRyd2RtTEFNNC1fV25XaWczSklwVjljOFJTMEg0M3h4UnFldmNkZlc1bGlHMG9kalNjenVtd1JwVFFjdEFxdFJrWWtWaktfaDl2NjRWUHVacEFIM015dlF6RERUVEdvb2t6MmNxYzllUHZHUmJ6X09rSEIzREV4TTA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cbfd6378f2f1",
-      "title": "Zell: Neue Mitte in Zell wird Hermann-Kober-Platz: Ein Zeichen für Jahrzehnte gelebte Hilfe",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "Zell: Neue Mitte in Zell wird Hermann-Kober-Platz: Ein Zeichen für Jahrzehnte gelebte Hilfe&nbsp;&nbsp;Main-Post",
-      "sources": [
-        {
-          "name": "Main-Post",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYWM3azJDb1RtSXlxa18yOUczX05VMEp2aV9ZZGFvNHRzNmN5ZE9saG42d3U3NXVEc3pBbWc4TjdrbnNQTnZId0dzbHN1cUNsdkx1TDJkaTF1bzFfcGdiZDVCeC1qQ1RrRHZXRWVwWlEwTnBEQ2o4Mi10cjE3Snc0TzRUaEVlcFdsLWk2QXdnVkVmN3I4SU9yWS1FdUNVT2RDSWswR0UyWlpYVmNZdzVqZ2xuNmhlWUQwRW0zT1RkbWpHb0lzVm1Yb2hZMjlOS0ZNcWlPVUVqb3B6WmZQU01Zb3dUck42ZlpX?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "320584f70e30",
       "title": "Bericht der Finanzkommission: Frontalangriff auf moderne Arzneimittelversorgung - gesundheit adhoc",
       "published": "2026-12-15T12:41:06+00:00",
@@ -799,77 +673,46 @@
       "matched_keywords": []
     },
     {
-      "id": "1889c67f2789",
-      "title": "Marvel würdigt Patrick Stewart vor Kinostart von „Avengers: Doomsday“",
-      "published": "2026-12-15T12:20:43+00:00",
-      "summary": "Marvel würdigt Patrick Stewart vor Kinostart von „Avengers: Doomsday“&nbsp;&nbsp;Euronews.com",
+      "id": "6fd752e73f1f",
+      "title": "Kostenloses Kinderimpfprogramm: Windpocken ab 2027 gratis - Wiener Bezirksblatt",
+      "published": "2026-12-15T12:00:00+00:00",
+      "summary": "Kostenloses Kinderimpfprogramm: Windpocken ab 2027 gratis&nbsp;&nbsp;Wiener Bezirksblatt",
       "sources": [
         {
-          "name": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDBCT3JfM3NWTkxFczloU2EyZ1k1aTB6RlBmMmRHYlF0eE5WWXRKQkpIS0NZbGhUNVZkWldPdGRrVGJwLUszbnRsRklRYXN4ZkxWaWJRN2RHZEpRbXBZYi1NYjRPSVhDR1UxZmwzQXlhbGE4U0hCTG82Q0xrUU9xQWpSVGRqZDNVd3NHbkZKR2FyR3piS0s4Tm1fVTNicmpkMVBJ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "12316b2d17a9",
-      "title": "Zusätzliche Hürden für Arzneimittel bedeuten Absage an gute medizinische Versorgung",
-      "published": "2026-12-15T11:47:57+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Presseportal",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jYmtpb3UtMWduVC1RWS00bEJzVnVHdnp0QU5BTVZIVnllZFFIeFo3T1lOYklRUDBrTTNIbDM3VHlIU2xHc1NSdG1JQ01fMHFleERmUWFPWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "10524540051a",
-      "title": "Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt - Kronen Zeitung",
-      "published": "2026-12-15T09:00:00+00:00",
-      "summary": "Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt&nbsp;&nbsp;Kronen Zeitung",
-      "sources": [
-        {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5"
+          "name": "Wiener Bezirksblatt",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTVxR0NncjlRUTRlMEYteUJobzBjRlFlOXl4cndkcVotUndXQU9rVGxLb2FTN2lHRVFUZUlMZzRMY2FSaFVVM3I3RDEyVXpvdEpxeGtjUmFoOTJLVzB0V2xFaWpSTWxsTkoteGNNNXFCSU9GUHBwTzltR0xleEYwQmtFUURqSkJRaHRxTnY5QTVTSXhwNmN1VlJPMA?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz"
-        },
-        {
-          "type": "indication",
-          "name": "lewy body dementia",
-          "keyword": "Lewy-Body-Demenz"
+          "name": "chickenpox",
+          "keyword": "Windpocken"
         }
       ]
     },
     {
-      "id": "99cef8bd4ac2",
-      "title": "\"Avengers: Doomsday\": Marvel veröffentlicht emotionales Abschiedsvideo für \"X-Men\"-Ikone Patrick Stewart vor dem Start seines letzten Kinofilms",
-      "published": "2026-12-15T07:40:00+00:00",
-      "summary": "\"Avengers: Doomsday\": Marvel veröffentlicht emotionales Abschiedsvideo für \"X-Men\"-Ikone Patrick Stewart vor dem Start seines letzten Kinofilms&nbsp;&nbsp;Filmstarts",
+      "id": "f9e39cde0896",
+      "title": "Nächtliches Aufwachen im Winter: Fehlt dem Körper Vitamin D? Was Experten jetzt dazu sagen - Frankfurter Rundschau",
+      "published": "2026-12-15T06:41:08+00:00",
+      "summary": "Nächtliches Aufwachen im Winter: Fehlt dem Körper Vitamin D? Was Experten jetzt dazu sagen&nbsp;&nbsp;Frankfurter Rundschau",
       "sources": [
         {
-          "name": "Filmstarts",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wdmdYamdLUWhOZzFfV3NXVC00TWFMbVk0bzRFeUo3UG9FOC1SWm5kRnR5TU1FblA0Y3FVb2lCLWhGNWhZRHBKRWk1WjBJWGRzMHg4UWZVMXNPMW1oVzV1M1hNOA?oc=5"
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ293eHFKTktVaTJpMGc2SE9HNWVxQmZicFVOUjEzTDJWODRlX0dKcnJjdHowdEdrZ1FPeEZMU1Q1Mi11c2hHeTlPZ2lKZmFGa0VteHZTNDVyTVpoRmZvdEhYRlNWRmxzR2hBTy1vSGM0WEVSWmtpY1ozQjNNV2tEQlN4c0F6cmhpZWY2YldDd2stQ2ZWQUE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "c4546b487515",
-      "title": "„Ein Herz für Kinder“: Der kleine Hektor und sein großer Kampf",
-      "published": "2026-12-14T18:13:19+00:00",
-      "summary": "„Ein Herz für Kinder“: Der kleine Hektor und sein großer Kampf&nbsp;&nbsp;BILD",
+      "id": "2e750c2e902b",
+      "title": "Tsutsugamushi-Fieber: Fälle bei Reiserückkehrern - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-15T05:00:00+00:00",
+      "summary": "Tsutsugamushi-Fieber: Fälle bei Reiserückkehrern&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
       "sources": [
         {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRVZYUXlJMTYwUFc4UkF5NFcyemJidDUtZEV0ZkdYMFpGM2xaaVY1ODhZSEJndHpLdmRVeFBCOTBoMy1HSHhoYW5xbTFlZ1NUOHhzUEJnTmFnSHNjdW1hOGxHMENEcUxoQlhjNXZLMUI2cGRLdkhPSk5hcmhES0pycDB2NFZqVElpZ2xRNkVLOTdjWlJ6cjF5YWU2MTg0QkhTUWt4SThGWkdmdTh3X0cyYXI4TmxQY3RoM2FOa3ZtWmdEV0RSQkYtUTA4WExVTXVy?oc=5"
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSnN5cndLX2I5NUNJVjg4bk9ZemluaGlhaTBTX2RPVWNMNjhRa3gtTjY5eUNsNGRJdV9RQ3o0Um9UWklaQ0ctX0ZSWEhtMVgxWlE2eTMxemZ4ZnZ6Y19fdFg5UFF1QmRDVm1nZlIyb1dSX2NQQUtiSVoySWcwUWg1bE1RTHBfa1BrdFM2ZUJ2R1IxZ1hMcW1lV2VB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -888,53 +731,14 @@
       "matched_keywords": []
     },
     {
-      "id": "2aae173a2d5a",
-      "title": "Rahmenplan: NRW fordert flexibleres Apothekenrecht für Krisenfall - Pharmazeutische Zeitung",
-      "published": "2026-12-14T15:00:00+00:00",
-      "summary": "",
+      "id": "9b3635319cb5",
+      "title": "Kinderimpfprogramm: Impfung gegen Feuchtblattern wird kostenfrei - Kleine Zeitung",
+      "published": "2026-12-14T10:16:30+00:00",
+      "summary": "Kinderimpfprogramm: Impfung gegen Feuchtblattern wird kostenfrei&nbsp;&nbsp;Kleine Zeitung",
       "sources": [
         {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEN4NXc1aXpIV1FNdHplS1F4NV93ajRBa1dFR25rR1hPbldIeGtTM0VmVFZVRzlIZU5Zei1wTUFidE9NZHBWNE1nS3pyeE1LOTI1T3A0WFpfNEZjYTZOMlpQcjVFMzNKMkZkcWxBZHJsaDZxS3F5OG10SmxQYmt1TzhsemVIVmtvVXFScE11LUI0MHpzUUNMZ2ZvdU51cFZUMm1R?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1692359a035f",
-      "title": "Jan Josef Liefers: Besuch bei Hektor mit Kinderdemenz",
-      "published": "2026-12-14T10:16:20+00:00",
-      "summary": "Jan Josef Liefers: Besuch bei Hektor mit Kinderdemenz&nbsp;&nbsp;BILD",
-      "sources": [
-        {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa21HTlhfRU4tRi1oUXNIOEl6WUhkNm5wdHJibGVPd1BQSU00NTlRX29WWmVreDM4ZTVSbVlBVzFuOHdOcWxJdWxfcC01YUd2dk1Fa1JUYXNLQjM5dlVpaXk4TUpWU0FMYjdXOWxJZkRxWHR5akFNekVFR2ZObFRkeS04My1RT1NkOVRkSkZmUDBneWhIY3hjRTM2aHRYWXl1ejlUbC1vR0RHdmZ4dlRZ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7865317b2221",
-      "title": "„Ein Herz für Kinder“: Sein Kind sterben zu sehen, ist das Schlimmste",
-      "published": "2026-12-14T10:16:20+00:00",
-      "summary": "„Ein Herz für Kinder“: Sein Kind sterben zu sehen, ist das Schlimmste&nbsp;&nbsp;BILD",
-      "sources": [
-        {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON2ppdUhrR2ZMRFVLMFc4Mk1HQk5OWkY3clRqOGRuaXMteHhMUklRUzcyUG5yT1hzQ1dMZjV4d0VuMWFXVG04dERaaW1lYmlDNi1wNDhPbFpuenYyYmRwUy1SSTZPc1ExczVvSDUzb0J5U0ZlRkV1eUZJMVZaQXJFMDNlYzh2T1ZnQkcwRlJvT0JNX2o0VGFHaDQ1Nl9RN2Q4NlJkemw0ZkE2QW9fcXBMQldLMXo4YkJaeXh3N1ZoU2FlbjhiU1k5THVfb3ZweGJGYko0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d38395c86aa2",
-      "title": "WOMAN Mondkalender für 14.12.2026",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "WOMAN Mondkalender für 14.12.2026&nbsp;&nbsp;woman.at",
-      "sources": [
-        {
-          "name": "woman.at",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBScS1NdlNqeXJaNmc2dXJOa0hPV3ZiUzFkazhhM0s1ZzlFMXJyN3pXZGlMNWlyZDF1cXFLb2V4RWpPYnhZQ0xOYk5HTm1wMWdwcERpT2x6WQ?oc=5"
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1hnTmVpZXVST01uei02dVlka1htM2o4dFlVVFdXR0Z3elhnbXkxS3RTTDFvb3VtdGFMQ3hRaFp4UkxWampJa1BmMGNUMHhQNU9xSk5MYnl3XzZqM0NzQ1A3NVRIWVBkWjdraWNZbV9SelVSeHI1dUJiRV9FeVg1ZnJqMm9sUWZTbllnSHYtUXRURV96YXh1SUVYZTY0OGVfY0c3UkQ1Q2VtZGRtVGc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1035,6 +839,258 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "07a90c4ea5fe",
+      "title": "Nach Krebs-Schock: Torsten Sträter ist \"durchtraumatisiert\"",
+      "published": "2026-12-20T15:48:00+00:00",
+      "summary": "Nach Krebs-Schock: Torsten Sträter ist \"durchtraumatisiert\"&nbsp;&nbsp;Promiflash",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzA0b25MdlUzbklxYXktSUFJZGF0MlN5S2laMkU5ZWFvaFlvbnFjM294WklJYUN0RXlZc0xwVU1iWFVYRWg3T3drNXl1Wi1qemlVVlEwOGFvSUpldnBBMHRraHB1SERBMjlONUpZVEthdjdDYlhnZVdaR21vTGxFbnZFTnFfQUQweTdWaWxBdWZZV3lQT09vcFlVcDg1YjdRSGd3V2Rlcw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "81beaaff17c4",
+      "title": "So geht es Torsten Sträter ein Jahr nach Tumor-Schock: \"Bin durchtraumatisiert\"",
+      "published": "2026-12-20T15:20:02+00:00",
+      "summary": "So geht es Torsten Sträter ein Jahr nach Tumor-Schock: \"Bin durchtraumatisiert\"&nbsp;&nbsp;TAG24",
+      "sources": [
+        {
+          "name": "TAG24",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Tumor"
+        }
+      ]
+    },
+    {
+      "id": "5689dba71972",
+      "title": "Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben",
+      "published": "2026-12-20T13:04:50+00:00",
+      "summary": "Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben&nbsp;&nbsp;RiffReporter",
+      "sources": [
+        {
+          "name": "RiffReporter",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "b0576abd9de6",
+      "title": "Markus Krebs und weitere Comedy-Stars bringen Ischgl zum Lachen",
+      "published": "2026-12-20T10:52:38+00:00",
+      "summary": "Markus Krebs und weitere Comedy-Stars bringen Ischgl zum Lachen&nbsp;&nbsp;LokalKlick",
+      "sources": [
+        {
+          "name": "LokalKlick",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSzlBZWpQbXZkamE0ckVFS2JMRl84TlJEMDVPd05yWVhyczJlVW1Ba2t6ZDBrWEs1QjktZ2J0dFIzMjNWTTNlWUtSZHlYU2F1RDl3NU9TSDZFZzZtbEJkemFlVVg3bjhVZndXb3hvb1pNQ0pJYzV1UVVhbWloakoyYks5VllFODZlaWNXeXRsTmpHWl9YSFd5bU15d3VhUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "3f475c422584",
+      "title": "Mit der üblichen Taktik kommen Sie nicht weiter: Das erwartet das Sternzeichen Krebs im Jahr 2027 - Augsburger Allgemeine",
+      "published": "2026-12-20T05:31:35+00:00",
+      "summary": "Mit der üblichen Taktik kommen Sie nicht weiter: Das erwartet das Sternzeichen Krebs im Jahr 2027&nbsp;&nbsp;Augsburger Allgemeine",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZlF5aGZNUmhubnFabHExWER3ZVBlYnBldFV1UVprYVU5bHhhWTdadEkwem5Yb1RYamVLRUNPekhKdlBQQklrTGFNVENEV2haMm43VlVkT3lKQURKMlZQZVd1aXlITnVNT3h5MUdmdTdieHY5bjRHRTJoQXRxUWVieFpOVnNRZkRVMnRvZ0czS3dFRm5ydnhpQlJCeDFKSnlheTNGN2plNFRkci1RbElENmJnUUtfRnBCZFF5d3B0NUlHd09yRmMyclhXd2I3UWxVTkdsRmJhdXE0Y1hzZE85N2FOdmR2RWpUQy0wMDE4LTFMQ3hzTy1ZcHh3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "d70680e9a79a",
+      "title": "Experten sagen, dass Magen-Darm-Krebs im Frühstadium vollständig heilbar ist.",
+      "published": "2026-12-20T03:56:11+00:00",
+      "summary": "Experten sagen, dass Magen-Darm-Krebs im Frühstadium vollständig heilbar ist.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3I2eWlzVWNYeFR6ZlJtLWtWRXZrVktFV1lYdXl2ZVFEaVJSLUdHTDhBbWJ4TGgxRWZpS1N2a1AxdEo1UnZnLUF5U2N2MjdXdGRrNW9oRHlGTVNaMC1nX1A4clMxSUt6cjV2eE1iU0tBNTFJWWlFQWxuSGszWGlyMFdaU0ptTGl4OVVxMWdGUzViNmFzOW9xQWpLV2NMUU54elE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "fe0e3aa7c799",
+      "title": "Steirerin (3) kämpft gegen Krebs: „Josie, du hast wieder einen Ball im Kopf“ - Kleine Zeitung",
+      "published": "2026-12-19T20:01:00+00:00",
+      "summary": "Steirerin (3) kämpft gegen Krebs: „Josie, du hast wieder einen Ball im Kopf“&nbsp;&nbsp;Kleine Zeitung",
+      "sources": [
+        {
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVnE5cFNGbHJHUllpUVloUDBhbExsQWszZEp6NmVGS1ZiR04zc25QMUpydlIweklBLThwMXR2Wmx1dlYyc2dyd2N0cHVTODlCTXdBamRCZXA3SEFuMlFqQ1hLZ2tpRlpOV3BjQWwtWTdFSkVtQ1RRRjZKVzRiUzlXYmdFQjB6N3g5QU0tWlg1VVdkWngxd0lUVDY2aFBWNFdwS004S1JDaFpxVEZnRWZKbHd4NGxRSXQt?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "82c400d5c853",
+      "title": "Krebs hat sein Leben verändert: Was Johann Lafer dieses Weihnachten anders macht - Abendzeitung München",
+      "published": "2026-12-19T17:46:00+00:00",
+      "summary": "Krebs hat sein Leben verändert: Was Johann Lafer dieses Weihnachten anders macht&nbsp;&nbsp;Abendzeitung München",
+      "sources": [
+        {
+          "name": "Abendzeitung München",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDk2MllqLU4wTEJPXzJZU0paZTlYNmhHNEJDcXA0VEx6dmtOTDJGMFlvdjROZ3liYjhaSXlLNElreFVQNkdiQ0pjV1ZHVkdVdHRoSG0wSUdmZWpIU0ZmX3ZMaExBQ1JGS0NUVWxWTEEyTUJNQlJwZmJmdTVFcUN4cjhfVUp6THZGbUxITFpIZmlVNmxMUDhKelBnV2t4QzFRLWRuamJFREY1ZXRTUm1KdnFSdGhXYmE3Nkx5Y0h6c1B6MmxBREctSE9hellSTHZqYXc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "da0c50b39e92",
+      "title": "Johann Lafer: Krebs-Chemo raubt TV-Koch den Geschmackssinn",
+      "published": "2026-12-19T16:07:03+00:00",
+      "summary": "Johann Lafer: Krebs-Chemo raubt TV-Koch den Geschmackssinn&nbsp;&nbsp;RTL.de",
+      "sources": [
+        {
+          "name": "RTL.de",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTjU4cV9LLUJoT1ZRTWxlYkozTHBYZGNHTVQ3aVh2TVpIaEQtV1lUdU5jSU5rcThtcVJJR0Q0ZHQ3QW03dm81U1JkYm53LThPUEtYV0VQQ0U3Rk9sVFN1N2dMYVFDREVrZER2RFNuS212REpfVHFpUmZpckpkbjIySDVMTEtqZmRobkNvX3lVdl92cUN3aGw4ZGdKYjNmaUx6bEVPLTl4YnI?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "e85d8f698aab",
+      "title": "Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben",
+      "published": "2026-12-18T15:31:23+00:00",
+      "summary": "Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben&nbsp;&nbsp;GMX",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRjRpR1llbmNNU040QWpRTXBoMjg5aXo0UGR1QXg1SndnNFFaU01raDc4cW5LeldBOHRnVzhUMlVXdXg0VlVVR01aajhpaUZFeFFyb1VWVnhZbnpHNWRfX0h0SlNFV0x0akpaNHdvT2taMXNOQ3lrYnkwSndPcHM4V1ZjOGFYWHJteXJfZmlVdGFlNnpRX3VpVHNRVGh1Y0hJbkM0LQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz"
+        }
+      ]
+    },
+    {
+      "id": "f173cef3bc2e",
+      "title": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten",
+      "published": "2026-12-16T09:12:00+00:00",
+      "summary": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten&nbsp;&nbsp;Geo.de",
+      "sources": [
+        {
+          "name": "Geo.de",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz"
+        }
+      ]
+    },
+    {
+      "id": "da0334cc3264",
+      "title": "Krampfadern, schwere und geschwollene Beine - was hilft wirklich? - AMEOS Gruppe",
+      "published": "2026-12-15T19:49:20+00:00",
+      "summary": "Krampfadern, schwere und geschwollene Beine - was hilft wirklich?&nbsp;&nbsp;AMEOS Gruppe",
+      "sources": [
+        {
+          "name": "AMEOS Gruppe",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21FRW9xRWY2bE1KenVueVNaS1JOMXowM3FLSlZyU0l1T3V2dVJaQkpVRklQY2xSMWkzcGxhckJDTGpHLXc3Tl9paGZFejczQWctdGMwZS1vZFlMZEVYb2VUQzBzRDh5cWp5czd1ZV9pc1NzUUplQ0ZuSGNSaDl2ODJuX1pMSE12ZEdab0tPUDdkdmp5ZW5qTm9pR0cwLUxjOEJYZmVwVDFQbWhBd2h6WjRENXkyQ0VRYzVPcVpmdlVlc1JJMXpQQTdKUmE0Rkt3cUtzalVn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "varicose disease",
+          "keyword": "Krampfadern"
+        }
+      ]
+    },
+    {
+      "id": "10524540051a",
+      "title": "Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt - Kronen Zeitung",
+      "published": "2026-12-15T09:00:00+00:00",
+      "summary": "Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt&nbsp;&nbsp;Kronen Zeitung",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz"
+        },
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "Lewy-Body-Demenz"
+        }
+      ]
     },
     {
       "id": "64f0dee91dee",
@@ -1665,44 +1721,6 @@
           "type": "indication",
           "name": "urinary tract infection",
           "keyword": "Blasenentzündung"
-        }
-      ]
-    },
-    {
-      "id": "3141044691bc",
-      "title": "Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht - mgo medizin",
-      "published": "2026-12-17T13:41:09+00:00",
-      "summary": "Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht&nbsp;&nbsp;mgo medizin",
-      "sources": [
-        {
-          "name": "mgo medizin",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "vulvar neoplasm",
-          "keyword": "Vulvakarzinom"
-        }
-      ]
-    },
-    {
-      "id": "b1a3880827e6",
-      "title": "Verdacht auf Vitamin-D-Mangel: Warum Sie schnell handeln sollten",
-      "published": "2026-12-16T08:05:00+00:00",
-      "summary": "Verdacht auf Vitamin-D-Mangel: Warum Sie schnell handeln sollten&nbsp;&nbsp;ZDFheute",
-      "sources": [
-        {
-          "name": "ZDFheute",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWkzaGtmcEw0RWRFaThkX29GbVQ1cEZjSUhmRkVlaHNvdlpkMDJrNWJVODV3Z09wQ0MtVGp2SFFhc2xlWFlOOC1TQmV4Qjh5MDNrN2c4UllYRTdLQTk0a3U5d2ZycnR5VExObEE2VWU2ZmNsSXl5ZVRDdEZFcXlJM1pLeE9XRFE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "obsolete vitamin d deficiency",
-          "keyword": "Vitamin-D-Mangel"
         }
       ]
     },

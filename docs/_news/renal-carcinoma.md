@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Nierenkrebs (renal carcinoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Nierenkrebs (renal carcinoma). 11 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Nierenkrebs (renal carcinoma). 12 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Nierenkrebs (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Nierenkrebs (renal carcinoma)?">
-<strong>Nierenkrebs (renal carcinoma)</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Nierenkrebs (renal carcinoma)</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Nierenkrebs“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (12)
+
+### [Aufgrund zweier ungewöhnlicher Symptome ließ sich das Mädchen untersuchen und es wurde festgestellt, dass sie an Nierenkrebs erkrankt war.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5)
+
+2026-12-21
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5)
+
+---
 
 ### [Telix-Aktie: BLA für Nierenkrebs-Diagnostikum erneut eingereicht - AD HOC NEWS](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGtHbXpSUXpIbDd0UXh0OGdubVVCdWhBVEUtRWFheEQ0N3Y4bWZCYVd3MWRiZ25RTTI0Z1U5TlZKSnhvRmFaYVJoQnc1aHlKWkl2YUZfXzl6eFBDUFREMFNrRVc2MVJDMzJ5cEg3cmZwSDRoeGVIMXdHeUR4aWRvQXl2RUNsWlJxRmdOSzU0UkVRc2FnMkNmQk9CU0tvVmJTR2l5X0Y2dVNCa3ZVUEhWVWNhOTVZWkN5bVI3NzMzTWtHMkFDdGc?oc=5)
 

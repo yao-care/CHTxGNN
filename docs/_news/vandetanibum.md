@@ -44,6 +44,26 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanibum mit d
 
 ## Verwandte Nachrichten (50)
 
+### [Aufgrund zweier ungewöhnlicher Symptome ließ sich das Mädchen untersuchen und es wurde festgestellt, dass sie an Nierenkrebs erkrankt war.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Nierenkrebs</span>
+
+<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5)
+
+---
+
+### [„Ich brach in Tränen aus, als bei meinem einjährigen Sohn Krebs diagnostiziert wurde, aber wenn ich zusammenbreche, wer wird sich dann um ihn kümmern?“](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5)
+
+---
+
 ### [Nach Krebs-Schock: Torsten Sträter ist "durchtraumatisiert"](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzA0b25MdlUzbklxYXktSUFJZGF0MlN5S2laMkU5ZWFvaFlvbnFjM294WklJYUN0RXlZc0xwVU1iWFVYRWg3T3drNXl1Wi1qemlVVlEwOGFvSUpldnBBMHRraHB1SERBMjlONUpZVEthdjdDYlhnZVdaR21vTGxFbnZFTnFfQUQweTdWaWxBdWZZV3lQT09vcFlVcDg1YjdRSGd3V2Rlcw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">Krebs</span>
@@ -521,26 +541,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTFBGd
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Il Mattino](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbW1KQTNZaTZTZ1g2TEc5S1RiNkV3VVFEdVFwX0hwT0VxRUxWRnY0NjNfSFBkNGJPb3RFUkxNQWpoaFVnM3BOY25SRVJzSE9EcGZYb2gxLTRGVmJrXzl0VmJ2X3FsQjItaVRoTUZQZ2FuZ2lXSnpFeGozLWhFMWxrN2lCUF9POTFTRXVoeTVyVnVhUWNKcUlYSdIBngFBVV95cUxPYUdpNVctMzA4VUhBMlF5RUdhUjRZdVRCejUyQVppY3ZLaVVpc2l6Wm83a3JveGlfTHJQZjZhU1h6c2dNZjhhYXIzNXIxSWEyUFVuWmJhLUFvR3pveE12TTFrbWNBT1VoQ0NaLVpFelVtTkpJS3BaZ3VlSm1aVURzU09BWjQ0dUhxWGRGTnlRTHZ2MEtKaVdXZ2hTcmV1QQ?oc=5)
-
----
-
-### [KI entdeckt dreizehn Fälle von Nierenkrebs bei 4000 asymptomatischen Teilnehmern](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmdLYnZVS0dQdDZlbWc4ZHZpYmZUZHo5YjZfcWhhanJLek5FZ19laXByQXBVRlVON1lWS0Z5ZmhTaHdLOTFJY0FLTVRieDZLUjJZR0NaNV9tSnk5N2hNREp5UVluN3ZPdU9KSW44X1VFYUxnQ1JlZl9ZWDJSUkdSYW1tWVBuVzlnY2RtWmM2eE44aUhlUzJQZTFWWF8xRGJGNUxuZ0RwZkljRlE2MHN3bDVn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
-
-Quelle: [Foro3D](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmdLYnZVS0dQdDZlbWc4ZHZpYmZUZHo5YjZfcWhhanJLek5FZ19laXByQXBVRlVON1lWS0Z5ZmhTaHdLOTFJY0FLTVRieDZLUjJZR0NaNV9tSnk5N2hNREp5UVluN3ZPdU9KSW44X1VFYUxnQ1JlZl9ZWDJSUkdSYW1tWVBuVzlnY2RtWmM2eE44aUhlUzJQZTFWWF8xRGJGNUxuZ0RwZkljRlE2MHN3bDVn?oc=5)
-
----
-
-### [Während des abendlichen Bades bemerkten die Eltern einen Tumor. Der 3-jährige Julek kämpft gegen Nierenkrebs mit Metastasen - Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R3B2dWQ2djJUWnJEcE5LUnBnUGFKb2R3ZkczdWlzMzFicS1xMV8zTkNZVTM0VnlVWlJNMnN0ekJxVmJ1WmFoREViSjVUdzFpZ1l5WVJYZnhpekVuTGJoUWh5ajcwSUktT24zMUFnVFE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3); “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R3B2dWQ2djJUWnJEcE5LUnBnUGFKb2R3ZkczdWlzMzFicS1xMV8zTkNZVTM0VnlVWlJNMnN0ekJxVmJ1WmFoREViSjVUdzFpZ1l5WVJYZnhpekVuTGJoUWh5ajcwSUktT24zMUFnVFE?oc=5)
 
 ---
 

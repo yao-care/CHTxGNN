@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Calcipotriol. 10 vorhergesagte Indikationen."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Calcipotriol
@@ -46,7 +46,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Calcipotriol mit d
 
 ### [Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht - mgo medizin](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5)
 
-2026-12-17 <span class="news-indication-tag">Vulvakarzinom</span>
+2026-12-19 <span class="news-indication-tag">Vulvakarzinom</span>
 
 <span class="news-basis">Bezug: “Vulvakarzinom” → vorhergesagte Indikation „vulvar neoplasm“ (L5)</span>
 
