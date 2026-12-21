@@ -277,6 +277,18 @@
       "count": 2
     }
   ],
+  "/drugs/biotinum/": [
+    {
+      "url": "/news/biotinum/",
+      "title": "Nachrichten zu Biotinum",
+      "count": 1
+    },
+    {
+      "url": "/news/dyspepsia/",
+      "title": "Nachrichten zu Reizmagen (dyspepsia)",
+      "count": 1
+    }
+  ],
   "/drugs/bosentanum/": [
     {
       "url": "/news/bosentanum/",
@@ -2208,12 +2220,12 @@
     {
       "url": "/news/salbutamolum/",
       "title": "Nachrichten zu Salbutamolum",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/common-cold/",
       "title": "Nachrichten zu Erkältung (common cold)",
-      "count": 12
+      "count": 17
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2523,12 +2535,12 @@
     {
       "url": "/news/thiopentalum/",
       "title": "Nachrichten zu Thiopentalum",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)",
-      "count": 22
+      "title": "Nachrichten zu Drogenmissbrauch (substance abuse/dependence)",
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",

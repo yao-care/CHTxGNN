@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)"
+title: "Nachrichten zu Drogenmissbrauch (substance abuse/dependence)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Drogenabhängigkeit (substance abuse/dependence). 22 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Drogenmissbrauch (substance abuse/dependence). 23 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)
+# Nachrichten zu Drogenmissbrauch (substance abuse/dependence)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Drogenabhängigkeit (substance abuse/dependence)?">
-<strong>Drogenabhängigkeit (substance abuse/dependence)</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Drogenmissbrauch (substance abuse/dependence)?">
+<strong>Drogenmissbrauch (substance abuse/dependence)</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenabhängigkeit“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenmissbrauch“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenabhängigke
 </ul>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (23)
+
+### [Thanh Binh ist entschlossen, den Drogenmissbrauch zu bekämpfen.](https://news.google.com/rss/articles/CBMid0FVX3lxTE0yeWx2eWxST0I5dFFnbGZ3bHRMdlJ1VTA2Q3hEN01la3B2Q2R4LVRiRThuWFM3djRLMXFEeGxOM1BCaXhSN0RrMXdWQ0RUNXNWX2swVHJHanRfRjFZeFFCQUlaTFRVUFlab0VzWU0zOUpXdk1PdFk4?oc=5)
+
+2026-12-21
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE0yeWx2eWxST0I5dFFnbGZ3bHRMdlJ1VTA2Q3hEN01la3B2Q2R4LVRiRThuWFM3djRLMXFEeGxOM1BCaXhSN0RrMXdWQ0RUNXNWX2swVHJHanRfRjFZeFFCQUlaTFRVUFlab0VzWU0zOUpXdk1PdFk4?oc=5)
+
+---
 
 ### [[Infografik] – Richtlinien zur Unterstützung der Behandlung von Drogenabhängigkeit gemäß Resolution 131 des Stadtrats](https://news.google.com/rss/articles/CBMisgFBVV95cUxNM3UzSlk3Zkx6QTNHUTc1b0FpY2g5eU5RSUJFZUloMEdxdS1qaVV6dWlJLTM2UmZnZDBxeGg1RkRwT1dFR205LUNLVUdCcXBDVGZsWU1wRDhXWVFZNGRkd1lPdVZkX3NUZDFrMjN0MG42dlY3eDlLLTVpSkROaDJUek5SVGVWRW9kY0JpeEcwOWVHX1RiRUM1UlRFc3RTYnNjTnZGNG5VbnoxTHR0MEx0T2Jn?oc=5)
 

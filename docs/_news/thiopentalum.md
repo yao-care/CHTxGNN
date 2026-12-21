@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Thiopentalum. 8 vorhergesagte Indikationen."
 permalink: /news/thiopentalum/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Thiopentalum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Thiopentalum?">
-<strong>Thiopentalum</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Thiopentalum</strong> hat derzeit <strong>30 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Thiopentalum mit d
 <p><a href="{{ '/drugs/thiopentalum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (29)
+## Verwandte Nachrichten (30)
+
+### [Thanh Binh ist entschlossen, den Drogenmissbrauch zu bekämpfen.](https://news.google.com/rss/articles/CBMid0FVX3lxTE0yeWx2eWxST0I5dFFnbGZ3bHRMdlJ1VTA2Q3hEN01la3B2Q2R4LVRiRThuWFM3djRLMXFEeGxOM1BCaXhSN0RrMXdWQ0RUNXNWX2swVHJHanRfRjFZeFFCQUlaTFRVUFlab0VzWU0zOUpXdk1PdFk4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Drogenmissbrauch</span>
+
+<span class="news-basis">Bezug: “Drogenmissbrauch” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE0yeWx2eWxST0I5dFFnbGZ3bHRMdlJ1VTA2Q3hEN01la3B2Q2R4LVRiRThuWFM3djRLMXFEeGxOM1BCaXhSN0RrMXdWQ0RUNXNWX2swVHJHanRfRjFZeFFCQUlaTFRVUFlab0VzWU0zOUpXdk1PdFk4?oc=5)
+
+---
 
 ### [[Infografik] – Richtlinien zur Unterstützung der Behandlung von Drogenabhängigkeit gemäß Resolution 131 des Stadtrats](https://news.google.com/rss/articles/CBMisgFBVV95cUxNM3UzSlk3Zkx6QTNHUTc1b0FpY2g5eU5RSUJFZUloMEdxdS1qaVV6dWlJLTM2UmZnZDBxeGg1RkRwT1dFR205LUNLVUdCcXBDVGZsWU1wRDhXWVFZNGRkd1lPdVZkX3NUZDFrMjN0MG42dlY3eDlLLTVpSkROaDJUek5SVGVWRW9kY0JpeEcwOWVHX1RiRUM1UlRFc3RTYnNjTnZGNG5VbnoxTHR0MEx0T2Jn?oc=5)
 
