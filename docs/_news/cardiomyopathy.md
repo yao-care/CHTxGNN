@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Kardiomyopathie (cardiomyopathy)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Kardiomyopathie (cardiomyopathy). 1 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Kardiomyopathie (cardiomyopathy). 2 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Kardiomyopathie (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Kardiomyopathie (cardiomyopathy)?">
-<strong>Kardiomyopathie (cardiomyopathy)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Kardiomyopathie (cardiomyopathy)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Kardiomyopathie�
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [HAYA Therapeutics schließt Teil 1 der Phase-1-Studie mit HTX-001 mit günstigem Sicherheitsprofil ab und verabreicht dem ersten Patienten mit nicht-obstruktiver hypertropher Kardiomyopathie (nHCM) die erste Dosis - Yahoo! Finanzen Deutschland](https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0N4Z2p1Ynp1S0I1UGlTODdHdHh5U3Y1YzhMdmRjV2lKSDVlbHhLS2xXYzFUeEE4N08wZW4tc0o4NFNNR3VSYUNxcFk3ODJoUFRwTkFMMFBDT1ZpWVp6cVNpaU5zcFJLeEZjLXNEUG5xTF9YWkNneW1aVklVTUFEZHRBTlNmMTVKSzJVbGZSOXFjMnhnek90Wk5n?oc=5)
+
+2026-12-16
+
+Quelle: [Yahoo! Finanzen Deutschland](https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0N4Z2p1Ynp1S0I1UGlTODdHdHh5U3Y1YzhMdmRjV2lKSDVlbHhLS2xXYzFUeEE4N08wZW4tc0o4NFNNR3VSYUNxcFk3ODJoUFRwTkFMMFBDT1ZpWVp6cVNpaU5zcFJLeEZjLXNEUG5xTF9YWkNneW1aVklVTUFEZHRBTlNmMTVKSzJVbGZSOXFjMnhnek90Wk5n?oc=5)
+
+---
 
 ### [HAYA Therapeutics schließt Teil 1 der Phase-1-Studie mit HTX-001 mit günstigem Sicherheitsprofil ab und verabreicht dem ersten Patienten mit nicht-obstruktiver hypertropher Kardiomyopathie (nHCM) die erste Dosis - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lUW1oa0V1eFh5aHJzNjkyU0ZRRExEOFJkRkpCVElBY3pwWTVMRzN3SU4yUkk3YWR5OUV2RXdza3FvV2tzTmd2bF9ySGlGdHhjSHhiSDY5enppS0g4WWRMM0pyaEZ3akk?oc=5)
 
