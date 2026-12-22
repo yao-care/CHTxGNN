@@ -1,330 +1,239 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-22T16:07:27.252981+00:00",
-  "count": 20,
+  "fetched_at": "2026-12-22T17:14:34.941500+00:00",
+  "count": 13,
   "queries": [
-    "Angeborener Prothrombinmangel",
-    "Angiodysplasie",
-    "Angiolipom",
-    "Angiosarkom der Leber",
-    "Angioödem",
-    "Anomalie der Gastrinsekretion",
-    "Anorektale Striktur",
-    "Antisynthetase-Syndrom",
-    "Aortenfehlbildung",
-    "Aphthe",
-    "Aphthen",
-    "Arginasemangel",
-    "Argininämie",
-    "Arzneimittelinduzierte Osteoporose",
-    "Astrozytom",
-    "Ateminsuffizienz",
-    "Atemwegsfehlbildung",
-    "Atrophodermia vermiculata",
-    "Atypische Aortenisthmusstenose",
-    "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung",
-    "Aufmerksamkeitsdefizitstörung",
-    "Augenerkrankung",
-    "Augenkrankheit",
-    "Augenleiden",
-    "Ausbleiben der Regelblutung",
-    "Aussatz",
-    "Autoimmunerkrankung des peripheren Nervensystems",
-    "Autoimmunoophoritis",
-    "Autosomal-rezessives familiäres Mittelmeerfieber",
-    "Autosomales Ichthyose-Syndrom mit tödlichem Verlauf",
-    "BCR-ABL-positive CML",
-    "BH4-responsive Phenylketonurie",
-    "Bacteroidaceae-Infektionskrankheit",
-    "Badeotitis",
-    "Bakterielle Arthritis",
-    "Barbituratabhängigkeit",
-    "Barbituratmissbrauch",
-    "Basilarismigräne",
-    "Bauchfellentzündung",
-    "Bauchfellmesotheliom",
-    "Bauchhöhlenschwangerschaft",
-    "Bauchspeicheldrüsenentzündung",
-    "Bauchtyphus",
-    "Beckenvarizen",
-    "Beckenvenensporn",
-    "Beckenvenensyndrom",
-    "Belastungsinduzierte maligne Hyperthermie",
-    "Benigner paroxysmaler Torticollis des Kindesalters",
-    "Benigner paroxysmaler Torticollis des Säuglingsalters",
-    "Beta-Ketothiolase-Mangel",
-    "Bewegungsstörung",
-    "Bilaterale parasagittale parieto-okzipitale Polymikrogyrie",
-    "Bindehautentzündung",
-    "Bindehauterkrankung",
-    "Biotin-Stoffwechselerkrankung",
-    "Biotin-Stoffwechselkrankheit",
-    "Blasenbilharziose",
-    "Blasenentzündung",
-    "Blastenkrise",
-    "Blastenschub"
+    "Blau-Syndrom",
+    "Blepharokonjunktivitis",
+    "Blue-Toe-Syndrom",
+    "Bluterkrankheit",
+    "Blutgruppeninkompatibilität",
+    "Blutgruppenunverträglichkeit",
+    "Blutplättchenmangel",
+    "Borkenflechte",
+    "Borreliose",
+    "Botryoides embryonales Rhabdomyosarkom der Vagina",
+    "Bovines Herpesvirus 1",
+    "Brachydaktylie-Syndaktylie-Syndrom",
+    "Brachyolmie",
+    "Brenner-Tumor",
+    "Bronchialadenom",
+    "Bronchusadenom",
+    "Brustabszess",
+    "Brustfellkrebs",
+    "Brustwarzenkrebs",
+    "Bulbusluxation",
+    "Bulbäre Poliomyelitis",
+    "Burning-Mouth-Syndrom",
+    "Bösartige hypertensive Nierenerkrankung",
+    "Bösartiges Katarrhalfieber",
+    "C1-Inhibitor-Mangel",
+    "CETP-Mangel",
+    "CMV-Infektion",
+    "CPVT",
+    "Candida-Infektion",
+    "Candida-Ösophagitis",
+    "Candidose",
+    "Candidämie",
+    "Carney-Komplex",
+    "Cataracta matura",
+    "Cauda-equina-Neoplasie",
+    "Cauda-equina-Syndrom",
+    "Central-Core-Krankheit",
+    "Central-Core-Myopathie",
+    "Chagas-Kardiomyopathie",
+    "Chemotherapie-induzierte Mukositis",
+    "Cholesterinester-Speicherkrankheit",
+    "Cholesterinester-Transferprotein-Mangel",
+    "Cholesteringranulom",
+    "Chondroides Hamartom",
+    "Chondrom",
+    "Chondromyxoidfibrom",
+    "Chorionkarzinom",
+    "Choroideremie",
+    "Chronische Hepatitis-C-Virus-Infektion",
+    "Chronische Hepatitis-C-Virusinfektion",
+    "Chronische Polyarthritis",
+    "Colobomatöses Mikrophthalmie-rhizomele-Dysplasie-Syndrom",
+    "Conjunctivitis lignosa",
+    "Conjunctivitis vernalis",
+    "Cystinose",
+    "Cytomegalie",
+    "Da-Costa-Syndrom",
+    "Darmverschluss",
+    "Dauererektion",
+    "Deletion 5q"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "55e03214abbe",
-      "title": "Pilomyxoides Astrozytom! Bitte hilf meiner Tochter! - Cancer Fighters",
-      "published": "2026-12-17T18:35:06+00:00",
-      "summary": "Pilomyxoides Astrozytom! Bitte hilf meiner Tochter!&nbsp;&nbsp;Cancer Fighters",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybVhwR1lLX0d4QzhfNEdHMXFkUUhKU3paX0Y5NkFXMThjVVYxOUQ2RVFaT2VwbnZDeDlDR254Uy1FLTBYeEtjMUFMa1lwRzEwN0NDbGVrdzJwTkgzYjBrM2tZYlJrakhDU1ZwcXpjejM?oc=5"
-        }
-      ],
-      "query": "Astrozytom"
-    },
-    {
-      "id": "51360d120dbc",
-      "title": "Diese Wurmart, die ein Leben lang unbemerkt im Körper lebt, kann Patienten in einen kritischen Zustand versetzen. - Vietnam.vn",
-      "published": "2026-12-21T07:38:36+00:00",
-      "summary": "Diese Wurmart, die ein Leben lang unbemerkt im Körper lebt, kann Patienten in einen kritischen Zustand versetzen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "464cb2bcf2bd",
+      "title": "Tin mới y tế ngày 19/12: Thầy thuốc quân y chinh phục kỹ thuật cao, mở rộng cơ hội sống cho người bệnh - Vietnam.vn",
+      "published": "2026-12-19T04:53:35+00:00",
+      "summary": "Tin mới y tế ngày 19/12: Thầy thuốc quân y chinh phục kỹ thuật cao, mở rộng cơ hội sống cho người bệnh&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmFJa2JtRWVvcW5YakJWWW5iSkRTbkhtSWh2U1VwN3hjd0QzcG5PR0tWR0VXdHpZWk5zanQyMGRUTHczVWdwLVJpNVNja29ISnhid1dzaF9ydkYtdlBCRjVtLUMwVU96NGhhTFRWcE9RdkdHaG5IX0o1WE9PN291V1hSOTZSV1ZpOVNkV3RsYXZTMjM2QU10S0E3RHVMSlg1QjlWdHZHWQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkdBNUgyVmJlcTdWYXZ6aGZnaC1xRldFNUwxVE56UmRPN2xRNEQ4UDRzWU4tenk2cmV1Y0NBRHdyYVkyUDA4bkRfbG1kNEV6bHJab1NIaG9VLWZSdWhrdGxWLUJ0ajkwZU5ldHNVX19nZnVCcUNsLTFRWmdaWWIyRmxYZ1NwVlh6OWdBMURSUDlFelJmVlJxVHE4V1VpaHhHNUhBRXZvU1BNeWxWdnVRdC1EYmJfb1pGaVBGWlJuSFdGWTAt?oc=5"
         }
       ],
-      "query": "Ateminsuffizienz"
+      "query": "Blutgruppenunverträglichkeit"
     },
     {
-      "id": "dfd93d1d7f59",
-      "title": "Medizinsensation - Lungentransplantation bei sechs Monate altem Baby! - Kronen Zeitung",
-      "published": "2026-12-17T13:33:00+00:00",
-      "summary": "Medizinsensation - Lungentransplantation bei sechs Monate altem Baby!&nbsp;&nbsp;Kronen Zeitung",
+      "id": "048c87c78a4a",
+      "title": "Gesetzliche Krankenversicherung: Vereinte fordert neues Finanzierungssystem - Deutsches Ärzteblatt",
+      "published": "2026-12-21T11:48:50+00:00",
+      "summary": "Gesetzliche Krankenversicherung: Vereinte fordert neues Finanzierungssystem&nbsp;&nbsp;Deutsches Ärzteblatt",
       "sources": [
         {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHMnZjNEZpM0ZpV3Z6LXVrdkpfbXFlTnpiQVZqQ0xTaWFPZTZpRU8xNFFTSkMtdVV3WFVtdHlLdjBiUQ?oc=5"
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRUVIeFZuRDk3TExmV1FONWF4ZG1hVDB3WHlJNkFYTGdXNGU2NjlEdWNBQ2x3czZuVkhmc2hvXy1YNkNkbE04NWpkN0hqYTRNdGVkVGd0OHpTMkt6SG1kN1V6SE5LdXczRHVtU3VuRnZKQjNweUczSHN0a3ZBRExxWHJiSGh4N0poRXk5dU5YV19CcWFjaGhnX1YxUFZ1dm1yclJaSFkxaC01Uzh6d1VKRURZNzR1M3Rham9HTVhxcnpEM1NuYThhbkc4cWxPREhucTkyNUc4M190bzFwVFE?oc=5"
         }
       ],
-      "query": "Ateminsuffizienz"
+      "query": "Borreliose"
     },
     {
-      "id": "ddad58f3ff5d",
-      "title": "ADHS als \"Superpower\"? Deshalb relativiert Ex-GNTM-Kandidatin Marie Nasemann diese Aussage - Joyn",
-      "published": "2026-12-20T11:10:00+00:00",
-      "summary": "ADHS als \"Superpower\"? Deshalb relativiert Ex-GNTM-Kandidatin Marie Nasemann diese Aussage&nbsp;&nbsp;Joyn",
+      "id": "0ec33025f276",
+      "title": "Lebensversicherung (I): Verkauf statt Storno - Deutsches Ärzteblatt",
+      "published": "2026-12-20T21:35:23+00:00",
+      "summary": "Lebensversicherung (I): Verkauf statt Storno&nbsp;&nbsp;Deutsches Ärzteblatt",
       "sources": [
         {
-          "name": "Joyn",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcndMN2NFNnAxWkFrQTVVZUhQMXB6T0cycHdoV3lkbEJfQkcyMzhfWnNXZjB5dWZaam5EQW5UX0JBZ2tQTzFqQkp5dmhiSjNRX2ptMXVWdDd0d2c1dGowV1JoeURlY2ltMjVxTTktcUI4QkRjS3hkRjl1NzdVU0pYOE1BMjVuQVNmdHVOYzZkWFZRX1NJT3N6Zmo4d3hWc2t1T2RIU0FSZlZXMFJDVjBvZEdaZDc0RVl4R0ZTT18yZFhvMUJwYS13?oc=5"
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVUlEUl91Q1hQMVEycDNCT0prTEpVbVA0R0M4Q2Q3a0MyRndSOFRIcEotX2xKVy1sbGpCU1piMkhITFpwYy1kTzdNR1hkYUF1ZzgzYjRGWE1ZeUdYNzQ3ODJmbDV1c0dfSlQxT3hnSUEyTS1GVW1xMVdZaWtLajZTVGRISFB0YjRjSllLZTItQnprN2xXYXZuUS1zRWRfZGxLU2MwTnVGOXRLeXNhLUxRZ1d3?oc=5"
         }
       ],
-      "query": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung"
+      "query": "Borreliose"
     },
     {
-      "id": "e771d307e8e9",
-      "title": "Was ADHS in der Menopause so unfassbar anstrengend macht – und was hilft - STERN.de",
-      "published": "2026-12-20T11:06:00+00:00",
-      "summary": "Was ADHS in der Menopause so unfassbar anstrengend macht – und was hilft&nbsp;&nbsp;STERN.de",
+      "id": "91e55c322a66",
+      "title": "Valneva Aktie: Kursziel rutscht auf 13 Dollar! - Finanztrends",
+      "published": "2026-12-19T22:01:05+00:00",
+      "summary": "Valneva Aktie: Kursziel rutscht auf 13 Dollar!&nbsp;&nbsp;Finanztrends",
       "sources": [
         {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazZMeGZOa0tSWU5sVG80a3ZWMWIteHNXRG9mcFBXMWFaZ2ltNE9VREJzZ3pXOU1VX2Z5Sy1CbkEzU2gyeGk0Yl9VZ3NiR1dKWWU2eEVxcEUxMmZ4bVZCTW5KTkI0UkNqSzZxMUliemdsVHhIU3NYdDBZWVQ0dFc1QW9NRVBWLVBGZ3NvbWZ3R2NPRW9BY2U4dHBBWGNMaW1GY0ZRS0JUV0hhSDJYQmVBcl9aMA?oc=5"
+          "name": "Finanztrends",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkJOR2dpdDZWX2p0a2RndEpKbjA0bjZqdjM0SFRlYmFzQVRtTUJZa2c2dGVkUW52WDk1TDF5aFNXaGdQRzVnN1N2ai1EbERYbFhvU0NiV2x2aDNaNkRVbFpud3JFX04xbE9TWFlCdS1KbWEzMUFQUUhFVl9fdnJKSFFYNEs?oc=5"
         }
       ],
-      "query": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung"
+      "query": "Borreliose"
     },
     {
-      "id": "9cc8e260d84d",
-      "title": "Börsen-Blog «Money»: Irischer Pharmachampion mit Potential - Aargauer Zeitung",
-      "published": "2026-12-16T16:15:31+00:00",
-      "summary": "Börsen-Blog «Money»: Irischer Pharmachampion mit Potential&nbsp;&nbsp;Aargauer Zeitung",
+      "id": "073ec7621711",
+      "title": "Valneva Aktie: Wainwright sagt weiter Kaufen! - Börse Express",
+      "published": "2026-12-18T13:46:08+00:00",
+      "summary": "Valneva Aktie: Wainwright sagt weiter Kaufen!&nbsp;&nbsp;Börse Express",
       "sources": [
         {
-          "name": "Aargauer Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSF9STU02QUlCNDBaZTdTZllJcUpXeTRmc0t2WTBZbE5IcHNybWJuMDBOaXpubkdnZkwtZ3cwZ0w3bXB3S3RqaFlFNkRUYmd0cDZTdEN1VWJPamtzWl95VjloR0FiQWY1Wk94SHZFXy1TTzRuX1NNdEgzYXBXdVVycERaODRfaXQ2QUNITHZYbUxxWGswUUxJNmVHdHhkZDY2WjNDVnFCdlBMYndCQWc?oc=5"
+          "name": "Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOREhaX003N21aOTRQczhNZHlzVWFUSTA0X0ZBTHVGLTR5YzdZRTk0eGJ4dmptRURObUs5SF80X3ZFV3k1cno0cTZwbzRtMG8tUi12R1VTdDBINFoxSm5vSmVWODhWeGxnSFVYN2lHQjJ3MjdnZUd0bHNETGtpUF9pbzlEdW13UzZHSzN4Y2RIa01lZnZpYmtCb1dkUQ?oc=5"
         }
       ],
-      "query": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung"
+      "query": "Borreliose"
     },
     {
-      "id": "58be141e3ac1",
-      "title": "Börsen-Blog «Money»: Irischer Pharmachampion mit Potential - toggenburgertagblatt.ch",
-      "published": "2026-12-16T16:15:31+00:00",
-      "summary": "Börsen-Blog «Money»: Irischer Pharmachampion mit Potential&nbsp;&nbsp;toggenburgertagblatt.ch",
+      "id": "2654de4bc8fb",
+      "title": "Sex Pistols sagen Shows ab: Steve Jones im Krankenhaus - Promiflash",
+      "published": "2026-12-16T16:18:00+00:00",
+      "summary": "Sex Pistols sagen Shows ab: Steve Jones im Krankenhaus&nbsp;&nbsp;Promiflash",
       "sources": [
         {
-          "name": "toggenburgertagblatt.ch",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUHhtRVJ6MkltTUlETEJkVFdWU1JzQ0hpVV94WUxtZFgwR2JGTVY2UUx5dExkRjNKcms0T1BXZHlFRWhfNWJlOFloeWh1dDNsUWtHVElXVHJUVS1Va3A3Vi1sajFfMWg1ODEwaUxvYjZBQmQ1LXlGNTB6NGF5Z3FyVWZjY25GaThhS2ZGTWNiWjZBbnBFREZCTFJIZnAzek1vQkxWeXh5bVpWUnFzZlRTMndIU2o?oc=5"
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSU1jMWVwVHd3UDNpalVmWTRqWEJSdkxaYjFIdFE1SkdfOHFRZ3duSjdwT3h0UE1COWJRM0w4bzJYWjloYkUtb3dpSGVLa01iXzJxT2JqSlNLTmVXWmJKOHR0TG9hY0YzV3hJdGxUMzMyc1BGbDdjY1gtTkZtMTd1eXFKTjVvVkd0R3plSUoyQ3BfOEtpZ21KRTgwREtkMERydmc?oc=5"
         }
       ],
-      "query": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung"
+      "query": "Borreliose"
     },
     {
-      "id": "fdfb5b7ea01d",
-      "title": "Drastischer Anstieg bei Verschreibungen von Medikamenten gegen ADHS bei Erwachsenen: Zahl der Patienten zwischen 40 und 49 Jahren in zwei Jahren um rund 50 Prozent gestiegen - 재경일보",
-      "published": "2026-12-15T22:15:00+00:00",
-      "summary": "Drastischer Anstieg bei Verschreibungen von Medikamenten gegen ADHS bei Erwachsenen: Zahl der Patienten zwischen 40 und 49 Jahren in zwei Jahren um rund 50 Prozent gestiegen&nbsp;&nbsp;재경일보",
+      "id": "59a38ecc01f1",
+      "title": "Sex Pistols sagen Konzerte ab: Gitarrist Steve Jones im Krankenhaus - Abendzeitung München",
+      "published": "2026-12-16T15:27:18+00:00",
+      "summary": "Sex Pistols sagen Konzerte ab: Gitarrist Steve Jones im Krankenhaus&nbsp;&nbsp;Abendzeitung München",
       "sources": [
         {
-          "name": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkbWpwdUNjY1gtNDU5Y1R4WVpDSlF0Zk5tZGw3OGhrZkpvaFNweGV4RzBMdXU5SUZBN1NHTU83MFkxQTI1WjdMOTREOWlqeGFlcDJ2UnVXYVo0VWdlT0RDOA?oc=5"
+          "name": "Abendzeitung München",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeHhONXlaTGRVSWVaRkJPdm16bnFNYllVaEZmSHd4WGZlZDZWbVJhWHJYS2Ixcm5NNkp1SENtRlJmeEVuVlhTbVk3ekV0ZUFPNmVnU0pLalF5N2tmTUNvVUNMRnQzMzVta1B0clMwN3RqOGhXM0lSMFZxZUdNMERrdFBkaHdPbDJqcVZBSlhKbjFfdWd0VW9FQmx5RVJyejRlem1oaDJNTklJbnYxeWV5cnpyRHM3eEVIamNieDhxa1ExcnU0R2U0?oc=5"
         }
       ],
-      "query": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung"
+      "query": "Borreliose"
     },
     {
-      "id": "b74e2567c198",
-      "title": "Hongkong: Inhaftierter katholischer Verleger Jimmy Lai soll im Krankenhaus sein - CNA Deutsch",
-      "published": "2026-12-22T13:00:00+00:00",
-      "summary": "Hongkong: Inhaftierter katholischer Verleger Jimmy Lai soll im Krankenhaus sein&nbsp;&nbsp;CNA Deutsch",
+      "id": "90c86066109b",
+      "title": "Tabelle 46-21: Anti-Gangliosid Antikörper beim Guillain-Barré-Syndrom /74/ - MedLabPortal",
+      "published": "2026-12-17T17:32:03+00:00",
+      "summary": "Tabelle 46-21: Anti-Gangliosid Antikörper beim Guillain-Barré-Syndrom /74/&nbsp;&nbsp;MedLabPortal",
       "sources": [
         {
-          "name": "CNA Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmtMYkxhSUw3TzQ4STJ4TkFXcGRnZ1VzcHdrUWtWMWZhaElmXzh6WUV4YjYtOVVnV2ozUnNTMm1lX01xOXpreHlCeXp3VUlnOUZQdTlQWEI3RkVXUHZuekhVZThpampjWXMyaEN0ajhMb09neWdnbmw5NnB3T2RSTGFWX2k2NVhQZXZReUZONDNmeEs4QjBUSW1vRUNFcld4bndIUUtrUWV6LWFzMHZ6bHNQMUlLWVdMOTRNQk9VUVTSAcYBQVVfeXFMT0VXbnNzNC1jYTVpU21ibFY1OTRJRlFRbktSdFl1Q0pUeDRnNm5zREJPTkxnZTA1TGgwRng5b0tMbXdvRFN6dkFCQUhGcTdLWFZIb29fckxHNkd2b3I2d2tZYmNzWE5Uc2NFZzVPLWJMMFVVYnFWUVhHSnRGV3Zra0ZvS0VTQUZCT0V3WHVMWjJ0X3JqOEFDLVYwOWx1S1FyNkZoQmRCTF95ZHpEaV81TWQzNG93M2xjRzZoT0x3OU9NR21OR0JR?oc=5"
+          "name": "MedLabPortal",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxMVpHNVFGREJZMlNEUFZxdUJWSUlvaDNfdXBVYXZpR2JmUS10cHA3LWhNVE0wWmozNXNrLTRqVXhGb2R2R0Zvd21MN0U4Y0U4aV9STUZobWNQTnBHM0RWWlpDUVFaWUt2c0pCNElR?oc=5"
         }
       ],
-      "query": "Augenerkrankung"
+      "query": "CMV-Infektion"
     },
     {
-      "id": "53e4eb5507ab",
-      "title": "Dompé erhält von der US-amerikanischen FDA den Status „Breakthrough Therapy“ für Isociclosporin-HCl bei atopischer Keratokonjunktivitis: Pressemeldung - News.de",
-      "published": "2026-12-17T20:30:02+00:00",
-      "summary": "Dompé erhält von der US-amerikanischen FDA den Status „Breakthrough Therapy“ für Isociclosporin-HCl bei atopischer Keratokonjunktivitis: Pressemeldung&nbsp;&nbsp;News.de",
+      "id": "79afc36d642b",
+      "title": "Herz-Kreislauf-Erkrankungen – Vorbeugung schon vor der Geburt - exxpress",
+      "published": "2026-12-19T06:00:23+00:00",
+      "summary": "Herz-Kreislauf-Erkrankungen – Vorbeugung schon vor der Geburt&nbsp;&nbsp;exxpress",
       "sources": [
         {
-          "name": "News.de",
-          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNM0ViQ2RZOGZLY2lHdERmNUJwdFNlWnllVm9EVS03WGRpNXdheFlBcEQ1ODdxd2VQMHJrTEp3OUhOMldSLXR3SHYwa3l1UGNjVVd5RTFoSFYzWHU3c0I2LUNKVTRxZUo2T21zWmE2a1I3LVRwal8wQXk4eDd0eWxhcmMxTzFQXzQ4b2JEVDEySzRiRzRtWWJ5MmE3TkdjajdUcU5EQWlCRHpXQW5KSlY3LU1ST0hTdnlZMEZIZ3R4dU9yN084ZWx2WnpjMF92NFJidktrNkFzNDVKMVE0eWlUbFpsb0tHbmZsb18tMTNWdlVVaVIyLUdyVWhxX2ZtUnAwSkJidVFLQ0tWMGprT3JsY3RYcnFYQTU1NW9Wd1hfb1JUNFla?oc=5"
+          "name": "exxpress",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2oyQ2lNVzVUNDZKNTdjajJzSlBZc0JaRzUyR1Q5T0RyVHNadkpqU1ZFMERvMkVtSDZlSXZIUFZMYWx2M2t1ZlNIZFhBM2VFWEpMTk5iUWdPOVY1UmRILVh0ejRPdDN6dDByMHpCXzJnLVRaNmx2OW1WM21JVS0tUjdxMm9HUXJSdDY4cVpB?oc=5"
         }
       ],
-      "query": "Augenerkrankung"
+      "query": "Chronische Polyarthritis"
     },
     {
-      "id": "0cf12eef50b6",
-      "title": "Darts-WM: Ryan Searle macht mit Charity-Trikot auf Spendenaktion aufmerksam - SPORT1",
-      "published": "2026-12-16T11:10:00+00:00",
-      "summary": "Darts-WM: Ryan Searle macht mit Charity-Trikot auf Spendenaktion aufmerksam&nbsp;&nbsp;SPORT1",
+      "id": "1371f98006f7",
+      "title": "In aller Freundschaft (417) - MDR.de",
+      "published": "2026-12-20T15:12:05+00:00",
+      "summary": "In aller Freundschaft (417)&nbsp;&nbsp;MDR.de",
       "sources": [
         {
-          "name": "SPORT1",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTnJVU3B3dXlOendCY0gtTFFydGktbEVwQ01PQVVyLTNQVU1SZGU5bDRLZHRfOXVkUlV2em0tel9tZV9NM2hWb1FDd3hyYTdaTFJRdUkwd1BCY2UtalVuaFZ4ZllHUkUtT3l1R0Z4U1NCQTlSSEpnTHRoZkxDNjE5eWhvbWhmdktXNzFWalAwLVk2T3pjbTRuVFhia2Zfd0ZqM3FJTEw1S25FQWJQODd6WG9scUNsVG1kYWFDYnV5RTFwZko0RnJyT09iQ0RpZGs?oc=5"
+          "name": "MDR.de",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GcFR6cFpyMnE0MDRqY21LdjVobF9DRjgxU1hYUlpSVDdPazVhdWZ5V1RVaVN4VnNFc2NiZXlOUmwwZm9PUVNXY0Q0WTlPYjVCbm5aZTdqcnpXWWdHbjY3YQ?oc=5"
         }
       ],
-      "query": "Augenkrankheit"
+      "query": "Darmverschluss"
     },
     {
-      "id": "6a21a10e9b08",
-      "title": "Isolde Barth ist tot: Film-Ikone stirbt mit 78 Jahren in München - Merkur.de",
-      "published": "2026-12-16T08:47:25+00:00",
-      "summary": "Isolde Barth ist tot: Film-Ikone stirbt mit 78 Jahren in München&nbsp;&nbsp;Merkur.de",
-      "sources": [
-        {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTRvN01fSEFVN0NWYmc2ZkhuR3RCM2tvVklyc21lcW5IdVVUajNVdjRXRWlFTi0wXzAwV2UwRXdXaE5tNzdLZ185aGZfbkxSY1EwQWpDYWd5WGJlU2JaNFpsZ0VtOEUwTlBCWm0walNqakZMZlQxUEhScWhIa2l2Tk5FYlIxQ3ItdE9sUGpGVi1rUTNkWmdVdnBiQV9TRExTR0pqck5tRFZhVlpD?oc=5"
-        }
-      ],
-      "query": "Augenkrankheit"
-    },
-    {
-      "id": "0dcfb151d105",
-      "title": "Blaues Auge! Was ist mit Boris Becker passiert? - oe24",
-      "published": "2026-12-21T12:59:36+00:00",
-      "summary": "Blaues Auge! Was ist mit Boris Becker passiert?&nbsp;&nbsp;oe24",
-      "sources": [
-        {
-          "name": "oe24",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2ZmODRzdS1uOXg1RE5DWmZmYU1hU1ZVMVp3Y3U3TFRpRzA3azZ2T3ZDaUxIM0tYT3BNaWliLUczWk83NV91ZFFzdXNSaE5YMEx6YWVDODZhV1k0MEFmOU0xQWJQbDdxQTBsQlhIVFk2NXVNZzY0Z2hzWmZ1VmMtc2Rqb9IBiAFBVV95cUxOTWZXVE9xWXdhZVlRc1g4bGozY1AxUHc4MzlHVnVVQlctZERiWGFsYm4xdVllMS15aTBSS1MyZEF6OHEzRXdqN1ZFNjdIQmVOX3NPY3E4MVVwZlkweXJPYUMxRldFdTFpN0NncW40Sk52NkcyMm1FU0gyaUU2ZEZqYzJUVDJFMWVv?oc=5"
-        }
-      ],
-      "query": "Augenleiden"
-    },
-    {
-      "id": "4f9d80178a13",
-      "title": "Schauspielerin Isolde Barth ist tot: Bekannt aus Fassbinder-Film und als „Holocaust“-Darstellerin - Merkur.de",
-      "published": "2026-12-15T19:31:12+00:00",
-      "summary": "Schauspielerin Isolde Barth ist tot: Bekannt aus Fassbinder-Film und als „Holocaust“-Darstellerin&nbsp;&nbsp;Merkur.de",
-      "sources": [
-        {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQm1XQ2J1ZndZaGZlVFA2MVpJQUJyM0JUQWJJQWI4WW56UnpHT212aVlKdmxYYmhqSG1JS1BNY3RwX0NaYXV2c2NhUXNmS2ZCcks0RXZQenZkQkhOOGJkWUhPeHdYSUxkZFgtMlhJM0FFNHRWU3NDc0gxaUR4UjFNMWxtdGFvWEEyc0FiMXViTC13QWFjQWhWSGRBSHlrd0NfaTVldDBYc3pHWVgwaTVaczB3OHFTYWRjVkhGdHBObXRLVmNiNTd5OXhzb0lhYVYtdDdwWXcweGE?oc=5"
-        }
-      ],
-      "query": "Augenleiden"
-    },
-    {
-      "id": "0d587d4adda5",
-      "title": "Wie Lebensstil, Stress und Genetik die Fruchtbarkeit beeinflussen - Falstaff",
-      "published": "2026-12-17T08:00:37+00:00",
-      "summary": "Wie Lebensstil, Stress und Genetik die Fruchtbarkeit beeinflussen&nbsp;&nbsp;Falstaff",
-      "sources": [
-        {
-          "name": "Falstaff",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSmhUQ2VsU3BlSUYxd0pMOTdrNnl2X1hSVkdKZ1hkSzVOX05oMWpzUWRkbHVQekN0Z0Y5MEF1Ymgxc0duQWpkVjlDTWRvYWkwYVJLZC13alVmTGYzTWlRQ0piOTZwZmZwZ2FJYVhaTDFGbGo3RXRrLWotZ1JWRnZoZGV3aWlPQ3JQUXVQTl9ERVpfZ3M4MjltVDI3QWU1RTRCQ3FEV2VOWQ?oc=5"
-        }
-      ],
-      "query": "Ausbleiben der Regelblutung"
-    },
-    {
-      "id": "ff04f25178cd",
-      "title": "Ein 22 cm langer Fremdkörper steckte im Rektum eines 31-jährigen Mannes, der daraufhin ins Krankenhaus eingeliefert wurde. - Vietnam.vn",
-      "published": "2026-12-20T08:15:37+00:00",
-      "summary": "Ein 22 cm langer Fremdkörper steckte im Rektum eines 31-jährigen Mannes, der daraufhin ins Krankenhaus eingeliefert wurde.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6ab57ca3c8db",
+      "title": "Mann nach schwerer Unterernährung infolge der Entfernung eines großen Teils seines Dünndarms gerettet. - Vietnam.vn",
+      "published": "2026-12-18T23:21:05+00:00",
+      "summary": "Mann nach schwerer Unterernährung infolge der Entfernung eines großen Teils seines Dünndarms gerettet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkN0VktvUDFOTzlEMDNYbDBkMHBwZUt3bzJ5dkJmVlk1RWRHQjhiQUNXdkRoMXVIbDdTZGZaZkZNTDRZbmpkc2MwZ2RXZGhRb3dPR1lmSm5zX0FLNU1XT1hrRG9QenJKX3hpcXc4dVQzNmNzNlNESmRBS0ctWDRSb3lqeGdkMUJCUnhQQjhRSzhzTnRvaUc0cDhybE9kZFZu?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEg4MTJFenhaMUYtNUdjRy1uSWpZWXZWVVVhOENPSmRtSlhBemkxOWotLUl5ZE9HSkNMMEhDZHAtRkRRZGVtbEZtcDlNdnlUa1pJUE5DWWRpSm9jZ0VZWUhwQ1BTRGxxT2VSbk5mejA5b3JsMXhNd3dTYXFPM0lnc3ZkdzFXRlBHVGFDUjh3?oc=5"
         }
       ],
-      "query": "Bauchfellentzündung"
+      "query": "Darmverschluss"
     },
     {
-      "id": "2f797171deb8",
-      "title": "Tote Tauben entdeckt: Hochansteckendes Virus nachgewiesen – Behörde mahnt zur Vorsicht - Merkur.de",
-      "published": "2026-12-22T11:20:45+00:00",
-      "summary": "Tote Tauben entdeckt: Hochansteckendes Virus nachgewiesen – Behörde mahnt zur Vorsicht&nbsp;&nbsp;Merkur.de",
+      "id": "83a5ebe2b790",
+      "title": "Tierisch verschluckt - Rettung für Fellnasen (S1/F10) im TV Programm: 24.12. - 10:20 - TLC - HÖRZU",
+      "published": "2026-12-18T21:42:54+00:00",
+      "summary": "Tierisch verschluckt - Rettung für Fellnasen (S1/F10) im TV Programm: 24.12. - 10:20 - TLC&nbsp;&nbsp;HÖRZU",
       "sources": [
         {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWJiZ2hSdTNrZEI0TGljZ3Fud05XRmF5TnJ3cmZRdkNTNEZiOGJxRXljQnVWOWNHQmdqTEx3cEtsaHVSQW5UWUxYWnJvV3h2Y1BnSXlhMjJmZlJxT0MzUTdtZWtxSUdIMHAyTm1XcURGakFfZVFDbHQ4c2FiSVBHTk5rN2RPMzd0YV9Hb1FfQ0pRTldpNGpQLVpuSEY?oc=5"
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ViakdzUHZMUmhsZk5tQ1ZfVU44eDRjdHpzbnI0ZGptVE9vVEZfTm5URkFPaVhtYUU1RmEtMlJEUkNaRFlOS2FVY0F5U0RwT2JMcEQxVHRGZE5QNElVSVpyaTh3TktqUnJLNXp3RXg2YTVJbXZPLTZfT0c0aXNCNWV4SWJMeENOZG9Od3JNMVpNU0czMjV6QzBGZ1dvS2EwR2JyY0lEZFRtcGtFRjVKRHZxcw?oc=5"
         }
       ],
-      "query": "Bindehautentzündung"
+      "query": "Darmverschluss"
     },
     {
-      "id": "741b3ee9da6f",
-      "title": "Newcastle-Krankheit bei Wildtauben in Amberg nachgewiesen - Oberpfalz TV",
-      "published": "2026-12-18T09:33:00+00:00",
-      "summary": "Newcastle-Krankheit bei Wildtauben in Amberg nachgewiesen&nbsp;&nbsp;Oberpfalz TV",
+      "id": "9e4dc841c0bf",
+      "title": "Mit Fotos: Geschenkbänder, Rosinen und Mistelzweige – PETA-Expertin warnt vor unterschätzten Weihnachtsgefahren für Hunde und Katzen - PETA Deutschland e.V.",
+      "published": "2026-12-16T14:12:35+00:00",
+      "summary": "Mit Fotos: Geschenkbänder, Rosinen und Mistelzweige – PETA-Expertin warnt vor unterschätzten Weihnachtsgefahren für Hunde und Katzen&nbsp;&nbsp;PETA Deutschland e.V.",
       "sources": [
         {
-          "name": "Oberpfalz TV",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbU5ZSUVkU0dXWEY2Y1VfeGxab2lYNWVpZm8zOTBseDlJdkpON2tCQ0JFWmNYRkFGa1hma3dVRXdvMC03THIxRjZ4WTAwa0hGUE5UUm9ZV0lxZzV5T2Qyd3ZOVm5IbGFlSlhZNWJKUHNwWXUydDdTaWVPQ2VHaTE2X1RJeFpnZzlUZ2RVeg?oc=5"
+          "name": "PETA Deutschland e.V.",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTTFWU2J0Mlh0R3VpeWRXRmZKTDY4M1lzQVlyWlJxR3ozN1dORndSQVVGRGsybmVLRzVlR05JSEtEcjV4dmx3LTZNZmVhSmVJQ0VmdGFfb01tcWJvZzFNOEhSbUp2RjRneFVBaFlFUnp3NmRNblV2c3ozVDgtZE1ZZ3ppb1RDM1JNQ1JxdVJvMmVUM3AzQ043akVQOTdHTncteTJGZkdwQW5ibmNUcUY1dWplUGV0T3lfS1l6UG5vNHJmY2J1UWFjTWNZQUpoR2NYTmU3bmdra2Y1NXo2aW5ZeFZVSS1aVGpBejhZZTlVY1dHcEU?oc=5"
         }
       ],
-      "query": "Bindehautentzündung"
-    },
-    {
-      "id": "8b4b22c1f1f1",
-      "title": "Wie es zu einer Blasenentzündung kommt – und was hilft - Weser Kurier",
-      "published": "2026-12-21T04:51:00+00:00",
-      "summary": "Wie es zu einer Blasenentzündung kommt – und was hilft&nbsp;&nbsp;Weser Kurier",
-      "sources": [
-        {
-          "name": "Weser Kurier",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON3Q1dHIyWjBhRElaTG5OVDV6YlNtbFBnQlFVbXR4VFF2YmNoOXhlanhzdWkxQVRxcE1SQ3ZPRUZ5b3pmcTdtR214bXJ2ZTZ1cUQtWHFaRGFtU3V6MmY5VVlSWGUzZ2JLYUhpZVRvNDlmcndNM1I3bV94LVlIa01VYmpmNEZKQkZ6RzRIcHp1c2tEOWE0SFQ3T2RpeERhSVRWOG1HUkFnWUdIZHpTajBPSW9tVk9pODlJMEFfM3FQZ1VJdw?oc=5"
-        }
-      ],
-      "query": "Blasenentzündung"
-    },
-    {
-      "id": "9f2db1ac80ef",
-      "title": "Bund will D-Mannose verbieten – Verwunderung bei Berner Nationalrat - Nau.ch",
-      "published": "2026-12-20T03:18:06+00:00",
-      "summary": "Bund will D-Mannose verbieten – Verwunderung bei Berner Nationalrat&nbsp;&nbsp;Nau.ch",
-      "sources": [
-        {
-          "name": "Nau.ch",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWdJWnBvQmRkdmlQY1JrbmJGTzN0YkRvM1laSjkzcV9pM0dkUy0yRlFYRFctbFZhUndYR2tlOHdNTm5YY2pselN3c1h5bFNCR0xHc2tfWjRxTjhXTl90dEk4VVQ1WER6dV90dTZ5a1NzNGlZX21xUTNtTTFDRHhEV1pFNjRYeTNPNWNtVUo2M2xwNC1GRTlsQlNDRGg5MGRnVDdxeU9PdFJlNVUwRTdraThn?oc=5"
-        }
-      ],
-      "query": "Blasenentzündung"
+      "query": "Darmverschluss"
     }
   ]
 }
