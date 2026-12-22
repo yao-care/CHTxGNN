@@ -24,18 +24,18 @@ Vorhersagen zur Arzneimittel-Repositionierung fuer Switzerland Swissmedic-zugela
 | **Einzigartige Arzneimittel** | 1,000 |
 | **Einzigartige Indikationen** | 17,041 |
 | **DDI-Daten** | 160,235 |
-| **FHIR-Ressourcen** | 627 MK / 3,520 CUD |
+| **FHIR-Ressourcen** | 768 MK / 4,400 CUD |
 
 ### Verteilung der Evidenzstufen
 
 | Evidenzstufe | Berichtsanzahl | Beschreibung |
 |---------|-------|------|
-| **L1** | 6 | Mehrere Phase-3-RCTs |
-| **L2** | 17 | Einzelne RCT oder mehrere Phase-2-Studien |
-| **L3** | 20 | Beobachtungsstudien |
-| **L4** | 16 | Praeklinische / mechanistische Studien |
-| **L5** | 566 | Nur computationale Vorhersage |
-| **N/A** | 2 | Nur bekannte Anwendungen (keine neuen Vorhersagen) |
+| **L1** | 11 | Mehrere Phase-3-RCTs |
+| **L2** | 22 | Einzelne RCT oder mehrere Phase-2-Studien |
+| **L3** | 28 | Beobachtungsstudien |
+| **L4** | 19 | Praeklinische / mechanistische Studien |
+| **L5** | 686 | Nur computationale Vorhersage |
+| **N/A** | 3 | Nur bekannte Anwendungen (keine neuen Vorhersagen) |
 
 ### Nach Quelle
 
