@@ -4,9 +4,9 @@
   "level_counts": {
     "L1": 11,
     "L2": 22,
-    "L3": 28,
+    "L3": 29,
     "L4": 19,
-    "L5": 686
+    "L5": 685
   },
   "all_drugs": [
     {
@@ -108,7 +108,7 @@
     {
       "name": "Acidum Mefenamicum",
       "slug": "acidum_mefenamicum",
-      "level": "L5",
+      "level": "L3",
       "indication_count": 6
     },
     {
