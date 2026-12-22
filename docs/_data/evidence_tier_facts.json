@@ -386,14 +386,14 @@
   }
  },
  "medium": {
-  "count": 47,
+  "count": 48,
   "by_level": {
-   "L3": 28,
+   "L3": 29,
    "L4": 19
   },
-  "with_current": 47,
+  "with_current": 48,
   "none_current": 0,
-  "without_data": 9,
+  "without_data": 10,
   "with_reviews": 39,
   "rows": [
    {
@@ -414,6 +414,17 @@
     "i": "Sjögren-Syndrom",
     "lt": 1,
     "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Acidum Mefenamicum",
+    "u": "/drugs/acidum-mefenamicum/",
+    "l": "L3",
+    "i": "Kopfschmerzerkrankung",
+    "lt": 0,
+    "lv": 8,
     "r": 0,
     "rs": "",
     "x": null
@@ -925,13 +936,13 @@
   }
  },
  "low": {
-  "count": 686,
+  "count": 685,
   "by_level": {
-   "L5": 686
+   "L5": 685
   },
-  "with_current": 678,
+  "with_current": 677,
   "none_current": 7,
-  "without_data": 121,
+  "without_data": 120,
   "with_reviews": 580,
   "rows": [
    {
@@ -1238,17 +1249,6 @@
     "i": "Schilddrüsenhormonresistenz durch Mutation im Schilddrüsenhormonrezeptor beta",
     "lt": 0,
     "lv": 9,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "Acidum Mefenamicum",
-    "u": "/drugs/acidum-mefenamicum/",
-    "l": "L5",
-    "i": "headache disorder",
-    "lt": 0,
-    "lv": 8,
     "r": 0,
     "rs": "",
     "x": null
