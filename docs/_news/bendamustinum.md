@@ -44,6 +44,76 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bendamustinum mit 
 
 ## Verwandte Nachrichten (50)
 
+### [Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten - Börse Online](https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNEc0JRV2FEN3dreExha0piYmZhdVJsZEo3NEM0NHF6LVVuZFRfMkh6bENLZWNHTElHNE9OWVhlaWNWZ01KLVNZQ0JlRXdYdFI0WWE2aDBRdHlJMndQVXJsZENha2dPWUtOYVNPYTNVUzVGNlA5dW5ySWo5c3kwdFMwb0hfdTloLWlBb0NGb0dRYi1NV1VlNnVHZTZ6NFh0Vy0tdUhfR2Q1bi1ERDM4X1VmZVUtSDdWTmY3QjhCSXZjMUpFblRrVzJ3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Börse Online](https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNEc0JRV2FEN3dreExha0piYmZhdVJsZEo3NEM0NHF6LVVuZFRfMkh6bENLZWNHTElHNE9OWVhlaWNWZ01KLVNZQ0JlRXdYdFI0WWE2aDBRdHlJMndQVXJsZENha2dPWUtOYVNPYTNVUzVGNlA5dW5ySWo5c3kwdFMwb0hfdTloLWlBb0NGb0dRYi1NV1VlNnVHZTZ6NFh0Vy0tdUhfR2Q1bi1ERDM4X1VmZVUtSDdWTmY3QjhCSXZjMUpFblRrVzJ3?oc=5)
+
+---
+
+### [Jahreshoroskop Krebs 2027: Selbstvertrauen steigt, vielleicht auch der Kontostand - Bild der Frau](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVVkZkNtZTl2TmtWd2Nma0c2Z3pMSWpPQndRYjNUYXpyUWx6cjBuNm5iZXhDMHBNRDBWRnpoVmlrRXJzNkUyUFJrUzc5WmhkOUNURUZWcUpHRkZjREJ6X3ZnenlhSVljVjlFc2xBdXQyRTJVdDJtcUNuMTlLYWJLdGl4TURqdlhFelNPX1M5bWdld1F2dk5NOEl3NTJ5T3lJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Bild der Frau](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVVkZkNtZTl2TmtWd2Nma0c2Z3pMSWpPQndRYjNUYXpyUWx6cjBuNm5iZXhDMHBNRDBWRnpoVmlrRXJzNkUyUFJrUzc5WmhkOUNURUZWcUpHRkZjREJ6X3ZnenlhSVljVjlFc2xBdXQyRTJVdDJtcUNuMTlLYWJLdGl4TURqdlhFelNPX1M5bWdld1F2dk5NOEl3NTJ5T3lJ?oc=5)
+
+---
+
+### [Krebs im Blut erkennen: Was der Galleri-Test wirklich kann](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWFRWmhoSHpva1Rkd2ZrUXFUSHpMbXFmNWxabHNsNnpkcGV5QW9sZXUwRkhvUGZwYVF4eGIzTUpnWmFJc21FNFZmR3FHNUdZZ1F1aDlMOVFpSkw1OFUxV2FwUVBDVmNTM1g1MGl4T3pndWc3RWNBQWhuOUZ0QVZXaEdvS1RMY01ZY3ZER25lQTJramVDSUFqaDI2Q0VhbGkyR3lFUXVNOTZwTmxJWUxscXpGT2lsMEhjZDNzTzFmSGZkRUdKUUlZUA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [SRF](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWFRWmhoSHpva1Rkd2ZrUXFUSHpMbXFmNWxabHNsNnpkcGV5QW9sZXUwRkhvUGZwYVF4eGIzTUpnWmFJc21FNFZmR3FHNUdZZ1F1aDlMOVFpSkw1OFUxV2FwUVBDVmNTM1g1MGl4T3pndWc3RWNBQWhuOUZ0QVZXaEdvS1RMY01ZY3ZER25lQTJramVDSUFqaDI2Q0VhbGkyR3lFUXVNOTZwTmxJWUxscXpGT2lsMEhjZDNzTzFmSGZkRUdKUUlZUA?oc=5)
+
+---
+
+### [Social Media als Stütze im Kampf gegen Krebs - ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [ORF ON](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5)
+
+---
+
+### [Katy Karrenbauer schildert ihren Kampf gegen den Krebs](https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [1&1](https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5)
+
+---
+
+### [Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5)
+
+---
+
+### [Freiburg: Weihnachtsspende der Alphartis Stiftung unterstützt die Beratungseinrichtung „Tigerherz … wenn Eltern Krebs haben“ am Universitätsklinikum Freiburg - 3.000 Euro für Kinder krebskranker Eltern](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [RegioTrends.de](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5)
+
+---
+
 ### ["Wünsche werden kleiner": Was der Krebs an Thorsten Sträters Einstellung zum Leben verändert hat](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXhlSWxUZGNmNU1QNFRhdFZ1R1JfUGNvcjBaLXJZSjFqME16QU9CdXNaVzU1SWdsWHEwTVpYMjJjWGdmZkxDUU12cE0xdWR4WFlob0JPVE5KV0o3NHJMaWU2UzZIRHRuNHdMU0M5dG03dHB6SThJeTJ4NXBkNXRqeHlVY0ZlU3dweVloUktMN3NYM3JiZDZvY1BWQllwdE8ydnhSdEFZdDViR3JCOVZNbFB4SFdLal92cXFnemZ2a2tmbDExd21pRUJmcFl1OUN2b040SFJsdw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Krebs</span>
@@ -51,6 +121,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bendamustinum mit 
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
 
 Quelle: [Joyn](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXhlSWxUZGNmNU1QNFRhdFZ1R1JfUGNvcjBaLXJZSjFqME16QU9CdXNaVzU1SWdsWHEwTVpYMjJjWGdmZkxDUU12cE0xdWR4WFlob0JPVE5KV0o3NHJMaWU2UzZIRHRuNHdMU0M5dG03dHB6SThJeTJ4NXBkNXRqeHlVY0ZlU3dweVloUktMN3NYM3JiZDZvY1BWQllwdE8ydnhSdEFZdDViR3JCOVZNbFB4SFdLal92cXFnemZ2a2tmbDExd21pRUJmcFl1OUN2b040SFJsdw?oc=5)
+
+---
+
+### [Zwölfjähriger aus Goßfelden kämpft gegen Krebs – Spendenaktion für Familie - Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5)
 
 ---
 
@@ -461,86 +541,6 @@ Quelle: [Fränkischer Tag](https://news.google.com/rss/articles/CBMiwwFBVV95cUxP
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
 
 Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmNEUnUwTm95VFlyQThZNXNSdDJpbkpZRVRRTkFwamV0YUJpdHBkWlQteXBYSFF6N0JkN19CRnh2eGNkalVickZTSWpXQXVwUG1IMEhLQVZFNjV6S2tJUFdMWS0zNlkxVmxnZEJQZ09qdzFvRlpnV2dJWXducTNQZGQ2enFWMzFrUWhRWld0TzhFNnhScWt2UlJQbFUyM3RzamtjbHJSMG9MTE1ueXNaSmNJQ2lNdw?oc=5)
-
----
-
-### [Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom: Pressemeldung](https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5)
-
-2026-12-13 <span class="news-indication-tag">Mantelzell-Lymphom</span>
-
-<span class="news-basis">Bezug: “Mantelzell-Lymphom” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [News.de](https://news.google.com/rss/articles/CBMizwJBVV95cUxPNnpYU2FaVGZidTB5TmljNVF5R05NeWN4VGl0OXZPNlJZUThhY0dXZ0NPQ3JCS1FNRkV5WFJGWFJ6bjMxVk5XNGpNUXZuNGJPZjV4cEpEZDkzM1FLcHlEMDJreHp3emlJWm9qYlJHM3JzV3VsanlTR1ZYc2p3NmU0VGI4dVBXTGNoSW9wZEYtVWl0dzY2MTBQdlg3NVhQckx0OGdxczJkdmlYN1dtUFV2YlpvVVBsRGZNbVJCNDRmNFdlRWFpQ2NPVldqemctZUxfczhNY0VONDlRLW5kbTM5TnI5WTd3SjdJa2hZVDRnUHZjbHFycWM5UWFVS1lFbkRxaFE0NkJxSkc1OGJRYXpydlgyMWZLbXUyYTBOZmVhY2h4WUktM1FIaVZYZGh6N0c2SWV0cmJYSW94MlJYZHRURXZiWDlKWnZXMWphMy16MA?oc=5)
-
----
-
-### [BeOne Medicines Ltd. gibt Ergebnisse der Phase-3-Studie MANGROVE zu BRUKINSA plus Rituximab im Vergleich zu Bendamustin plus Rituximab bei Erwachsenen mit bislang unbehandeltem Mantelzelllymphom bekannt - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUEVFVVhuOEhTdEFLVEN0dE5fcGhzaFpmc1ZNTVp5cHF5LXRzV25qZGJialpHZ0hwRU11cG1rQ19hQVh4QlYyYVk0aUtJVHRnUjR3SXdxN2VjMXR1U0ZHQUVPbjExMlNFSmljT2RWd3lFa0YtM2h1SW5GaHc0UnpzWWNsb1M5c0p3dTVFWE00N09LY3VrYVdMbnZ0Z0RWSWNhX1lGOEk3LXdWdHNxMUljUWxpLVZSeFBWNVpwNzdDM3N4NjlUc294MWh2OTFhM3hFQi0wdkE5T05HTldwakxBa1ZYTVpBQ0VUOEd3QU5zNmlJNVpIRTJGZA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Mantelzelllymphom</span>
-
-<span class="news-basis">Bezug: “Mantelzelllymphom” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUEVFVVhuOEhTdEFLVEN0dE5fcGhzaFpmc1ZNTVp5cHF5LXRzV25qZGJialpHZ0hwRU11cG1rQ19hQVh4QlYyYVk0aUtJVHRnUjR3SXdxN2VjMXR1U0ZHQUVPbjExMlNFSmljT2RWd3lFa0YtM2h1SW5GaHc0UnpzWWNsb1M5c0p3dTVFWE00N09LY3VrYVdMbnZ0Z0RWSWNhX1lGOEk3LXdWdHNxMUljUWxpLVZSeFBWNVpwNzdDM3N4NjlUc294MWh2OTFhM3hFQi0wdkE5T05HTldwakxBa1ZYTVpBQ0VUOEd3QU5zNmlJNVpIRTJGZA?oc=5)
-
----
-
-### [BeOne Medicines Ltd. gibt Ergebnisse der Phase-3-Studie MANGROVE zu BRUKINSA plus Rituximab im Vergleich zu Bendamustin plus Rituximab bei Erwachsenen mit bislang unbehandeltem Mantelzelllymphom bekannt - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdzAtNmFpTHRVNWVLbWRfSUF2Z3NqNllrVDdfbWROQkd6dE5IMDJrMVE5S2lfNUhfVl9wYVliLW9jZ0R5OUg0QTA5WF9CV3Qtd1VVT05HLTcwTHVjU3ZkaGVxbHBLTzd5V19nbkhtQzM0ekNKcTQ5a1pyT3dJS1pxREhGQjJuMHVqeF8yY0cyQmpDY1RHSnFLaFVTc3JSXzBEVFI5MS1MdHlKZTBQQTYyZzRBRXF5V0J5Znc1LWxFY3NSN29QNElQZ0NueUdLUmJXZmtBelN3WXNxVWVjMEZ4bTJYRmZXMFVyOGotSG8xUmcwczhEeXhWNQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Mantelzelllymphom</span>
-
-<span class="news-basis">Bezug: “Mantelzelllymphom” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdzAtNmFpTHRVNWVLbWRfSUF2Z3NqNllrVDdfbWROQkd6dE5IMDJrMVE5S2lfNUhfVl9wYVliLW9jZ0R5OUg0QTA5WF9CV3Qtd1VVT05HLTcwTHVjU3ZkaGVxbHBLTzd5V19nbkhtQzM0ekNKcTQ5a1pyT3dJS1pxREhGQjJuMHVqeF8yY0cyQmpDY1RHSnFLaFVTc3JSXzBEVFI5MS1MdHlKZTBQQTYyZzRBRXF5V0J5Znc1LWxFY3NSN29QNElQZ0NueUdLUmJXZmtBelN3WXNxVWVjMEZ4bTJYRmZXMFVyOGotSG8xUmcwczhEeXhWNQ?oc=5)
-
----
-
-### [BeOne Medicines: Brukinsa schlägt Chemotherapie bei seltenem Mantelzelllymphom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnhYbnU2M2RkQ01JSG4zdkhmWm9HRF9PYkpOSmdWbnRKSVZhWU51N1FUa3BYcGFTczZYNmFadGxIeERuVDVWeVo2YnFTRHp3QlpCZnctQUNreXVkaXRxZVlnU2Z0TTExWlE5QnEweHZReWVHRGhOVE1TM0FSOXdrbzNJZHRTUG9xQXpxU0EtQUNPM1VKT2ttYkJfMEdJNGo1TXJR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Mantelzelllymphom</span>
-
-<span class="news-basis">Bezug: “Mantelzelllymphom” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [aktien.news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcnhYbnU2M2RkQ01JSG4zdkhmWm9HRF9PYkpOSmdWbnRKSVZhWU51N1FUa3BYcGFTczZYNmFadGxIeERuVDVWeVo2YnFTRHp3QlpCZnctQUNreXVkaXRxZVlnU2Z0TTExWlE5QnEweHZReWVHRGhOVE1TM0FSOXdrbzNJZHRTUG9xQXpxU0EtQUNPM1VKT2ttYkJfMEdJNGo1TXJR?oc=5)
-
----
-
-### [Humpeln und Gewichtsverlust waren die ersten Symptome eines bösartigen Tumors. Der 7-jährige Borys braucht unsere Hilfe - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5GOHFvRFQ4ZkZpZ0NQLXhSeWJGemlxcHpyZ3kxT2g2MUJtX0FZWHg5M2FXbmxadkhzNkhPdHFselNsUGJkc1poOGhFazg0UDU1V19Ic3dneUFvQklMZzFVazZ3NDliVTlHQkE?oc=5)
-
----
-
-### [Omda sichert sich Vertrag für Onkologie-Software in Schweden - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmdUSTZ0MVRxa3FCdUZEcmNPLUxKcHJReE84VG04NEpscFRhb1RVN0dKNFlOSzF2WkNwbEJwZnFVMnZ4NEVoWGRUTFdJOGtlYl9aMWQ2TC00WmdMbm53OVdMRTNiVFdwYlktRTM4Z0hWWlhYRjlvdjJpemRndE5nbnA3Mjd1UlU5UWUxUi01SmdSc3V3cm9NS0VzaXk4VUR1c1pqeVZiRy1EYms2a2lZLVVHMjJ3a0NEYzdBSHlDWFphb3c2ZUE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmdUSTZ0MVRxa3FCdUZEcmNPLUxKcHJReE84VG04NEpscFRhb1RVN0dKNFlOSzF2WkNwbEJwZnFVMnZ4NEVoWGRUTFdJOGtlYl9aMWQ2TC00WmdMbm53OVdMRTNiVFdwYlktRTM4Z0hWWlhYRjlvdjJpemRndE5nbnA3Mjd1UlU5UWUxUi01SmdSc3V3cm9NS0VzaXk4VUR1c1pqeVZiRy1EYms2a2lZLVVHMjJ3a0NEYzdBSHlDWFphb3c2ZUE?oc=5)
-
----
-
-### [„Gesundheit ist nicht käuflich, aber finanzielle Sorgen hat man trotzdem“: Familienvater kämpft gegen Krebs - Augsburger Allgemeine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGpfWmpSRkl0Q0F3dlpqOTFJNDFpRnhOUUZiZ2V4dURzNE5FelF6aHk4aC0yVUVRNVdNT0JSM1Q0UU5fT3NQcUlybV9Dd2ZLdjhNSXpLbGlhN2gtekZIUWp2WENCdFd4dm9KX1I5MDBMTEFpZk5vSzlLMFNRMjZKMElQc1pJWmZ4bU1VSTVGWmdKcFdIcDdUZERpaHBHOHVSanp4REF0VDZ2ZVFUZ1NacElwYi11ckl4aWxaZTBBdV9nUQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Augsburger Allgemeine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGpfWmpSRkl0Q0F3dlpqOTFJNDFpRnhOUUZiZ2V4dURzNE5FelF6aHk4aC0yVUVRNVdNT0JSM1Q0UU5fT3NQcUlybV9Dd2ZLdjhNSXpLbGlhN2gtekZIUWp2WENCdFd4dm9KX1I5MDBMTEFpZk5vSzlLMFNRMjZKMElQc1pJWmZ4bU1VSTVGWmdKcFdIcDdUZERpaHBHOHVSanp4REF0VDZ2ZVFUZ1NacElwYi11ckl4aWxaZTBBdV9nUQ?oc=5)
-
----
-
-### [CytoDyn auf Investorenkonferenz: leronlimab als zentraler Hoffnungsträger in der Onkologie](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTWt3aWsxRGRqRE5EMGpjT0kyNjg2V0pqQmdsMDNIeFlDcUtkSUhsb0diaTdzYkhKTWJqUk1rWTZSWDhpZFpmQXpuSnZ3R0d4UEN0LUpwWVdqSGFpODQwU3VUS3VqdkVfNXJJcHo2NVdOMEtQOUNyN0F4Sy02d2JMNGM5cldZdHJaRmNLcFpKazJNYjN1NlF6MGpCTkVzcXFnZi1QLVZtX3FDd216dUdvb245Y3FkYnhnc3ItVXpfUjVTbE1lNFI3YWMtZnBMU1VkTHpmR2x6LS1PMEln?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Investing.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTWt3aWsxRGRqRE5EMGpjT0kyNjg2V0pqQmdsMDNIeFlDcUtkSUhsb0diaTdzYkhKTWJqUk1rWTZSWDhpZFpmQXpuSnZ3R0d4UEN0LUpwWVdqSGFpODQwU3VUS3VqdkVfNXJJcHo2NVdOMEtQOUNyN0F4Sy02d2JMNGM5cldZdHJaRmNLcFpKazJNYjN1NlF6MGpCTkVzcXFnZi1QLVZtX3FDd216dUdvb245Y3FkYnhnc3ItVXpfUjVTbE1lNFI3YWMtZnBMU1VkTHpmR2x6LS1PMEln?oc=5)
 
 ---
 

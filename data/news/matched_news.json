@@ -1,17 +1,151 @@
 {
-  "last_updated": "2026-12-22T17:16:26.316588+00:00",
-  "total_count": 479,
-  "matched_count": 437,
+  "last_updated": "2026-12-22T22:28:47.280514+00:00",
+  "total_count": 487,
+  "matched_count": 445,
   "news": [
     {
-      "id": "6d867678bada",
+      "id": "045fdd04e017",
+      "title": "Royal-Wirbel um Meghan: Rabattcode auf Portal, das gegen Kate schießt",
+      "published": "2026-12-22T18:53:32+00:00",
+      "summary": "Royal-Wirbel um Meghan: Rabattcode auf Portal, das gegen Kate schießt&nbsp;&nbsp;RTL.de",
+      "sources": [
+        {
+          "name": "RTL.de",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTXgxeTMwdWpFSjBTbTNaQ2ExaklrTkxPMTZoa0RHcm45c1ZHTVhWWTBBUXRuQjFoSmFGUENjaGoyaVp1QlBkeVVoSmNpQm9JVFRhdXRZSVkteDBGUS1lcUZYaGdhV28xenJzeDBqalJYMDR2cU15TG5GdURlamFJblRmcmJNeElLUXJETC1Yb0EtdUVEQ2ZQdmZOZjdESm9DaXA3UFZpMGtCLUtvLWNDQXFYR0dtbDJWcFN6cVJPR2RVYUQ2UDhWUE9mVFM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b688f1bb9cb4",
+      "title": "Stiften statt Spenden: Stiftungen sind nicht nur für Reiche",
+      "published": "2026-12-22T18:13:16+00:00",
+      "summary": "Stiften statt Spenden: Stiftungen sind nicht nur für Reiche&nbsp;&nbsp;WAZ",
+      "sources": [
+        {
+          "name": "WAZ",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUm9SQ2RYXzNhQlhSRlg5eHVjYzBicnA2VXNUNVdVTUl3dDRTS0RMYTItQTZrbFdIM3IxU3FvTHpXaWZiemhGZHFva0RLUGFiekc3VGdfV0dQVXFVLTBLQnVsTjUwelR1UG5RVTdFalJtR3RSeTh3NUhGSkFEUVNzc042eE1DbXZuR1V1M21Ea3dOZVR0YnJHNXJLaDQ2OWpsVWgwSGI2U1pESDdSTkEyS0Y4Rl9QUGwyZWh6bzRYdl9IaWdHUlc3SmkyZjc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cc19c2d48f3e",
+      "title": "Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten - Börse Online",
+      "published": "2026-12-22T16:00:00+00:00",
+      "summary": "Krebs-Durchbruch: US-Behörde gibt grünes Licht für Pharma-Giganten&nbsp;&nbsp;Börse Online",
+      "sources": [
+        {
+          "name": "Börse Online",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNEc0JRV2FEN3dreExha0piYmZhdVJsZEo3NEM0NHF6LVVuZFRfMkh6bENLZWNHTElHNE9OWVhlaWNWZ01KLVNZQ0JlRXdYdFI0WWE2aDBRdHlJMndQVXJsZENha2dPWUtOYVNPYTNVUzVGNlA5dW5ySWo5c3kwdFMwb0hfdTloLWlBb0NGb0dRYi1NV1VlNnVHZTZ6NFh0Vy0tdUhfR2Q1bi1ERDM4X1VmZVUtSDdWTmY3QjhCSXZjMUpFblRrVzJ3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "c682611f772f",
+      "title": "Jahreshoroskop Krebs 2027: Selbstvertrauen steigt, vielleicht auch der Kontostand - Bild der Frau",
+      "published": "2026-12-22T15:48:20+00:00",
+      "summary": "Jahreshoroskop Krebs 2027: Selbstvertrauen steigt, vielleicht auch der Kontostand&nbsp;&nbsp;Bild der Frau",
+      "sources": [
+        {
+          "name": "Bild der Frau",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRVVkZkNtZTl2TmtWd2Nma0c2Z3pMSWpPQndRYjNUYXpyUWx6cjBuNm5iZXhDMHBNRDBWRnpoVmlrRXJzNkUyUFJrUzc5WmhkOUNURUZWcUpHRkZjREJ6X3ZnenlhSVljVjlFc2xBdXQyRTJVdDJtcUNuMTlLYWJLdGl4TURqdlhFelNPX1M5bWdld1F2dk5NOEl3NTJ5T3lJ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "e1edc3bf7216",
+      "title": "Krebs im Blut erkennen: Was der Galleri-Test wirklich kann",
+      "published": "2026-12-22T15:48:04+00:00",
+      "summary": "Krebs im Blut erkennen: Was der Galleri-Test wirklich kann&nbsp;&nbsp;SRF",
+      "sources": [
+        {
+          "name": "SRF",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWFRWmhoSHpva1Rkd2ZrUXFUSHpMbXFmNWxabHNsNnpkcGV5QW9sZXUwRkhvUGZwYVF4eGIzTUpnWmFJc21FNFZmR3FHNUdZZ1F1aDlMOVFpSkw1OFUxV2FwUVBDVmNTM1g1MGl4T3pndWc3RWNBQWhuOUZ0QVZXaEdvS1RMY01ZY3ZER25lQTJramVDSUFqaDI2Q0VhbGkyR3lFUXVNOTZwTmxJWUxscXpGT2lsMEhjZDNzTzFmSGZkRUdKUUlZUA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "45ff0ebf6163",
       "title": "Zuzahlung für Medikamente steigt 2027: So können Patienten sparen",
       "published": "2026-12-22T15:21:45+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "WEB.DE",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd3I1SFcyWDZpWUVJM1NrVTJuY0J1MzRxVXZtU3phOUxXNENPU0d2akJ0U1BwcTNyMjNWNjJuQTJ5WkhLRThveDVMMlNYWmU5ZUVlR0l2YjQwR0pHUk5ZN2Y1ajJ0QTRLekNmY0xxa3FIbkZXaTNGdTlPOFpEQWhKODBrMWJ6NFFUR0hTS2tjS2s?oc=5"
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1dBdGx5Vm9RVVc0WVpsMHZPclRBSHpiUjZwbGFSYmtHcC1IdUNRMURnM2pqQkV2cXk0MmcydUlrdjh1ZVBuRDVUR2o1VmlPcnJUM2pjU0N1QUZBTG1tWURfSjF0aWg2SjE4amNsb3JpM0JzaEt1UEljVDhLQXdrMHRWY1IxaHlGbkp2UUVRNWZWZEQyX2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "133a1bfafa54",
+      "title": "Social Media als Stütze im Kampf gegen Krebs - ORF ON",
+      "published": "2026-12-22T13:09:58+00:00",
+      "summary": "Social Media als Stütze im Kampf gegen Krebs&nbsp;&nbsp;ORF ON",
+      "sources": [
+        {
+          "name": "ORF ON",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlkzSnlIQ2dwT2ZxeHhvNjM1NWZaaVV1dDhfQzFFVXlkT3JZY1BnWkNDcVlQYkR0SUNwWnpFUXVHNUpaNUp5OEFCLW8xUlhlQ3pvSWFlX0U5VjNhQXl1bnV6MkI3bkl5cThXTFprY0g5LVBOZzhobzc1TmpjV0d3bi1BQUdBcXRLMldhOXdfcUd6al9Tc2YxR0daeWhOQ19VUnBEVlVDSEw1ZTBTeXQtSUpGMEhOSVVRUWc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "d0320ad3d2e4",
+      "title": "Katy Karrenbauer schildert ihren Kampf gegen den Krebs",
+      "published": "2026-12-22T12:57:22+00:00",
+      "summary": "Katy Karrenbauer schildert ihren Kampf gegen den Krebs&nbsp;&nbsp;1&1",
+      "sources": [
+        {
+          "name": "1&1",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM08xWklpWUU5V241czBRSnFwRnNFQ2FEd25VMDljVEdHOFhPSDhIdWlqVkJuNVU0bzBMOUwxdXJXZmdpc2FTQldiNzBfYS1HS2FXRDdMbXJHN2Y2NFd6ZzN5cVlBYlZHckRMNnVFTXYyVElGN2ZTY2x2M3lLdGo2YU5XcmYwZkVnRkNUd01zVWpYUTB4TDhpc2xTTWE1Zw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "960d5ed4fdbb",
+      "title": "Frühes NSCLC: Wie gut kann die Bestrahlung mit der Operation mithalten? - Ärzte Zeitung",
+      "published": "2026-12-22T12:46:00+00:00",
+      "summary": "Frühes NSCLC: Wie gut kann die Bestrahlung mit der Operation mithalten?&nbsp;&nbsp;Ärzte Zeitung",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0ZaVU5pR0JCcGtSQkM5NnJhMlE0TjBTVG05cFlfNEg1dWFvMWlwYXdYWGc0bHdaQURoSWZxcmw3UHpmWFA1aGMzYzluQ1JIWHoxdFA1TFh6cnRBTTdIcUE2Q19SUzgyQVdnWUphMDNpamZlUFhVUkw4cEJKNXdoLTJMOERYcDQzT3JXVW9odkdCcjgyNHEtNWwtSnQ5OHMzUnZWcGxDbWlocXVTR3FwNmxkbWFmM3E4d3JZ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,6 +164,44 @@
       "matched_keywords": []
     },
     {
+      "id": "b3659a6c96fc",
+      "title": "Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit - Ruhr Nachrichten",
+      "published": "2026-12-22T11:18:00+00:00",
+      "summary": "Krebs-Jahreshoroskop 2027: Eine Stärke verdient mehr Aufmerksamkeit&nbsp;&nbsp;Ruhr Nachrichten",
+      "sources": [
+        {
+          "name": "Ruhr Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNczZzblpRTHBTZUtOdkZhNENsQWpSVVU3TkNVenp1V3d5YkNURV9ZU1Q1Vzd0SkUyMkRHQlFDc0lqdlJVek54VnpGNS1HLUJUMkFhSmJ0Nkh3b2NQcWMyUmdlMV9hb0Vsa183MENtWWxoWmFzM1VUc0xFaHhJVlZTYWk2VzFuZEFEOFRlSDJyXzZkUHJNTXBVa3Z4eHBkcTNDeExrcDFKd25qVEZsaW9aQXlxN0ZpQVFrblMtYnFzYzM1ODJwUnVJenJveVZSTVZ6MlczYlZWdExWdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "9cfc227c1d0b",
+      "title": "Freiburg: Weihnachtsspende der Alphartis Stiftung unterstützt die Beratungseinrichtung „Tigerherz … wenn Eltern Krebs haben“ am Universitätsklinikum Freiburg - 3.000 Euro für Kinder krebskranker Eltern",
+      "published": "2026-12-22T11:08:00+00:00",
+      "summary": "Freiburg: Weihnachtsspende der Alphartis Stiftung unterstützt die Beratungseinrichtung „Tigerherz … wenn Eltern Krebs haben“ am Universitätsklinikum Freiburg - 3.000 Euro für Kinder krebskranker Eltern&nbsp;&nbsp;RegioTrends.de",
+      "sources": [
+        {
+          "name": "RegioTrends.de",
+          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
       "id": "4857ae69ebd9",
       "title": "Rekordausgaben für Arzneimittel in Spanien",
       "published": "2026-12-22T11:00:33+00:00",
@@ -38,6 +210,19 @@
         {
           "name": "mallorca-services.es",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRXdXckZ6WVk4ZHpLc0JZSzJhNDBnZktEWVlSSm1FcDB5R1d0b3JpVXR3cEF4RUZKNWhxMW5UUDdsNGN2cS05clIta3RIdVRtdnZzemNvSXJoR1dTLUpuWmVieE15Q0haMHVHQjVNdGk2ZV9SWDJpRnpUMG51NENvUUtFZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1d04f75d1306",
+      "title": "Weniger Zucker in den ersten 1000 Tagen: Menschen bleiben auch 50 Jahre später gesünder",
+      "published": "2026-12-22T10:26:45+00:00",
+      "summary": "Weniger Zucker in den ersten 1000 Tagen: Menschen bleiben auch 50 Jahre später gesünder&nbsp;&nbsp;dw.com",
+      "sources": [
+        {
+          "name": "dw.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOE9JR05Gb2JZaGx1MHBEVmhwdFlwYUg4S0U3aWRJQWN6MG1vZmQxWlN1QW1qX1FsR1ZLeUcxeExpYXUtdGt0dGhXaGNtZEZjdlpITmRoUGlVSmJJVzRoVERyNXNPelNrYlFUTW9vb3JCemt6bGc1V3ZPOXdvYjAxUUFuMTJXVDdlLXdMdnM1c3E1bzhES2N6ZDdJOW9NbDJO0gGgAUFVX3lxTFAxQ3Z0QS1OYXZ1N0xmdlVWYWI1bTB5ZmI5VW1oSkNwQjJ4bjcwWGM5WDQ4MjlGMXloWFJZVzc2ZTVSVlVIN0dyeExXOVQwbW1wV2NCUVU2Uld0ZWZSZmRVM1JBSXFCUTM4eVJZakVScjdtRkFWaERKYmdpZWZHSnRCXzFTcW5uLXVWQkVpcHkyRkJDSHJsOUtzLWNtclBLNTI?oc=5"
         }
       ],
       "matched_keywords": []
@@ -69,17 +254,23 @@
       "matched_keywords": []
     },
     {
-      "id": "47799fe7b4ec",
-      "title": "Arztpraxen über Weihnachten geschlossen? So hilft die Videosprechstunde",
-      "published": "2026-12-22T08:37:52+00:00",
-      "summary": "",
+      "id": "827d5ad03d95",
+      "title": "Zwölfjähriger aus Goßfelden kämpft gegen Krebs – Spendenaktion für Familie - Oberhessische Presse",
+      "published": "2026-12-22T08:17:54+00:00",
+      "summary": "Zwölfjähriger aus Goßfelden kämpft gegen Krebs – Spendenaktion für Familie&nbsp;&nbsp;Oberhessische Presse",
       "sources": [
         {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2NDcUxDNjI5SE9Fcm1WQUl6VTFXOGEycDZTQVNEYU1RWkljbVNUMzk1NF9VYlhIQl9OOFpwb19Cb1RXX2ZSYkRJb1JXQWlUOEZuQVRmeUQ4ZXFmNzYwQzVZNEVNUlYyMUFUclFodDBOQVctZ3plZzVfWlJudG5YOEdYdm1nZVRTUkt0ekRRc3ZnR3ltRHh2ZkJpSy14d3VoV2hzbllzVVpLcDQ?oc=5"
+          "name": "Oberhessische Presse",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
     },
     {
       "id": "b36243aafe23",
@@ -131,10 +322,6 @@
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRXZIemc3TEcweXgtYUFhWnZLeUVwN0oxb2dNM3ctRVkxRF96MmZHSTN5QnlsWE1iQkRpYTlScGxvXzcyN1ZsMGV2QzhFNHVxSGVZZU5Xa3JQVjJ0Y0gwSkQ5MnVnazRHV0Y3bUNzVUh6eXdQSTBSa2dHU2g2VVd5Zl9QOVVUeGFqd2FXSURuZHlOYlNmSnVzR1B3MUM?oc=5"
         },
         {
-          "name": "WEB.DE",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLWViSzZCYktGT0E0REJaVHhSNHJGNXBUc2dyR2tUenRTeE4xVjB5VWwtcFlBRm1udnFsaFpQTGxDSWM1MG1kUTNIOGtQdTUxLXhUMVlWR3lCVm9qWGZFenVpd1pZMDViWTFmc3RQc2ZJczNHUnlSeVMyWF9ldEJkUXA0UXowT0xaRTdRWkVrVm90eUhDYnNN?oc=5"
-        },
-        {
           "name": "GMX.AT",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2ZQX1RFSzcxNXNjRlJxdWloVUItRjZzTDBpOUs5cXlfRGhnbFRXS1UydHZfclZYOEJZdjJiS1J4d2JGYU80a0I2ZVk3NkhfNWs3d2Y4ek5HUlZSLUFkTl9WT2JoMS14cEJHWU1jOUlZVWx5UE5ISWNYU0NnUG9WWmpRdW1OWUZ3b2JIRV94SW4yS3lDTEZEWkM2bjc?oc=5"
         }
@@ -150,19 +337,6 @@
         {
           "name": "RP Online",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORktYUEd4TmlIbmhOWWVpTGlEbUtJU2hvUXRNelRRdGF1TmgzYlNJRm9CSDZUcEdKNW80M0VmOHBOTDJ3MEIxSTRuNzVVSk91T3dwYlpZR2lENHJ5WE5YVVkxb1lTZERlTEttU2dKY0haVFhqSDFZVmtIcGVHOXZuXzBfMTR6WTB2T1JpNWJqMWt4YnlyemdIVFpvV2YxNXhQcnNCNDh0Uzh6M2VvSU1xbGZSVWdtN0FmTDgxRS1XOXNETU9USksxWlI5THJwSm9QS1JORGVXck15X3FYeC1zdnE0WXdhRGItdVJicQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "048c87c78a4a",
-      "title": "Gesetzliche Krankenversicherung: Vereinte fordert neues Finanzierungssystem - Deutsches Ärzteblatt",
-      "published": "2026-12-21T11:48:50+00:00",
-      "summary": "Gesetzliche Krankenversicherung: Vereinte fordert neues Finanzierungssystem&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRUVIeFZuRDk3TExmV1FONWF4ZG1hVDB3WHlJNkFYTGdXNGU2NjlEdWNBQ2x3czZuVkhmc2hvXy1YNkNkbE04NWpkN0hqYTRNdGVkVGd0OHpTMkt6SG1kN1V6SE5LdXczRHVtU3VuRnZKQjNweUczSHN0a3ZBRExxWHJiSGh4N0poRXk5dU5YV19CcWFjaGhnX1YxUFZ1dm1yclJaSFkxaC01Uzh6d1VKRURZNzR1M3Rham9HTVhxcnpEM1NuYThhbkc4cWxPREhucTkyNUc4M190bzFwVFE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -194,27 +368,14 @@
       "matched_keywords": []
     },
     {
-      "id": "0ec33025f276",
-      "title": "Lebensversicherung (I): Verkauf statt Storno - Deutsches Ärzteblatt",
-      "published": "2026-12-20T21:35:23+00:00",
-      "summary": "Lebensversicherung (I): Verkauf statt Storno&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "id": "d168e88cf757",
+      "title": "Die gute Nachricht des Tages: Erlangen tanzt gegen Kinderdemenz - Franken Fernsehen",
+      "published": "2026-12-20T16:16:47+00:00",
+      "summary": "Die gute Nachricht des Tages: Erlangen tanzt gegen Kinderdemenz&nbsp;&nbsp;Franken Fernsehen",
       "sources": [
         {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVUlEUl91Q1hQMVEycDNCT0prTEpVbVA0R0M4Q2Q3a0MyRndSOFRIcEotX2xKVy1sbGpCU1piMkhITFpwYy1kTzdNR1hkYUF1ZzgzYjRGWE1ZeUdYNzQ3ODJmbDV1c0dfSlQxT3hnSUEyTS1GVW1xMVdZaWtLajZTVGRISFB0YjRjSllLZTItQnprN2xXYXZuUS1zRWRfZGxLU2MwTnVGOXRLeXNhLUxRZ1d3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1371f98006f7",
-      "title": "In aller Freundschaft (417)",
-      "published": "2026-12-20T15:12:05+00:00",
-      "summary": "In aller Freundschaft (417)&nbsp;&nbsp;MDR.de",
-      "sources": [
-        {
-          "name": "MDR.de",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GcFR6cFpyMnE0MDRqY21LdjVobF9DRjgxU1hYUlpSVDdPazVhdWZ5V1RVaVN4VnNFc2NiZXlOUmwwZm9PUVNXY0Q0WTlPYjVCbm5aZTdqcnpXWWdHbjY3YQ?oc=5"
+          "name": "Franken Fernsehen",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xdlBlU180NTJYWHFxN0xXV1Exb3p6VHZDUzRkNzNVdC0xa3dmWHVqZTUtYVoxSHlzdUdyX2duTDFBNkRibmRucVBjWFNldWNPa3pWRjNQWWlVam83TmMtT3BzTWdaYXRBdHZLenkyQUlybi0yUjB3bzJmcko?oc=5"
         }
       ],
       "matched_keywords": []
@@ -280,66 +441,40 @@
       "matched_keywords": []
     },
     {
-      "id": "91e55c322a66",
-      "title": "Valneva Aktie: Kursziel rutscht auf 13 Dollar!",
-      "published": "2026-12-19T22:01:05+00:00",
-      "summary": "Valneva Aktie: Kursziel rutscht auf 13 Dollar!&nbsp;&nbsp;Finanztrends",
+      "id": "a45ce8d0017f",
+      "title": "Replik - Militärkommandant Dialer schießt scharf zurück - Kronen Zeitung",
+      "published": "2026-12-19T17:55:00+00:00",
+      "summary": "Replik - Militärkommandant Dialer schießt scharf zurück&nbsp;&nbsp;Kronen Zeitung",
       "sources": [
         {
-          "name": "Finanztrends",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkJOR2dpdDZWX2p0a2RndEpKbjA0bjZqdjM0SFRlYmFzQVRtTUJZa2c2dGVkUW52WDk1TDF5aFNXaGdQRzVnN1N2ai1EbERYbFhvU0NiV2x2aDNaNkRVbFpud3JFX04xbE9TWFlCdS1KbWEzMUFQUUhFVl9fdnJKSFFYNEs?oc=5"
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5VOEZ0aHFMeURmTGVBdEcyTnZrdzZxTTJ5S3FrVmc2ejA4bTEzcE44R01id0ZaeFo3Q0cweDJYeTkyQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "79afc36d642b",
-      "title": "Herz-Kreislauf-Erkrankungen – Vorbeugung schon vor der Geburt",
-      "published": "2026-12-19T06:00:23+00:00",
-      "summary": "Herz-Kreislauf-Erkrankungen – Vorbeugung schon vor der Geburt&nbsp;&nbsp;exxpress",
+      "id": "468743898d78",
+      "title": "Gedenken an Gefängnismassaker vom 19. Dezember - ANF News (Deutsch)",
+      "published": "2026-12-19T13:54:00+00:00",
+      "summary": "Gedenken an Gefängnismassaker vom 19. Dezember&nbsp;&nbsp;ANF News (Deutsch)",
       "sources": [
         {
-          "name": "exxpress",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2oyQ2lNVzVUNDZKNTdjajJzSlBZc0JaRzUyR1Q5T0RyVHNadkpqU1ZFMERvMkVtSDZlSXZIUFZMYWx2M2t1ZlNIZFhBM2VFWEpMTk5iUWdPOVY1UmRILVh0ejRPdDN6dDByMHpCXzJnLVRaNmx2OW1WM21JVS0tUjdxMm9HUXJSdDY4cVpB?oc=5"
+          "name": "ANF News (Deutsch)",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSUtSdUcwNFgwdjFkOEctNVVjZmpxRUlnM0JzaFhEMGNzQ0pKQjA1NFBvQzNmdXg1SXBFS21BeV9YVXowT29LVTR5X1Z2Q3R4QWtrUmFZS3VZMHNmRkpuOE1wQ3V4TWk5TWRmSWN6b01JY0xDTGVFcERXZUhQeVJFakdweWdtdkpod0NtbXBmTThyQ2RBUDFyOEJITQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "464cb2bcf2bd",
-      "title": "Tin mới y tế ngày 19/12: Thầy thuốc quân y chinh phục kỹ thuật cao, mở rộng cơ hội sống cho người bệnh",
-      "published": "2026-12-19T04:53:35+00:00",
-      "summary": "Tin mới y tế ngày 19/12: Thầy thuốc quân y chinh phục kỹ thuật cao, mở rộng cơ hội sống cho người bệnh&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkdBNUgyVmJlcTdWYXZ6aGZnaC1xRldFNUwxVE56UmRPN2xRNEQ4UDRzWU4tenk2cmV1Y0NBRHdyYVkyUDA4bkRfbG1kNEV6bHJab1NIaG9VLWZSdWhrdGxWLUJ0ajkwZU5ldHNVX19nZnVCcUNsLTFRWmdaWWIyRmxYZ1NwVlh6OWdBMURSUDlFelJmVlJxVHE4V1VpaHhHNUhBRXZvU1BNeWxWdnVRdC1EYmJfb1pGaVBGWlJuSFdGWTAt?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6ab57ca3c8db",
-      "title": "Mann nach schwerer Unterernährung infolge der Entfernung eines großen Teils seines Dünndarms gerettet.",
-      "published": "2026-12-18T23:21:05+00:00",
-      "summary": "Mann nach schwerer Unterernährung infolge der Entfernung eines großen Teils seines Dünndarms gerettet.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEg4MTJFenhaMUYtNUdjRy1uSWpZWXZWVVVhOENPSmRtSlhBemkxOWotLUl5ZE9HSkNMMEhDZHAtRkRRZGVtbEZtcDlNdnlUa1pJUE5DWWRpSm9jZ0VZWUhwQ1BTRGxxT2VSbk5mejA5b3JsMXhNd3dTYXFPM0lnc3ZkdzFXRlBHVGFDUjh3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "83a5ebe2b790",
-      "title": "Tierisch verschluckt - Rettung für Fellnasen (S1/F10) im TV Programm: 24.12. - 10:20 - TLC",
-      "published": "2026-12-18T21:42:54+00:00",
-      "summary": "Tierisch verschluckt - Rettung für Fellnasen (S1/F10) im TV Programm: 24.12. - 10:20 - TLC&nbsp;&nbsp;HÖRZU",
+      "id": "763eb92fbeff",
+      "title": "Kräutergarten: Brennnessel im TV Programm: 22.12. - 19:25 - BonGusto",
+      "published": "2026-12-18T23:46:06+00:00",
+      "summary": "Kräutergarten: Brennnessel im TV Programm: 22.12. - 19:25 - BonGusto&nbsp;&nbsp;HÖRZU",
       "sources": [
         {
           "name": "HÖRZU",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ViakdzUHZMUmhsZk5tQ1ZfVU44eDRjdHpzbnI0ZGptVE9vVEZfTm5URkFPaVhtYUU1RmEtMlJEUkNaRFlOS2FVY0F5U0RwT2JMcEQxVHRGZE5QNElVSVpyaTh3TktqUnJLNXp3RXg2YTVJbXZPLTZfT0c0aXNCNWV4SWJMeENOZG9Od3JNMVpNU0czMjV6QzBGZ1dvS2EwR2JyY0lEZFRtcGtFRjVKRHZxcw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUjdQUmpFa3hfR2E5X04teUVoZjFfeTF1RlFFd1d1bkVqQ295TjJXb3g2WmRIaExMVnJ3VGNYQVU0bk11WHRfREJ0ZkdBazkyVGJPbGI5d0QydE1RZzV6Q3liaUxzLUZITkZEdVVPZVlLdzJFYU9RQUl5djhZVHR0Uw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -358,19 +493,6 @@
       "matched_keywords": []
     },
     {
-      "id": "073ec7621711",
-      "title": "Valneva Aktie: Wainwright sagt weiter Kaufen! - Börse Express",
-      "published": "2026-12-18T13:46:08+00:00",
-      "summary": "Valneva Aktie: Wainwright sagt weiter Kaufen!&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOREhaX003N21aOTRQczhNZHlzVWFUSTA0X0ZBTHVGLTR5YzdZRTk0eGJ4dmptRURObUs5SF80X3ZFV3k1cno0cTZwbzRtMG8tUi12R1VTdDBINFoxSm5vSmVWODhWeGxnSFVYN2lHQjJ3MjdnZUd0bHNETGtpUF9pbzlEdW13UzZHSzN4Y2RIa01lZnZpYmtCb1dkUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "94764ffc30cf",
       "title": "Bluttest auf 100 Krebsarten in den USA zugelassen",
       "published": "2026-12-18T10:23:18+00:00",
@@ -379,19 +501,6 @@
         {
           "name": "aponet.de",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTER2ZXJtaXFhbm9pSWNNUEM4N3RIWlhPQzkzNXhiZmlqZkpORmZ6ZmppWWJYTUQzOUNJS0RMSjBLd2tFMmlHVnIyMk9peWpQZDlfcnpZS2xWanFpS0lDbnFvY0tpX3VaN2ZNWE5xRkxZY2dGbzhRZmVxa0dmY1dYMUFOamxzcVFkQlF0bmZR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "90c86066109b",
-      "title": "Tabelle 46-21: Anti-Gangliosid Antikörper beim Guillain-Barré-Syndrom /74/",
-      "published": "2026-12-17T17:32:03+00:00",
-      "summary": "Tabelle 46-21: Anti-Gangliosid Antikörper beim Guillain-Barré-Syndrom /74/&nbsp;&nbsp;MedLabPortal",
-      "sources": [
-        {
-          "name": "MedLabPortal",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxMVpHNVFGREJZMlNEUFZxdUJWSUlvaDNfdXBVYXZpR2JmUS10cHA3LWhNVE0wWmozNXNrLTRqVXhGb2R2R0Zvd21MN0U4Y0U4aV9STUZobWNQTnBHM0RWWlpDUVFaWUt2c0pCNElR?oc=5"
         }
       ],
       "matched_keywords": []
@@ -410,6 +519,19 @@
       "matched_keywords": []
     },
     {
+      "id": "57a898dd2c0b",
+      "title": "Kanton Thurgau: 200'000 Franken für humanitäre Hilfsprojekte",
+      "published": "2026-12-17T13:07:54+00:00",
+      "summary": "Kanton Thurgau: 200'000 Franken für humanitäre Hilfsprojekte&nbsp;&nbsp;Nau.ch",
+      "sources": [
+        {
+          "name": "Nau.ch",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHJxemI0bnc4NG9McnRZZl9RZU96TEtjbzZIS2dFRUNFV2JRQTdFTFROVGM4YTJxcjJGZGI0N29jRm5zNHNiV1cwYTgyR1Bva3JwWE9tUkJ3a1RnV3BiTzhycUV3akpuMFN0NjN5OTk5SUNneTRRSVRNREp6TXUxWDRCT1hOaTlFNWRLZlg4dTlyTDBkdVZfbWhsd2RDa2tnRlY1eGpOSC1Ic0Nq?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "83807cabee9c",
       "title": "Das Gesundheitsministerium legt Wert auf Importe von Arzneimitteln und Medizinprodukten!",
       "published": "2026-12-17T12:43:00+00:00",
@@ -423,27 +545,40 @@
       "matched_keywords": []
     },
     {
-      "id": "2654de4bc8fb",
-      "title": "Sex Pistols sagen Shows ab: Steve Jones im Krankenhaus",
-      "published": "2026-12-16T16:18:00+00:00",
-      "summary": "Sex Pistols sagen Shows ab: Steve Jones im Krankenhaus&nbsp;&nbsp;Promiflash",
+      "id": "3c651a1f8da2",
+      "title": "Verbesserung der pädiatrischen Expertise für Gesundheitseinrichtungen in der Provinz.",
+      "published": "2026-12-17T09:58:30+00:00",
+      "summary": "Verbesserung der pädiatrischen Expertise für Gesundheitseinrichtungen in der Provinz.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSU1jMWVwVHd3UDNpalVmWTRqWEJSdkxaYjFIdFE1SkdfOHFRZ3duSjdwT3h0UE1COWJRM0w4bzJYWjloYkUtb3dpSGVLa01iXzJxT2JqSlNLTmVXWmJKOHR0TG9hY0YzV3hJdGxUMzMyc1BGbDdjY1gtTkZtMTd1eXFKTjVvVkd0R3plSUoyQ3BfOEtpZ21KRTgwREtkMERydmc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGtiQVlvLVNjTWs5SFM3bDk1RkFPMVAwVEtHZzh1SGZuY0FYY3JLUGg4ME85YjIzWjZmQzRhUzFrWlM0SFRCWFZmWXA4M3d0U1ZaNlJGWU9kc3QybEswbUp1eW9TMW0zTkdjVnJ4eGtDQmxmX2ZHX2k0NWNkNXdwUVE0Q25EWTFMc2pybmtfeXcxSDMtUFIxb1Y1LVI3Q0hkUGc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "59a38ecc01f1",
-      "title": "Sex Pistols sagen Konzerte ab: Gitarrist Steve Jones im Krankenhaus - Abendzeitung München",
-      "published": "2026-12-16T15:27:18+00:00",
-      "summary": "Sex Pistols sagen Konzerte ab: Gitarrist Steve Jones im Krankenhaus&nbsp;&nbsp;Abendzeitung München",
+      "id": "60db389f22dc",
+      "title": "Das Bach Mai Krankenhaus bietet in Lao Cai spezialisierte pädiatrische Schulungen für Ärzte und Pflegekräfte in Gesundheitseinrichtungen an.",
+      "published": "2026-12-17T09:21:17+00:00",
+      "summary": "Das Bach Mai Krankenhaus bietet in Lao Cai spezialisierte pädiatrische Schulungen für Ärzte und Pflegekräfte in Gesundheitseinrichtungen an.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Abendzeitung München",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeHhONXlaTGRVSWVaRkJPdm16bnFNYllVaEZmSHd4WGZlZDZWbVJhWHJYS2Ixcm5NNkp1SENtRlJmeEVuVlhTbVk3ekV0ZUFPNmVnU0pLalF5N2tmTUNvVUNMRnQzMzVta1B0clMwN3RqOGhXM0lSMFZxZUdNMERrdFBkaHdPbDJqcVZBSlhKbjFfdWd0VW9FQmx5RVJyejRlem1oaDJNTklJbnYxeWV5cnpyRHM3eEVIamNieDhxa1ExcnU0R2U0?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2hXSGQ1UVhwY3BNZEEzRFNZOG1GdnRnZnlPaFUzWVFFMWpiVUd2VnJUSm5wdzVEUXJxci1nV2FNZm5GLWJCM3pvb3ZZWnFoVVpFY29raDE4OWJCX1JUbUFCYlNHVEtHd3NGVFBCTmIwNFVFNFVCVk9mNkJHMDBqSElwX250WXByQ3U5N2pSYm14dHVrUTVzd2tNb2JvWWFObzI2dUJEa2hzX3QwUnRCb2w3VHJPU3M0aXBhVEFJVQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "febefa67d73c",
+      "title": "Kida Ramadan: „Mein nächstes Ziel ist es, Bürgermeister von Berlin zu werden“ - Berliner Zeitung",
+      "published": "2026-12-17T07:00:00+00:00",
+      "summary": "Kida Ramadan: „Mein nächstes Ziel ist es, Bürgermeister von Berlin zu werden“&nbsp;&nbsp;Berliner Zeitung",
+      "sources": [
+        {
+          "name": "Berliner Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY2ZGYU8zQjNkT0VlNlhIQjlzS1hLMXZoUEZmN1NobDI2VUlyeVViVmdrcVlFRnZlOGF4VkpwbGFzV2pSTU9DOUJic2JfSzg4endjR29vXzlRc2VlNnNmWmlnUmwtdzBmcWtDZjRHTjhwNUtOUUVFNS1YcmV3aVh0dVV4eUJ6RjNWQllUYml2am1QdFE1Qm1vbmF3RDN4b1hGODZJeFlwUHZtTHNtbHlpVVdUYkJ3YUhjUllCOExLN1J3dw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -462,14 +597,27 @@
       "matched_keywords": []
     },
     {
-      "id": "9e4dc841c0bf",
-      "title": "Mit Fotos: Geschenkbänder, Rosinen und Mistelzweige – PETA-Expertin warnt vor unterschätzten Weihnachtsgefahren für Hunde und Katzen - PETA Deutschland e.V.",
-      "published": "2026-12-16T14:12:35+00:00",
-      "summary": "Mit Fotos: Geschenkbänder, Rosinen und Mistelzweige – PETA-Expertin warnt vor unterschätzten Weihnachtsgefahren für Hunde und Katzen&nbsp;&nbsp;PETA Deutschland e.V.",
+      "id": "90a64814e46b",
+      "title": "Tambotatug Pelitecan verlängert Überleben bei rezidiviertem kleinzelligem Bronchialkarzinom - Gelbe Liste",
+      "published": "2026-12-16T08:48:05+00:00",
+      "summary": "Tambotatug Pelitecan verlängert Überleben bei rezidiviertem kleinzelligem Bronchialkarzinom&nbsp;&nbsp;Gelbe Liste",
       "sources": [
         {
-          "name": "PETA Deutschland e.V.",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTTFWU2J0Mlh0R3VpeWRXRmZKTDY4M1lzQVlyWlJxR3ozN1dORndSQVVGRGsybmVLRzVlR05JSEtEcjV4dmx3LTZNZmVhSmVJQ0VmdGFfb01tcWJvZzFNOEhSbUp2RjRneFVBaFlFUnp3NmRNblV2c3ozVDgtZE1ZZ3ppb1RDM1JNQ1JxdVJvMmVUM3AzQ043akVQOTdHTncteTJGZkdwQW5ibmNUcUY1dWplUGV0T3lfS1l6UG5vNHJmY2J1UWFjTWNZQUpoR2NYTmU3bmdra2Y1NXo2aW5ZeFZVSS1aVGpBejhZZTlVY1dHcEU?oc=5"
+          "name": "Gelbe Liste",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTFBHTURMdUl2bHBiWEhFd1VINjlJNjVDUVJkVjdUZXdBWWZiQ2VoNUZuNFFyWG14QzVOYzJ2SFNSVFpWY1FHSndONE42Z193elFmd0ZGeTZhZ00xOGVfX1RyQndLMzhGaDRGeE5WMFZ1OHM0bDA5bURhY2NnVGZ1clI0ZXZTNFNUVlFTUEFTUkQzU256UHRWOVNnUVQwU0J1?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f27509be7719",
+      "title": "Neues Verfahren zur Varizenbehandlung in M-V. | Die Techniker - Presse & Politik - Techniker Krankenkasse",
+      "published": "2026-12-15T23:00:00+00:00",
+      "summary": "Neues Verfahren zur Varizenbehandlung in M-V. | Die Techniker - Presse & Politik&nbsp;&nbsp;Techniker Krankenkasse",
+      "sources": [
+        {
+          "name": "Techniker Krankenkasse",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2ZHZVhRNk9La1JldU8yLThKMUZuUmVxZGYxSWJ4c0ZxMW9DMzljNXBySlI5bHNqYkEtdlctZjR5S0NRcjE4c2RCa05qYjMtNkI4Wl96WlVBT3hhWGs3Y3oxd1VEUzJkek9JbEZhcXZMeHUySWpOX20wUVYwQ04wbkpoeGtNbmt2cTUwR2pZbHZ4YWNuNTZJNUVfaHh1WFpVd1l0M2szeGVnM1BUVVlyQ1ItSG12cGRUSXNHY1ZweC1LUlNZYkVPWTRodHE?oc=5"
         }
       ],
       "matched_keywords": []
