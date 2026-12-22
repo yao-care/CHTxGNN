@@ -26612,17 +26612,17 @@
       "action": "correct",
       "claim": "## Terlipressinum: Offenwinkelglaukom (open-angle glaucoma)\n{: .text-alpha }\n\nHinweis: Die Hauptvorhersage ist laut den vorliegenden Daten an erster Stelle \"open-angle glaucoma\". Gemäss den Vorgaben wird sie als Hauptindikation geführt.",
       "replacement": "",
-      "note": "刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。",
-      "finding": "一頁 2 份報告標題（D1）",
+      "note": "Entfernt: doppelter Berichtstitel mit Hinweistext, den die Erzeugung selbst korrigiert hat; der korrekte Titel steht weiter unten. Die Modellvorhersagen bleiben unverändert.",
+      "finding": "Zwei Berichtstitel auf einer Seite (D1)",
       "sources": [
         {
-          "title": "TxGNN 藥師報告產線（本站頁面）",
+          "title": "TxGNN-Berichterstellung (Seite dieser Website)",
           "url": "https://chtxgnn.yao.care/drugs/terlipressinum/",
           "accessed": "2026-12-22"
         }
       ],
       "checked": "2026-12-22",
-      "summary": "刪除重複的報告標題",
+      "summary": "Doppelter Berichtstitel entfernt",
       "anchor": "## Terlipressin: Vasopressin-V1-Rezeptor-Agonist → Offenwinkelglaukom (open-angle glaucoma)"
     }
   ]

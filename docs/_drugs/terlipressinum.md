@@ -39,7 +39,7 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **7**
 
 <!-- review:begin ch-fix-20261222-terlipressinum-1 -->
 
-> **Prüfkorrektur (2026-12-22)**: Ursprünglich stand hier: „## Terlipressinum: Offenwinkelglaukom (open-angle glaucoma) / {: .text-alpha } / Hinweis: Die Hauptvorhersage ist laut den vorliegenden Daten an erster Stelle "open-angle glaucoma". Gemäss den Vorgaben wird sie als Hauptindikation geführt.“ 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. Quelle: [TxGNN 藥師報告產線（本站頁面）](https://chtxgnn.yao.care/drugs/terlipressinum/).
+> **Prüfkorrektur (2026-12-22)**: Ursprünglich stand hier: „## Terlipressinum: Offenwinkelglaukom (open-angle glaucoma) / {: .text-alpha } / Hinweis: Die Hauptvorhersage ist laut den vorliegenden Daten an erster Stelle "open-angle glaucoma". Gemäss den Vorgaben wird sie als Hauptindikation geführt.“ Entfernt: doppelter Berichtstitel mit Hinweistext, den die Erzeugung selbst korrigiert hat; der korrekte Titel steht weiter unten. Die Modellvorhersagen bleiben unverändert. Quelle: [TxGNN-Berichterstellung (Seite dieser Website)](https://chtxgnn.yao.care/drugs/terlipressinum/).
 
 <!-- review:end ch-fix-20261222-terlipressinum-1 -->
 
@@ -129,7 +129,7 @@ Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zul
 
 | Prüfdatum | Punkt | Maßnahme | Quelle |
 |------|------|------|------|
-| 2026-12-22 | 刪除重複的報告標題 | Korrigiert | [TxGNN 藥師報告產線（本站頁面）](https://chtxgnn.yao.care/drugs/terlipressinum/) |
+| 2026-12-22 | Doppelter Berichtstitel entfernt | Korrigiert | [TxGNN-Berichterstellung (Seite dieser Website)](https://chtxgnn.yao.care/drugs/terlipressinum/) |
 
 <!-- review:end log -->
 
