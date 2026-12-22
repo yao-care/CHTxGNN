@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Demenz (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 14 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 15 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Demenz (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Demenz (alzheimer disease)?">
-<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und lis
 </ul>
 </div>
 
-## Verwandte Nachrichten (14)
+## Verwandte Nachrichten (15)
+
+### [Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRjRpR1llbmNNU040QWpRTXBoMjg5aXo0UGR1QXg1SndnNFFaU01raDc4cW5LeldBOHRnVzhUMlVXdXg0VlVVR01aajhpaUZFeFFyb1VWVnhZbnpHNWRfX0h0SlNFV0x0akpaNHdvT2taMXNOQ3lrYnkwSndPcHM4V1ZjOGFYWHJteXJfZmlVdGFlNnpRX3VpVHNRVGh1Y0hJbkM0LQ?oc=5)
+
+2026-12-18
+
+Quelle: [GMX](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRjRpR1llbmNNU040QWpRTXBoMjg5aXo0UGR1QXg1SndnNFFaU01raDc4cW5LeldBOHRnVzhUMlVXdXg0VlVVR01aajhpaUZFeFFyb1VWVnhZbnpHNWRfX0h0SlNFV0x0akpaNHdvT2taMXNOQ3lrYnkwSndPcHM4V1ZjOGFYWHJteXJfZmlVdGFlNnpRX3VpVHNRVGh1Y0hJbkM0LQ?oc=5)
+
+---
 
 ### [ADHS und Demenz: Gibt es einen Zusammenhang? - Apotheken Umschau](https://news.google.com/rss/articles/CBMihAJBVV95cUxOSXpKTDM4VXpfSzY5TDBNbWJsTHl6S2MyMnI0TGpsejM1UDFNMjRtMDBwVmtDUEl0SExpZWtYeWNBT3ljUmd4QmZVVWZmV0plQ1l1ajBYaXFjR2RqZXYyNFozcV9fYWplWnpUd2I5aXNRM25oU0x5Wk1wZkZ5NF9Jd0ZUXzZocVZGeTV6R0VXN1dZUXRnSXFQNEs4UVVVVWs0cTRtcDlxRVQwTUJ3TEhValZfR0h1bjQyQVhGUk9DRGxFWkstdDBzMnJHRDZDLVJwY0pDLWxCd3MybXo0c0hpSEQwY1luLWM0ZWhpYVk3MHlQdkxjcEdMTkJsbUI3bjRUMHhzVQ?oc=5)
 
@@ -61,7 +69,7 @@ Quelle: [aponet.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb09FbDN
 
 2026-12-16
 
-Quelle: [geo.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5)
+Quelle: [Geo.de](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5)
 
 ---
 

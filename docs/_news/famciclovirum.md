@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Famciclovirum. 9 vorhergesagte Indikationen."
 permalink: /news/famciclovirum/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Famciclovirum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Famciclovirum?">
-<strong>Famciclovirum</strong> hat derzeit <strong>31 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Famciclovirum</strong> hat derzeit <strong>32 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Famciclovirum mit 
 <p><a href="{{ '/drugs/famciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (31)
+## Verwandte Nachrichten (32)
 
 ### [Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNWRnTFNjSWNGSUF2N0VINjNac3V3U2k5OFBfcVR2SmlhSWU3TGxzNnRlQjE3QzFWRW82Yl9NNDl6MVBTQXJFQW9tUE5TMmpQdWRxRjBOaU5kS2tzMzViTnlPQUpLYXA1c3hVLTZVOXhIMTNKS2NPMFk2d0pkVkZVVWFWUGJtT1U5aW4taUI3bTZ0VDNRZ2kxTVFrdGdKVE1Gc2FWUFlFMG5KczRPX0dldjdPRXYzQVpTc0dV?oc=5)
 
@@ -160,6 +160,16 @@ Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVd5Z
 <span class="news-basis">Bezug: “Long-Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
 
 Quelle: [Kleine Zeitung](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzl3Ym9SVWlHYXhUeFlIOGFwVFBVTnN0cGkzUUNCclJ6eWVqYV9LRl8xUFYtQnRKTmNxcFZhbUJEZFROSnBjazdxOGY5R18yUnFPNzRaQ0hSelNva0pUSW1lYlVpS2VnRXJZbHV5LTBvc05fUWVRWC03akN5MDltNTQ2Q1ZOc0daUXpzeDY2QUZBTEZUNXNjNGp0b2stNjRHZE4wclhkSQ?oc=5)
+
+---
+
+### [Kostenloses Kinderimpfprogramm: Windpocken ab 2027 gratis - Wiener Bezirksblatt](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTVxR0NncjlRUTRlMEYteUJobzBjRlFlOXl4cndkcVotUndXQU9rVGxLb2FTN2lHRVFUZUlMZzRMY2FSaFVVM3I3RDEyVXpvdEpxeGtjUmFoOTJLVzB0V2xFaWpSTWxsTkoteGNNNXFCSU9GUHBwTzltR0xleEYwQmtFUURqSkJRaHRxTnY5QTVTSXhwNmN1VlJPMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Windpocken</span>
+
+<span class="news-basis">Bezug: “Windpocken” → vorhergesagte Indikation „chickenpox“ (L5)</span>
+
+Quelle: [Wiener Bezirksblatt](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTVxR0NncjlRUTRlMEYteUJobzBjRlFlOXl4cndkcVotUndXQU9rVGxLb2FTN2lHRVFUZUlMZzRMY2FSaFVVM3I3RDEyVXpvdEpxeGtjUmFoOTJLVzB0V2xFaWpSTWxsTkoteGNNNXFCSU9GUHBwTzltR0xleEYwQmtFUURqSkJRaHRxTnY5QTVTSXhwNmN1VlJPMA?oc=5)
 
 ---
 

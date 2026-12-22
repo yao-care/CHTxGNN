@@ -1,7 +1,2452 @@
 {
-  "generated": "2026-12-20T07:06:31.154093+00:00",
-  "count": 392,
+  "generated": "2026-12-22T01:54:13.795361+00:00",
+  "count": 428,
   "news": [
+    {
+      "id": "17d35ad932ae",
+      "title": "Montelukast bei Kleinkindern mit Schlafstörungen verbunden",
+      "published": "2026-12-20T07:34:47+00:00",
+      "sources": [
+        {
+          "name": "imTicker",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fa6b260c68b",
+      "title": "Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll",
+      "published": "2026-12-19T20:18:25+00:00",
+      "sources": [
+        {
+          "name": "Psoriasis-Netz",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumabum",
+              "name": "Natalizumabum",
+              "url": "/drugs/natalizumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73fec4b20a3e",
+      "title": "Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab - AD HOC NEWS",
+      "published": "2026-12-19T07:30:32+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm5HLXlsajB5Rk9XTXE4dDdaN1BrXzJVdk9HazdYQ0Y4WXd0VnNWVUZIQVNJYjhnWm9WaGxURldNemozOXdKSnNzTS0zNjdlZFZTZE5INUIyY0g5TDNQQXotRDgwX0I1YWtKaWk2aVBsTW9SYUxtMnNSZWVKZlgyVTdXLWpVc1RhRDNVMW5tMGFCdjFqN25FbTdfMHNkUkZBYzlWVXdfYmhMYjVkZU5pREZ5WEd0a2RCSzQ5cWNjYmJnbXIy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ankylosing spondylitis",
+          "keyword": "Spondylitis ankylosans",
+          "related_drugs": [
+            {
+              "slug": "abataceptum",
+              "name": "Abataceptum",
+              "url": "/drugs/abataceptum/"
+            },
+            {
+              "slug": "etofenamatum",
+              "name": "Etofenamatum",
+              "url": "/drugs/etofenamatum/"
+            },
+            {
+              "slug": "tocilizumabum",
+              "name": "Tocilizumabum",
+              "url": "/drugs/tocilizumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74d595eaeea4",
+      "title": "Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe",
+      "published": "2026-12-18T09:39:00+00:00",
+      "sources": [
+        {
+          "name": "Newsflash24",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVg2Y0xoOWdBUi15ay1Qal9JQjllUk9KNG5vaGN6UE9ETUcxR2JMR0pteTNucGNNTldzZjk2WG1JMHlKeHVQYXlCYUYtNUFEcE9rWjUzTC1tLTIybHFtR19hcm9aVmdqaHJnSFlGbWJOMXVGV255TjUzOFBTdk1fUjRZSHR2ZmczRHpDOVY3OFJidFJfZ25TY3ZWMUhiUWNkS1BLb2M4TUp6NVk4aE4yU3FzblRqaENWQUpIR3NaUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5fa0f73f7031",
+      "title": "Sechs Tipps gegen Müdigkeit und Schlafstörungen in der Weihnachtszeit - Gazeta Express",
+      "published": "2026-12-17T19:26:00+00:00",
+      "sources": [
+        {
+          "name": "Gazeta Express",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZExpcFJCd2VSN2V2b0NFUVl4c1BzZHRtWXJpemJfTTBkd0c5NzZSdTF4TXFXeE83RUpKb0dUaUJQSHFGLUlYaWVvdnNicXlFX2lLWV9BcWVJV2xHckNLb0Fkc2NpckplWERiWXUzcVJGWXJKMzNmR0dELTNYbzctVnByQmU4d2w0MHc3MWFWT3V6aFFUbXRZaVZRQ2ZTRVRzNm13ZGhjdkhpVkxqOTBlVXM2SWlaVUFrU1pjM1BjZ1lIeGc0UkU2bg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fbcc1e315d2",
+      "title": "Die Schizophrenie des Interventionisten Howard Lutnick",
+      "published": "2026-12-17T17:15:00+00:00",
+      "sources": [
+        {
+          "name": "Börsen-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptinum",
+              "name": "Bromocriptinum",
+              "url": "/drugs/bromocriptinum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a87ef40b45da",
+      "title": "Schlafstörungen - Quälende Nächte: Wenn Schlaf zur Belastung wird - Kronen Zeitung",
+      "published": "2026-12-17T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WZnhOMnFJQmtCWDFCSGFiOE1MclFoQ3N1OTh0WFdhT3MyM1RFdVMzb3FScVJxT2hhVWd6b0FTNW5HZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce7175aef1e7",
+      "title": "Video: Was Sie über eine Schilddrüsenüberfunktion wissen sollten - RP Online",
+      "published": "2026-12-17T06:54:00+00:00",
+      "sources": [
+        {
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSENhb2hfVFZrTDBDeUViQXFCUTRPOWZ1V19wN1RqU016WExJOE5PZ3BHU2N2czV4Q3Jrc3BZMEViQ0hUZ21fTV9kNExGSEpJc0V6MFpPRU9JdmdqWGZnZUlUWlZoUUt3UXZUcERYOGlpcTJpem1YYjQzX1d4cV9pSk0xcmZENzZlb0Jya01rMDM0NndCaTFRdjMwRTh0TVduRHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "Schilddrüsenüberfunktion",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "valine",
+              "name": "Valine",
+              "url": "/drugs/valine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fffdf9f039ee",
+      "title": "Schlafgesundheit - Fast 40 Prozent der Menschen in der zweiten Lebenshälfte berichten von Schlafstörungen",
+      "published": "2026-12-17T06:11:10+00:00",
+      "sources": [
+        {
+          "name": "Deutschlandfunk",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnZ1WlNRenlyS3hqOTJTY212S2tJR2RjdmJTNDNtZjNVNlpZd2dZRk45MXdDeVBvTW9SZEVzWkZDM1JaQUp1Q09NeVlqRVB2MC1VZ1YzZUZjWklyeUZxWm9XdDFWVFh3MnZ4U0FIMmtfYnRUdmZsMHpTNVNxNnBUV01XUmZTRkgzSDZ0a1ZmWU94NXhBYVJuYUN2eEJwMnlBNXl6TU5WR2dRLVF6MHR0eV9mQ2w1LUVsSWdCdTVKYTJLelBXUWx3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c38cb70b674d",
+      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
+      "published": "2026-12-16T07:07:04+00:00",
+      "sources": [
+        {
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprostum",
+              "name": "Travoprostum",
+              "url": "/drugs/travoprostum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ece4418f8d8",
+      "title": "HAYA Therapeutics schließt Teil 1 der Phase-1-Studie mit HTX-001 mit günstigem Sicherheitsprofil ab und verabreicht dem ersten Patienten mit nicht-obstruktiver hypertropher Kardiomyopathie (nHCM) die erste Dosis - Yahoo! Finanzen Deutschland",
+      "published": "2026-12-16T15:19:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finanzen Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0N4Z2p1Ynp1S0I1UGlTODdHdHh5U3Y1YzhMdmRjV2lKSDVlbHhLS2xXYzFUeEE4N08wZW4tc0o4NFNNR3VSYUNxcFk3ODJoUFRwTkFMMFBDT1ZpWVp6cVNpaU5zcFJLeEZjLXNEUG5xTF9YWkNneW1aVklVTUFEZHRBTlNmMTVKSzJVbGZSOXFjMnhnek90Wk5n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "Kardiomyopathie",
+          "related_drugs": [
+            {
+              "slug": "acetazolamidum",
+              "name": "Acetazolamidum",
+              "url": "/drugs/acetazolamidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b9afd7d8c86",
+      "title": "Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.",
+      "published": "2026-12-16T03:57:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Karzinom",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab5aba8c04b7",
+      "title": "Metagenomi Therapeutics, Inc. präsentiert neue präklinische Daten zur Unterstützung der klinischen Entwicklung von MGX-001 als potenzielle einmalige Therapie für Hämophilie A - MarketScreener Schweiz",
+      "published": "2026-12-14T22:20:26+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Schweiz",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZXNmWm1BcEZXQ1JfN2dzRFp0amxELTJ1YW9DdWExMkZrbHlnUzJWTU5MZy1Ua0RTNHhmcFh6N1k0a2FCNjdkV0tFYzBsSjRhenFWb2FQRGdSOUo4ZG5Ub2NZRVRMTmpiQ0pZQVg5MURGeFVUWWVTSTRfcjcxZHlSU3U2b3A0a3Q3ZnJiZU1ScUNLYlI1alYySFRKLWhIWVlNczE3aW9vVDhlQ2dac0k4cE9KcnV1MFVJeGJVQjBENUhGS21VcGpKOC1QNFlvSUJlYW1sZFY5WVpYMjdnam01NTlFX3lERUZPdV9samNyNFkwVUZHWVlneFZKZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "Hämophilie",
+          "related_drugs": [
+            {
+              "slug": "caplacizumabum",
+              "name": "Caplacizumabum",
+              "url": "/drugs/caplacizumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4b01f049435",
+      "title": "Grippe, Erkältung oder Corona? Diese Symptome machen den Unterschied",
+      "published": "2026-12-21T14:30:20+00:00",
+      "sources": [
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakNsejhJQVpSME9yYV9XRVBiSlM2UGk2d0o1TklSN3RUeVhmYnZiVThQSXNDLUUwLTJHdTVpX2RvdGFPUG9xM0dhZ0VnUzhDeXdGNWw4RUFPbHduY1c1UnFVeWQtUlp3enJPenFyM2RhRUs1V1RBNUE1M2FIdmR0c0NDRUhMTkI3VUp5S1F5YVMzclVaU3pkMGF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "Erkältung",
+          "related_drugs": [
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b71c896f2844",
+      "title": "Grippe, Erkältung oder Corona: Die Unterschiede",
+      "published": "2026-12-21T12:08:42+00:00",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGtMU29wa2VyU2g5RVg1ODJpdzdudVItZU1vNkp2Z3hSQTJ5eHBDQ0ZydV8wTmJqOGtXS0FLaVgyaFpFay1MRlhFUE9mY0tNZ29LSUhQaGdZNVJ3RHJvZ1VPVkdodFBJaVM1eXh6NnJJNVNTbnoyT1ctMmNDaFdybTdKbm1CX002RE9xNDA3VERBWGh2Ymc4?oc=5"
+        },
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdEtRZ1BTalotUzNqWkpoUnNZczI4YXhPaTNmTUsyT1pqSURmVElQN0RXNDdGNVRKNl9oeUh3MUdVdHoyTEdDbHBrRjRUX0ZFQ1cwc2xZRnZkZFVKc1lMQlNjVUZReXBrM0pWQ3dYS1hEMlJyVEViLTQ1RzQ1MGI0RDMtNml4WEFzdzdXUTRldlYyekJVVmpFQ1RZdG1fdDVMY1JYbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "Erkältung",
+          "related_drugs": [
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45baa28d73e2",
+      "title": "Reizmagen in der Praxis: So gelingt die Diagnostik - Ärzte Zeitung",
+      "published": "2026-12-21T08:18:00+00:00",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemFLdjZyVjlpWnRwNW41bHNQMUhvNnV6VFdmRFFxSmJaM1FkSnNkX0NWODJzOUxGQWRfN3VVSWRPcl9KYUJ6MG5TZEJBdnQzZ1VlZl9xelR6UmRMZ2otbktZaVY4NlpadC0zQlpFdm0ySFl1amh3bTZFc2hrT2tkdWp1NGhjMllKUVE1MHpKY3pncEVyNXpPcGJDMXVvcEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "Reizmagen",
+          "related_drugs": [
+            {
+              "slug": "biotinum",
+              "name": "Biotinum",
+              "url": "/drugs/biotinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0920103d1a32",
+      "title": "Erkältung an Weihnachten oder Silvester? Diese Vorbereitung kann Ihnen viel Stress ersparen",
+      "published": "2026-12-21T06:30:00+00:00",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVFppYTduWmpXRlVmTC1ad04tYko1T2YwU0JOYnl1c1Rxa084UXNsOHJJYVdhV0Z5X283Ni1iYzVYNVdESFEwS0xQUzU1ZUhHdDdtYnFNZ0pNQTJ6OVNqVXROV2NNcldwOENNZG5qMWRTenY4UWgwbVR5OHlGa19ldWRLNjJIU3c1TzFHSHBQR0k5NkwyRUgyaHF4Zm50Q2liQldhT1NNOXl1a3ZIbGQ0YU5zeU54dnpNTDdNZG5xQkQ4ZjZOeHRnRHNyTzd4cFdYSEswSTBNS3Y1SkNmVF9RS3h0MzZnQllNdE5rYmkzUXdaaGdqRjBBX1UxYm1IUzRpV0FyMUdROVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "Erkältung",
+          "related_drugs": [
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d5a0ffb27ba",
+      "title": "Thanh Binh ist entschlossen, den Drogenmissbrauch zu bekämpfen.",
+      "published": "2026-12-21T01:57:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yeWx2eWxST0I5dFFnbGZ3bHRMdlJ1VTA2Q3hEN01la3B2Q2R4LVRiRThuWFM3djRLMXFEeGxOM1BCaXhSN0RrMXdWQ0RUNXNWX2swVHJHanRfRjFZeFFCQUlaTFRVUFlab0VzWU0zOUpXdk1PdFk4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenmissbrauch",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac110fd7d3da",
+      "title": "Heute Morgen hat eine heftige Erkältung Hanoi heimgesucht, weshalb viele Vorschulkinder schulfrei hatten.",
+      "published": "2026-12-21T00:56:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSE9YNkJoQWtzckoxRFE0SGpEZnp3UEZjbVowd2t6Z2MydmVBRFprQ2JKN19EMGdTOUJoMVhYdEdIbWVIQlJTcmhqbXZXNTExU0c0VHZpOXl4Mk50YjFucjhBbFJ6MUI4azAtV2taZ29SemVITTBPS211Z3EtRUJJSVYwcUVWTkJfczdSQlZlVDVmZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "Erkältung",
+          "related_drugs": [
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "64f0dee91dee",
+      "title": "[Infografik] – Richtlinien zur Unterstützung der Behandlung von Drogenabhängigkeit gemäß Resolution 131 des Stadtrats",
+      "published": "2026-12-20T03:09:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM3UzSlk3Zkx6QTNHUTc1b0FpY2g5eU5RSUJFZUloMEdxdS1qaVV6dWlJLTM2UmZnZDBxeGg1RkRwT1dFR205LUNLVUdCcXBDVGZsWU1wRDhXWVFZNGRkd1lPdVZkX3NUZDFrMjN0MG42dlY3eDlLLTVpSkROaDJUek5SVGVWRW9kY0JpeEcwOWVHX1RiRUM1UlRFc3RTYnNjTnZGNG5VbnoxTHR0MEx0T2Jn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenabhängigkeit",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32e4fafb16ed",
+      "title": "Zink kann Erkältung auf drei Tage verkürzen – aber nur mit diesem Trick",
+      "published": "2026-12-19T19:01:00+00:00",
+      "sources": [
+        {
+          "name": "HNA",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR21NcFY0eE1BSllDYUlEdDRSQzNVWXFvcVE4OERVQWJrUjdQLTJhRVU4QUY5MkdIMmZ6TDNnZ0w0VkFiX1AzanRUbW8xUVc5ZEROMm5ORWJwaXpUc2VuMDdHekJadU9VWGtYandkUW1STkFuRFItaGowWXhxbFZGOU11ZGhobHdUOTE0b3dFNVNETXJuempjaDdXN3FBWlFsS3EtUF9PQjI1OU0zX2FfZHpaVmhaWnpPUDVERERwVmZoM0RDVFN6b3lnZVpIVkVMUWdSejFqWlhHZEkzVlVsS0l1WngwejUzQnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "Erkältung",
+          "related_drugs": [
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74629847aa0a",
+      "title": "Nghe An: Verbesserung der Effektivität der Behandlung von Drogenabhängigkeit und Unterstützung der Wiedereingliederung in die Gesellschaft.",
+      "published": "2026-12-18T13:14:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDM2czJrMFIwZ01mWXVJYVVhVkpZdFZpM2hVMTZmS1lhZzJSUHo0TTRhT01sNTc0bTVwbWtFNVBaSG1uaVRkVTY2NFllOGJHRk1paFREc2E3cjV4cnpZM25FMW0yQ0FxYkpDZFk5VERiVllFNFlIaVBrQ3RRVDEwNkY2MnA0S2ZMejN2YUtlUjB1MXRRSVVUMGV6RFFxcDNCbWNOci1QdDA3cVA2dklCaQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenabhängigkeit",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6fb8b8fcdd39",
+      "title": "Lehrer und Schüler des Internats an der Grenze in der Provinz Nghe An entwickeln kreative Lösungen zur Prävention und Bekämpfung von Drogenmissbrauch.",
+      "published": "2026-12-18T11:16:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN0s3a25qS2xyUXBQSXhTY0tzTFlPM01DeV83TlJmbDJsWkF6QzJsQk82bXJSS0xCVnp0aWdFODdJb0djODUwLTVXYTduaEdoQkp2UzFjckxnekprOE9HZGFMc3JTX3ozbmV0NjY4aWhHOVlVZmhiTWpuVXhRcmI4cTh2YzlZTHZrWnRiSnVRWjJGcmY2bzV1cFFSSmtyQU40b1Nyd3l0dkc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenmissbrauch",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7fe93425aa5b",
+      "title": "Die Polizei des Bezirks Ham Thang organisierte Drogentests und ermutigte die Expresslieferbetriebe in der Region zur Unterzeichnung von Verpflichtungserklärungen zur Prävention und Bekämpfung von Drogenmissbrauch.",
+      "published": "2026-12-18T10:56:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSzVSX1NQVkhqbU91R2FrQ24zaWtIRnJTZGpSdVhmTm9tMlU3amhkdHFkeXZjejRlUE1QZERNWFFrNDQ5UnNJeEZrQjlFbm9WeUxaUUVYMl9OODg1bEZrSVpfWUhJMEJDX3BJUjZrRkZqQUtIemVOQTMtdTdEc043LW1ienhMNDczQXg4ek5WWUJlTHFqM1ZnNmQ2OENUY2pQRFRPVkhydzRKcGdLVkxreElISURON1cxanpWUUVSUWZKQXR4VjYzUVFTa25iUlhOeVlsN3ZubDdCMXV1Qlprc3NyTDRYU1NIYnZXYXhlRVYwNXp1MXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenmissbrauch",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "976a55ad5657",
+      "title": "Die Polizei der Gemeinde Bảo Lâm 4 hat ein Sozialmanagement- und Unterstützungsteam für die Rehabilitation nach Drogenabhängigkeit eingesetzt und verstärkt ihre Bemühungen, Drogenabhängigen in ihren Familien und Gemeinden Beratung, Betreuung",
+      "published": "2026-12-18T09:58:18+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNTG5rWllMQmJJTUkycDNYVnY0alEzeFFQdjR6eEhOdTZYYVJwbWFsVWN2bVk4dDdyM2tLTDFidXZCNWZZajlFUFctR1B6bzJzd2FsaGFEODdpaG52d095TldBc0I1eHhVVS0zZjg5dTVsN2twTjBkams1WW5Tc3RJRXQ0YU5XZjBuaEZ5V2JfZ29Tb2p4Zm5ZYzV4WDVnQnhqN2hROHdRYmRLZ0ljVkN0QkctWU9qcVktQVNVV050dWhMcGRGV3UwNkhPaWt2dTAzYktmOVNWWXZhb1hqdFR2aWJsdFdyUk1qRUc3bk41YVM1ZXE4M0g3aU1VOU5OVDJweWJDTzNoTEpxbUpnNU5Edk1IdXFfWkJ4V3pYMW0yTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenabhängigkeit",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1fceecdba9c",
+      "title": "Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters",
+      "published": "2026-12-17T18:35:09+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "Ewing-Sarkom",
+          "related_drugs": [
+            {
+              "slug": "dasatinibum",
+              "name": "Dasatinibum",
+              "url": "/drugs/dasatinibum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "etoposidum",
+              "name": "Etoposidum",
+              "url": "/drugs/etoposidum/"
+            },
+            {
+              "slug": "venetoclaxum",
+              "name": "Venetoclaxum",
+              "url": "/drugs/venetoclaxum/"
+            },
+            {
+              "slug": "vinorelbinum",
+              "name": "Vinorelbinum",
+              "url": "/drugs/vinorelbinum/"
+            },
+            {
+              "slug": "zanubrutinibum",
+              "name": "Zanubrutinibum",
+              "url": "/drugs/zanubrutinibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08b162e84e2d",
+      "title": "Dong Thap: Verbesserung der Fähigkeit von Ärzten an der Basis, Drogenabhängigkeit zu erkennen.",
+      "published": "2026-12-17T12:22:35+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFhaSzVlSTZ6YWpCMVJNTVZacmxjc2ZWMHh3ak9jTi1PbjlrZ1NTckt2X2FXYWxyZ1dnZ0lfb3Y0SGd0WG1yZ2taTTU4VllDVGhfdkZZc0JjQl9HQ0NfV0gyUk9IVXJKOW94MExqX291N2QwdWtoYkh4OGp6TGJIeGpDUHZacWVDMjdlMlNXTl95S09aZGxWV1A4NGw0dDM4eGJlck1sYVdzLTVpdF9VSEsxTks?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenabhängigkeit",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b0e7a2a4103",
+      "title": "Ho-Chi-Minh-Stadt unterstützt Menschen, die sich von Drogenabhängigkeit erholen, mit beruflicher Ausbildung und Arbeitsvermittlung.",
+      "published": "2026-12-17T09:13:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa05WbUZBdkUyMzliQUh1Nm1oUHNCQVoxZTc5blo0NTBtYkZPd1M4cDVYa3M0ckRaektYejQ3eDc3aGlFVG8yUHVycWVOTW9hYU94WkNSbC1GUlk3RHhNWFo3YW1DOXpxTDNqNEl3a1BQelQ2R3dSSUtsMWxkVmdZVkI5WkdXN1BIMGY3Z0xzMVEzaXk3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenabhängigkeit",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5c2e835f86f",
+      "title": "Ho-Chi-Minh-Stadt: Schaffung von Möglichkeiten für Kredite, Berufsausbildung und Arbeitsvermittlung für Menschen, die sich von Drogenabhängigkeit erholen.",
+      "published": "2026-12-17T08:50:46+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSW1wMEM3OGZqNmJXN3pXOWc2dUdDNW9XWVJCNzdtclVFeHpmS2Z2XzItU1BNdUFQYzhzMEdiVzNuc1l2c3JlXzFTb2twdHpObHUwejNsWkhqRkYtb1hiY0N0NzBSQ1lwTWYxS0RjQV9XV01TaDJmSjF0ckdQSmJyQnFFZGd5amhwd2xtRVpGeW1rNDQ4ZFRwRmltTUhBTUN0WnQ4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenabhängigkeit",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6df035e4f21",
+      "title": "Mobiles Ecmo-Ärzteteam aus Münster rettet Dean Beyer (24) nach Darmverschluss das Leben - Die Glocke",
+      "published": "2026-12-14T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "Die Glocke",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYld5dEREVDZtVUZ1YURkVkI4WFZFeDlUcHItQ0tTX2RIY0lnMG1TYVFrUmpsaU14X0VYbFVkY3Rrb0pJMmNPOGd1LUNtN2xUclZJdlNBV2FsMWZIR2x1LXJUXzVqbl9UMExzWmVoWXN1UFd2bDlnNmFLdHFGeE51VkNqMktQWVlKYjJHWHN1V2R4cU1lVEZLeWNXdlA3RWN6dFN3VzJCMV9oS1FIcy1PWmdaVWwyLXQ5VVh2WkVQa3lBbG1fU1JZSE5Hemc2NTV3MEQtblQxa2dhQ0hmeEpYMF9FOHJ0OGlVQktfbEVtMTNOUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "Darmverschluss",
+          "related_drugs": [
+            {
+              "slug": "acetazolamidum",
+              "name": "Acetazolamidum",
+              "url": "/drugs/acetazolamidum/"
+            },
+            {
+              "slug": "serine",
+              "name": "Serine",
+              "url": "/drugs/serine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1fa6e31fa59",
+      "title": "Aufgrund zweier ungewöhnlicher Symptome ließ sich das Mädchen untersuchen und es wurde festgestellt, dass sie an Nierenkrebs erkrankt war.",
+      "published": "2026-12-21T03:37:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU9BYU52V1hZQ25OWlpCdmhxbXpLZ1BPY19sYXU3SldJR1laYXRrY3NXUFhOcjdTaWlVazZ2dVVsamg5ck1TNUpTbzlYVHQ3c1lOMFBDa0k3NjRzRVhVZm5tRndNbzhHUVlDOU1UUXdDcjBpTHFrSVFwZUZKNDNmRGlNQ3NFVHpqbkV4cg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "Nierenkrebs",
+          "related_drugs": [
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c69358ed2aa",
+      "title": "„Ich brach in Tränen aus, als bei meinem einjährigen Sohn Krebs diagnostiziert wurde, aber wenn ich zusammenbreche, wer wird sich dann um ihn kümmern?“",
+      "published": "2026-12-20T23:48:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3141044691bc",
+      "title": "Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht - mgo medizin",
+      "published": "2026-12-19T22:30:52+00:00",
+      "sources": [
+        {
+          "name": "mgo medizin",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vulvar neoplasm",
+          "keyword": "Vulvakarzinom",
+          "related_drugs": [
+            {
+              "slug": "calcipotriol",
+              "name": "Calcipotriol",
+              "url": "/drugs/calcipotriol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1a3880827e6",
+      "title": "Verdacht auf Vitamin-D-Mangel: Warum Sie schnell handeln sollten",
+      "published": "2026-12-16T08:05:00+00:00",
+      "sources": [
+        {
+          "name": "ZDFheute",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWkzaGtmcEw0RWRFaThkX29GbVQ1cEZjSUhmRkVlaHNvdlpkMDJrNWJVODV3Z09wQ0MtVGp2SFFhc2xlWFlOOC1TQmV4Qjh5MDNrN2c4UllYRTdLQTk0a3U5d2ZycnR5VExObEE2VWU2ZmNsSXl5ZVRDdEZFcXlJM1pLeE9XRFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "Vitamin-D-Mangel",
+          "related_drugs": [
+            {
+              "slug": "calcitriolum",
+              "name": "Calcitriolum",
+              "url": "/drugs/calcitriolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6fd752e73f1f",
+      "title": "Kostenloses Kinderimpfprogramm: Windpocken ab 2027 gratis - Wiener Bezirksblatt",
+      "published": "2026-12-15T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Wiener Bezirksblatt",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTVxR0NncjlRUTRlMEYteUJobzBjRlFlOXl4cndkcVotUndXQU9rVGxLb2FTN2lHRVFUZUlMZzRMY2FSaFVVM3I3RDEyVXpvdEpxeGtjUmFoOTJLVzB0V2xFaWpSTWxsTkoteGNNNXFCSU9GUHBwTzltR0xleEYwQmtFUURqSkJRaHRxTnY5QTVTSXhwNmN1VlJPMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "Windpocken",
+          "related_drugs": [
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07a90c4ea5fe",
+      "title": "Nach Krebs-Schock: Torsten Sträter ist \"durchtraumatisiert\"",
+      "published": "2026-12-20T15:48:00+00:00",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQzA0b25MdlUzbklxYXktSUFJZGF0MlN5S2laMkU5ZWFvaFlvbnFjM294WklJYUN0RXlZc0xwVU1iWFVYRWg3T3drNXl1Wi1qemlVVlEwOGFvSUpldnBBMHRraHB1SERBMjlONUpZVEthdjdDYlhnZVdaR21vTGxFbnZFTnFfQUQweTdWaWxBdWZZV3lQT09vcFlVcDg1YjdRSGd3V2Rlcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "81beaaff17c4",
+      "title": "So geht es Torsten Sträter ein Jahr nach Tumor-Schock: \"Bin durchtraumatisiert\"",
+      "published": "2026-12-20T15:20:02+00:00",
+      "sources": [
+        {
+          "name": "TAG24",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2tSSU5lQVVvRW9tZTRNQzg1RVZpM1B2aW5jNy1NMnhVTVl5aTVkZGNPYkNTMmxiNW1UUzhfeVNWY1RrVjFYck9GclVBUUdXaHk3QUtxeWJxdHJGVGpIcmRNV192ZVl6d0pKaWxIdWhwY1BIdEZDY3p5VDVHQjIyb2tuZXA4Q3RfbklZYW03TnJMUWFsaGh0X3ozbVpIMUdHaWtyaDFsdXFWcGRHSFF1TU5ZWEw4alVsT3RSRHk0NWtuR1ZpSXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5689dba71972",
+      "title": "Wie CAR-T-Zellen bei Krebs und Lupus helfen und welche Risiken bleiben",
+      "published": "2026-12-20T13:04:50+00:00",
+      "sources": [
+        {
+          "name": "RiffReporter",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVhsU25RLWtEZWgtXzdwX3JmdUFQaG9jUDVXRmdRZjhHMUdFbnRvUms0cFhXVFFlb0xGSGQxUDNWUkJ4REt6eFpfRXpGQ0oyZHpfVXU5UlYyRUtRRTcwUF9VdnlHWmZocEpmR0c5YWFSNkY0eGRxN19uaHJRMzdzRzJBdDAzN1hBZmEyME9DRlFfbUNRcmR3U0tvbUl3N2hoRVpZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0576abd9de6",
+      "title": "Markus Krebs und weitere Comedy-Stars bringen Ischgl zum Lachen",
+      "published": "2026-12-20T10:52:38+00:00",
+      "sources": [
+        {
+          "name": "LokalKlick",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSzlBZWpQbXZkamE0ckVFS2JMRl84TlJEMDVPd05yWVhyczJlVW1Ba2t6ZDBrWEs1QjktZ2J0dFIzMjNWTTNlWUtSZHlYU2F1RDl3NU9TSDZFZzZtbEJkemFlVVg3bjhVZndXb3hvb1pNQ0pJYzV1UVVhbWloakoyYks5VllFODZlaWNXeXRsTmpHWl9YSFd5bU15d3VhUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f475c422584",
+      "title": "Mit der üblichen Taktik kommen Sie nicht weiter: Das erwartet das Sternzeichen Krebs im Jahr 2027 - Augsburger Allgemeine",
+      "published": "2026-12-20T05:31:35+00:00",
+      "sources": [
+        {
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZlF5aGZNUmhubnFabHExWER3ZVBlYnBldFV1UVprYVU5bHhhWTdadEkwem5Yb1RYamVLRUNPekhKdlBQQklrTGFNVENEV2haMm43VlVkT3lKQURKMlZQZVd1aXlITnVNT3h5MUdmdTdieHY5bjRHRTJoQXRxUWVieFpOVnNRZkRVMnRvZ0czS3dFRm5ydnhpQlJCeDFKSnlheTNGN2plNFRkci1RbElENmJnUUtfRnBCZFF5d3B0NUlHd09yRmMyclhXd2I3UWxVTkdsRmJhdXE0Y1hzZE85N2FOdmR2RWpUQy0wMDE4LTFMQ3hzTy1ZcHh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d70680e9a79a",
+      "title": "Experten sagen, dass Magen-Darm-Krebs im Frühstadium vollständig heilbar ist.",
+      "published": "2026-12-20T03:56:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3I2eWlzVWNYeFR6ZlJtLWtWRXZrVktFV1lYdXl2ZVFEaVJSLUdHTDhBbWJ4TGgxRWZpS1N2a1AxdEo1UnZnLUF5U2N2MjdXdGRrNW9oRHlGTVNaMC1nX1A4clMxSUt6cjV2eE1iU0tBNTFJWWlFQWxuSGszWGlyMFdaU0ptTGl4OVVxMWdGUzViNmFzOW9xQWpLV2NMUU54elE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fe0e3aa7c799",
+      "title": "Steirerin (3) kämpft gegen Krebs: „Josie, du hast wieder einen Ball im Kopf“ - Kleine Zeitung",
+      "published": "2026-12-19T20:01:00+00:00",
+      "sources": [
+        {
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVnE5cFNGbHJHUllpUVloUDBhbExsQWszZEp6NmVGS1ZiR04zc25QMUpydlIweklBLThwMXR2Wmx1dlYyc2dyd2N0cHVTODlCTXdBamRCZXA3SEFuMlFqQ1hLZ2tpRlpOV3BjQWwtWTdFSkVtQ1RRRjZKVzRiUzlXYmdFQjB6N3g5QU0tWlg1VVdkWngxd0lUVDY2aFBWNFdwS004S1JDaFpxVEZnRWZKbHd4NGxRSXQt?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82c400d5c853",
+      "title": "Krebs hat sein Leben verändert: Was Johann Lafer dieses Weihnachten anders macht - Abendzeitung München",
+      "published": "2026-12-19T17:46:00+00:00",
+      "sources": [
+        {
+          "name": "Abendzeitung München",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDk2MllqLU4wTEJPXzJZU0paZTlYNmhHNEJDcXA0VEx6dmtOTDJGMFlvdjROZ3liYjhaSXlLNElreFVQNkdiQ0pjV1ZHVkdVdHRoSG0wSUdmZWpIU0ZmX3ZMaExBQ1JGS0NUVWxWTEEyTUJNQlJwZmJmdTVFcUN4cjhfVUp6THZGbUxITFpIZmlVNmxMUDhKelBnV2t4QzFRLWRuamJFREY1ZXRTUm1KdnFSdGhXYmE3Nkx5Y0h6c1B6MmxBREctSE9hellSTHZqYXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da0c50b39e92",
+      "title": "Johann Lafer: Krebs-Chemo raubt TV-Koch den Geschmackssinn",
+      "published": "2026-12-19T16:07:03+00:00",
+      "sources": [
+        {
+          "name": "RTL.de",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTjU4cV9LLUJoT1ZRTWxlYkozTHBYZGNHTVQ3aVh2TVpIaEQtV1lUdU5jSU5rcThtcVJJR0Q0ZHQ3QW03dm81U1JkYm53LThPUEtYV0VQQ0U3Rk9sVFN1N2dMYVFDREVrZER2RFNuS212REpfVHFpUmZpckpkbjIySDVMTEtqZmRobkNvX3lVdl92cUN3aGw4ZGdKYjNmaUx6bEVPLTl4YnI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e85d8f698aab",
+      "title": "Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben",
+      "published": "2026-12-18T15:31:23+00:00",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRjRpR1llbmNNU040QWpRTXBoMjg5aXo0UGR1QXg1SndnNFFaU01raDc4cW5LeldBOHRnVzhUMlVXdXg0VlVVR01aajhpaUZFeFFyb1VWVnhZbnpHNWRfX0h0SlNFV0x0akpaNHdvT2taMXNOQ3lrYnkwSndPcHM4V1ZjOGFYWHJteXJfZmlVdGFlNnpRX3VpVHNRVGh1Y0hJbkM0LQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f173cef3bc2e",
+      "title": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten",
+      "published": "2026-12-16T09:12:00+00:00",
+      "sources": [
+        {
+          "name": "Geo.de",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "da0334cc3264",
+      "title": "Krampfadern, schwere und geschwollene Beine - was hilft wirklich? - AMEOS Gruppe",
+      "published": "2026-12-15T19:49:20+00:00",
+      "sources": [
+        {
+          "name": "AMEOS Gruppe",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21FRW9xRWY2bE1KenVueVNaS1JOMXowM3FLSlZyU0l1T3V2dVJaQkpVRklQY2xSMWkzcGxhckJDTGpHLXc3Tl9paGZFejczQWctdGMwZS1vZFlMZEVYb2VUQzBzRDh5cWp5czd1ZV9pc1NzUUplQ0ZuSGNSaDl2ODJuX1pMSE12ZEdab0tPUDdkdmp5ZW5qTm9pR0cwLUxjOEJYZmVwVDFQbWhBd2h6WjRENXkyQ0VRYzVPcVpmdlVlc1JJMXpQQTdKUmE0Rkt3cUtzalVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "varicose disease",
+          "keyword": "Krampfadern",
+          "related_drugs": [
+            {
+              "slug": "etelcalcetidum",
+              "name": "Etelcalcetidum",
+              "url": "/drugs/etelcalcetidum/"
+            },
+            {
+              "slug": "teprotumumabum",
+              "name": "Teprotumumabum",
+              "url": "/drugs/teprotumumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10524540051a",
+      "title": "Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt - Kronen Zeitung",
+      "published": "2026-12-15T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "Lewy-Body-Demenz",
+          "related_drugs": [
+            {
+              "slug": "entacaponum",
+              "name": "Entacaponum",
+              "url": "/drugs/entacaponum/"
+            },
+            {
+              "slug": "tolcaponum",
+              "name": "Tolcaponum",
+              "url": "/drugs/tolcaponum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb866d2ba236",
+      "title": "Nghe An errichtet einen „Schutzschild“ gegen Drogenmissbrauch an Schulen.",
+      "published": "2026-12-18T02:18:43+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUkVpSWZGblRTTUdoS2RIam02VEgtTjZvbEd0S3hpMWNYamxhcElEZVIxeEZXUEZ3b1l4bWw2cXVKV1NXb0J3cmNJdkRoaGZEMlNLamlLU0IzVm5pQlQtcEJJX3hDTjFqY2czaUx2Wm1rcFBBbzBscDd2RWY5Z1VTSFNlcmRnekJSdms4Mm0zWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenmissbrauch",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c42cd1eb2cb",
+      "title": "Akute Pankreatitis durch Gallensteine ​​verursacht; zusätzliche Eierstockzyste bei jungem Mädchen entdeckt.",
+      "published": "2026-12-14T08:02:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeDgwZF94S2I1cTNST0lCdGRWYTFuSGZabjFGRTFtbkZWRTJLY1puMEZmTDBMVk1TMzUtMmx1ZXNHQkVPb0UwUVVHVTlzWWVCdGF5YU5XczRfMHpRMVBOX0JfMVE1SGY1SU9WMUpoUzR0TExMOVFuZlBUVWlrWnFhT0RlWWhGRnEyMnEwLWwyTndJLWozVTlKNDFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "Pankreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumabum",
+              "name": "Lanadelumabum",
+              "url": "/drugs/lanadelumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e5f2098a9383",
+      "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft",
+      "published": "2026-12-16T19:25:10+00:00",
+      "sources": [
+        {
+          "name": "Tages-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5pSWtzNVlRVGY1UGxUT21IOXJTRjJ2Ny12RnZDY1RESXBEdFJTa1BZSlhUQnNhSmFNVEVOXzktT1ltRmo1aGdRYzdocHUwSldRTmxuOVdPUENkZHFLQXJxX0w1N0N5X1ZjbTVhX1B4NGZkSTRWM1c5dnktUzVQWjJNNmw0X0RPMldZZms5QVNkMXR3ZXh3Y1k4Ykl1ZDB1eGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "irritable bowel syndrome",
+          "keyword": "Reizdarm",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            },
+            {
+              "slug": "tropicamidum",
+              "name": "Tropicamidum",
+              "url": "/drugs/tropicamidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ddf88b9b00b",
+      "title": "Mit Messer an Neuköllner Bushaltestelle auf Fremden eingestochen Angreifer leidet unter Schizophrenie – Gericht weist ihn in forensische Psychiatrie ein",
+      "published": "2026-12-14T14:03:07+00:00",
+      "sources": [
+        {
+          "name": "Tagesspiegel",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQjJ3bjR3SThXTW93ek44X1hXd3VPRktFN2ZORzhydGRhWUwtOS13OTVjVkxNbW51ZGNzOVFzNGU5Szc1WjVOQlBQdEU0dUs5ZHZkczNBN3ZPbVFyc2hnUnMyczdNbTVtUnBMSXMxSVlpZGREV0Q3MDlxc09tZllTWnZwTUMzdUxoR21TTlJqUnRoQVdkbzNqRnVaR0ZfRThnLXZpQ0VqR1BaMDM0QzVzSG1jRkpaS19TYW5SQ21Lamw2QzVrU0RnSTdTY0h0QTM1LVVjekVWeHozd2EyS2hjRlctcmhtQ04tVXFKM0x0SXI1bTBnM0pjRTlNWjZiRGQ4TW03VDFmaUhFQWZPclluNFVxYXRhTmVGWDhKb2Y3Vy1YNDJZTnZr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptinum",
+              "name": "Bromocriptinum",
+              "url": "/drugs/bromocriptinum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a0a37d80f29b",
       "title": "Hirnblutung, Koma – Ski-Star hat über Rückkehr auf Sturz-Piste entschieden",
@@ -590,31 +3035,6 @@
       ]
     },
     {
-      "id": "ab5aba8c04b7",
-      "title": "Metagenomi Therapeutics, Inc. präsentiert neue präklinische Daten zur Unterstützung der klinischen Entwicklung von MGX-001 als potenzielle einmalige Therapie für Hämophilie A - MarketScreener Schweiz",
-      "published": "2026-12-14T22:20:26+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Schweiz",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZXNmWm1BcEZXQ1JfN2dzRFp0amxELTJ1YW9DdWExMkZrbHlnUzJWTU5MZy1Ua0RTNHhmcFh6N1k0a2FCNjdkV0tFYzBsSjRhenFWb2FQRGdSOUo4ZG5Ub2NZRVRMTmpiQ0pZQVg5MURGeFVUWWVTSTRfcjcxZHlSU3U2b3A0a3Q3ZnJiZU1ScUNLYlI1alYySFRKLWhIWVlNczE3aW9vVDhlQ2dac0k4cE9KcnV1MFVJeGJVQjBENUhGS21VcGpKOC1QNFlvSUJlYW1sZFY5WVpYMjdnam01NTlFX3lERUZPdV9samNyNFkwVUZHWVlneFZKZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hemophilia",
-          "keyword": "Hämophilie",
-          "related_drugs": [
-            {
-              "slug": "caplacizumabum",
-              "name": "Caplacizumabum",
-              "url": "/drugs/caplacizumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b93154395115",
       "title": "Metagenomi präsentiert präklinische Daten zu Hämophilie-A-Kandidat MGX-001 auf ASH-Tagung",
       "published": "2026-12-14T21:15:00+00:00",
@@ -785,61 +3205,6 @@
       ]
     },
     {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T11:48:55+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "641ec3039159",
       "title": "Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“",
       "published": "2026-12-17T20:20:00+00:00",
@@ -949,81 +3314,6 @@
               "slug": "micafunginum",
               "name": "Micafunginum",
               "url": "/drugs/micafunginum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c38cb70b674d",
-      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
-      "published": "2026-12-16T07:07:04+00:00",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprostum",
-              "name": "Travoprostum",
-              "url": "/drugs/travoprostum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3141044691bc",
-      "title": "Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht - mgo medizin",
-      "published": "2026-12-17T13:41:09+00:00",
-      "sources": [
-        {
-          "name": "mgo medizin",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vulvar neoplasm",
-          "keyword": "Vulvakarzinom",
-          "related_drugs": [
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b1a3880827e6",
-      "title": "Verdacht auf Vitamin-D-Mangel: Warum Sie schnell handeln sollten",
-      "published": "2026-12-16T08:05:00+00:00",
-      "sources": [
-        {
-          "name": "ZDFheute",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWkzaGtmcEw0RWRFaThkX29GbVQ1cEZjSUhmRkVlaHNvdlpkMDJrNWJVODV3Z09wQ0MtVGp2SFFhc2xlWFlOOC1TQmV4Qjh5MDNrN2c4UllYRTdLQTk0a3U5d2ZycnR5VExObEE2VWU2ZmNsSXl5ZVRDdEZFcXlJM1pLeE9XRFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obsolete vitamin d deficiency",
-          "keyword": "Vitamin-D-Mangel",
-          "related_drugs": [
-            {
-              "slug": "calcitriolum",
-              "name": "Calcitriolum",
-              "url": "/drugs/calcitriolum/"
             }
           ]
         }
@@ -1439,96 +3729,6 @@
               "slug": "acetazolamidum",
               "name": "Acetazolamidum",
               "url": "/drugs/acetazolamidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9b9afd7d8c86",
-      "title": "Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.",
-      "published": "2026-12-16T03:57:44+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Karzinom",
-          "related_drugs": [
-            {
-              "slug": "bendamustinum",
-              "name": "Bendamustinum",
-              "url": "/drugs/bendamustinum/"
-            },
-            {
-              "slug": "cytarabinum",
-              "name": "Cytarabinum",
-              "url": "/drugs/cytarabinum/"
-            },
-            {
-              "slug": "docetaxelum",
-              "name": "Docetaxelum",
-              "url": "/drugs/docetaxelum/"
-            },
-            {
-              "slug": "everolimusum",
-              "name": "Everolimusum",
-              "url": "/drugs/everolimusum/"
-            },
-            {
-              "slug": "idelalisibum",
-              "name": "Idelalisibum",
-              "url": "/drugs/idelalisibum/"
-            },
-            {
-              "slug": "lenalidomidum",
-              "name": "Lenalidomidum",
-              "url": "/drugs/lenalidomidum/"
-            },
-            {
-              "slug": "lenvatinibum",
-              "name": "Lenvatinibum",
-              "url": "/drugs/lenvatinibum/"
-            },
-            {
-              "slug": "ofatumumabum",
-              "name": "Ofatumumabum",
-              "url": "/drugs/ofatumumabum/"
-            },
-            {
-              "slug": "oxaliplatinum",
-              "name": "Oxaliplatinum",
-              "url": "/drugs/oxaliplatinum/"
-            },
-            {
-              "slug": "panobinostatum",
-              "name": "Panobinostatum",
-              "url": "/drugs/panobinostatum/"
-            },
-            {
-              "slug": "pazopanibum",
-              "name": "Pazopanibum",
-              "url": "/drugs/pazopanibum/"
-            },
-            {
-              "slug": "regorafenibum",
-              "name": "Regorafenibum",
-              "url": "/drugs/regorafenibum/"
-            },
-            {
-              "slug": "sunitinibum",
-              "name": "Sunitinibum",
-              "url": "/drugs/sunitinibum/"
-            },
-            {
-              "slug": "vandetanibum",
-              "name": "Vandetanibum",
-              "url": "/drugs/vandetanibum/"
             }
           ]
         }
@@ -2195,111 +4395,6 @@
       ]
     },
     {
-      "id": "5fa0f73f7031",
-      "title": "Sechs Tipps gegen Müdigkeit und Schlafstörungen in der Weihnachtszeit - Gazeta Express",
-      "published": "2026-12-17T19:26:00+00:00",
-      "sources": [
-        {
-          "name": "Gazeta Express",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZExpcFJCd2VSN2V2b0NFUVl4c1BzZHRtWXJpemJfTTBkd0c5NzZSdTF4TXFXeE83RUpKb0dUaUJQSHFGLUlYaWVvdnNicXlFX2lLWV9BcWVJV2xHckNLb0Fkc2NpckplWERiWXUzcVJGWXJKMzNmR0dELTNYbzctVnByQmU4d2w0MHc3MWFWT3V6aFFUbXRZaVZRQ2ZTRVRzNm13ZGhjdkhpVkxqOTBlVXM2SWlaVUFrU1pjM1BjZ1lIeGc0UkU2bg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "Schlafstörungen",
-          "related_drugs": [
-            {
-              "slug": "alprazolamum",
-              "name": "Alprazolamum",
-              "url": "/drugs/alprazolamum/"
-            },
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "clothiapine",
-              "name": "Clothiapine",
-              "url": "/drugs/clothiapine/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "midazolamum",
-              "name": "Midazolamum",
-              "url": "/drugs/midazolamum/"
-            },
-            {
-              "slug": "modafinilum",
-              "name": "Modafinilum",
-              "url": "/drugs/modafinilum/"
-            },
-            {
-              "slug": "oxazepamum",
-              "name": "Oxazepamum",
-              "url": "/drugs/oxazepamum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4fbcc1e315d2",
-      "title": "Die Schizophrenie des Interventionisten Howard Lutnick",
-      "published": "2026-12-17T17:15:00+00:00",
-      "sources": [
-        {
-          "name": "Börsen-Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "Schizophrenie",
-          "related_drugs": [
-            {
-              "slug": "bromocriptinum",
-              "name": "Bromocriptinum",
-              "url": "/drugs/bromocriptinum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6259d6541cae",
       "title": "Schlafstörungen bei anhaltenden verletzungsbedingten Schmerzen - Biermann Medizin",
       "published": "2026-12-17T13:01:31+00:00",
@@ -2307,136 +4402,6 @@
         {
           "name": "Biermann Medizin",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGFGbXk4OWJ5d3M4eEFIRDcxZm4wc1RpWUZWYUc3al9qa2dYRG14SGYyakIydmhUSDNTRXp6YWdqdkl1NmwwVXczX0cxV0RlSWVHdFdBdjMyLUg1UzZHR0FVNnBSSTlEcE94T19rQVcybEZXbTc4eUk0aUVoNEtueVN1MDhQb2hzSkRONGExY0hsU1RLYnZr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "Schlafstörungen",
-          "related_drugs": [
-            {
-              "slug": "alprazolamum",
-              "name": "Alprazolamum",
-              "url": "/drugs/alprazolamum/"
-            },
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "clothiapine",
-              "name": "Clothiapine",
-              "url": "/drugs/clothiapine/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "midazolamum",
-              "name": "Midazolamum",
-              "url": "/drugs/midazolamum/"
-            },
-            {
-              "slug": "modafinilum",
-              "name": "Modafinilum",
-              "url": "/drugs/modafinilum/"
-            },
-            {
-              "slug": "oxazepamum",
-              "name": "Oxazepamum",
-              "url": "/drugs/oxazepamum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a87ef40b45da",
-      "title": "Schlafstörungen - Quälende Nächte: Wenn Schlaf zur Belastung wird - Kronen Zeitung",
-      "published": "2026-12-17T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WZnhOMnFJQmtCWDFCSGFiOE1MclFoQ3N1OTh0WFdhT3MyM1RFdVMzb3FScVJxT2hhVWd6b0FTNW5HZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "Schlafstörungen",
-          "related_drugs": [
-            {
-              "slug": "alprazolamum",
-              "name": "Alprazolamum",
-              "url": "/drugs/alprazolamum/"
-            },
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "clothiapine",
-              "name": "Clothiapine",
-              "url": "/drugs/clothiapine/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "midazolamum",
-              "name": "Midazolamum",
-              "url": "/drugs/midazolamum/"
-            },
-            {
-              "slug": "modafinilum",
-              "name": "Modafinilum",
-              "url": "/drugs/modafinilum/"
-            },
-            {
-              "slug": "oxazepamum",
-              "name": "Oxazepamum",
-              "url": "/drugs/oxazepamum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fffdf9f039ee",
-      "title": "Schlafgesundheit - Fast 40 Prozent der Menschen in der zweiten Lebenshälfte berichten von Schlafstörungen",
-      "published": "2026-12-17T06:11:10+00:00",
-      "sources": [
-        {
-          "name": "Deutschlandfunk",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnZ1WlNRenlyS3hqOTJTY212S2tJR2RjdmJTNDNtZjNVNlpZd2dZRk45MXdDeVBvTW9SZEVzWkZDM1JaQUp1Q09NeVlqRVB2MC1VZ1YzZUZjWklyeUZxWm9XdDFWVFh3MnZ4U0FIMmtfYnRUdmZsMHpTNVNxNnBUV01XUmZTRkgzSDZ0a1ZmWU94NXhBYVJuYUN2eEJwMnlBNXl6TU5WR2dRLVF6MHR0eV9mQ2w1LUVsSWdCdTVKYTJLelBXUWx3?oc=5"
         }
       ],
       "keywords": [
@@ -2579,46 +4544,6 @@
               "slug": "natalizumabum",
               "name": "Natalizumabum",
               "url": "/drugs/natalizumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0ddf88b9b00b",
-      "title": "Mit Messer an Neuköllner Bushaltestelle auf Fremden eingestochen Angreifer leidet unter Schizophrenie – Gericht weist ihn in forensische Psychiatrie ein",
-      "published": "2026-12-14T14:03:07+00:00",
-      "sources": [
-        {
-          "name": "Tagesspiegel",
-          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPQjJ3bjR3SThXTW93ek44X1hXd3VPRktFN2ZORzhydGRhWUwtOS13OTVjVkxNbW51ZGNzOVFzNGU5Szc1WjVOQlBQdEU0dUs5ZHZkczNBN3ZPbVFyc2hnUnMyczdNbTVtUnBMSXMxSVlpZGREV0Q3MDlxc09tZllTWnZwTUMzdUxoR21TTlJqUnRoQVdkbzNqRnVaR0ZfRThnLXZpQ0VqR1BaMDM0QzVzSG1jRkpaS19TYW5SQ21Lamw2QzVrU0RnSTdTY0h0QTM1LVVjekVWeHozd2EyS2hjRlctcmhtQ04tVXFKM0x0SXI1bTBnM0pjRTlNWjZiRGQ4TW03VDFmaUhFQWZPclluNFVxYXRhTmVGWDhKb2Y3Vy1YNDJZTnZr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "Schizophrenie",
-          "related_drugs": [
-            {
-              "slug": "bromocriptinum",
-              "name": "Bromocriptinum",
-              "url": "/drugs/bromocriptinum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
             }
           ]
         }
@@ -3269,133 +5194,6 @@
               "slug": "famciclovirum",
               "name": "Famciclovirum",
               "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c1fceecdba9c",
-      "title": "Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters",
-      "published": "2026-12-17T18:35:09+00:00",
-      "sources": [
-        {
-          "name": "Cancer Fighters",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "bendamustinum",
-              "name": "Bendamustinum",
-              "url": "/drugs/bendamustinum/"
-            },
-            {
-              "slug": "cytarabinum",
-              "name": "Cytarabinum",
-              "url": "/drugs/cytarabinum/"
-            },
-            {
-              "slug": "docetaxelum",
-              "name": "Docetaxelum",
-              "url": "/drugs/docetaxelum/"
-            },
-            {
-              "slug": "everolimusum",
-              "name": "Everolimusum",
-              "url": "/drugs/everolimusum/"
-            },
-            {
-              "slug": "idelalisibum",
-              "name": "Idelalisibum",
-              "url": "/drugs/idelalisibum/"
-            },
-            {
-              "slug": "lenalidomidum",
-              "name": "Lenalidomidum",
-              "url": "/drugs/lenalidomidum/"
-            },
-            {
-              "slug": "lenvatinibum",
-              "name": "Lenvatinibum",
-              "url": "/drugs/lenvatinibum/"
-            },
-            {
-              "slug": "ofatumumabum",
-              "name": "Ofatumumabum",
-              "url": "/drugs/ofatumumabum/"
-            },
-            {
-              "slug": "oxaliplatinum",
-              "name": "Oxaliplatinum",
-              "url": "/drugs/oxaliplatinum/"
-            },
-            {
-              "slug": "panobinostatum",
-              "name": "Panobinostatum",
-              "url": "/drugs/panobinostatum/"
-            },
-            {
-              "slug": "pazopanibum",
-              "name": "Pazopanibum",
-              "url": "/drugs/pazopanibum/"
-            },
-            {
-              "slug": "regorafenibum",
-              "name": "Regorafenibum",
-              "url": "/drugs/regorafenibum/"
-            },
-            {
-              "slug": "sunitinibum",
-              "name": "Sunitinibum",
-              "url": "/drugs/sunitinibum/"
-            },
-            {
-              "slug": "vandetanibum",
-              "name": "Vandetanibum",
-              "url": "/drugs/vandetanibum/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "ewing sarcoma",
-          "keyword": "Ewing-Sarkom",
-          "related_drugs": [
-            {
-              "slug": "dasatinibum",
-              "name": "Dasatinibum",
-              "url": "/drugs/dasatinibum/"
-            },
-            {
-              "slug": "docetaxelum",
-              "name": "Docetaxelum",
-              "url": "/drugs/docetaxelum/"
-            },
-            {
-              "slug": "etoposidum",
-              "name": "Etoposidum",
-              "url": "/drugs/etoposidum/"
-            },
-            {
-              "slug": "venetoclaxum",
-              "name": "Venetoclaxum",
-              "url": "/drugs/venetoclaxum/"
-            },
-            {
-              "slug": "vinorelbinum",
-              "name": "Vinorelbinum",
-              "url": "/drugs/vinorelbinum/"
-            },
-            {
-              "slug": "zanubrutinibum",
-              "name": "Zanubrutinibum",
-              "url": "/drugs/zanubrutinibum/"
             }
           ]
         }
@@ -4662,25 +6460,6 @@
       ]
     },
     {
-      "id": "d6df0731939d",
-      "title": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten",
-      "published": "2026-12-16T09:12:00+00:00",
-      "sources": [
-        {
-          "name": "geo.de",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVElKdjlxSEZ0LThtTjFCVTlGdzg0ZFNFOElVUVdJWXM1SnFLc2p5UEh2OGlPQnd6VF9qQXg1OW5JMmFqLWFkYVVBckc0LVFlczcyNF9xM3FDai1ZMVNQUHREVTVIWWtkVlEtclNGb1Q3TVVyWHVTaFFpTVhITFd0bTlveGFLTTNDbi1PMkd6V1A5ZUNLeGRnck0tWDVnMnJlSXBkUEtLRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "58db53ef2511",
       "title": "Long Covid und ME/ CFS: AKH-Ambulanz setzt auf Antidepressiva und Ketamin - AD HOC NEWS",
       "published": "2026-12-16T06:18:35+00:00",
@@ -4705,72 +6484,6 @@
               "slug": "famciclovirum",
               "name": "Famciclovirum",
               "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "da0334cc3264",
-      "title": "Krampfadern, schwere und geschwollene Beine - was hilft wirklich? - AMEOS Gruppe",
-      "published": "2026-12-15T19:49:20+00:00",
-      "sources": [
-        {
-          "name": "AMEOS Gruppe",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21FRW9xRWY2bE1KenVueVNaS1JOMXowM3FLSlZyU0l1T3V2dVJaQkpVRklQY2xSMWkzcGxhckJDTGpHLXc3Tl9paGZFejczQWctdGMwZS1vZFlMZEVYb2VUQzBzRDh5cWp5czd1ZV9pc1NzUUplQ0ZuSGNSaDl2ODJuX1pMSE12ZEdab0tPUDdkdmp5ZW5qTm9pR0cwLUxjOEJYZmVwVDFQbWhBd2h6WjRENXkyQ0VRYzVPcVpmdlVlc1JJMXpQQTdKUmE0Rkt3cUtzalVn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "varicose disease",
-          "keyword": "Krampfadern",
-          "related_drugs": [
-            {
-              "slug": "etelcalcetidum",
-              "name": "Etelcalcetidum",
-              "url": "/drugs/etelcalcetidum/"
-            },
-            {
-              "slug": "teprotumumabum",
-              "name": "Teprotumumabum",
-              "url": "/drugs/teprotumumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "10524540051a",
-      "title": "Wie Patrick Stewart - Lewy-Body-Demenz: Häufig, aber oft verkannt - Kronen Zeitung",
-      "published": "2026-12-15T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzYWROS0d3UmVCMDJBMnRtRjJscFJ2QkpnSkF0TEk0MXFubTVUbVQ1TkF3QmwwblluMUg0LTBaNmdFdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "lewy body dementia",
-          "keyword": "Lewy-Body-Demenz",
-          "related_drugs": [
-            {
-              "slug": "entacaponum",
-              "name": "Entacaponum",
-              "url": "/drugs/entacaponum/"
-            },
-            {
-              "slug": "tolcaponum",
-              "name": "Tolcaponum",
-              "url": "/drugs/tolcaponum/"
             }
           ]
         }
@@ -5599,36 +7312,6 @@
       ]
     },
     {
-      "id": "f6df035e4f21",
-      "title": "Mobiles Ecmo-Ärzteteam aus Münster rettet Dean Beyer (24) nach Darmverschluss das Leben - Die Glocke",
-      "published": "2026-12-14T18:30:00+00:00",
-      "sources": [
-        {
-          "name": "Die Glocke",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYld5dEREVDZtVUZ1YURkVkI4WFZFeDlUcHItQ0tTX2RIY0lnMG1TYVFrUmpsaU14X0VYbFVkY3Rrb0pJMmNPOGd1LUNtN2xUclZJdlNBV2FsMWZIR2x1LXJUXzVqbl9UMExzWmVoWXN1UFd2bDlnNmFLdHFGeE51VkNqMktQWVlKYjJHWHN1V2R4cU1lVEZLeWNXdlA3RWN6dFN3VzJCMV9oS1FIcy1PWmdaVWwyLXQ5VVh2WkVQa3lBbG1fU1JZSE5Hemc2NTV3MEQtblQxa2dhQ0hmeEpYMF9FOHJ0OGlVQktfbEVtMTNOUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "Darmverschluss",
-          "related_drugs": [
-            {
-              "slug": "acetazolamidum",
-              "name": "Acetazolamidum",
-              "url": "/drugs/acetazolamidum/"
-            },
-            {
-              "slug": "serine",
-              "name": "Serine",
-              "url": "/drugs/serine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "fc9552669c70",
       "title": "Jakob Dusek kämpft sich trotz Erkältung auf Weltcup-Rang vier - NÖN.at - Niederösterreichische Nachrichten",
       "published": "2026-12-14T13:00:00+00:00",
@@ -5673,31 +7356,6 @@
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9c42cd1eb2cb",
-      "title": "Akute Pankreatitis durch Gallensteine ​​verursacht; zusätzliche Eierstockzyste bei jungem Mädchen entdeckt.",
-      "published": "2026-12-14T08:02:30+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeDgwZF94S2I1cTNST0lCdGRWYTFuSGZabjFGRTFtbkZWRTJLY1puMEZmTDBMVk1TMzUtMmx1ZXNHQkVPb0UwUVVHVTlzWWVCdGF5YU5XczRfMHpRMVBOX0JfMVE1SGY1SU9WMUpoUzR0TExMOVFuZlBUVWlrWnFhT0RlWWhGRnEyMnEwLWwyTndJLWozVTlKNDFR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "Pankreatitis",
-          "related_drugs": [
-            {
-              "slug": "lanadelumabum",
-              "name": "Lanadelumabum",
-              "url": "/drugs/lanadelumabum/"
             }
           ]
         }

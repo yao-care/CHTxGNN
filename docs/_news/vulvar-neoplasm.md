@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vulvakarzinom (vulvar neoplasm). 4 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/vulvar-neoplasm/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Vulvakarzinom (vulvar neoplasm)
@@ -34,7 +34,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Vulvakarzinom“ 
 
 ### [Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht - mgo medizin](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5)
 
-2026-12-17
+2026-12-19
 
 Quelle: [mgo medizin](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5)
 

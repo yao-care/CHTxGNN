@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sulthiame. 10 vorhergesagte Indikationen."
 permalink: /news/sulthiame/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Nachrichten zu Sulthiame
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sulthiame?">
-<strong>Sulthiame</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sulthiame</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sulthiame mit den 
 <p><a href="{{ '/drugs/sulthiame/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
 
 ### [Dysautonomie: Die unsichtbare Krankheit, von der Millionen Menschen weltweit betroffen sind - Stars Insider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOXzlHWm9ZZXZlTldGeS01ZTFRVHljWWFMZlNwRGRSbjdjeUNPbVpEbkI0NVdyU1N2TTJWVlBWUkVZdVZxLWJmdnlwWWp4TWk5NTRxZHY5cFlnTURMdWVBQ3NOVjE2bDFITUxjZnVxWUtxRUlJUUFsc2xaWFB2UmxMaDBjTXVVUGV0UFVEWkMxeEs4RnBTaVRQWVoxdE1XbnJZRUkycWtPQWFrSU1hTlJKbXR2Yl82TVNYSEgwUjVabU9wczdUZ0pQWWkwaW5OdVNZeHd2M0Nn?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sulthiame mit den 
 <span class="news-basis">Bezug: “Dysautonomie” → vorhergesagte Indikation „autonomic nervous system disease“ (L5)</span>
 
 Quelle: [Stars Insider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOXzlHWm9ZZXZlTldGeS01ZTFRVHljWWFMZlNwRGRSbjdjeUNPbVpEbkI0NVdyU1N2TTJWVlBWUkVZdVZxLWJmdnlwWWp4TWk5NTRxZHY5cFlnTURMdWVBQ3NOVjE2bDFITUxjZnVxWUtxRUlJUUFsc2xaWFB2UmxMaDBjTXVVUGV0UFVEWkMxeEs4RnBTaVRQWVoxdE1XbnJZRUkycWtPQWFrSU1hTlJKbXR2Yl82TVNYSEgwUjVabU9wczdUZ0pQWWkwaW5OdVNZeHd2M0Nn?oc=5)
+
+---
+
+### [Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5pSWtzNVlRVGY1UGxUT21IOXJTRjJ2Ny12RnZDY1RESXBEdFJTa1BZSlhUQnNhSmFNVEVOXzktT1ltRmo1aGdRYzdocHUwSldRTmxuOVdPUENkZHFLQXJxX0w1N0N5X1ZjbTVhX1B4NGZkSTRWM1c5dnktUzVQWjJNNmw0X0RPMldZZms5QVNkMXR3ZXh3Y1k4Ykl1ZDB1eGc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Reizdarm</span>
+
+<span class="news-basis">Bezug: “Reizdarm” → vorhergesagte Indikation „irritable bowel syndrome“ (L5)</span>
+
+Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5pSWtzNVlRVGY1UGxUT21IOXJTRjJ2Ny12RnZDY1RESXBEdFJTa1BZSlhUQnNhSmFNVEVOXzktT1ltRmo1aGdRYzdocHUwSldRTmxuOVdPUENkZHFLQXJxX0w1N0N5X1ZjbTVhX1B4NGZkSTRWM1c5dnktUzVQWjJNNmw0X0RPMldZZms5QVNkMXR3ZXh3Y1k4Ykl1ZDB1eGc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Acetazolamidum. 10 vorhergesagte Indikationen."
 permalink: /news/acetazolamidum/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Acetazolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Acetazolamidum?">
-<strong>Acetazolamidum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Acetazolamidum</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <p><a href="{{ '/drugs/acetazolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (10)
 
 ### [Echte Storys, die jeder nahe gehen: "Hallo Grüner Star"](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <span class="news-basis">Bezug: “Grüner Star” → ursprüngliche Indikation</span>
 
 Quelle: [Horizont](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
+
+---
+
+### [HAYA Therapeutics schließt Teil 1 der Phase-1-Studie mit HTX-001 mit günstigem Sicherheitsprofil ab und verabreicht dem ersten Patienten mit nicht-obstruktiver hypertropher Kardiomyopathie (nHCM) die erste Dosis - Yahoo! Finanzen Deutschland](https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0N4Z2p1Ynp1S0I1UGlTODdHdHh5U3Y1YzhMdmRjV2lKSDVlbHhLS2xXYzFUeEE4N08wZW4tc0o4NFNNR3VSYUNxcFk3ODJoUFRwTkFMMFBDT1ZpWVp6cVNpaU5zcFJLeEZjLXNEUG5xTF9YWkNneW1aVklVTUFEZHRBTlNmMTVKSzJVbGZSOXFjMnhnek90Wk5n?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Kardiomyopathie</span>
+
+<span class="news-basis">Bezug: “Kardiomyopathie” → vorhergesagte Indikation „cardiomyopathy“ (L5)</span>
+
+Quelle: [Yahoo! Finanzen Deutschland](https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0N4Z2p1Ynp1S0I1UGlTODdHdHh5U3Y1YzhMdmRjV2lKSDVlbHhLS2xXYzFUeEE4N08wZW4tc0o4NFNNR3VSYUNxcFk3ODJoUFRwTkFMMFBDT1ZpWVp6cVNpaU5zcFJLeEZjLXNEUG5xTF9YWkNneW1aVklVTUFEZHRBTlNmMTVKSzJVbGZSOXFjMnhnek90Wk5n?oc=5)
 
 ---
 

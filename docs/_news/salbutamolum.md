@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Salbutamolum. 8 vorhergesagte Indikationen."
 permalink: /news/salbutamolum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Salbutamolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Salbutamolum?">
-<strong>Salbutamolum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Salbutamolum</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <p><a href="{{ '/drugs/salbutamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (18)
+
+### [Grippe, Erkältung oder Corona? Diese Symptome machen den Unterschied](https://news.google.com/rss/articles/CBMimgFBVV95cUxPakNsejhJQVpSME9yYV9XRVBiSlM2UGk2d0o1TklSN3RUeVhmYnZiVThQSXNDLUUwLTJHdTVpX2RvdGFPUG9xM0dhZ0VnUzhDeXdGNWw4RUFPbHduY1c1UnFVeWQtUlp3enJPenFyM2RhRUs1V1RBNUE1M2FIdmR0c0NDRUhMTkI3VUp5S1F5YVMzclVaU3pkMGF3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPakNsejhJQVpSME9yYV9XRVBiSlM2UGk2d0o1TklSN3RUeVhmYnZiVThQSXNDLUUwLTJHdTVpX2RvdGFPUG9xM0dhZ0VnUzhDeXdGNWw4RUFPbHduY1c1UnFVeWQtUlp3enJPenFyM2RhRUs1V1RBNUE1M2FIdmR0c0NDRUhMTkI3VUp5S1F5YVMzclVaU3pkMGF3?oc=5)
+
+---
+
+### [Grippe, Erkältung oder Corona: Die Unterschiede](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGtMU29wa2VyU2g5RVg1ODJpdzdudVItZU1vNkp2Z3hSQTJ5eHBDQ0ZydV8wTmJqOGtXS0FLaVgyaFpFay1MRlhFUE9mY0tNZ29LSUhQaGdZNVJ3RHJvZ1VPVkdodFBJaVM1eXh6NnJJNVNTbnoyT1ctMmNDaFdybTdKbm1CX002RE9xNDA3VERBWGh2Ymc4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [GMX](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGtMU29wa2VyU2g5RVg1ODJpdzdudVItZU1vNkp2Z3hSQTJ5eHBDQ0ZydV8wTmJqOGtXS0FLaVgyaFpFay1MRlhFUE9mY0tNZ29LSUhQaGdZNVJ3RHJvZ1VPVkdodFBJaVM1eXh6NnJJNVNTbnoyT1ctMmNDaFdybTdKbm1CX002RE9xNDA3VERBWGh2Ymc4?oc=5) · [Joyn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdEtRZ1BTalotUzNqWkpoUnNZczI4YXhPaTNmTUsyT1pqSURmVElQN0RXNDdGNVRKNl9oeUh3MUdVdHoyTEdDbHBrRjRUX0ZFQ1cwc2xZRnZkZFVKc1lMQlNjVUZReXBrM0pWQ3dYS1hEMlJyVEViLTQ1RzQ1MGI0RDMtNml4WEFzdzdXUTRldlYyekJVVmpFQ1RZdG1fdDVMY1JYbw?oc=5)
+
+---
+
+### [Erkältung an Weihnachten oder Silvester? Diese Vorbereitung kann Ihnen viel Stress ersparen](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVFppYTduWmpXRlVmTC1ad04tYko1T2YwU0JOYnl1c1Rxa084UXNsOHJJYVdhV0Z5X283Ni1iYzVYNVdESFEwS0xQUzU1ZUhHdDdtYnFNZ0pNQTJ6OVNqVXROV2NNcldwOENNZG5qMWRTenY4UWgwbVR5OHlGa19ldWRLNjJIU3c1TzFHSHBQR0k5NkwyRUgyaHF4Zm50Q2liQldhT1NNOXl1a3ZIbGQ0YU5zeU54dnpNTDdNZG5xQkQ4ZjZOeHRnRHNyTzd4cFdYSEswSTBNS3Y1SkNmVF9RS3h0MzZnQllNdE5rYmkzUXdaaGdqRjBBX1UxYm1IUzRpV0FyMUdROVg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [CHIP](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVFppYTduWmpXRlVmTC1ad04tYko1T2YwU0JOYnl1c1Rxa084UXNsOHJJYVdhV0Z5X283Ni1iYzVYNVdESFEwS0xQUzU1ZUhHdDdtYnFNZ0pNQTJ6OVNqVXROV2NNcldwOENNZG5qMWRTenY4UWgwbVR5OHlGa19ldWRLNjJIU3c1TzFHSHBQR0k5NkwyRUgyaHF4Zm50Q2liQldhT1NNOXl1a3ZIbGQ0YU5zeU54dnpNTDdNZG5xQkQ4ZjZOeHRnRHNyTzd4cFdYSEswSTBNS3Y1SkNmVF9RS3h0MzZnQllNdE5rYmkzUXdaaGdqRjBBX1UxYm1IUzRpV0FyMUdROVg?oc=5)
+
+---
+
+### [Heute Morgen hat eine heftige Erkältung Hanoi heimgesucht, weshalb viele Vorschulkinder schulfrei hatten.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSE9YNkJoQWtzckoxRFE0SGpEZnp3UEZjbVowd2t6Z2MydmVBRFprQ2JKN19EMGdTOUJoMVhYdEdIbWVIQlJTcmhqbXZXNTExU0c0VHZpOXl4Mk50YjFucjhBbFJ6MUI4azAtV2taZ29SemVITTBPS211Z3EtRUJJSVYwcUVWTkJfczdSQlZlVDVmZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSE9YNkJoQWtzckoxRFE0SGpEZnp3UEZjbVowd2t6Z2MydmVBRFprQ2JKN19EMGdTOUJoMVhYdEdIbWVIQlJTcmhqbXZXNTExU0c0VHZpOXl4Mk50YjFucjhBbFJ6MUI4azAtV2taZ29SemVITTBPS211Z3EtRUJJSVYwcUVWTkJfczdSQlZlVDVmZw?oc=5)
+
+---
+
+### [Zink kann Erkältung auf drei Tage verkürzen – aber nur mit diesem Trick](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR21NcFY0eE1BSllDYUlEdDRSQzNVWXFvcVE4OERVQWJrUjdQLTJhRVU4QUY5MkdIMmZ6TDNnZ0w0VkFiX1AzanRUbW8xUVc5ZEROMm5ORWJwaXpUc2VuMDdHekJadU9VWGtYandkUW1STkFuRFItaGowWXhxbFZGOU11ZGhobHdUOTE0b3dFNVNETXJuempjaDdXN3FBWlFsS3EtUF9PQjI1OU0zX2FfZHpaVmhaWnpPUDVERERwVmZoM0RDVFN6b3lnZVpIVkVMUWdSejFqWlhHZEkzVlVsS0l1WngwejUzQnc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [HNA](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR21NcFY0eE1BSllDYUlEdDRSQzNVWXFvcVE4OERVQWJrUjdQLTJhRVU4QUY5MkdIMmZ6TDNnZ0w0VkFiX1AzanRUbW8xUVc5ZEROMm5ORWJwaXpUc2VuMDdHekJadU9VWGtYandkUW1STkFuRFItaGowWXhxbFZGOU11ZGhobHdUOTE0b3dFNVNETXJuempjaDdXN3FBWlFsS3EtUF9PQjI1OU0zX2FfZHpaVmhaWnpPUDVERERwVmZoM0RDVFN6b3lnZVpIVkVMUWdSejFqWlhHZEkzVlVsS0l1WngwejUzQnc?oc=5)
+
+---
 
 ### [Erkältung verhindern: So trainieren Sie mit Bewegung Ihr Immunsystem](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeTdQUTh0YW16UjJTOVFwdERjY3dldFZRVXQxWDQzR0JnOVFCQ3F6VUp6dVR3OWptTnpIdFBMUmlnZDlWWndVT1JvalZCN3F1NEttV2ZNWnFjSnhVY0ZvM3dSSElBOWdOZG9HcWJiSFBWOHNMMXVCREZxWElQcmNqRFlBOGtWQ0VxUjhaLWpmS2VLU0J0OWRVSVJycDdTZm5iMzVOYXRpMldSVWpheFdyT1hsZ1d4NHZQRHYzZ3hSTVJHRnJZU0J6YUpZM0JZQ05fYlFvY01WWms?oc=5)
 

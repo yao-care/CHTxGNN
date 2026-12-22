@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Schlafstörungen (insomnia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schlafstörungen (insomnia). 12 Beiträge, 10 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schlafstörungen (insomnia). 14 Beiträge, 10 verwandte Arzneimittel."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Schlafstörungen (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schlafstörungen (insomnia)?">
-<strong>Schlafstörungen (insomnia)</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
+<strong>Schlafstörungen (insomnia)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Schlafstörungen�
 </ul>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (14)
+
+### [Montelukast bei Kleinkindern mit Schlafstörungen verbunden](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5)
+
+2026-12-20
+
+Quelle: [imTicker](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5)
+
+---
+
+### [Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVg2Y0xoOWdBUi15ay1Qal9JQjllUk9KNG5vaGN6UE9ETUcxR2JMR0pteTNucGNNTldzZjk2WG1JMHlKeHVQYXlCYUYtNUFEcE9rWjUzTC1tLTIybHFtR19hcm9aVmdqaHJnSFlGbWJOMXVGV255TjUzOFBTdk1fUjRZSHR2ZmczRHpDOVY3OFJidFJfZ25TY3ZWMUhiUWNkS1BLb2M4TUp6NVk4aE4yU3FzblRqaENWQUpIR3NaUQ?oc=5)
+
+2026-12-18
+
+Quelle: [Newsflash24](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVg2Y0xoOWdBUi15ay1Qal9JQjllUk9KNG5vaGN6UE9ETUcxR2JMR0pteTNucGNNTldzZjk2WG1JMHlKeHVQYXlCYUYtNUFEcE9rWjUzTC1tLTIybHFtR19hcm9aVmdqaHJnSFlGbWJOMXVGV255TjUzOFBTdk1fUjRZSHR2ZmczRHpDOVY3OFJidFJfZ25TY3ZWMUhiUWNkS1BLb2M4TUp6NVk4aE4yU3FzblRqaENWQUpIR3NaUQ?oc=5)
+
+---
 
 ### [Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe](https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1JsZ2pyNXZubm4tX3BmaHNyM25ibkduWS1POFFzRHVGSVl4RXJobDhIWU51RTRkSHN3YWFjM2hPbFdLbmZPUVg2WGt4N0hibEJrNjBsS2xzY3lzeDhXM2ZEcDBETWtwUXhZb1FIR3V0R0JlckYxQWNna2JWdlZUNUl5WTVKRFlaQTg4azh1SWxWU3hlUTBOT3lwWjZXWWtmeWJaVVNUcXZyRkdUZk84bzhJVWp6U2RBZVQ1TzRR?oc=5)
 

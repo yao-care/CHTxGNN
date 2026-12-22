@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pitolisantum. 3 vorhergesagte Indikationen."
 permalink: /news/pitolisantum/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Pitolisantum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pitolisantum?">
-<strong>Pitolisantum</strong> hat derzeit <strong>43 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Pitolisantum</strong> hat derzeit <strong>45 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pitolisantum mit d
 <p><a href="{{ '/drugs/pitolisantum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (43)
+## Verwandte Nachrichten (45)
+
+### [Montelukast bei Kleinkindern mit Schlafstörungen verbunden](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
+
+Quelle: [imTicker](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5)
+
+---
 
 ### [„Dann etikettieren wir ihn mit ADHS, weil er nicht leisten kann, was wir von ihm verlangen“](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjBzNURjWWxaNFlPTVBCSmNUc2hzeENJcnBGbjMtbVpLQUg1SGhYTWVPZWp4N1M4RWFtWFlmcm9SV2s2SVg5VDJRWEFyaFRTUjdCaFZaT3doS2VJSWI2ZG5GeUFNNVJIUTVVXzNPcUJZYUQwcjVBdGUtaGxuSUlzdkRFMWpiZHZTdjBEOFNJMXRESkxndUZ0MUkxZ21XTTc1VWtLaktPTDI1Yk1iMzFKcmttRGhjMEtEQXB3NmdMSGFUUUpOQnBEU2pzYTVqOUtUaWhVekNqWkZOSGlOakZEa1RDUTNGQ3E3dXVaUHVOcTl1ZmFONkIwd2NEZlVFZw?oc=5)
 
@@ -54,6 +64,16 @@ Quelle: [WELT](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjBzNURjWWxa
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
 
 Quelle: [Joyn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnR2TFc2S3dsdkczY1JOMkdXMUkwWG5ZZ1pxTDJlakg2Tjd2ZVN3SnRhYnAyT2ZfYi15TVEyM201SzAxRFNna056U2NHajJQMFI4MzhEWWtXd0xHSXlkckFBcXFiUmtQOHZIVzZXVHJ0Zy1Dd2MtbHZza3JUZUIyQ280MVZ1aG9aNFZTSkU2d3JBN0dXQ1N2eC13QjlISWNLSXhsangtRTN4VTBzV20tZjczWjdsS1VmMjd2MnZZcjQ?oc=5)
+
+---
+
+### [Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVg2Y0xoOWdBUi15ay1Qal9JQjllUk9KNG5vaGN6UE9ETUcxR2JMR0pteTNucGNNTldzZjk2WG1JMHlKeHVQYXlCYUYtNUFEcE9rWjUzTC1tLTIybHFtR19hcm9aVmdqaHJnSFlGbWJOMXVGV255TjUzOFBTdk1fUjRZSHR2ZmczRHpDOVY3OFJidFJfZ25TY3ZWMUhiUWNkS1BLb2M4TUp6NVk4aE4yU3FzblRqaENWQUpIR3NaUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Schlafstörungen</span>
+
+<span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
+
+Quelle: [Newsflash24](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVg2Y0xoOWdBUi15ay1Qal9JQjllUk9KNG5vaGN6UE9ETUcxR2JMR0pteTNucGNNTldzZjk2WG1JMHlKeHVQYXlCYUYtNUFEcE9rWjUzTC1tLTIybHFtR19hcm9aVmdqaHJnSFlGbWJOMXVGV255TjUzOFBTdk1fUjRZSHR2ZmczRHpDOVY3OFJidFJfZ25TY3ZWMUhiUWNkS1BLb2M4TUp6NVk4aE4yU3FzblRqaENWQUpIR3NaUQ?oc=5)
 
 ---
 

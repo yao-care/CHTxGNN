@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Thiopentalum. 8 vorhergesagte Indikationen."
 permalink: /news/thiopentalum/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Nachrichten zu Thiopentalum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Thiopentalum?">
-<strong>Thiopentalum</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Thiopentalum</strong> hat derzeit <strong>30 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,107 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Thiopentalum mit d
 <p><a href="{{ '/drugs/thiopentalum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (20)
+## Verwandte Nachrichten (30)
+
+### [Thanh Binh ist entschlossen, den Drogenmissbrauch zu bekämpfen.](https://news.google.com/rss/articles/CBMid0FVX3lxTE0yeWx2eWxST0I5dFFnbGZ3bHRMdlJ1VTA2Q3hEN01la3B2Q2R4LVRiRThuWFM3djRLMXFEeGxOM1BCaXhSN0RrMXdWQ0RUNXNWX2swVHJHanRfRjFZeFFCQUlaTFRVUFlab0VzWU0zOUpXdk1PdFk4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Drogenmissbrauch</span>
+
+<span class="news-basis">Bezug: “Drogenmissbrauch” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE0yeWx2eWxST0I5dFFnbGZ3bHRMdlJ1VTA2Q3hEN01la3B2Q2R4LVRiRThuWFM3djRLMXFEeGxOM1BCaXhSN0RrMXdWQ0RUNXNWX2swVHJHanRfRjFZeFFCQUlaTFRVUFlab0VzWU0zOUpXdk1PdFk4?oc=5)
+
+---
+
+### [[Infografik] – Richtlinien zur Unterstützung der Behandlung von Drogenabhängigkeit gemäß Resolution 131 des Stadtrats](https://news.google.com/rss/articles/CBMisgFBVV95cUxNM3UzSlk3Zkx6QTNHUTc1b0FpY2g5eU5RSUJFZUloMEdxdS1qaVV6dWlJLTM2UmZnZDBxeGg1RkRwT1dFR205LUNLVUdCcXBDVGZsWU1wRDhXWVFZNGRkd1lPdVZkX3NUZDFrMjN0MG42dlY3eDlLLTVpSkROaDJUek5SVGVWRW9kY0JpeEcwOWVHX1RiRUM1UlRFc3RTYnNjTnZGNG5VbnoxTHR0MEx0T2Jn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Drogenabhängigkeit</span>
+
+<span class="news-basis">Bezug: “Drogenabhängigkeit” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxNM3UzSlk3Zkx6QTNHUTc1b0FpY2g5eU5RSUJFZUloMEdxdS1qaVV6dWlJLTM2UmZnZDBxeGg1RkRwT1dFR205LUNLVUdCcXBDVGZsWU1wRDhXWVFZNGRkd1lPdVZkX3NUZDFrMjN0MG42dlY3eDlLLTVpSkROaDJUek5SVGVWRW9kY0JpeEcwOWVHX1RiRUM1UlRFc3RTYnNjTnZGNG5VbnoxTHR0MEx0T2Jn?oc=5)
+
+---
+
+### [Nghe An: Verbesserung der Effektivität der Behandlung von Drogenabhängigkeit und Unterstützung der Wiedereingliederung in die Gesellschaft.](https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDM2czJrMFIwZ01mWXVJYVVhVkpZdFZpM2hVMTZmS1lhZzJSUHo0TTRhT01sNTc0bTVwbWtFNVBaSG1uaVRkVTY2NFllOGJHRk1paFREc2E3cjV4cnpZM25FMW0yQ0FxYkpDZFk5VERiVllFNFlIaVBrQ3RRVDEwNkY2MnA0S2ZMejN2YUtlUjB1MXRRSVVUMGV6RFFxcDNCbWNOci1QdDA3cVA2dklCaQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Drogenabhängigkeit</span>
+
+<span class="news-basis">Bezug: “Drogenabhängigkeit” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDM2czJrMFIwZ01mWXVJYVVhVkpZdFZpM2hVMTZmS1lhZzJSUHo0TTRhT01sNTc0bTVwbWtFNVBaSG1uaVRkVTY2NFllOGJHRk1paFREc2E3cjV4cnpZM25FMW0yQ0FxYkpDZFk5VERiVllFNFlIaVBrQ3RRVDEwNkY2MnA0S2ZMejN2YUtlUjB1MXRRSVVUMGV6RFFxcDNCbWNOci1QdDA3cVA2dklCaQ?oc=5)
+
+---
+
+### [Lehrer und Schüler des Internats an der Grenze in der Provinz Nghe An entwickeln kreative Lösungen zur Prävention und Bekämpfung von Drogenmissbrauch.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN0s3a25qS2xyUXBQSXhTY0tzTFlPM01DeV83TlJmbDJsWkF6QzJsQk82bXJSS0xCVnp0aWdFODdJb0djODUwLTVXYTduaEdoQkp2UzFjckxnekprOE9HZGFMc3JTX3ozbmV0NjY4aWhHOVlVZmhiTWpuVXhRcmI4cTh2YzlZTHZrWnRiSnVRWjJGcmY2bzV1cFFSSmtyQU40b1Nyd3l0dkc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Drogenmissbrauch</span>
+
+<span class="news-basis">Bezug: “Drogenmissbrauch” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN0s3a25qS2xyUXBQSXhTY0tzTFlPM01DeV83TlJmbDJsWkF6QzJsQk82bXJSS0xCVnp0aWdFODdJb0djODUwLTVXYTduaEdoQkp2UzFjckxnekprOE9HZGFMc3JTX3ozbmV0NjY4aWhHOVlVZmhiTWpuVXhRcmI4cTh2YzlZTHZrWnRiSnVRWjJGcmY2bzV1cFFSSmtyQU40b1Nyd3l0dkc?oc=5)
+
+---
+
+### [Die Polizei des Bezirks Ham Thang organisierte Drogentests und ermutigte die Expresslieferbetriebe in der Region zur Unterzeichnung von Verpflichtungserklärungen zur Prävention und Bekämpfung von Drogenmissbrauch.](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSzVSX1NQVkhqbU91R2FrQ24zaWtIRnJTZGpSdVhmTm9tMlU3amhkdHFkeXZjejRlUE1QZERNWFFrNDQ5UnNJeEZrQjlFbm9WeUxaUUVYMl9OODg1bEZrSVpfWUhJMEJDX3BJUjZrRkZqQUtIemVOQTMtdTdEc043LW1ienhMNDczQXg4ek5WWUJlTHFqM1ZnNmQ2OENUY2pQRFRPVkhydzRKcGdLVkxreElISURON1cxanpWUUVSUWZKQXR4VjYzUVFTa25iUlhOeVlsN3ZubDdCMXV1Qlprc3NyTDRYU1NIYnZXYXhlRVYwNXp1MXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Drogenmissbrauch</span>
+
+<span class="news-basis">Bezug: “Drogenmissbrauch” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSzVSX1NQVkhqbU91R2FrQ24zaWtIRnJTZGpSdVhmTm9tMlU3amhkdHFkeXZjejRlUE1QZERNWFFrNDQ5UnNJeEZrQjlFbm9WeUxaUUVYMl9OODg1bEZrSVpfWUhJMEJDX3BJUjZrRkZqQUtIemVOQTMtdTdEc043LW1ienhMNDczQXg4ek5WWUJlTHFqM1ZnNmQ2OENUY2pQRFRPVkhydzRKcGdLVkxreElISURON1cxanpWUUVSUWZKQXR4VjYzUVFTa25iUlhOeVlsN3ZubDdCMXV1Qlprc3NyTDRYU1NIYnZXYXhlRVYwNXp1MXc?oc=5)
+
+---
+
+### [Die Polizei der Gemeinde Bảo Lâm 4 hat ein Sozialmanagement- und Unterstützungsteam für die Rehabilitation nach Drogenabhängigkeit eingesetzt und verstärkt ihre Bemühungen, Drogenabhängigen in ihren Familien und Gemeinden Beratung, Betreuung](https://news.google.com/rss/articles/CBMinwJBVV95cUxNTG5rWllMQmJJTUkycDNYVnY0alEzeFFQdjR6eEhOdTZYYVJwbWFsVWN2bVk4dDdyM2tLTDFidXZCNWZZajlFUFctR1B6bzJzd2FsaGFEODdpaG52d095TldBc0I1eHhVVS0zZjg5dTVsN2twTjBkams1WW5Tc3RJRXQ0YU5XZjBuaEZ5V2JfZ29Tb2p4Zm5ZYzV4WDVnQnhqN2hROHdRYmRLZ0ljVkN0QkctWU9qcVktQVNVV050dWhMcGRGV3UwNkhPaWt2dTAzYktmOVNWWXZhb1hqdFR2aWJsdFdyUk1qRUc3bk41YVM1ZXE4M0g3aU1VOU5OVDJweWJDTzNoTEpxbUpnNU5Edk1IdXFfWkJ4V3pYMW0yTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Drogenabhängigkeit</span>
+
+<span class="news-basis">Bezug: “Drogenabhängigkeit” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwJBVV95cUxNTG5rWllMQmJJTUkycDNYVnY0alEzeFFQdjR6eEhOdTZYYVJwbWFsVWN2bVk4dDdyM2tLTDFidXZCNWZZajlFUFctR1B6bzJzd2FsaGFEODdpaG52d095TldBc0I1eHhVVS0zZjg5dTVsN2twTjBkams1WW5Tc3RJRXQ0YU5XZjBuaEZ5V2JfZ29Tb2p4Zm5ZYzV4WDVnQnhqN2hROHdRYmRLZ0ljVkN0QkctWU9qcVktQVNVV050dWhMcGRGV3UwNkhPaWt2dTAzYktmOVNWWXZhb1hqdFR2aWJsdFdyUk1qRUc3bk41YVM1ZXE4M0g3aU1VOU5OVDJweWJDTzNoTEpxbUpnNU5Edk1IdXFfWkJ4V3pYMW0yTQ?oc=5)
+
+---
+
+### [Nghe An errichtet einen „Schutzschild“ gegen Drogenmissbrauch an Schulen.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUkVpSWZGblRTTUdoS2RIam02VEgtTjZvbEd0S3hpMWNYamxhcElEZVIxeEZXUEZ3b1l4bWw2cXVKV1NXb0J3cmNJdkRoaGZEMlNLamlLU0IzVm5pQlQtcEJJX3hDTjFqY2czaUx2Wm1rcFBBbzBscDd2RWY5Z1VTSFNlcmRnekJSdms4Mm0zWQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Drogenmissbrauch</span>
+
+<span class="news-basis">Bezug: “Drogenmissbrauch” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUkVpSWZGblRTTUdoS2RIam02VEgtTjZvbEd0S3hpMWNYamxhcElEZVIxeEZXUEZ3b1l4bWw2cXVKV1NXb0J3cmNJdkRoaGZEMlNLamlLU0IzVm5pQlQtcEJJX3hDTjFqY2czaUx2Wm1rcFBBbzBscDd2RWY5Z1VTSFNlcmRnekJSdms4Mm0zWQ?oc=5)
+
+---
+
+### [Dong Thap: Verbesserung der Fähigkeit von Ärzten an der Basis, Drogenabhängigkeit zu erkennen.](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFhaSzVlSTZ6YWpCMVJNTVZacmxjc2ZWMHh3ak9jTi1PbjlrZ1NTckt2X2FXYWxyZ1dnZ0lfb3Y0SGd0WG1yZ2taTTU4VllDVGhfdkZZc0JjQl9HQ0NfV0gyUk9IVXJKOW94MExqX291N2QwdWtoYkh4OGp6TGJIeGpDUHZacWVDMjdlMlNXTl95S09aZGxWV1A4NGw0dDM4eGJlck1sYVdzLTVpdF9VSEsxTks?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Drogenabhängigkeit</span>
+
+<span class="news-basis">Bezug: “Drogenabhängigkeit” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFhaSzVlSTZ6YWpCMVJNTVZacmxjc2ZWMHh3ak9jTi1PbjlrZ1NTckt2X2FXYWxyZ1dnZ0lfb3Y0SGd0WG1yZ2taTTU4VllDVGhfdkZZc0JjQl9HQ0NfV0gyUk9IVXJKOW94MExqX291N2QwdWtoYkh4OGp6TGJIeGpDUHZacWVDMjdlMlNXTl95S09aZGxWV1A4NGw0dDM4eGJlck1sYVdzLTVpdF9VSEsxTks?oc=5)
+
+---
+
+### [Ho-Chi-Minh-Stadt unterstützt Menschen, die sich von Drogenabhängigkeit erholen, mit beruflicher Ausbildung und Arbeitsvermittlung.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQa05WbUZBdkUyMzliQUh1Nm1oUHNCQVoxZTc5blo0NTBtYkZPd1M4cDVYa3M0ckRaektYejQ3eDc3aGlFVG8yUHVycWVOTW9hYU94WkNSbC1GUlk3RHhNWFo3YW1DOXpxTDNqNEl3a1BQelQ2R3dSSUtsMWxkVmdZVkI5WkdXN1BIMGY3Z0xzMVEzaXk3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Drogenabhängigkeit</span>
+
+<span class="news-basis">Bezug: “Drogenabhängigkeit” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQa05WbUZBdkUyMzliQUh1Nm1oUHNCQVoxZTc5blo0NTBtYkZPd1M4cDVYa3M0ckRaektYejQ3eDc3aGlFVG8yUHVycWVOTW9hYU94WkNSbC1GUlk3RHhNWFo3YW1DOXpxTDNqNEl3a1BQelQ2R3dSSUtsMWxkVmdZVkI5WkdXN1BIMGY3Z0xzMVEzaXk3?oc=5)
+
+---
+
+### [Ho-Chi-Minh-Stadt: Schaffung von Möglichkeiten für Kredite, Berufsausbildung und Arbeitsvermittlung für Menschen, die sich von Drogenabhängigkeit erholen.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSW1wMEM3OGZqNmJXN3pXOWc2dUdDNW9XWVJCNzdtclVFeHpmS2Z2XzItU1BNdUFQYzhzMEdiVzNuc1l2c3JlXzFTb2twdHpObHUwejNsWkhqRkYtb1hiY0N0NzBSQ1lwTWYxS0RjQV9XV01TaDJmSjF0ckdQSmJyQnFFZGd5amhwd2xtRVpGeW1rNDQ4ZFRwRmltTUhBTUN0WnQ4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Drogenabhängigkeit</span>
+
+<span class="news-basis">Bezug: “Drogenabhängigkeit” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSW1wMEM3OGZqNmJXN3pXOWc2dUdDNW9XWVJCNzdtclVFeHpmS2Z2XzItU1BNdUFQYzhzMEdiVzNuc1l2c3JlXzFTb2twdHpObHUwejNsWkhqRkYtb1hiY0N0NzBSQ1lwTWYxS0RjQV9XV01TaDJmSjF0ckdQSmJyQnFFZGd5amhwd2xtRVpGeW1rNDQ4ZFRwRmltTUhBTUN0WnQ4?oc=5)
+
+---
 
 ### [Migräne während der Periode: Medikament beugt Attacken vor](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
 
