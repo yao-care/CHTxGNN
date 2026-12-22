@@ -1,0 +1,220 @@
+---
+layout: default
+title: "Nachrichten zu Urofollitropinum"
+parent: Gesundheitsnachrichten
+nav_exclude: true
+description: "Gesundheitsnachrichten zu Urofollitropinum. 9 vorhergesagte Indikationen."
+permalink: /news/urofollitropinum/
+last_modified_at: 2026-12-22
+---
+
+# Nachrichten zu Urofollitropinum
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Urofollitropinum?">
+<strong>Urofollitropinum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Urofollitropinum mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (9)</strong>:<ul>
+<li>Migräne (migraine disorder)</li>
+<li>migraine with brainstem aura</li>
+<li>cauda equina syndrome</li>
+<li>His bundle tachycardia</li>
+<li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 Restless Legs</span></li>
+<li>obsolete neurogenic bladder (disease)</li>
+<li>multifocal atrial tachycardia (disease)</li>
+<li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
+<li>Raynaud disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/urofollitropinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (13)
+
+### [Verizon Communications-Aktie: FCC billigt POTS-Abschaltung - AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxONTcwYWExbWE1WEY3UEdYd3U5Nmp1a09WbENjWEl6V2JNNklFZWdvUURldThqaGZLOXF1LWJST0FqYUF1T0xZcEI4LXNFNzJEVnZYU3ZlV05COVkzTjlVZWVGZlZua3FKY2VXT0dtYkVMN3M1aHFySWdQWmFBcUs3YXNHaEVFLVRFdnZxdk5qUXlOTzJvd2g1clBYdi1BUzVGVzhONHJGNjR1d0Zyd0lISHZtd1hOWXZrUU9hXw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Bezug: “POTS” → vorhergesagte Indikation „postural orthostatic tachycardia syndrome“ (L5)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxONTcwYWExbWE1WEY3UEdYd3U5Nmp1a09WbENjWEl6V2JNNklFZWdvUURldThqaGZLOXF1LWJST0FqYUF1T0xZcEI4LXNFNzJEVnZYU3ZlV05COVkzTjlVZWVGZlZua3FKY2VXT0dtYkVMN3M1aHFySWdQWmFBcUs3YXNHaEVFLVRFdnZxdk5qUXlOTzJvd2g1clBYdi1BUzVGVzhONHJGNjR1d0Zyd0lISHZtd1hOWXZrUU9hXw?oc=5)
+
+---
+
+### [Migräne während der Periode: Medikament beugt Attacken vor](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
+
+---
+
+### [Daniel Negreanu’s WSOP Paradise Vlog 2026: Bomb Pots, Player of the Year & more Kabrhel! (Day 12)](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQk9fajFhY1RCMnVHb2MwejlXd0tBczZHYWNfTGo4cU9uX1YyUF9mMDRmT3ZUYnozZzlhVFZwWE83bmVDUmFPNUE1OU1Ga2dpNDBYODU4Z000c1RIeXNjWTBiM0luNUoyaGZPaHVhQ01lNjhTRGJyQjRuT095UlZBM2l2TQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Bezug: “POTS” → vorhergesagte Indikation „postural orthostatic tachycardia syndrome“ (L5)</span>
+
+Quelle: [Pokerexklusiv](https://news.google.com/rss/articles/CBMigwFBVV95cUxQQk9fajFhY1RCMnVHb2MwejlXd0tBczZHYWNfTGo4cU9uX1YyUF9mMDRmT3ZUYnozZzlhVFZwWE83bmVDUmFPNUE1OU1Ga2dpNDBYODU4Z000c1RIeXNjWTBiM0luNUoyaGZPaHVhQ01lNjhTRGJyQjRuT095UlZBM2l2TQ?oc=5)
+
+---
+
+### [Hormonelle Dynamik beeinflusst den Verlauf der Migräne](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3djQU9hMThDSnJGUFdOVFhVUWFKckp1REIxVjEzZmhCaFFOdmhxY0FxSnRhMG5uSnBTOHlhZ3JJMmYzNE02Vlh4X2ozVDdTbVhjc0dxZllsUTYzRGFyWVhHYlFDdDB2OExfSnJFTWx6bUE1NkVCbGFYaDRZTXBYcXg5WWdrU1hWLVY4TllBOGl6MWR3TzhpTFVlYVdKNFNJeENB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [medonline](https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3djQU9hMThDSnJGUFdOVFhVUWFKckp1REIxVjEzZmhCaFFOdmhxY0FxSnRhMG5uSnBTOHlhZ3JJMmYzNE02Vlh4X2ozVDdTbVhjc0dxZllsUTYzRGFyWVhHYlFDdDB2OExfSnJFTWx6bUE1NkVCbGFYaDRZTXBYcXg5WWdrU1hWLVY4TllBOGl6MWR3TzhpTFVlYVdKNFNJeENB?oc=5)
+
+---
+
+### [Omega-3-Fettsäuren bei Migräne: Was die Studien zeigen](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYMFFoT2lvQjBOWEx5a2w1dmNSZ3Z3RDJHRWhkMG13TnpfdDFaaHRxekR2N2hYd2ZSQzlmcGRtaHluU081ZXluY21Oa1VnejVQOFRFWmxMQ1VMSnZxdC1GbEtsRVhuSTc1Z2Y2UEtSSFgzNXpuY0RGaEhGNlc4dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYMFFoT2lvQjBOWEx5a2w1dmNSZ3Z3RDJHRWhkMG13TnpfdDFaaHRxekR2N2hYd2ZSQzlmcGRtaHluU081ZXluY21Oa1VnejVQOFRFWmxMQ1VMSnZxdC1GbEtsRVhuSTc1Z2Y2UEtSSFgzNXpuY0RGaEhGNlc4dw?oc=5)
+
+---
+
+### [Menstruelle Migräne: Atogepant senkt Tage um 1,20 statt 0,40](https://news.google.com/rss/articles/CBMirgFBVV95cUxQejJJUXRRU1BPdVo4enRKYWpJbTdIVjhtVVQ5dmtEMlU4aHdCU2tzZTlwOTdyTFBJbGVEY1didzZwTzZKNW4wM1BPcGtodGNKeGkzQUxXenYyUlhLUV91LWx0ZW5ORTRXVnFyc1VMd2xMS2tRQzJxSm1mZ1VZaVFWWW5ZM01sT0hBdmMybFk3OG90bEN0dFRvTDZJenZEUEJyZnA5VWxCUWY1YTV4MlE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxQejJJUXRRU1BPdVo4enRKYWpJbTdIVjhtVVQ5dmtEMlU4aHdCU2tzZTlwOTdyTFBJbGVEY1didzZwTzZKNW4wM1BPcGtodGNKeGkzQUxXenYyUlhLUV91LWx0ZW5ORTRXVnFyc1VMd2xMS2tRQzJxSm1mZ1VZaVFWWW5ZM01sT0hBdmMybFk3OG90bEN0dFRvTDZJenZEUEJyZnA5VWxCUWY1YTV4MlE?oc=5)
+
+---
+
+### [H. Lundbeck A/S präsentiert auf dem Europäischen Kopfschmerzkongress 2026 Forschung zu Migräne, darunter Eptinezumab und Bocunebart - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZExLRU9UTWI4dDdMb0VZRktWWkUyZDFPZ2tVWThSUGZMRFhUQ2Z1Q1ZsZWFyQU51d0ZYb3RIOVNKOTJ5R0JFYkNzQU1EcmdxQXlwQ3hJR2hpaVhlZnJGT3BmanZSRG53TjJqbHptRUNoMllDem9rY05KUnNObFRyTmJXb1RfWFVhMVpEUktwTUhlN2liTS1iZHBzUDl0ZWpZRzVrZVc1TnZvUFNtVlhkTllNRGo4TjFiRDBYaFZ5MWZocDh5aU9ZNTNIMjRjSUZDVzMyaWlOdDZIUkp1SjQxUjNzR1hJbWh0X3FDX1hhZDh3WTc5QThJNWs4TQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZExLRU9UTWI4dDdMb0VZRktWWkUyZDFPZ2tVWThSUGZMRFhUQ2Z1Q1ZsZWFyQU51d0ZYb3RIOVNKOTJ5R0JFYkNzQU1EcmdxQXlwQ3hJR2hpaVhlZnJGT3BmanZSRG53TjJqbHptRUNoMllDem9rY05KUnNObFRyTmJXb1RfWFVhMVpEUktwTUhlN2liTS1iZHBzUDl0ZWpZRzVrZVc1TnZvUFNtVlhkTllNRGo4TjFiRDBYaFZ5MWZocDh5aU9ZNTNIMjRjSUZDVzMyaWlOdDZIUkp1SjQxUjNzR1hJbWh0X3FDX1hhZDh3WTc5QThJNWs4TQ?oc=5)
+
+---
+
+### [Migräne im Studium: Wenn der Schmerz jede Prüfung zur Qual macht](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjR0UVlJWkQ5clNjZjg3WUZ2SFF4dzhrM1diN3ZPTW1ZenFncjlJZUo5LVZoMmhVVWRwUVdKOG1LMGU2QTB2SlBQSG12SzdqS3JfNk5FdmxlcVBLMS1tQWZkeE5nd2ZDWVBqM043UlJFTXFoTzFKUWU1YmpkMm1jZmhwbHBHTXVXOERvX0JnSnEtSUZaZV96RG8xQkE4S3RDZThSc2F1Zk9WOGVkeFRKOA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „Migräne (migraine disorder)“ (L5)</span>
+
+Quelle: [TAG24](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjR0UVlJWkQ5clNjZjg3WUZ2SFF4dzhrM1diN3ZPTW1ZenFncjlJZUo5LVZoMmhVVWRwUVdKOG1LMGU2QTB2SlBQSG12SzdqS3JfNk5FdmxlcVBLMS1tQWZkeE5nd2ZDWVBqM043UlJFTXFoTzFKUWU1YmpkMm1jZmhwbHBHTXVXOERvX0JnSnEtSUZaZV96RG8xQkE4S3RDZThSc2F1Zk9WOGVkeFRKOA?oc=5)
+
+---
+
+### [Restless Legs: Warum der Eisenwert wichtig ist](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Restless Legs</span>
+
+<span class="news-basis">Bezug: “Restless Legs” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
+
+Quelle: [24vita.de](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5)
+
+---
+
+### [Neu im Shop: Mini-Buch "Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern"](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Restless Legs</span>
+
+<span class="news-basis">Bezug: “Restless Legs” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
+
+Quelle: [openPR.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ5Q2NfRjZOSzJ6NmtlRnczM1FCZ3NwS2htTmtsdGtBdFdXNmFSZzlZYlJaMlR0U0lOSzhhR3l0OVUtOGs4blN2QjBadjJibHBpeHNDS0k0TlFGSEpRbFFQNFJFX0JvTHJSOU1tdGQ0U1poRWpueGlvVko4ZHdMNUVoUi0tZ3gwZ0N0dm0yaGdwT1J5dXdmYXJQazNWRXhDUHpzaTlETDVMT1BFeVNFb0ktZngtT1ZwT2xSOUc4alZIa2JiQmU0d0FVSWZwT1IzbA?oc=5)
+
+---
+
+### [Krankheit raubt Patienten Schlaf: Restless-Legs-Syndrom: Was Betroffenen helfen kann](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
+
+<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
+
+Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5)
+
+---
+
+### [Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
+
+<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
+
+Quelle: [Journalmed.de](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
+
+---
+
+### [Bluttest für Restless Legs: Ferritin- & Eisen-Hinweise - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Restless Legs</span>
+
+<span class="news-basis">Bezug: “Restless Legs” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
+
+Quelle: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

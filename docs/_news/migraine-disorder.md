@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Migräne (migraine disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Migräne (migraine disorder). 6 Beiträge, 13 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Migräne (migraine disorder). 6 Beiträge, 47 verwandte Arzneimittel."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Migräne (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Migräne (migraine disorder)?">
-<strong>Migräne (migraine disorder)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 13 verwandte Arzneimittel.
+<strong>Migräne (migraine disorder)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 47 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -26,17 +26,41 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Migräne“ und l
 <strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
+<li><a href="{{ '/drugs/apixabanum/' | relative_url }}">Apixabanum</a></li>
+<li><a href="{{ '/drugs/bromazepamum/' | relative_url }}">Bromazepamum</a></li>
 <li><a href="{{ '/drugs/camphor/' | relative_url }}">Camphor</a></li>
 <li><a href="{{ '/drugs/cisatracurium/' | relative_url }}">CISATRACURIUM</a></li>
 <li><a href="{{ '/drugs/clopidogrelum/' | relative_url }}">Clopidogrelum</a></li>
 <li><a href="{{ '/drugs/dapoxetinum/' | relative_url }}">Dapoxetinum</a></li>
+<li><a href="{{ '/drugs/dexketoprofenum/' | relative_url }}">Dexketoprofenum</a></li>
+<li><a href="{{ '/drugs/dexmedetomidinum/' | relative_url }}">Dexmedetomidinum</a></li>
+<li><a href="{{ '/drugs/dobutaminum/' | relative_url }}">Dobutaminum</a></li>
 <li><a href="{{ '/drugs/doxazosinum/' | relative_url }}">Doxazosinum</a></li>
+<li><a href="{{ '/drugs/etoricoxibum/' | relative_url }}">Etoricoxibum</a></li>
+<li><a href="{{ '/drugs/exemestanum/' | relative_url }}">Exemestanum</a></li>
+<li><a href="{{ '/drugs/flunitrazepamum/' | relative_url }}">Flunitrazepamum</a></li>
+<li><a href="{{ '/drugs/isofluranum/' | relative_url }}">Isofluranum</a></li>
+<li><a href="{{ '/drugs/lacosamidum/' | relative_url }}">Lacosamidum</a></li>
+<li><a href="{{ '/drugs/memantinum/' | relative_url }}">Memantinum</a></li>
 <li><a href="{{ '/drugs/metamizole/' | relative_url }}">Metamizole</a></li>
+<li><a href="{{ '/drugs/milrinonum/' | relative_url }}">Milrinonum</a></li>
 <li><a href="{{ '/drugs/morphinum/' | relative_url }}">Morphinum</a></li>
+<li><a href="{{ '/drugs/palonosetronum/' | relative_url }}">Palonosetronum</a></li>
 <li><a href="{{ '/drugs/prasugrelum/' | relative_url }}">Prasugrelum</a></li>
 <li><a href="{{ '/drugs/pregabalinum/' | relative_url }}">Pregabalinum</a></li>
+<li><a href="{{ '/drugs/propofolum/' | relative_url }}">Propofolum</a></li>
+<li><a href="{{ '/drugs/ropivacainum/' | relative_url }}">Ropivacainum</a></li>
+<li><a href="{{ '/drugs/selpercatinibum/' | relative_url }}">Selpercatinibum</a></li>
+<li><a href="{{ '/drugs/sevofluranum/' | relative_url }}">Sevofluranum</a></li>
+<li><a href="{{ '/drugs/siponimodum/' | relative_url }}">Siponimodum</a></li>
+<li><a href="{{ '/drugs/tapentadolum/' | relative_url }}">Tapentadolum</a></li>
 <li><a href="{{ '/drugs/terazosinum/' | relative_url }}">Terazosinum</a></li>
 <li><a href="{{ '/drugs/thiopentalum/' | relative_url }}">Thiopentalum</a></li>
+<li><a href="{{ '/drugs/tiapridum/' | relative_url }}">Tiapridum</a></li>
+<li><a href="{{ '/drugs/tizanidinum/' | relative_url }}">Tizanidinum</a></li>
+<li><a href="{{ '/drugs/urofollitropinum/' | relative_url }}">Urofollitropinum</a></li>
+<li><a href="{{ '/drugs/vareniclinum/' | relative_url }}">Vareniclinum</a></li>
+<li><a href="{{ '/drugs/ziconotidum/' | relative_url }}">Ziconotidum</a></li>
 </ul>
 </div>
 

@@ -136,7 +136,7 @@ Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSk
 
 ### [Lepra ist nicht vollständig "verschwunden" und wird leicht mit Dermatitis verwechselt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
 
-2026-12-03 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">Lepra</span>
+2026-12-03 <span class="news-indication-tag">Lepra</span> <span class="news-indication-tag">dermatitis</span>
 
 <span class="news-basis">Bezug: “dermatitis” → vorhergesagte Indikation „Dermatitis“ (L2)</span>
 

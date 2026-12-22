@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Magengeschwür (peptic ulcer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Magengeschwür (peptic ulcer disease). 2 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Magengeschwür (peptic ulcer disease). 2 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Magengeschwür (peptic ulcer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Magengeschwür (peptic ulcer disease)?">
-<strong>Magengeschwür (peptic ulcer disease)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Magengeschwür (peptic ulcer disease)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">

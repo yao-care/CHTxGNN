@@ -1,7 +1,527 @@
 {
-  "generated": "2026-12-22T01:54:13.795361+00:00",
-  "count": 428,
+  "generated": "2026-12-22T09:27:15.082246+00:00",
+  "count": 433,
   "news": [
+    {
+      "id": "21f5547840b3",
+      "title": "\"Wünsche werden kleiner\": Was der Krebs an Thorsten Sträters Einstellung zum Leben verändert hat",
+      "published": "2026-12-22T09:05:32+00:00",
+      "sources": [
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXhlSWxUZGNmNU1QNFRhdFZ1R1JfUGNvcjBaLXJZSjFqME16QU9CdXNaVzU1SWdsWHEwTVpYMjJjWGdmZkxDUU12cE0xdWR4WFlob0JPVE5KV0o3NHJMaWU2UzZIRHRuNHdMU0M5dG03dHB6SThJeTJ4NXBkNXRqeHlVY0ZlU3dweVloUktMN3NYM3JiZDZvY1BWQllwdE8ydnhSdEFZdDViR3JCOVZNbFB4SFdLal92cXFnemZ2a2tmbDExd21pRUJmcFl1OUN2b040SFJsdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e6849d493214",
+      "title": "Neues Krebs-Medikament seit 1. Dezember verfügbar: Garmischer Ärzte analysieren Daraxonrasib",
+      "published": "2026-12-22T07:32:43+00:00",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQclE2ajNPRFRYNmVVNW1OYm52WXpMWnY4aUhwdTgtVndMYk55TTZFeHFrclFNRjZZWTB1aTdGYjEtc0x6Vlhjelh4MVc0Y3dadjBaWVRSSTR5al9EaVUyTW1zTEZ0Mkx5bThRa0ltQVlRRDlRVk91WWtrQ0UwZ1NsOVlROTZURG14aVJxRzNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b16cf80da17",
+      "title": "Die 49-jährige Frau, die ihren Tinnitus für altersbedingt hielt, entdeckte einen Tumor am achten Hirnnerv.",
+      "published": "2026-12-22T05:25:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGdWdjVoZkZMVVdGUXRIaUVXWnlib3lBaVRYbXRYel9wT1lGMzF3ZzgwNVg3NlA0NVNlTjRGMHpUVkQxMGhfZE1YLVQ4TFJ5YmVOQWFkZHdPOW5Ddks5c2JPWXRfZHJnN2lqcGw4Z2VzZ3VIWUlxcWRpV1RwZjNUc1F0cElNTHRGQkljMUFVTHVtbGRNNC1HSVh0QVRZZkdFNkhpdFNycw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ca8d2107fca",
+      "title": "🦁 Lebenstraum hilft bei schwerer Krebs-OP",
+      "published": "2026-12-22T03:51:06+00:00",
+      "sources": [
+        {
+          "name": "RND.de",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWG1IVFowck14U0N4ZWZhdmpURDBWYkM2N2FZUnZKYjlBdExNejhCWHAyVzFidndRVTA3Z2Z4UGdPdkVfUmEzWE1DQ0tVdF9NS0NQQ0pILVZvNTdkOUc3VGc4VmRMcXNBazRpc09IcjhXQ3hpcXktSW15YXVlcTNGMUlKbVZ1UE9CUjFIbUdQblBrUS1kcldtVERxT1phRFJrMEJDOEI1d1RkMExRVnVBQjQ5UWhYbnR2SXhMMklReTZNUnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90c2576664ff",
+      "title": "Krebs bei Haustieren: Tierarzt in Großrückerswalde setzt Tumore unter Strom - Freie Presse",
+      "published": "2026-12-21T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Freie Presse",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "17d35ad932ae",
       "title": "Montelukast bei Kleinkindern mit Schlafstörungen verbunden",
@@ -39,6 +559,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -57,6 +582,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -164,6 +694,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -182,6 +717,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -229,6 +769,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -247,6 +792,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -334,6 +884,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -352,6 +907,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -378,6 +938,16 @@
           "name": "hyperthyroidism",
           "keyword": "Schilddrüsenüberfunktion",
           "related_drugs": [
+            {
+              "slug": "cabazitaxelum",
+              "name": "Cabazitaxelum",
+              "url": "/drugs/cabazitaxelum/"
+            },
+            {
+              "slug": "palbociclibum",
+              "name": "Palbociclibum",
+              "url": "/drugs/palbociclibum/"
+            },
             {
               "slug": "tyrosine",
               "name": "Tyrosine",
@@ -429,6 +999,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -447,6 +1022,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -474,64 +1054,14 @@
           "keyword": "SCAD",
           "related_drugs": [
             {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "travoprostum",
               "name": "Travoprostum",
               "url": "/drugs/travoprostum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -694,6 +1224,11 @@
           "keyword": "Erkältung",
           "related_drugs": [
             {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
@@ -722,6 +1257,11 @@
           "name": "common cold",
           "keyword": "Erkältung",
           "related_drugs": [
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
             {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
@@ -773,6 +1313,11 @@
           "keyword": "Erkältung",
           "related_drugs": [
             {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
@@ -823,6 +1368,11 @@
           "keyword": "Erkältung",
           "related_drugs": [
             {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
@@ -872,6 +1422,11 @@
           "name": "common cold",
           "keyword": "Erkältung",
           "related_drugs": [
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
             {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
@@ -2394,6 +2949,16 @@
               "url": "/drugs/cisatracurium/"
             },
             {
+              "slug": "glucagonum",
+              "name": "Glucagonum",
+              "url": "/drugs/glucagonum/"
+            },
+            {
+              "slug": "methocarbamolum",
+              "name": "Methocarbamolum",
+              "url": "/drugs/methocarbamolum/"
+            },
+            {
               "slug": "sulthiame",
               "name": "Sulthiame",
               "url": "/drugs/sulthiame/"
@@ -3336,6 +3901,11 @@
           "keyword": "Akne",
           "related_drugs": [
             {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
               "slug": "clotrimazolum",
               "name": "Clotrimazolum",
               "url": "/drugs/clotrimazolum/"
@@ -3354,6 +3924,16 @@
               "slug": "mebendazolum",
               "name": "Mebendazolum",
               "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
             }
           ]
         }
@@ -3411,6 +3991,11 @@
               "url": "/drugs/dexmethylphenidatum/"
             },
             {
+              "slug": "iobenguanum",
+              "name": "Iobenguanum",
+              "url": "/drugs/iobenguanum/"
+            },
+            {
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
@@ -3419,6 +4004,11 @@
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
             }
           ]
         }
@@ -3471,9 +4061,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -3526,6 +4131,16 @@
           "keyword": "Migräne",
           "related_drugs": [
             {
+              "slug": "apixabanum",
+              "name": "Apixabanum",
+              "url": "/drugs/apixabanum/"
+            },
+            {
+              "slug": "bromazepamum",
+              "name": "Bromazepamum",
+              "url": "/drugs/bromazepamum/"
+            },
+            {
               "slug": "camphor",
               "name": "Camphor",
               "url": "/drugs/camphor/"
@@ -3546,9 +4161,54 @@
               "url": "/drugs/dapoxetinum/"
             },
             {
+              "slug": "dexketoprofenum",
+              "name": "Dexketoprofenum",
+              "url": "/drugs/dexketoprofenum/"
+            },
+            {
+              "slug": "dexmedetomidinum",
+              "name": "Dexmedetomidinum",
+              "url": "/drugs/dexmedetomidinum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "doxazosinum",
               "name": "Doxazosinum",
               "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "etoricoxibum",
+              "name": "Etoricoxibum",
+              "url": "/drugs/etoricoxibum/"
+            },
+            {
+              "slug": "exemestanum",
+              "name": "Exemestanum",
+              "url": "/drugs/exemestanum/"
+            },
+            {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
+            },
+            {
+              "slug": "memantinum",
+              "name": "Memantinum",
+              "url": "/drugs/memantinum/"
             },
             {
               "slug": "metamizole",
@@ -3556,9 +4216,19 @@
               "url": "/drugs/metamizole/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
               "slug": "morphinum",
               "name": "Morphinum",
               "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "palonosetronum",
+              "name": "Palonosetronum",
+              "url": "/drugs/palonosetronum/"
             },
             {
               "slug": "prasugrelum",
@@ -3571,6 +4241,36 @@
               "url": "/drugs/pregabalinum/"
             },
             {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "ropivacainum",
+              "name": "Ropivacainum",
+              "url": "/drugs/ropivacainum/"
+            },
+            {
+              "slug": "selpercatinibum",
+              "name": "Selpercatinibum",
+              "url": "/drugs/selpercatinibum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
+              "slug": "siponimodum",
+              "name": "Siponimodum",
+              "url": "/drugs/siponimodum/"
+            },
+            {
+              "slug": "tapentadolum",
+              "name": "Tapentadolum",
+              "url": "/drugs/tapentadolum/"
+            },
+            {
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
@@ -3579,6 +4279,31 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tiapridum",
+              "name": "Tiapridum",
+              "url": "/drugs/tiapridum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            },
+            {
+              "slug": "ziconotidum",
+              "name": "Ziconotidum",
+              "url": "/drugs/ziconotidum/"
             }
           ]
         }
@@ -3696,6 +4421,11 @@
               "url": "/drugs/dexmethylphenidatum/"
             },
             {
+              "slug": "iobenguanum",
+              "name": "Iobenguanum",
+              "url": "/drugs/iobenguanum/"
+            },
+            {
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
@@ -3704,6 +4434,11 @@
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
             }
           ]
         }
@@ -3751,9 +4486,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -3806,9 +4556,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -3867,9 +4632,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -3922,9 +4702,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -3977,9 +4772,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -4032,9 +4842,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -4091,9 +4916,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -4146,9 +4986,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -4201,6 +5056,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -4211,14 +5071,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -4234,6 +5114,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -4366,6 +5251,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -4384,6 +5274,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -4431,6 +5326,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -4449,6 +5349,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -4496,6 +5401,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -4514,6 +5424,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -4696,6 +5611,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -4706,14 +5626,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -4729,6 +5669,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -4820,9 +5765,34 @@
               "url": "/drugs/bosentanum/"
             },
             {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
               "slug": "metamizole",
               "name": "Metamizole",
               "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
             }
           ]
         }
@@ -4870,6 +5840,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -4880,14 +5855,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -4903,6 +5898,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -4925,6 +5925,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -4935,14 +5940,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -4958,6 +5983,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -4980,6 +6010,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -4990,14 +6025,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -5013,6 +6068,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -5076,6 +6136,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -5086,14 +6151,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -5109,6 +6194,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -5241,6 +6331,11 @@
           "keyword": "Erkältung",
           "related_drugs": [
             {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
@@ -5265,6 +6360,11 @@
           "name": "common cold",
           "keyword": "Erkältung",
           "related_drugs": [
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
             {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
@@ -5340,6 +6440,11 @@
           "name": "common cold",
           "keyword": "Erkältung",
           "related_drugs": [
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
             {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
@@ -5719,9 +6824,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -5793,9 +6913,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -6237,9 +7372,39 @@
               "url": "/drugs/camphor/"
             },
             {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "fentanylum",
+              "name": "Fentanylum",
+              "url": "/drugs/fentanylum/"
+            },
+            {
+              "slug": "granisetronum",
+              "name": "Granisetronum",
+              "url": "/drugs/granisetronum/"
+            },
+            {
               "slug": "guanfacinum",
               "name": "Guanfacinum",
               "url": "/drugs/guanfacinum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
             },
             {
               "slug": "morphinum",
@@ -6247,9 +7412,29 @@
               "url": "/drugs/morphinum/"
             },
             {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "zonisamidum",
+              "name": "Zonisamidum",
+              "url": "/drugs/zonisamidum/"
             }
           ]
         }
@@ -6536,6 +7721,11 @@
           "keyword": "MALS",
           "related_drugs": [
             {
+              "slug": "amorolfinum",
+              "name": "Amorolfinum",
+              "url": "/drugs/amorolfinum/"
+            },
+            {
               "slug": "bezlotoxumabum",
               "name": "Bezlotoxumabum",
               "url": "/drugs/bezlotoxumabum/"
@@ -6564,6 +7754,11 @@
           "name": "celiac trunk compression syndrome",
           "keyword": "MALS",
           "related_drugs": [
+            {
+              "slug": "amorolfinum",
+              "name": "Amorolfinum",
+              "url": "/drugs/amorolfinum/"
+            },
             {
               "slug": "bezlotoxumabum",
               "name": "Bezlotoxumabum",
@@ -6694,6 +7889,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -6704,14 +7904,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -6727,6 +7947,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -6749,6 +7974,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -6759,14 +7989,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -6782,6 +8032,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -6929,9 +8184,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -7148,6 +8418,16 @@
               "url": "/drugs/cisatracurium/"
             },
             {
+              "slug": "glucagonum",
+              "name": "Glucagonum",
+              "url": "/drugs/glucagonum/"
+            },
+            {
+              "slug": "methocarbamolum",
+              "name": "Methocarbamolum",
+              "url": "/drugs/methocarbamolum/"
+            },
+            {
               "slug": "sulthiame",
               "name": "Sulthiame",
               "url": "/drugs/sulthiame/"
@@ -7228,6 +8508,11 @@
           "keyword": "Erkältung",
           "related_drugs": [
             {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
@@ -7252,6 +8537,11 @@
           "name": "common cold",
           "keyword": "Erkältung",
           "related_drugs": [
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
             {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
@@ -7328,6 +8618,11 @@
           "keyword": "Erkältung",
           "related_drugs": [
             {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
@@ -7352,6 +8647,11 @@
           "name": "common cold",
           "keyword": "Erkältung",
           "related_drugs": [
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
             {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
@@ -7447,9 +8747,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -7502,9 +8817,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -7563,9 +8893,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -7618,9 +8963,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -7673,9 +9033,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -7728,9 +9103,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -7783,9 +9173,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -7838,9 +9243,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -7893,9 +9313,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -9771,6 +11206,11 @@
           "keyword": "MALS",
           "related_drugs": [
             {
+              "slug": "amorolfinum",
+              "name": "Amorolfinum",
+              "url": "/drugs/amorolfinum/"
+            },
+            {
               "slug": "bezlotoxumabum",
               "name": "Bezlotoxumabum",
               "url": "/drugs/bezlotoxumabum/"
@@ -9801,9 +11241,34 @@
               "url": "/drugs/bosentanum/"
             },
             {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
               "slug": "metamizole",
               "name": "Metamizole",
               "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
             }
           ]
         }
@@ -9831,9 +11296,34 @@
               "url": "/drugs/bosentanum/"
             },
             {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
               "slug": "metamizole",
               "name": "Metamizole",
               "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
             }
           ]
         }
@@ -9951,9 +11441,34 @@
               "url": "/drugs/bosentanum/"
             },
             {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
               "slug": "metamizole",
               "name": "Metamizole",
               "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
             }
           ]
         }
@@ -10041,9 +11556,34 @@
               "url": "/drugs/bosentanum/"
             },
             {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
               "slug": "metamizole",
               "name": "Metamizole",
               "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
             }
           ]
         }
@@ -10416,6 +11956,16 @@
           "keyword": "Migräne",
           "related_drugs": [
             {
+              "slug": "apixabanum",
+              "name": "Apixabanum",
+              "url": "/drugs/apixabanum/"
+            },
+            {
+              "slug": "bromazepamum",
+              "name": "Bromazepamum",
+              "url": "/drugs/bromazepamum/"
+            },
+            {
               "slug": "camphor",
               "name": "Camphor",
               "url": "/drugs/camphor/"
@@ -10436,9 +11986,54 @@
               "url": "/drugs/dapoxetinum/"
             },
             {
+              "slug": "dexketoprofenum",
+              "name": "Dexketoprofenum",
+              "url": "/drugs/dexketoprofenum/"
+            },
+            {
+              "slug": "dexmedetomidinum",
+              "name": "Dexmedetomidinum",
+              "url": "/drugs/dexmedetomidinum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "doxazosinum",
               "name": "Doxazosinum",
               "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "etoricoxibum",
+              "name": "Etoricoxibum",
+              "url": "/drugs/etoricoxibum/"
+            },
+            {
+              "slug": "exemestanum",
+              "name": "Exemestanum",
+              "url": "/drugs/exemestanum/"
+            },
+            {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
+            },
+            {
+              "slug": "memantinum",
+              "name": "Memantinum",
+              "url": "/drugs/memantinum/"
             },
             {
               "slug": "metamizole",
@@ -10446,9 +12041,19 @@
               "url": "/drugs/metamizole/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
               "slug": "morphinum",
               "name": "Morphinum",
               "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "palonosetronum",
+              "name": "Palonosetronum",
+              "url": "/drugs/palonosetronum/"
             },
             {
               "slug": "prasugrelum",
@@ -10461,6 +12066,36 @@
               "url": "/drugs/pregabalinum/"
             },
             {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "ropivacainum",
+              "name": "Ropivacainum",
+              "url": "/drugs/ropivacainum/"
+            },
+            {
+              "slug": "selpercatinibum",
+              "name": "Selpercatinibum",
+              "url": "/drugs/selpercatinibum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
+              "slug": "siponimodum",
+              "name": "Siponimodum",
+              "url": "/drugs/siponimodum/"
+            },
+            {
+              "slug": "tapentadolum",
+              "name": "Tapentadolum",
+              "url": "/drugs/tapentadolum/"
+            },
+            {
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
@@ -10469,6 +12104,31 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tiapridum",
+              "name": "Tiapridum",
+              "url": "/drugs/tiapridum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            },
+            {
+              "slug": "ziconotidum",
+              "name": "Ziconotidum",
+              "url": "/drugs/ziconotidum/"
             }
           ]
         }
@@ -10520,6 +12180,11 @@
           "name": "celiac trunk compression syndrome",
           "keyword": "MALS",
           "related_drugs": [
+            {
+              "slug": "amorolfinum",
+              "name": "Amorolfinum",
+              "url": "/drugs/amorolfinum/"
+            },
             {
               "slug": "bezlotoxumabum",
               "name": "Bezlotoxumabum",
@@ -10640,6 +12305,16 @@
           "keyword": "Migräne",
           "related_drugs": [
             {
+              "slug": "apixabanum",
+              "name": "Apixabanum",
+              "url": "/drugs/apixabanum/"
+            },
+            {
+              "slug": "bromazepamum",
+              "name": "Bromazepamum",
+              "url": "/drugs/bromazepamum/"
+            },
+            {
               "slug": "camphor",
               "name": "Camphor",
               "url": "/drugs/camphor/"
@@ -10660,9 +12335,54 @@
               "url": "/drugs/dapoxetinum/"
             },
             {
+              "slug": "dexketoprofenum",
+              "name": "Dexketoprofenum",
+              "url": "/drugs/dexketoprofenum/"
+            },
+            {
+              "slug": "dexmedetomidinum",
+              "name": "Dexmedetomidinum",
+              "url": "/drugs/dexmedetomidinum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "doxazosinum",
               "name": "Doxazosinum",
               "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "etoricoxibum",
+              "name": "Etoricoxibum",
+              "url": "/drugs/etoricoxibum/"
+            },
+            {
+              "slug": "exemestanum",
+              "name": "Exemestanum",
+              "url": "/drugs/exemestanum/"
+            },
+            {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
+            },
+            {
+              "slug": "memantinum",
+              "name": "Memantinum",
+              "url": "/drugs/memantinum/"
             },
             {
               "slug": "metamizole",
@@ -10670,9 +12390,19 @@
               "url": "/drugs/metamizole/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
               "slug": "morphinum",
               "name": "Morphinum",
               "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "palonosetronum",
+              "name": "Palonosetronum",
+              "url": "/drugs/palonosetronum/"
             },
             {
               "slug": "prasugrelum",
@@ -10685,6 +12415,36 @@
               "url": "/drugs/pregabalinum/"
             },
             {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "ropivacainum",
+              "name": "Ropivacainum",
+              "url": "/drugs/ropivacainum/"
+            },
+            {
+              "slug": "selpercatinibum",
+              "name": "Selpercatinibum",
+              "url": "/drugs/selpercatinibum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
+              "slug": "siponimodum",
+              "name": "Siponimodum",
+              "url": "/drugs/siponimodum/"
+            },
+            {
+              "slug": "tapentadolum",
+              "name": "Tapentadolum",
+              "url": "/drugs/tapentadolum/"
+            },
+            {
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
@@ -10693,6 +12453,31 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tiapridum",
+              "name": "Tiapridum",
+              "url": "/drugs/tiapridum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            },
+            {
+              "slug": "ziconotidum",
+              "name": "Ziconotidum",
+              "url": "/drugs/ziconotidum/"
             }
           ]
         }
@@ -10715,6 +12500,16 @@
           "keyword": "Migräne",
           "related_drugs": [
             {
+              "slug": "apixabanum",
+              "name": "Apixabanum",
+              "url": "/drugs/apixabanum/"
+            },
+            {
+              "slug": "bromazepamum",
+              "name": "Bromazepamum",
+              "url": "/drugs/bromazepamum/"
+            },
+            {
               "slug": "camphor",
               "name": "Camphor",
               "url": "/drugs/camphor/"
@@ -10735,9 +12530,54 @@
               "url": "/drugs/dapoxetinum/"
             },
             {
+              "slug": "dexketoprofenum",
+              "name": "Dexketoprofenum",
+              "url": "/drugs/dexketoprofenum/"
+            },
+            {
+              "slug": "dexmedetomidinum",
+              "name": "Dexmedetomidinum",
+              "url": "/drugs/dexmedetomidinum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "doxazosinum",
               "name": "Doxazosinum",
               "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "etoricoxibum",
+              "name": "Etoricoxibum",
+              "url": "/drugs/etoricoxibum/"
+            },
+            {
+              "slug": "exemestanum",
+              "name": "Exemestanum",
+              "url": "/drugs/exemestanum/"
+            },
+            {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
+            },
+            {
+              "slug": "memantinum",
+              "name": "Memantinum",
+              "url": "/drugs/memantinum/"
             },
             {
               "slug": "metamizole",
@@ -10745,9 +12585,19 @@
               "url": "/drugs/metamizole/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
               "slug": "morphinum",
               "name": "Morphinum",
               "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "palonosetronum",
+              "name": "Palonosetronum",
+              "url": "/drugs/palonosetronum/"
             },
             {
               "slug": "prasugrelum",
@@ -10760,6 +12610,36 @@
               "url": "/drugs/pregabalinum/"
             },
             {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "ropivacainum",
+              "name": "Ropivacainum",
+              "url": "/drugs/ropivacainum/"
+            },
+            {
+              "slug": "selpercatinibum",
+              "name": "Selpercatinibum",
+              "url": "/drugs/selpercatinibum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
+              "slug": "siponimodum",
+              "name": "Siponimodum",
+              "url": "/drugs/siponimodum/"
+            },
+            {
+              "slug": "tapentadolum",
+              "name": "Tapentadolum",
+              "url": "/drugs/tapentadolum/"
+            },
+            {
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
@@ -10768,6 +12648,31 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tiapridum",
+              "name": "Tiapridum",
+              "url": "/drugs/tiapridum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            },
+            {
+              "slug": "ziconotidum",
+              "name": "Ziconotidum",
+              "url": "/drugs/ziconotidum/"
             }
           ]
         }
@@ -10790,6 +12695,16 @@
           "keyword": "Migräne",
           "related_drugs": [
             {
+              "slug": "apixabanum",
+              "name": "Apixabanum",
+              "url": "/drugs/apixabanum/"
+            },
+            {
+              "slug": "bromazepamum",
+              "name": "Bromazepamum",
+              "url": "/drugs/bromazepamum/"
+            },
+            {
               "slug": "camphor",
               "name": "Camphor",
               "url": "/drugs/camphor/"
@@ -10810,9 +12725,54 @@
               "url": "/drugs/dapoxetinum/"
             },
             {
+              "slug": "dexketoprofenum",
+              "name": "Dexketoprofenum",
+              "url": "/drugs/dexketoprofenum/"
+            },
+            {
+              "slug": "dexmedetomidinum",
+              "name": "Dexmedetomidinum",
+              "url": "/drugs/dexmedetomidinum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "doxazosinum",
               "name": "Doxazosinum",
               "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "etoricoxibum",
+              "name": "Etoricoxibum",
+              "url": "/drugs/etoricoxibum/"
+            },
+            {
+              "slug": "exemestanum",
+              "name": "Exemestanum",
+              "url": "/drugs/exemestanum/"
+            },
+            {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
+            },
+            {
+              "slug": "memantinum",
+              "name": "Memantinum",
+              "url": "/drugs/memantinum/"
             },
             {
               "slug": "metamizole",
@@ -10820,9 +12780,19 @@
               "url": "/drugs/metamizole/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
               "slug": "morphinum",
               "name": "Morphinum",
               "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "palonosetronum",
+              "name": "Palonosetronum",
+              "url": "/drugs/palonosetronum/"
             },
             {
               "slug": "prasugrelum",
@@ -10835,6 +12805,36 @@
               "url": "/drugs/pregabalinum/"
             },
             {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "ropivacainum",
+              "name": "Ropivacainum",
+              "url": "/drugs/ropivacainum/"
+            },
+            {
+              "slug": "selpercatinibum",
+              "name": "Selpercatinibum",
+              "url": "/drugs/selpercatinibum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
+              "slug": "siponimodum",
+              "name": "Siponimodum",
+              "url": "/drugs/siponimodum/"
+            },
+            {
+              "slug": "tapentadolum",
+              "name": "Tapentadolum",
+              "url": "/drugs/tapentadolum/"
+            },
+            {
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
@@ -10843,6 +12843,31 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tiapridum",
+              "name": "Tiapridum",
+              "url": "/drugs/tiapridum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            },
+            {
+              "slug": "ziconotidum",
+              "name": "Ziconotidum",
+              "url": "/drugs/ziconotidum/"
             }
           ]
         }
@@ -10865,6 +12890,16 @@
           "keyword": "Migräne",
           "related_drugs": [
             {
+              "slug": "apixabanum",
+              "name": "Apixabanum",
+              "url": "/drugs/apixabanum/"
+            },
+            {
+              "slug": "bromazepamum",
+              "name": "Bromazepamum",
+              "url": "/drugs/bromazepamum/"
+            },
+            {
               "slug": "camphor",
               "name": "Camphor",
               "url": "/drugs/camphor/"
@@ -10885,9 +12920,54 @@
               "url": "/drugs/dapoxetinum/"
             },
             {
+              "slug": "dexketoprofenum",
+              "name": "Dexketoprofenum",
+              "url": "/drugs/dexketoprofenum/"
+            },
+            {
+              "slug": "dexmedetomidinum",
+              "name": "Dexmedetomidinum",
+              "url": "/drugs/dexmedetomidinum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "doxazosinum",
               "name": "Doxazosinum",
               "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "etoricoxibum",
+              "name": "Etoricoxibum",
+              "url": "/drugs/etoricoxibum/"
+            },
+            {
+              "slug": "exemestanum",
+              "name": "Exemestanum",
+              "url": "/drugs/exemestanum/"
+            },
+            {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
+            },
+            {
+              "slug": "memantinum",
+              "name": "Memantinum",
+              "url": "/drugs/memantinum/"
             },
             {
               "slug": "metamizole",
@@ -10895,9 +12975,19 @@
               "url": "/drugs/metamizole/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
               "slug": "morphinum",
               "name": "Morphinum",
               "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "palonosetronum",
+              "name": "Palonosetronum",
+              "url": "/drugs/palonosetronum/"
             },
             {
               "slug": "prasugrelum",
@@ -10910,6 +13000,36 @@
               "url": "/drugs/pregabalinum/"
             },
             {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "ropivacainum",
+              "name": "Ropivacainum",
+              "url": "/drugs/ropivacainum/"
+            },
+            {
+              "slug": "selpercatinibum",
+              "name": "Selpercatinibum",
+              "url": "/drugs/selpercatinibum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
+              "slug": "siponimodum",
+              "name": "Siponimodum",
+              "url": "/drugs/siponimodum/"
+            },
+            {
+              "slug": "tapentadolum",
+              "name": "Tapentadolum",
+              "url": "/drugs/tapentadolum/"
+            },
+            {
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
@@ -10918,6 +13038,31 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tiapridum",
+              "name": "Tiapridum",
+              "url": "/drugs/tiapridum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            },
+            {
+              "slug": "ziconotidum",
+              "name": "Ziconotidum",
+              "url": "/drugs/ziconotidum/"
             }
           ]
         }
@@ -11159,6 +13304,11 @@
               "url": "/drugs/esketaminum/"
             },
             {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
               "slug": "moclobemidum",
               "name": "Moclobemidum",
               "url": "/drugs/moclobemidum/"
@@ -11309,6 +13459,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -11327,6 +13482,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -11399,6 +13559,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -11417,6 +13582,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -11464,6 +13634,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -11482,6 +13657,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -13280,6 +15460,11 @@
               "slug": "tryptophan",
               "name": "Tryptophan",
               "url": "/drugs/tryptophan/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
             }
           ]
         }
@@ -13380,6 +15565,16 @@
               "slug": "cisatracurium",
               "name": "CISATRACURIUM",
               "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "glucagonum",
+              "name": "Glucagonum",
+              "url": "/drugs/glucagonum/"
+            },
+            {
+              "slug": "methocarbamolum",
+              "name": "Methocarbamolum",
+              "url": "/drugs/methocarbamolum/"
             },
             {
               "slug": "sulthiame",
@@ -13490,6 +15685,11 @@
               "slug": "tryptophan",
               "name": "Tryptophan",
               "url": "/drugs/tryptophan/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
             }
           ]
         }
@@ -13512,9 +15712,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -13647,6 +15862,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -13665,6 +15885,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -13712,6 +15937,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -13730,6 +15960,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -13832,9 +16067,34 @@
               "url": "/drugs/bosentanum/"
             },
             {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
               "slug": "metamizole",
               "name": "Metamizole",
               "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
             }
           ]
         }
@@ -13862,9 +16122,34 @@
               "url": "/drugs/bosentanum/"
             },
             {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
               "slug": "metamizole",
               "name": "Metamizole",
               "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
             }
           ]
         }
@@ -13892,9 +16177,34 @@
               "url": "/drugs/denosumabum/"
             },
             {
+              "slug": "guselkumabum",
+              "name": "Guselkumabum",
+              "url": "/drugs/guselkumabum/"
+            },
+            {
               "slug": "lifitegrastum",
               "name": "Lifitegrastum",
               "url": "/drugs/lifitegrastum/"
+            },
+            {
+              "slug": "pegfilgrastimum",
+              "name": "Pegfilgrastimum",
+              "url": "/drugs/pegfilgrastimum/"
+            },
+            {
+              "slug": "sotaterceptum",
+              "name": "Sotaterceptum",
+              "url": "/drugs/sotaterceptum/"
+            },
+            {
+              "slug": "sulprostonum",
+              "name": "Sulprostonum",
+              "url": "/drugs/sulprostonum/"
+            },
+            {
+              "slug": "tildrakizumabum",
+              "name": "Tildrakizumabum",
+              "url": "/drugs/tildrakizumabum/"
             }
           ]
         }
@@ -14881,9 +17191,29 @@
           "keyword": "Lepra",
           "related_drugs": [
             {
+              "slug": "aprepitantum",
+              "name": "Aprepitantum",
+              "url": "/drugs/aprepitantum/"
+            },
+            {
+              "slug": "bicalutamidum",
+              "name": "Bicalutamidum",
+              "url": "/drugs/bicalutamidum/"
+            },
+            {
               "slug": "echinacea",
               "name": "ECHINACEA",
               "url": "/drugs/echinacea/"
+            },
+            {
+              "slug": "flucloxacillinum",
+              "name": "Flucloxacillinum",
+              "url": "/drugs/flucloxacillinum/"
+            },
+            {
+              "slug": "fosaprepitantum",
+              "name": "Fosaprepitantum",
+              "url": "/drugs/fosaprepitantum/"
             },
             {
               "slug": "lumacaftor",
@@ -14894,6 +17224,11 @@
               "slug": "prasugrelum",
               "name": "Prasugrelum",
               "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "rifabutinum",
+              "name": "Rifabutinum",
+              "url": "/drugs/rifabutinum/"
             },
             {
               "slug": "tezacaftor",
@@ -15007,6 +17342,58 @@
       "keywords": [
         {
           "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "aprepitantum",
+              "name": "Aprepitantum",
+              "url": "/drugs/aprepitantum/"
+            },
+            {
+              "slug": "bicalutamidum",
+              "name": "Bicalutamidum",
+              "url": "/drugs/bicalutamidum/"
+            },
+            {
+              "slug": "echinacea",
+              "name": "ECHINACEA",
+              "url": "/drugs/echinacea/"
+            },
+            {
+              "slug": "flucloxacillinum",
+              "name": "Flucloxacillinum",
+              "url": "/drugs/flucloxacillinum/"
+            },
+            {
+              "slug": "fosaprepitantum",
+              "name": "Fosaprepitantum",
+              "url": "/drugs/fosaprepitantum/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "rifabutinum",
+              "name": "Rifabutinum",
+              "url": "/drugs/rifabutinum/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
           "name": "dermatitis",
           "keyword": "dermatitis",
           "related_drugs": [
@@ -15029,33 +17416,6 @@
               "slug": "ustekinumabum",
               "name": "Ustekinumabum",
               "url": "/drugs/ustekinumabum/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Lepra",
-          "related_drugs": [
-            {
-              "slug": "echinacea",
-              "name": "ECHINACEA",
-              "url": "/drugs/echinacea/"
-            },
-            {
-              "slug": "lumacaftor",
-              "name": "Lumacaftor",
-              "url": "/drugs/lumacaftor/"
-            },
-            {
-              "slug": "prasugrelum",
-              "name": "Prasugrelum",
-              "url": "/drugs/prasugrelum/"
-            },
-            {
-              "slug": "tezacaftor",
-              "name": "Tezacaftor",
-              "url": "/drugs/tezacaftor/"
             }
           ]
         }
@@ -15133,6 +17493,11 @@
           "keyword": "Erkältung",
           "related_drugs": [
             {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
@@ -15158,6 +17523,11 @@
           "keyword": "Erkältung",
           "related_drugs": [
             {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
@@ -15182,6 +17552,11 @@
           "name": "common cold",
           "keyword": "Erkältung",
           "related_drugs": [
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
             {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
@@ -15228,6 +17603,11 @@
               "url": "/drugs/diazepamum/"
             },
             {
+              "slug": "lormetazepamum",
+              "name": "Lormetazepamum",
+              "url": "/drugs/lormetazepamum/"
+            },
+            {
               "slug": "midazolamum",
               "name": "Midazolamum",
               "url": "/drugs/midazolamum/"
@@ -15246,6 +17626,11 @@
               "slug": "pitolisantum",
               "name": "Pitolisantum",
               "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pridinolum",
+              "name": "Pridinolum",
+              "url": "/drugs/pridinolum/"
             },
             {
               "slug": "tryptophan",
@@ -15272,6 +17657,11 @@
           "name": "common cold",
           "keyword": "Erkältung",
           "related_drugs": [
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
             {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
@@ -15497,6 +17887,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -15507,14 +17902,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -15530,6 +17945,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -15552,6 +17972,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -15562,14 +17987,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -15585,6 +18030,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -15661,6 +18111,16 @@
               "url": "/drugs/atorvastatinum/"
             },
             {
+              "slug": "cabazitaxelum",
+              "name": "Cabazitaxelum",
+              "url": "/drugs/cabazitaxelum/"
+            },
+            {
+              "slug": "darolutamidum",
+              "name": "Darolutamidum",
+              "url": "/drugs/darolutamidum/"
+            },
+            {
               "slug": "deferasiroxum",
               "name": "Deferasiroxum",
               "url": "/drugs/deferasiroxum/"
@@ -15681,9 +18141,19 @@
               "url": "/drugs/fluvastatinum/"
             },
             {
+              "slug": "fulvestrantum",
+              "name": "Fulvestrantum",
+              "url": "/drugs/fulvestrantum/"
+            },
+            {
               "slug": "glecaprevir",
               "name": "Glecaprevir",
               "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "lurbinectedinum",
+              "name": "Lurbinectedinum",
+              "url": "/drugs/lurbinectedinum/"
             },
             {
               "slug": "pibrentasvir",
@@ -15701,9 +18171,24 @@
               "url": "/drugs/prucalopridum/"
             },
             {
+              "slug": "remdesivirum",
+              "name": "Remdesivirum",
+              "url": "/drugs/remdesivirum/"
+            },
+            {
+              "slug": "rifabutinum",
+              "name": "Rifabutinum",
+              "url": "/drugs/rifabutinum/"
+            },
+            {
               "slug": "rifampicinum",
               "name": "Rifampicinum",
               "url": "/drugs/rifampicinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
             },
             {
               "slug": "rosuvastatinum",
@@ -15844,6 +18329,11 @@
               "slug": "tryptophan",
               "name": "Tryptophan",
               "url": "/drugs/tryptophan/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
             }
           ]
         }
@@ -15989,6 +18479,11 @@
               "slug": "tryptophan",
               "name": "Tryptophan",
               "url": "/drugs/tryptophan/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
             }
           ]
         }
@@ -16040,6 +18535,16 @@
               "url": "/drugs/cisatracurium/"
             },
             {
+              "slug": "glucagonum",
+              "name": "Glucagonum",
+              "url": "/drugs/glucagonum/"
+            },
+            {
+              "slug": "methocarbamolum",
+              "name": "Methocarbamolum",
+              "url": "/drugs/methocarbamolum/"
+            },
+            {
               "slug": "sulthiame",
               "name": "Sulthiame",
               "url": "/drugs/sulthiame/"
@@ -16069,6 +18574,11 @@
           "name": "common cold",
           "keyword": "Erkältung",
           "related_drugs": [
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
             {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
@@ -16100,9 +18610,34 @@
               "url": "/drugs/denosumabum/"
             },
             {
+              "slug": "guselkumabum",
+              "name": "Guselkumabum",
+              "url": "/drugs/guselkumabum/"
+            },
+            {
               "slug": "lifitegrastum",
               "name": "Lifitegrastum",
               "url": "/drugs/lifitegrastum/"
+            },
+            {
+              "slug": "pegfilgrastimum",
+              "name": "Pegfilgrastimum",
+              "url": "/drugs/pegfilgrastimum/"
+            },
+            {
+              "slug": "sotaterceptum",
+              "name": "Sotaterceptum",
+              "url": "/drugs/sotaterceptum/"
+            },
+            {
+              "slug": "sulprostonum",
+              "name": "Sulprostonum",
+              "url": "/drugs/sulprostonum/"
+            },
+            {
+              "slug": "tildrakizumabum",
+              "name": "Tildrakizumabum",
+              "url": "/drugs/tildrakizumabum/"
             }
           ]
         }
@@ -16240,9 +18775,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -16295,6 +18845,11 @@
           "keyword": "Akne",
           "related_drugs": [
             {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
               "slug": "clotrimazolum",
               "name": "Clotrimazolum",
               "url": "/drugs/clotrimazolum/"
@@ -16313,6 +18868,16 @@
               "slug": "mebendazolum",
               "name": "Mebendazolum",
               "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
             }
           ]
         }
@@ -16335,9 +18900,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -16390,9 +18970,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -16535,9 +19130,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -16975,6 +19585,11 @@
           "keyword": "Akne",
           "related_drugs": [
             {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
               "slug": "clotrimazolum",
               "name": "Clotrimazolum",
               "url": "/drugs/clotrimazolum/"
@@ -16993,6 +19608,16 @@
               "slug": "mebendazolum",
               "name": "Mebendazolum",
               "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
             }
           ]
         }
@@ -17181,6 +19806,16 @@
           "name": "neuroblastoma",
           "keyword": "Neuroblastom",
           "related_drugs": [
+            {
+              "slug": "anastrozolum",
+              "name": "Anastrozolum",
+              "url": "/drugs/anastrozolum/"
+            },
+            {
+              "slug": "cabazitaxelum",
+              "name": "Cabazitaxelum",
+              "url": "/drugs/cabazitaxelum/"
+            },
             {
               "slug": "cytarabinum",
               "name": "Cytarabinum",
@@ -17409,6 +20044,16 @@
           "keyword": "Neuroblastom",
           "related_drugs": [
             {
+              "slug": "anastrozolum",
+              "name": "Anastrozolum",
+              "url": "/drugs/anastrozolum/"
+            },
+            {
+              "slug": "cabazitaxelum",
+              "name": "Cabazitaxelum",
+              "url": "/drugs/cabazitaxelum/"
+            },
+            {
               "slug": "cytarabinum",
               "name": "Cytarabinum",
               "url": "/drugs/cytarabinum/"
@@ -17443,6 +20088,16 @@
           "name": "neuroblastoma",
           "keyword": "Neuroblastom",
           "related_drugs": [
+            {
+              "slug": "anastrozolum",
+              "name": "Anastrozolum",
+              "url": "/drugs/anastrozolum/"
+            },
+            {
+              "slug": "cabazitaxelum",
+              "name": "Cabazitaxelum",
+              "url": "/drugs/cabazitaxelum/"
+            },
             {
               "slug": "cytarabinum",
               "name": "Cytarabinum",
@@ -17608,6 +20263,11 @@
           "keyword": "Alopezie",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -17618,14 +20278,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -17641,6 +20321,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -17753,6 +20438,21 @@
           "keyword": "Anaphylaxie",
           "related_drugs": [
             {
+              "slug": "indacaterolum",
+              "name": "Indacaterolum",
+              "url": "/drugs/indacaterolum/"
+            },
+            {
+              "slug": "methocarbamolum",
+              "name": "Methocarbamolum",
+              "url": "/drugs/methocarbamolum/"
+            },
+            {
+              "slug": "regadenosonum",
+              "name": "Regadenosonum",
+              "url": "/drugs/regadenosonum/"
+            },
+            {
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
@@ -17783,6 +20483,11 @@
           "keyword": "Akne",
           "related_drugs": [
             {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
               "slug": "clotrimazolum",
               "name": "Clotrimazolum",
               "url": "/drugs/clotrimazolum/"
@@ -17801,6 +20506,16 @@
               "slug": "mebendazolum",
               "name": "Mebendazolum",
               "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
             }
           ]
         }
@@ -17861,6 +20576,11 @@
               "slug": "tryptophan",
               "name": "Tryptophan",
               "url": "/drugs/tryptophan/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
             }
           ]
         }
@@ -17883,9 +20603,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -17938,6 +20673,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -17948,14 +20688,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -17971,6 +20731,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -18138,6 +20903,11 @@
           "keyword": "Haarausfall",
           "related_drugs": [
             {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
               "slug": "bimatoprostum",
               "name": "Bimatoprostum",
               "url": "/drugs/bimatoprostum/"
@@ -18148,14 +20918,34 @@
               "url": "/drugs/diazoxidum/"
             },
             {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
               "slug": "dorzolamidum",
               "name": "Dorzolamidum",
               "url": "/drugs/dorzolamidum/"
             },
             {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
               "slug": "moxonidinum",
               "name": "Moxonidinum",
               "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
             },
             {
               "slug": "tamsulosinum",
@@ -18171,6 +20961,11 @@
               "slug": "terazosinum",
               "name": "Terazosinum",
               "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -18737,9 +21532,24 @@
           "keyword": "ADHS",
           "related_drugs": [
             {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
               "slug": "diazepamum",
               "name": "Diazepamum",
               "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
             },
             {
               "slug": "nortriptylinum",
@@ -19516,6 +22326,11 @@
           "keyword": "MALS",
           "related_drugs": [
             {
+              "slug": "amorolfinum",
+              "name": "Amorolfinum",
+              "url": "/drugs/amorolfinum/"
+            },
+            {
               "slug": "bezlotoxumabum",
               "name": "Bezlotoxumabum",
               "url": "/drugs/bezlotoxumabum/"
@@ -19540,6 +22355,11 @@
           "name": "celiac trunk compression syndrome",
           "keyword": "MALS",
           "related_drugs": [
+            {
+              "slug": "amorolfinum",
+              "name": "Amorolfinum",
+              "url": "/drugs/amorolfinum/"
+            },
             {
               "slug": "bezlotoxumabum",
               "name": "Bezlotoxumabum",
@@ -19596,9 +22416,29 @@
           "keyword": "Lepra",
           "related_drugs": [
             {
+              "slug": "aprepitantum",
+              "name": "Aprepitantum",
+              "url": "/drugs/aprepitantum/"
+            },
+            {
+              "slug": "bicalutamidum",
+              "name": "Bicalutamidum",
+              "url": "/drugs/bicalutamidum/"
+            },
+            {
               "slug": "echinacea",
               "name": "ECHINACEA",
               "url": "/drugs/echinacea/"
+            },
+            {
+              "slug": "flucloxacillinum",
+              "name": "Flucloxacillinum",
+              "url": "/drugs/flucloxacillinum/"
+            },
+            {
+              "slug": "fosaprepitantum",
+              "name": "Fosaprepitantum",
+              "url": "/drugs/fosaprepitantum/"
             },
             {
               "slug": "lumacaftor",
@@ -19609,6 +22449,11 @@
               "slug": "prasugrelum",
               "name": "Prasugrelum",
               "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "rifabutinum",
+              "name": "Rifabutinum",
+              "url": "/drugs/rifabutinum/"
             },
             {
               "slug": "tezacaftor",
@@ -19636,9 +22481,29 @@
           "keyword": "Lepra",
           "related_drugs": [
             {
+              "slug": "aprepitantum",
+              "name": "Aprepitantum",
+              "url": "/drugs/aprepitantum/"
+            },
+            {
+              "slug": "bicalutamidum",
+              "name": "Bicalutamidum",
+              "url": "/drugs/bicalutamidum/"
+            },
+            {
               "slug": "echinacea",
               "name": "ECHINACEA",
               "url": "/drugs/echinacea/"
+            },
+            {
+              "slug": "flucloxacillinum",
+              "name": "Flucloxacillinum",
+              "url": "/drugs/flucloxacillinum/"
+            },
+            {
+              "slug": "fosaprepitantum",
+              "name": "Fosaprepitantum",
+              "url": "/drugs/fosaprepitantum/"
             },
             {
               "slug": "lumacaftor",
@@ -19649,6 +22514,11 @@
               "slug": "prasugrelum",
               "name": "Prasugrelum",
               "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "rifabutinum",
+              "name": "Rifabutinum",
+              "url": "/drugs/rifabutinum/"
             },
             {
               "slug": "tezacaftor",
@@ -19676,9 +22546,29 @@
           "keyword": "Lepra",
           "related_drugs": [
             {
+              "slug": "aprepitantum",
+              "name": "Aprepitantum",
+              "url": "/drugs/aprepitantum/"
+            },
+            {
+              "slug": "bicalutamidum",
+              "name": "Bicalutamidum",
+              "url": "/drugs/bicalutamidum/"
+            },
+            {
               "slug": "echinacea",
               "name": "ECHINACEA",
               "url": "/drugs/echinacea/"
+            },
+            {
+              "slug": "flucloxacillinum",
+              "name": "Flucloxacillinum",
+              "url": "/drugs/flucloxacillinum/"
+            },
+            {
+              "slug": "fosaprepitantum",
+              "name": "Fosaprepitantum",
+              "url": "/drugs/fosaprepitantum/"
             },
             {
               "slug": "lumacaftor",
@@ -19689,6 +22579,11 @@
               "slug": "prasugrelum",
               "name": "Prasugrelum",
               "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "rifabutinum",
+              "name": "Rifabutinum",
+              "url": "/drugs/rifabutinum/"
             },
             {
               "slug": "tezacaftor",
@@ -19716,9 +22611,29 @@
           "keyword": "Lepra",
           "related_drugs": [
             {
+              "slug": "aprepitantum",
+              "name": "Aprepitantum",
+              "url": "/drugs/aprepitantum/"
+            },
+            {
+              "slug": "bicalutamidum",
+              "name": "Bicalutamidum",
+              "url": "/drugs/bicalutamidum/"
+            },
+            {
               "slug": "echinacea",
               "name": "ECHINACEA",
               "url": "/drugs/echinacea/"
+            },
+            {
+              "slug": "flucloxacillinum",
+              "name": "Flucloxacillinum",
+              "url": "/drugs/flucloxacillinum/"
+            },
+            {
+              "slug": "fosaprepitantum",
+              "name": "Fosaprepitantum",
+              "url": "/drugs/fosaprepitantum/"
             },
             {
               "slug": "lumacaftor",
@@ -19729,6 +22644,11 @@
               "slug": "prasugrelum",
               "name": "Prasugrelum",
               "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "rifabutinum",
+              "name": "Rifabutinum",
+              "url": "/drugs/rifabutinum/"
             },
             {
               "slug": "tezacaftor",

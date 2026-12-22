@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu HIV-Infektion (hiv infectious disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu HIV-Infektion (hiv infectious disease). 1 Beiträge, 30 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu HIV-Infektion (hiv infectious disease). 1 Beiträge, 38 verwandte Arzneimittel."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu HIV-Infektion (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu HIV-Infektion (hiv infectious disease)?">
-<strong>HIV-Infektion (hiv infectious disease)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 30 verwandte Arzneimittel.
+<strong>HIV-Infektion (hiv infectious disease)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 38 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -27,15 +27,22 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „HIV-Infektion“ 
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
 <li><a href="{{ '/drugs/atorvastatinum/' | relative_url }}">Atorvastatinum</a></li>
+<li><a href="{{ '/drugs/cabazitaxelum/' | relative_url }}">Cabazitaxelum</a></li>
+<li><a href="{{ '/drugs/darolutamidum/' | relative_url }}">Darolutamidum</a></li>
 <li><a href="{{ '/drugs/deferasiroxum/' | relative_url }}">Deferasiroxum</a></li>
 <li><a href="{{ '/drugs/eltrombopagum/' | relative_url }}">Eltrombopagum</a></li>
 <li><a href="{{ '/drugs/entecavirum/' | relative_url }}">Entecavirum</a></li>
 <li><a href="{{ '/drugs/fluvastatinum/' | relative_url }}">Fluvastatinum</a></li>
+<li><a href="{{ '/drugs/fulvestrantum/' | relative_url }}">Fulvestrantum</a></li>
 <li><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Glecaprevir</a></li>
+<li><a href="{{ '/drugs/lurbinectedinum/' | relative_url }}">Lurbinectedinum</a></li>
 <li><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">Pibrentasvir</a></li>
 <li><a href="{{ '/drugs/pitavastatinum/' | relative_url }}">Pitavastatinum</a></li>
 <li><a href="{{ '/drugs/prucalopridum/' | relative_url }}">Prucalopridum</a></li>
+<li><a href="{{ '/drugs/remdesivirum/' | relative_url }}">Remdesivirum</a></li>
+<li><a href="{{ '/drugs/rifabutinum/' | relative_url }}">Rifabutinum</a></li>
 <li><a href="{{ '/drugs/rifampicinum/' | relative_url }}">Rifampicinum</a></li>
+<li><a href="{{ '/drugs/rivaroxabanum/' | relative_url }}">Rivaroxabanum</a></li>
 <li><a href="{{ '/drugs/rosuvastatinum/' | relative_url }}">Rosuvastatinum</a></li>
 <li><a href="{{ '/drugs/simvastatinum/' | relative_url }}">Simvastatinum</a></li>
 <li><a href="{{ '/drugs/sofosbuvirum/' | relative_url }}">Sofosbuvirum</a></li>
@@ -51,6 +58,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „HIV-Infektion“ 
 <p>Der Text der ursprünglichen Indikation der folgenden Arzneimittel nennt diese Krankheit. Das ist eine bestehende Anwendung, keine Vorhersage:</p>
 <ul>
 <li><a href="{{ '/drugs/bictegravir/' | relative_url }}">Bictegravir</a></li>
+<li><a href="{{ '/drugs/cabotegravirum/' | relative_url }}">Cabotegravirum</a></li>
 <li><a href="{{ '/drugs/cobicistat/' | relative_url }}">Cobicistat</a></li>
 <li><a href="{{ '/drugs/darunavirum/' | relative_url }}">Darunavirum</a></li>
 <li><a href="{{ '/drugs/doravirinum/' | relative_url }}">Doravirinum</a></li>

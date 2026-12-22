@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Gicht (gout)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Gicht (gout). 7 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Gicht (gout). 7 Beiträge, 8 verwandte Arzneimittel."
 permalink: /news/gout/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Gicht (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Gicht (gout)?">
-<strong>Gicht (gout)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Gicht (gout)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 8 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,12 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Gicht“ und list
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
 <li><a href="{{ '/drugs/bosentanum/' | relative_url }}">Bosentanum</a></li>
+<li><a href="{{ '/drugs/carbocisteinum/' | relative_url }}">Carbocisteinum</a></li>
+<li><a href="{{ '/drugs/daptomycinum/' | relative_url }}">Daptomycinum</a></li>
+<li><a href="{{ '/drugs/levocarnitinum/' | relative_url }}">Levocarnitinum</a></li>
 <li><a href="{{ '/drugs/metamizole/' | relative_url }}">Metamizole</a></li>
+<li><a href="{{ '/drugs/nitrofurantoinum/' | relative_url }}">Nitrofurantoinum</a></li>
+<li><a href="{{ '/drugs/rivaroxabanum/' | relative_url }}">Rivaroxabanum</a></li>
 </ul>
 </div>
 

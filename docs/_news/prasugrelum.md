@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Prasugrelum. 9 vorhergesagte Indikationen."
 permalink: /news/prasugrelum/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Prasugrelum
@@ -145,7 +145,7 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHByeD
 
 ### [Lepra ist nicht vollständig "verschwunden" und wird leicht mit Dermatitis verwechselt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
 
-2026-12-03 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">Lepra</span>
+2026-12-03 <span class="news-indication-tag">Lepra</span> <span class="news-indication-tag">dermatitis</span>
 
 <span class="news-basis">Bezug: “Lepra” → vorhergesagte Indikation „leprosy“ (L5)</span>
 

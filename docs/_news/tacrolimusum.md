@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tacrolimusum. 2 vorhergesagte Indikationen."
 permalink: /news/tacrolimusum/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Tacrolimusum
@@ -48,7 +48,7 @@ Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcX
 
 ### [Lepra ist nicht vollständig "verschwunden" und wird leicht mit Dermatitis verwechselt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
 
-2026-12-03 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">Lepra</span>
+2026-12-03 <span class="news-indication-tag">Lepra</span> <span class="news-indication-tag">dermatitis</span>
 
 <span class="news-basis">Bezug: “dermatitis” → ursprüngliche Indikation</span>
 

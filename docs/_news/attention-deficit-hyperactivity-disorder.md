@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 29 Beiträge, 14 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 29 Beiträge, 18 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu ADHS (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,10 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 <strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
+<li><a href="{{ '/drugs/baclofenum/' | relative_url }}">Baclofenum</a></li>
+<li><a href="{{ '/drugs/clozapinum/' | relative_url }}">Clozapinum</a></li>
 <li><a href="{{ '/drugs/diazepamum/' | relative_url }}">Diazepamum</a></li>
+<li><a href="{{ '/drugs/droperidolum/' | relative_url }}">Droperidolum</a></li>
 <li><a href="{{ '/drugs/nortriptylinum/' | relative_url }}">Nortriptylinum</a></li>
 <li><a href="{{ '/drugs/pitolisantum/' | relative_url }}">Pitolisantum</a></li>
 <li><a href="{{ '/drugs/pramipexolum/' | relative_url }}">Pramipexolum</a></li>

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Erkältung (common cold)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Erkältung (common cold). 17 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Erkältung (common cold). 17 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Erkältung (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Erkältung (common cold)?">
-<strong>Erkältung (common cold)</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Erkältung (common cold)</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Erkältung“ und
 <strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
+<li><a href="{{ '/drugs/droperidolum/' | relative_url }}">Droperidolum</a></li>
 <li><a href="{{ '/drugs/salbutamolum/' | relative_url }}">Salbutamolum</a></li>
 </ul>
 </div>

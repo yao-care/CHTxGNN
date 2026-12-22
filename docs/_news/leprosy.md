@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Lepra (leprosy)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Lepra (leprosy). 6 Beiträge, 5 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Lepra (leprosy). 6 Beiträge, 10 verwandte Arzneimittel."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Lepra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Lepra (leprosy)?">
-<strong>Lepra (leprosy)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
+<strong>Lepra (leprosy)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -26,9 +26,14 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Lepra“ und list
 <strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
+<li><a href="{{ '/drugs/aprepitantum/' | relative_url }}">Aprepitantum</a></li>
+<li><a href="{{ '/drugs/bicalutamidum/' | relative_url }}">Bicalutamidum</a></li>
 <li><a href="{{ '/drugs/echinacea/' | relative_url }}">ECHINACEA</a></li>
+<li><a href="{{ '/drugs/flucloxacillinum/' | relative_url }}">Flucloxacillinum</a></li>
+<li><a href="{{ '/drugs/fosaprepitantum/' | relative_url }}">Fosaprepitantum</a></li>
 <li><a href="{{ '/drugs/lumacaftor/' | relative_url }}">Lumacaftor</a></li>
 <li><a href="{{ '/drugs/prasugrelum/' | relative_url }}">Prasugrelum</a></li>
+<li><a href="{{ '/drugs/rifabutinum/' | relative_url }}">Rifabutinum</a></li>
 <li><a href="{{ '/drugs/tezacaftor/' | relative_url }}">Tezacaftor</a></li>
 </ul>
 </div>

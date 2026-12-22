@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bendamustinum. 10 vorhergesagte Indikationen."
 permalink: /news/bendamustinum/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Bendamustinum
@@ -43,6 +43,56 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bendamustinum mit 
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### ["Wünsche werden kleiner": Was der Krebs an Thorsten Sträters Einstellung zum Leben verändert hat](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXhlSWxUZGNmNU1QNFRhdFZ1R1JfUGNvcjBaLXJZSjFqME16QU9CdXNaVzU1SWdsWHEwTVpYMjJjWGdmZkxDUU12cE0xdWR4WFlob0JPVE5KV0o3NHJMaWU2UzZIRHRuNHdMU0M5dG03dHB6SThJeTJ4NXBkNXRqeHlVY0ZlU3dweVloUktMN3NYM3JiZDZvY1BWQllwdE8ydnhSdEFZdDViR3JCOVZNbFB4SFdLal92cXFnemZ2a2tmbDExd21pRUJmcFl1OUN2b040SFJsdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXhlSWxUZGNmNU1QNFRhdFZ1R1JfUGNvcjBaLXJZSjFqME16QU9CdXNaVzU1SWdsWHEwTVpYMjJjWGdmZkxDUU12cE0xdWR4WFlob0JPVE5KV0o3NHJMaWU2UzZIRHRuNHdMU0M5dG03dHB6SThJeTJ4NXBkNXRqeHlVY0ZlU3dweVloUktMN3NYM3JiZDZvY1BWQllwdE8ydnhSdEFZdDViR3JCOVZNbFB4SFdLal92cXFnemZ2a2tmbDExd21pRUJmcFl1OUN2b040SFJsdw?oc=5)
+
+---
+
+### [Neues Krebs-Medikament seit 1. Dezember verfügbar: Garmischer Ärzte analysieren Daraxonrasib](https://news.google.com/rss/articles/CBMijgFBVV95cUxQclE2ajNPRFRYNmVVNW1OYm52WXpMWnY4aUhwdTgtVndMYk55TTZFeHFrclFNRjZZWTB1aTdGYjEtc0x6Vlhjelh4MVc0Y3dadjBaWVRSSTR5al9EaVUyTW1zTEZ0Mkx5bThRa0ltQVlRRDlRVk91WWtrQ0UwZ1NsOVlROTZURG14aVJxRzNn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMijgFBVV95cUxQclE2ajNPRFRYNmVVNW1OYm52WXpMWnY4aUhwdTgtVndMYk55TTZFeHFrclFNRjZZWTB1aTdGYjEtc0x6Vlhjelh4MVc0Y3dadjBaWVRSSTR5al9EaVUyTW1zTEZ0Mkx5bThRa0ltQVlRRDlRVk91WWtrQ0UwZ1NsOVlROTZURG14aVJxRzNn?oc=5)
+
+---
+
+### [Die 49-jährige Frau, die ihren Tinnitus für altersbedingt hielt, entdeckte einen Tumor am achten Hirnnerv.](https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGdWdjVoZkZMVVdGUXRIaUVXWnlib3lBaVRYbXRYel9wT1lGMzF3ZzgwNVg3NlA0NVNlTjRGMHpUVkQxMGhfZE1YLVQ4TFJ5YmVOQWFkZHdPOW5Ddks5c2JPWXRfZHJnN2lqcGw4Z2VzZ3VIWUlxcWRpV1RwZjNUc1F0cElNTHRGQkljMUFVTHVtbGRNNC1HSVh0QVRZZkdFNkhpdFNycw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGdWdjVoZkZMVVdGUXRIaUVXWnlib3lBaVRYbXRYel9wT1lGMzF3ZzgwNVg3NlA0NVNlTjRGMHpUVkQxMGhfZE1YLVQ4TFJ5YmVOQWFkZHdPOW5Ddks5c2JPWXRfZHJnN2lqcGw4Z2VzZ3VIWUlxcWRpV1RwZjNUc1F0cElNTHRGQkljMUFVTHVtbGRNNC1HSVh0QVRZZkdFNkhpdFNycw?oc=5)
+
+---
+
+### [🦁 Lebenstraum hilft bei schwerer Krebs-OP](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWG1IVFowck14U0N4ZWZhdmpURDBWYkM2N2FZUnZKYjlBdExNejhCWHAyVzFidndRVTA3Z2Z4UGdPdkVfUmEzWE1DQ0tVdF9NS0NQQ0pILVZvNTdkOUc3VGc4VmRMcXNBazRpc09IcjhXQ3hpcXktSW15YXVlcTNGMUlKbVZ1UE9CUjFIbUdQblBrUS1kcldtVERxT1phRFJrMEJDOEI1d1RkMExRVnVBQjQ5UWhYbnR2SXhMMklReTZNUnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [RND.de](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWG1IVFowck14U0N4ZWZhdmpURDBWYkM2N2FZUnZKYjlBdExNejhCWHAyVzFidndRVTA3Z2Z4UGdPdkVfUmEzWE1DQ0tVdF9NS0NQQ0pILVZvNTdkOUc3VGc4VmRMcXNBazRpc09IcjhXQ3hpcXktSW15YXVlcTNGMUlKbVZ1UE9CUjFIbUdQblBrUS1kcldtVERxT1phRFJrMEJDOEI1d1RkMExRVnVBQjQ5UWhYbnR2SXhMMklReTZNUnc?oc=5)
+
+---
+
+### [Krebs bei Haustieren: Tierarzt in Großrückerswalde setzt Tumore unter Strom - Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
+
+Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
+
+---
 
 ### [„Ich brach in Tränen aus, als bei meinem einjährigen Sohn Krebs diagnostiziert wurde, aber wenn ich zusammenbreche, wer wird sich dann um ihn kümmern?“](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5)
 
@@ -491,56 +541,6 @@ Quelle: [Investing.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTWt
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMia0FVX3lxTFBGdFZ5WHNSQ1MyYVFueG8yYy0tOW9PaHFxQlYtZkpXeV9kZ25BcFBQNzdFVkI5UWxyRjdyZkR1bVNWb0ZaMWZBRlZxVDYwUmdmNUh4M3RuRzkwa0gxbnFSbFM3LW1FMzV6bjhn?oc=5)
-
----
-
-### [INFANT: Vernetzte Pädiatrische Onkologie in Kampanien - Il Mattino](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbW1KQTNZaTZTZ1g2TEc5S1RiNkV3VVFEdVFwX0hwT0VxRUxWRnY0NjNfSFBkNGJPb3RFUkxNQWpoaFVnM3BOY25SRVJzSE9EcGZYb2gxLTRGVmJrXzl0VmJ2X3FsQjItaVRoTUZQZ2FuZ2lXSnpFeGozLWhFMWxrN2lCUF9POTFTRXVoeTVyVnVhUWNKcUlYSdIBngFBVV95cUxPYUdpNVctMzA4VUhBMlF5RUdhUjRZdVRCejUyQVppY3ZLaVVpc2l6Wm83a3JveGlfTHJQZjZhU1h6c2dNZjhhYXIzNXIxSWEyUFVuWmJhLUFvR3pveE12TTFrbWNBT1VoQ0NaLVpFelVtTkpJS3BaZ3VlSm1aVURzU09BWjQ0dUhxWGRGTnlRTHZ2MEtKaVdXZ2hTcmV1QQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Il Mattino](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbW1KQTNZaTZTZ1g2TEc5S1RiNkV3VVFEdVFwX0hwT0VxRUxWRnY0NjNfSFBkNGJPb3RFUkxNQWpoaFVnM3BOY25SRVJzSE9EcGZYb2gxLTRGVmJrXzl0VmJ2X3FsQjItaVRoTUZQZ2FuZ2lXSnpFeGozLWhFMWxrN2lCUF9POTFTRXVoeTVyVnVhUWNKcUlYSdIBngFBVV95cUxPYUdpNVctMzA4VUhBMlF5RUdhUjRZdVRCejUyQVppY3ZLaVVpc2l6Wm83a3JveGlfTHJQZjZhU1h6c2dNZjhhYXIzNXIxSWEyUFVuWmJhLUFvR3pveE12TTFrbWNBT1VoQ0NaLVpFelVtTkpJS3BaZ3VlSm1aVURzU09BWjQ0dUhxWGRGTnlRTHZ2MEtKaVdXZ2hTcmV1QQ?oc=5)
-
----
-
-### [Während des abendlichen Bades bemerkten die Eltern einen Tumor. Der 3-jährige Julek kämpft gegen Nierenkrebs mit Metastasen - Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R3B2dWQ2djJUWnJEcE5LUnBnUGFKb2R3ZkczdWlzMzFicS1xMV8zTkNZVTM0VnlVWlJNMnN0ekJxVmJ1WmFoREViSjVUdzFpZ1l5WVJYZnhpekVuTGJoUWh5ajcwSUktT24zMUFnVFE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R3B2dWQ2djJUWnJEcE5LUnBnUGFKb2R3ZkczdWlzMzFicS1xMV8zTkNZVTM0VnlVWlJNMnN0ekJxVmJ1WmFoREViSjVUdzFpZ1l5WVJYZnhpekVuTGJoUWh5ajcwSUktT24zMUFnVFE?oc=5)
-
----
-
-### [Künstliche Intelligenz erkennt Nierentumore, die von Ärzten übersehen werden, und eröffnet damit Perspektiven für die Früherkennung von Krebs.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlppVnlROHdJY1Jxc3U3OUhwcU9UbTdidEJuTVFHdU02YVREOXRwNGJueVhnMTdVV1RnZWFwaUVSRjlZcnNUYVl2ejdlcWs5MTRIU1QyYkNmQWpWd09uQ1oxejVXT1pnN05va0l2ZGtzYmpDWXBadkNQdUtJQjVGb1JYaWRPUjREU0ZZSlZra1lSaWY5SWJueXdad09FcjFNNmx3RVFoZFV6cV9WQ3c?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlppVnlROHdJY1Jxc3U3OUhwcU9UbTdidEJuTVFHdU02YVREOXRwNGJueVhnMTdVV1RnZWFwaUVSRjlZcnNUYVl2ejdlcWs5MTRIU1QyYkNmQWpWd09uQ1oxejVXT1pnN05va0l2ZGtzYmpDWXBadkNQdUtJQjVGb1JYaWRPUjREU0ZZSlZra1lSaWY5SWJueXdad09FcjFNNmx3RVFoZFV6cV9WQ3c?oc=5)
-
----
-
-### [Das Krebs-Darm-Paradox](https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllLZ09mZWtWN1ZYSEVmVVMzX0hjUHRJR0VkQXl3ZlFRQnVIeWV5emtGU0xNSW5hUEdGTjhiU01WVy1panhYY05hTnhaMDJJX3FPdFM1Q0dmYw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [RTL+](https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllLZ09mZWtWN1ZYSEVmVVMzX0hjUHRJR0VkQXl3ZlFRQnVIeWV5emtGU0xNSW5hUEdGTjhiU01WVy1panhYY05hTnhaMDJJX3FPdFM1Q0dmYw?oc=5)
-
----
-
-### [22. Juni bis 22. Juli: Tageshoroskop für das Sternzeichen Krebs am 8. Dezember 2026](https://news.google.com/rss/articles/CBMib0FVX3lxTE9YYjVOZm1EbGVqUmdVaFRiYnhaX0d4VXl4SDZQdkNORklDZ29HaVo4VGdsOGFjdFluRnN5Zk53cTRQeFgyNE01S0ZyLXpUb1pkQkRuUlBrYmR5MGtGSWlMVFJGUFNKVDNoSkJ6enB1WQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Mantelzelllymphom (mantle cell lymphoma)“ (L1)</span>
-
-Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMib0FVX3lxTE9YYjVOZm1EbGVqUmdVaFRiYnhaX0d4VXl4SDZQdkNORklDZ29HaVo4VGdsOGFjdFluRnN5Zk53cTRQeFgyNE01S0ZyLXpUb1pkQkRuUlBrYmR5MGtGSWlMVFJGUFNKVDNoSkJ6enB1WQ?oc=5)
 
 ---
 

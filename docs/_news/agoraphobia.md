@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Agoraphobie (agoraphobia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Agoraphobie (agoraphobia). 1 Beiträge, 12 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Agoraphobie (agoraphobia). 1 Beiträge, 13 verwandte Arzneimittel."
 permalink: /news/agoraphobia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Agoraphobie (agoraphobia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Agoraphobie (agoraphobia)?">
-<strong>Agoraphobie (agoraphobia)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
+<strong>Agoraphobie (agoraphobia)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 13 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,6 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Agoraphobie“ un
 <li><a href="{{ '/drugs/desvenlafaxinum/' | relative_url }}">Desvenlafaxinum</a></li>
 <li><a href="{{ '/drugs/duloxetinum/' | relative_url }}">Duloxetinum</a></li>
 <li><a href="{{ '/drugs/esketaminum/' | relative_url }}">Esketaminum</a></li>
+<li><a href="{{ '/drugs/flunitrazepamum/' | relative_url }}">Flunitrazepamum</a></li>
 <li><a href="{{ '/drugs/moclobemidum/' | relative_url }}">Moclobemidum</a></li>
 <li><a href="{{ '/drugs/olanzapinum/' | relative_url }}">Olanzapinum</a></li>
 <li><a href="{{ '/drugs/reboxetinum/' | relative_url }}">Reboxetinum</a></li>

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu SCAD (idiopathic spontaneous coronary artery dissection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu SCAD (idiopathic spontaneous coronary artery dissection). 1 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu SCAD (idiopathic spontaneous coronary artery dissection). 1 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu SCAD (idiopathic spontaneous coronary artery dissection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „SCAD“ und liste
 <strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
+<li><a href="{{ '/drugs/molsidominum/' | relative_url }}">Molsidominum</a></li>
 <li><a href="{{ '/drugs/travoprostum/' | relative_url }}">Travoprostum</a></li>
 </ul>
 </div>

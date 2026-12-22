@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Schlafstörungen (insomnia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schlafstörungen (insomnia). 14 Beiträge, 10 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schlafstörungen (insomnia). 14 Beiträge, 12 verwandte Arzneimittel."
 permalink: /news/insomnia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schlafstörungen (insomnia)?">
-<strong>Schlafstörungen (insomnia)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
+<strong>Schlafstörungen (insomnia)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,10 +30,12 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Schlafstörungen�
 <li><a href="{{ '/drugs/chlordiazepoxide/' | relative_url }}">Chlordiazepoxide</a></li>
 <li><a href="{{ '/drugs/clothiapine/' | relative_url }}">Clothiapine</a></li>
 <li><a href="{{ '/drugs/diazepamum/' | relative_url }}">Diazepamum</a></li>
+<li><a href="{{ '/drugs/lormetazepamum/' | relative_url }}">Lormetazepamum</a></li>
 <li><a href="{{ '/drugs/midazolamum/' | relative_url }}">Midazolamum</a></li>
 <li><a href="{{ '/drugs/modafinilum/' | relative_url }}">Modafinilum</a></li>
 <li><a href="{{ '/drugs/oxazepamum/' | relative_url }}">Oxazepamum</a></li>
 <li><a href="{{ '/drugs/pitolisantum/' | relative_url }}">Pitolisantum</a></li>
+<li><a href="{{ '/drugs/pridinolum/' | relative_url }}">Pridinolum</a></li>
 <li><a href="{{ '/drugs/tryptophan/' | relative_url }}">Tryptophan</a></li>
 </ul>
 </div>

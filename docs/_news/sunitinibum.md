@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sunitinibum. 5 vorhergesagte Indikationen."
 permalink: /news/sunitinibum/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Sunitinibum
@@ -38,6 +38,56 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sunitinibum mit de
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### ["Wünsche werden kleiner": Was der Krebs an Thorsten Sträters Einstellung zum Leben verändert hat](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXhlSWxUZGNmNU1QNFRhdFZ1R1JfUGNvcjBaLXJZSjFqME16QU9CdXNaVzU1SWdsWHEwTVpYMjJjWGdmZkxDUU12cE0xdWR4WFlob0JPVE5KV0o3NHJMaWU2UzZIRHRuNHdMU0M5dG03dHB6SThJeTJ4NXBkNXRqeHlVY0ZlU3dweVloUktMN3NYM3JiZDZvY1BWQllwdE8ydnhSdEFZdDViR3JCOVZNbFB4SFdLal92cXFnemZ2a2tmbDExd21pRUJmcFl1OUN2b040SFJsdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXhlSWxUZGNmNU1QNFRhdFZ1R1JfUGNvcjBaLXJZSjFqME16QU9CdXNaVzU1SWdsWHEwTVpYMjJjWGdmZkxDUU12cE0xdWR4WFlob0JPVE5KV0o3NHJMaWU2UzZIRHRuNHdMU0M5dG03dHB6SThJeTJ4NXBkNXRqeHlVY0ZlU3dweVloUktMN3NYM3JiZDZvY1BWQllwdE8ydnhSdEFZdDViR3JCOVZNbFB4SFdLal92cXFnemZ2a2tmbDExd21pRUJmcFl1OUN2b040SFJsdw?oc=5)
+
+---
+
+### [Neues Krebs-Medikament seit 1. Dezember verfügbar: Garmischer Ärzte analysieren Daraxonrasib](https://news.google.com/rss/articles/CBMijgFBVV95cUxQclE2ajNPRFRYNmVVNW1OYm52WXpMWnY4aUhwdTgtVndMYk55TTZFeHFrclFNRjZZWTB1aTdGYjEtc0x6Vlhjelh4MVc0Y3dadjBaWVRSSTR5al9EaVUyTW1zTEZ0Mkx5bThRa0ltQVlRRDlRVk91WWtrQ0UwZ1NsOVlROTZURG14aVJxRzNn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMijgFBVV95cUxQclE2ajNPRFRYNmVVNW1OYm52WXpMWnY4aUhwdTgtVndMYk55TTZFeHFrclFNRjZZWTB1aTdGYjEtc0x6Vlhjelh4MVc0Y3dadjBaWVRSSTR5al9EaVUyTW1zTEZ0Mkx5bThRa0ltQVlRRDlRVk91WWtrQ0UwZ1NsOVlROTZURG14aVJxRzNn?oc=5)
+
+---
+
+### [Die 49-jährige Frau, die ihren Tinnitus für altersbedingt hielt, entdeckte einen Tumor am achten Hirnnerv.](https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGdWdjVoZkZMVVdGUXRIaUVXWnlib3lBaVRYbXRYel9wT1lGMzF3ZzgwNVg3NlA0NVNlTjRGMHpUVkQxMGhfZE1YLVQ4TFJ5YmVOQWFkZHdPOW5Ddks5c2JPWXRfZHJnN2lqcGw4Z2VzZ3VIWUlxcWRpV1RwZjNUc1F0cElNTHRGQkljMUFVTHVtbGRNNC1HSVh0QVRZZkdFNkhpdFNycw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGdWdjVoZkZMVVdGUXRIaUVXWnlib3lBaVRYbXRYel9wT1lGMzF3ZzgwNVg3NlA0NVNlTjRGMHpUVkQxMGhfZE1YLVQ4TFJ5YmVOQWFkZHdPOW5Ddks5c2JPWXRfZHJnN2lqcGw4Z2VzZ3VIWUlxcWRpV1RwZjNUc1F0cElNTHRGQkljMUFVTHVtbGRNNC1HSVh0QVRZZkdFNkhpdFNycw?oc=5)
+
+---
+
+### [🦁 Lebenstraum hilft bei schwerer Krebs-OP](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWG1IVFowck14U0N4ZWZhdmpURDBWYkM2N2FZUnZKYjlBdExNejhCWHAyVzFidndRVTA3Z2Z4UGdPdkVfUmEzWE1DQ0tVdF9NS0NQQ0pILVZvNTdkOUc3VGc4VmRMcXNBazRpc09IcjhXQ3hpcXktSW15YXVlcTNGMUlKbVZ1UE9CUjFIbUdQblBrUS1kcldtVERxT1phRFJrMEJDOEI1d1RkMExRVnVBQjQ5UWhYbnR2SXhMMklReTZNUnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [RND.de](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWG1IVFowck14U0N4ZWZhdmpURDBWYkM2N2FZUnZKYjlBdExNejhCWHAyVzFidndRVTA3Z2Z4UGdPdkVfUmEzWE1DQ0tVdF9NS0NQQ0pILVZvNTdkOUc3VGc4VmRMcXNBazRpc09IcjhXQ3hpcXktSW15YXVlcTNGMUlKbVZ1UE9CUjFIbUdQblBrUS1kcldtVERxT1phRFJrMEJDOEI1d1RkMExRVnVBQjQ5UWhYbnR2SXhMMklReTZNUnc?oc=5)
+
+---
+
+### [Krebs bei Haustieren: Tierarzt in Großrückerswalde setzt Tumore unter Strom - Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
+
+---
 
 ### [„Ich brach in Tränen aus, als bei meinem einjährigen Sohn Krebs diagnostiziert wurde, aber wenn ich zusammenbreche, wer wird sich dann um ihn kümmern?“](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGFuamFNLWN0X0VFSnRicHlicTdFczRJd3VBLTd0UXd0RzFUd0xjRzhpbjYzQ0RYczJVUXduOEp5dVZxSHBEN2lJM3R6b2pySU5fTHhiM0FSQmh1UWJ2dm5nLTZlZ3NUa01aMWhmTm9qU2xLOWtKdUJtQXFSR3E1d2FwSUxOalNHY3N0anVtSmRXaVlBUmNIYTg1ZDBDREU?oc=5)
 
@@ -486,56 +536,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlppVn
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
 
 Quelle: [RTL+](https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllLZ09mZWtWN1ZYSEVmVVMzX0hjUHRJR0VkQXl3ZlFRQnVIeWV5emtGU0xNSW5hUEdGTjhiU01WVy1panhYY05hTnhaMDJJX3FPdFM1Q0dmYw?oc=5)
-
----
-
-### [22. Juni bis 22. Juli: Tageshoroskop für das Sternzeichen Krebs am 8. Dezember 2026](https://news.google.com/rss/articles/CBMib0FVX3lxTE9YYjVOZm1EbGVqUmdVaFRiYnhaX0d4VXl4SDZQdkNORklDZ29HaVo4VGdsOGFjdFluRnN5Zk53cTRQeFgyNE01S0ZyLXpUb1pkQkRuUlBrYmR5MGtGSWlMVFJGUFNKVDNoSkJ6enB1WQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMib0FVX3lxTE9YYjVOZm1EbGVqUmdVaFRiYnhaX0d4VXl4SDZQdkNORklDZ29HaVo4VGdsOGFjdFluRnN5Zk53cTRQeFgyNE01S0ZyLXpUb1pkQkRuUlBrYmR5MGtGSWlMVFJGUFNKVDNoSkJ6enB1WQ?oc=5)
-
----
-
-### [Krebs-Kampf verloren - Ex-Europameisterin verstirbt mit nur 34 Jahren - Kronen Zeitung](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiSFR3NXl0enUtb193OXJmUmlkVG9NMlBVMFZCSTBvT09nanZ0eTdOblN4THV3U3RqSUd5Q01GR2ozLVJUblFF?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiSFR3NXl0enUtb193OXJmUmlkVG9NMlBVMFZCSTBvT09nanZ0eTdOblN4THV3U3RqSUd5Q01GR2ozLVJUblFF?oc=5)
-
----
-
-### [Zweiter Rückfall der akuten myeloischen Leukämie. Der 6-jährige Vladyslav wartet auf die Aufnahme in eine innovative Therapie - Cancer Fighters](https://news.google.com/rss/articles/CBMickFVX3lxTE95dVd0ckFKRnVNRl9GZVhMTElJZlkzQUl6SnR2RUtPN2luYkVQRWVOUzdSM2dmTldDTTNGNm9RWk84REh2akJJNUlMWW9HZW1ZemM0SGZGbWxsNURLQ3p1UGN4ZG4tTlJvajkxdWYzdFU5QQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMickFVX3lxTE95dVd0ckFKRnVNRl9GZVhMTElJZlkzQUl6SnR2RUtPN2luYkVQRWVOUzdSM2dmTldDTTNGNm9RWk84REh2akJJNUlMWW9HZW1ZemM0SGZGbWxsNURLQ3p1UGN4ZG4tTlJvajkxdWYzdFU5QQ?oc=5)
-
----
-
-### [Selbsthilfegruppe für an Krebs erkrankte Frauen - varisano | Kliniken Frankfurt](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQUFVOXJXTXhCQm4xVE01RG51dkYtME5VNV9zX1lDQ1YxYTFqQXdqQ2VPT082Tk02d3I1MkRuRm9UVFNTUVdwR2xzc0RtcnJySkMxa01ybV95aXV4SXhaNXk0WEhmSE52ZE1OaVZDTUVCZmVxS1RNcmRPOXE3MEwxeXJnS1BUa2VsNlFVOVRQdjZjOU51dGx1NS1BN0dzZ2hGZUdlU3pyRXloWVd2azZLbTZjT29yZklTX0MxQXJ0WnNPU3hEOVdzVEliYkluLTdaaXZfQg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [varisano | Kliniken Frankfurt-Main-Taunus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQUFVOXJXTXhCQm4xVE01RG51dkYtME5VNV9zX1lDQ1YxYTFqQXdqQ2VPT082Tk02d3I1MkRuRm9UVFNTUVdwR2xzc0RtcnJySkMxa01ybV95aXV4SXhaNXk0WEhmSE52ZE1OaVZDTUVCZmVxS1RNcmRPOXE3MEwxeXJnS1BUa2VsNlFVOVRQdjZjOU51dGx1NS1BN0dzZ2hGZUdlU3pyRXloWVd2azZLbTZjT29yZklTX0MxQXJ0WnNPU3hEOVdzVEliYkluLTdaaXZfQg?oc=5)
-
----
-
-### [Prinzessin Kate mit emotionalen Worten: „Für alle, die ihr Leben durch Krebs verloren haben“](https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTIzdVMxUDEtOWtqQXV2YWliZmJtQXNhZ0lfTDBQQnFSVmlIMVZ5NFE1cVB4b09PX0Zub0xPRUVSWUIteTYyQ3MzMC1BTDRJZVgwUmxGMy1vWnpCdEw2eHRiUzhWZFN2UzZQREZGNzJaeGpnRUc2Nkd2b1ZIQzkwU0lTMC1HTWdINEhmenExVW9kZWVuZHpQN29MWnBCSnd1TXVKWG9NRDliUmZMZnRiYW9wU2RrQnZTRGU5MVNkbzR4TExjdm80OHJVWmU4SzBGak1tRA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [Merkur](https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTIzdVMxUDEtOWtqQXV2YWliZmJtQXNhZ0lfTDBQQnFSVmlIMVZ5NFE1cVB4b09PX0Zub0xPRUVSWUIteTYyQ3MzMC1BTDRJZVgwUmxGMy1vWnpCdEw2eHRiUzhWZFN2UzZQREZGNzJaeGpnRUc2Nkd2b1ZIQzkwU0lTMC1HTWdINEhmenExVW9kZWVuZHpQN29MWnBCSnd1TXVKWG9NRDliUmZMZnRiYW9wU2RrQnZTRGU5MVNkbzR4TExjdm80OHJVWmU4SzBGak1tRA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu MALS (celiac trunk compression syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu MALS (celiac trunk compression syndrome). 6 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu MALS (celiac trunk compression syndrome). 6 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/celiac-trunk-compression-syndrome/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu MALS (celiac trunk compression syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu MALS (celiac trunk compression syndrome)?">
-<strong>MALS (celiac trunk compression syndrome)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>MALS (celiac trunk compression syndrome)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „MALS“ und liste
 <strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
+<li><a href="{{ '/drugs/amorolfinum/' | relative_url }}">Amorolfinum</a></li>
 <li><a href="{{ '/drugs/bezlotoxumabum/' | relative_url }}">Bezlotoxumabum</a></li>
 </ul>
 </div>

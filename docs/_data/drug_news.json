@@ -55,6 +55,23 @@
       "count": 30
     }
   ],
+  "/drugs/acitretinum/": [
+    {
+      "url": "/news/acitretinum/",
+      "title": "Nachrichten zu Acitretinum",
+      "count": 11
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Nachrichten zu Schuppenflechte (psoriasis)",
+      "count": 7
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 4
+    }
+  ],
   "/drugs/adalimumabum/": [
     {
       "url": "/news/adalimumabum/",
@@ -144,6 +161,18 @@
       "count": 5
     }
   ],
+  "/drugs/amorolfinum/": [
+    {
+      "url": "/news/amorolfinum/",
+      "title": "Nachrichten zu Amorolfinum",
+      "count": 6
+    },
+    {
+      "url": "/news/celiac-trunk-compression-syndrome/",
+      "title": "Nachrichten zu MALS (celiac trunk compression syndrome)",
+      "count": 6
+    }
+  ],
   "/drugs/amylmetacresol/": [
     {
       "url": "/news/amylmetacresol/",
@@ -154,6 +183,42 @@
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
       "count": 4
+    }
+  ],
+  "/drugs/anastrozolum/": [
+    {
+      "url": "/news/anastrozolum/",
+      "title": "Nachrichten zu Anastrozolum",
+      "count": 3
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
+      "count": 3
+    }
+  ],
+  "/drugs/apixabanum/": [
+    {
+      "url": "/news/apixabanum/",
+      "title": "Nachrichten zu Apixabanum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/aprepitantum/": [
+    {
+      "url": "/news/aprepitantum/",
+      "title": "Nachrichten zu Aprepitantum",
+      "count": 6
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nachrichten zu Lepra (leprosy)",
+      "count": 6
     }
   ],
   "/drugs/atomoxetinum/": [
@@ -185,6 +250,18 @@
       "count": 1
     }
   ],
+  "/drugs/atosibanum/": [
+    {
+      "url": "/news/atosibanum/",
+      "title": "Nachrichten zu Atosibanum",
+      "count": 13
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 13
+    }
+  ],
   "/drugs/axitinibum/": [
     {
       "url": "/news/axitinibum/",
@@ -195,6 +272,18 @@
       "url": "/news/liposarcoma/",
       "title": "Nachrichten zu Liposarkom (liposarcoma)",
       "count": 1
+    }
+  ],
+  "/drugs/baclofenum/": [
+    {
+      "url": "/news/baclofenum/",
+      "title": "Nachrichten zu Baclofenum",
+      "count": 29
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 29
     }
   ],
   "/drugs/bendamustinum/": [
@@ -251,6 +340,18 @@
       "url": "/news/tubal-pregnancy/",
       "title": "Nachrichten zu Eileiterschwangerschaft (tubal pregnancy)",
       "count": 1
+    }
+  ],
+  "/drugs/bicalutamidum/": [
+    {
+      "url": "/news/bicalutamidum/",
+      "title": "Nachrichten zu Bicalutamidum",
+      "count": 6
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nachrichten zu Lepra (leprosy)",
+      "count": 6
     }
   ],
   "/drugs/bictegravir/": [
@@ -311,6 +412,18 @@
       "count": 2
     }
   ],
+  "/drugs/bromazepamum/": [
+    {
+      "url": "/news/bromazepamum/",
+      "title": "Nachrichten zu Bromazepamum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    }
+  ],
   "/drugs/bromocriptinum/": [
     {
       "url": "/news/bromocriptinum/",
@@ -323,6 +436,28 @@
       "count": 7
     }
   ],
+  "/drugs/cabazitaxelum/": [
+    {
+      "url": "/news/cabazitaxelum/",
+      "title": "Nachrichten zu Cabazitaxelum",
+      "count": 5
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
+      "count": 3
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Nachrichten zu Schilddrüsenüberfunktion (hyperthyroidism)",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
   "/drugs/cabergolinum/": [
     {
       "url": "/news/cabergolinum/",
@@ -333,6 +468,18 @@
       "url": "/news/glaucoma/",
       "title": "Nachrichten zu Grüner Star (glaucoma)",
       "count": 5
+    }
+  ],
+  "/drugs/cabotegravirum/": [
+    {
+      "url": "/news/cabotegravirum/",
+      "title": "Nachrichten zu Cabotegravirum",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
     }
   ],
   "/drugs/cabozantinibum/": [
@@ -403,6 +550,18 @@
       "url": "/news/hemophilia/",
       "title": "Nachrichten zu Hämophilie (hemophilia)",
       "count": 3
+    }
+  ],
+  "/drugs/carbocisteinum/": [
+    {
+      "url": "/news/carbocisteinum/",
+      "title": "Nachrichten zu Carbocisteinum",
+      "count": 7
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 7
     }
   ],
   "/drugs/carfilzomibum/": [
@@ -547,6 +706,23 @@
       "count": 4
     }
   ],
+  "/drugs/clozapinum/": [
+    {
+      "url": "/news/clozapinum/",
+      "title": "Nachrichten zu Clozapinum",
+      "count": 30
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 29
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/cobicistat/": [
     {
       "url": "/news/cobicistat/",
@@ -586,6 +762,30 @@
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 6
+    }
+  ],
+  "/drugs/daptomycinum/": [
+    {
+      "url": "/news/daptomycinum/",
+      "title": "Nachrichten zu Daptomycinum",
+      "count": 7
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 7
+    }
+  ],
+  "/drugs/darolutamidum/": [
+    {
+      "url": "/news/darolutamidum/",
+      "title": "Nachrichten zu Darolutamidum",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
     }
   ],
   "/drugs/darunavirum/": [
@@ -670,6 +870,30 @@
       "count": 1
     }
   ],
+  "/drugs/dexketoprofenum/": [
+    {
+      "url": "/news/dexketoprofenum/",
+      "title": "Nachrichten zu Dexketoprofenum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/dexmedetomidinum/": [
+    {
+      "url": "/news/dexmedetomidinum/",
+      "title": "Nachrichten zu Dexmedetomidinum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    }
+  ],
   "/drugs/dexmethylphenidatum/": [
     {
       "url": "/news/dexmethylphenidatum/",
@@ -709,6 +933,23 @@
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 13
+    }
+  ],
+  "/drugs/dobutaminum/": [
+    {
+      "url": "/news/dobutaminum/",
+      "title": "Nachrichten zu Dobutaminum",
+      "count": 19
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 13
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
     }
   ],
   "/drugs/docetaxelum/": [
@@ -777,6 +1018,28 @@
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Bluthochdruck (hypertension)",
       "count": 2
+    }
+  ],
+  "/drugs/droperidolum/": [
+    {
+      "url": "/news/droperidolum/",
+      "title": "Nachrichten zu Droperidolum",
+      "count": 47
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
+      "count": 29
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Nachrichten zu Erkältung (common cold)",
+      "count": 17
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/duloxetinum/": [
@@ -989,6 +1252,18 @@
       "count": 2
     }
   ],
+  "/drugs/etoricoxibum/": [
+    {
+      "url": "/news/etoricoxibum/",
+      "title": "Nachrichten zu Etoricoxibum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    }
+  ],
   "/drugs/everolimusum/": [
     {
       "url": "/news/everolimusum/",
@@ -1006,6 +1281,18 @@
       "count": 1
     }
   ],
+  "/drugs/exemestanum/": [
+    {
+      "url": "/news/exemestanum/",
+      "title": "Nachrichten zu Exemestanum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    }
+  ],
   "/drugs/famciclovirum/": [
     {
       "url": "/news/famciclovirum/",
@@ -1021,6 +1308,18 @@
       "url": "/news/chickenpox/",
       "title": "Nachrichten zu Windpocken (chickenpox)",
       "count": 2
+    }
+  ],
+  "/drugs/fentanylum/": [
+    {
+      "url": "/news/fentanylum/",
+      "title": "Nachrichten zu Fentanylum",
+      "count": 1
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/fidaxomicinum/": [
@@ -1047,10 +1346,63 @@
       "count": 13
     }
   ],
+  "/drugs/flucloxacillinum/": [
+    {
+      "url": "/news/flucloxacillinum/",
+      "title": "Nachrichten zu Flucloxacillinum",
+      "count": 6
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nachrichten zu Lepra (leprosy)",
+      "count": 6
+    }
+  ],
+  "/drugs/flunitrazepamum/": [
+    {
+      "url": "/news/flunitrazepamum/",
+      "title": "Nachrichten zu Flunitrazepamum",
+      "count": 7
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    },
+    {
+      "url": "/news/agoraphobia/",
+      "title": "Nachrichten zu Agoraphobie (agoraphobia)",
+      "count": 1
+    }
+  ],
   "/drugs/fluvastatinum/": [
     {
       "url": "/news/fluvastatinum/",
       "title": "Nachrichten zu Fluvastatinum",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/fosaprepitantum/": [
+    {
+      "url": "/news/fosaprepitantum/",
+      "title": "Nachrichten zu Fosaprepitantum",
+      "count": 6
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nachrichten zu Lepra (leprosy)",
+      "count": 6
+    }
+  ],
+  "/drugs/fulvestrantum/": [
+    {
+      "url": "/news/fulvestrantum/",
+      "title": "Nachrichten zu Fulvestrantum",
       "count": 1
     },
     {
@@ -1115,6 +1467,18 @@
       "count": 3
     }
   ],
+  "/drugs/glucagonum/": [
+    {
+      "url": "/news/glucagonum/",
+      "title": "Nachrichten zu Glucagonum",
+      "count": 4
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
+      "count": 4
+    }
+  ],
   "/drugs/golimumabum/": [
     {
       "url": "/news/golimumabum/",
@@ -1130,6 +1494,18 @@
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 3
+    }
+  ],
+  "/drugs/granisetronum/": [
+    {
+      "url": "/news/granisetronum/",
+      "title": "Nachrichten zu Granisetronum",
+      "count": 1
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/guanfacinum/": [
@@ -1152,6 +1528,23 @@
       "url": "/news/tourette-syndrome/",
       "title": "Nachrichten zu Tourette (tourette syndrome)",
       "count": 1
+    }
+  ],
+  "/drugs/guselkumabum/": [
+    {
+      "url": "/news/guselkumabum/",
+      "title": "Nachrichten zu Guselkumabum",
+      "count": 9
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Nachrichten zu Schuppenflechte (psoriasis)",
+      "count": 7
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
+      "count": 2
     }
   ],
   "/drugs/idelalisibum/": [
@@ -1212,6 +1605,18 @@
       "count": 1
     }
   ],
+  "/drugs/indacaterolum/": [
+    {
+      "url": "/news/indacaterolum/",
+      "title": "Nachrichten zu Indacaterolum",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
+      "count": 1
+    }
+  ],
   "/drugs/indometacinum/": [
     {
       "url": "/news/indometacinum/",
@@ -1222,6 +1627,18 @@
       "url": "/news/juvenile-idiopathic-arthritis/",
       "title": "Nachrichten zu Kinderrheuma (juvenile idiopathic arthritis)",
       "count": 1
+    }
+  ],
+  "/drugs/iobenguanum/": [
+    {
+      "url": "/news/iobenguanum/",
+      "title": "Nachrichten zu Iobenguanum",
+      "count": 2
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
+      "count": 2
     }
   ],
   "/drugs/ipilimumabum/": [
@@ -1248,6 +1665,23 @@
       "count": 2
     }
   ],
+  "/drugs/isofluranum/": [
+    {
+      "url": "/news/isofluranum/",
+      "title": "Nachrichten zu Isofluranum",
+      "count": 7
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/isotretinoinum/": [
     {
       "url": "/news/isotretinoinum/",
@@ -1270,6 +1704,23 @@
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
       "count": 4
+    }
+  ],
+  "/drugs/lacosamidum/": [
+    {
+      "url": "/news/lacosamidum/",
+      "title": "Nachrichten zu Lacosamidum",
+      "count": 7
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/lamivudinum/": [
@@ -1337,6 +1788,18 @@
       "count": 1
     }
   ],
+  "/drugs/levocarnitinum/": [
+    {
+      "url": "/news/levocarnitinum/",
+      "title": "Nachrichten zu Levocarnitinum",
+      "count": 7
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 7
+    }
+  ],
   "/drugs/levodopa/": [
     {
       "url": "/news/levodopa/",
@@ -1380,6 +1843,18 @@
       "count": 1
     }
   ],
+  "/drugs/lormetazepamum/": [
+    {
+      "url": "/news/lormetazepamum/",
+      "title": "Nachrichten zu Lormetazepamum",
+      "count": 14
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 14
+    }
+  ],
   "/drugs/lumacaftor/": [
     {
       "url": "/news/lumacaftor/",
@@ -1392,6 +1867,18 @@
       "count": 6
     }
   ],
+  "/drugs/lurbinectedinum/": [
+    {
+      "url": "/news/lurbinectedinum/",
+      "title": "Nachrichten zu Lurbinectedinum",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
   "/drugs/mebendazolum/": [
     {
       "url": "/news/mebendazolum/",
@@ -1402,6 +1889,23 @@
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
       "count": 4
+    }
+  ],
+  "/drugs/memantinum/": [
+    {
+      "url": "/news/memantinum/",
+      "title": "Nachrichten zu Memantinum",
+      "count": 21
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "Nachrichten zu Demenz (alzheimer disease)",
+      "count": 15
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
     }
   ],
   "/drugs/mepolizumabum/": [
@@ -1443,6 +1947,35 @@
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 6
+    }
+  ],
+  "/drugs/methioninum/": [
+    {
+      "url": "/news/methioninum/",
+      "title": "Nachrichten zu Methioninum",
+      "count": 4
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 4
+    }
+  ],
+  "/drugs/methocarbamolum/": [
+    {
+      "url": "/news/methocarbamolum/",
+      "title": "Nachrichten zu Methocarbamolum",
+      "count": 5
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
+      "count": 4
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
+      "count": 1
     }
   ],
   "/drugs/methotrexatum/": [
@@ -1508,6 +2041,23 @@
       "count": 1
     }
   ],
+  "/drugs/milrinonum/": [
+    {
+      "url": "/news/milrinonum/",
+      "title": "Nachrichten zu Milrinonum",
+      "count": 19
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 13
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    }
+  ],
   "/drugs/minocyclinum/": [
     {
       "url": "/news/minocyclinum/",
@@ -1559,6 +2109,23 @@
       "url": "/news/narcolepsy/",
       "title": "Nachrichten zu Narkolepsie (narcolepsy)",
       "count": 2
+    }
+  ],
+  "/drugs/molsidominum/": [
+    {
+      "url": "/news/molsidominum/",
+      "title": "Nachrichten zu Molsidominum",
+      "count": 14
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 13
+    },
+    {
+      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
+      "title": "Nachrichten zu SCAD (idiopathic spontaneous coronary artery dissection)",
+      "count": 1
     }
   ],
   "/drugs/montelukastum/": [
@@ -1631,6 +2198,18 @@
       "count": 1
     }
   ],
+  "/drugs/nicorandilum/": [
+    {
+      "url": "/news/nicorandilum/",
+      "title": "Nachrichten zu Nicorandilum",
+      "count": 13
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 13
+    }
+  ],
   "/drugs/nintedanibum/": [
     {
       "url": "/news/nintedanibum/",
@@ -1653,6 +2232,18 @@
       "url": "/news/galactosemia/",
       "title": "Nachrichten zu Galaktosämie (galactosemia)",
       "count": 1
+    }
+  ],
+  "/drugs/nitrofurantoinum/": [
+    {
+      "url": "/news/nitrofurantoinum/",
+      "title": "Nachrichten zu Nitrofurantoinum",
+      "count": 7
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 7
     }
   ],
   "/drugs/nortriptylinum/": [
@@ -1756,6 +2347,30 @@
       "count": 2
     }
   ],
+  "/drugs/palbociclibum/": [
+    {
+      "url": "/news/palbociclibum/",
+      "title": "Nachrichten zu Palbociclibum",
+      "count": 1
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Nachrichten zu Schilddrüsenüberfunktion (hyperthyroidism)",
+      "count": 1
+    }
+  ],
+  "/drugs/palonosetronum/": [
+    {
+      "url": "/news/palonosetronum/",
+      "title": "Nachrichten zu Palonosetronum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    }
+  ],
   "/drugs/panobinostatum/": [
     {
       "url": "/news/panobinostatum/",
@@ -1795,6 +2410,18 @@
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
       "count": 3
+    }
+  ],
+  "/drugs/pegfilgrastimum/": [
+    {
+      "url": "/news/pegfilgrastimum/",
+      "title": "Nachrichten zu Pegfilgrastimum",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
+      "count": 2
     }
   ],
   "/drugs/pembrolizumabum/": [
@@ -1957,6 +2584,18 @@
       "count": 6
     }
   ],
+  "/drugs/pridinolum/": [
+    {
+      "url": "/news/pridinolum/",
+      "title": "Nachrichten zu Pridinolum",
+      "count": 14
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Nachrichten zu Schlafstörungen (insomnia)",
+      "count": 14
+    }
+  ],
   "/drugs/procarbazinum/": [
     {
       "url": "/news/procarbazinum/",
@@ -1967,6 +2606,23 @@
       "url": "/news/neuroblastoma/",
       "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
       "count": 3
+    }
+  ],
+  "/drugs/propofolum/": [
+    {
+      "url": "/news/propofolum/",
+      "title": "Nachrichten zu Propofolum",
+      "count": 7
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ],
   "/drugs/prucalopridum/": [
@@ -2054,6 +2710,18 @@
       "count": 1
     }
   ],
+  "/drugs/regadenosonum/": [
+    {
+      "url": "/news/regadenosonum/",
+      "title": "Nachrichten zu Regadenosonum",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
+      "count": 1
+    }
+  ],
   "/drugs/regorafenibum/": [
     {
       "url": "/news/regorafenibum/",
@@ -2071,6 +2739,18 @@
       "count": 1
     }
   ],
+  "/drugs/remdesivirum/": [
+    {
+      "url": "/news/remdesivirum/",
+      "title": "Nachrichten zu Remdesivirum",
+      "count": 1
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
   "/drugs/reslizumabum/": [
     {
       "url": "/news/reslizumabum/",
@@ -2081,6 +2761,23 @@
       "url": "/news/asthma/",
       "title": "Nachrichten zu asthma",
       "count": 3
+    }
+  ],
+  "/drugs/rifabutinum/": [
+    {
+      "url": "/news/rifabutinum/",
+      "title": "Nachrichten zu Rifabutinum",
+      "count": 7
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nachrichten zu Lepra (leprosy)",
+      "count": 6
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
     }
   ],
   "/drugs/rifampicinum/": [
@@ -2141,6 +2838,35 @@
       "count": 2
     }
   ],
+  "/drugs/risdiplamum/": [
+    {
+      "url": "/news/risdiplamum/",
+      "title": "Nachrichten zu Risdiplamum",
+      "count": 4
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 4
+    }
+  ],
+  "/drugs/rivaroxabanum/": [
+    {
+      "url": "/news/rivaroxabanum/",
+      "title": "Nachrichten zu Rivaroxabanum",
+      "count": 8
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Nachrichten zu Gicht (gout)",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infectious-disease/",
+      "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
+      "count": 1
+    }
+  ],
   "/drugs/rivastigminum/": [
     {
       "url": "/news/rivastigminum/",
@@ -2173,6 +2899,18 @@
       "url": "/news/schizophrenia/",
       "title": "Nachrichten zu Schizophrenie (schizophrenia)",
       "count": 7
+    }
+  ],
+  "/drugs/ropivacainum/": [
+    {
+      "url": "/news/ropivacainum/",
+      "title": "Nachrichten zu Ropivacainum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
     }
   ],
   "/drugs/rosuvastatinum/": [
@@ -2250,6 +2988,18 @@
       "count": 1
     }
   ],
+  "/drugs/selpercatinibum/": [
+    {
+      "url": "/news/selpercatinibum/",
+      "title": "Nachrichten zu Selpercatinibum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    }
+  ],
   "/drugs/serine/": [
     {
       "url": "/news/serine/",
@@ -2259,6 +3009,23 @@
     {
       "url": "/news/intestinal-obstruction/",
       "title": "Nachrichten zu Darmverschluss (intestinal obstruction)",
+      "count": 1
+    }
+  ],
+  "/drugs/sevofluranum/": [
+    {
+      "url": "/news/sevofluranum/",
+      "title": "Nachrichten zu Sevofluranum",
+      "count": 7
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
       "count": 1
     }
   ],
@@ -2284,6 +3051,18 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 1
+    }
+  ],
+  "/drugs/siponimodum/": [
+    {
+      "url": "/news/siponimodum/",
+      "title": "Nachrichten zu Siponimodum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
     }
   ],
   "/drugs/sirolimusum/": [
@@ -2359,6 +3138,35 @@
       "count": 1
     }
   ],
+  "/drugs/sotaterceptum/": [
+    {
+      "url": "/news/sotaterceptum/",
+      "title": "Nachrichten zu Sotaterceptum",
+      "count": 4
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Nachrichten zu Bluthochdruck (hypertension)",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
+      "count": 2
+    }
+  ],
+  "/drugs/sulprostonum/": [
+    {
+      "url": "/news/sulprostonum/",
+      "title": "Nachrichten zu Sulprostonum",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
+      "count": 2
+    }
+  ],
   "/drugs/sulthiame/": [
     {
       "url": "/news/sulthiame/",
@@ -2420,6 +3228,18 @@
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
       "count": 13
+    }
+  ],
+  "/drugs/tapentadolum/": [
+    {
+      "url": "/news/tapentadolum/",
+      "title": "Nachrichten zu Tapentadolum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
     }
   ],
   "/drugs/telbivudinum/": [
@@ -2558,6 +3378,52 @@
       "url": "/news/substance-abusedependence/",
       "title": "Nachrichten zu Drogenmissbrauch (substance abuse/dependence)",
       "count": 23
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/tiapridum/": [
+    {
+      "url": "/news/tiapridum/",
+      "title": "Nachrichten zu Tiapridum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/tildrakizumabum/": [
+    {
+      "url": "/news/tildrakizumabum/",
+      "title": "Nachrichten zu Tildrakizumabum",
+      "count": 9
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "Nachrichten zu Schuppenflechte (psoriasis)",
+      "count": 7
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
+      "count": 2
+    }
+  ],
+  "/drugs/tizanidinum/": [
+    {
+      "url": "/news/tizanidinum/",
+      "title": "Nachrichten zu Tizanidinum",
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2761,6 +3627,28 @@
       "count": 3
     }
   ],
+  "/drugs/urofollitropinum/": [
+    {
+      "url": "/news/urofollitropinum/",
+      "title": "Nachrichten zu Urofollitropinum",
+      "count": 13
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless Legs (restless legs syndrome)",
+      "count": 5
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
+      "count": 2
+    }
+  ],
   "/drugs/ustekinumabum/": [
     {
       "url": "/news/ustekinumabum/",
@@ -2810,6 +3698,23 @@
       "url": "/news/renal-carcinoma/",
       "title": "Nachrichten zu Nierenkrebs (renal carcinoma)",
       "count": 12
+    }
+  ],
+  "/drugs/vareniclinum/": [
+    {
+      "url": "/news/vareniclinum/",
+      "title": "Nachrichten zu Vareniclinum",
+      "count": 19
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nachrichten zu Haarausfall (alopecia)",
+      "count": 13
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
     }
   ],
   "/drugs/velpatasvir/": [
@@ -2932,6 +3837,30 @@
       "url": "/news/ewing-sarcoma/",
       "title": "Nachrichten zu Ewing-Sarkom (ewing sarcoma)",
       "count": 2
+    }
+  ],
+  "/drugs/ziconotidum/": [
+    {
+      "url": "/news/ziconotidum/",
+      "title": "Nachrichten zu Ziconotidum",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nachrichten zu Migräne (migraine disorder)",
+      "count": 6
+    }
+  ],
+  "/drugs/zonisamidum/": [
+    {
+      "url": "/news/zonisamidum/",
+      "title": "Nachrichten zu Zonisamidum",
+      "count": 1
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Nachrichten zu Tourette (tourette syndrome)",
+      "count": 1
     }
   ]
 }

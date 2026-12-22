@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Bluthochdruck (hypertension)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Bluthochdruck (hypertension). 2 Beiträge, 12 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Bluthochdruck (hypertension). 2 Beiträge, 15 verwandte Arzneimittel."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Bluthochdruck (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bluthochdruck (hypertension)?">
-<strong>Bluthochdruck (hypertension)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
+<strong>Bluthochdruck (hypertension)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 15 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -34,6 +34,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Bluthochdruck“ 
 <li><a href="{{ '/drugs/iloprostum/' | relative_url }}">Iloprostum</a></li>
 <li><a href="{{ '/drugs/irbesartanum/' | relative_url }}">Irbesartanum</a></li>
 <li><a href="{{ '/drugs/ramiprilum/' | relative_url }}">Ramiprilum</a></li>
+<li><a href="{{ '/drugs/sotaterceptum/' | relative_url }}">Sotaterceptum</a></li>
 <li><a href="{{ '/drugs/telmisartanum/' | relative_url }}">Telmisartanum</a></li>
 <li><a href="{{ '/drugs/treprostinilum/' | relative_url }}">Treprostinilum</a></li>
 </ul>

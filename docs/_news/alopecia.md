@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Haarausfall (alopecia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Haarausfall (alopecia). 13 Beiträge, 9 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Haarausfall (alopecia). 13 Beiträge, 17 verwandte Arzneimittel."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Haarausfall (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Haarausfall (alopecia)?">
-<strong>Haarausfall (alopecia)</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
+<strong>Haarausfall (alopecia)</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -26,13 +26,19 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Haarausfall“ un
 <strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
+<li><a href="{{ '/drugs/atosibanum/' | relative_url }}">Atosibanum</a></li>
 <li><a href="{{ '/drugs/bimatoprostum/' | relative_url }}">Bimatoprostum</a></li>
 <li><a href="{{ '/drugs/diazoxidum/' | relative_url }}">Diazoxidum</a></li>
+<li><a href="{{ '/drugs/dobutaminum/' | relative_url }}">Dobutaminum</a></li>
 <li><a href="{{ '/drugs/dorzolamidum/' | relative_url }}">Dorzolamidum</a></li>
+<li><a href="{{ '/drugs/milrinonum/' | relative_url }}">Milrinonum</a></li>
+<li><a href="{{ '/drugs/molsidominum/' | relative_url }}">Molsidominum</a></li>
 <li><a href="{{ '/drugs/moxonidinum/' | relative_url }}">Moxonidinum</a></li>
+<li><a href="{{ '/drugs/nicorandilum/' | relative_url }}">Nicorandilum</a></li>
 <li><a href="{{ '/drugs/tamsulosinum/' | relative_url }}">Tamsulosinum</a></li>
 <li><a href="{{ '/drugs/tenoxicamum/' | relative_url }}">Tenoxicamum</a></li>
 <li><a href="{{ '/drugs/terazosinum/' | relative_url }}">Terazosinum</a></li>
+<li><a href="{{ '/drugs/vareniclinum/' | relative_url }}">Vareniclinum</a></li>
 </ul>
 </div>
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Benralizumabum. 5 vorhergesagte Indikationen."
 permalink: /news/benralizumabum/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Benralizumabum
@@ -81,7 +81,7 @@ Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmZ
 
 ### [Lepra ist nicht vollständig "verschwunden" und wird leicht mit Dermatitis verwechselt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
 
-2026-12-03 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">Lepra</span>
+2026-12-03 <span class="news-indication-tag">Lepra</span> <span class="news-indication-tag">dermatitis</span>
 
 <span class="news-basis">Bezug: “dermatitis” → vorhergesagte Indikation „dermatitis“ (L5)</span>
 

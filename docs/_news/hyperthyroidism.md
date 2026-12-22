@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Schilddrüsenüberfunktion (hyperthyroidism)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schilddrüsenüberfunktion (hyperthyroidism). 1 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schilddrüsenüberfunktion (hyperthyroidism). 1 Beiträge, 8 verwandte Arzneimittel."
 permalink: /news/hyperthyroidism/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Schilddrüsenüberfunktion (hyperthyroidism)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schilddrüsenüberfunktion (hyperthyroidism)?">
-<strong>Schilddrüsenüberfunktion (hyperthyroidism)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Schilddrüsenüberfunktion (hyperthyroidism)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 8 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,8 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Schilddrüsenübe
 <strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
+<li><a href="{{ '/drugs/cabazitaxelum/' | relative_url }}">Cabazitaxelum</a></li>
+<li><a href="{{ '/drugs/palbociclibum/' | relative_url }}">Palbociclibum</a></li>
 <li><a href="{{ '/drugs/tyrosine/' | relative_url }}">Tyrosine</a></li>
 <li><a href="{{ '/drugs/valine/' | relative_url }}">Valine</a></li>
 </ul>

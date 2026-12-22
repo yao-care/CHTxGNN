@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu POTS (postural orthostatic tachycardia syndrome). 2 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu POTS (postural orthostatic tachycardia syndrome). 2 Beiträge, 5 verwandte Arzneimittel."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu POTS (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 5 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -27,8 +27,10 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „POTS“ und liste
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
 <li><a href="{{ '/drugs/dexmethylphenidatum/' | relative_url }}">Dexmethylphenidatum</a></li>
+<li><a href="{{ '/drugs/iobenguanum/' | relative_url }}">Iobenguanum</a></li>
 <li><a href="{{ '/drugs/solriamfetolum/' | relative_url }}">Solriamfetolum</a></li>
 <li><a href="{{ '/drugs/tyrosine/' | relative_url }}">Tyrosine</a></li>
+<li><a href="{{ '/drugs/urofollitropinum/' | relative_url }}">Urofollitropinum</a></li>
 </ul>
 </div>
 

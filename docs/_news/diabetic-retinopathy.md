@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu diabetische Retinopathie (diabetic retinopathy). 2 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu diabetische Retinopathie (diabetic retinopathy). 2 Beiträge, 9 verwandte Arzneimittel."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu diabetische Retinopathie (diabetic retinopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu diabetische Retinopathie (diabetic retinopathy)?">
-<strong>diabetische Retinopathie (diabetic retinopathy)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>diabetische Retinopathie (diabetic retinopathy)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,12 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „diabetische Retin
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
 <li><a href="{{ '/drugs/denosumabum/' | relative_url }}">Denosumabum</a></li>
+<li><a href="{{ '/drugs/guselkumabum/' | relative_url }}">Guselkumabum</a></li>
 <li><a href="{{ '/drugs/lifitegrastum/' | relative_url }}">Lifitegrastum</a></li>
+<li><a href="{{ '/drugs/pegfilgrastimum/' | relative_url }}">Pegfilgrastimum</a></li>
+<li><a href="{{ '/drugs/sotaterceptum/' | relative_url }}">Sotaterceptum</a></li>
+<li><a href="{{ '/drugs/sulprostonum/' | relative_url }}">Sulprostonum</a></li>
+<li><a href="{{ '/drugs/tildrakizumabum/' | relative_url }}">Tildrakizumabum</a></li>
 </ul>
 </div>
 

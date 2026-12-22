@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Akne (acne)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Akne (acne). 4 Beiträge, 14 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Akne (acne). 4 Beiträge, 17 verwandte Arzneimittel."
 permalink: /news/acne/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Akne (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Akne (acne)?">
-<strong>Akne (acne)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 14 verwandte Arzneimittel.
+<strong>Akne (acne)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -26,10 +26,13 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Akne“ und liste
 <strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
+<li><a href="{{ '/drugs/acitretinum/' | relative_url }}">Acitretinum</a></li>
 <li><a href="{{ '/drugs/clotrimazolum/' | relative_url }}">Clotrimazolum</a></li>
 <li><a href="{{ '/drugs/ketoconazolum/' | relative_url }}">Ketoconazolum</a></li>
 <li><a href="{{ '/drugs/levonorgestrelum/' | relative_url }}">Levonorgestrelum</a></li>
 <li><a href="{{ '/drugs/mebendazolum/' | relative_url }}">Mebendazolum</a></li>
+<li><a href="{{ '/drugs/methioninum/' | relative_url }}">Methioninum</a></li>
+<li><a href="{{ '/drugs/risdiplamum/' | relative_url }}">Risdiplamum</a></li>
 </ul>
 </div>
 

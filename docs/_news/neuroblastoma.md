@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Neuroblastom (neuroblastoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Neuroblastom (neuroblastoma). 3 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Neuroblastom (neuroblastoma). 3 Beiträge, 9 verwandte Arzneimittel."
 permalink: /news/neuroblastoma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Neuroblastom (neuroblastoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Neuroblastom (neuroblastoma)?">
-<strong>Neuroblastom (neuroblastoma)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Neuroblastom (neuroblastoma)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,8 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Neuroblastom“ u
 <strong>Arzneimittel mit einer passenden vorhergesagten Indikation</strong>
 <p>Die KI-vorhergesagten Indikationen der folgenden Arzneimittel umfassen diese Krankheit. Die Vorhersagen sind klinisch nicht validiert:</p>
 <ul>
+<li><a href="{{ '/drugs/anastrozolum/' | relative_url }}">Anastrozolum</a></li>
+<li><a href="{{ '/drugs/cabazitaxelum/' | relative_url }}">Cabazitaxelum</a></li>
 <li><a href="{{ '/drugs/cytarabinum/' | relative_url }}">Cytarabinum</a></li>
 <li><a href="{{ '/drugs/procarbazinum/' | relative_url }}">Procarbazinum</a></li>
 <li><a href="{{ '/drugs/zanubrutinibum/' | relative_url }}">Zanubrutinibum</a></li>

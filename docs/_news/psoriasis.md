@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Schuppenflechte (psoriasis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schuppenflechte (psoriasis). 7 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schuppenflechte (psoriasis). 7 Beiträge, 11 verwandte Arzneimittel."
 permalink: /news/psoriasis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schuppenflechte (psoriasis)?">
-<strong>Schuppenflechte (psoriasis)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Schuppenflechte (psoriasis)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 11 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -34,10 +34,13 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Schuppenflechte�
 <strong>Arzneimittel, deren ursprüngliche Indikation diese Krankheit nennt</strong>
 <p>Der Text der ursprünglichen Indikation der folgenden Arzneimittel nennt diese Krankheit. Das ist eine bestehende Anwendung, keine Vorhersage:</p>
 <ul>
+<li><a href="{{ '/drugs/acitretinum/' | relative_url }}">Acitretinum</a></li>
 <li><a href="{{ '/drugs/calcipotriol/' | relative_url }}">Calcipotriol</a></li>
 <li><a href="{{ '/drugs/golimumabum/' | relative_url }}">Golimumabum</a></li>
+<li><a href="{{ '/drugs/guselkumabum/' | relative_url }}">Guselkumabum</a></li>
 <li><a href="{{ '/drugs/methotrexatum/' | relative_url }}">Methotrexatum</a></li>
 <li><a href="{{ '/drugs/risankizumabum/' | relative_url }}">Risankizumabum</a></li>
+<li><a href="{{ '/drugs/tildrakizumabum/' | relative_url }}">Tildrakizumabum</a></li>
 <li><a href="{{ '/drugs/upadacitinibum/' | relative_url }}">Upadacitinibum</a></li>
 <li><a href="{{ '/drugs/ustekinumabum/' | relative_url }}">Ustekinumabum</a></li>
 </ul>

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Reizdarm (irritable bowel syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Reizdarm (irritable bowel syndrome). 4 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Reizdarm (irritable bowel syndrome). 4 Beiträge, 10 verwandte Arzneimittel."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Reizdarm (irritable bowel syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Reizdarm (irritable bowel syndrome)?">
-<strong>Reizdarm (irritable bowel syndrome)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>Reizdarm (irritable bowel syndrome)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,8 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Reizdarm“ und l
 <ul>
 <li><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">Amylmetacresol</a></li>
 <li><a href="{{ '/drugs/cisatracurium/' | relative_url }}">CISATRACURIUM</a></li>
+<li><a href="{{ '/drugs/glucagonum/' | relative_url }}">Glucagonum</a></li>
+<li><a href="{{ '/drugs/methocarbamolum/' | relative_url }}">Methocarbamolum</a></li>
 <li><a href="{{ '/drugs/sulthiame/' | relative_url }}">Sulthiame</a></li>
 <li><a href="{{ '/drugs/tropicamidum/' | relative_url }}">Tropicamidum</a></li>
 </ul>
