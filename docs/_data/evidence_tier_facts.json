@@ -943,7 +943,7 @@
   "with_current": 677,
   "none_current": 7,
   "without_data": 120,
-  "with_reviews": 580,
+  "with_reviews": 581,
   "rows": [
    {
     "t": "Denosumabum",
@@ -5583,8 +5583,8 @@
     "i": "Offenwinkelglaukom",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "刪除重複的報告標題",
     "x": null
    },
    {

@@ -21,18 +21,18 @@
   "items_current": 1619
  },
  "reviews": {
-  "records": 1069,
-  "pages": 649,
-  "public_pages_with_records": 649,
+  "records": 1070,
+  "pages": 650,
+  "public_pages_with_records": 650,
   "by_action": {
    "annotate": 8,
-   "correct": 552,
+   "correct": 553,
    "mechanism": 509
   }
  },
  "fhir": {
   "medication_knowledge": 768,
-  "clinical_use_definition": 4400
+  "clinical_use_definition": 4404
  },
  "top_licensed": [
   {
@@ -241,6 +241,12 @@
  },
  "recent_reviews": [
   {
+   "t": "Terlipressinum",
+   "u": "/drugs/terlipressinum/",
+   "s": "刪除重複的報告標題",
+   "d": "2026-12-22"
+  },
+  {
    "t": "Xylitol",
    "u": "/drugs/xylitol/",
    "s": "note: - Eine Prüfung der Darreichungswege: Die",
@@ -376,12 +382,6 @@
    "t": "Vonicog Alfa",
    "u": "/drugs/vonicog-alfa/",
    "s": "„als Biotechnologie-Arzneimittel im Handel“ → Kategorie Biotechnologikum",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vindesini Sulfas",
-   "u": "/drugs/vindesini-sulfas/",
-   "s": "„im Handel“ → entfernt",
    "d": "2026-12-01"
   }
  ],

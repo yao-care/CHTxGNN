@@ -34,13 +34,14 @@ Evidenzniveau: **L5** | Vorhergesagte Indikationen: **7**
 
 </div>
 
-## Terlipressinum: Offenwinkelglaukom (open-angle glaucoma)
-{: .text-alpha }
-
-Hinweis: Die Hauptvorhersage ist laut den vorliegenden Daten an erster Stelle "open-angle glaucoma". Gemäss den Vorgaben wird sie als Hauptindikation geführt.
-
 ## Terlipressin: Vasopressin-V1-Rezeptor-Agonist → Offenwinkelglaukom (open-angle glaucoma)
 {: .text-alpha }
+
+<!-- review:begin ch-fix-20261222-terlipressinum-1 -->
+
+> **Prüfkorrektur (2026-12-22)**: Ursprünglich stand hier: „## Terlipressinum: Offenwinkelglaukom (open-angle glaucoma) / {: .text-alpha } / Hinweis: Die Hauptvorhersage ist laut den vorliegenden Daten an erster Stelle "open-angle glaucoma". Gemäss den Vorgaben wird sie als Hauptindikation geführt.“ 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. Quelle: [TxGNN 藥師報告產線（本站頁面）](https://chtxgnn.yao.care/drugs/terlipressinum/).
+
+<!-- review:end ch-fix-20261222-terlipressinum-1 -->
 
 ---
 
@@ -119,6 +120,19 @@ Bitte beachten Sie die Fachinformation für Sicherheitsinformationen.
 - Prüfung der Sicherheit, insbesondere im Hinblick auf die Gefässverengung
 - Die Fachinformation mit Warnhinweisen und Kontraindikationen
 - Ein bekannter Wirkmechanismus aus einer verlässlichen Arzneimittelquelle
+
+<!-- review:begin log -->
+
+## Prüfprotokoll
+
+Nachfolgend das Prüfprotokoll dieser Seite: Aussagen, die mit den amtlichen Zulassungsdaten (Swissmedic-Liste der zugelassenen Packungen) abgeglichen wurden. Korrekturen beschränken sich auf grundlegende Sachangaben; Modellvorhersagen, Evidenzstufen und Schlussfolgerungen wurden nicht umgeschrieben.
+
+| Prüfdatum | Punkt | Maßnahme | Quelle |
+|------|------|------|------|
+| 2026-12-22 | 刪除重複的報告標題 | Korrigiert | [TxGNN 藥師報告產線（本站頁面）](https://chtxgnn.yao.care/drugs/terlipressinum/) |
+
+<!-- review:end log -->
+
 ## Haftungsausschluss
 
 Diese Inhalte dienen ausschließlich Forschungszwecken und stellen keine medizinische Beratung dar.
