@@ -1,0 +1,23 @@
+{
+  "resourceType": "ClinicalUseDefinition",
+  "id": "db09083-malformation-syndrome-with-odontal-and-or-periodontal-component",
+  "type": "indication",
+  "subject": [
+    {
+      "reference": "MedicationKnowledge/db09083"
+    }
+  ],
+  "indication": {
+    "diseaseSymptomProcedure": {
+      "concept": {
+        "text": "malformation syndrome with odontal and/or periodontal component"
+      }
+    }
+  },
+  "extension": [
+    {
+      "url": "https://chtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}

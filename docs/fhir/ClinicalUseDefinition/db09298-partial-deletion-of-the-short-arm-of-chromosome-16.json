@@ -1,0 +1,23 @@
+{
+  "resourceType": "ClinicalUseDefinition",
+  "id": "db09298-partial-deletion-of-the-short-arm-of-chromosome-16",
+  "type": "indication",
+  "subject": [
+    {
+      "reference": "MedicationKnowledge/db09298"
+    }
+  ],
+  "indication": {
+    "diseaseSymptomProcedure": {
+      "concept": {
+        "text": "partial deletion of the short arm of chromosome 16"
+      }
+    }
+  },
+  "extension": [
+    {
+      "url": "https://chtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}

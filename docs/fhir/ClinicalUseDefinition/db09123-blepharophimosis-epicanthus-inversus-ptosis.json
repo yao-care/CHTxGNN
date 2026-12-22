@@ -1,0 +1,23 @@
+{
+  "resourceType": "ClinicalUseDefinition",
+  "id": "db09123-blepharophimosis-epicanthus-inversus-ptosis",
+  "type": "indication",
+  "subject": [
+    {
+      "reference": "MedicationKnowledge/db09123"
+    }
+  ],
+  "indication": {
+    "diseaseSymptomProcedure": {
+      "concept": {
+        "text": "blepharophimosis-epicanthus inversus-ptosis"
+      }
+    }
+  },
+  "extension": [
+    {
+      "url": "https://chtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}

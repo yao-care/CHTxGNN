@@ -1,15 +1,15 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 23,
+  "count": 33,
   "by_level": {
-   "L1": 6,
-   "L2": 17
+   "L1": 11,
+   "L2": 22
   },
-  "with_current": 23,
+  "with_current": 33,
   "none_current": 0,
-  "without_data": 7,
-  "with_reviews": 23,
+  "without_data": 9,
+  "with_reviews": 30,
   "rows": [
    {
     "t": "Bendamustinum",
@@ -21,6 +21,17 @@
     "r": 2,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
+   },
+   {
+    "t": "Bromfenacum",
+    "u": "/drugs/bromfenacum/",
+    "l": "L1",
+    "i": "Augenerkrankung",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Doxorubicini Hydrochloridum",
@@ -54,6 +65,50 @@
     "r": 1,
     "rs": "Prämisse „in der Schweiz zugelassen“ → „in den Swissmedic-Daten erfasst“",
     "x": 0
+   },
+   {
+    "t": "Lormetazepamum",
+    "u": "/drugs/lormetazepamum/",
+    "l": "L1",
+    "i": "Schlaflosigkeit",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Nepafenacum",
+    "u": "/drugs/nepafenacum/",
+    "l": "L1",
+    "i": "Augenerkrankung",
+    "lt": 2,
+    "lv": 2,
+    "r": 4,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Propofolum",
+    "u": "/drugs/propofolum/",
+    "l": "L1",
+    "i": "Migräne",
+    "lt": 0,
+    "lv": 5,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Rifabutinum",
+    "u": "/drugs/rifabutinum/",
+    "l": "L1",
+    "i": "HIV-Infektionskrankheit",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Solriamfetolum",
@@ -100,6 +155,28 @@
     "x": 0
    },
    {
+    "t": "Candesartanum Cilexetilum",
+    "u": "/drugs/candesartanum-cilexetilum/",
+    "l": "L2",
+    "i": "Migräne",
+    "lt": 0,
+    "lv": 2,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Clozapinum",
+    "u": "/drugs/clozapinum/",
+    "l": "L2",
+    "i": "Manische bipolare affektive Störung",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Docetaxelum",
     "u": "/drugs/docetaxelum/",
     "l": "L2",
@@ -111,6 +188,17 @@
     "x": 0
    },
    {
+    "t": "Eslicarbazepini Acetas",
+    "u": "/drugs/eslicarbazepini-acetas/",
+    "l": "L2",
+    "i": "Migräne",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Idelalisibum",
     "u": "/drugs/idelalisibum/",
     "l": "L2",
@@ -120,6 +208,17 @@
     "r": 2,
     "rs": "„im Handel befindliches“ → entfernt",
     "x": 0
+   },
+   {
+    "t": "Ketaminum",
+    "u": "/drugs/ketaminum/",
+    "l": "L2",
+    "i": "Kopfschmerzerkrankung",
+    "lt": 4,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Lenalidomidum",
@@ -254,6 +353,17 @@
     "x": 0
    },
    {
+    "t": "Trimebutini Maleas",
+    "u": "/drugs/trimebutini-maleas/",
+    "l": "L2",
+    "i": "Migräne",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Ustekinumabum",
     "u": "/drugs/ustekinumabum/",
     "l": "L2",
@@ -276,15 +386,15 @@
   }
  },
  "medium": {
-  "count": 36,
+  "count": 47,
   "by_level": {
-   "L3": 20,
-   "L4": 16
+   "L3": 28,
+   "L4": 19
   },
-  "with_current": 36,
+  "with_current": 47,
   "none_current": 0,
-  "without_data": 6,
-  "with_reviews": 35,
+  "without_data": 9,
+  "with_reviews": 39,
   "rows": [
    {
     "t": "Acetylcysteinum",
@@ -296,6 +406,17 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
+   },
+   {
+    "t": "Acidum Hyaluronicum",
+    "u": "/drugs/acidum-hyaluronicum/",
+    "l": "L3",
+    "i": "Sjögren-Syndrom",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Calcipotriol",
@@ -353,6 +474,28 @@
     "x": 0
    },
    {
+    "t": "Ephedrini Hydrochloridum",
+    "u": "/drugs/ephedrini-hydrochloridum/",
+    "l": "L3",
+    "i": "Erkrankung der Nasenhöhle",
+    "lt": 7,
+    "lv": 7,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Estriolum",
+    "u": "/drugs/estriolum/",
+    "l": "L3",
+    "i": "Amenorrhoe",
+    "lt": 6,
+    "lv": 6,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
+   },
+   {
     "t": "Everolimusum",
     "u": "/drugs/everolimusum/",
     "l": "L3",
@@ -362,6 +505,28 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
+   },
+   {
+    "t": "Fludarabini Phosphas",
+    "u": "/drugs/fludarabini-phosphas/",
+    "l": "L3",
+    "i": "Plasmazellmyelom",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Lacosamidum",
+    "u": "/drugs/lacosamidum/",
+    "l": "L3",
+    "i": "Manische bipolare affektive Störung",
+    "lt": 0,
+    "lv": 5,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Magnesii Hydroxidum",
@@ -463,6 +628,17 @@
     "x": 0
    },
    {
+    "t": "Ropivacainum",
+    "u": "/drugs/ropivacainum/",
+    "l": "L3",
+    "i": "Migräne",
+    "lt": 0,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Sofosbuvirum",
     "u": "/drugs/sofosbuvirum/",
     "l": "L3",
@@ -472,6 +648,28 @@
     "r": 2,
     "rs": "„im Handel; die gültige Zulassung: Sovaldi“ → Sovaldi erfasst; Status in der Tabelle",
     "x": 0
+   },
+   {
+    "t": "Tiapridum",
+    "u": "/drugs/tiapridum/",
+    "l": "L3",
+    "i": "Migräne",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Tizanidinum",
+    "u": "/drugs/tizanidinum/",
+    "l": "L3",
+    "i": "Migräne",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Tryptophan",
@@ -551,6 +749,17 @@
     "x": 0
    },
    {
+    "t": "Fulvestrantum",
+    "u": "/drugs/fulvestrantum/",
+    "l": "L4",
+    "i": "HIV-Infektionskrankheit",
+    "lt": 6,
+    "lv": 6,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Ketoconazolum",
     "u": "/drugs/ketoconazolum/",
     "l": "L4",
@@ -582,6 +791,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Methadoni Hydrochloridum",
+    "u": "/drugs/methadoni-hydrochloridum/",
+    "l": "L4",
+    "i": "Tourette-Syndrom",
+    "lt": 0,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Minoxidilum",
@@ -672,6 +892,17 @@
     "x": 0
    },
    {
+    "t": "Ziconotidum",
+    "u": "/drugs/ziconotidum/",
+    "l": "L4",
+    "i": "Migräne",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Zinc Oxide",
     "u": "/drugs/zinc-oxide/",
     "l": "L4",
@@ -694,14 +925,14 @@
   }
  },
  "low": {
-  "count": 566,
+  "count": 686,
   "by_level": {
-   "L5": 566
+   "L5": 686
   },
-  "with_current": 559,
-  "none_current": 6,
-  "without_data": 106,
-  "with_reviews": 511,
+  "with_current": 678,
+  "none_current": 7,
+  "without_data": 121,
+  "with_reviews": 580,
   "rows": [
    {
     "t": "Denosumabum",
@@ -946,6 +1177,28 @@
     "x": 0
    },
    {
+    "t": "Letrozolum",
+    "u": "/drugs/letrozolum/",
+    "l": "L5",
+    "i": "Mamillenkarzinom",
+    "lt": 0,
+    "lv": 9,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Lidocainum",
+    "u": "/drugs/lidocainum/",
+    "l": "L5",
+    "i": "Punktförmige epitheliale Keratokonjunktivitis",
+    "lt": 0,
+    "lv": 9,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Mesalazinum",
     "u": "/drugs/mesalazinum/",
     "l": "L5",
@@ -966,6 +1219,50 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Mometasonum",
+    "u": "/drugs/mometasonum/",
+    "l": "L5",
+    "i": "Primär kutanes T-Zell-Lymphom",
+    "lt": 0,
+    "lv": 9,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Thiamini Hydrochloridum",
+    "u": "/drugs/thiamini-hydrochloridum/",
+    "l": "L5",
+    "i": "Schilddrüsenhormonresistenz durch Mutation im Schilddrüsenhormonrezeptor beta",
+    "lt": 0,
+    "lv": 9,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Acidum Mefenamicum",
+    "u": "/drugs/acidum-mefenamicum/",
+    "l": "L5",
+    "i": "headache disorder",
+    "lt": 0,
+    "lv": 8,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Anastrozolum",
+    "u": "/drugs/anastrozolum/",
+    "l": "L5",
+    "i": "Neuroblastom",
+    "lt": 8,
+    "lv": 8,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Aripiprazolum",
@@ -1032,6 +1329,17 @@
     "r": 3,
     "rs": "„Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle)",
     "x": 0
+   },
+   {
+    "t": "Dienogestum",
+    "u": "/drugs/dienogestum/",
+    "l": "L5",
+    "i": "Amenorrhoe",
+    "lt": 0,
+    "lv": 8,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
    },
    {
     "t": "Ethinylestradiol",
@@ -1155,6 +1463,17 @@
     "x": 0
    },
    {
+    "t": "Amorolfinum",
+    "u": "/drugs/amorolfinum/",
+    "l": "L5",
+    "i": "Medikamenteninduzierte Osteoporose",
+    "lt": 7,
+    "lv": 7,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Bevacizumabum",
     "u": "/drugs/bevacizumabum/",
     "l": "L5",
@@ -1166,6 +1485,17 @@
     "x": 0
    },
    {
+    "t": "Cabazitaxelum",
+    "u": "/drugs/cabazitaxelum/",
+    "l": "L5",
+    "i": "Mammakarzinom der Frau",
+    "lt": 7,
+    "lv": 7,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Celecoxibum",
     "u": "/drugs/celecoxibum/",
     "l": "L5",
@@ -1175,6 +1505,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Clobetasoli Propionas",
+    "u": "/drugs/clobetasoli-propionas/",
+    "l": "L5",
+    "i": "Primäres kutanes T-Zell-Lymphom",
+    "lt": 7,
+    "lv": 7,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Codeini Phosphas Hemihydricus",
@@ -1199,6 +1540,17 @@
     "x": 0
    },
    {
+    "t": "Desogestrelum",
+    "u": "/drugs/desogestrelum/",
+    "l": "L5",
+    "i": "Amenorrhoe",
+    "lt": 0,
+    "lv": 7,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
+   },
+   {
     "t": "Doxycyclinum",
     "u": "/drugs/doxycyclinum/",
     "l": "L5",
@@ -1219,6 +1571,17 @@
     "r": 1,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Etoricoxibum",
+    "u": "/drugs/etoricoxibum/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 7,
+    "lv": 7,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
    },
    {
     "t": "Fexofenadini Hydrochloridum",
@@ -1540,6 +1903,28 @@
     "x": 0
    },
    {
+    "t": "Atropini Sulfas",
+    "u": "/drugs/atropini-sulfas/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 6,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Baclofenum",
+    "u": "/drugs/baclofenum/",
+    "l": "L5",
+    "i": "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung",
+    "lt": 6,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Brivaracetamum",
     "u": "/drugs/brivaracetamum/",
     "l": "L5",
@@ -1582,6 +1967,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Domperidonum",
+    "u": "/drugs/domperidonum/",
+    "l": "L5",
+    "i": "Nephrogenes Syndrom der inadäquaten Antidiurese",
+    "lt": 6,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Econazoli Nitras",
@@ -1639,6 +2035,17 @@
     "x": 0
    },
    {
+    "t": "Memantinum",
+    "u": "/drugs/memantinum/",
+    "l": "L5",
+    "i": "Pulmonale Hypertonie",
+    "lt": 0,
+    "lv": 6,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Metoclopramidum",
     "u": "/drugs/metoclopramidum/",
     "l": "L5",
@@ -1670,6 +2077,28 @@
     "r": 3,
     "rs": "description: «Parenterale Ernährung (auch: parenterale» → «In den lokalen Daten nicht erfasst»",
     "x": 0
+   },
+   {
+    "t": "Pegfilgrastimum",
+    "u": "/drugs/pegfilgrastimum/",
+    "l": "L5",
+    "i": "Schwere nichtproliferative diabetische Retinopathie",
+    "lt": 6,
+    "lv": 6,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Phenylephrinum",
+    "u": "/drugs/phenylephrinum/",
+    "l": "L5",
+    "i": "Erkrankung der Nasenhöhle",
+    "lt": 6,
+    "lv": 6,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Ruxolitinibum",
@@ -1791,6 +2220,17 @@
     "r": 4,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Benzydamini Hydrochloridum",
+    "u": "/drugs/benzydamini-hydrochloridum/",
+    "l": "L5",
+    "i": "benign prostatic hyperplasia (disease)",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
    },
    {
     "t": "Capecitabinum",
@@ -1969,6 +2409,17 @@
     "x": 0
    },
    {
+    "t": "Palonosetronum",
+    "u": "/drugs/palonosetronum/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Pemetrexedum",
     "u": "/drugs/pemetrexedum/",
     "l": "L5",
@@ -2079,6 +2530,17 @@
     "x": 0
    },
    {
+    "t": "Triptorelinum",
+    "u": "/drugs/triptorelinum/",
+    "l": "L5",
+    "i": "Hypertrichose",
+    "lt": 5,
+    "lv": 5,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Adalimumabum",
     "u": "/drugs/adalimumabum/",
     "l": "L5",
@@ -2123,6 +2585,17 @@
     "x": 0
    },
    {
+    "t": "Arginini Aspartas",
+    "u": "/drugs/arginini-aspartas/",
+    "l": "L5",
+    "i": "gastroparesis (disease)",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Atenololum",
     "u": "/drugs/atenololum/",
     "l": "L5",
@@ -2132,6 +2605,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Bicalutamidum",
+    "u": "/drugs/bicalutamidum/",
+    "l": "L5",
+    "i": "Hypertrichose",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Biotinum",
@@ -2200,6 +2684,17 @@
     "x": 0
    },
    {
+    "t": "Chloroprocainum",
+    "u": "/drugs/chloroprocainum/",
+    "l": "L5",
+    "i": "Cauda-equina-Syndrom",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Ciprofloxacinum",
     "u": "/drugs/ciprofloxacinum/",
     "l": "L5",
@@ -2220,6 +2715,17 @@
     "r": 3,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Cyproteroni Acetas",
+    "u": "/drugs/cyproteroni-acetas/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 4,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Darunavirum",
@@ -2253,6 +2759,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Dexmedetomidinum",
+    "u": "/drugs/dexmedetomidinum/",
+    "l": "L5",
+    "i": "Nephrogenes Syndrom der inadäquaten Antidiurese",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Diazepamum",
@@ -2332,6 +2849,17 @@
     "x": 0
    },
    {
+    "t": "Exemestanum",
+    "u": "/drugs/exemestanum/",
+    "l": "L5",
+    "i": "antithrombin deficiency type 2",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Felodipinum",
     "u": "/drugs/felodipinum/",
     "l": "L5",
@@ -2354,6 +2882,17 @@
     "x": 1
    },
    {
+    "t": "Fluticasoni Furoas",
+    "u": "/drugs/fluticasoni-furoas/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 0,
+    "lv": 4,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Fremanezumabum",
     "u": "/drugs/fremanezumabum/",
     "l": "L5",
@@ -2363,6 +2902,17 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
+   },
+   {
+    "t": "Glatiramerum",
+    "u": "/drugs/glatiramerum/",
+    "l": "L5",
+    "i": "Hämoglobinopathie",
+    "lt": 4,
+    "lv": 4,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Haloperidolum",
@@ -2385,6 +2935,17 @@
     "r": 1,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Hexetidinum",
+    "u": "/drugs/hexetidinum/",
+    "l": "L5",
+    "i": "Interventrikuläres Septumaneurysma",
+    "lt": 4,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Indometacinum",
@@ -2429,6 +2990,17 @@
     "r": 2,
     "rs": "„Alle aufgeführten Zulassungen sind gültig“ → entfernt (Status in der Tabelle)",
     "x": 0
+   },
+   {
+    "t": "Levocarnitinum",
+    "u": "/drugs/levocarnitinum/",
+    "l": "L5",
+    "i": "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
+    "lt": 4,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Levofloxacinum",
@@ -2528,6 +3100,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Olmesartanum Medoxomilum",
+    "u": "/drugs/olmesartanum-medoxomilum/",
+    "l": "L5",
+    "i": "Prinzmetal-Angina",
+    "lt": 0,
+    "lv": 4,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Omalizumabum",
@@ -2717,6 +3300,17 @@
     "x": 0
    },
    {
+    "t": "Rocuronii Bromidum",
+    "u": "/drugs/rocuronii-bromidum/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 4,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Rosuvastatinum",
     "u": "/drugs/rosuvastatinum/",
     "l": "L5",
@@ -2781,6 +3375,17 @@
     "r": 0,
     "rs": "",
     "x": 0
+   },
+   {
+    "t": "Tolperisoni Hydrochloridum",
+    "u": "/drugs/tolperisoni-hydrochloridum/",
+    "l": "L5",
+    "i": "Laubry-Pezzi-Syndrom",
+    "lt": 4,
+    "lv": 4,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Topiramatum",
@@ -2849,6 +3454,17 @@
     "x": 8
    },
    {
+    "t": "Zonisamidum",
+    "u": "/drugs/zonisamidum/",
+    "l": "L5",
+    "i": "Tourette-Syndrom",
+    "lt": 4,
+    "lv": 4,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Zuclopenthixoli Decanoas",
     "u": "/drugs/zuclopenthixoli-decanoas/",
     "l": "L5",
@@ -2882,6 +3498,17 @@
     "x": 2
    },
    {
+    "t": "Alitretinoinum",
+    "u": "/drugs/alitretinoinum/",
+    "l": "L5",
+    "i": "Amenorrhö",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Amantadini Hydrochloridum",
     "u": "/drugs/amantadini-hydrochloridum/",
     "l": "L5",
@@ -2891,6 +3518,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Apixabanum",
+    "u": "/drugs/apixabanum/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 0,
+    "lv": 3,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Artemether",
@@ -2948,6 +3586,17 @@
     "x": 0
    },
    {
+    "t": "Bupivacainum",
+    "u": "/drugs/bupivacainum/",
+    "l": "L5",
+    "i": "Akrodermatitis chronica atrophicans",
+    "lt": 0,
+    "lv": 3,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Carbetocinum",
     "u": "/drugs/carbetocinum/",
     "l": "L5",
@@ -3003,6 +3652,17 @@
     "x": 0
    },
    {
+    "t": "Daptomycinum",
+    "u": "/drugs/daptomycinum/",
+    "l": "L5",
+    "i": "Arthrose",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Dasatinibum",
     "u": "/drugs/dasatinibum/",
     "l": "L5",
@@ -3047,6 +3707,28 @@
     "x": 0
    },
    {
+    "t": "Fentanylum",
+    "u": "/drugs/fentanylum/",
+    "l": "L5",
+    "i": "Nephrogenes Syndrom der inadäquaten Antidiurese",
+    "lt": 0,
+    "lv": 3,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Fluoresceinum Natricum",
+    "u": "/drugs/fluoresceinum-natricum/",
+    "l": "L5",
+    "i": "Prinzmetal-Angina",
+    "lt": 3,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Gemcitabinum",
     "u": "/drugs/gemcitabinum/",
     "l": "L5",
@@ -3056,6 +3738,28 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Granisetronum",
+    "u": "/drugs/granisetronum/",
+    "l": "L5",
+    "i": "Manische bipolare affektive Störung",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Guselkumabum",
+    "u": "/drugs/guselkumabum/",
+    "l": "L5",
+    "i": "Arzneimittelinduzierte Osteoporose",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Hydroxocobalamini Acetas",
@@ -3245,6 +3949,17 @@
     "x": 0
    },
    {
+    "t": "Misoprostolum",
+    "u": "/drugs/misoprostolum/",
+    "l": "L5",
+    "i": "Amenorrhö",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Mupirocinum",
     "u": "/drugs/mupirocinum/",
     "l": "L5",
@@ -3265,6 +3980,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Nitrofurantoinum",
+    "u": "/drugs/nitrofurantoinum/",
+    "l": "L5",
+    "i": "Rheumatoide Arthritis",
+    "lt": 3,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Nystatinum",
@@ -3386,6 +4112,17 @@
     "r": 1,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Rivaroxabanum",
+    "u": "/drugs/rivaroxabanum/",
+    "l": "L5",
+    "i": "Rheumatoide Arthritis",
+    "lt": 0,
+    "lv": 3,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Sorafenibum",
@@ -3531,6 +4268,17 @@
     "x": 9
    },
    {
+    "t": "Acitretinum",
+    "u": "/drugs/acitretinum/",
+    "l": "L5",
+    "i": "Akne",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
+   },
+   {
     "t": "Adapalenum",
     "u": "/drugs/adapalenum/",
     "l": "L5",
@@ -3619,6 +4367,17 @@
     "x": 0
    },
    {
+    "t": "Atosibanum",
+    "u": "/drugs/atosibanum/",
+    "l": "L5",
+    "i": "Primäres hereditäres Glaukom",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Azathioprinum",
     "u": "/drugs/azathioprinum/",
     "l": "L5",
@@ -3696,6 +4455,17 @@
     "x": 0
    },
    {
+    "t": "Cabotegravirum",
+    "u": "/drugs/cabotegravirum/",
+    "l": "L5",
+    "i": "Rheumatoide Arthritis",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Calcifediolum",
     "u": "/drugs/calcifediolum/",
     "l": "L5",
@@ -3727,6 +4497,17 @@
     "r": 3,
     "rs": "„beide gültig, zwei Zulassungen von UCB“ → Einzelwirkstoff-Präparate (Cimzia); Status in der Tabelle",
     "x": 0
+   },
+   {
+    "t": "Cetrorelixum",
+    "u": "/drugs/cetrorelixum/",
+    "l": "L5",
+    "i": "Hypertrichose",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Cilazaprilum Anhydricum",
@@ -3861,6 +4642,17 @@
     "x": 8
    },
    {
+    "t": "Dexketoprofenum",
+    "u": "/drugs/dexketoprofenum/",
+    "l": "L5",
+    "i": "Sehnenentzündung",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
+   },
+   {
     "t": "Dihydrocodeini Thiocyanas",
     "u": "/drugs/dihydrocodeini-thiocyanas/",
     "l": "L5",
@@ -3903,6 +4695,17 @@
     "r": 1,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Droperidolum",
+    "u": "/drugs/droperidolum/",
+    "l": "L5",
+    "i": "Tourette-Syndrom",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Dupilumabum",
@@ -4059,6 +4862,17 @@
     "x": 0
    },
    {
+    "t": "Flucloxacillinum",
+    "u": "/drugs/flucloxacillinum/",
+    "l": "L5",
+    "i": "Bindehautentzündung",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Flupentixolum",
     "u": "/drugs/flupentixolum/",
     "l": "L5",
@@ -4092,6 +4906,17 @@
     "x": 0
    },
    {
+    "t": "Foscarnetum Natricum Hexahydricum",
+    "u": "/drugs/foscarnetum-natricum-hexahydricum/",
+    "l": "L5",
+    "i": "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Galantaminum",
     "u": "/drugs/galantaminum/",
     "l": "L5",
@@ -4101,6 +4926,28 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Ganirelixum",
+    "u": "/drugs/ganirelixum/",
+    "l": "L5",
+    "i": "Hypertrichose",
+    "lt": 3,
+    "lv": 2,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Glucagonum",
+    "u": "/drugs/glucagonum/",
+    "l": "L5",
+    "i": "Reizdarmsyndrom",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Goserelinum",
@@ -4180,6 +5027,17 @@
     "x": 5
    },
    {
+    "t": "Iobenguanum",
+    "u": "/drugs/iobenguanum/",
+    "l": "L5",
+    "i": "Hypotone Störung",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
+   },
+   {
     "t": "Isavuconazonium",
     "u": "/drugs/isavuconazonium/",
     "l": "L5",
@@ -4189,6 +5047,17 @@
     "r": 1,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Ivabradinum",
+    "u": "/drugs/ivabradinum/",
+    "l": "L5",
+    "i": "Hypertrichose",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Ivermectinum",
@@ -4222,6 +5091,17 @@
     "r": 1,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Larotrectinibum",
+    "u": "/drugs/larotrectinibum/",
+    "l": "L5",
+    "i": "Multiple endokrine Neoplasie",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Levocabastinum",
@@ -4290,6 +5170,17 @@
     "x": 0
    },
    {
+    "t": "Mepivacaini Hydrochloridum",
+    "u": "/drugs/mepivacaini-hydrochloridum/",
+    "l": "L5",
+    "i": "gastroduodenitis",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Mepolizumabum",
     "u": "/drugs/mepolizumabum/",
     "l": "L5",
@@ -4299,6 +5190,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Methocarbamolum",
+    "u": "/drugs/methocarbamolum/",
+    "l": "L5",
+    "i": "Cauda-equina-Syndrom",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Methotrexatum",
@@ -4321,6 +5223,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Molsidominum",
+    "u": "/drugs/molsidominum/",
+    "l": "L5",
+    "i": "Alopezie",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Nicardipini Hydrochloridum",
@@ -4365,6 +5278,17 @@
     "r": 0,
     "rs": "",
     "x": 0
+   },
+   {
+    "t": "Palbociclibum",
+    "u": "/drugs/palbociclibum/",
+    "l": "L5",
+    "i": "Hyperthyreose",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Pantothenic Acid",
@@ -4455,6 +5379,17 @@
     "x": 0
    },
    {
+    "t": "Risdiplamum",
+    "u": "/drugs/risdiplamum/",
+    "l": "L5",
+    "i": "Akne",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Romiplostimum",
     "u": "/drugs/romiplostimum/",
     "l": "L5",
@@ -4499,6 +5434,17 @@
     "x": 0
    },
    {
+    "t": "Selpercatinibum",
+    "u": "/drugs/selpercatinibum/",
+    "l": "L5",
+    "i": "Pulmonale Hypertonie",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Selumetinibum",
     "u": "/drugs/selumetinibum/",
     "l": "L5",
@@ -4508,6 +5454,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Sevofluranum",
+    "u": "/drugs/sevofluranum/",
+    "l": "L5",
+    "i": "Prinzmetal-Angina",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Simvastatinum",
@@ -4587,6 +5544,17 @@
     "x": 0
    },
    {
+    "t": "Tapentadolum",
+    "u": "/drugs/tapentadolum/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 0,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Temozolomidum",
     "u": "/drugs/temozolomidum/",
     "l": "L5",
@@ -4607,6 +5575,28 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Terlipressinum",
+    "u": "/drugs/terlipressinum/",
+    "l": "L5",
+    "i": "Offenwinkelglaukom",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Tildrakizumabum",
+    "u": "/drugs/tildrakizumabum/",
+    "l": "L5",
+    "i": "Schwere nichtproliferative diabetische Retinopathie",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Tiotropium",
@@ -4664,6 +5654,17 @@
     "x": 0
    },
    {
+    "t": "Vareniclinum",
+    "u": "/drugs/vareniclinum/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Zanubrutinibum",
     "u": "/drugs/zanubrutinibum/",
     "l": "L5",
@@ -4673,6 +5674,17 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
+   },
+   {
+    "t": "Abaloparatidum",
+    "u": "/drugs/abaloparatidum/",
+    "l": "L5",
+    "i": "Nicht-syndromische Ösophagusfehlbildung",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Acenocoumarolum",
@@ -4686,6 +5698,17 @@
     "x": 0
    },
    {
+    "t": "Acidum Bempedoicum",
+    "u": "/drugs/acidum-bempedoicum/",
+    "l": "L5",
+    "i": "Hyperthyreose",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Acidum Chenodeoxycholicum",
     "u": "/drugs/acidum-chenodeoxycholicum/",
     "l": "L5",
@@ -4695,6 +5718,28 @@
     "r": 1,
     "rs": "„als Einzelwirkstoff im Handel“ → entfernt",
     "x": 5
+   },
+   {
+    "t": "Acidum Lacticum",
+    "u": "/drugs/acidum-lacticum/",
+    "l": "L5",
+    "i": "Atypische Aortenisthmusstenose",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Acidum Mycophenolicum",
+    "u": "/drugs/acidum-mycophenolicum/",
+    "l": "L5",
+    "i": "Hämoglobinopathie",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Adenosinum",
@@ -4730,6 +5775,17 @@
     "x": 0
    },
    {
+    "t": "Alfentanilum",
+    "u": "/drugs/alfentanilum/",
+    "l": "L5",
+    "i": "Nephrogenes Syndrom der inadäquaten Antidiurese",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Alglucosidase Alfa",
     "u": "/drugs/alglucosidase-alfa/",
     "l": "L5",
@@ -4761,6 +5817,17 @@
     "r": 1,
     "rs": "„zugelassen und im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 2
+   },
+   {
+    "t": "Alpelisibum",
+    "u": "/drugs/alpelisibum/",
+    "l": "L5",
+    "i": "Pulmonale Hypertonie",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Ambroxoli Hydrochloridum",
@@ -4805,6 +5872,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Aprepitantum",
+    "u": "/drugs/aprepitantum/",
+    "l": "L5",
+    "i": "Nephrogenes Syndrom der inadäquaten Antidiurese",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Asenapinum",
@@ -4961,6 +6039,17 @@
     "x": 0
    },
    {
+    "t": "Bromazepamum",
+    "u": "/drugs/bromazepamum/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Cabergolinum",
     "u": "/drugs/cabergolinum/",
     "l": "L5",
@@ -5005,6 +6094,17 @@
     "x": 0
    },
    {
+    "t": "Capmatinibum",
+    "u": "/drugs/capmatinibum/",
+    "l": "L5",
+    "i": "Rheumatoide Arthritis",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Carbimazolum",
     "u": "/drugs/carbimazolum/",
     "l": "L5",
@@ -5016,6 +6116,17 @@
     "x": 2
    },
    {
+    "t": "Carbocisteinum",
+    "u": "/drugs/carbocisteinum/",
+    "l": "L5",
+    "i": "Gicht",
+    "lt": 2,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Carfilzomibum",
     "u": "/drugs/carfilzomibum/",
     "l": "L5",
@@ -5025,6 +6136,17 @@
     "r": 1,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Cefpodoximum",
+    "u": "/drugs/cefpodoximum/",
+    "l": "L5",
+    "i": "Arthrose",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Ceftazidimum",
@@ -5126,6 +6248,17 @@
     "x": 0
    },
    {
+    "t": "Cidofovirum",
+    "u": "/drugs/cidofovirum/",
+    "l": "L5",
+    "i": "Sklerosierende Cholangitis",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Cisatracurium",
     "u": "/drugs/cisatracurium/",
     "l": "L5",
@@ -5214,6 +6347,17 @@
     "x": 0
    },
    {
+    "t": "Danaparoidum Natricum",
+    "u": "/drugs/danaparoidum-natricum/",
+    "l": "L5",
+    "i": "Glanzmann-Thrombasthenie",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Dapoxetinum",
     "u": "/drugs/dapoxetinum/",
     "l": "L5",
@@ -5223,6 +6367,17 @@
     "r": 0,
     "rs": "",
     "x": 3
+   },
+   {
+    "t": "Darolutamidum",
+    "u": "/drugs/darolutamidum/",
+    "l": "L5",
+    "i": "Homozygote familiäre Hypercholesterinämie",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Daunorubicini Hydrochloridum",
@@ -5245,6 +6400,17 @@
     "r": 1,
     "rs": "„als Biotechnologikum im Handel“ → als Biotechnologikum erfasst",
     "x": 0
+   },
+   {
+    "t": "Degarelixum",
+    "u": "/drugs/degarelixum/",
+    "l": "L5",
+    "i": "Hypertrichose",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Desvenlafaxinum",
@@ -5322,6 +6488,39 @@
     "r": 0,
     "rs": "",
     "x": 0
+   },
+   {
+    "t": "Diosminum",
+    "u": "/drugs/diosminum/",
+    "l": "L5",
+    "i": "Amenorrhö",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
+   },
+   {
+    "t": "Diroximeli Fumaras",
+    "u": "/drugs/diroximeli-fumaras/",
+    "l": "L5",
+    "i": "Diabetische Katarakt",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Dobutaminum",
+    "u": "/drugs/dobutaminum/",
+    "l": "L5",
+    "i": "Alopezie",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Doravirinum",
@@ -5467,6 +6666,17 @@
     "x": 0
    },
    {
+    "t": "Erdafitinibum",
+    "u": "/drugs/erdafitinibum/",
+    "l": "L5",
+    "i": "Pulmonale Hypertonie",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Etelcalcetidum",
     "u": "/drugs/etelcalcetidum/",
     "l": "L5",
@@ -5498,6 +6708,17 @@
     "r": 1,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Etonogestrelum",
+    "u": "/drugs/etonogestrelum/",
+    "l": "L5",
+    "i": "Amenorrhö",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Etravirinum",
@@ -5566,6 +6787,39 @@
     "x": 0
    },
    {
+    "t": "Flavoxati Hydrochloridum",
+    "u": "/drugs/flavoxati-hydrochloridum/",
+    "l": "L5",
+    "i": "unaufmerksamer Typ",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Fludrocortisoni Acetas",
+    "u": "/drugs/fludrocortisoni-acetas/",
+    "l": "L5",
+    "i": "Primäres kutanes T-Zell-Lymphom",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Flunitrazepamum",
+    "u": "/drugs/flunitrazepamum/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
+   },
+   {
     "t": "Fluocinonidum",
     "u": "/drugs/fluocinonidum/",
     "l": "L5",
@@ -5608,6 +6862,17 @@
     "r": 4,
     "rs": "Tannosynt flüssig (32238) enthält ein Kondensat, nicht Formaldehyd",
     "x": 0
+   },
+   {
+    "t": "Fosaprepitantum",
+    "u": "/drugs/fosaprepitantum/",
+    "l": "L5",
+    "i": "Nephrogenes Syndrom der inadäquaten Antidiurese",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Galcanezumabum",
@@ -5709,6 +6974,17 @@
     "x": 0
    },
    {
+    "t": "Ifosfamidum",
+    "u": "/drugs/ifosfamidum/",
+    "l": "L5",
+    "i": "Weiblicher Brustkrebs",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Imiglucerasum",
     "u": "/drugs/imiglucerasum/",
     "l": "L5",
@@ -5720,6 +6996,17 @@
     "x": 0
    },
    {
+    "t": "Indacaterolum",
+    "u": "/drugs/indacaterolum/",
+    "l": "L5",
+    "i": "Nephrogenes Syndrom der inadäquaten Antidiurese",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Ipilimumabum",
     "u": "/drugs/ipilimumabum/",
     "l": "L5",
@@ -5729,6 +7016,17 @@
     "r": 0,
     "rs": "",
     "x": 0
+   },
+   {
+    "t": "Isofluranum",
+    "u": "/drugs/isofluranum/",
+    "l": "L5",
+    "i": "Prinzmetal-Angina",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
    },
    {
     "t": "Isoniazidum",
@@ -5773,6 +7071,17 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
     "x": 0
+   },
+   {
+    "t": "Landiololum",
+    "u": "/drugs/landiololum/",
+    "l": "L5",
+    "i": "Lingual-faziale-bukkale Dyskinesie",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Lapatinibum",
@@ -5830,6 +7139,28 @@
     "x": 0
    },
    {
+    "t": "Lurbinectedinum",
+    "u": "/drugs/lurbinectedinum/",
+    "l": "L5",
+    "i": "Multiple endokrine Neoplasie",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Maravirocum",
+    "u": "/drugs/maravirocum/",
+    "l": "L5",
+    "i": "Multiple endokrine Neoplasie",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Mebendazolum",
     "u": "/drugs/mebendazolum/",
     "l": "L5",
@@ -5863,6 +7194,17 @@
     "x": 0
    },
    {
+    "t": "Metyraponum",
+    "u": "/drugs/metyraponum/",
+    "l": "L5",
+    "i": "Belastungsinduzierte maligne Hyperthermie",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Mianserini Hydrochloridum",
     "u": "/drugs/mianserini-hydrochloridum/",
     "l": "L5",
@@ -5872,6 +7214,17 @@
     "r": 1,
     "rs": "„im Handel befindliches“ → entfernt",
     "x": 4
+   },
+   {
+    "t": "Milrinonum",
+    "u": "/drugs/milrinonum/",
+    "l": "L5",
+    "i": "Alopezie",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Minocyclinum",
@@ -5940,6 +7293,17 @@
     "x": 9
    },
    {
+    "t": "Nandroloni Decanoas",
+    "u": "/drugs/nandroloni-decanoas/",
+    "l": "L5",
+    "i": "Fibrozystische Brustdrüsenerkrankung",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Naratriptanum",
     "u": "/drugs/naratriptanum/",
     "l": "L5",
@@ -5971,6 +7335,17 @@
     "r": 2,
     "rs": "„mit mehreren Zulassungen im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Nicorandilum",
+    "u": "/drugs/nicorandilum/",
+    "l": "L5",
+    "i": "benign prostatic hyperplasia (disease)",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Niraparibum",
@@ -6103,6 +7478,17 @@
     "r": 1,
     "rs": "„im Handel“ → entfernt",
     "x": 0
+   },
+   {
+    "t": "Pemigatinibum",
+    "u": "/drugs/pemigatinibum/",
+    "l": "L5",
+    "i": "Multiple endokrine Neoplasie",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Pentamidini Diisethionas",
@@ -6259,6 +7645,17 @@
     "x": 0
    },
    {
+    "t": "Pridinolum",
+    "u": "/drugs/pridinolum/",
+    "l": "L5",
+    "i": "Schlaflosigkeit",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Primidonum",
     "u": "/drugs/primidonum/",
     "l": "L5",
@@ -6279,6 +7676,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Procaini Hydrochloridum",
+    "u": "/drugs/procaini-hydrochloridum/",
+    "l": "L5",
+    "i": "Methämoglobinämie",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
    },
    {
     "t": "Procarbazinum",
@@ -6336,6 +7744,17 @@
     "x": 0
    },
    {
+    "t": "Raltitrexedum",
+    "u": "/drugs/raltitrexedum/",
+    "l": "L5",
+    "i": "Sklerosierende Cholangitis",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
+   },
+   {
     "t": "Ramucirumabum",
     "u": "/drugs/ramucirumabum/",
     "l": "L5",
@@ -6345,6 +7764,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Ranolazinum",
+    "u": "/drugs/ranolazinum/",
+    "l": "L5",
+    "i": "Nephrogenes Syndrom der inadäquaten Antidiurese",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Rasburicasum",
@@ -6369,6 +7799,28 @@
     "x": 0
    },
    {
+    "t": "Regadenosonum",
+    "u": "/drugs/regadenosonum/",
+    "l": "L5",
+    "i": "Anaphylaxie",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Remdesivirum",
+    "u": "/drugs/remdesivirum/",
+    "l": "L5",
+    "i": "Multiple endokrine Neoplasie",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Reslizumabum",
     "u": "/drugs/reslizumabum/",
     "l": "L5",
@@ -6378,6 +7830,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Ribociclibum",
+    "u": "/drugs/ribociclibum/",
+    "l": "L5",
+    "i": "Myeloische Leukämie",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Rifaximinum",
@@ -6457,6 +7920,28 @@
     "x": 0
    },
    {
+    "t": "Selinexorum",
+    "u": "/drugs/selinexorum/",
+    "l": "L5",
+    "i": "Arzneimittelinduzierte Osteoporose",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
+    "t": "Silibininum",
+    "u": "/drugs/silibininum/",
+    "l": "L5",
+    "i": "Hämoglobinopathie",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Siltuximabum",
     "u": "/drugs/siltuximabum/",
     "l": "L5",
@@ -6477,6 +7962,17 @@
     "r": 1,
     "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
     "x": 0
+   },
+   {
+    "t": "Siponimodum",
+    "u": "/drugs/siponimodum/",
+    "l": "L5",
+    "i": "Pulmonale Hypertonie",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
    },
    {
     "t": "Sonidegibum",
@@ -6501,6 +7997,17 @@
     "x": 0
    },
    {
+    "t": "Sotaterceptum",
+    "u": "/drugs/sotaterceptum/",
+    "l": "L5",
+    "i": "akute lymphatische Leukämie",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Spironolactonum",
     "u": "/drugs/spironolactonum/",
     "l": "L5",
@@ -6521,6 +8028,17 @@
     "r": 2,
     "rs": "„als antiseptische Wundcreme im Handel“ → so erfasst",
     "x": 0
+   },
+   {
+    "t": "Sulprostonum",
+    "u": "/drugs/sulprostonum/",
+    "l": "L5",
+    "i": "diabetes mellitus type 2 associated cataract",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Tagraxofuspum",
@@ -6688,6 +8206,17 @@
     "x": 0
    },
    {
+    "t": "Treosulfanum",
+    "u": "/drugs/treosulfanum/",
+    "l": "L5",
+    "i": "Diabetische Katarakt",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der US-Fachinformation ersetzt",
+    "x": null
+   },
+   {
     "t": "Tretinoinum",
     "u": "/drugs/tretinoinum/",
     "l": "L5",
@@ -6741,6 +8270,17 @@
     "r": 2,
     "rs": "„in der Schweiz zugelassen／im Handel“ → Verweis auf Kurzübersicht und Tabelle",
     "x": 0
+   },
+   {
+    "t": "Urofollitropinum",
+    "u": "/drugs/urofollitropinum/",
+    "l": "L5",
+    "i": "Migräne",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Aussage „keine Daten zum Wirkmechanismus“ durch Auszug aus der Datenbank ChEMBL ersetzt",
+    "x": null
    },
    {
     "t": "Venetoclaxum",
@@ -6897,6 +8437,17 @@
     "x": 0
    },
    {
+    "t": "Methioninum",
+    "u": "/drugs/methioninum/",
+    "l": "L5",
+    "i": "Akne",
+    "lt": 1,
+    "lv": 0,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Phenol",
     "u": "/drugs/phenol/",
     "l": "L5",
@@ -6946,6 +8497,10 @@
    {
     "t": "Glimepiridum",
     "u": "/drugs/glimepiridum/"
+   },
+   {
+    "t": "Methioninum",
+    "u": "/drugs/methioninum/"
    },
    {
     "t": "Reboxetinum",

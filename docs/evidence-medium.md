@@ -3,7 +3,7 @@ layout: default
 title: Mittlere Evidenz (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "36 Arzneimittel mit Evidenzstufe L3–L4 auf dieser Website (Schweiz), z. B. Acetylcysteinum, Calcipotriol, Citalopramum, jeweils mit wichtigster vorhergesagter Indikation, Swissmedic-Zulassungen und Prüfprotokoll."
+description: "47 Arzneimittel mit Evidenzstufe L3–L4 auf dieser Website (Schweiz), z. B. Acetylcysteinum, Acidum Hyaluronicum, Calcipotriol, jeweils mit wichtigster vorhergesagter Indikation, Swissmedic-Zulassungen und Prüfprotokoll."
 ---
 
 # Mittlere Evidenz (L3-L4)

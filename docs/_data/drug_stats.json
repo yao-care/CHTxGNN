@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-16",
-  "total_drugs": 627,
+  "generated": "2026-12-22",
+  "total_drugs": 769,
   "level_counts": {
-    "L1": 6,
-    "L2": 17,
-    "L3": 20,
-    "L4": 16,
-    "L5": 566
+    "L1": 11,
+    "L2": 22,
+    "L3": 28,
+    "L4": 19,
+    "L5": 686
   },
   "all_drugs": [
     {
@@ -14,6 +14,12 @@
       "slug": "abacavirum",
       "level": "L5",
       "indication_count": 3
+    },
+    {
+      "name": "Abaloparatidum",
+      "slug": "abaloparatidum",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Abataceptum",
@@ -58,6 +64,12 @@
       "indication_count": 9
     },
     {
+      "name": "Acidum Bempedoicum",
+      "slug": "acidum_bempedoicum",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Acidum Chenodeoxycholicum",
       "slug": "acidum_chenodeoxycholicum",
       "level": "L5",
@@ -78,6 +90,30 @@
     {
       "name": "Acidum Fusidicum Anhydricum",
       "slug": "acidum_fusidicum_anhydricum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Acidum Hyaluronicum",
+      "slug": "acidum_hyaluronicum",
+      "level": "L3",
+      "indication_count": 9
+    },
+    {
+      "name": "Acidum Lacticum",
+      "slug": "acidum_lacticum",
+      "level": "L5",
+      "indication_count": 5
+    },
+    {
+      "name": "Acidum Mefenamicum",
+      "slug": "acidum_mefenamicum",
+      "level": "L5",
+      "indication_count": 6
+    },
+    {
+      "name": "Acidum Mycophenolicum",
+      "slug": "acidum_mycophenolicum",
       "level": "L5",
       "indication_count": 10
     },
@@ -104,6 +140,12 @@
       "slug": "acidum_valproicum",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Acitretinum",
+      "slug": "acitretinum",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Adalimumabum",
@@ -166,6 +208,12 @@
       "indication_count": 9
     },
     {
+      "name": "Alfentanilum",
+      "slug": "alfentanilum",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Alfuzosini Hydrochloridum",
       "slug": "alfuzosini_hydrochloridum",
       "level": "L5",
@@ -190,6 +238,12 @@
       "indication_count": 6
     },
     {
+      "name": "Alitretinoinum",
+      "slug": "alitretinoinum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Allantoin",
       "slug": "allantoin",
       "level": "L5",
@@ -206,6 +260,12 @@
       "slug": "almotriptanum",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Alpelisibum",
+      "slug": "alpelisibum",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Alprazolamum",
@@ -268,6 +328,12 @@
       "indication_count": 9
     },
     {
+      "name": "Amorolfinum",
+      "slug": "amorolfinum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Amoxicillinum Anhydricum",
       "slug": "amoxicillinum_anhydricum",
       "level": "L5",
@@ -286,16 +352,40 @@
       "indication_count": 2
     },
     {
+      "name": "Anastrozolum",
+      "slug": "anastrozolum",
+      "level": "L5",
+      "indication_count": 5
+    },
+    {
       "name": "Andexanet Alfa",
       "slug": "andexanet_alfa",
       "level": "L5",
       "indication_count": 4
     },
     {
+      "name": "Apixabanum",
+      "slug": "apixabanum",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Apomorphini Hydrochloridum Hemihydricum",
       "slug": "apomorphini_hydrochloridum_hemihydricum",
       "level": "L5",
       "indication_count": 10
+    },
+    {
+      "name": "Aprepitantum",
+      "slug": "aprepitantum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Arginini Aspartas",
+      "slug": "arginini_aspartas",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Aripiprazolum",
@@ -358,6 +448,18 @@
       "indication_count": 4
     },
     {
+      "name": "Atosibanum",
+      "slug": "atosibanum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Atropini Sulfas",
+      "slug": "atropini_sulfas",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Avapritinibum",
       "slug": "avapritinibum",
       "level": "L5",
@@ -412,6 +514,12 @@
       "indication_count": 10
     },
     {
+      "name": "Baclofenum",
+      "slug": "baclofenum",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Baricitinibum",
       "slug": "baricitinibum",
       "level": "L5",
@@ -448,6 +556,12 @@
       "indication_count": 4
     },
     {
+      "name": "Benzydamini Hydrochloridum",
+      "slug": "benzydamini_hydrochloridum",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Benzylpenicillinum",
       "slug": "benzylpenicillinum",
       "level": "L5",
@@ -468,6 +582,12 @@
     {
       "name": "Bezlotoxumabum",
       "slug": "bezlotoxumabum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Bicalutamidum",
+      "slug": "bicalutamidum",
       "level": "L5",
       "indication_count": 10
     },
@@ -538,6 +658,18 @@
       "indication_count": 4
     },
     {
+      "name": "Bromazepamum",
+      "slug": "bromazepamum",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Bromfenacum",
+      "slug": "bromfenacum",
+      "level": "L1",
+      "indication_count": 10
+    },
+    {
       "name": "Bromocriptinum",
       "slug": "bromocriptinum",
       "level": "L5",
@@ -548,6 +680,12 @@
       "slug": "budesonidum",
       "level": "L5",
       "indication_count": 10
+    },
+    {
+      "name": "Bupivacainum",
+      "slug": "bupivacainum",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Buprenorphinum",
@@ -562,10 +700,22 @@
       "indication_count": 10
     },
     {
+      "name": "Cabazitaxelum",
+      "slug": "cabazitaxelum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Cabergolinum",
       "slug": "cabergolinum",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Cabotegravirum",
+      "slug": "cabotegravirum",
+      "level": "L5",
+      "indication_count": 5
     },
     {
       "name": "Cabozantinibum",
@@ -604,6 +754,12 @@
       "indication_count": 9
     },
     {
+      "name": "Candesartanum Cilexetilum",
+      "slug": "candesartanum_cilexetilum",
+      "level": "L2",
+      "indication_count": 9
+    },
+    {
       "name": "Capecitabinum",
       "slug": "capecitabinum",
       "level": "L5",
@@ -614,6 +770,12 @@
       "slug": "caplacizumabum",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Capmatinibum",
+      "slug": "capmatinibum",
+      "level": "L5",
+      "indication_count": 2
     },
     {
       "name": "Carbamazepinum",
@@ -632,6 +794,12 @@
       "slug": "carbimazolum",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Carbocisteinum",
+      "slug": "carbocisteinum",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Carboplatinum",
@@ -662,6 +830,12 @@
       "slug": "cefazolinum",
       "level": "L5",
       "indication_count": 8
+    },
+    {
+      "name": "Cefpodoximum",
+      "slug": "cefpodoximum",
+      "level": "L5",
+      "indication_count": 2
     },
     {
       "name": "Ceftazidimum",
@@ -724,6 +898,12 @@
       "indication_count": 3
     },
     {
+      "name": "Cetrorelixum",
+      "slug": "cetrorelixum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Cetuximabum",
       "slug": "cetuximabum",
       "level": "L5",
@@ -746,6 +926,12 @@
       "slug": "chlordiazepoxide",
       "level": "L5",
       "indication_count": 10
+    },
+    {
+      "name": "Chloroprocainum",
+      "slug": "chloroprocainum",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Chlorprothixeni Hydrochloridum",
@@ -776,6 +962,12 @@
       "slug": "ciclosporinum",
       "level": "L5",
       "indication_count": 7
+    },
+    {
+      "name": "Cidofovirum",
+      "slug": "cidofovirum",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Cilazaprilum Anhydricum",
@@ -844,6 +1036,12 @@
       "indication_count": 10
     },
     {
+      "name": "Clobetasoli Propionas",
+      "slug": "clobetasoli_propionas",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Clomipramini Hydrochloridum",
       "slug": "clomipramini_hydrochloridum",
       "level": "L5",
@@ -878,6 +1076,12 @@
       "slug": "clotrimazolum",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Clozapinum",
+      "slug": "clozapinum",
+      "level": "L2",
+      "indication_count": 9
     },
     {
       "name": "Cobicistat",
@@ -928,6 +1132,12 @@
       "indication_count": 2
     },
     {
+      "name": "Cyproteroni Acetas",
+      "slug": "cyproteroni_acetas",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Cysteine",
       "slug": "cysteine",
       "level": "L5",
@@ -952,6 +1162,12 @@
       "indication_count": 5
     },
     {
+      "name": "Danaparoidum Natricum",
+      "slug": "danaparoidum_natricum",
+      "level": "L5",
+      "indication_count": 6
+    },
+    {
       "name": "Dantrolenum Natricum Hemiheptahydricum",
       "slug": "dantrolenum_natricum_hemiheptahydricum",
       "level": "L5",
@@ -960,6 +1176,18 @@
     {
       "name": "Dapoxetinum",
       "slug": "dapoxetinum",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
+      "name": "Daptomycinum",
+      "slug": "daptomycinum",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
+      "name": "Darolutamidum",
+      "slug": "darolutamidum",
       "level": "L5",
       "indication_count": 3
     },
@@ -1006,6 +1234,12 @@
       "indication_count": 10
     },
     {
+      "name": "Degarelixum",
+      "slug": "degarelixum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Denosumabum",
       "slug": "denosumabum",
       "level": "L5",
@@ -1022,6 +1256,12 @@
       "slug": "desmopressinum",
       "level": "L5",
       "indication_count": 6
+    },
+    {
+      "name": "Desogestrelum",
+      "slug": "desogestrelum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Desvenlafaxinum",
@@ -1042,10 +1282,22 @@
       "indication_count": 8
     },
     {
+      "name": "Dexketoprofenum",
+      "slug": "dexketoprofenum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Dexlansoprazole",
       "slug": "dexlansoprazole",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Dexmedetomidinum",
+      "slug": "dexmedetomidinum",
+      "level": "L5",
+      "indication_count": 5
     },
     {
       "name": "Dexmethylphenidatum",
@@ -1090,6 +1342,12 @@
       "indication_count": 10
     },
     {
+      "name": "Dienogestum",
+      "slug": "dienogestum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Dihydrocodeini Thiocyanas",
       "slug": "dihydrocodeini_thiocyanas",
       "level": "L5",
@@ -1108,10 +1366,28 @@
       "indication_count": 3
     },
     {
+      "name": "Diosminum",
+      "slug": "diosminum",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Diphenhydramini Hydrochloridum",
       "slug": "diphenhydramini_hydrochloridum",
       "level": "L5",
       "indication_count": 1
+    },
+    {
+      "name": "Diroximeli Fumaras",
+      "slug": "diroximeli_fumaras",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Dobutaminum",
+      "slug": "dobutaminum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Docetaxelum",
@@ -1124,6 +1400,12 @@
       "slug": "dolutegravirum",
       "level": "L3",
       "indication_count": 3
+    },
+    {
+      "name": "Domperidonum",
+      "slug": "domperidonum",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Donepezilum",
@@ -1172,6 +1454,12 @@
       "slug": "dronedaronum",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Droperidolum",
+      "slug": "droperidolum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Duloxetinum",
@@ -1318,6 +1606,12 @@
       "indication_count": 5
     },
     {
+      "name": "Ephedrini Hydrochloridum",
+      "slug": "ephedrini_hydrochloridum",
+      "level": "L3",
+      "indication_count": 2
+    },
+    {
       "name": "Epinastini Hydrochloridum",
       "slug": "epinastini_hydrochloridum",
       "level": "L5",
@@ -1334,6 +1628,12 @@
       "slug": "eplerenonum",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Erdafitinibum",
+      "slug": "erdafitinibum",
+      "level": "L5",
+      "indication_count": 6
     },
     {
       "name": "Eribulini Mesilas",
@@ -1360,9 +1660,21 @@
       "indication_count": 2
     },
     {
+      "name": "Eslicarbazepini Acetas",
+      "slug": "eslicarbazepini_acetas",
+      "level": "L2",
+      "indication_count": 5
+    },
+    {
       "name": "Esomeprazolum",
       "slug": "esomeprazolum",
       "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Estriolum",
+      "slug": "estriolum",
+      "level": "L3",
       "indication_count": 1
     },
     {
@@ -1408,10 +1720,22 @@
       "indication_count": 9
     },
     {
+      "name": "Etonogestrelum",
+      "slug": "etonogestrelum",
+      "level": "L5",
+      "indication_count": 5
+    },
+    {
       "name": "Etoposidum",
       "slug": "etoposidum",
       "level": "L5",
       "indication_count": 10
+    },
+    {
+      "name": "Etoricoxibum",
+      "slug": "etoricoxibum",
+      "level": "L5",
+      "indication_count": 9
     },
     {
       "name": "Etravirinum",
@@ -1430,6 +1754,12 @@
       "slug": "evolocumabum",
       "level": "L5",
       "indication_count": 6
+    },
+    {
+      "name": "Exemestanum",
+      "slug": "exemestanum",
+      "level": "L5",
+      "indication_count": 7
     },
     {
       "name": "Ezetimibum",
@@ -1474,6 +1804,12 @@
       "indication_count": 1
     },
     {
+      "name": "Fentanylum",
+      "slug": "fentanylum",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Fexofenadini Hydrochloridum",
       "slug": "fexofenadini_hydrochloridum",
       "level": "L5",
@@ -1504,16 +1840,46 @@
       "indication_count": 6
     },
     {
+      "name": "Flavoxati Hydrochloridum",
+      "slug": "flavoxati_hydrochloridum",
+      "level": "L5",
+      "indication_count": 8
+    },
+    {
       "name": "Flecainidi Acetas",
       "slug": "flecainidi_acetas",
       "level": "L5",
       "indication_count": 9
     },
     {
+      "name": "Flucloxacillinum",
+      "slug": "flucloxacillinum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Fluconazolum",
       "slug": "fluconazolum",
       "level": "L5",
       "indication_count": 1
+    },
+    {
+      "name": "Fludarabini Phosphas",
+      "slug": "fludarabini_phosphas",
+      "level": "L3",
+      "indication_count": 10
+    },
+    {
+      "name": "Fludrocortisoni Acetas",
+      "slug": "fludrocortisoni_acetas",
+      "level": "L5",
+      "indication_count": 8
+    },
+    {
+      "name": "Flunitrazepamum",
+      "slug": "flunitrazepamum",
+      "level": "L5",
+      "indication_count": 8
     },
     {
       "name": "Fluocinoloni Acetonidum Neomycinum",
@@ -1526,6 +1892,12 @@
       "slug": "fluocinonidum",
       "level": "L5",
       "indication_count": 7
+    },
+    {
+      "name": "Fluoresceinum Natricum",
+      "slug": "fluoresceinum_natricum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Fluorometholonum",
@@ -1558,6 +1930,12 @@
       "indication_count": 8
     },
     {
+      "name": "Fluticasoni Furoas",
+      "slug": "fluticasoni_furoas",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Fluvastatinum",
       "slug": "fluvastatinum",
       "level": "L5",
@@ -1582,6 +1960,18 @@
       "indication_count": 2
     },
     {
+      "name": "Fosaprepitantum",
+      "slug": "fosaprepitantum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Foscarnetum Natricum Hexahydricum",
+      "slug": "foscarnetum_natricum_hexahydricum",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
       "name": "Fosfomycinum",
       "slug": "fosfomycinum",
       "level": "L5",
@@ -1594,6 +1984,12 @@
       "indication_count": 1
     },
     {
+      "name": "Fulvestrantum",
+      "slug": "fulvestrantum",
+      "level": "L4",
+      "indication_count": 10
+    },
+    {
       "name": "Galantaminum",
       "slug": "galantaminum",
       "level": "L5",
@@ -1604,6 +2000,12 @@
       "slug": "galcanezumabum",
       "level": "L5",
       "indication_count": 3
+    },
+    {
+      "name": "Ganirelixum",
+      "slug": "ganirelixum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Gefitinibum",
@@ -1630,6 +2032,12 @@
       "indication_count": 9
     },
     {
+      "name": "Glatiramerum",
+      "slug": "glatiramerum",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Glecaprevir",
       "slug": "glecaprevir",
       "level": "L5",
@@ -1640,6 +2048,12 @@
       "slug": "glimepiridum",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Glucagonum",
+      "slug": "glucagonum",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Glutamic Acid",
@@ -1666,6 +2080,12 @@
       "indication_count": 3
     },
     {
+      "name": "Granisetronum",
+      "slug": "granisetronum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Guaifenesinum",
       "slug": "guaifenesinum",
       "level": "L5",
@@ -1676,6 +2096,12 @@
       "slug": "guanfacinum",
       "level": "L5",
       "indication_count": 7
+    },
+    {
+      "name": "Guselkumabum",
+      "slug": "guselkumabum",
+      "level": "L5",
+      "indication_count": 8
     },
     {
       "name": "Haloperidolum",
@@ -1700,6 +2126,12 @@
       "slug": "hexaminolevulinate",
       "level": "L5",
       "indication_count": 1
+    },
+    {
+      "name": "Hexetidinum",
+      "slug": "hexetidinum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Histidine",
@@ -1756,6 +2188,12 @@
       "indication_count": 6
     },
     {
+      "name": "Ifosfamidum",
+      "slug": "ifosfamidum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Iloprostum",
       "slug": "iloprostum",
       "level": "L5",
@@ -1776,6 +2214,12 @@
     {
       "name": "Imiquimodum",
       "slug": "imiquimodum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Indacaterolum",
+      "slug": "indacaterolum",
       "level": "L5",
       "indication_count": 10
     },
@@ -1822,6 +2266,12 @@
       "indication_count": 9
     },
     {
+      "name": "Iobenguanum",
+      "slug": "iobenguanum",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
       "name": "Ipilimumabum",
       "slug": "ipilimumabum",
       "level": "L5",
@@ -1844,6 +2294,12 @@
       "slug": "isavuconazonium",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Isofluranum",
+      "slug": "isofluranum",
+      "level": "L5",
+      "indication_count": 7
     },
     {
       "name": "Isoleucine",
@@ -1876,6 +2332,12 @@
       "indication_count": 1
     },
     {
+      "name": "Ivabradinum",
+      "slug": "ivabradinum",
+      "level": "L5",
+      "indication_count": 6
+    },
+    {
       "name": "Ivermectinum",
       "slug": "ivermectinum",
       "level": "L5",
@@ -1891,6 +2353,12 @@
       "name": "Kalii Chloridum",
       "slug": "kalii_chloridum",
       "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Ketaminum",
+      "slug": "ketaminum",
+      "level": "L2",
       "indication_count": 1
     },
     {
@@ -1918,6 +2386,12 @@
       "indication_count": 3
     },
     {
+      "name": "Lacosamidum",
+      "slug": "lacosamidum",
+      "level": "L3",
+      "indication_count": 10
+    },
+    {
       "name": "Lactulosum Liquidum",
       "slug": "lactulosum_liquidum",
       "level": "L5",
@@ -1942,6 +2416,12 @@
       "indication_count": 9
     },
     {
+      "name": "Landiololum",
+      "slug": "landiololum",
+      "level": "L5",
+      "indication_count": 6
+    },
+    {
       "name": "Lanreotidum",
       "slug": "lanreotidum",
       "level": "L5",
@@ -1958,6 +2438,12 @@
       "slug": "lapatinibum",
       "level": "L5",
       "indication_count": 1
+    },
+    {
+      "name": "Larotrectinibum",
+      "slug": "larotrectinibum",
+      "level": "L5",
+      "indication_count": 2
     },
     {
       "name": "Latanoprostum",
@@ -1990,6 +2476,12 @@
       "indication_count": 1
     },
     {
+      "name": "Letrozolum",
+      "slug": "letrozolum",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
       "name": "Levetiracetamum",
       "slug": "levetiracetamum",
       "level": "L5",
@@ -2000,6 +2492,12 @@
       "slug": "levocabastinum",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Levocarnitinum",
+      "slug": "levocarnitinum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Levocetirizini Dihydrochloridum",
@@ -2030,6 +2528,12 @@
       "slug": "levothyroxinum_natricum_anhydricum",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Lidocainum",
+      "slug": "lidocainum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Lifitegrastum",
@@ -2092,6 +2596,12 @@
       "indication_count": 9
     },
     {
+      "name": "Lormetazepamum",
+      "slug": "lormetazepamum",
+      "level": "L1",
+      "indication_count": 10
+    },
+    {
       "name": "Losartanum Kalicum",
       "slug": "losartanum_kalicum",
       "level": "L5",
@@ -2110,6 +2620,12 @@
       "indication_count": 9
     },
     {
+      "name": "Lurbinectedinum",
+      "slug": "lurbinectedinum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Magnesii Hydroxidum",
       "slug": "magnesii_hydroxidum",
       "level": "L3",
@@ -2120,6 +2636,12 @@
       "slug": "mannitolum",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Maravirocum",
+      "slug": "maravirocum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Mebendazolum",
@@ -2138,6 +2660,18 @@
       "slug": "melphalanum",
       "level": "L5",
       "indication_count": 6
+    },
+    {
+      "name": "Memantinum",
+      "slug": "memantinum",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
+      "name": "Mepivacaini Hydrochloridum",
+      "slug": "mepivacaini_hydrochloridum",
+      "level": "L5",
+      "indication_count": 2
     },
     {
       "name": "Mepolizumabum",
@@ -2176,10 +2710,28 @@
       "indication_count": 5
     },
     {
+      "name": "Methadoni Hydrochloridum",
+      "slug": "methadoni_hydrochloridum",
+      "level": "L4",
+      "indication_count": 7
+    },
+    {
       "name": "Methenaminum",
       "slug": "methenaminum",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Methioninum",
+      "slug": "methioninum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Methocarbamolum",
+      "slug": "methocarbamolum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Methotrexatum",
@@ -2224,6 +2776,12 @@
       "indication_count": 10
     },
     {
+      "name": "Metyraponum",
+      "slug": "metyraponum",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Mianserini Hydrochloridum",
       "slug": "mianserini_hydrochloridum",
       "level": "L5",
@@ -2260,6 +2818,12 @@
       "indication_count": 10
     },
     {
+      "name": "Milrinonum",
+      "slug": "milrinonum",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Minocyclinum",
       "slug": "minocyclinum",
       "level": "L5",
@@ -2276,6 +2840,12 @@
       "slug": "mirtazapinum",
       "level": "L5",
       "indication_count": 3
+    },
+    {
+      "name": "Misoprostolum",
+      "slug": "misoprostolum",
+      "level": "L5",
+      "indication_count": 2
     },
     {
       "name": "Mitomycinum",
@@ -2300,6 +2870,18 @@
       "slug": "mogamulizumabum",
       "level": "L5",
       "indication_count": 7
+    },
+    {
+      "name": "Molsidominum",
+      "slug": "molsidominum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Mometasonum",
+      "slug": "mometasonum",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Montelukastum",
@@ -2332,6 +2914,12 @@
       "indication_count": 2
     },
     {
+      "name": "Nandroloni Decanoas",
+      "slug": "nandroloni_decanoas",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Naproxenum",
       "slug": "naproxenum",
       "level": "L5",
@@ -2362,6 +2950,12 @@
       "indication_count": 1
     },
     {
+      "name": "Nepafenacum",
+      "slug": "nepafenacum",
+      "level": "L1",
+      "indication_count": 10
+    },
+    {
       "name": "Netarsudil",
       "slug": "netarsudil",
       "level": "N/A",
@@ -2378,6 +2972,12 @@
       "slug": "nicardipini_hydrochloridum",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Nicorandilum",
+      "slug": "nicorandilum",
+      "level": "L5",
+      "indication_count": 6
     },
     {
       "name": "Nilotinibum",
@@ -2414,6 +3014,12 @@
       "slug": "nitrazepamum",
       "level": "L5",
       "indication_count": 1
+    },
+    {
+      "name": "Nitrofurantoinum",
+      "slug": "nitrofurantoinum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Nitrogen",
@@ -2488,6 +3094,12 @@
       "indication_count": 2
     },
     {
+      "name": "Olmesartanum Medoxomilum",
+      "slug": "olmesartanum_medoxomilum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Olopatadinum",
       "slug": "olopatadinum",
       "level": "L5",
@@ -2554,6 +3166,12 @@
       "indication_count": 2
     },
     {
+      "name": "Palbociclibum",
+      "slug": "palbociclibum",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
       "name": "Paliperidonum",
       "slug": "paliperidonum",
       "level": "L5",
@@ -2564,6 +3182,12 @@
       "slug": "palivizumabum",
       "level": "L5",
       "indication_count": 10
+    },
+    {
+      "name": "Palonosetronum",
+      "slug": "palonosetronum",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Panitumumabum",
@@ -2614,6 +3238,12 @@
       "indication_count": 7
     },
     {
+      "name": "Pegfilgrastimum",
+      "slug": "pegfilgrastimum",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Pembrolizumabum",
       "slug": "pembrolizumabum",
       "level": "L5",
@@ -2624,6 +3254,12 @@
       "slug": "pemetrexedum",
       "level": "L5",
       "indication_count": 3
+    },
+    {
+      "name": "Pemigatinibum",
+      "slug": "pemigatinibum",
+      "level": "L5",
+      "indication_count": 9
     },
     {
       "name": "Penciclovirum",
@@ -2695,6 +3331,12 @@
       "name": "Phenylalanine",
       "slug": "phenylalanine",
       "level": "L4",
+      "indication_count": 2
+    },
+    {
+      "name": "Phenylephrinum",
+      "slug": "phenylephrinum",
+      "level": "L5",
       "indication_count": 2
     },
     {
@@ -2842,6 +3484,12 @@
       "indication_count": 6
     },
     {
+      "name": "Pridinolum",
+      "slug": "pridinolum",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Prilocaini Hydrochloridum",
       "slug": "prilocaini_hydrochloridum",
       "level": "L5",
@@ -2860,6 +3508,12 @@
       "indication_count": 3
     },
     {
+      "name": "Procaini Hydrochloridum",
+      "slug": "procaini_hydrochloridum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Procarbazinum",
       "slug": "procarbazinum",
       "level": "L5",
@@ -2876,6 +3530,12 @@
       "slug": "progesteronum",
       "level": "L5",
       "indication_count": 6
+    },
+    {
+      "name": "Propofolum",
+      "slug": "propofolum",
+      "level": "L1",
+      "indication_count": 5
     },
     {
       "name": "Propranololi Hydrochloridum",
@@ -2914,6 +3574,12 @@
       "indication_count": 10
     },
     {
+      "name": "Rabeprazolum",
+      "slug": "rabeprazolum",
+      "level": "N/A",
+      "indication_count": 0
+    },
+    {
       "name": "Raloxifenum",
       "slug": "raloxifenum",
       "level": "L5",
@@ -2924,6 +3590,12 @@
       "slug": "raltegravirum",
       "level": "L5",
       "indication_count": 3
+    },
+    {
+      "name": "Raltitrexedum",
+      "slug": "raltitrexedum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Ramiprilum",
@@ -2942,6 +3614,12 @@
       "slug": "ranibizumabum",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Ranolazinum",
+      "slug": "ranolazinum",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Rasagilinum",
@@ -2968,10 +3646,22 @@
       "indication_count": 7
     },
     {
+      "name": "Regadenosonum",
+      "slug": "regadenosonum",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
       "name": "Regorafenibum",
       "slug": "regorafenibum",
       "level": "L2",
       "indication_count": 8
+    },
+    {
+      "name": "Remdesivirum",
+      "slug": "remdesivirum",
+      "level": "L5",
+      "indication_count": 6
     },
     {
       "name": "Reslizumabum",
@@ -2983,6 +3673,18 @@
       "name": "Retinoli Palmitas",
       "slug": "retinoli_palmitas",
       "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Ribociclibum",
+      "slug": "ribociclibum",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
+      "name": "Rifabutinum",
+      "slug": "rifabutinum",
+      "level": "L1",
       "indication_count": 10
     },
     {
@@ -3022,6 +3724,12 @@
       "indication_count": 10
     },
     {
+      "name": "Risdiplamum",
+      "slug": "risdiplamum",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Risperidonum",
       "slug": "risperidonum",
       "level": "L5",
@@ -3032,6 +3740,12 @@
       "slug": "ritonavirum",
       "level": "L5",
       "indication_count": 3
+    },
+    {
+      "name": "Rivaroxabanum",
+      "slug": "rivaroxabanum",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Rivastigminum",
@@ -3046,6 +3760,12 @@
       "indication_count": 1
     },
     {
+      "name": "Rocuronii Bromidum",
+      "slug": "rocuronii_bromidum",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Romiplostimum",
       "slug": "romiplostimum",
       "level": "L5",
@@ -3056,6 +3776,12 @@
       "slug": "ropinirolum",
       "level": "L3",
       "indication_count": 10
+    },
+    {
+      "name": "Ropivacainum",
+      "slug": "ropivacainum",
+      "level": "L3",
+      "indication_count": 4
     },
     {
       "name": "Rosuvastatinum",
@@ -3142,6 +3868,18 @@
       "indication_count": 1
     },
     {
+      "name": "Selinexorum",
+      "slug": "selinexorum",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Selpercatinibum",
+      "slug": "selpercatinibum",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Selumetinibum",
       "slug": "selumetinibum",
       "level": "L5",
@@ -3158,6 +3896,18 @@
       "slug": "sertralinum",
       "level": "L5",
       "indication_count": 7
+    },
+    {
+      "name": "Sevofluranum",
+      "slug": "sevofluranum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Silibininum",
+      "slug": "silibininum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Silodosinum",
@@ -3182,6 +3932,12 @@
       "slug": "simvastatinum",
       "level": "L5",
       "indication_count": 5
+    },
+    {
+      "name": "Siponimodum",
+      "slug": "siponimodum",
+      "level": "L5",
+      "indication_count": 7
     },
     {
       "name": "Sirolimusum",
@@ -3226,6 +3982,12 @@
       "indication_count": 6
     },
     {
+      "name": "Sotaterceptum",
+      "slug": "sotaterceptum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Spironolactonum",
       "slug": "spironolactonum",
       "level": "L5",
@@ -3254,6 +4016,12 @@
       "slug": "sulpiridum",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Sulprostonum",
+      "slug": "sulprostonum",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Sulthiame",
@@ -3302,6 +4070,12 @@
       "slug": "tamsulosinum",
       "level": "L5",
       "indication_count": 10
+    },
+    {
+      "name": "Tapentadolum",
+      "slug": "tapentadolum",
+      "level": "L5",
+      "indication_count": 2
     },
     {
       "name": "Tasonerminum",
@@ -3388,6 +4162,12 @@
       "indication_count": 9
     },
     {
+      "name": "Terlipressinum",
+      "slug": "terlipressinum",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
       "name": "Tetrabenazinum",
       "slug": "tetrabenazinum",
       "level": "L5",
@@ -3418,6 +4198,12 @@
       "indication_count": 3
     },
     {
+      "name": "Thiamini Hydrochloridum",
+      "slug": "thiamini_hydrochloridum",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Thiopentalum",
       "slug": "thiopentalum",
       "level": "L5",
@@ -3436,10 +4222,22 @@
       "indication_count": 10
     },
     {
+      "name": "Tiapridum",
+      "slug": "tiapridum",
+      "level": "L3",
+      "indication_count": 1
+    },
+    {
       "name": "Ticagrelorum",
       "slug": "ticagrelorum",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Tildrakizumabum",
+      "slug": "tildrakizumabum",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Tiotropium",
@@ -3452,6 +4250,12 @@
       "slug": "tipiracil",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Tizanidinum",
+      "slug": "tizanidinum",
+      "level": "L3",
+      "indication_count": 5
     },
     {
       "name": "Tobramycinum",
@@ -3468,6 +4272,12 @@
     {
       "name": "Tolcaponum",
       "slug": "tolcaponum",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Tolperisoni Hydrochloridum",
+      "slug": "tolperisoni_hydrochloridum",
       "level": "L5",
       "indication_count": 10
     },
@@ -3532,6 +4342,12 @@
       "indication_count": 9
     },
     {
+      "name": "Treosulfanum",
+      "slug": "treosulfanum",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Treprostinilum",
       "slug": "treprostinilum",
       "level": "L5",
@@ -3556,10 +4372,22 @@
       "indication_count": 2
     },
     {
+      "name": "Trimebutini Maleas",
+      "slug": "trimebutini_maleas",
+      "level": "L2",
+      "indication_count": 2
+    },
+    {
       "name": "Trimethoprim",
       "slug": "trimethoprim",
       "level": "L5",
       "indication_count": 1
+    },
+    {
+      "name": "Triptorelinum",
+      "slug": "triptorelinum",
+      "level": "L5",
+      "indication_count": 9
     },
     {
       "name": "Tropicamidum",
@@ -3598,6 +4426,12 @@
       "indication_count": 2
     },
     {
+      "name": "Urofollitropinum",
+      "slug": "urofollitropinum",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Ustekinumabum",
       "slug": "ustekinumabum",
       "level": "L2",
@@ -3625,6 +4459,12 @@
       "name": "Vandetanibum",
       "slug": "vandetanibum",
       "level": "L3",
+      "indication_count": 10
+    },
+    {
+      "name": "Vareniclinum",
+      "slug": "vareniclinum",
+      "level": "L5",
       "indication_count": 10
     },
     {
@@ -3742,6 +4582,12 @@
       "indication_count": 6
     },
     {
+      "name": "Ziconotidum",
+      "slug": "ziconotidum",
+      "level": "L4",
+      "indication_count": 9
+    },
+    {
       "name": "Zidovudinum",
       "slug": "zidovudinum",
       "level": "L5",
@@ -3764,6 +4610,12 @@
       "slug": "zolpidemi_tartras",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Zonisamidum",
+      "slug": "zonisamidum",
+      "level": "L5",
+      "indication_count": 9
     },
     {
       "name": "Zuclopenthixoli Decanoas",

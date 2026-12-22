@@ -3,7 +3,7 @@ layout: default
 title: Hohe Evidenz (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "23 Arzneimittel mit Evidenzstufe L1–L2 auf dieser Website (Schweiz), z. B. Bendamustinum, Doxorubicini Hydrochloridum, Hydrocortisonum, jeweils mit wichtigster vorhergesagter Indikation, Swissmedic-Zulassungen und Prüfprotokoll."
+description: "33 Arzneimittel mit Evidenzstufe L1–L2 auf dieser Website (Schweiz), z. B. Bendamustinum, Bromfenacum, Doxorubicini Hydrochloridum, jeweils mit wichtigster vorhergesagter Indikation, Swissmedic-Zulassungen und Prüfprotokoll."
 ---
 
 # Hohe Evidenz (L1-L2)

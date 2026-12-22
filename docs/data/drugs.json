@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-16",
-  "total_count": 627,
+  "generated": "2026-12-22",
+  "total_count": 769,
   "source": "CHTxGNN",
   "drugs": [
     {
@@ -12,6 +12,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/abacavirum/"
+    },
+    {
+      "slug": "abaloparatidum",
+      "name": "Abaloparatidum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/abaloparatidum/"
     },
     {
       "slug": "abataceptum",
@@ -84,6 +94,16 @@
       "url": "/drugs/acidum-ascorbicum/"
     },
     {
+      "slug": "acidum-bempedoicum",
+      "name": "Acidum Bempedoicum",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/acidum-bempedoicum/"
+    },
+    {
       "slug": "acidum-chenodeoxycholicum",
       "name": "Acidum Chenodeoxycholicum",
       "evidence_level": "L5",
@@ -124,6 +144,46 @@
       "url": "/drugs/acidum-fusidicum-anhydricum/"
     },
     {
+      "slug": "acidum-hyaluronicum",
+      "name": "Acidum Hyaluronicum",
+      "evidence_level": "L3",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/acidum-hyaluronicum/"
+    },
+    {
+      "slug": "acidum-lacticum",
+      "name": "Acidum Lacticum",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/acidum-lacticum/"
+    },
+    {
+      "slug": "acidum-mefenamicum",
+      "name": "Acidum Mefenamicum",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/acidum-mefenamicum/"
+    },
+    {
+      "slug": "acidum-mycophenolicum",
+      "name": "Acidum Mycophenolicum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/acidum-mycophenolicum/"
+    },
+    {
       "slug": "acidum-salicylicum",
       "name": "Acidum Salicylicum",
       "evidence_level": "L5",
@@ -162,6 +222,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/acidum-valproicum/"
+    },
+    {
+      "slug": "acitretinum",
+      "name": "Acitretinum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/acitretinum/"
     },
     {
       "slug": "adalimumabum",
@@ -264,6 +334,16 @@
       "url": "/drugs/alectinibum/"
     },
     {
+      "slug": "alfentanilum",
+      "name": "Alfentanilum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/alfentanilum/"
+    },
+    {
       "slug": "alfuzosini-hydrochloridum",
       "name": "Alfuzosini Hydrochloridum",
       "evidence_level": "L5",
@@ -304,6 +384,16 @@
       "url": "/drugs/aliskirenum/"
     },
     {
+      "slug": "alitretinoinum",
+      "name": "Alitretinoinum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/alitretinoinum/"
+    },
+    {
       "slug": "allantoin",
       "name": "Allantoin",
       "evidence_level": "L5",
@@ -332,6 +422,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/almotriptanum/"
+    },
+    {
+      "slug": "alpelisibum",
+      "name": "Alpelisibum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/alpelisibum/"
     },
     {
       "slug": "alprazolamum",
@@ -434,6 +534,16 @@
       "url": "/drugs/amlodipinum/"
     },
     {
+      "slug": "amorolfinum",
+      "name": "Amorolfinum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/amorolfinum/"
+    },
+    {
       "slug": "amoxicillinum-anhydricum",
       "name": "Amoxicillinum Anhydricum",
       "evidence_level": "L5",
@@ -464,6 +574,16 @@
       "url": "/drugs/anagrelidum/"
     },
     {
+      "slug": "anastrozolum",
+      "name": "Anastrozolum",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/anastrozolum/"
+    },
+    {
       "slug": "andexanet-alfa",
       "name": "Andexanet Alfa",
       "evidence_level": "L5",
@@ -474,6 +594,16 @@
       "url": "/drugs/andexanet-alfa/"
     },
     {
+      "slug": "apixabanum",
+      "name": "Apixabanum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/apixabanum/"
+    },
+    {
       "slug": "apomorphini-hydrochloridum-hemihydricum",
       "name": "Apomorphini Hydrochloridum Hemihydricum",
       "evidence_level": "L5",
@@ -482,6 +612,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/apomorphini-hydrochloridum-hemihydricum/"
+    },
+    {
+      "slug": "aprepitantum",
+      "name": "Aprepitantum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/aprepitantum/"
+    },
+    {
+      "slug": "arginini-aspartas",
+      "name": "Arginini Aspartas",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/arginini-aspartas/"
     },
     {
       "slug": "aripiprazolum",
@@ -584,6 +734,26 @@
       "url": "/drugs/atorvastatinum/"
     },
     {
+      "slug": "atosibanum",
+      "name": "Atosibanum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/atosibanum/"
+    },
+    {
+      "slug": "atropini-sulfas",
+      "name": "Atropini Sulfas",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/atropini-sulfas/"
+    },
+    {
       "slug": "avapritinibum",
       "name": "Avapritinibum",
       "evidence_level": "L5",
@@ -674,6 +844,16 @@
       "url": "/drugs/bacitracin/"
     },
     {
+      "slug": "baclofenum",
+      "name": "Baclofenum",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/baclofenum/"
+    },
+    {
       "slug": "baricitinibum",
       "name": "Baricitinibum",
       "evidence_level": "L5",
@@ -734,6 +914,16 @@
       "url": "/drugs/benzoyl-peroxide/"
     },
     {
+      "slug": "benzydamini-hydrochloridum",
+      "name": "Benzydamini Hydrochloridum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/benzydamini-hydrochloridum/"
+    },
+    {
       "slug": "benzylpenicillinum",
       "name": "Benzylpenicillinum",
       "evidence_level": "L5",
@@ -772,6 +962,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/bezlotoxumabum/"
+    },
+    {
+      "slug": "bicalutamidum",
+      "name": "Bicalutamidum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/bicalutamidum/"
     },
     {
       "slug": "bictegravir",
@@ -884,6 +1084,26 @@
       "url": "/drugs/brolucizumabum/"
     },
     {
+      "slug": "bromazepamum",
+      "name": "Bromazepamum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/bromazepamum/"
+    },
+    {
+      "slug": "bromfenacum",
+      "name": "Bromfenacum",
+      "evidence_level": "L1",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/bromfenacum/"
+    },
+    {
       "slug": "bromocriptinum",
       "name": "Bromocriptinum",
       "evidence_level": "L5",
@@ -902,6 +1122,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/budesonidum/"
+    },
+    {
+      "slug": "bupivacainum",
+      "name": "Bupivacainum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/bupivacainum/"
     },
     {
       "slug": "buprenorphinum",
@@ -924,6 +1154,16 @@
       "url": "/drugs/bupropioni-hydrochloridum/"
     },
     {
+      "slug": "cabazitaxelum",
+      "name": "Cabazitaxelum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cabazitaxelum/"
+    },
+    {
       "slug": "cabergolinum",
       "name": "Cabergolinum",
       "evidence_level": "L5",
@@ -932,6 +1172,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/cabergolinum/"
+    },
+    {
+      "slug": "cabotegravirum",
+      "name": "Cabotegravirum",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cabotegravirum/"
     },
     {
       "slug": "cabozantinibum",
@@ -994,6 +1244,16 @@
       "url": "/drugs/canakinumabum/"
     },
     {
+      "slug": "candesartanum-cilexetilum",
+      "name": "Candesartanum Cilexetilum",
+      "evidence_level": "L2",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/candesartanum-cilexetilum/"
+    },
+    {
       "slug": "capecitabinum",
       "name": "Capecitabinum",
       "evidence_level": "L5",
@@ -1012,6 +1272,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/caplacizumabum/"
+    },
+    {
+      "slug": "capmatinibum",
+      "name": "Capmatinibum",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/capmatinibum/"
     },
     {
       "slug": "carbamazepinum",
@@ -1042,6 +1312,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/carbimazolum/"
+    },
+    {
+      "slug": "carbocisteinum",
+      "name": "Carbocisteinum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/carbocisteinum/"
     },
     {
       "slug": "carboplatinum",
@@ -1092,6 +1372,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/cefazolinum/"
+    },
+    {
+      "slug": "cefpodoximum",
+      "name": "Cefpodoximum",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cefpodoximum/"
     },
     {
       "slug": "ceftazidimum",
@@ -1194,6 +1484,16 @@
       "url": "/drugs/cetirizini-dihydrochloridum/"
     },
     {
+      "slug": "cetrorelixum",
+      "name": "Cetrorelixum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cetrorelixum/"
+    },
+    {
       "slug": "cetuximabum",
       "name": "Cetuximabum",
       "evidence_level": "L5",
@@ -1232,6 +1532,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/chlordiazepoxide/"
+    },
+    {
+      "slug": "chloroprocainum",
+      "name": "Chloroprocainum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/chloroprocainum/"
     },
     {
       "slug": "chlorprothixeni-hydrochloridum",
@@ -1282,6 +1592,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ciclosporinum/"
+    },
+    {
+      "slug": "cidofovirum",
+      "name": "Cidofovirum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cidofovirum/"
     },
     {
       "slug": "cilazaprilum-anhydricum",
@@ -1394,6 +1714,16 @@
       "url": "/drugs/clobazamum/"
     },
     {
+      "slug": "clobetasoli-propionas",
+      "name": "Clobetasoli Propionas",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/clobetasoli-propionas/"
+    },
+    {
       "slug": "clomipramini-hydrochloridum",
       "name": "Clomipramini Hydrochloridum",
       "evidence_level": "L5",
@@ -1452,6 +1782,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/clotrimazolum/"
+    },
+    {
+      "slug": "clozapinum",
+      "name": "Clozapinum",
+      "evidence_level": "L2",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/clozapinum/"
     },
     {
       "slug": "cobicistat",
@@ -1534,6 +1874,16 @@
       "url": "/drugs/cyclophosphamidum-anhydricum/"
     },
     {
+      "slug": "cyproteroni-acetas",
+      "name": "Cyproteroni Acetas",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/cyproteroni-acetas/"
+    },
+    {
       "slug": "cysteine",
       "name": "Cysteine",
       "evidence_level": "L5",
@@ -1574,6 +1924,16 @@
       "url": "/drugs/dalteparinum-natricum/"
     },
     {
+      "slug": "danaparoidum-natricum",
+      "name": "Danaparoidum Natricum",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/danaparoidum-natricum/"
+    },
+    {
       "slug": "dantrolenum-natricum-hemiheptahydricum",
       "name": "Dantrolenum Natricum Hemiheptahydricum",
       "evidence_level": "L5",
@@ -1592,6 +1952,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/dapoxetinum/"
+    },
+    {
+      "slug": "daptomycinum",
+      "name": "Daptomycinum",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/daptomycinum/"
+    },
+    {
+      "slug": "darolutamidum",
+      "name": "Darolutamidum",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/darolutamidum/"
     },
     {
       "slug": "darunavirum",
@@ -1664,6 +2044,16 @@
       "url": "/drugs/defibrotidum/"
     },
     {
+      "slug": "degarelixum",
+      "name": "Degarelixum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/degarelixum/"
+    },
+    {
       "slug": "denosumabum",
       "name": "Denosumabum",
       "evidence_level": "L5",
@@ -1692,6 +2082,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/desmopressinum/"
+    },
+    {
+      "slug": "desogestrelum",
+      "name": "Desogestrelum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/desogestrelum/"
     },
     {
       "slug": "desvenlafaxinum",
@@ -1724,6 +2124,16 @@
       "url": "/drugs/dexibuprofenum/"
     },
     {
+      "slug": "dexketoprofenum",
+      "name": "Dexketoprofenum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dexketoprofenum/"
+    },
+    {
       "slug": "dexlansoprazole",
       "name": "Dexlansoprazole",
       "evidence_level": "L5",
@@ -1732,6 +2142,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/dexlansoprazole/"
+    },
+    {
+      "slug": "dexmedetomidinum",
+      "name": "Dexmedetomidinum",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dexmedetomidinum/"
     },
     {
       "slug": "dexmethylphenidatum",
@@ -1804,6 +2224,16 @@
       "url": "/drugs/diclofenacum-natricum/"
     },
     {
+      "slug": "dienogestum",
+      "name": "Dienogestum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dienogestum/"
+    },
+    {
       "slug": "dihydrocodeini-thiocyanas",
       "name": "Dihydrocodeini Thiocyanas",
       "evidence_level": "L5",
@@ -1834,6 +2264,16 @@
       "url": "/drugs/dinutuximabum-beta/"
     },
     {
+      "slug": "diosminum",
+      "name": "Diosminum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/diosminum/"
+    },
+    {
       "slug": "diphenhydramini-hydrochloridum",
       "name": "Diphenhydramini Hydrochloridum",
       "evidence_level": "L5",
@@ -1842,6 +2282,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/diphenhydramini-hydrochloridum/"
+    },
+    {
+      "slug": "diroximeli-fumaras",
+      "name": "Diroximeli Fumaras",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/diroximeli-fumaras/"
+    },
+    {
+      "slug": "dobutaminum",
+      "name": "Dobutaminum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/dobutaminum/"
     },
     {
       "slug": "docetaxelum",
@@ -1862,6 +2322,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/dolutegravirum/"
+    },
+    {
+      "slug": "domperidonum",
+      "name": "Domperidonum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/domperidonum/"
     },
     {
       "slug": "donepezilum",
@@ -1942,6 +2412,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/dronedaronum/"
+    },
+    {
+      "slug": "droperidolum",
+      "name": "Droperidolum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/droperidolum/"
     },
     {
       "slug": "duloxetinum",
@@ -2184,6 +2664,16 @@
       "url": "/drugs/enzalutamidum/"
     },
     {
+      "slug": "ephedrini-hydrochloridum",
+      "name": "Ephedrini Hydrochloridum",
+      "evidence_level": "L3",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ephedrini-hydrochloridum/"
+    },
+    {
       "slug": "epinastini-hydrochloridum",
       "name": "Epinastini Hydrochloridum",
       "evidence_level": "L5",
@@ -2212,6 +2702,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/eplerenonum/"
+    },
+    {
+      "slug": "erdafitinibum",
+      "name": "Erdafitinibum",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/erdafitinibum/"
     },
     {
       "slug": "eribulini-mesilas",
@@ -2254,6 +2754,16 @@
       "url": "/drugs/esketaminum/"
     },
     {
+      "slug": "eslicarbazepini-acetas",
+      "name": "Eslicarbazepini Acetas",
+      "evidence_level": "L2",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/eslicarbazepini-acetas/"
+    },
+    {
       "slug": "esomeprazolum",
       "name": "Esomeprazolum",
       "evidence_level": "L5",
@@ -2262,6 +2772,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/esomeprazolum/"
+    },
+    {
+      "slug": "estriolum",
+      "name": "Estriolum",
+      "evidence_level": "L3",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/estriolum/"
     },
     {
       "slug": "etanerceptum",
@@ -2334,6 +2854,16 @@
       "url": "/drugs/etofenamatum/"
     },
     {
+      "slug": "etonogestrelum",
+      "name": "Etonogestrelum",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/etonogestrelum/"
+    },
+    {
       "slug": "etoposidum",
       "name": "Etoposidum",
       "evidence_level": "L5",
@@ -2342,6 +2872,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/etoposidum/"
+    },
+    {
+      "slug": "etoricoxibum",
+      "name": "Etoricoxibum",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/etoricoxibum/"
     },
     {
       "slug": "etravirinum",
@@ -2372,6 +2912,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/evolocumabum/"
+    },
+    {
+      "slug": "exemestanum",
+      "name": "Exemestanum",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/exemestanum/"
     },
     {
       "slug": "ezetimibum",
@@ -2444,6 +2994,16 @@
       "url": "/drugs/fenofibratum/"
     },
     {
+      "slug": "fentanylum",
+      "name": "Fentanylum",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fentanylum/"
+    },
+    {
       "slug": "fexofenadini-hydrochloridum",
       "name": "Fexofenadini Hydrochloridum",
       "evidence_level": "L5",
@@ -2494,6 +3054,16 @@
       "url": "/drugs/finasteridum/"
     },
     {
+      "slug": "flavoxati-hydrochloridum",
+      "name": "Flavoxati Hydrochloridum",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/flavoxati-hydrochloridum/"
+    },
+    {
       "slug": "flecainidi-acetas",
       "name": "Flecainidi Acetas",
       "evidence_level": "L5",
@@ -2504,6 +3074,16 @@
       "url": "/drugs/flecainidi-acetas/"
     },
     {
+      "slug": "flucloxacillinum",
+      "name": "Flucloxacillinum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/flucloxacillinum/"
+    },
+    {
       "slug": "fluconazolum",
       "name": "Fluconazolum",
       "evidence_level": "L5",
@@ -2512,6 +3092,36 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fluconazolum/"
+    },
+    {
+      "slug": "fludarabini-phosphas",
+      "name": "Fludarabini Phosphas",
+      "evidence_level": "L3",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fludarabini-phosphas/"
+    },
+    {
+      "slug": "fludrocortisoni-acetas",
+      "name": "Fludrocortisoni Acetas",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fludrocortisoni-acetas/"
+    },
+    {
+      "slug": "flunitrazepamum",
+      "name": "Flunitrazepamum",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/flunitrazepamum/"
     },
     {
       "slug": "fluocinoloni-acetonidum-neomycinum",
@@ -2532,6 +3142,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fluocinonidum/"
+    },
+    {
+      "slug": "fluoresceinum-natricum",
+      "name": "Fluoresceinum Natricum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fluoresceinum-natricum/"
     },
     {
       "slug": "fluorometholonum",
@@ -2584,6 +3204,16 @@
       "url": "/drugs/flurbiprofenum/"
     },
     {
+      "slug": "fluticasoni-furoas",
+      "name": "Fluticasoni Furoas",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fluticasoni-furoas/"
+    },
+    {
       "slug": "fluvastatinum",
       "name": "Fluvastatinum",
       "evidence_level": "L5",
@@ -2624,6 +3254,26 @@
       "url": "/drugs/formoteroli-fumaras-dihydricus/"
     },
     {
+      "slug": "fosaprepitantum",
+      "name": "Fosaprepitantum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fosaprepitantum/"
+    },
+    {
+      "slug": "foscarnetum-natricum-hexahydricum",
+      "name": "Foscarnetum Natricum Hexahydricum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/foscarnetum-natricum-hexahydricum/"
+    },
+    {
       "slug": "fosfomycinum",
       "name": "Fosfomycinum",
       "evidence_level": "L5",
@@ -2644,6 +3294,16 @@
       "url": "/drugs/fremanezumabum/"
     },
     {
+      "slug": "fulvestrantum",
+      "name": "Fulvestrantum",
+      "evidence_level": "L4",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/fulvestrantum/"
+    },
+    {
       "slug": "galantaminum",
       "name": "Galantaminum",
       "evidence_level": "L5",
@@ -2662,6 +3322,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/galcanezumabum/"
+    },
+    {
+      "slug": "ganirelixum",
+      "name": "Ganirelixum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ganirelixum/"
     },
     {
       "slug": "gefitinibum",
@@ -2704,6 +3374,16 @@
       "url": "/drugs/givosiranum/"
     },
     {
+      "slug": "glatiramerum",
+      "name": "Glatiramerum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/glatiramerum/"
+    },
+    {
       "slug": "glecaprevir",
       "name": "Glecaprevir",
       "evidence_level": "L5",
@@ -2722,6 +3402,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/glimepiridum/"
+    },
+    {
+      "slug": "glucagonum",
+      "name": "Glucagonum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/glucagonum/"
     },
     {
       "slug": "glutamic-acid",
@@ -2764,6 +3454,16 @@
       "url": "/drugs/goserelinum/"
     },
     {
+      "slug": "granisetronum",
+      "name": "Granisetronum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/granisetronum/"
+    },
+    {
       "slug": "guaifenesinum",
       "name": "Guaifenesinum",
       "evidence_level": "L5",
@@ -2782,6 +3482,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/guanfacinum/"
+    },
+    {
+      "slug": "guselkumabum",
+      "name": "Guselkumabum",
+      "evidence_level": "L5",
+      "indication_count": 8,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/guselkumabum/"
     },
     {
       "slug": "haloperidolum",
@@ -2822,6 +3532,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/hexaminolevulinate/"
+    },
+    {
+      "slug": "hexetidinum",
+      "name": "Hexetidinum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/hexetidinum/"
     },
     {
       "slug": "histidine",
@@ -2914,6 +3634,16 @@
       "url": "/drugs/idelalisibum/"
     },
     {
+      "slug": "ifosfamidum",
+      "name": "Ifosfamidum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ifosfamidum/"
+    },
+    {
       "slug": "iloprostum",
       "name": "Iloprostum",
       "evidence_level": "L5",
@@ -2952,6 +3682,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/imiquimodum/"
+    },
+    {
+      "slug": "indacaterolum",
+      "name": "Indacaterolum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/indacaterolum/"
     },
     {
       "slug": "indometacinum",
@@ -3024,6 +3764,16 @@
       "url": "/drugs/insulinum-lisprum/"
     },
     {
+      "slug": "iobenguanum",
+      "name": "Iobenguanum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/iobenguanum/"
+    },
+    {
       "slug": "ipilimumabum",
       "name": "Ipilimumabum",
       "evidence_level": "L5",
@@ -3062,6 +3812,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/isavuconazonium/"
+    },
+    {
+      "slug": "isofluranum",
+      "name": "Isofluranum",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/isofluranum/"
     },
     {
       "slug": "isoleucine",
@@ -3114,6 +3874,16 @@
       "url": "/drugs/itraconazolum/"
     },
     {
+      "slug": "ivabradinum",
+      "name": "Ivabradinum",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ivabradinum/"
+    },
+    {
       "slug": "ivermectinum",
       "name": "Ivermectinum",
       "evidence_level": "L5",
@@ -3142,6 +3912,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/kalii-chloridum/"
+    },
+    {
+      "slug": "ketaminum",
+      "name": "Ketaminum",
+      "evidence_level": "L2",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ketaminum/"
     },
     {
       "slug": "ketoconazolum",
@@ -3184,6 +3964,16 @@
       "url": "/drugs/labetaloli-hydrochloridum/"
     },
     {
+      "slug": "lacosamidum",
+      "name": "Lacosamidum",
+      "evidence_level": "L3",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lacosamidum/"
+    },
+    {
       "slug": "lactulosum-liquidum",
       "name": "Lactulosum Liquidum",
       "evidence_level": "L5",
@@ -3224,6 +4014,16 @@
       "url": "/drugs/lanadelumabum/"
     },
     {
+      "slug": "landiololum",
+      "name": "Landiololum",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/landiololum/"
+    },
+    {
       "slug": "lanreotidum",
       "name": "Lanreotidum",
       "evidence_level": "L5",
@@ -3252,6 +4052,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/lapatinibum/"
+    },
+    {
+      "slug": "larotrectinibum",
+      "name": "Larotrectinibum",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/larotrectinibum/"
     },
     {
       "slug": "latanoprostum",
@@ -3304,6 +4114,16 @@
       "url": "/drugs/letermovirum/"
     },
     {
+      "slug": "letrozolum",
+      "name": "Letrozolum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/letrozolum/"
+    },
+    {
       "slug": "levetiracetamum",
       "name": "Levetiracetamum",
       "evidence_level": "L5",
@@ -3322,6 +4142,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/levocabastinum/"
+    },
+    {
+      "slug": "levocarnitinum",
+      "name": "Levocarnitinum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/levocarnitinum/"
     },
     {
       "slug": "levocetirizini-dihydrochloridum",
@@ -3372,6 +4202,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/levothyroxinum-natricum-anhydricum/"
+    },
+    {
+      "slug": "lidocainum",
+      "name": "Lidocainum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lidocainum/"
     },
     {
       "slug": "lifitegrastum",
@@ -3474,6 +4314,16 @@
       "url": "/drugs/lorlatinibum/"
     },
     {
+      "slug": "lormetazepamum",
+      "name": "Lormetazepamum",
+      "evidence_level": "L1",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lormetazepamum/"
+    },
+    {
       "slug": "losartanum-kalicum",
       "name": "Losartanum Kalicum",
       "evidence_level": "L5",
@@ -3504,6 +4354,16 @@
       "url": "/drugs/lurasidonum/"
     },
     {
+      "slug": "lurbinectedinum",
+      "name": "Lurbinectedinum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lurbinectedinum/"
+    },
+    {
       "slug": "magnesii-hydroxidum",
       "name": "Magnesii Hydroxidum",
       "evidence_level": "L3",
@@ -3522,6 +4382,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/mannitolum/"
+    },
+    {
+      "slug": "maravirocum",
+      "name": "Maravirocum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/maravirocum/"
     },
     {
       "slug": "mebendazolum",
@@ -3552,6 +4422,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/melphalanum/"
+    },
+    {
+      "slug": "memantinum",
+      "name": "Memantinum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/memantinum/"
+    },
+    {
+      "slug": "mepivacaini-hydrochloridum",
+      "name": "Mepivacaini Hydrochloridum",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/mepivacaini-hydrochloridum/"
     },
     {
       "slug": "mepolizumabum",
@@ -3614,6 +4504,16 @@
       "url": "/drugs/metforminum/"
     },
     {
+      "slug": "methadoni-hydrochloridum",
+      "name": "Methadoni Hydrochloridum",
+      "evidence_level": "L4",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/methadoni-hydrochloridum/"
+    },
+    {
       "slug": "methenaminum",
       "name": "Methenaminum",
       "evidence_level": "L5",
@@ -3622,6 +4522,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/methenaminum/"
+    },
+    {
+      "slug": "methioninum",
+      "name": "Methioninum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/methioninum/"
+    },
+    {
+      "slug": "methocarbamolum",
+      "name": "Methocarbamolum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/methocarbamolum/"
     },
     {
       "slug": "methotrexatum",
@@ -3694,6 +4614,16 @@
       "url": "/drugs/metronidazolum/"
     },
     {
+      "slug": "metyraponum",
+      "name": "Metyraponum",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/metyraponum/"
+    },
+    {
       "slug": "mianserini-hydrochloridum",
       "name": "Mianserini Hydrochloridum",
       "evidence_level": "L5",
@@ -3754,6 +4684,16 @@
       "url": "/drugs/miglustatum/"
     },
     {
+      "slug": "milrinonum",
+      "name": "Milrinonum",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/milrinonum/"
+    },
+    {
       "slug": "minocyclinum",
       "name": "Minocyclinum",
       "evidence_level": "L5",
@@ -3782,6 +4722,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/mirtazapinum/"
+    },
+    {
+      "slug": "misoprostolum",
+      "name": "Misoprostolum",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/misoprostolum/"
     },
     {
       "slug": "mitomycinum",
@@ -3822,6 +4772,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/mogamulizumabum/"
+    },
+    {
+      "slug": "molsidominum",
+      "name": "Molsidominum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/molsidominum/"
+    },
+    {
+      "slug": "mometasonum",
+      "name": "Mometasonum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/mometasonum/"
     },
     {
       "slug": "montelukastum",
@@ -3874,6 +4844,16 @@
       "url": "/drugs/mupirocinum/"
     },
     {
+      "slug": "nandroloni-decanoas",
+      "name": "Nandroloni Decanoas",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/nandroloni-decanoas/"
+    },
+    {
       "slug": "naproxenum",
       "name": "Naproxenum",
       "evidence_level": "L5",
@@ -3924,6 +4904,16 @@
       "url": "/drugs/nelarabinum/"
     },
     {
+      "slug": "nepafenacum",
+      "name": "Nepafenacum",
+      "evidence_level": "L1",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/nepafenacum/"
+    },
+    {
       "slug": "netarsudil",
       "name": "Netarsudil",
       "evidence_level": "N/A",
@@ -3952,6 +4942,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/nicardipini-hydrochloridum/"
+    },
+    {
+      "slug": "nicorandilum",
+      "name": "Nicorandilum",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/nicorandilum/"
     },
     {
       "slug": "nilotinibum",
@@ -4012,6 +5012,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/nitrazepamum/"
+    },
+    {
+      "slug": "nitrofurantoinum",
+      "name": "Nitrofurantoinum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/nitrofurantoinum/"
     },
     {
       "slug": "nitrogen",
@@ -4134,6 +5144,16 @@
       "url": "/drugs/olanzapinum/"
     },
     {
+      "slug": "olmesartanum-medoxomilum",
+      "name": "Olmesartanum Medoxomilum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/olmesartanum-medoxomilum/"
+    },
+    {
       "slug": "olopatadinum",
       "name": "Olopatadinum",
       "evidence_level": "L5",
@@ -4244,6 +5264,16 @@
       "url": "/drugs/paclitaxelum/"
     },
     {
+      "slug": "palbociclibum",
+      "name": "Palbociclibum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/palbociclibum/"
+    },
+    {
       "slug": "paliperidonum",
       "name": "Paliperidonum",
       "evidence_level": "L5",
@@ -4262,6 +5292,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/palivizumabum/"
+    },
+    {
+      "slug": "palonosetronum",
+      "name": "Palonosetronum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/palonosetronum/"
     },
     {
       "slug": "panitumumabum",
@@ -4344,6 +5384,16 @@
       "url": "/drugs/pegaspargasum/"
     },
     {
+      "slug": "pegfilgrastimum",
+      "name": "Pegfilgrastimum",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pegfilgrastimum/"
+    },
+    {
       "slug": "pembrolizumabum",
       "name": "Pembrolizumabum",
       "evidence_level": "L5",
@@ -4362,6 +5412,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/pemetrexedum/"
+    },
+    {
+      "slug": "pemigatinibum",
+      "name": "Pemigatinibum",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pemigatinibum/"
     },
     {
       "slug": "penciclovirum",
@@ -4482,6 +5542,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/phenylalanine/"
+    },
+    {
+      "slug": "phenylephrinum",
+      "name": "Phenylephrinum",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/phenylephrinum/"
     },
     {
       "slug": "phenytoinum",
@@ -4724,6 +5794,16 @@
       "url": "/drugs/pregabalinum/"
     },
     {
+      "slug": "pridinolum",
+      "name": "Pridinolum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pridinolum/"
+    },
+    {
       "slug": "prilocaini-hydrochloridum",
       "name": "Prilocaini Hydrochloridum",
       "evidence_level": "L5",
@@ -4754,6 +5834,16 @@
       "url": "/drugs/probenecidum/"
     },
     {
+      "slug": "procaini-hydrochloridum",
+      "name": "Procaini Hydrochloridum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/procaini-hydrochloridum/"
+    },
+    {
       "slug": "procarbazinum",
       "name": "Procarbazinum",
       "evidence_level": "L5",
@@ -4782,6 +5872,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/progesteronum/"
+    },
+    {
+      "slug": "propofolum",
+      "name": "Propofolum",
+      "evidence_level": "L1",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/propofolum/"
     },
     {
       "slug": "propranololi-hydrochloridum",
@@ -4844,6 +5944,16 @@
       "url": "/drugs/quetiapinum/"
     },
     {
+      "slug": "rabeprazolum",
+      "name": "Rabeprazolum",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/rabeprazolum/"
+    },
+    {
       "slug": "raloxifenum",
       "name": "Raloxifenum",
       "evidence_level": "L5",
@@ -4862,6 +5972,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/raltegravirum/"
+    },
+    {
+      "slug": "raltitrexedum",
+      "name": "Raltitrexedum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/raltitrexedum/"
     },
     {
       "slug": "ramiprilum",
@@ -4892,6 +6012,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ranibizumabum/"
+    },
+    {
+      "slug": "ranolazinum",
+      "name": "Ranolazinum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ranolazinum/"
     },
     {
       "slug": "rasagilinum",
@@ -4934,6 +6064,16 @@
       "url": "/drugs/reboxetinum/"
     },
     {
+      "slug": "regadenosonum",
+      "name": "Regadenosonum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/regadenosonum/"
+    },
+    {
       "slug": "regorafenibum",
       "name": "Regorafenibum",
       "evidence_level": "L2",
@@ -4942,6 +6082,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/regorafenibum/"
+    },
+    {
+      "slug": "remdesivirum",
+      "name": "Remdesivirum",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/remdesivirum/"
     },
     {
       "slug": "reslizumabum",
@@ -4962,6 +6112,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/retinoli-palmitas/"
+    },
+    {
+      "slug": "ribociclibum",
+      "name": "Ribociclibum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ribociclibum/"
+    },
+    {
+      "slug": "rifabutinum",
+      "name": "Rifabutinum",
+      "evidence_level": "L1",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/rifabutinum/"
     },
     {
       "slug": "rifampicinum",
@@ -5024,6 +6194,16 @@
       "url": "/drugs/risankizumabum/"
     },
     {
+      "slug": "risdiplamum",
+      "name": "Risdiplamum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/risdiplamum/"
+    },
+    {
       "slug": "risperidonum",
       "name": "Risperidonum",
       "evidence_level": "L5",
@@ -5042,6 +6222,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ritonavirum/"
+    },
+    {
+      "slug": "rivaroxabanum",
+      "name": "Rivaroxabanum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/rivaroxabanum/"
     },
     {
       "slug": "rivastigminum",
@@ -5064,6 +6254,16 @@
       "url": "/drugs/rizatriptanum/"
     },
     {
+      "slug": "rocuronii-bromidum",
+      "name": "Rocuronii Bromidum",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/rocuronii-bromidum/"
+    },
+    {
       "slug": "romiplostimum",
       "name": "Romiplostimum",
       "evidence_level": "L5",
@@ -5082,6 +6282,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ropinirolum/"
+    },
+    {
+      "slug": "ropivacainum",
+      "name": "Ropivacainum",
+      "evidence_level": "L3",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ropivacainum/"
     },
     {
       "slug": "rosuvastatinum",
@@ -5224,6 +6434,26 @@
       "url": "/drugs/selenium/"
     },
     {
+      "slug": "selinexorum",
+      "name": "Selinexorum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/selinexorum/"
+    },
+    {
+      "slug": "selpercatinibum",
+      "name": "Selpercatinibum",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/selpercatinibum/"
+    },
+    {
       "slug": "selumetinibum",
       "name": "Selumetinibum",
       "evidence_level": "L5",
@@ -5252,6 +6482,26 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/sertralinum/"
+    },
+    {
+      "slug": "sevofluranum",
+      "name": "Sevofluranum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sevofluranum/"
+    },
+    {
+      "slug": "silibininum",
+      "name": "Silibininum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/silibininum/"
     },
     {
       "slug": "silodosinum",
@@ -5292,6 +6542,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/simvastatinum/"
+    },
+    {
+      "slug": "siponimodum",
+      "name": "Siponimodum",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/siponimodum/"
     },
     {
       "slug": "sirolimusum",
@@ -5364,6 +6624,16 @@
       "url": "/drugs/sotaloli-hydrochloridum/"
     },
     {
+      "slug": "sotaterceptum",
+      "name": "Sotaterceptum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sotaterceptum/"
+    },
+    {
       "slug": "spironolactonum",
       "name": "Spironolactonum",
       "evidence_level": "L5",
@@ -5412,6 +6682,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/sulpiridum/"
+    },
+    {
+      "slug": "sulprostonum",
+      "name": "Sulprostonum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/sulprostonum/"
     },
     {
       "slug": "sulthiame",
@@ -5492,6 +6772,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tamsulosinum/"
+    },
+    {
+      "slug": "tapentadolum",
+      "name": "Tapentadolum",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tapentadolum/"
     },
     {
       "slug": "tasonerminum",
@@ -5634,6 +6924,16 @@
       "url": "/drugs/teriparatidum-adnr/"
     },
     {
+      "slug": "terlipressinum",
+      "name": "Terlipressinum",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/terlipressinum/"
+    },
+    {
       "slug": "tetrabenazinum",
       "name": "Tetrabenazinum",
       "evidence_level": "L5",
@@ -5684,6 +6984,16 @@
       "url": "/drugs/tezacaftor/"
     },
     {
+      "slug": "thiamini-hydrochloridum",
+      "name": "Thiamini Hydrochloridum",
+      "evidence_level": "L5",
+      "indication_count": 3,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/thiamini-hydrochloridum/"
+    },
+    {
       "slug": "thiopentalum",
       "name": "Thiopentalum",
       "evidence_level": "L5",
@@ -5714,6 +7024,16 @@
       "url": "/drugs/thymol/"
     },
     {
+      "slug": "tiapridum",
+      "name": "Tiapridum",
+      "evidence_level": "L3",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tiapridum/"
+    },
+    {
       "slug": "ticagrelorum",
       "name": "Ticagrelorum",
       "evidence_level": "L5",
@@ -5722,6 +7042,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ticagrelorum/"
+    },
+    {
+      "slug": "tildrakizumabum",
+      "name": "Tildrakizumabum",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tildrakizumabum/"
     },
     {
       "slug": "tiotropium",
@@ -5742,6 +7072,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tipiracil/"
+    },
+    {
+      "slug": "tizanidinum",
+      "name": "Tizanidinum",
+      "evidence_level": "L3",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tizanidinum/"
     },
     {
       "slug": "tobramycinum",
@@ -5772,6 +7112,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tolcaponum/"
+    },
+    {
+      "slug": "tolperisoni-hydrochloridum",
+      "name": "Tolperisoni Hydrochloridum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/tolperisoni-hydrochloridum/"
     },
     {
       "slug": "tolvaptanum",
@@ -5874,6 +7224,16 @@
       "url": "/drugs/trazodonum/"
     },
     {
+      "slug": "treosulfanum",
+      "name": "Treosulfanum",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/treosulfanum/"
+    },
+    {
       "slug": "treprostinilum",
       "name": "Treprostinilum",
       "evidence_level": "L5",
@@ -5914,6 +7274,16 @@
       "url": "/drugs/trifarotenum/"
     },
     {
+      "slug": "trimebutini-maleas",
+      "name": "Trimebutini Maleas",
+      "evidence_level": "L2",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/trimebutini-maleas/"
+    },
+    {
       "slug": "trimethoprim",
       "name": "Trimethoprim",
       "evidence_level": "L5",
@@ -5922,6 +7292,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/trimethoprim/"
+    },
+    {
+      "slug": "triptorelinum",
+      "name": "Triptorelinum",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/triptorelinum/"
     },
     {
       "slug": "tropicamidum",
@@ -5984,6 +7364,16 @@
       "url": "/drugs/upadacitinibum/"
     },
     {
+      "slug": "urofollitropinum",
+      "name": "Urofollitropinum",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/urofollitropinum/"
+    },
+    {
       "slug": "ustekinumabum",
       "name": "Ustekinumabum",
       "evidence_level": "L2",
@@ -6032,6 +7422,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/vandetanibum/"
+    },
+    {
+      "slug": "vareniclinum",
+      "name": "Vareniclinum",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vareniclinum/"
     },
     {
       "slug": "velpatasvir",
@@ -6224,6 +7624,16 @@
       "url": "/drugs/zanubrutinibum/"
     },
     {
+      "slug": "ziconotidum",
+      "name": "Ziconotidum",
+      "evidence_level": "L4",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ziconotidum/"
+    },
+    {
       "slug": "zidovudinum",
       "name": "Zidovudinum",
       "evidence_level": "L5",
@@ -6262,6 +7672,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/zolpidemi-tartras/"
+    },
+    {
+      "slug": "zonisamidum",
+      "name": "Zonisamidum",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/zonisamidum/"
     },
     {
       "slug": "zuclopenthixoli-decanoas",

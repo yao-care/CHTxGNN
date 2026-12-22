@@ -4,7 +4,6 @@ sitemap: false
 layout: default
 nav_exclude: true
 title: BUPIVACAINI HYDROCHLORIDUM ANHYDRICUM, ADRENALINUM
-drugbank_id: DB00297
 permalink: /drugs/bupivacaini_hydrochloridum_anhydricum_adrenalinum/
 search_exclude: true
 last_modified_at: 2026-11-16

@@ -1,54 +1,200 @@
 {
-  "_note": "FHIR MedicationKnowledge（DrugBank ID）→ 本站藥物頁的對照，只收本站沒有該 ID 的轉址頁或 front matter drugbank_id、靠其他站的 dbXXXXX 轉址頁／drugbank_id 指到同一網址 slug 才對到的資源（sources＝提供依據的站）。由母目錄 .claude/sync_fhir_levels.py 產生，scripts/check_seo_docs.py 用它檢查 FHIR 等級＝藥物頁頁首。",
+  "_note": "FHIR MedicationKnowledge（DrugBank ID）→ 本站藥物頁的對照，只收本站沒有該 ID 的轉址頁或 front matter drugbank_id、靠其他站的 dbXXXXX 轉址頁／drugbank_id 指到同一網址 slug 才對到的資源（sources＝提供依據的站），以及靠本站 front matter drugbank_id／去分隔符號同名／鹽類寫法才對到的資源（how＝對法）。由母目錄 .claude/sync_fhir_levels.py 產生，scripts/check_seo_docs.py 用它檢查 FHIR 等級＝藥物頁頁首。",
   "map": {
+    "db00002": {
+      "page": "cetuximabum",
+      "how": "drugbank_id"
+    },
+    "db00005": {
+      "page": "etanerceptum",
+      "how": "drugbank_id"
+    },
+    "db00009": {
+      "page": "alteplasum_adnr",
+      "how": "drugbank_id"
+    },
+    "db00014": {
+      "page": "goserelinum",
+      "how": "drugbank_id"
+    },
+    "db00019": {
+      "page": "pegfilgrastimum",
+      "how": "drugbank_id"
+    },
+    "db00031": {
+      "page": "tenecteplasum",
+      "how": "drugbank_id"
+    },
+    "db00035": {
+      "page": "desmopressinum",
+      "how": "drugbank_id"
+    },
+    "db00040": {
+      "page": "glucagonum",
+      "how": "drugbank_id"
+    },
+    "db00043": {
+      "page": "omalizumabum",
+      "how": "drugbank_id"
+    },
+    "db00046": {
+      "page": "insulinum_lisprum",
+      "how": "drugbank_id"
+    },
+    "db00047": {
+      "page": "insulinum_glarginum",
+      "how": "drugbank_id"
+    },
+    "db00049": {
+      "page": "rasburicasum",
+      "how": "drugbank_id"
+    },
+    "db00050": {
+      "page": "cetrorelixum",
+      "how": "drugbank_id"
+    },
+    "db00051": {
+      "page": "adalimumabum",
+      "how": "drugbank_id"
+    },
+    "db00053": {
+      "page": "imiglucerasum",
+      "how": "drugbank_id"
+    },
+    "db00059": {
+      "page": "pegaspargasum",
+      "how": "drugbank_id"
+    },
+    "db00072": {
+      "page": "trastuzumabum",
+      "how": "drugbank_id"
+    },
+    "db00080": {
+      "page": "daptomycinum",
+      "how": "drugbank_id"
+    },
+    "db00091": {
+      "page": "ciclosporinum",
+      "how": "drugbank_id"
+    },
+    "db00094": {
+      "page": "urofollitropinum",
+      "how": "drugbank_id"
+    },
+    "db00099": {
+      "page": "filgrastimum",
+      "how": "drugbank_id"
+    },
+    "db00104": {
+      "page": "octreotidum",
+      "how": "drugbank_id"
+    },
+    "db00108": {
+      "page": "natalizumabum",
+      "how": "drugbank_id"
+    },
+    "db00110": {
+      "page": "palivizumabum",
+      "how": "drugbank_id"
+    },
+    "db00112": {
+      "page": "bevacizumabum",
+      "how": "drugbank_id"
+    },
+    "db00115": {
+      "page": "cyanocobalaminum",
+      "how": "drugbank_id"
+    },
     "db00117": {
       "page": "histidine",
       "sources": [
+        "BrTxGNN",
+        "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
     "db00120": {
       "page": "phenylalanine",
       "sources": [
+        "BrTxGNN",
+        "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
+        "MyTxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00121": {
+      "page": "biotinum",
+      "how": "drugbank_id"
+    },
+    "db00125": {
+      "page": "arginini_aspartas",
+      "how": "drugbank_id"
+    },
+    "db00126": {
+      "page": "acidum_ascorbicum",
+      "how": "drugbank_id"
     },
     "db00128": {
       "page": "aspartic_acid",
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
     "db00133": {
       "page": "serine",
       "sources": [
+        "BrTxGNN",
         "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00134": {
+      "page": "methioninum",
+      "how": "drugbank_id"
     },
     "db00135": {
       "page": "tyrosine",
       "sources": [
+        "BrTxGNN",
+        "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
+        "MyTxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00136": {
+      "page": "calcitriolum",
+      "how": "drugbank_id"
     },
     "db00142": {
       "page": "glutamic_acid",
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -67,11 +213,20 @@
         "ZaTxGNN"
       ]
     },
+    "db00146": {
+      "page": "calcifediolum",
+      "how": "drugbank_id"
+    },
     "db00150": {
       "page": "tryptophan",
       "sources": [
+        "BrTxGNN",
+        "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
       ]
@@ -79,44 +234,267 @@
     "db00151": {
       "page": "cysteine",
       "sources": [
+        "BrTxGNN",
         "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "SgTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
       ]
     },
+    "db00152": {
+      "page": "thiamini_hydrochloridum",
+      "how": "drugbank_id"
+    },
     "db00156": {
       "page": "threonine",
       "sources": [
+        "BrTxGNN",
+        "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
+        "MyTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00158": {
+      "page": "acidum_folicum",
+      "how": "drugbank_id"
     },
     "db00160": {
       "page": "alanine",
       "sources": [
+        "BrTxGNN",
+        "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
     "db00161": {
       "page": "valine",
       "sources": [
+        "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
+        "MyTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00162": {
+      "page": "retinoli_palmitas",
+      "how": "drugbank_id"
     },
     "db00167": {
       "page": "isoleucine",
       "sources": [
+        "BrTxGNN",
+        "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00169": {
+      "page": "cholecalciferolum",
+      "how": "drugbank_id"
+    },
+    "db00175": {
+      "page": "pravastatinum_natricum",
+      "how": "drugbank_id"
+    },
+    "db00176": {
+      "page": "fluvoxamini_maleas",
+      "how": "drugbank_id"
+    },
+    "db00177": {
+      "page": "valsartanum",
+      "how": "drugbank_id"
+    },
+    "db00178": {
+      "page": "ramiprilum",
+      "how": "drugbank_id"
+    },
+    "db00181": {
+      "page": "baclofenum",
+      "how": "drugbank_id"
+    },
+    "db00186": {
+      "page": "lorazepamum",
+      "how": "drugbank_id"
+    },
+    "db00193": {
+      "page": "tramadoli_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00196": {
+      "page": "fluconazolum",
+      "how": "drugbank_id"
+    },
+    "db00199": {
+      "page": "erythromycinum",
+      "how": "drugbank_id"
+    },
+    "db00200": {
+      "page": "hydroxocobalamini_acetas",
+      "how": "drugbank_id"
+    },
+    "db00207": {
+      "page": "azithromycinum",
+      "how": "drugbank_id"
+    },
+    "db00210": {
+      "page": "adapalenum",
+      "how": "drugbank_id"
+    },
+    "db00211": {
+      "page": "midodrini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00213": {
+      "page": "pantoprazolum",
+      "how": "drugbank_id"
+    },
+    "db00215": {
+      "page": "citalopramum",
+      "how": "drugbank_id"
+    },
+    "db00216": {
+      "page": "eletriptanum",
+      "how": "drugbank_id"
+    },
+    "db00218": {
+      "page": "moxifloxacinum",
+      "how": "drugbank_id"
+    },
+    "db00222": {
+      "page": "glimepiridum",
+      "how": "drugbank_id"
+    },
+    "db00230": {
+      "page": "pregabalinum",
+      "how": "drugbank_id"
+    },
+    "db00234": {
+      "page": "reboxetinum",
+      "how": "drugbank_id"
+    },
+    "db00235": {
+      "page": "milrinonum",
+      "how": "drugbank_id"
+    },
+    "db00238": {
+      "page": "nevirapinum",
+      "how": "drugbank_id"
+    },
+    "db00242": {
+      "page": "cladribinum",
+      "how": "drugbank_id"
+    },
+    "db00243": {
+      "page": "ranolazinum",
+      "how": "drugbank_id"
+    },
+    "db00244": {
+      "page": "mesalazinum",
+      "how": "drugbank_id"
+    },
+    "db00248": {
+      "page": "cabergolinum",
+      "how": "drugbank_id"
+    },
+    "db00252": {
+      "page": "phenytoinum",
+      "how": "drugbank_id"
+    },
+    "db00254": {
+      "page": "doxycyclinum",
+      "how": "drugbank_id"
+    },
+    "db00257": {
+      "page": "clotrimazolum",
+      "how": "drugbank_id"
+    },
+    "db00261": {
+      "page": "anagrelidum",
+      "how": "drugbank_id"
+    },
+    "db00264": {
+      "page": "metoprololi_tartras",
+      "how": "drugbank_id"
+    },
+    "db00268": {
+      "page": "ropinirolum",
+      "how": "drugbank_id"
+    },
+    "db00273": {
+      "page": "topiramatum",
+      "how": "drugbank_id"
+    },
+    "db00275": {
+      "page": "olmesartanum_medoxomilum",
+      "how": "drugbank_id"
+    },
+    "db00281": {
+      "page": "lidocainum",
+      "how": "drugbank_id"
+    },
+    "db00283": {
+      "page": "clemastinum",
+      "how": "drugbank_id"
+    },
+    "db00287": {
+      "page": "travoprostum",
+      "how": "drugbank_id"
+    },
+    "db00289": {
+      "page": "atomoxetinum",
+      "how": "drugbank_id"
+    },
+    "db00290": {
+      "page": "bleomycinum",
+      "how": "drugbank_id"
+    },
+    "db00291": {
+      "page": "chlorambucilum",
+      "how": "drugbank_id"
+    },
+    "db00293": {
+      "page": "raltitrexedum",
+      "how": "drugbank_id"
+    },
+    "db00294": {
+      "page": "etonogestrelum",
+      "how": "drugbank_id"
+    },
+    "db00295": {
+      "page": "morphinum",
+      "how": "drugbank_id"
+    },
+    "db00296": {
+      "page": "ropivacainum",
+      "how": "drugbank_id"
+    },
+    "db00297": {
+      "page": "bupivacainum",
+      "how": "drugbank_id"
+    },
+    "db00299": {
+      "page": "penciclovirum",
+      "how": "drugbank_id"
     },
     "db00300": {
       "page": "tenofovir_disoproxil",
@@ -125,9 +503,11 @@
         "COTxGNN",
         "CaTxGNN",
         "DETxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "KrTxGNN",
+        "MyTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "SATxGNN",
@@ -135,6 +515,30 @@
         "UkTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00301": {
+      "page": "flucloxacillinum",
+      "how": "drugbank_id"
+    },
+    "db00302": {
+      "page": "acidum_tranexamicum",
+      "how": "drugbank_id"
+    },
+    "db00303": {
+      "page": "ertapenemum",
+      "how": "drugbank_id"
+    },
+    "db00304": {
+      "page": "desogestrelum",
+      "how": "drugbank_id"
+    },
+    "db00305": {
+      "page": "mitomycinum",
+      "how": "drugbank_id"
+    },
+    "db00309": {
+      "page": "vindesini_sulfas",
+      "how": "drugbank_id"
     },
     "db00310": {
       "page": "chlorthalidone",
@@ -150,13 +554,227 @@
         "UsTxGNN"
       ]
     },
+    "db00313": {
+      "page": "acidum_valproicum",
+      "how": "drugbank_id"
+    },
+    "db00315": {
+      "page": "zolmitriptanum",
+      "how": "drugbank_id"
+    },
+    "db00317": {
+      "page": "gefitinibum",
+      "how": "drugbank_id"
+    },
+    "db00318": {
+      "page": "codeini_phosphas_hemihydricus",
+      "how": "drugbank_id"
+    },
     "db00319": {
       "page": "piperacillin",
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "SgTxGNN"
       ]
+    },
+    "db00323": {
+      "page": "tolcaponum",
+      "how": "drugbank_id"
+    },
+    "db00324": {
+      "page": "fluorometholonum",
+      "how": "drugbank_id"
+    },
+    "db00327": {
+      "page": "hydromorphoni_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00328": {
+      "page": "indometacinum",
+      "how": "drugbank_id"
+    },
+    "db00330": {
+      "page": "ethambutoli_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00331": {
+      "page": "metforminum",
+      "how": "drugbank_id"
+    },
+    "db00333": {
+      "page": "methadoni_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00334": {
+      "page": "olanzapinum",
+      "how": "drugbank_id"
+    },
+    "db00335": {
+      "page": "atenololum",
+      "how": "drugbank_id"
+    },
+    "db00337": {
+      "page": "pimecrolimusum",
+      "how": "drugbank_id"
+    },
+    "db00338": {
+      "page": "omeprazolum",
+      "how": "drugbank_id"
+    },
+    "db00339": {
+      "page": "pyrazinamidum",
+      "how": "drugbank_id"
+    },
+    "db00341": {
+      "page": "cetirizini_dihydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00346": {
+      "page": "alfuzosini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00348": {
+      "page": "nitisinonum",
+      "how": "drugbank_id"
+    },
+    "db00349": {
+      "page": "clobazamum",
+      "how": "drugbank_id"
+    },
+    "db00350": {
+      "page": "minoxidilum",
+      "how": "drugbank_id"
+    },
+    "db00355": {
+      "page": "aztreonamum",
+      "how": "drugbank_id"
+    },
+    "db00359": {
+      "page": "sulfadiazinum_argenticum",
+      "how": "drugbank_id"
+    },
+    "db00360": {
+      "page": "sapropterini_dihydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00361": {
+      "page": "vinorelbinum",
+      "how": "drugbank_id"
+    },
+    "db00363": {
+      "page": "clozapinum",
+      "how": "drugbank_id"
+    },
+    "db00366": {
+      "page": "doxylaminum",
+      "how": "drugbank_id"
+    },
+    "db00367": {
+      "page": "levonorgestrelum",
+      "how": "drugbank_id"
+    },
+    "db00368": {
+      "page": "noradrenalinum",
+      "how": "drugbank_id"
+    },
+    "db00369": {
+      "page": "cidofovirum",
+      "how": "drugbank_id"
+    },
+    "db00370": {
+      "page": "mirtazapinum",
+      "how": "drugbank_id"
+    },
+    "db00374": {
+      "page": "treprostinilum",
+      "how": "drugbank_id"
+    },
+    "db00377": {
+      "page": "palonosetronum",
+      "how": "drugbank_id"
+    },
+    "db00381": {
+      "page": "amlodipinum",
+      "how": "drugbank_id"
+    },
+    "db00387": {
+      "page": "procyclidini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00388": {
+      "page": "phenylephrinum",
+      "how": "drugbank_id"
+    },
+    "db00389": {
+      "page": "carbimazolum",
+      "how": "drugbank_id"
+    },
+    "db00391": {
+      "page": "sulpiridum",
+      "how": "drugbank_id"
+    },
+    "db00393": {
+      "page": "nimodipinum",
+      "how": "drugbank_id"
+    },
+    "db00396": {
+      "page": "progesteronum",
+      "how": "drugbank_id"
+    },
+    "db00398": {
+      "page": "sorafenibum",
+      "how": "drugbank_id"
+    },
+    "db00404": {
+      "page": "alprazolamum",
+      "how": "drugbank_id"
+    },
+    "db00410": {
+      "page": "mupirocinum",
+      "how": "drugbank_id"
+    },
+    "db00413": {
+      "page": "pramipexolum",
+      "how": "drugbank_id"
+    },
+    "db00417": {
+      "page": "phenoxymethylpenicillinum_kalicum",
+      "how": "drugbank_id"
+    },
+    "db00419": {
+      "page": "miglustatum",
+      "how": "drugbank_id"
+    },
+    "db00421": {
+      "page": "spironolactonum",
+      "how": "drugbank_id"
+    },
+    "db00422": {
+      "page": "methylphenidati_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00423": {
+      "page": "methocarbamolum",
+      "how": "drugbank_id"
+    },
+    "db00425": {
+      "page": "zolpidemi_tartras",
+      "how": "drugbank_id"
+    },
+    "db00426": {
+      "page": "famciclovirum",
+      "how": "drugbank_id"
+    },
+    "db00437": {
+      "page": "allopurinolum",
+      "how": "drugbank_id"
+    },
+    "db00438": {
+      "page": "ceftazidimum",
+      "how": "drugbank_id"
     },
     "db00440": {
       "page": "trimethoprim",
@@ -178,6 +796,22 @@
         "ZaTxGNN"
       ]
     },
+    "db00441": {
+      "page": "gemcitabinum",
+      "how": "drugbank_id"
+    },
+    "db00442": {
+      "page": "entecavirum",
+      "how": "drugbank_id"
+    },
+    "db00443": {
+      "page": "betamethasonum",
+      "how": "drugbank_id"
+    },
+    "db00445": {
+      "page": "epirubicini_hydrochloridum",
+      "how": "drugbank_id"
+    },
     "db00446": {
       "page": "chloramphenicol",
       "sources": [
@@ -191,19 +825,110 @@
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00448": {
+      "page": "lansoprazolum",
+      "how": "drugbank_id"
+    },
+    "db00450": {
+      "page": "droperidolum",
+      "how": "drugbank_id"
+    },
+    "db00451": {
+      "page": "levothyroxinum_natricum_anhydricum",
+      "how": "drugbank_id"
+    },
+    "db00459": {
+      "page": "acitretinum",
+      "how": "drugbank_id"
+    },
+    "db00460": {
+      "page": "verteporfinum",
+      "how": "drugbank_id"
+    },
+    "db00465": {
+      "page": "ketorolacum_trometamolum",
+      "how": "drugbank_id"
+    },
+    "db00469": {
+      "page": "tenoxicamum",
+      "how": "drugbank_id"
+    },
+    "db00471": {
+      "page": "montelukastum",
+      "how": "drugbank_id"
+    },
+    "db00472": {
+      "page": "fluoxetinum",
+      "how": "drugbank_id"
     },
     "db00475": {
       "page": "chlordiazepoxide",
       "sources": [
+        "BrTxGNN",
         "CaTxGNN",
         "ESTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
         "SgTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db00476": {
+      "page": "duloxetinum",
+      "how": "drugbank_id"
+    },
+    "db00479": {
+      "page": "amikacinum",
+      "how": "drugbank_id"
+    },
+    "db00480": {
+      "page": "lenalidomidum",
+      "how": "drugbank_id"
+    },
+    "db00481": {
+      "page": "raloxifenum",
+      "how": "drugbank_id"
+    },
+    "db00482": {
+      "page": "celecoxibum",
+      "how": "drugbank_id"
+    },
+    "db00489": {
+      "page": "sotaloli_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00494": {
+      "page": "entacaponum",
+      "how": "drugbank_id"
+    },
+    "db00495": {
+      "page": "zidovudinum",
+      "how": "drugbank_id"
+    },
+    "db00502": {
+      "page": "haloperidolum",
+      "how": "drugbank_id"
+    },
+    "db00503": {
+      "page": "ritonavirum",
+      "how": "drugbank_id"
+    },
+    "db00512": {
+      "page": "vancomycinum",
+      "how": "drugbank_id"
+    },
+    "db00514": {
+      "page": "dextromethorphanum",
+      "how": "drugbank_id"
+    },
+    "db00518": {
+      "page": "albendazolum",
+      "how": "drugbank_id"
     },
     "db00519": {
       "page": "trandolapril",
@@ -220,13 +945,176 @@
         "ZaTxGNN"
       ]
     },
+    "db00520": {
+      "page": "caspofunginum",
+      "how": "drugbank_id"
+    },
+    "db00523": {
+      "page": "alitretinoinum",
+      "how": "drugbank_id"
+    },
+    "db00524": {
+      "page": "metolazonum",
+      "how": "drugbank_id"
+    },
+    "db00526": {
+      "page": "oxaliplatinum",
+      "how": "drugbank_id"
+    },
+    "db00529": {
+      "page": "foscarnetum_natricum_hexahydricum",
+      "how": "drugbank_id"
+    },
+    "db00531": {
+      "page": "cyclophosphamidum_anhydricum",
+      "how": "drugbank_id"
+    },
+    "db00537": {
+      "page": "ciprofloxacinum",
+      "how": "drugbank_id"
+    },
+    "db00540": {
+      "page": "nortriptylinum",
+      "how": "drugbank_id"
+    },
+    "db00541": {
+      "page": "vincristini_sulfas",
+      "how": "drugbank_id"
+    },
+    "db00544": {
+      "page": "fluorouracilum",
+      "how": "drugbank_id"
+    },
+    "db00545": {
+      "page": "pyridostigmini_bromidum",
+      "how": "drugbank_id"
+    },
+    "db00550": {
+      "page": "propylthiouracilum",
+      "how": "drugbank_id"
+    },
+    "db00554": {
+      "page": "piroxicamum",
+      "how": "drugbank_id"
+    },
+    "db00555": {
+      "page": "lamotriginum",
+      "how": "drugbank_id"
+    },
+    "db00557": {
+      "page": "hydroxyzini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00558": {
+      "page": "zanamivirum",
+      "how": "drugbank_id"
+    },
+    "db00559": {
+      "page": "bosentanum",
+      "how": "drugbank_id"
+    },
+    "db00563": {
+      "page": "methotrexatum",
+      "how": "drugbank_id"
+    },
+    "db00564": {
+      "page": "carbamazepinum",
+      "how": "drugbank_id"
+    },
     "db00565": {
       "page": "cisatracurium",
       "sources": [
+        "BrTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "SgTxGNN"
+        "MyTxGNN",
+        "SgTxGNN",
+        "UsTxGNN"
       ]
+    },
+    "db00570": {
+      "page": "vinblastini_sulfas",
+      "how": "drugbank_id"
+    },
+    "db00571": {
+      "page": "propranololi_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00572": {
+      "page": "atropini_sulfas",
+      "how": "drugbank_id"
+    },
+    "db00574": {
+      "page": "fenfluraminum",
+      "how": "drugbank_id"
+    },
+    "db00575": {
+      "page": "clonidini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00581": {
+      "page": "lactulosum_liquidum",
+      "how": "drugbank_id"
+    },
+    "db00583": {
+      "page": "levocarnitinum",
+      "how": "drugbank_id"
+    },
+    "db00586": {
+      "page": "diclofenacum_natricum",
+      "how": "drugbank_id"
+    },
+    "db00590": {
+      "page": "doxazosinum",
+      "how": "drugbank_id"
+    },
+    "db00591": {
+      "page": "fluocinoloni_acetonidum_neomycinum",
+      "how": "drugbank_id"
+    },
+    "db00593": {
+      "page": "ethosuximidum",
+      "how": "drugbank_id"
+    },
+    "db00598": {
+      "page": "labetaloli_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00599": {
+      "page": "thiopentalum",
+      "how": "drugbank_id"
+    },
+    "db00602": {
+      "page": "ivermectinum",
+      "how": "drugbank_id"
+    },
+    "db00603": {
+      "page": "medroxyprogesteroni_acetas",
+      "how": "drugbank_id"
+    },
+    "db00612": {
+      "page": "bisoprololi_fumaras",
+      "how": "drugbank_id"
+    },
+    "db00615": {
+      "page": "rifabutinum",
+      "how": "drugbank_id"
+    },
+    "db00619": {
+      "page": "imatinibum",
+      "how": "drugbank_id"
+    },
+    "db00620": {
+      "page": "triamcinolonum",
+      "how": "drugbank_id"
+    },
+    "db00622": {
+      "page": "nicardipini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00625": {
+      "page": "efavirenzum",
+      "how": "drugbank_id"
     },
     "db00626": {
       "page": "bacitracin",
@@ -237,6 +1125,146 @@
         "KrTxGNN",
         "UsTxGNN"
       ]
+    },
+    "db00633": {
+      "page": "dexmedetomidinum",
+      "how": "drugbank_id"
+    },
+    "db00635": {
+      "page": "prednisonum",
+      "how": "drugbank_id"
+    },
+    "db00640": {
+      "page": "adenosinum",
+      "how": "drugbank_id"
+    },
+    "db00641": {
+      "page": "simvastatinum",
+      "how": "drugbank_id"
+    },
+    "db00642": {
+      "page": "pemetrexedum",
+      "how": "drugbank_id"
+    },
+    "db00643": {
+      "page": "mebendazolum",
+      "how": "drugbank_id"
+    },
+    "db00646": {
+      "page": "nystatinum",
+      "how": "drugbank_id"
+    },
+    "db00654": {
+      "page": "latanoprostum",
+      "how": "drugbank_id"
+    },
+    "db00656": {
+      "page": "trazodonum",
+      "how": "drugbank_id"
+    },
+    "db00661": {
+      "page": "verapamili_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00668": {
+      "page": "adrenalinum",
+      "how": "drugbank_id"
+    },
+    "db00673": {
+      "page": "aprepitantum",
+      "how": "drugbank_id"
+    },
+    "db00674": {
+      "page": "galantaminum",
+      "how": "drugbank_id"
+    },
+    "db00675": {
+      "page": "tamoxifenum",
+      "how": "drugbank_id"
+    },
+    "db00678": {
+      "page": "losartanum_kalicum",
+      "how": "drugbank_id"
+    },
+    "db00683": {
+      "page": "midazolamum",
+      "how": "drugbank_id"
+    },
+    "db00684": {
+      "page": "tobramycinum",
+      "how": "drugbank_id"
+    },
+    "db00687": {
+      "page": "fludrocortisoni_acetas",
+      "how": "drugbank_id"
+    },
+    "db00693": {
+      "page": "fluoresceinum_natricum",
+      "how": "drugbank_id"
+    },
+    "db00694": {
+      "page": "daunorubicini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00697": {
+      "page": "tizanidinum",
+      "how": "drugbank_id"
+    },
+    "db00698": {
+      "page": "nitrofurantoinum",
+      "how": "drugbank_id"
+    },
+    "db00700": {
+      "page": "eplerenonum",
+      "how": "drugbank_id"
+    },
+    "db00706": {
+      "page": "tamsulosinum",
+      "how": "drugbank_id"
+    },
+    "db00709": {
+      "page": "lamivudinum",
+      "how": "drugbank_id"
+    },
+    "db00712": {
+      "page": "flurbiprofenum",
+      "how": "drugbank_id"
+    },
+    "db00714": {
+      "page": "apomorphini_hydrochloridum_hemihydricum",
+      "how": "drugbank_id"
+    },
+    "db00715": {
+      "page": "paroxetinum",
+      "how": "drugbank_id"
+    },
+    "db00721": {
+      "page": "procaini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00722": {
+      "page": "lisinoprilum",
+      "how": "drugbank_id"
+    },
+    "db00724": {
+      "page": "imiquimodum",
+      "how": "drugbank_id"
+    },
+    "db00728": {
+      "page": "rocuronii_bromidum",
+      "how": "drugbank_id"
+    },
+    "db00734": {
+      "page": "risperidonum",
+      "how": "drugbank_id"
+    },
+    "db00736": {
+      "page": "esomeprazolum",
+      "how": "drugbank_id"
+    },
+    "db00738": {
+      "page": "pentamidini_diisethionas",
+      "how": "drugbank_id"
     },
     "db00740": {
       "page": "riluzole",
@@ -256,6 +1284,66 @@
         "UsTxGNN"
       ]
     },
+    "db00741": {
+      "page": "hydrocortisonum",
+      "how": "drugbank_id"
+    },
+    "db00742": {
+      "page": "mannitolum",
+      "how": "drugbank_id"
+    },
+    "db00745": {
+      "page": "modafinilum",
+      "how": "drugbank_id"
+    },
+    "db00747": {
+      "page": "scopolamini_butylbromidum",
+      "how": "drugbank_id"
+    },
+    "db00749": {
+      "page": "etodolacum",
+      "how": "drugbank_id"
+    },
+    "db00750": {
+      "page": "prilocaini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00751": {
+      "page": "epinastini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00753": {
+      "page": "isofluranum",
+      "how": "drugbank_id"
+    },
+    "db00755": {
+      "page": "tretinoinum",
+      "how": "drugbank_id"
+    },
+    "db00758": {
+      "page": "clopidogrelum",
+      "how": "drugbank_id"
+    },
+    "db00759": {
+      "page": "tetracyclinum",
+      "how": "drugbank_id"
+    },
+    "db00760": {
+      "page": "meropenemum",
+      "how": "drugbank_id"
+    },
+    "db00761": {
+      "page": "kalii_chloridum",
+      "how": "drugbank_id"
+    },
+    "db00762": {
+      "page": "irinotecani_hydrochloridum_trihydricum",
+      "how": "drugbank_id"
+    },
+    "db00764": {
+      "page": "mometasonum",
+      "how": "drugbank_id"
+    },
     "db00766": {
       "page": "clavulanic_acid",
       "sources": [
@@ -265,13 +1353,224 @@
         "ZaTxGNN"
       ]
     },
+    "db00768": {
+      "page": "olopatadinum",
+      "how": "drugbank_id"
+    },
+    "db00770": {
+      "page": "alprostadilum",
+      "how": "drugbank_id"
+    },
+    "db00773": {
+      "page": "etoposidum",
+      "how": "drugbank_id"
+    },
+    "db00776": {
+      "page": "oxcarbazepinum",
+      "how": "drugbank_id"
+    },
     "db00781": {
       "page": "polymyxin_b",
       "sources": [
+        "BrTxGNN",
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00784": {
+      "page": "acidum_mefenamicum",
+      "how": "drugbank_id"
+    },
+    "db00787": {
+      "page": "aciclovirum",
+      "how": "drugbank_id"
+    },
+    "db00788": {
+      "page": "naproxenum",
+      "how": "drugbank_id"
+    },
+    "db00790": {
+      "page": "perindoprilum",
+      "how": "drugbank_id"
+    },
+    "db00794": {
+      "page": "primidonum",
+      "how": "drugbank_id"
+    },
+    "db00795": {
+      "page": "sulfasalazinum",
+      "how": "drugbank_id"
+    },
+    "db00802": {
+      "page": "alfentanilum",
+      "how": "drugbank_id"
+    },
+    "db00809": {
+      "page": "tropicamidum",
+      "how": "drugbank_id"
+    },
+    "db00810": {
+      "page": "biperideni_lactas",
+      "how": "drugbank_id"
+    },
+    "db00813": {
+      "page": "fentanylum",
+      "how": "drugbank_id"
+    },
+    "db00818": {
+      "page": "propofolum",
+      "how": "drugbank_id"
+    },
+    "db00819": {
+      "page": "acetazolamidum",
+      "how": "drugbank_id"
+    },
+    "db00820": {
+      "page": "tadalafilum",
+      "how": "drugbank_id"
+    },
+    "db00828": {
+      "page": "fosfomycinum",
+      "how": "drugbank_id"
+    },
+    "db00829": {
+      "page": "diazepamum",
+      "how": "drugbank_id"
+    },
+    "db00836": {
+      "page": "loperamidi_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00841": {
+      "page": "dobutaminum",
+      "how": "drugbank_id"
+    },
+    "db00842": {
+      "page": "oxazepamum",
+      "how": "drugbank_id"
+    },
+    "db00843": {
+      "page": "donepezilum",
+      "how": "drugbank_id"
+    },
+    "db00851": {
+      "page": "dacarbazinum",
+      "how": "drugbank_id"
+    },
+    "db00853": {
+      "page": "temozolomidum",
+      "how": "drugbank_id"
+    },
+    "db00860": {
+      "page": "prednisoloni_pivalas",
+      "how": "drugbank_id"
+    },
+    "db00864": {
+      "page": "tacrolimusum",
+      "how": "drugbank_id"
+    },
+    "db00869": {
+      "page": "dorzolamidum",
+      "how": "drugbank_id"
+    },
+    "db00871": {
+      "page": "terbutalini_sulfas",
+      "how": "drugbank_id"
+    },
+    "db00874": {
+      "page": "guaifenesinum",
+      "how": "drugbank_id"
+    },
+    "db00875": {
+      "page": "flupentixolum",
+      "how": "drugbank_id"
+    },
+    "db00877": {
+      "page": "sirolimusum",
+      "how": "drugbank_id"
+    },
+    "db00879": {
+      "page": "emtricitabinum",
+      "how": "drugbank_id"
+    },
+    "db00889": {
+      "page": "granisetronum",
+      "how": "drugbank_id"
+    },
+    "db00905": {
+      "page": "bimatoprostum",
+      "how": "drugbank_id"
+    },
+    "db00909": {
+      "page": "zonisamidum",
+      "how": "drugbank_id"
+    },
+    "db00915": {
+      "page": "amantadini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00916": {
+      "page": "metronidazolum",
+      "how": "drugbank_id"
+    },
+    "db00918": {
+      "page": "almotriptanum",
+      "how": "drugbank_id"
+    },
+    "db00921": {
+      "page": "buprenorphinum",
+      "how": "drugbank_id"
+    },
+    "db00929": {
+      "page": "misoprostolum",
+      "how": "drugbank_id"
+    },
+    "db00935": {
+      "page": "oxymetazolini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00936": {
+      "page": "acidum_salicylicum",
+      "how": "drugbank_id"
+    },
+    "db00938": {
+      "page": "salmeterolum",
+      "how": "drugbank_id"
+    },
+    "db00945": {
+      "page": "acidum_acetylsalicylicum",
+      "how": "drugbank_id"
+    },
+    "db00946": {
+      "page": "phenprocoumonum",
+      "how": "drugbank_id"
+    },
+    "db00947": {
+      "page": "fulvestrantum",
+      "how": "drugbank_id"
+    },
+    "db00949": {
+      "page": "felbamatum",
+      "how": "drugbank_id"
+    },
+    "db00950": {
+      "page": "fexofenadini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00951": {
+      "page": "isoniazidum",
+      "how": "drugbank_id"
+    },
+    "db00952": {
+      "page": "naratriptanum",
+      "how": "drugbank_id"
+    },
+    "db00953": {
+      "page": "rizatriptanum",
+      "how": "drugbank_id"
     },
     "db00957": {
       "page": "norgestimate",
@@ -279,6 +1578,34 @@
         "CaTxGNN",
         "FRTxGNN"
       ]
+    },
+    "db00958": {
+      "page": "carboplatinum",
+      "how": "drugbank_id"
+    },
+    "db00959": {
+      "page": "methylprednisolonum",
+      "how": "drugbank_id"
+    },
+    "db00961": {
+      "page": "mepivacaini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00963": {
+      "page": "bromfenacum",
+      "how": "drugbank_id"
+    },
+    "db00966": {
+      "page": "telmisartanum",
+      "how": "drugbank_id"
+    },
+    "db00967": {
+      "page": "desloratadinum",
+      "how": "drugbank_id"
+    },
+    "db00973": {
+      "page": "ezetimibum",
+      "how": "drugbank_id"
     },
     "db00977": {
       "page": "ethinylestradiol",
@@ -289,8 +1616,61 @@
         "ESTxGNN",
         "FITxGNN",
         "NOTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00979": {
+      "page": "cyclopentolati_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db00982": {
+      "page": "isotretinoinum",
+      "how": "drugbank_id"
+    },
+    "db00983": {
+      "page": "formoteroli_fumaras_dihydricus",
+      "how": "drugbank_id"
+    },
+    "db00985": {
+      "page": "dimenhydrinatum",
+      "how": "drugbank_id"
+    },
+    "db00987": {
+      "page": "cytarabinum",
+      "how": "drugbank_id"
+    },
+    "db00989": {
+      "page": "rivastigminum",
+      "how": "drugbank_id"
+    },
+    "db00990": {
+      "page": "exemestanum",
+      "how": "drugbank_id"
+    },
+    "db00993": {
+      "page": "azathioprinum",
+      "how": "drugbank_id"
+    },
+    "db00997": {
+      "page": "doxorubicini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db01001": {
+      "page": "salbutamolum",
+      "how": "drugbank_id"
+    },
+    "db01006": {
+      "page": "letrozolum",
+      "how": "drugbank_id"
+    },
+    "db01009": {
+      "page": "ketoprofenum",
+      "how": "drugbank_id"
+    },
+    "db01011": {
+      "page": "metyraponum",
+      "how": "drugbank_id"
     },
     "db01015": {
       "page": "sulfamethoxazole",
@@ -305,6 +1685,114 @@
         "SETxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db01017": {
+      "page": "minocyclinum",
+      "how": "drugbank_id"
+    },
+    "db01018": {
+      "page": "guanfacinum",
+      "how": "drugbank_id"
+    },
+    "db01023": {
+      "page": "felodipinum",
+      "how": "drugbank_id"
+    },
+    "db01024": {
+      "page": "acidum_mycophenolicum",
+      "how": "drugbank_id"
+    },
+    "db01026": {
+      "page": "ketoconazolum",
+      "how": "drugbank_id"
+    },
+    "db01029": {
+      "page": "irbesartanum",
+      "how": "drugbank_id"
+    },
+    "db01030": {
+      "page": "topotecanum",
+      "how": "drugbank_id"
+    },
+    "db01032": {
+      "page": "probenecidum",
+      "how": "drugbank_id"
+    },
+    "db01033": {
+      "page": "mercaptopurinum_monohydricum",
+      "how": "drugbank_id"
+    },
+    "db01039": {
+      "page": "fenofibratum",
+      "how": "drugbank_id"
+    },
+    "db01042": {
+      "page": "melphalanum",
+      "how": "drugbank_id"
+    },
+    "db01043": {
+      "page": "memantinum",
+      "how": "drugbank_id"
+    },
+    "db01045": {
+      "page": "rifampicinum",
+      "how": "drugbank_id"
+    },
+    "db01047": {
+      "page": "fluocinonidum",
+      "how": "drugbank_id"
+    },
+    "db01048": {
+      "page": "abacavirum",
+      "how": "drugbank_id"
+    },
+    "db01050": {
+      "page": "ibuprofenum",
+      "how": "drugbank_id"
+    },
+    "db01053": {
+      "page": "benzylpenicillinum",
+      "how": "drugbank_id"
+    },
+    "db01059": {
+      "page": "norfloxacinum",
+      "how": "drugbank_id"
+    },
+    "db01060": {
+      "page": "amoxicillinum_anhydricum",
+      "how": "drugbank_id"
+    },
+    "db01062": {
+      "page": "oxybutyninum",
+      "how": "drugbank_id"
+    },
+    "db01064": {
+      "page": "isoprenalini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db01068": {
+      "page": "clonazepamum",
+      "how": "drugbank_id"
+    },
+    "db01072": {
+      "page": "atazanavirum",
+      "how": "drugbank_id"
+    },
+    "db01073": {
+      "page": "fludarabini_phosphas",
+      "how": "drugbank_id"
+    },
+    "db01075": {
+      "page": "diphenhydramini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db01076": {
+      "page": "atorvastatinum",
+      "how": "drugbank_id"
+    },
+    "db01083": {
+      "page": "orlistatum",
+      "how": "drugbank_id"
     },
     "db01086": {
       "page": "benzocaine",
@@ -322,6 +1810,198 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db01088": {
+      "page": "iloprostum",
+      "how": "drugbank_id"
+    },
+    "db01095": {
+      "page": "fluvastatinum",
+      "how": "drugbank_id"
+    },
+    "db01097": {
+      "page": "leflunomidum",
+      "how": "drugbank_id"
+    },
+    "db01098": {
+      "page": "rosuvastatinum",
+      "how": "drugbank_id"
+    },
+    "db01101": {
+      "page": "capecitabinum",
+      "how": "drugbank_id"
+    },
+    "db01104": {
+      "page": "sertralinum",
+      "how": "drugbank_id"
+    },
+    "db01106": {
+      "page": "levocabastinum",
+      "how": "drugbank_id"
+    },
+    "db01109": {
+      "page": "heparinum_natricum",
+      "how": "drugbank_id"
+    },
+    "db01110": {
+      "page": "miconazoli_nitras",
+      "how": "drugbank_id"
+    },
+    "db01112": {
+      "page": "cefuroximum",
+      "how": "drugbank_id"
+    },
+    "db01118": {
+      "page": "amiodaroni_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db01119": {
+      "page": "diazoxidum",
+      "how": "drugbank_id"
+    },
+    "db01126": {
+      "page": "dutasteridum",
+      "how": "drugbank_id"
+    },
+    "db01127": {
+      "page": "econazoli_nitras",
+      "how": "drugbank_id"
+    },
+    "db01128": {
+      "page": "bicalutamidum",
+      "how": "drugbank_id"
+    },
+    "db01130": {
+      "page": "prednicarbatum",
+      "how": "drugbank_id"
+    },
+    "db01132": {
+      "page": "pioglitazonum",
+      "how": "drugbank_id"
+    },
+    "db01136": {
+      "page": "carvedilolum",
+      "how": "drugbank_id"
+    },
+    "db01137": {
+      "page": "levofloxacinum",
+      "how": "drugbank_id"
+    },
+    "db01141": {
+      "page": "micafunginum",
+      "how": "drugbank_id"
+    },
+    "db01148": {
+      "page": "flavoxati_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db01156": {
+      "page": "bupropioni_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db01161": {
+      "page": "chloroprocainum",
+      "how": "drugbank_id"
+    },
+    "db01162": {
+      "page": "terazosinum",
+      "how": "drugbank_id"
+    },
+    "db01165": {
+      "page": "ofloxacinum",
+      "how": "drugbank_id"
+    },
+    "db01167": {
+      "page": "itraconazolum",
+      "how": "drugbank_id"
+    },
+    "db01168": {
+      "page": "procarbazinum",
+      "how": "drugbank_id"
+    },
+    "db01171": {
+      "page": "moclobemidum",
+      "how": "drugbank_id"
+    },
+    "db01174": {
+      "page": "phenobarbitalum",
+      "how": "drugbank_id"
+    },
+    "db01181": {
+      "page": "ifosfamidum",
+      "how": "drugbank_id"
+    },
+    "db01184": {
+      "page": "domperidonum",
+      "how": "drugbank_id"
+    },
+    "db01190": {
+      "page": "clindamycinum",
+      "how": "drugbank_id"
+    },
+    "db01195": {
+      "page": "flecainidi_acetas",
+      "how": "drugbank_id"
+    },
+    "db01200": {
+      "page": "bromocriptinum",
+      "how": "drugbank_id"
+    },
+    "db01202": {
+      "page": "levetiracetamum",
+      "how": "drugbank_id"
+    },
+    "db01211": {
+      "page": "clarithromycinum",
+      "how": "drugbank_id"
+    },
+    "db01212": {
+      "page": "ceftriaxonum",
+      "how": "drugbank_id"
+    },
+    "db01216": {
+      "page": "finasteridum",
+      "how": "drugbank_id"
+    },
+    "db01217": {
+      "page": "anastrozolum",
+      "how": "drugbank_id"
+    },
+    "db01219": {
+      "page": "dantrolenum_natricum_hemiheptahydricum",
+      "how": "drugbank_id"
+    },
+    "db01220": {
+      "page": "rifaximinum",
+      "how": "drugbank_id"
+    },
+    "db01221": {
+      "page": "ketaminum",
+      "how": "drugbank_id"
+    },
+    "db01222": {
+      "page": "budesonidum",
+      "how": "drugbank_id"
+    },
+    "db01224": {
+      "page": "quetiapinum",
+      "how": "drugbank_id"
+    },
+    "db01225": {
+      "page": "enoxaparinum_natricum",
+      "how": "drugbank_id"
+    },
+    "db01229": {
+      "page": "paclitaxelum",
+      "how": "drugbank_id"
+    },
+    "db01233": {
+      "page": "metoclopramidum",
+      "how": "drugbank_id"
+    },
+    "db01234": {
+      "page": "dexamethasonum",
+      "how": "drugbank_id"
     },
     "db01235": {
       "page": "levodopa",
@@ -342,6 +2022,74 @@
         "ZaTxGNN"
       ]
     },
+    "db01236": {
+      "page": "sevofluranum",
+      "how": "drugbank_id"
+    },
+    "db01238": {
+      "page": "aripiprazolum",
+      "how": "drugbank_id"
+    },
+    "db01239": {
+      "page": "chlorprothixeni_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db01242": {
+      "page": "clomipramini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db01248": {
+      "page": "docetaxelum",
+      "how": "drugbank_id"
+    },
+    "db01254": {
+      "page": "dasatinibum",
+      "how": "drugbank_id"
+    },
+    "db01255": {
+      "page": "lisdexamfetamini_dimesilas",
+      "how": "drugbank_id"
+    },
+    "db01257": {
+      "page": "eculizumabum",
+      "how": "drugbank_id"
+    },
+    "db01259": {
+      "page": "lapatinibum",
+      "how": "drugbank_id"
+    },
+    "db01262": {
+      "page": "decitabinum",
+      "how": "drugbank_id"
+    },
+    "db01263": {
+      "page": "posaconazolum",
+      "how": "drugbank_id"
+    },
+    "db01264": {
+      "page": "darunavirum",
+      "how": "drugbank_id"
+    },
+    "db01265": {
+      "page": "telbivudinum",
+      "how": "drugbank_id"
+    },
+    "db01267": {
+      "page": "paliperidonum",
+      "how": "drugbank_id"
+    },
+    "db01268": {
+      "page": "sunitinibum",
+      "how": "drugbank_id"
+    },
+    "db01269": {
+      "page": "panitumumabum",
+      "how": "drugbank_id"
+    },
+    "db01270": {
+      "page": "ranibizumabum",
+      "how": "drugbank_id"
+    },
     "db01272": {
       "page": "alglucosidase_alfa",
       "sources": [
@@ -358,10 +2106,31 @@
         "UsTxGNN"
       ]
     },
+    "db01273": {
+      "page": "vareniclinum",
+      "how": "drugbank_id"
+    },
+    "db01280": {
+      "page": "nelarabinum",
+      "how": "drugbank_id"
+    },
+    "db01281": {
+      "page": "abataceptum",
+      "how": "drugbank_id"
+    },
+    "db01282": {
+      "page": "carbetocinum",
+      "how": "drugbank_id"
+    },
+    "db01306": {
+      "page": "insulinum_aspartum",
+      "how": "drugbank_id"
+    },
     "db01307": {
       "page": "insulin_detemir",
       "sources": [
         "AuTxGNN",
+        "BrTxGNN",
         "CaTxGNN",
         "DETxGNN",
         "DkTxGNN",
@@ -383,6 +2152,7 @@
       "sources": [
         "ARTxGNN",
         "AuTxGNN",
+        "BrTxGNN",
         "CaTxGNN",
         "DETxGNN",
         "ESTxGNN",
@@ -399,11 +2169,32 @@
         "ZaTxGNN"
       ]
     },
+    "db01327": {
+      "page": "cefazolinum",
+      "how": "drugbank_id"
+    },
+    "db01340": {
+      "page": "cilazaprilum_anhydricum",
+      "how": "drugbank_id"
+    },
+    "db01364": {
+      "page": "ephedrini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db01367": {
+      "page": "rasagilinum",
+      "how": "drugbank_id"
+    },
+    "db01394": {
+      "page": "colchicinum",
+      "how": "drugbank_id"
+    },
     "db01409": {
       "page": "tiotropium",
       "sources": [
         "ARTxGNN",
         "AuTxGNN",
+        "BrTxGNN",
         "CaTxGNN",
         "FRTxGNN",
         "HkTxGNN",
@@ -415,6 +2206,46 @@
         "UkTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db01410": {
+      "page": "ciclesonidum",
+      "how": "drugbank_id"
+    },
+    "db01416": {
+      "page": "cefpodoximum",
+      "how": "drugbank_id"
+    },
+    "db01418": {
+      "page": "acenocoumarolum",
+      "how": "drugbank_id"
+    },
+    "db01421": {
+      "page": "paromomycinum",
+      "how": "drugbank_id"
+    },
+    "db01544": {
+      "page": "flunitrazepamum",
+      "how": "drugbank_id"
+    },
+    "db01551": {
+      "page": "dihydrocodeini_thiocyanas",
+      "how": "drugbank_id"
+    },
+    "db01558": {
+      "page": "bromazepamum",
+      "how": "drugbank_id"
+    },
+    "db01586": {
+      "page": "acidum_ursodeoxycholicum",
+      "how": "drugbank_id"
+    },
+    "db01590": {
+      "page": "everolimusum",
+      "how": "drugbank_id"
+    },
+    "db01595": {
+      "page": "nitrazepamum",
+      "how": "drugbank_id"
     },
     "db01601": {
       "page": "lopinavir",
@@ -432,28 +2263,54 @@
     "db01606": {
       "page": "tazobactam",
       "sources": [
+        "BrTxGNN",
         "COTxGNN",
         "CaTxGNN",
         "DETxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
+        "MyTxGNN",
         "NOTxGNN",
+        "SgTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db01609": {
+      "page": "deferasiroxum",
+      "how": "drugbank_id"
+    },
+    "db01620": {
+      "page": "pheniramine",
+      "how": "drugbank_id"
+    },
+    "db01624": {
+      "page": "zuclopenthixoli_decanoas",
+      "how": "drugbank_id"
+    },
+    "db01628": {
+      "page": "etoricoxibum",
+      "how": "drugbank_id"
     },
     "db01638": {
       "page": "sorbitol",
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
         "NlTxGNN"
       ]
+    },
+    "db01708": {
+      "page": "prasteronum",
+      "how": "drugbank_id"
     },
     "db01744": {
       "page": "camphor",
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
         "MyTxGNN",
         "UkTxGNN"
       ]
@@ -463,15 +2320,20 @@
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "ZaTxGNN"
       ]
     },
     "db02300": {
       "page": "calcipotriol",
       "sources": [
+        "BrTxGNN",
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NlTxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -485,6 +2347,14 @@
         "DkTxGNN",
         "HkTxGNN"
       ]
+    },
+    "db02638": {
+      "page": "terlipressinum",
+      "how": "drugbank_id"
+    },
+    "db02703": {
+      "page": "acidum_fusidicum_anhydricum",
+      "how": "drugbank_id"
     },
     "db03255": {
       "page": "phenol",
@@ -505,6 +2375,22 @@
         "UsTxGNN"
       ]
     },
+    "db04272": {
+      "page": "acidum_citricum_d200",
+      "how": "drugbank_id"
+    },
+    "db04339": {
+      "page": "carbocisteinum",
+      "how": "drugbank_id"
+    },
+    "db04398": {
+      "page": "acidum_lacticum",
+      "how": "drugbank_id"
+    },
+    "db04573": {
+      "page": "estriolum",
+      "how": "drugbank_id"
+    },
     "db04703": {
       "page": "hesperidin",
       "sources": [
@@ -523,6 +2409,90 @@
         "ZaTxGNN"
       ]
     },
+    "db04817": {
+      "page": "metamizole",
+      "how": "drugbank_id"
+    },
+    "db04835": {
+      "page": "maravirocum",
+      "how": "drugbank_id"
+    },
+    "db04839": {
+      "page": "cyproteroni_acetas",
+      "how": "drugbank_id"
+    },
+    "db04844": {
+      "page": "tetrabenazinum",
+      "how": "drugbank_id"
+    },
+    "db04854": {
+      "page": "febuxostatum",
+      "how": "drugbank_id"
+    },
+    "db04855": {
+      "page": "dronedaronum",
+      "how": "drugbank_id"
+    },
+    "db04861": {
+      "page": "nebivololum",
+      "how": "drugbank_id"
+    },
+    "db04868": {
+      "page": "nilotinibum",
+      "how": "drugbank_id"
+    },
+    "db04876": {
+      "page": "vildagliptinum",
+      "how": "drugbank_id"
+    },
+    "db04884": {
+      "page": "dapoxetinum",
+      "how": "drugbank_id"
+    },
+    "db04911": {
+      "page": "oritavancinum",
+      "how": "drugbank_id"
+    },
+    "db04932": {
+      "page": "defibrotidum",
+      "how": "drugbank_id"
+    },
+    "db04951": {
+      "page": "pirfenidonum",
+      "how": "drugbank_id"
+    },
+    "db05039": {
+      "page": "indacaterolum",
+      "how": "drugbank_id"
+    },
+    "db05084": {
+      "page": "abaloparatidum",
+      "how": "drugbank_id"
+    },
+    "db05109": {
+      "page": "trabectedinum",
+      "how": "drugbank_id"
+    },
+    "db05239": {
+      "page": "cobimetinibum",
+      "how": "drugbank_id"
+    },
+    "db05259": {
+      "page": "glatiramerum",
+      "how": "drugbank_id"
+    },
+    "db05271": {
+      "page": "rotigotinum",
+      "how": "drugbank_id"
+    },
+    "db05294": {
+      "page": "vandetanibum",
+      "how": "drugbank_id"
+    },
+    "db05332": {
+      "page": "romiplostimum",
+      "how": "drugbank_id"
+    },
     "db05351": {
       "page": "dexlansoprazole",
       "sources": [
@@ -535,18 +2505,192 @@
         "UsTxGNN"
       ]
     },
+    "db05541": {
+      "page": "brivaracetamum",
+      "how": "drugbank_id"
+    },
+    "db05578": {
+      "page": "ramucirumabum",
+      "how": "drugbank_id"
+    },
+    "db05679": {
+      "page": "ustekinumabum",
+      "how": "drugbank_id"
+    },
+    "db06081": {
+      "page": "caplacizumabum",
+      "how": "drugbank_id"
+    },
+    "db06148": {
+      "page": "mianserini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db06151": {
+      "page": "acetylcysteinum",
+      "how": "drugbank_id"
+    },
+    "db06168": {
+      "page": "canakinumabum",
+      "how": "drugbank_id"
+    },
+    "db06186": {
+      "page": "ipilimumabum",
+      "how": "drugbank_id"
+    },
+    "db06196": {
+      "page": "icatibantum",
+      "how": "drugbank_id"
+    },
+    "db06201": {
+      "page": "rufinamidum",
+      "how": "drugbank_id"
+    },
+    "db06204": {
+      "page": "tapentadolum",
+      "how": "drugbank_id"
+    },
+    "db06207": {
+      "page": "silodosinum",
+      "how": "drugbank_id"
+    },
+    "db06209": {
+      "page": "prasugrelum",
+      "how": "drugbank_id"
+    },
+    "db06210": {
+      "page": "eltrombopagum",
+      "how": "drugbank_id"
+    },
+    "db06212": {
+      "page": "tolvaptanum",
+      "how": "drugbank_id"
+    },
+    "db06213": {
+      "page": "regadenosonum",
+      "how": "drugbank_id"
+    },
+    "db06216": {
+      "page": "asenapinum",
+      "how": "drugbank_id"
+    },
+    "db06217": {
+      "page": "vernakalantum",
+      "how": "drugbank_id"
+    },
+    "db06218": {
+      "page": "lacosamidum",
+      "how": "drugbank_id"
+    },
+    "db06228": {
+      "page": "rivaroxabanum",
+      "how": "drugbank_id"
+    },
+    "db06243": {
+      "page": "eflornithinum",
+      "how": "drugbank_id"
+    },
     "db06261": {
       "page": "hexaminolevulinate",
       "sources": [
-        "CaTxGNN"
+        "CaTxGNN",
+        "ESTxGNN"
       ]
+    },
+    "db06264": {
+      "page": "tolperisoni_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db06273": {
+      "page": "tocilizumabum",
+      "how": "drugbank_id"
+    },
+    "db06282": {
+      "page": "levocetirizini_dihydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db06283": {
+      "page": "ziconotidum",
+      "how": "drugbank_id"
+    },
+    "db06285": {
+      "page": "teriparatidum_adnr",
+      "how": "drugbank_id"
+    },
+    "db06343": {
+      "page": "teprotumumabum",
+      "how": "drugbank_id"
+    },
+    "db06366": {
+      "page": "pertuzumabum",
+      "how": "drugbank_id"
+    },
+    "db06403": {
+      "page": "ambrisentanum",
+      "how": "drugbank_id"
+    },
+    "db06414": {
+      "page": "etravirinum",
+      "how": "drugbank_id"
+    },
+    "db06480": {
+      "page": "prucalopridum",
+      "how": "drugbank_id"
+    },
+    "db06589": {
+      "page": "pazopanibum",
+      "how": "drugbank_id"
+    },
+    "db06594": {
+      "page": "agomelatinum",
+      "how": "drugbank_id"
+    },
+    "db06602": {
+      "page": "reslizumabum",
+      "how": "drugbank_id"
+    },
+    "db06603": {
+      "page": "panobinostatum",
+      "how": "drugbank_id"
+    },
+    "db06605": {
+      "page": "apixabanum",
+      "how": "drugbank_id"
+    },
+    "db06612": {
+      "page": "mepolizumabum",
+      "how": "drugbank_id"
+    },
+    "db06626": {
+      "page": "axitinibum",
+      "how": "drugbank_id"
     },
     "db06636": {
       "page": "isavuconazonium",
       "sources": [
+        "MyTxGNN",
         "SATxGNN",
         "UsTxGNN"
       ]
+    },
+    "db06643": {
+      "page": "denosumabum",
+      "how": "drugbank_id"
+    },
+    "db06650": {
+      "page": "ofatumumabum",
+      "how": "drugbank_id"
+    },
+    "db06654": {
+      "page": "safinamidum",
+      "how": "drugbank_id"
+    },
+    "db06674": {
+      "page": "golimumabum",
+      "how": "drugbank_id"
+    },
+    "db06694": {
+      "page": "xylometazolini_hydrochloridum",
+      "how": "drugbank_id"
     },
     "db06697": {
       "page": "artemether",
@@ -555,12 +2699,92 @@
         "ZaTxGNN"
       ]
     },
+    "db06699": {
+      "page": "degarelixum",
+      "how": "drugbank_id"
+    },
+    "db06700": {
+      "page": "desvenlafaxinum",
+      "how": "drugbank_id"
+    },
+    "db06701": {
+      "page": "dexmethylphenidatum",
+      "how": "drugbank_id"
+    },
+    "db06704": {
+      "page": "iobenguanum",
+      "how": "drugbank_id"
+    },
     "db06713": {
       "page": "norelgestromin",
       "sources": [
         "CaTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db06717": {
+      "page": "fosaprepitantum",
+      "how": "drugbank_id"
+    },
+    "db06742": {
+      "page": "ambroxoli_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db06754": {
+      "page": "danaparoidum_natricum",
+      "how": "drugbank_id"
+    },
+    "db06764": {
+      "page": "tetryzolini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db06769": {
+      "page": "bendamustinum",
+      "how": "drugbank_id"
+    },
+    "db06772": {
+      "page": "cabazitaxelum",
+      "how": "drugbank_id"
+    },
+    "db06777": {
+      "page": "acidum_chenodeoxycholicum",
+      "how": "drugbank_id"
+    },
+    "db06779": {
+      "page": "dalteparinum_natricum",
+      "how": "drugbank_id"
+    },
+    "db06785": {
+      "page": "ganirelixum",
+      "how": "drugbank_id"
+    },
+    "db06791": {
+      "page": "lanreotidum",
+      "how": "drugbank_id"
+    },
+    "db06799": {
+      "page": "methenaminum",
+      "how": "drugbank_id"
+    },
+    "db06802": {
+      "page": "nepafenacum",
+      "how": "drugbank_id"
+    },
+    "db06809": {
+      "page": "plerixaforum",
+      "how": "drugbank_id"
+    },
+    "db06813": {
+      "page": "pralatrexatum",
+      "how": "drugbank_id"
+    },
+    "db06817": {
+      "page": "raltegravirum",
+      "how": "drugbank_id"
+    },
+    "db06825": {
+      "page": "triptorelinum",
+      "how": "drugbank_id"
     },
     "db08329": {
       "page": "sulthiame",
@@ -574,6 +2798,38 @@
         "HkTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db08815": {
+      "page": "lurasidonum",
+      "how": "drugbank_id"
+    },
+    "db08816": {
+      "page": "ticagrelorum",
+      "how": "drugbank_id"
+    },
+    "db08818": {
+      "page": "acidum_hyaluronicum",
+      "how": "drugbank_id"
+    },
+    "db08826": {
+      "page": "deferipronum",
+      "how": "drugbank_id"
+    },
+    "db08828": {
+      "page": "vismodegibum",
+      "how": "drugbank_id"
+    },
+    "db08860": {
+      "page": "pitavastatinum",
+      "how": "drugbank_id"
+    },
+    "db08864": {
+      "page": "rilpivirinum",
+      "how": "drugbank_id"
+    },
+    "db08865": {
+      "page": "crizotinibum",
+      "how": "drugbank_id"
     },
     "db08870": {
       "page": "brentuximab_vedotin",
@@ -593,6 +2849,54 @@
         "UsTxGNN"
       ]
     },
+    "db08871": {
+      "page": "eribulini_mesilas",
+      "how": "drugbank_id"
+    },
+    "db08874": {
+      "page": "fidaxomicinum",
+      "how": "drugbank_id"
+    },
+    "db08875": {
+      "page": "cabozantinibum",
+      "how": "drugbank_id"
+    },
+    "db08877": {
+      "page": "ruxolitinibum",
+      "how": "drugbank_id"
+    },
+    "db08879": {
+      "page": "belimumabum",
+      "how": "drugbank_id"
+    },
+    "db08883": {
+      "page": "perampanelum",
+      "how": "drugbank_id"
+    },
+    "db08885": {
+      "page": "afliberceptum",
+      "how": "drugbank_id"
+    },
+    "db08889": {
+      "page": "carfilzomibum",
+      "how": "drugbank_id"
+    },
+    "db08890": {
+      "page": "linaclotidum",
+      "how": "drugbank_id"
+    },
+    "db08896": {
+      "page": "regorafenibum",
+      "how": "drugbank_id"
+    },
+    "db08899": {
+      "page": "enzalutamidum",
+      "how": "drugbank_id"
+    },
+    "db08901": {
+      "page": "ponatinibum",
+      "how": "drugbank_id"
+    },
     "db08904": {
       "page": "certolizumab_pegol",
       "sources": [
@@ -609,13 +2913,56 @@
         "UsTxGNN"
       ]
     },
+    "db08911": {
+      "page": "trametinibum",
+      "how": "drugbank_id"
+    },
+    "db08930": {
+      "page": "dolutegravirum",
+      "how": "drugbank_id"
+    },
+    "db08934": {
+      "page": "sofosbuvirum",
+      "how": "drugbank_id"
+    },
+    "db08958": {
+      "page": "hexetidinum",
+      "how": "drugbank_id"
+    },
+    "db08984": {
+      "page": "etofenamatum",
+      "how": "drugbank_id"
+    },
+    "db08995": {
+      "page": "diosminum",
+      "how": "drugbank_id"
+    },
+    "db09026": {
+      "page": "aliskirenum",
+      "how": "drugbank_id"
+    },
+    "db09036": {
+      "page": "siltuximabum",
+      "how": "drugbank_id"
+    },
+    "db09037": {
+      "page": "pembrolizumabum",
+      "how": "drugbank_id"
+    },
+    "db09038": {
+      "page": "empagliflozinum",
+      "how": "drugbank_id"
+    },
     "db09050": {
       "page": "ceftolozane",
       "sources": [
         "CaTxGNN",
         "DETxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
+        "KrTxGNN",
+        "MyTxGNN",
         "NOTxGNN"
       ]
     },
@@ -628,15 +2975,33 @@
         "UsTxGNN"
       ]
     },
+    "db09054": {
+      "page": "idelalisibum",
+      "how": "drugbank_id"
+    },
+    "db09056": {
+      "page": "amorolfinum",
+      "how": "drugbank_id"
+    },
+    "db09059": {
+      "page": "atosibanum",
+      "how": "drugbank_id"
+    },
     "db09060": {
       "page": "avibactam",
       "sources": [
+        "BrTxGNN",
         "DETxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "MyTxGNN",
         "NOTxGNN"
       ]
+    },
+    "db09063": {
+      "page": "ceritinibum",
+      "how": "drugbank_id"
     },
     "db09065": {
       "page": "cobicistat",
@@ -652,6 +3017,30 @@
         "NOTxGNN"
       ]
     },
+    "db09068": {
+      "page": "vortioxetinum",
+      "how": "drugbank_id"
+    },
+    "db09073": {
+      "page": "palbociclibum",
+      "how": "drugbank_id"
+    },
+    "db09077": {
+      "page": "dinutuximabum_beta",
+      "how": "drugbank_id"
+    },
+    "db09078": {
+      "page": "lenvatinibum",
+      "how": "drugbank_id"
+    },
+    "db09079": {
+      "page": "nintedanibum",
+      "how": "drugbank_id"
+    },
+    "db09081": {
+      "page": "idebenonum",
+      "how": "drugbank_id"
+    },
     "db09082": {
       "page": "vilanterol",
       "sources": [
@@ -665,6 +3054,22 @@
         "SgTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db09083": {
+      "page": "ivabradinum",
+      "how": "drugbank_id"
+    },
+    "db09084": {
+      "page": "benzydamini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db09085": {
+      "page": "tetracaini_hydrochloridum",
+      "how": "drugbank_id"
+    },
+    "db09089": {
+      "page": "trimebutini_maleas",
+      "how": "drugbank_id"
     },
     "db09096": {
       "page": "benzoyl_peroxide",
@@ -688,6 +3093,10 @@
         "FITxGNN",
         "NOTxGNN"
       ]
+    },
+    "db09104": {
+      "page": "magnesii_hydroxidum",
+      "how": "drugbank_id"
     },
     "db09105": {
       "page": "asfotase_alfa",
@@ -716,6 +3125,14 @@
         "NOTxGNN"
       ]
     },
+    "db09123": {
+      "page": "dienogestum",
+      "how": "drugbank_id"
+    },
+    "db09143": {
+      "page": "sonidegibum",
+      "how": "drugbank_id"
+    },
     "db09152": {
       "page": "nitrogen",
       "sources": [
@@ -724,6 +3141,26 @@
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db09213": {
+      "page": "dexibuprofenum",
+      "how": "drugbank_id"
+    },
+    "db09214": {
+      "page": "dexketoprofenum",
+      "how": "drugbank_id"
+    },
+    "db09220": {
+      "page": "nicorandilum",
+      "how": "drugbank_id"
+    },
+    "db09222": {
+      "page": "fibrinogen_human",
+      "how": "drugbank_id"
+    },
+    "db09242": {
+      "page": "moxonidinum",
+      "how": "drugbank_id"
     },
     "db09280": {
       "page": "lumacaftor",
@@ -735,13 +3172,22 @@
         "NOTxGNN"
       ]
     },
+    "db09282": {
+      "page": "molsidominum",
+      "how": "drugbank_id"
+    },
     "db09292": {
       "page": "sacubitril",
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
+        "MyTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db09298": {
+      "page": "silibininum",
+      "how": "drugbank_id"
     },
     "db09299": {
       "page": "tenofovir_alafenamide",
@@ -750,16 +3196,27 @@
         "CaTxGNN",
         "DETxGNN",
         "ESTxGNN",
+        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "ITTxGNN",
         "InTxGNN",
         "KrTxGNN",
+        "MyTxGNN",
         "NOTxGNN",
         "SATxGNN",
         "SgTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db09302": {
+      "page": "alirocumabum",
+      "how": "drugbank_id"
+    },
+    "db09303": {
+      "page": "evolocumabum",
+      "how": "drugbank_id"
     },
     "db09321": {
       "page": "zinc_oxide",
@@ -782,8 +3239,21 @@
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "MyTxGNN",
         "NOTxGNN"
       ]
+    },
+    "db09357": {
+      "page": "dexpanthenolum",
+      "how": "drugbank_id"
+    },
+    "db09564": {
+      "page": "insulinum_degludecum",
+      "how": "drugbank_id"
+    },
+    "db11061": {
+      "page": "povidonum_k_25",
+      "how": "drugbank_id"
     },
     "db11100": {
       "page": "allantoin",
@@ -806,8 +3276,21 @@
         "CaTxGNN",
         "HkTxGNN",
         "UkTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db11186": {
+      "page": "pentoxyverinum",
+      "how": "drugbank_id"
+    },
+    "db11195": {
+      "page": "xylitol",
+      "how": "drugbank_id"
+    },
+    "db11363": {
+      "page": "alectinibum",
+      "how": "drugbank_id"
     },
     "db11563": {
       "page": "sebelipase_alfa",
@@ -821,6 +3304,18 @@
         "SATxGNN",
         "UsTxGNN"
       ]
+    },
+    "db11580": {
+      "page": "ravulizumabum",
+      "how": "drugbank_id"
+    },
+    "db11581": {
+      "page": "venetoclaxum",
+      "how": "drugbank_id"
+    },
+    "db11595": {
+      "page": "atezolizumabum",
+      "how": "drugbank_id"
     },
     "db11607": {
       "page": "efmoroctocog_alfa",
@@ -849,6 +3344,10 @@
         "SATxGNN"
       ]
     },
+    "db11611": {
+      "page": "lifitegrastum",
+      "how": "drugbank_id"
+    },
     "db11613": {
       "page": "velpatasvir",
       "sources": [
@@ -861,6 +3360,10 @@
         "NOTxGNN"
       ]
     },
+    "db11626": {
+      "page": "tasonerminum",
+      "how": "drugbank_id"
+    },
     "db11639": {
       "page": "dibotermin_alfa",
       "sources": [
@@ -869,6 +3372,22 @@
         "FITxGNN",
         "NOTxGNN"
       ]
+    },
+    "db11640": {
+      "page": "amifampridinum",
+      "how": "drugbank_id"
+    },
+    "db11642": {
+      "page": "pitolisantum",
+      "how": "drugbank_id"
+    },
+    "db11678": {
+      "page": "treosulfanum",
+      "how": "drugbank_id"
+    },
+    "db11689": {
+      "page": "selumetinibum",
+      "how": "drugbank_id"
     },
     "db11712": {
       "page": "tezacaftor",
@@ -880,6 +3399,30 @@
         "NOTxGNN"
       ]
     },
+    "db11714": {
+      "page": "durvalumabum",
+      "how": "drugbank_id"
+    },
+    "db11730": {
+      "page": "ribociclibum",
+      "how": "drugbank_id"
+    },
+    "db11750": {
+      "page": "clobetasoli_propionas",
+      "how": "drugbank_id"
+    },
+    "db11751": {
+      "page": "cabotegravirum",
+      "how": "drugbank_id"
+    },
+    "db11791": {
+      "page": "capmatinibum",
+      "how": "drugbank_id"
+    },
+    "db11793": {
+      "page": "niraparibum",
+      "how": "drugbank_id"
+    },
     "db11799": {
       "page": "bictegravir",
       "sources": [
@@ -888,8 +3431,49 @@
         "DETxGNN",
         "FITxGNN",
         "HkTxGNN",
+        "KrTxGNN",
         "NOTxGNN"
       ]
+    },
+    "db11817": {
+      "page": "baricitinibum",
+      "how": "drugbank_id"
+    },
+    "db11823": {
+      "page": "esketaminum",
+      "how": "drugbank_id"
+    },
+    "db11834": {
+      "page": "guselkumabum",
+      "how": "drugbank_id"
+    },
+    "db11936": {
+      "page": "acidum_bempedoicum",
+      "how": "drugbank_id"
+    },
+    "db11942": {
+      "page": "selinexorum",
+      "how": "drugbank_id"
+    },
+    "db11945": {
+      "page": "avelumabum",
+      "how": "drugbank_id"
+    },
+    "db11988": {
+      "page": "ocrelizumabum",
+      "how": "drugbank_id"
+    },
+    "db11995": {
+      "page": "avatrombopagum",
+      "how": "drugbank_id"
+    },
+    "db12015": {
+      "page": "alpelisibum",
+      "how": "drugbank_id"
+    },
+    "db12023": {
+      "page": "benralizumabum",
+      "how": "drugbank_id"
     },
     "db12026": {
       "page": "voxilaprevir",
@@ -898,6 +3482,34 @@
         "HkTxGNN"
       ]
     },
+    "db12070": {
+      "page": "letermovirum",
+      "how": "drugbank_id"
+    },
+    "db12118": {
+      "page": "sotaterceptum",
+      "how": "drugbank_id"
+    },
+    "db12130": {
+      "page": "lorlatinibum",
+      "how": "drugbank_id"
+    },
+    "db12141": {
+      "page": "gilteritinibum",
+      "how": "drugbank_id"
+    },
+    "db12147": {
+      "page": "erdafitinibum",
+      "how": "drugbank_id"
+    },
+    "db12159": {
+      "page": "dupilumabum",
+      "how": "drugbank_id"
+    },
+    "db12212": {
+      "page": "landiololum",
+      "how": "drugbank_id"
+    },
     "db12240": {
       "page": "polatuzumab_vedotin",
       "sources": [
@@ -905,6 +3517,46 @@
         "DkTxGNN",
         "HkTxGNN"
       ]
+    },
+    "db12243": {
+      "page": "edaravonum",
+      "how": "drugbank_id"
+    },
+    "db12267": {
+      "page": "brigatinibum",
+      "how": "drugbank_id"
+    },
+    "db12301": {
+      "page": "doravirinum",
+      "how": "drugbank_id"
+    },
+    "db12371": {
+      "page": "siponimodum",
+      "how": "drugbank_id"
+    },
+    "db12457": {
+      "page": "rimegepantum",
+      "how": "drugbank_id"
+    },
+    "db12498": {
+      "page": "mogamulizumabum",
+      "how": "drugbank_id"
+    },
+    "db12674": {
+      "page": "lurbinectedinum",
+      "how": "drugbank_id"
+    },
+    "db12708": {
+      "page": "sulprostonum",
+      "how": "drugbank_id"
+    },
+    "db12808": {
+      "page": "trifarotenum",
+      "how": "drugbank_id"
+    },
+    "db12865": {
+      "page": "etelcalcetidum",
+      "how": "drugbank_id"
     },
     "db12872": {
       "page": "vonicog_alfa",
@@ -925,6 +3577,10 @@
         "HkTxGNN"
       ]
     },
+    "db12941": {
+      "page": "darolutamidum",
+      "how": "drugbank_id"
+    },
     "db13007": {
       "page": "enfortumab_vedotin",
       "sources": [
@@ -933,6 +3589,34 @@
         "DkTxGNN",
         "HkTxGNN"
       ]
+    },
+    "db13025": {
+      "page": "tiapridum",
+      "how": "drugbank_id"
+    },
+    "db13140": {
+      "page": "bezlotoxumabum",
+      "how": "drugbank_id"
+    },
+    "db13169": {
+      "page": "nandroloni_decanoas",
+      "how": "drugbank_id"
+    },
+    "db13256": {
+      "page": "clothiapine",
+      "how": "drugbank_id"
+    },
+    "db13642": {
+      "page": "pridinolum",
+      "how": "drugbank_id"
+    },
+    "db13867": {
+      "page": "fluticasoni_furoas",
+      "how": "drugbank_id"
+    },
+    "db13872": {
+      "page": "lormetazepamum",
+      "how": "drugbank_id"
     },
     "db13878": {
       "page": "pibrentasvir",
@@ -948,6 +3632,7 @@
     "db13879": {
       "page": "glecaprevir",
       "sources": [
+        "BrTxGNN",
         "CaTxGNN",
         "DETxGNN",
         "FITxGNN",
@@ -988,6 +3673,14 @@
         "ZaTxGNN"
       ]
     },
+    "db13919": {
+      "page": "candesartanum_cilexetilum",
+      "how": "drugbank_id"
+    },
+    "db13923": {
+      "page": "emicizumabum",
+      "how": "drugbank_id"
+    },
     "db13931": {
       "page": "netarsudil",
       "sources": [
@@ -995,8 +3688,10 @@
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
         "NOTxGNN",
-        "SgTxGNN"
+        "SgTxGNN",
+        "UsTxGNN"
       ]
     },
     "db13998": {
@@ -1015,6 +3710,34 @@
         "SgTxGNN"
       ]
     },
+    "db14004": {
+      "page": "tildrakizumabum",
+      "how": "drugbank_id"
+    },
+    "db14041": {
+      "page": "fremanezumabum",
+      "how": "drugbank_id"
+    },
+    "db14042": {
+      "page": "galcanezumabum",
+      "how": "drugbank_id"
+    },
+    "db14126": {
+      "page": "tenofovirum",
+      "how": "drugbank_id"
+    },
+    "db14240": {
+      "page": "echinacea",
+      "how": "drugbank_id"
+    },
+    "db14256": {
+      "page": "centella_asiatica",
+      "how": "drugbank_id"
+    },
+    "db14507": {
+      "page": "lithium",
+      "how": "drugbank_id"
+    },
     "db14562": {
       "page": "andexanet_alfa",
       "sources": [
@@ -1022,6 +3745,30 @@
         "DkTxGNN",
         "HkTxGNN"
       ]
+    },
+    "db14568": {
+      "page": "ivosidenibum",
+      "how": "drugbank_id"
+    },
+    "db14575": {
+      "page": "eslicarbazepini_acetas",
+      "how": "drugbank_id"
+    },
+    "db14597": {
+      "page": "lanadelumabum",
+      "how": "drugbank_id"
+    },
+    "db14707": {
+      "page": "cemiplimabum",
+      "how": "drugbank_id"
+    },
+    "db14723": {
+      "page": "larotrectinibum",
+      "how": "drugbank_id"
+    },
+    "db14731": {
+      "page": "tagraxofuspum",
+      "how": "drugbank_id"
     },
     "db14738": {
       "page": "turoctocog_alfa_pegol",
@@ -1034,6 +3781,54 @@
         "NOTxGNN",
         "SATxGNN"
       ]
+    },
+    "db14754": {
+      "page": "solriamfetolum",
+      "how": "drugbank_id"
+    },
+    "db14761": {
+      "page": "remdesivirum",
+      "how": "drugbank_id"
+    },
+    "db14762": {
+      "page": "risankizumabum",
+      "how": "drugbank_id"
+    },
+    "db14783": {
+      "page": "diroximeli_fumaras",
+      "how": "drugbank_id"
+    },
+    "db14864": {
+      "page": "brolucizumabum",
+      "how": "drugbank_id"
+    },
+    "db15035": {
+      "page": "zanubrutinibum",
+      "how": "drugbank_id"
+    },
+    "db15066": {
+      "page": "givosiranum",
+      "how": "drugbank_id"
+    },
+    "db15091": {
+      "page": "upadacitinibum",
+      "how": "drugbank_id"
+    },
+    "db15102": {
+      "page": "pemigatinibum",
+      "how": "drugbank_id"
+    },
+    "db15233": {
+      "page": "avapritinibum",
+      "how": "drugbank_id"
+    },
+    "db15305": {
+      "page": "risdiplamum",
+      "how": "drugbank_id"
+    },
+    "db15685": {
+      "page": "selpercatinibum",
+      "how": "drugbank_id"
     }
   }
 }

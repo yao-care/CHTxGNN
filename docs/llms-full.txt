@@ -14,16 +14,16 @@ Die Evidenzstufen reichen von L1 (stärkere klinische Evidenz) bis L5 (nur Model
 ## Daten dieser Website
 
 - Arzneimitteldatensatz: Swissmedic, Zugelassene Packungen (Humanarzneimittel, Excel-Datei) — https://www.swissmedic.ch/dam/swissmedic/de/dokumente/internetlisten/zugelassene_packungen_human.xlsx.download.xlsx/zugelassene_packungen_ham.xlsx
-- Evidenzstufen der 627 Arzneimittelberichte: L1 6 · L2 17 · L3 20 · L4 16 · L5 566 · N/A 2 (N/A = Nur bekannte Anwendungen (keine neuen Vorhersagen))
+- Evidenzstufen der 769 Arzneimittelberichte: L1 11 · L2 22 · L3 28 · L4 19 · L5 686 · N/A 3 (N/A = Nur bekannte Anwendungen (keine neuen Vorhersagen))
 <!-- site-data:end -->
 
 ## Hauptinhalte
 
 - `/` Vorhersagen zur Arzneimittel-Umwidmung — KI-gestützte Vorhersagen zur Arzneimittel-Umwidmung für die Schweiz. Evidenzbasierte Analyse zugelassener Arzneimittel auf mögliche neue Anwendungsgebiete.
 - `/drugs/` Alle Arzneimittel — Alle Arzneimittel-Validierungsberichte und Statistiken zu den Evidenzstufen in CHTxGNN.
-- `/evidence-high/` Hohe Evidenz (L1-L2) — Kandidaten der Arzneimittel-Umwidmung mit L1-L2 in CHTxGNN, gestützt auf klinische Studien oder systematische Übersichtsarbeiten.
-- `/evidence-medium/` Mittlere Evidenz (L3-L4) — Kandidaten der Arzneimittel-Umwidmung mit L3-L4 in CHTxGNN, gestützt auf beobachtende oder präklinische Evidenz.
-- `/evidence-low/` Nur Modellvorhersage (L5) — L5-Kandidaten in CHTxGNN: nur Modellvorhersage, bislang ohne klinische Evidenz oder Literaturbelege.
+- `/evidence-high/` Hohe Evidenz (L1-L2) — 33 Arzneimittel mit Evidenzstufe L1–L2 auf dieser Website (Schweiz), z. B. Bendamustinum, Bromfenacum, Doxorubicini Hydrochloridum, jeweils mit wichtigster vorhergesagter Indikation, Swissmedic-Zulassungen und Prüfprotokoll.
+- `/evidence-medium/` Mittlere Evidenz (L3-L4) — 47 Arzneimittel mit Evidenzstufe L3–L4 auf dieser Website (Schweiz), z. B. Acetylcysteinum, Acidum Hyaluronicum, Calcipotriol, jeweils mit wichtigster vorhergesagter Indikation, Swissmedic-Zulassungen und Prüfprotokoll.
+- `/evidence-low/` Nur Modellvorhersage (L5) — 686 Arzneimittel mit Evidenzstufe L5 auf dieser Website (Schweiz), z. B. Denosumabum, Afliberceptum, Flurbiprofenum, jeweils mit wichtigster vorhergesagter Indikation, Swissmedic-Zulassungen und Prüfprotokoll.
 - `/methodology/` Methodik — Wie CHTxGNN Vorhersagen erzeugt und validiert: Vorhersage mit dem TxGNN-Modell (Deep Learning), Evidenzsammlung, Einstufung L1-L5 und Entscheidungsempfehlungen.
 - `/guide/` Benutzerhandbuch — Benutzerhandbuch zu CHTxGNN: wie man Arzneimittel nachschlägt, Evidenzstufen liest und Empfehlungen einordnet.
 - `/sources/` Datenquellen — Die Datenquellen hinter CHTxGNN: Zulassungsdaten von Swissmedic, TxGNN, ClinicalTrials.gov, PubMed und DrugBank.

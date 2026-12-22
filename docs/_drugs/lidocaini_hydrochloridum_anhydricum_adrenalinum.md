@@ -4,7 +4,6 @@ sitemap: false
 layout: default
 nav_exclude: true
 title: LIDOCAINI HYDROCHLORIDUM ANHYDRICUM, ADRENALINUM
-drugbank_id: DB00281
 permalink: /drugs/lidocaini_hydrochloridum_anhydricum_adrenalinum/
 search_exclude: true
 last_modified_at: 2026-11-16

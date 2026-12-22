@@ -4,7 +4,6 @@ sitemap: false
 layout: default
 nav_exclude: true
 title: PHENYLEPHRINI HYDROCHLORIDUM, TROPICAMIDUM
-drugbank_id: DB00388
 permalink: /drugs/phenylephrini_hydrochloridum_tropicamidum/
 search_exclude: true
 last_modified_at: 2026-11-16

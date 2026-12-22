@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-22",
   "synonyms": {
     "abdominal ectopic pregnancy": {
       "terms": [
@@ -46,6 +46,14 @@
       ],
       "sources": {
         "Erworbenes Angioödem": "page"
+      }
+    },
+    "acrodermatitis chronica atrophicans": {
+      "terms": [
+        "Akrodermatitis chronica atrophicans"
+      ],
+      "sources": {
+        "Akrodermatitis chronica atrophicans": "page"
       }
     },
     "acromesomelic dysplasia, campailla martinelli type": {
@@ -98,14 +106,12 @@
         "Pityriasis lichenoides et varioliformis acuta": "llm"
       }
     },
-    "acute lymphoblastic/lymphocytic leukemia": {
+    "acute lymphoblastic leukemia": {
       "terms": [
-        "Akute lymphoblastische Leukämie",
-        "Akute lymphatische Leukämie"
+        "akuter lymphatischer Leukämie"
       ],
       "sources": {
-        "Akute lymphoblastische Leukämie": "llm",
-        "Akute lymphatische Leukämie": "llm"
+        "akuter lymphatischer Leukämie": "llm"
       }
     },
     "acute pulmonary heart disease": {
@@ -174,6 +180,20 @@
       "sources": {
         "Agoraphobie": "page",
         "Platzangst": "llm"
+      }
+    },
+    "alcohol withdrawal delirium": {
+      "terms": [
+        "Delirium tremens",
+        "Alkoholentzugsdelir",
+        "Alkoholdelir",
+        "Entzugsdelir"
+      ],
+      "sources": {
+        "Delirium tremens": "llm",
+        "Alkoholentzugsdelir": "llm",
+        "Alkoholdelir": "llm",
+        "Entzugsdelir": "llm"
       }
     },
     "alk-positive large b-cell lymphoma": {
@@ -430,6 +450,14 @@
         "Pseudo-Lennox-Syndrom": "llm"
       }
     },
+    "atypical coarctation of aorta": {
+      "terms": [
+        "Atypische Aortenisthmusstenose"
+      ],
+      "sources": {
+        "Atypische Aortenisthmusstenose": "page"
+      }
+    },
     "autoimmune disease of peripheral nervous system": {
       "terms": [
         "Autoimmunerkrankung des peripheren Nervensystems"
@@ -660,6 +688,20 @@
         "Biotin-Stoffwechselerkrankung": "page"
       }
     },
+    "bipolar disorder": {
+      "terms": [
+        "bipolare Störung",
+        "bipolaren Störung",
+        "manisch-depressiv",
+        "bipolare Erkrankung"
+      ],
+      "sources": {
+        "bipolare Störung": "llm",
+        "bipolaren Störung": "llm",
+        "manisch-depressiv": "llm",
+        "bipolare Erkrankung": "llm"
+      }
+    },
     "blast phase chronic myelogenous leukemia, bcr-abl1 positive": {
       "terms": [
         "Blastenkrise",
@@ -760,14 +802,36 @@
         "Hirnstamminfarkt": "page"
       }
     },
+    "breast abscess": {
+      "terms": [
+        "Brustabszess",
+        "Mammaabszess"
+      ],
+      "sources": {
+        "Brustabszess": "llm",
+        "Mammaabszess": "llm"
+      }
+    },
+    "breast adenosis": {
+      "terms": [
+        "Adenose der Brust",
+        "sklerosierende Adenose"
+      ],
+      "sources": {
+        "Adenose der Brust": "llm",
+        "sklerosierende Adenose": "llm"
+      }
+    },
     "breast fibrocystic disease": {
       "terms": [
         "Fibrozystische Brustkrankheit",
-        "Fibrozystische Brusterkrankung"
+        "Fibrozystische Brusterkrankung",
+        "Fibrozystische Brustdrüsenerkrankung"
       ],
       "sources": {
         "Fibrozystische Brustkrankheit": "page",
-        "Fibrozystische Brusterkrankung": "page"
+        "Fibrozystische Brusterkrankung": "page",
+        "Fibrozystische Brustdrüsenerkrankung": "page"
       }
     },
     "breast tumor luminal a or b": {
@@ -836,6 +900,18 @@
       ],
       "sources": {
         "C1-Inhibitor-Mangel": "llm"
+      }
+    },
+    "calcific tendinitis": {
+      "terms": [
+        "Kalkschulter",
+        "Tendinosis calcarea",
+        "Tendinitis calcarea"
+      ],
+      "sources": {
+        "Kalkschulter": "llm",
+        "Tendinosis calcarea": "llm",
+        "Tendinitis calcarea": "llm"
       }
     },
     "candidiasis": {
@@ -1372,6 +1448,16 @@
         "Stauungsinsuffizienz": "llm"
       }
     },
+    "conjunctival disorder": {
+      "terms": [
+        "Bindehauterkrankung",
+        "Erkrankung der Bindehaut"
+      ],
+      "sources": {
+        "Bindehauterkrankung": "llm",
+        "Erkrankung der Bindehaut": "llm"
+      }
+    },
     "conjunctivitis": {
       "terms": [
         "Konjunktivitis",
@@ -1480,6 +1566,18 @@
         "Hautentzündung": "llm"
       }
     },
+    "dermoid cyst of ovary": {
+      "terms": [
+        "Dermoidzyste am Eierstock",
+        "Dermoidzyste des Eierstocks",
+        "Ovarialdermoid"
+      ],
+      "sources": {
+        "Dermoidzyste am Eierstock": "llm",
+        "Dermoidzyste des Eierstocks": "llm",
+        "Ovarialdermoid": "llm"
+      }
+    },
     "diabetic cataract": {
       "terms": [
         "diabetische Katarakt"
@@ -1550,7 +1648,10 @@
         "bronchial neoplasm",
         "congenital Horner syndrome",
         "hypersplenism",
-        "Kaposi's sarcoma"
+        "Kaposi's sarcoma",
+        "multifocal atrial tachycardia",
+        "benign prostatic hyperplasia",
+        "subarachnoid hemorrhage"
       ],
       "sources": {
         "amenorrhea": "page",
@@ -1585,7 +1686,10 @@
         "bronchial neoplasm": "page",
         "congenital Horner syndrome": "page",
         "hypersplenism": "page",
-        "Kaposi's sarcoma": "page"
+        "Kaposi's sarcoma": "page",
+        "multifocal atrial tachycardia": "page",
+        "benign prostatic hyperplasia": "page",
+        "subarachnoid hemorrhage": "page"
       }
     },
     "disease of orbital region": {
@@ -1610,6 +1714,14 @@
       ],
       "sources": {
         "Miller-Dieker-Syndrom": "llm"
+      }
+    },
+    "distal myopathy, tateyama type": {
+      "terms": [
+        "Distale Myopathie vom Tateyama-Typ"
+      ],
+      "sources": {
+        "Distale Myopathie vom Tateyama-Typ": "page"
       }
     },
     "drug-induced osteoporosis": {
@@ -1692,6 +1804,16 @@
         "chronische Depression": "llm"
       }
     },
+    "echinococcus granulosus infectious disease": {
+      "terms": [
+        "zystische Echinokokkose",
+        "Hundebandwurm"
+      ],
+      "sources": {
+        "zystische Echinokokkose": "llm",
+        "Hundebandwurm": "llm"
+      }
+    },
     "ectomesenchymoma": {
       "terms": [
         "Ektomesenchymom"
@@ -1722,6 +1844,18 @@
         "endemische Struma": "llm",
         "Jodmangelkropf": "llm",
         "Jodmangelstruma": "llm"
+      }
+    },
+    "endocarditis": {
+      "terms": [
+        "Endokarditis",
+        "Herzinnenhautentzündung",
+        "Herzklappenentzündung"
+      ],
+      "sources": {
+        "Endokarditis": "llm",
+        "Herzinnenhautentzündung": "llm",
+        "Herzklappenentzündung": "llm"
       }
     },
     "endocervical carcinoma": {
@@ -1786,6 +1920,16 @@
       "sources": {
         "Speiseröhrenerkrankung": "llm",
         "Ösophaguserkrankung": "llm"
+      }
+    },
+    "esophageal ulcer": {
+      "terms": [
+        "Speiseröhrengeschwür",
+        "Ösophagusulkus"
+      ],
+      "sources": {
+        "Speiseröhrengeschwür": "llm",
+        "Ösophagusulkus": "llm"
       }
     },
     "esophageal varices with bleeding": {
@@ -1882,6 +2026,18 @@
         "extrapyramidale Störung": "llm"
       }
     },
+    "eye disease": {
+      "terms": [
+        "Augenerkrankung",
+        "Augenkrankheit",
+        "Augenleiden"
+      ],
+      "sources": {
+        "Augenerkrankung": "page",
+        "Augenkrankheit": "llm",
+        "Augenleiden": "llm"
+      }
+    },
     "faciodigitogenital syndrome": {
       "terms": [
         "Faziodigitogenitales Syndrom",
@@ -1910,6 +2066,14 @@
       ],
       "sources": {
         "Familiäre generalisierte Lentiginose": "page"
+      }
+    },
+    "familial male-limited precocious puberty": {
+      "terms": [
+        "Testotoxikose"
+      ],
+      "sources": {
+        "Testotoxikose": "llm"
       }
     },
     "familial periodic paralysis": {
@@ -1946,6 +2110,16 @@
         "Fasziolose": "page",
         "Leberegelbefall": "llm",
         "Fasciolose": "llm"
+      }
+    },
+    "fat necrosis of breast": {
+      "terms": [
+        "Fettgewebsnekrose der Brust",
+        "Fettnekrose der Brust"
+      ],
+      "sources": {
+        "Fettgewebsnekrose der Brust": "llm",
+        "Fettnekrose der Brust": "llm"
       }
     },
     "fatty acid hydroxylase-associated neurodegeneration": {
@@ -1993,11 +2167,13 @@
     "female breast carcinoma": {
       "terms": [
         "Weiblicher Brustkrebs",
-        "Weibliches Mammakarzinom"
+        "Weibliches Mammakarzinom",
+        "Mammakarzinom der Frau"
       ],
       "sources": {
         "Weiblicher Brustkrebs": "page",
-        "Weibliches Mammakarzinom": "page"
+        "Weibliches Mammakarzinom": "page",
+        "Mammakarzinom der Frau": "page"
       }
     },
     "fetal and neonatal alloimmune thrombocytopenia": {
@@ -2040,6 +2216,16 @@
       "sources": {
         "Gingivafibromatose": "page",
         "Gingivale Fibromatose": "page"
+      }
+    },
+    "fibromyalgia": {
+      "terms": [
+        "Fibromyalgie",
+        "Fibromyalgiesyndrom"
+      ],
+      "sources": {
+        "Fibromyalgie": "llm",
+        "Fibromyalgiesyndrom": "llm"
       }
     },
     "focal stiff limb syndrome": {
@@ -2156,6 +2342,14 @@
         "Grüner Star": "llm"
       }
     },
+    "glaucoma 1, open angle": {
+      "terms": [
+        "primäres Offenwinkelglaukom"
+      ],
+      "sources": {
+        "primäres Offenwinkelglaukom": "llm"
+      }
+    },
     "glaucomatocyclitic crisis": {
       "terms": [
         "Posner-Schlossman-Syndrom"
@@ -2250,6 +2444,14 @@
       ],
       "sources": {
         "Kopfschmerzerkrankung": "page"
+      }
+    },
+    "heart disease": {
+      "terms": [
+        "Herzleiden"
+      ],
+      "sources": {
+        "Herzleiden": "llm"
       }
     },
     "heart fibrosarcoma": {
@@ -2508,6 +2710,18 @@
         "Hyperamylasämie": "page"
       }
     },
+    "hyperargininemia": {
+      "terms": [
+        "Argininämie",
+        "Hyperargininämie",
+        "Arginasemangel"
+      ],
+      "sources": {
+        "Argininämie": "llm",
+        "Hyperargininämie": "llm",
+        "Arginasemangel": "llm"
+      }
+    },
     "hyperlucent lung": {
       "terms": [
         "Hyperlucente Lunge"
@@ -2606,6 +2820,14 @@
         "Hypoalphalipoproteinämie": "page"
       }
     },
+    "hypogonadotropic hypogonadism with or without anosmia": {
+      "terms": [
+        "hypogonadotroper Hypogonadismus"
+      ],
+      "sources": {
+        "hypogonadotroper Hypogonadismus": "llm"
+      }
+    },
     "hypokalemic periodic paralysis": {
       "terms": [
         "hypokaliämische periodische Paralyse"
@@ -2618,12 +2840,14 @@
       "terms": [
         "Hypotonie",
         "niedriger Blutdruck",
-        "Hypotension"
+        "Hypotension",
+        "Hypotone Störung"
       ],
       "sources": {
         "Hypotonie": "llm",
         "niedriger Blutdruck": "llm",
-        "Hypotension": "llm"
+        "Hypotension": "llm",
+        "Hypotone Störung": "page"
       }
     },
     "hypotrichosis simplex of the scalp": {
@@ -2714,6 +2938,18 @@
         "Einschlusskörperchenmyositis": "llm"
       }
     },
+    "indolent plasma cell myeloma": {
+      "terms": [
+        "schwelendes Myelom",
+        "schwelendes multiples Myelom",
+        "Smouldering Myelom"
+      ],
+      "sources": {
+        "schwelendes Myelom": "llm",
+        "schwelendes multiples Myelom": "llm",
+        "Smouldering Myelom": "llm"
+      }
+    },
     "infectious bovine rhinotracheitis": {
       "terms": [
         "Infektiöse Bovine Rhinotracheitis",
@@ -2776,10 +3012,12 @@
     },
     "interventricular septum aneurysm": {
       "terms": [
-        "Ventrikelseptumaneurysma"
+        "Ventrikelseptumaneurysma",
+        "Interventrikuläres Septumaneurysma"
       ],
       "sources": {
-        "Ventrikelseptumaneurysma": "llm"
+        "Ventrikelseptumaneurysma": "llm",
+        "Interventrikuläres Septumaneurysma": "page"
       }
     },
     "intestinal obstruction": {
@@ -2804,6 +3042,18 @@
         "Gehirnblutung": "llm"
       }
     },
+    "intracranial abscess": {
+      "terms": [
+        "Hirnabszess",
+        "Gehirnabszess",
+        "intrakranieller Abszess"
+      ],
+      "sources": {
+        "Hirnabszess": "llm",
+        "Gehirnabszess": "llm",
+        "intrakranieller Abszess": "llm"
+      }
+    },
     "intracranial arteriosclerosis": {
       "terms": [
         "Intrakranielle Arteriosklerose"
@@ -2822,6 +3072,14 @@
         "Reizdarmsyndrom": "llm",
         "Reizdarm": "llm",
         "Reizdarmsyndroms": "llm"
+      }
+    },
+    "isolated growth hormone deficiency": {
+      "terms": [
+        "isolierter Wachstumshormonmangel"
+      ],
+      "sources": {
+        "isolierter Wachstumshormonmangel": "llm"
       }
     },
     "isotretinoin-like syndrome": {
@@ -2900,6 +3158,24 @@
       "sources": {
         "Kyasanur-Waldkrankheit": "llm",
         "Kyasanur-Wald-Fieber": "llm"
+      }
+    },
+    "lactation disease": {
+      "terms": [
+        "Laktationsstörung"
+      ],
+      "sources": {
+        "Laktationsstörung": "llm"
+      }
+    },
+    "lagophthalmos": {
+      "terms": [
+        "Lagophthalmus",
+        "unvollständiger Lidschluss"
+      ],
+      "sources": {
+        "Lagophthalmus": "llm",
+        "unvollständiger Lidschluss": "llm"
       }
     },
     "langerhans cell histiocytosis": {
@@ -3004,6 +3280,14 @@
         "Conjunctivitis lignosa": "llm"
       }
     },
+    "lingual-facial-buccal dyskinesia": {
+      "terms": [
+        "Lingual-faziale-bukkale Dyskinesie"
+      ],
+      "sources": {
+        "Lingual-faziale-bukkale Dyskinesie": "page"
+      }
+    },
     "liposarcoma": {
       "terms": [
         "Liposarkom"
@@ -3056,6 +3340,16 @@
         "gutartiger Lungentumor": "llm"
       }
     },
+    "luxation of globe": {
+      "terms": [
+        "Luxatio bulbi",
+        "Bulbusluxation"
+      ],
+      "sources": {
+        "Luxatio bulbi": "llm",
+        "Bulbusluxation": "llm"
+      }
+    },
     "lyme disease": {
       "terms": [
         "Borreliose",
@@ -3098,6 +3392,16 @@
       ],
       "sources": {
         "Lymphogranuloma inguinale": "llm"
+      }
+    },
+    "major affective disorder": {
+      "terms": [
+        "affektive Störung",
+        "affektive Störungen"
+      ],
+      "sources": {
+        "affektive Störung": "llm",
+        "affektive Störungen": "llm"
       }
     },
     "malan overgrowth syndrome": {
@@ -3146,6 +3450,16 @@
         "maligne Nephrosklerose": "llm"
       }
     },
+    "malignant hyperthermia of anesthesia": {
+      "terms": [
+        "maligne Hyperthermie",
+        "malignen Hyperthermie"
+      ],
+      "sources": {
+        "maligne Hyperthermie": "llm",
+        "malignen Hyperthermie": "llm"
+      }
+    },
     "malignant peritoneal mesothelioma": {
       "terms": [
         "Peritonealmesotheliom",
@@ -3184,6 +3498,14 @@
         "Mammärer Morbus Paget": "page",
         "Morbus Paget der Brust": "llm",
         "Paget-Krankheit der Brustwarze": "llm"
+      }
+    },
+    "manic bipolar affective disorder": {
+      "terms": [
+        "Manische bipolare affektive Störung"
+      ],
+      "sources": {
+        "Manische bipolare affektive Störung": "page"
       }
     },
     "mantle cell lymphoma": {
@@ -3332,6 +3654,18 @@
       "sources": {
         "Migräne mit Hirnstammaura": "page",
         "Basilarismigräne": "llm"
+      }
+    },
+    "mitral valve disease": {
+      "terms": [
+        "Mitralklappenerkrankung",
+        "Mitralklappenfehler",
+        "Mitralvitium"
+      ],
+      "sources": {
+        "Mitralklappenerkrankung": "llm",
+        "Mitralklappenfehler": "llm",
+        "Mitralvitium": "llm"
       }
     },
     "mixed gonadal dysgenesis": {
@@ -3486,6 +3820,20 @@
         "Rückenmarksentzündung": "llm"
       }
     },
+    "myelodysplastic syndrome": {
+      "terms": [
+        "myelodysplastisches Syndrom",
+        "myelodysplastische Syndrome",
+        "myelodysplastischen Syndrom",
+        "Myelodysplasie"
+      ],
+      "sources": {
+        "myelodysplastisches Syndrom": "llm",
+        "myelodysplastische Syndrome": "llm",
+        "myelodysplastischen Syndrom": "llm",
+        "Myelodysplasie": "llm"
+      }
+    },
     "myeloid leukemia": {
       "terms": [
         "Myeloische Leukämie"
@@ -3526,6 +3874,16 @@
       ],
       "sources": {
         "zentronukleäre Myopathie": "llm"
+      }
+    },
+    "myositis": {
+      "terms": [
+        "Muskelentzündung",
+        "Myositiden"
+      ],
+      "sources": {
+        "Muskelentzündung": "llm",
+        "Myositiden": "llm"
       }
     },
     "narcissistic personality disorder": {
@@ -3608,6 +3966,18 @@
         "Nierensteinleiden": "llm"
       }
     },
+    "nephrotic syndrome": {
+      "terms": [
+        "nephrotisches Syndrom",
+        "nephrotischen Syndrom",
+        "nephrotischen Syndroms"
+      ],
+      "sources": {
+        "nephrotisches Syndrom": "llm",
+        "nephrotischen Syndrom": "llm",
+        "nephrotischen Syndroms": "llm"
+      }
+    },
     "neuralgia": {
       "terms": [
         "Neuralgie",
@@ -3662,6 +4032,30 @@
       ],
       "sources": {
         "neurotrophe Keratopathie": "llm"
+      }
+    },
+    "nicotine dependence": {
+      "terms": [
+        "Nikotinabhängigkeit",
+        "Nikotinsucht",
+        "Tabakabhängigkeit",
+        "Rauchsucht"
+      ],
+      "sources": {
+        "Nikotinabhängigkeit": "llm",
+        "Nikotinsucht": "llm",
+        "Tabakabhängigkeit": "llm",
+        "Rauchsucht": "llm"
+      }
+    },
+    "nipple carcinoma": {
+      "terms": [
+        "Mamillenkarzinom",
+        "Brustwarzenkrebs"
+      ],
+      "sources": {
+        "Mamillenkarzinom": "page",
+        "Brustwarzenkrebs": "llm"
       }
     },
     "nocardiosis": {
@@ -3816,11 +4210,9 @@
     },
     "open-angle glaucoma": {
       "terms": [
-        "Offenwinkelglaukom",
         "Weitwinkelglaukom"
       ],
       "sources": {
-        "Offenwinkelglaukom": "llm",
         "Weitwinkelglaukom": "llm"
       }
     },
@@ -3840,6 +4232,16 @@
       ],
       "sources": {
         "Opsismodysplasie": "page"
+      }
+    },
+    "optic papillitis": {
+      "terms": [
+        "Papillitis",
+        "Sehnervenkopfentzündung"
+      ],
+      "sources": {
+        "Papillitis": "llm",
+        "Sehnervenkopfentzündung": "llm"
       }
     },
     "oral candidiasis": {
@@ -3978,12 +4380,58 @@
         "Phthiriasis palpebrarum": "llm"
       }
     },
+    "paratenonitis": {
+      "terms": [
+        "Paratendinitis"
+      ],
+      "sources": {
+        "Paratendinitis": "llm"
+      }
+    },
     "paratyphoid fever": {
       "terms": [
         "Paratyphus"
       ],
       "sources": {
         "Paratyphus": "page"
+      }
+    },
+    "partial deletion of the long arm of chromosome 5": {
+      "terms": [
+        "5q-Syndrom",
+        "Deletion 5q"
+      ],
+      "sources": {
+        "5q-Syndrom": "llm",
+        "Deletion 5q": "llm"
+      }
+    },
+    "partial trisomy/tetrasomy of the short arm of chromosome 18": {
+      "terms": [
+        "Tetrasomie 18p"
+      ],
+      "sources": {
+        "Tetrasomie 18p": "llm"
+      }
+    },
+    "partial trisomy/tetrasomy of the short arm of chromosome 5": {
+      "terms": [
+        "Trisomie 5p"
+      ],
+      "sources": {
+        "Trisomie 5p": "llm"
+      }
+    },
+    "pediatric systemic lupus erythematosus": {
+      "terms": [
+        "juveniler systemischer Lupus erythematodes",
+        "kindlicher Lupus erythematodes",
+        "Lupus bei Kindern"
+      ],
+      "sources": {
+        "juveniler systemischer Lupus erythematodes": "llm",
+        "kindlicher Lupus erythematodes": "llm",
+        "Lupus bei Kindern": "llm"
       }
     },
     "pelvic varices": {
@@ -4140,6 +4588,20 @@
       "sources": {
         "PLA2G6-assoziierte Neurodegeneration": "llm",
         "PLAN": "llm"
+      }
+    },
+    "plasma cell myeloma": {
+      "terms": [
+        "Plasmazellmyelom",
+        "Multiples Myelom",
+        "Knochenmarkkrebs",
+        "Morbus Kahler"
+      ],
+      "sources": {
+        "Plasmazellmyelom": "page",
+        "Multiples Myelom": "llm",
+        "Knochenmarkkrebs": "llm",
+        "Morbus Kahler": "llm"
       }
     },
     "plasmodium falciparum malaria": {
@@ -4384,6 +4846,16 @@
         "primäres kutanes B-Zell-Lymphom": "llm"
       }
     },
+    "primary cutaneous t-cell lymphoma": {
+      "terms": [
+        "Primäres kutanes T-Zell-Lymphom",
+        "Primär kutanes T-Zell-Lymphom"
+      ],
+      "sources": {
+        "Primäres kutanes T-Zell-Lymphom": "page",
+        "Primär kutanes T-Zell-Lymphom": "page"
+      }
+    },
     "primary hereditary glaucoma": {
       "terms": [
         "Primäres hereditäres Glaukom"
@@ -4414,6 +4886,20 @@
       ],
       "sources": {
         "orthostatischer Tremor": "llm"
+      }
+    },
+    "primary ovarian failure": {
+      "terms": [
+        "primäre Ovarialinsuffizienz",
+        "vorzeitige Ovarialinsuffizienz",
+        "vorzeitige Wechseljahre",
+        "prämature Ovarialinsuffizienz"
+      ],
+      "sources": {
+        "primäre Ovarialinsuffizienz": "llm",
+        "vorzeitige Ovarialinsuffizienz": "llm",
+        "vorzeitige Wechseljahre": "llm",
+        "prämature Ovarialinsuffizienz": "llm"
       }
     },
     "primary pulmonary lymphoma": {
@@ -4530,6 +5016,18 @@
         "Pseudoachondroplasie": "llm"
       }
     },
+    "pseudoallergy": {
+      "terms": [
+        "Pseudoallergie",
+        "Pseudoallergien",
+        "pseudoallergische Reaktion"
+      ],
+      "sources": {
+        "Pseudoallergie": "llm",
+        "Pseudoallergien": "llm",
+        "pseudoallergische Reaktion": "llm"
+      }
+    },
     "psoriasis": {
       "terms": [
         "Schuppenflechte"
@@ -4603,11 +5101,13 @@
     "punctate epithelial keratoconjunctivitis": {
       "terms": [
         "Punktförmige epitheliale Keratokonjunktivitis",
-        "Keratoconjunctivitis punctata"
+        "Keratoconjunctivitis punctata",
+        "Keratokonjunktivitis punctata epithelialis"
       ],
       "sources": {
         "Punktförmige epitheliale Keratokonjunktivitis": "page",
-        "Keratoconjunctivitis punctata": "llm"
+        "Keratoconjunctivitis punctata": "llm",
+        "Keratokonjunktivitis punctata epithelialis": "page"
       }
     },
     "pyogenic arthritis-pyoderma gangrenosum-acne syndrome": {
@@ -4854,10 +5354,20 @@
     },
     "retinal dystrophy with or without extraocular anomalies": {
       "terms": [
-        "Retinadystrophie mit oder ohne extraokulare Anomalien"
+        "Retinadystrophie mit oder ohne extraokulare Anomalien",
+        "Retinadystrophie mit oder ohne extraokuläre Anomalien"
       ],
       "sources": {
-        "Retinadystrophie mit oder ohne extraokulare Anomalien": "page"
+        "Retinadystrophie mit oder ohne extraokulare Anomalien": "page",
+        "Retinadystrophie mit oder ohne extraokuläre Anomalien": "page"
+      }
+    },
+    "retinitis": {
+      "terms": [
+        "Netzhautentzündung"
+      ],
+      "sources": {
+        "Netzhautentzündung": "llm"
       }
     },
     "retroperitoneal neoplasm": {
@@ -4924,6 +5434,16 @@
         "Okuläre Rosazea": "llm"
       }
     },
+    "sacrum chordoma": {
+      "terms": [
+        "Sakrumchordom",
+        "sakrales Chordom"
+      ],
+      "sources": {
+        "Sakrumchordom": "llm",
+        "sakrales Chordom": "llm"
+      }
+    },
     "salmonellosis": {
       "terms": [
         "Salmonellose",
@@ -4986,6 +5506,14 @@
       ],
       "sources": {
         "Schizophrenie": "llm"
+      }
+    },
+    "schizophreniform disorder": {
+      "terms": [
+        "schizophreniforme Störung"
+      ],
+      "sources": {
+        "schizophreniforme Störung": "llm"
       }
     },
     "schizotypal personality disorder": {
@@ -5164,6 +5692,20 @@
         "Sinusknotenerkrankung": "llm"
       }
     },
+    "sjogren syndrome": {
+      "terms": [
+        "Sjögren-Syndrom",
+        "Sjögren Syndrom",
+        "Morbus Sjögren",
+        "Sjögren-Krankheit"
+      ],
+      "sources": {
+        "Sjögren-Syndrom": "page",
+        "Sjögren Syndrom": "llm",
+        "Morbus Sjögren": "llm",
+        "Sjögren-Krankheit": "llm"
+      }
+    },
     "sleep disorder, initiating and maintaining sleep": {
       "terms": [
         "Ein- und Durchschlafstörungen"
@@ -5214,6 +5756,14 @@
       "sources": {
         "spermatozytisches Seminom": "llm",
         "spermatozytärer Tumor": "llm"
+      }
+    },
+    "sporadic idiopathic steroid-resistant nephrotic syndrome": {
+      "terms": [
+        "steroidresistentes nephrotisches Syndrom"
+      ],
+      "sources": {
+        "steroidresistentes nephrotisches Syndrom": "llm"
       }
     },
     "staphylococcal scalded skin syndrome": {
@@ -5330,6 +5880,18 @@
         "BH4-responsive Phenylketonurie": "llm"
       }
     },
+    "thrombocytopenia": {
+      "terms": [
+        "Thrombozytopenie",
+        "Blutplättchenmangel",
+        "Thrombozytenmangel"
+      ],
+      "sources": {
+        "Thrombozytopenie": "llm",
+        "Blutplättchenmangel": "llm",
+        "Thrombozytenmangel": "llm"
+      }
+    },
     "thrombocytopenic purpura": {
       "terms": [
         "thrombozytopenische Purpura"
@@ -5382,6 +5944,16 @@
         "thyreotoxische periodische Paralyse": "llm"
       }
     },
+    "tinea corporis": {
+      "terms": [
+        "Ringelflechte",
+        "Körperpilz"
+      ],
+      "sources": {
+        "Ringelflechte": "llm",
+        "Körperpilz": "llm"
+      }
+    },
     "tourette syndrome": {
       "terms": [
         "Tourette-Syndrom",
@@ -5426,6 +5998,18 @@
       "sources": {
         "vorübergehende Ticstörung": "llm",
         "transiente Ticstörung": "llm"
+      }
+    },
+    "transitional cell carcinoma": {
+      "terms": [
+        "Urothelkarzinom",
+        "Übergangszellkarzinom",
+        "Urothelkrebs"
+      ],
+      "sources": {
+        "Urothelkarzinom": "llm",
+        "Übergangszellkarzinom": "llm",
+        "Urothelkrebs": "llm"
       }
     },
     "trichotillomania": {
@@ -5548,6 +6132,16 @@
         "Harnleitertuberkulose": "llm"
       }
     },
+    "urethral disease": {
+      "terms": [
+        "Harnröhrenerkrankung",
+        "Harnröhrenerkrankungen"
+      ],
+      "sources": {
+        "Harnröhrenerkrankung": "llm",
+        "Harnröhrenerkrankungen": "llm"
+      }
+    },
     "urinary schistosomiasis": {
       "terms": [
         "Blasenbilharziose",
@@ -5654,6 +6248,18 @@
         "venöse Thromboembolie": "llm"
       }
     },
+    "ventricular tachycardia": {
+      "terms": [
+        "ventrikuläre Tachykardie",
+        "Kammertachykardie",
+        "ventrikuläre Tachykardien"
+      ],
+      "sources": {
+        "ventrikuläre Tachykardie": "llm",
+        "Kammertachykardie": "llm",
+        "ventrikuläre Tachykardien": "llm"
+      }
+    },
     "vernal conjunctivitis": {
       "terms": [
         "Frühjahrskonjunktivitis",
@@ -5672,6 +6278,18 @@
       ],
       "sources": {
         "Viszerale Kalziphylaxie": "page"
+      }
+    },
+    "vitreous detachment": {
+      "terms": [
+        "Glaskörperabhebung",
+        "Glaskörperablösung",
+        "hintere Glaskörperabhebung"
+      ],
+      "sources": {
+        "Glaskörperabhebung": "llm",
+        "Glaskörperablösung": "llm",
+        "hintere Glaskörperabhebung": "llm"
       }
     },
     "vulvar inverted follicular keratosis": {
@@ -5768,6 +6386,14 @@
         "Mondscheinkrankheit": "llm"
       }
     },
+    "xerophthalmia": {
+      "terms": [
+        "Xerophthalmie"
+      ],
+      "sources": {
+        "Xerophthalmie": "llm"
+      }
+    },
     "zinc, elevated plasma": {
       "terms": [
         "Erhöhtes Plasmazink"
@@ -5788,7 +6414,13 @@
       "Epidemische Keratokonjunktivitis": "同一個詞指到 2 個預測病名（['acute contagious conjunctivitis', 'epidemic keratoconjunctivitis']）",
       "Augengrippe": "同一個詞指到 2 個預測病名（['acute contagious conjunctivitis', 'epidemic keratoconjunctivitis']）"
     },
+    "acute lymphoblastic leukemia": {
+      "akute lymphatische Leukämie": "同一個詞指到 2 個預測病名（['acute lymphoblastic leukemia', 'acute lymphoblastic/lymphocytic leukemia']）",
+      "akute lymphoblastische Leukämie": "同一個詞指到 2 個預測病名（['acute lymphoblastic leukemia', 'acute lymphoblastic/lymphocytic leukemia']）"
+    },
     "acute lymphoblastic/lymphocytic leukemia": {
+      "Akute lymphoblastische Leukämie": "同一個詞指到 2 個預測病名（['acute lymphoblastic leukemia', 'acute lymphoblastic/lymphocytic leukemia']）",
+      "Akute lymphatische Leukämie": "同一個詞指到 2 個預測病名（['acute lymphoblastic leukemia', 'acute lymphoblastic/lymphocytic leukemia']）",
       "ALL": "長度不在 4～60 字或超過 6 個詞"
     },
     "alopecia areata": {
@@ -5819,7 +6451,8 @@
       "atopische Dermatitis": "同一個詞指到 2 個預測病名（['atopic eczema', 'dermatitis, atopic']）"
     },
     "attention deficit hyperactivity disorder, inattentive type": {
-      "ADS": "長度不在 4～60 字或超過 6 個詞"
+      "ADS": "長度不在 4～60 字或超過 6 個詞",
+      "Aufmerksamkeitsdefizit-Hyperaktivitätsstörung, unaufmerksamer Typ": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
     },
     "attention deficit-hyperactivity disorder": {
       "Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung": "含標點（不是單一說法）"
@@ -5914,8 +6547,15 @@
     "gastroduodenitis": {
       "Gastroduodenitis": "跟英文標準名相同（已是比對鍵）"
     },
+    "glaucoma 1, open angle": {
+      "Offenwinkelglaukom": "同一個詞指到 2 個預測病名（['glaucoma 1, open angle', 'open-angle glaucoma']）"
+    },
     "granulomatous disease, chronic, autosomal recessive": {
       "chronische Granulomatose, autosomal-rezessiv": "含標點（不是單一說法）"
+    },
+    "heart disease": {
+      "Herzkrankheit": "通用大類或太泛的詞",
+      "Herzerkrankung": "通用大類或太泛的詞"
     },
     "hepatic veno-occlusive disease": {
       "VOD": "長度不在 4～60 字或超過 6 個詞"
@@ -5980,6 +6620,9 @@
     "myiasis": {
       "Myiasis": "跟英文標準名相同（已是比對鍵）"
     },
+    "myositis": {
+      "Myositis": "跟英文標準名相同（已是比對鍵）"
+    },
     "nephrolithiasis": {
       "Nephrolithiasis": "跟英文標準名相同（已是比對鍵）"
     },
@@ -5991,6 +6634,7 @@
       "Ohdo-Syndrom": "同一個詞指到 2 個預測病名（['blepharophimosis - intellectual disability syndrome, ohdo type', 'ohdo syndrome and variants']）"
     },
     "open-angle glaucoma": {
+      "Offenwinkelglaukom": "同一個詞指到 2 個預測病名（['glaucoma 1, open angle', 'open-angle glaucoma']）",
       "Zulassung in einem anderen Land; zugelassene Indikation: Offenwinkelglaukom": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
     },
     "osteoarthritis": {
@@ -6001,6 +6645,9 @@
     },
     "parapsoriasis": {
       "Parapsoriasis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "paratenonitis": {
+      "Paratenonitis": "跟英文標準名相同（已是比對鍵）"
     },
     "peliosis hepatis": {
       "Peliosis hepatis": "跟英文標準名相同（已是比對鍵）"
@@ -6033,6 +6680,14 @@
     "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis": {
       "Polymikrogyrie, perisylvisch, mit Kleinhirnhypoplasie und Arthrogrypose": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
     },
+    "primary cutaneous t-cell lymphoma": {
+      "kutanes T-Zell-Lymphom": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）",
+      "kutane T-Zell-Lymphome": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）"
+    },
+    "primary cutaneous t-cell non-hodgkin lymphoma": {
+      "kutanes T-Zell-Lymphom": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）",
+      "kutane T-Zell-Lymphome": "同一個詞指到 2 個預測病名（['primary cutaneous t-cell lymphoma', 'primary cutaneous t-cell non-hodgkin lymphoma']）"
+    },
     "psoriasis": {
       "Psoriasis": "跟英文標準名相同（已是比對鍵）"
     },
@@ -6063,11 +6718,15 @@
       "Renale Hypodysplasie/Aplasie": "含標點（不是單一說法）"
     },
     "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta": {
-      "Schilddrüsenhormonresistenz durch Mutation im Schilddrüsenhormon-Rezeptor beta": "長度不在 4～60 字或超過 6 個詞"
+      "Schilddrüsenhormonresistenz durch Mutation im Schilddrüsenhormon-Rezeptor beta": "長度不在 4～60 字或超過 6 個詞",
+      "Schilddrüsenhormonresistenz durch Mutation im Schilddrüsenhormonrezeptor beta": "長度不在 4～60 字或超過 6 個詞"
     },
     "retinal dystrophy with or without extraocular anomalies": {
       "Retinale Dystrophie mit oder ohne extraokulare Anomalien": "長度不在 4～60 字或超過 6 個詞",
       "Retinale Dystrophie mit oder ohne extraokuläre Anomalien": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "retinitis": {
+      "Retinitis": "跟英文標準名相同（已是比對鍵）"
     },
     "rheumatoid arthritis": {
       "Rheumatoide Arthritis": "人工同義詞表已把這個詞給「arthritis」"
@@ -6106,6 +6765,9 @@
     },
     "thrombotic thrombocytopenic purpura": {
       "TTP": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "tinea corporis": {
+      "Tinea corporis": "跟英文標準名相同（已是比對鍵）"
     },
     "trigonitis": {
       "Trigonitis": "跟英文標準名相同（已是比對鍵）"
@@ -7159,6 +7821,78 @@
     "x-linked severe congenital neutropenia": "2026-12-02",
     "xanthogranulomatous pyelonephritis": "2026-12-02",
     "xeroderma pigmentosum": "2026-12-02",
-    "zinc, elevated plasma": "2026-12-02"
+    "zinc, elevated plasma": "2026-12-02",
+    "acute lymphoblastic leukemia": "2026-12-21",
+    "alcohol withdrawal delirium": "2026-12-21",
+    "aromatase excess syndrome": "2026-12-21",
+    "bipolar disorder": "2026-12-21",
+    "blepharophimosis-epicanthus inversus-ptosis": "2026-12-21",
+    "blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome": "2026-12-21",
+    "breast abscess": "2026-12-21",
+    "breast adenosis": "2026-12-21",
+    "calcific tendinitis": "2026-12-21",
+    "centra precocious puberty 1": "2026-12-21",
+    "conjunctival degeneration": "2026-12-21",
+    "conjunctival disorder": "2026-12-21",
+    "dermoid cyst of ovary": "2026-12-21",
+    "disease of retroperitoneum": "2026-12-21",
+    "echinococcus granulosus infectious disease": "2026-12-21",
+    "endocarditis": "2026-12-21",
+    "esophageal ulcer": "2026-12-21",
+    "eye disease": "2026-12-21",
+    "familial cutaneous telangiectasia and oropharyngeal predisposition cancer syndrome": "2026-12-21",
+    "familial male-limited precocious puberty": "2026-12-21",
+    "fat necrosis of breast": "2026-12-21",
+    "fibromyalgia": "2026-12-21",
+    "glaucoma 1, open angle": "2026-12-21",
+    "heart disease": "2026-12-21",
+    "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome": "2026-12-21",
+    "his bundle tachycardia": "2026-12-21",
+    "hyperargininemia": "2026-12-21",
+    "hypogonadotropic hypogonadism with or without anosmia": "2026-12-21",
+    "indolent plasma cell myeloma": "2026-12-21",
+    "intracranial abscess": "2026-12-21",
+    "isolated growth hormone deficiency": "2026-12-21",
+    "lactation disease": "2026-12-21",
+    "lagophthalmos": "2026-12-21",
+    "luxation of globe": "2026-12-21",
+    "major affective disorder": "2026-12-21",
+    "malignant hyperthermia of anesthesia": "2026-12-21",
+    "mcpherson robertson cammarano syndrome": "2026-12-21",
+    "microblepharon-ablephara syndrome": "2026-12-21",
+    "mitral valve disease": "2026-12-21",
+    "myelodysplastic syndrome": "2026-12-21",
+    "myositis": "2026-12-21",
+    "nephrotic syndrome": "2026-12-21",
+    "nicotine dependence": "2026-12-21",
+    "nipple carcinoma": "2026-12-21",
+    "non-renal secondary hyperparathyroidism": "2026-12-21",
+    "optic papillitis": "2026-12-21",
+    "paratenonitis": "2026-12-21",
+    "partial deletion of the long arm of chromosome 5": "2026-12-21",
+    "partial trisomy/tetrasomy of the short arm of chromosome 18": "2026-12-21",
+    "partial trisomy/tetrasomy of the short arm of chromosome 5": "2026-12-21",
+    "pediatric systemic lupus erythematosus": "2026-12-21",
+    "plasma cell myeloma": "2026-12-21",
+    "primary cutaneous t-cell lymphoma": "2026-12-21",
+    "primary cutaneous t-cell non-hodgkin lymphoma": "2026-12-21",
+    "primary ovarian failure": "2026-12-21",
+    "pseudoallergy": "2026-12-21",
+    "retinitis": "2026-12-21",
+    "sacrum chordoma": "2026-12-21",
+    "schizophreniform disorder": "2026-12-21",
+    "sickle cell-hemoglobin d disease syndrome": "2026-12-21",
+    "sporadic idiopathic steroid-resistant nephrotic syndrome": "2026-12-21",
+    "symptomatic form of fragile x syndrome in female carrier": "2026-12-21",
+    "thrombocytopenia": "2026-12-21",
+    "tinea corporis": "2026-12-21",
+    "transitional cell carcinoma": "2026-12-21",
+    "unclassified myelodysplastic syndrome": "2026-12-21",
+    "urethral disease": "2026-12-21",
+    "ventricular tachycardia": "2026-12-21",
+    "vitreous detachment": "2026-12-21",
+    "von hippel anomaly": "2026-12-21",
+    "sjogren syndrome": "2026-12-22",
+    "xerophthalmia": "2026-12-22"
   }
 }

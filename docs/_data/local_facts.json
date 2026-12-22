@@ -1,38 +1,38 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 627,
+ "drugs_total": 769,
  "level_counts": {
-  "L1": 6,
-  "L2": 17,
-  "L3": 20,
-  "L4": 16,
-  "L5": 566
+  "L1": 11,
+  "L2": 22,
+  "L3": 28,
+  "L4": 19,
+  "L5": 686
  },
- "level_na": 2,
- "public_pages": 627,
+ "level_na": 3,
+ "public_pages": 769,
  "licence_snapshot": "ch_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 508,
-  "drugs_with_current": 502,
-  "drugs_none_current": 6,
-  "drugs_without_data": 119,
+  "drugs_with_data": 630,
+  "drugs_with_current": 623,
+  "drugs_none_current": 7,
+  "drugs_without_data": 139,
   "drugs_partial": 0,
-  "items_total": 1367,
-  "items_current": 1332
+  "items_total": 1658,
+  "items_current": 1619
  },
  "reviews": {
-  "records": 941,
-  "pages": 569,
-  "public_pages_with_records": 569,
+  "records": 1069,
+  "pages": 649,
+  "public_pages_with_records": 649,
   "by_action": {
    "annotate": 8,
    "correct": 552,
-   "mechanism": 381
+   "mechanism": 509
   }
  },
  "fhir": {
-  "medication_knowledge": 627,
-  "clinical_use_definition": 3520
+  "medication_knowledge": 768,
+  "clinical_use_definition": 4400
  },
  "top_licensed": [
   {
@@ -146,6 +146,15 @@
    "i": "Klassisches Stiff-Person-Syndrom"
   },
   {
+   "t": "Methioninum",
+   "u": "/drugs/methioninum/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 0,
+   "r": 0,
+   "i": "Akne"
+  },
+  {
    "t": "Reboxetinum",
    "u": "/drugs/reboxetinum/",
    "l": "L5",
@@ -212,13 +221,13 @@
    "i": "Trigeminusneoplasie"
   },
   {
-   "t": "Phenol",
-   "u": "/drugs/phenol/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 0,
+   "t": "Nepafenacum",
+   "u": "/drugs/nepafenacum/",
+   "l": "L1",
+   "lt": 2,
+   "lv": 2,
    "r": 4,
-   "i": "acrodermatitis chronica atrophicans"
+   "i": "Augenerkrankung"
   }
  ],
  "example": {
@@ -427,29 +436,29 @@
   }
  ],
  "files": {
-  "search_index": 627,
-  "drugs_json": 627
+  "search_index": 769,
+  "drugs_json": 769
  },
  "by_level": {
   "L1": {
-   "n": 6,
-   "current": 6
+   "n": 11,
+   "current": 11
   },
   "L2": {
-   "n": 17,
-   "current": 17
+   "n": 22,
+   "current": 22
   },
   "L3": {
-   "n": 20,
-   "current": 20
+   "n": 28,
+   "current": 28
   },
   "L4": {
-   "n": 16,
-   "current": 16
+   "n": 19,
+   "current": 19
   },
   "L5": {
-   "n": 566,
-   "current": 559
+   "n": 686,
+   "current": 678
   }
  },
  "cross": {

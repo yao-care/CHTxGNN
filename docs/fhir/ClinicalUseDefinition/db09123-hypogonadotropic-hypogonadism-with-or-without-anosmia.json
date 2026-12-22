@@ -1,0 +1,23 @@
+{
+  "resourceType": "ClinicalUseDefinition",
+  "id": "db09123-hypogonadotropic-hypogonadism-with-or-without-anosmia",
+  "type": "indication",
+  "subject": [
+    {
+      "reference": "MedicationKnowledge/db09123"
+    }
+  ],
+  "indication": {
+    "diseaseSymptomProcedure": {
+      "concept": {
+        "text": "hypogonadotropic hypogonadism with or without anosmia"
+      }
+    }
+  },
+  "extension": [
+    {
+      "url": "https://chtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}

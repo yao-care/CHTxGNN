@@ -1,0 +1,23 @@
+{
+  "resourceType": "ClinicalUseDefinition",
+  "id": "db09123-symptomatic-form-of-fragile-x-syndrome-in-female-carrier",
+  "type": "indication",
+  "subject": [
+    {
+      "reference": "MedicationKnowledge/db09123"
+    }
+  ],
+  "indication": {
+    "diseaseSymptomProcedure": {
+      "concept": {
+        "text": "symptomatic form of fragile X syndrome in female carrier"
+      }
+    }
+  },
+  "extension": [
+    {
+      "url": "https://chtxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}
