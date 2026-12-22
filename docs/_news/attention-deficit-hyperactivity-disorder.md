@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 29 Beiträge, 18 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 31 Beiträge, 18 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>31 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (29)
+## Verwandte Nachrichten (31)
+
+### [ADHS als "Superpower"? Deshalb relativiert Ex-GNTM-Kandidatin Marie Nasemann diese Aussage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPcndMN2NFNnAxWkFrQTVVZUhQMXB6T0cycHdoV3lkbEJfQkcyMzhfWnNXZjB5dWZaam5EQW5UX0JBZ2tQTzFqQkp5dmhiSjNRX2ptMXVWdDd0d2c1dGowV1JoeURlY2ltMjVxTTktcUI4QkRjS3hkRjl1NzdVU0pYOE1BMjVuQVNmdHVOYzZkWFZRX1NJT3N6Zmo4d3hWc2t1T2RIU0FSZlZXMFJDVjBvZEdaZDc0RVl4R0ZTT18yZFhvMUJwYS13?oc=5)
+
+2026-12-20
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMixwFBVV95cUxPcndMN2NFNnAxWkFrQTVVZUhQMXB6T0cycHdoV3lkbEJfQkcyMzhfWnNXZjB5dWZaam5EQW5UX0JBZ2tQTzFqQkp5dmhiSjNRX2ptMXVWdDd0d2c1dGowV1JoeURlY2ltMjVxTTktcUI4QkRjS3hkRjl1NzdVU0pYOE1BMjVuQVNmdHVOYzZkWFZRX1NJT3N6Zmo4d3hWc2t1T2RIU0FSZlZXMFJDVjBvZEdaZDc0RVl4R0ZTT18yZFhvMUJwYS13?oc=5)
+
+---
+
+### [Was ADHS in der Menopause so unfassbar anstrengend macht – und was hilft](https://news.google.com/rss/articles/CBMiswFBVV95cUxNazZMeGZOa0tSWU5sVG80a3ZWMWIteHNXRG9mcFBXMWFaZ2ltNE9VREJzZ3pXOU1VX2Z5Sy1CbkEzU2gyeGk0Yl9VZ3NiR1dKWWU2eEVxcEUxMmZ4bVZCTW5KTkI0UkNqSzZxMUliemdsVHhIU3NYdDBZWVQ0dFc1QW9NRVBWLVBGZ3NvbWZ3R2NPRW9BY2U4dHBBWGNMaW1GY0ZRS0JUV0hhSDJYQmVBcl9aMA?oc=5)
+
+2026-12-20
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNazZMeGZOa0tSWU5sVG80a3ZWMWIteHNXRG9mcFBXMWFaZ2ltNE9VREJzZ3pXOU1VX2Z5Sy1CbkEzU2gyeGk0Yl9VZ3NiR1dKWWU2eEVxcEUxMmZ4bVZCTW5KTkI0UkNqSzZxMUliemdsVHhIU3NYdDBZWVQ0dFc1QW9NRVBWLVBGZ3NvbWZ3R2NPRW9BY2U4dHBBWGNMaW1GY0ZRS0JUV0hhSDJYQmVBcl9aMA?oc=5)
+
+---
 
 ### [„Dann etikettieren wir ihn mit ADHS, weil er nicht leisten kann, was wir von ihm verlangen“](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjBzNURjWWxaNFlPTVBCSmNUc2hzeENJcnBGbjMtbVpLQUg1SGhYTWVPZWp4N1M4RWFtWFlmcm9SV2s2SVg5VDJRWEFyaFRTUjdCaFZaT3doS2VJSWI2ZG5GeUFNNVJIUTVVXzNPcUJZYUQwcjVBdGUtaGxuSUlzdkRFMWpiZHZTdjBEOFNJMXRESkxndUZ0MUkxZ21XTTc1VWtLaktPTDI1Yk1iMzFKcmttRGhjMEtEQXB3NmdMSGFUUUpOQnBEU2pzYTVqOUtUaWhVekNqWkZOSGlOakZEa1RDUTNGQ3E3dXVaUHVOcTl1ZmFONkIwd2NEZlVFZw?oc=5)
 

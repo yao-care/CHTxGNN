@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Micafunginum. 1 vorhergesagte Indikationen."
 permalink: /news/micafunginum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Micafunginum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Micafunginum?">
-<strong>Micafunginum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Micafunginum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Micafunginum mit d
 <p><a href="{{ '/drugs/micafunginum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Wie es zu einer Blasenentzündung kommt – und was hilft - Weser Kurier](https://news.google.com/rss/articles/CBMiwgFBVV95cUxON3Q1dHIyWjBhRElaTG5OVDV6YlNtbFBnQlFVbXR4VFF2YmNoOXhlanhzdWkxQVRxcE1SQ3ZPRUZ5b3pmcTdtR214bXJ2ZTZ1cUQtWHFaRGFtU3V6MmY5VVlSWGUzZ2JLYUhpZVRvNDlmcndNM1I3bV94LVlIa01VYmpmNEZKQkZ6RzRIcHp1c2tEOWE0SFQ3T2RpeERhSVRWOG1HUkFnWUdIZHpTajBPSW9tVk9pODlJMEFfM3FQZ1VJdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Blasenentzündung</span>
+
+<span class="news-basis">Bezug: “Blasenentzündung” → vorhergesagte Indikation „Harnwegsinfektion (urinary tract infection (disease))“ (L3)</span>
+
+Quelle: [Weser Kurier](https://news.google.com/rss/articles/CBMiwgFBVV95cUxON3Q1dHIyWjBhRElaTG5OVDV6YlNtbFBnQlFVbXR4VFF2YmNoOXhlanhzdWkxQVRxcE1SQ3ZPRUZ5b3pmcTdtR214bXJ2ZTZ1cUQtWHFaRGFtU3V6MmY5VVlSWGUzZ2JLYUhpZVRvNDlmcndNM1I3bV94LVlIa01VYmpmNEZKQkZ6RzRIcHp1c2tEOWE0SFQ3T2RpeERhSVRWOG1HUkFnWUdIZHpTajBPSW9tVk9pODlJMEFfM3FQZ1VJdw?oc=5)
+
+---
 
 ### [Erstaunliche Fakten zur Blasenentzündung: Manchmal sind Kondome schuld](https://news.google.com/rss/articles/CBMiygFBVV95cUxOOTJkdHFvNEtGdkQ2ZHVNTmdfdHhKSlBmM01NYmVkQ2RlWHM2VWU4OGhKZVNoaUl0RkZGZng2U3V2anJRTk5tcFFlU0dwUlhfRTE2TExaUU5hMDg4UmI1LWNVYlExaFZxM3FMS0ZydU1hSkliSXBWMU1NWjE4bU1nWE1BNl93TWhpRjUxVlVnN05ZWU81ZkNJT2d6Tmc5M1Zkek9pSXViNDNOYzNQaTBYQ3BZT2JhYThzSDNkWUh6NVB6YTFKOV9QYzRB?oc=5)
 

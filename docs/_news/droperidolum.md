@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Droperidolum?">
-<strong>Droperidolum</strong> hat derzeit <strong>47 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Droperidolum</strong> hat derzeit <strong>49 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Droperidolum mit d
 <p><a href="{{ '/drugs/droperidolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (47)
+## Verwandte Nachrichten (49)
 
 ### [Grippe, Erkältung oder Corona? Diese Symptome machen den Unterschied](https://news.google.com/rss/articles/CBMimgFBVV95cUxPakNsejhJQVpSME9yYV9XRVBiSlM2UGk2d0o1TklSN3RUeVhmYnZiVThQSXNDLUUwLTJHdTVpX2RvdGFPUG9xM0dhZ0VnUzhDeXdGNWw4RUFPbHduY1c1UnFVeWQtUlp3enJPenFyM2RhRUs1V1RBNUE1M2FIdmR0c0NDRUhMTkI3VUp5S1F5YVMzclVaU3pkMGF3?oc=5)
 
@@ -81,6 +81,26 @@ Quelle: [CHIP](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVFppYTduWmpX
 <span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNSE9YNkJoQWtzckoxRFE0SGpEZnp3UEZjbVowd2t6Z2MydmVBRFprQ2JKN19EMGdTOUJoMVhYdEdIbWVIQlJTcmhqbXZXNTExU0c0VHZpOXl4Mk50YjFucjhBbFJ6MUI4azAtV2taZ29SemVITTBPS211Z3EtRUJJSVYwcUVWTkJfczdSQlZlVDVmZw?oc=5)
+
+---
+
+### [ADHS als "Superpower"? Deshalb relativiert Ex-GNTM-Kandidatin Marie Nasemann diese Aussage](https://news.google.com/rss/articles/CBMixwFBVV95cUxPcndMN2NFNnAxWkFrQTVVZUhQMXB6T0cycHdoV3lkbEJfQkcyMzhfWnNXZjB5dWZaam5EQW5UX0JBZ2tQTzFqQkp5dmhiSjNRX2ptMXVWdDd0d2c1dGowV1JoeURlY2ltMjVxTTktcUI4QkRjS3hkRjl1NzdVU0pYOE1BMjVuQVNmdHVOYzZkWFZRX1NJT3N6Zmo4d3hWc2t1T2RIU0FSZlZXMFJDVjBvZEdaZDc0RVl4R0ZTT18yZFhvMUJwYS13?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [Joyn](https://news.google.com/rss/articles/CBMixwFBVV95cUxPcndMN2NFNnAxWkFrQTVVZUhQMXB6T0cycHdoV3lkbEJfQkcyMzhfWnNXZjB5dWZaam5EQW5UX0JBZ2tQTzFqQkp5dmhiSjNRX2ptMXVWdDd0d2c1dGowV1JoeURlY2ltMjVxTTktcUI4QkRjS3hkRjl1NzdVU0pYOE1BMjVuQVNmdHVOYzZkWFZRX1NJT3N6Zmo4d3hWc2t1T2RIU0FSZlZXMFJDVjBvZEdaZDc0RVl4R0ZTT18yZFhvMUJwYS13?oc=5)
+
+---
+
+### [Was ADHS in der Menopause so unfassbar anstrengend macht – und was hilft](https://news.google.com/rss/articles/CBMiswFBVV95cUxNazZMeGZOa0tSWU5sVG80a3ZWMWIteHNXRG9mcFBXMWFaZ2ltNE9VREJzZ3pXOU1VX2Z5Sy1CbkEzU2gyeGk0Yl9VZ3NiR1dKWWU2eEVxcEUxMmZ4bVZCTW5KTkI0UkNqSzZxMUliemdsVHhIU3NYdDBZWVQ0dFc1QW9NRVBWLVBGZ3NvbWZ3R2NPRW9BY2U4dHBBWGNMaW1GY0ZRS0JUV0hhSDJYQmVBcl9aMA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNazZMeGZOa0tSWU5sVG80a3ZWMWIteHNXRG9mcFBXMWFaZ2ltNE9VREJzZ3pXOU1VX2Z5Sy1CbkEzU2gyeGk0Yl9VZ3NiR1dKWWU2eEVxcEUxMmZ4bVZCTW5KTkI0UkNqSzZxMUliemdsVHhIU3NYdDBZWVQ0dFc1QW9NRVBWLVBGZ3NvbWZ3R2NPRW9BY2U4dHBBWGNMaW1GY0ZRS0JUV0hhSDJYQmVBcl9aMA?oc=5)
 
 ---
 

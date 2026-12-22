@@ -229,6 +229,16 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR
 
 ---
 
+### [Pilomyxoides Astrozytom! Bitte hilf meiner Tochter! - Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybVhwR1lLX0d4QzhfNEdHMXFkUUhKU3paX0Y5NkFXMThjVVYxOUQ2RVFaT2VwbnZDeDlDR254Uy1FLTBYeEtjMUFMa1lwRzEwN0NDbGVrdzJwTkgzYjBrM2tZYlJrakhDU1ZwcXpjejM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Astrozytom</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybVhwR1lLX0d4QzhfNEdHMXFkUUhKU3paX0Y5NkFXMThjVVYxOUQ2RVFaT2VwbnZDeDlDR254Uy1FLTBYeEtjMUFMa1lwRzEwN0NDbGVrdzJwTkgzYjBrM2tZYlJrakhDU1ZwcXpjejM?oc=5)
+
+---
+
 ### [Fischöl gegen Krebs? Studie zeigt überraschende Wirkung von Omega-3-Fettsäuren - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">Krebs</span>
@@ -526,16 +536,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE95R
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlppVnlROHdJY1Jxc3U3OUhwcU9UbTdidEJuTVFHdU02YVREOXRwNGJueVhnMTdVV1RnZWFwaUVSRjlZcnNUYVl2ejdlcWs5MTRIU1QyYkNmQWpWd09uQ1oxejVXT1pnN05va0l2ZGtzYmpDWXBadkNQdUtJQjVGb1JYaWRPUjREU0ZZSlZra1lSaWY5SWJueXdad09FcjFNNmx3RVFoZFV6cV9WQ3c?oc=5)
-
----
-
-### [Das Krebs-Darm-Paradox](https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllLZ09mZWtWN1ZYSEVmVVMzX0hjUHRJR0VkQXl3ZlFRQnVIeWV5emtGU0xNSW5hUEdGTjhiU01WVy1panhYY05hTnhaMDJJX3FPdFM1Q0dmYw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L2)</span>
-
-Quelle: [RTL+](https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SW4tM0pIVllLZ09mZWtWN1ZYSEVmVVMzX0hjUHRJR0VkQXl3ZlFRQnVIeWV5emtGU0xNSW5hUEdGTjhiU01WVy1panhYY05hTnhaMDJJX3FPdFM1Q0dmYw?oc=5)
 
 ---
 
