@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Abataceptum. 7 vorhergesagte Indikationen."
 permalink: /news/abataceptum/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Abataceptum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Abataceptum?">
-<strong>Abataceptum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Abataceptum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Abataceptum mit de
 <p><a href="{{ '/drugs/abataceptum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab - AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm5HLXlsajB5Rk9XTXE4dDdaN1BrXzJVdk9HazdYQ0Y4WXd0VnNWVUZIQVNJYjhnWm9WaGxURldNemozOXdKSnNzTS0zNjdlZFZTZE5INUIyY0g5TDNQQXotRDgwX0I1YWtKaWk2aVBsTW9SYUxtMnNSZWVKZlgyVTdXLWpVc1RhRDNVMW5tMGFCdjFqN25FbTdfMHNkUkZBYzlWVXdfYmhMYjVkZU5pREZ5WEd0a2RCSzQ5cWNjYmJnbXIy?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Spondylitis ankylosans</span>
+
+<span class="news-basis">Bezug: “Spondylitis ankylosans” → vorhergesagte Indikation „Spondylitis ankylosans (ankylosing spondylitis)“ (L4)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm5HLXlsajB5Rk9XTXE4dDdaN1BrXzJVdk9HazdYQ0Y4WXd0VnNWVUZIQVNJYjhnWm9WaGxURldNemozOXdKSnNzTS0zNjdlZFZTZE5INUIyY0g5TDNQQXotRDgwX0I1YWtKaWk2aVBsTW9SYUxtMnNSZWVKZlgyVTdXLWpVc1RhRDNVMW5tMGFCdjFqN25FbTdfMHNkUkZBYzlWVXdfYmhMYjVkZU5pREZ5WEd0a2RCSzQ5cWNjYmJnbXIy?oc=5)
+
+---
 
 ### [Vorschau: aktiv und gesund • Medfluencer / Rheumatoide Arthritis / Was ist Glück? / ADHS bei Erwachsenen - ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5)
 

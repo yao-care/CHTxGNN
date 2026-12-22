@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Calcipotriol. 10 vorhergesagte Indikationen."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nachrichten zu Calcipotriol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Calcipotriol?">
-<strong>Calcipotriol</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Calcipotriol</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Calcipotriol mit d
 <p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (11)
 
 ### [Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht - mgo medizin](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Calcipotriol mit d
 <span class="news-basis">Bezug: “Vulvakarzinom” → vorhergesagte Indikation „vulvar neoplasm“ (L5)</span>
 
 Quelle: [mgo medizin](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5)
+
+---
+
+### [Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Bezug: “psoriasis” → ursprüngliche Indikation</span>
+
+Quelle: [Psoriasis-Netz](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5)
 
 ---
 

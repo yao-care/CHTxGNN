@@ -1,7 +1,542 @@
 {
-  "generated": "2026-12-21T19:28:01.353222+00:00",
-  "count": 424,
+  "generated": "2026-12-22T01:54:13.795361+00:00",
+  "count": 428,
   "news": [
+    {
+      "id": "17d35ad932ae",
+      "title": "Montelukast bei Kleinkindern mit Schlafstörungen verbunden",
+      "published": "2026-12-20T07:34:47+00:00",
+      "sources": [
+        {
+          "name": "imTicker",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fa6b260c68b",
+      "title": "Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll",
+      "published": "2026-12-19T20:18:25+00:00",
+      "sources": [
+        {
+          "name": "Psoriasis-Netz",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumabum",
+              "name": "Natalizumabum",
+              "url": "/drugs/natalizumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73fec4b20a3e",
+      "title": "Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab - AD HOC NEWS",
+      "published": "2026-12-19T07:30:32+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm5HLXlsajB5Rk9XTXE4dDdaN1BrXzJVdk9HazdYQ0Y4WXd0VnNWVUZIQVNJYjhnWm9WaGxURldNemozOXdKSnNzTS0zNjdlZFZTZE5INUIyY0g5TDNQQXotRDgwX0I1YWtKaWk2aVBsTW9SYUxtMnNSZWVKZlgyVTdXLWpVc1RhRDNVMW5tMGFCdjFqN25FbTdfMHNkUkZBYzlWVXdfYmhMYjVkZU5pREZ5WEd0a2RCSzQ5cWNjYmJnbXIy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ankylosing spondylitis",
+          "keyword": "Spondylitis ankylosans",
+          "related_drugs": [
+            {
+              "slug": "abataceptum",
+              "name": "Abataceptum",
+              "url": "/drugs/abataceptum/"
+            },
+            {
+              "slug": "etofenamatum",
+              "name": "Etofenamatum",
+              "url": "/drugs/etofenamatum/"
+            },
+            {
+              "slug": "tocilizumabum",
+              "name": "Tocilizumabum",
+              "url": "/drugs/tocilizumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74d595eaeea4",
+      "title": "Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe",
+      "published": "2026-12-18T09:39:00+00:00",
+      "sources": [
+        {
+          "name": "Newsflash24",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVg2Y0xoOWdBUi15ay1Qal9JQjllUk9KNG5vaGN6UE9ETUcxR2JMR0pteTNucGNNTldzZjk2WG1JMHlKeHVQYXlCYUYtNUFEcE9rWjUzTC1tLTIybHFtR19hcm9aVmdqaHJnSFlGbWJOMXVGV255TjUzOFBTdk1fUjRZSHR2ZmczRHpDOVY3OFJidFJfZ25TY3ZWMUhiUWNkS1BLb2M4TUp6NVk4aE4yU3FzblRqaENWQUpIR3NaUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5fa0f73f7031",
+      "title": "Sechs Tipps gegen Müdigkeit und Schlafstörungen in der Weihnachtszeit - Gazeta Express",
+      "published": "2026-12-17T19:26:00+00:00",
+      "sources": [
+        {
+          "name": "Gazeta Express",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZExpcFJCd2VSN2V2b0NFUVl4c1BzZHRtWXJpemJfTTBkd0c5NzZSdTF4TXFXeE83RUpKb0dUaUJQSHFGLUlYaWVvdnNicXlFX2lLWV9BcWVJV2xHckNLb0Fkc2NpckplWERiWXUzcVJGWXJKMzNmR0dELTNYbzctVnByQmU4d2w0MHc3MWFWT3V6aFFUbXRZaVZRQ2ZTRVRzNm13ZGhjdkhpVkxqOTBlVXM2SWlaVUFrU1pjM1BjZ1lIeGc0UkU2bg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fbcc1e315d2",
+      "title": "Die Schizophrenie des Interventionisten Howard Lutnick",
+      "published": "2026-12-17T17:15:00+00:00",
+      "sources": [
+        {
+          "name": "Börsen-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "Schizophrenie",
+          "related_drugs": [
+            {
+              "slug": "bromocriptinum",
+              "name": "Bromocriptinum",
+              "url": "/drugs/bromocriptinum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a87ef40b45da",
+      "title": "Schlafstörungen - Quälende Nächte: Wenn Schlaf zur Belastung wird - Kronen Zeitung",
+      "published": "2026-12-17T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WZnhOMnFJQmtCWDFCSGFiOE1MclFoQ3N1OTh0WFdhT3MyM1RFdVMzb3FScVJxT2hhVWd6b0FTNW5HZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce7175aef1e7",
+      "title": "Video: Was Sie über eine Schilddrüsenüberfunktion wissen sollten - RP Online",
+      "published": "2026-12-17T06:54:00+00:00",
+      "sources": [
+        {
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSENhb2hfVFZrTDBDeUViQXFCUTRPOWZ1V19wN1RqU016WExJOE5PZ3BHU2N2czV4Q3Jrc3BZMEViQ0hUZ21fTV9kNExGSEpJc0V6MFpPRU9JdmdqWGZnZUlUWlZoUUt3UXZUcERYOGlpcTJpem1YYjQzX1d4cV9pSk0xcmZENzZlb0Jya01rMDM0NndCaTFRdjMwRTh0TVduRHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "Schilddrüsenüberfunktion",
+          "related_drugs": [
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            },
+            {
+              "slug": "valine",
+              "name": "Valine",
+              "url": "/drugs/valine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fffdf9f039ee",
+      "title": "Schlafgesundheit - Fast 40 Prozent der Menschen in der zweiten Lebenshälfte berichten von Schlafstörungen",
+      "published": "2026-12-17T06:11:10+00:00",
+      "sources": [
+        {
+          "name": "Deutschlandfunk",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnZ1WlNRenlyS3hqOTJTY212S2tJR2RjdmJTNDNtZjNVNlpZd2dZRk45MXdDeVBvTW9SZEVzWkZDM1JaQUp1Q09NeVlqRVB2MC1VZ1YzZUZjWklyeUZxWm9XdDFWVFh3MnZ4U0FIMmtfYnRUdmZsMHpTNVNxNnBUV01XUmZTRkgzSDZ0a1ZmWU94NXhBYVJuYUN2eEJwMnlBNXl6TU5WR2dRLVF6MHR0eV9mQ2w1LUVsSWdCdTVKYTJLelBXUWx3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "Schlafstörungen",
+          "related_drugs": [
+            {
+              "slug": "alprazolamum",
+              "name": "Alprazolamum",
+              "url": "/drugs/alprazolamum/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clothiapine",
+              "name": "Clothiapine",
+              "url": "/drugs/clothiapine/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "midazolamum",
+              "name": "Midazolamum",
+              "url": "/drugs/midazolamum/"
+            },
+            {
+              "slug": "modafinilum",
+              "name": "Modafinilum",
+              "url": "/drugs/modafinilum/"
+            },
+            {
+              "slug": "oxazepamum",
+              "name": "Oxazepamum",
+              "url": "/drugs/oxazepamum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c38cb70b674d",
+      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
+      "published": "2026-12-16T07:07:04+00:00",
+      "sources": [
+        {
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprostum",
+              "name": "Travoprostum",
+              "url": "/drugs/travoprostum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "4ece4418f8d8",
       "title": "HAYA Therapeutics schließt Teil 1 der Phase-1-Studie mit HTX-001 mit günstigem Sicherheitsprofil ab und verabreicht dem ersten Patienten mit nicht-obstruktiver hypertropher Kardiomyopathie (nHCM) die erste Dosis - Yahoo! Finanzen Deutschland",
@@ -137,61 +672,6 @@
               "slug": "caplacizumabum",
               "name": "Caplacizumabum",
               "url": "/drugs/caplacizumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -1888,76 +2368,6 @@
       ]
     },
     {
-      "id": "4fbcc1e315d2",
-      "title": "Die Schizophrenie des Interventionisten Howard Lutnick",
-      "published": "2026-12-17T17:15:00+00:00",
-      "sources": [
-        {
-          "name": "Börsen-Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "Schizophrenie",
-          "related_drugs": [
-            {
-              "slug": "bromocriptinum",
-              "name": "Bromocriptinum",
-              "url": "/drugs/bromocriptinum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ce7175aef1e7",
-      "title": "Video: Was Sie über eine Schilddrüsenüberfunktion wissen sollten - RP Online",
-      "published": "2026-12-17T06:54:00+00:00",
-      "sources": [
-        {
-          "name": "RP Online",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSENhb2hfVFZrTDBDeUViQXFCUTRPOWZ1V19wN1RqU016WExJOE5PZ3BHU2N2czV4Q3Jrc3BZMEViQ0hUZ21fTV9kNExGSEpJc0V6MFpPRU9JdmdqWGZnZUlUWlZoUUt3UXZUcERYOGlpcTJpem1YYjQzX1d4cV9pSk0xcmZENzZlb0Jya01rMDM0NndCaTFRdjMwRTh0TVduRHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hyperthyroidism",
-          "keyword": "Schilddrüsenüberfunktion",
-          "related_drugs": [
-            {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
-            },
-            {
-              "slug": "valine",
-              "name": "Valine",
-              "url": "/drugs/valine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e5f2098a9383",
       "title": "Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft",
       "published": "2026-12-16T19:25:10+00:00",
@@ -1992,31 +2402,6 @@
               "slug": "tropicamidum",
               "name": "Tropicamidum",
               "url": "/drugs/tropicamidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c38cb70b674d",
-      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen",
-      "published": "2026-12-16T07:07:04+00:00",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "idiopathic spontaneous coronary artery dissection",
-          "keyword": "SCAD",
-          "related_drugs": [
-            {
-              "slug": "travoprostum",
-              "name": "Travoprostum",
-              "url": "/drugs/travoprostum/"
             }
           ]
         }
@@ -4010,71 +4395,6 @@
       ]
     },
     {
-      "id": "5fa0f73f7031",
-      "title": "Sechs Tipps gegen Müdigkeit und Schlafstörungen in der Weihnachtszeit - Gazeta Express",
-      "published": "2026-12-17T19:26:00+00:00",
-      "sources": [
-        {
-          "name": "Gazeta Express",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZExpcFJCd2VSN2V2b0NFUVl4c1BzZHRtWXJpemJfTTBkd0c5NzZSdTF4TXFXeE83RUpKb0dUaUJQSHFGLUlYaWVvdnNicXlFX2lLWV9BcWVJV2xHckNLb0Fkc2NpckplWERiWXUzcVJGWXJKMzNmR0dELTNYbzctVnByQmU4d2w0MHc3MWFWT3V6aFFUbXRZaVZRQ2ZTRVRzNm13ZGhjdkhpVkxqOTBlVXM2SWlaVUFrU1pjM1BjZ1lIeGc0UkU2bg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "Schlafstörungen",
-          "related_drugs": [
-            {
-              "slug": "alprazolamum",
-              "name": "Alprazolamum",
-              "url": "/drugs/alprazolamum/"
-            },
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "clothiapine",
-              "name": "Clothiapine",
-              "url": "/drugs/clothiapine/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "midazolamum",
-              "name": "Midazolamum",
-              "url": "/drugs/midazolamum/"
-            },
-            {
-              "slug": "modafinilum",
-              "name": "Modafinilum",
-              "url": "/drugs/modafinilum/"
-            },
-            {
-              "slug": "oxazepamum",
-              "name": "Oxazepamum",
-              "url": "/drugs/oxazepamum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6259d6541cae",
       "title": "Schlafstörungen bei anhaltenden verletzungsbedingten Schmerzen - Biermann Medizin",
       "published": "2026-12-17T13:01:31+00:00",
@@ -4082,136 +4402,6 @@
         {
           "name": "Biermann Medizin",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGFGbXk4OWJ5d3M4eEFIRDcxZm4wc1RpWUZWYUc3al9qa2dYRG14SGYyakIydmhUSDNTRXp6YWdqdkl1NmwwVXczX0cxV0RlSWVHdFdBdjMyLUg1UzZHR0FVNnBSSTlEcE94T19rQVcybEZXbTc4eUk0aUVoNEtueVN1MDhQb2hzSkRONGExY0hsU1RLYnZr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "Schlafstörungen",
-          "related_drugs": [
-            {
-              "slug": "alprazolamum",
-              "name": "Alprazolamum",
-              "url": "/drugs/alprazolamum/"
-            },
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "clothiapine",
-              "name": "Clothiapine",
-              "url": "/drugs/clothiapine/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "midazolamum",
-              "name": "Midazolamum",
-              "url": "/drugs/midazolamum/"
-            },
-            {
-              "slug": "modafinilum",
-              "name": "Modafinilum",
-              "url": "/drugs/modafinilum/"
-            },
-            {
-              "slug": "oxazepamum",
-              "name": "Oxazepamum",
-              "url": "/drugs/oxazepamum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a87ef40b45da",
-      "title": "Schlafstörungen - Quälende Nächte: Wenn Schlaf zur Belastung wird - Kronen Zeitung",
-      "published": "2026-12-17T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "Kronen Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WZnhOMnFJQmtCWDFCSGFiOE1MclFoQ3N1OTh0WFdhT3MyM1RFdVMzb3FScVJxT2hhVWd6b0FTNW5HZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "Schlafstörungen",
-          "related_drugs": [
-            {
-              "slug": "alprazolamum",
-              "name": "Alprazolamum",
-              "url": "/drugs/alprazolamum/"
-            },
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "clothiapine",
-              "name": "Clothiapine",
-              "url": "/drugs/clothiapine/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "midazolamum",
-              "name": "Midazolamum",
-              "url": "/drugs/midazolamum/"
-            },
-            {
-              "slug": "modafinilum",
-              "name": "Modafinilum",
-              "url": "/drugs/modafinilum/"
-            },
-            {
-              "slug": "oxazepamum",
-              "name": "Oxazepamum",
-              "url": "/drugs/oxazepamum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fffdf9f039ee",
-      "title": "Schlafgesundheit - Fast 40 Prozent der Menschen in der zweiten Lebenshälfte berichten von Schlafstörungen",
-      "published": "2026-12-17T06:11:10+00:00",
-      "sources": [
-        {
-          "name": "Deutschlandfunk",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnZ1WlNRenlyS3hqOTJTY212S2tJR2RjdmJTNDNtZjNVNlpZd2dZRk45MXdDeVBvTW9SZEVzWkZDM1JaQUp1Q09NeVlqRVB2MC1VZ1YzZUZjWklyeUZxWm9XdDFWVFh3MnZ4U0FIMmtfYnRUdmZsMHpTNVNxNnBUV01XUmZTRkgzSDZ0a1ZmWU94NXhBYVJuYUN2eEJwMnlBNXl6TU5WR2dRLVF6MHR0eV9mQ2w1LUVsSWdCdTVKYTJLelBXUWx3?oc=5"
         }
       ],
       "keywords": [

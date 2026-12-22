@@ -1,369 +1,512 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-21T19:25:52.153613+00:00",
-  "count": 23,
+  "fetched_at": "2026-12-22T01:51:57.530396+00:00",
+  "count": 34,
   "queries": [
-    "Hypermobilität des Steissbeins",
-    "Hyperphosphatämie",
-    "Hyperthyreose",
-    "Hypertrichose",
-    "Hypervitaminose",
-    "Hypoalphalipoproteinämie",
-    "Hypophysenkarzinom",
-    "Hypotension",
-    "Hypotonie",
-    "Hypotrichosis simplex der Kopfhaut",
-    "Hämangioendotheliom",
-    "Hämoglobinopathie",
-    "Hämoglobinopathien",
-    "Hämophilie",
-    "Hämophilie C",
-    "IPMN",
-    "Idiopathische kupferassoziierte Zirrhose",
-    "Ileus",
-    "Iminoglycinurie",
-    "Immunthrombozytopenische Purpura",
-    "Impetigo contagiosa",
-    "Induratio penis plastica",
-    "Infektiöse Bovine Rhinotracheitis",
-    "Infektiöse Mittelohrentzündung",
-    "Infektiöse Otitis media",
-    "Inhalationsbotulismus",
-    "Innenohrentzündung",
-    "Innenschielen",
-    "Intrakranielle Arteriosklerose",
-    "Ischiadikusläsion",
-    "Ischiasnervschädigung",
-    "Isotretinoin-ähnliches Syndrom",
-    "Jodmangelkropf",
-    "Jodmangelstruma",
-    "Kaposi's sarcoma",
-    "Kardiomyopathie",
-    "Karzinom",
-    "Katecholaminerge polymorphe ventrikuläre Tachykardie",
-    "Katzen-Aids",
-    "Kaudasyndrom",
-    "Kehldeckel-Neoplasie",
-    "Kehldeckelentzündung",
-    "Kehlkopfentzündung",
-    "Keratitis e lagophthalmo",
-    "Keratoconjunctivitis epidemica",
-    "Keratoconjunctivitis punctata",
-    "Keratoconjunctivitis sicca",
-    "Keratokonjunktivitis vernalis",
-    "Kernkatarakt",
-    "Kieferzyste",
-    "Kinderdemenz",
-    "Kinderrheuma",
-    "Kinderrheumatismus",
-    "King-Denborough-Syndrom",
-    "Klassisches Stiff-Person-Syndrom",
-    "Kleienpilzflechte",
-    "Kleinhirnataxie",
-    "Kleinzelliges Lungenkarzinom",
-    "Knochenauswuchs",
-    "Koenurose"
+    "Richter-Transformation",
+    "Riesenpapillenkonjunktivitis",
+    "Rippenfellkrebs",
+    "Rosazea-Bindehautentzündung",
+    "Rosazea-Konjunktivitis",
+    "Rückenmarksentzündung",
+    "SA-Block",
+    "SCAD",
+    "SCLC",
+    "SIV-Infektion",
+    "SSSS",
+    "Salmonelleninfektion",
+    "Salmonellenvergiftung",
+    "Salmonellose",
+    "Sanfilippo-Syndrom",
+    "Sarkoglykanopathie",
+    "Scheidenpilz",
+    "Scheidentrockenheit in den Wechseljahren",
+    "Scheie-Syndrom",
+    "Schenkelblock",
+    "Schilddrüsenhormonresistenz",
+    "Schilddrüsenüberfunktion",
+    "Schizoide Persönlichkeitsstörung",
+    "Schizophrenie",
+    "Schizotype Persönlichkeitsstörung",
+    "Schizotypische Persönlichkeitsstörung",
+    "Schlafkrankheit Narkolepsie",
+    "Schlafstörungen",
+    "Schlaganfallerkrankung",
+    "Schubförmig remittierende Multiple Sklerose",
+    "Schuppenflechte",
+    "Schwangerschaftsvergiftung",
+    "Schwannom",
+    "Schwere kongenitale Neutropenie",
+    "Schwere nicht-proliferative diabetische Retinopathie",
+    "Schwere nichtproliferative diabetische Retinopathie",
+    "Seborrhoische Dermatitis",
+    "Seborrhoische Keratose",
+    "Seborrhoisches Ekzem",
+    "Sehnenentzündung",
+    "Septische Arthritis",
+    "Septumdefekt",
+    "Seromukotympanon",
+    "Serpinopathie mit toxischer Serpin-Polymerisation",
+    "Sicca-Syndrom",
+    "Sichelzell-Beta-Thalassämie",
+    "Sick-Sinus-Syndrom",
+    "Simian-Immundefizienz-Virus-Infektion",
+    "Simian-Immundefizienzvirus-Infektion",
+    "Simiane Immundefizienzvirus-Infektion",
+    "Sinusknotenerkrankung",
+    "Sinusknotensyndrom",
+    "Sklerosierende Cholangitis",
+    "Solides pseudopapilläres Pankreaskarzinom",
+    "Soor",
+    "Soorösophagitis",
+    "Speiseröhrenerkrankung",
+    "Spezifische Entwicklungsstörung",
+    "Spinalkanalstenose der Lendenwirbelsäule",
+    "Spondylitis ankylosans"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "a914ef25bd35",
-      "title": "Radio - Lindweiler.de",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Radio&nbsp;&nbsp;Lindweiler.de",
+      "id": "c38cb70b674d",
+      "title": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen - healthcare-in-europe.com",
+      "published": "2026-12-16T07:07:04+00:00",
+      "summary": "SCAD: unterschätzte Herzinfarkt-Ursache bei Frauen&nbsp;&nbsp;healthcare-in-europe.com",
       "sources": [
         {
-          "name": "Lindweiler.de",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzZkFkcUpqX0d4djVoNjBqUkZDcWtmNFRhX3RwVlpDandiVGVTbmU3ZGdHUG9xZllHTDdvSlhwX0dEOHJWQUpr?oc=5"
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0x0QmFMZkdHejdPdTJvMFpGd0FLcVhPaVZWRURySnlFT0NsU0JzTjZLOEs5OExxZGxqQ2NVREJlQ3VYUGVtSmZzemtjaFVuZzlBMWNLa2lNNi15WVpkVVNoMnh3WFFPMjBPUkNyR0plc3h4dHBhVzNPdnRPNnBBN2ZZSVRYemFYQ1RwUy1Ec1YtMWRlWmFv?oc=5"
         }
       ],
-      "query": "Hypotension"
+      "query": "SCAD"
     },
     {
-      "id": "59da657d04c8",
-      "title": "Novo Nordisk Aktie: Denecimig liefert über zwei Jahre! - Finanztrends",
-      "published": "2026-12-19T22:07:09+00:00",
-      "summary": "Novo Nordisk Aktie: Denecimig liefert über zwei Jahre!&nbsp;&nbsp;Finanztrends",
+      "id": "cadaefac702f",
+      "title": "Program tv dla In aller Freundschaft 13 - Pilot WP",
+      "published": "2026-12-21T11:20:00+00:00",
+      "summary": "Program tv dla In aller Freundschaft 13&nbsp;&nbsp;Pilot WP",
       "sources": [
         {
-          "name": "Finanztrends",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalFEOW9tNElwZ3BnN0JYT0RQR3MxWDF5NENKaS16ZHBJZ1NsdUFDV2o2R1IxRUVZR1V6WWFReUJEbG96VllzZGY0Q3Z6a1NVV1ZUMG9xY2FVSnNvbVJ4a0JwU2I3N1ZUZlE2Q3RaNGl0cm5nNldsZmpzS3JRb3lRZUN3MTE3Z3hscVhseTZNdFA?oc=5"
+          "name": "Pilot WP",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU9MTzhUZ1E3Ym8xN2sxdjhJV3Y0WjAzR2NNcFN1cVN0Tm5HT2t5bzJPN2pZVzEtWWp5VHNqY3lRWHg2bmNibWF0Z0xHVlJ5TkxQWHRCbWlhUTBpRkIxQUpTYkU5eFg2aTNhT1JLaU5tajNNLXJQM0Q4d3pwbEU3UUE4aE41alQ5MktBTUZ2N2Q4bmJIOENzTEhIbzM?oc=5"
         }
       ],
-      "query": "Hämophilie"
+      "query": "Salmonellenvergiftung"
     },
     {
-      "id": "c27e7447e9e0",
-      "title": "Novo Nordisk Aktie: Wegovy-Tablette zieht nach Dänemark! - Kapitalmarktexperten",
-      "published": "2026-12-19T16:25:50+00:00",
-      "summary": "Novo Nordisk Aktie: Wegovy-Tablette zieht nach Dänemark!&nbsp;&nbsp;Kapitalmarktexperten",
-      "sources": [
-        {
-          "name": "Kapitalmarktexperten",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2s2QklHSDJ4TU9WRzNoM0xuOGhuekFSSnlmR2ZGSXNIVlZIY1I4Y1pNUHkzWGV6MGRQeVRVZlB1a3ZqQUdlRVpTamptT2hGZlpLWDZGano4ZmJ6c3FwMlVyVURqSkNQa3ZOT2c1UXl6TGZRU3FpYzJQallUbHlOc3J0VnlCeDhvamlhY2dqcFFQYWw5WV80?oc=5"
-        }
-      ],
-      "query": "Hämophilie"
-    },
-    {
-      "id": "12a4e93a61ca",
-      "title": "Schwerbehinderung: Bundesrat billigt neue GdB-Regeln für Blutkrankheiten - Bürger & Geld",
-      "published": "2026-12-18T16:14:06+00:00",
-      "summary": "Schwerbehinderung: Bundesrat billigt neue GdB-Regeln für Blutkrankheiten&nbsp;&nbsp;Bürger & Geld",
-      "sources": [
-        {
-          "name": "Bürger & Geld",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSXdFQk5OTnBaUWlSa2ZZSWpSRTR6M0ZkWEM5NTlrd0VlUnNlVnBsN1hoQ1VXaDRSUkM1aTViSTM0bWV3TEsyZW5BWVhKVDl5OTNpNWtWb1dTYVlSQzY2M2hwNHBfaUNtMFdBeGt1RWQ0MkFKTjJmSjEtZ2Q4T3RRN2xxeFlKUFNJM2g0NGRia3RKQ2xzR0ktc0h6M0psLTh1N092Yk9XRjdDWkZYTWIySUtCelhSVnlKYVNXcmx1X1d5Uzg?oc=5"
-        }
-      ],
-      "query": "Hämophilie"
-    },
-    {
-      "id": "0d49c9f5e30b",
-      "title": "Novo Nordisk Aktie: Nach Wegovy kommt jetzt Glemway - 4investors.de",
-      "published": "2026-12-18T08:02:11+00:00",
-      "summary": "Novo Nordisk Aktie: Nach Wegovy kommt jetzt Glemway&nbsp;&nbsp;4investors.de",
-      "sources": [
-        {
-          "name": "4investors.de",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1URkZaZXNLQmRUVFFBeVZUdW5QblNva1dleEQzOWFTaWQzQ3N1QmN0d25Kem56RnRmSi1RUWxkUXRkME9wQ2dtbjJYU0J2M3lmNEd5bHo2U0RWbUYwSU14ektDQ01wQUZwN1Q2T0Vlb2l5Zy1VbnVyVkQtd0k?oc=5"
-        }
-      ],
-      "query": "Hämophilie"
-    },
-    {
-      "id": "ec542a6d3a98",
-      "title": "Novo Nordisk Aktie: Der Wechsel kostet keinen Blutungsschutz - Finanztrends",
-      "published": "2026-12-17T16:51:07+00:00",
-      "summary": "Novo Nordisk Aktie: Der Wechsel kostet keinen Blutungsschutz&nbsp;&nbsp;Finanztrends",
-      "sources": [
-        {
-          "name": "Finanztrends",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZjVpVy0weGJxYzM3Y09Kd3otbDMzV25JR3lSUkl4T29uSEhtZWlUS2piMzhjdnl0QU1GRlQ5VzFJdXoxc0ZFeVpjSGZCNlVGeF9XUUtWVUJaZTBRVjhLV0RURlhOUk4zRlBRMXRrS3BDOU5zWmkwY0hKZDRBczY3anlrbjhsR2R4TWJLUWFjOVVuN00?oc=5"
-        }
-      ],
-      "query": "Hämophilie"
-    },
-    {
-      "id": "0a4d0b948fe1",
-      "title": "Novo Nordisk Aktie: CagriSema klopft in Brasilien an - Börse Express",
-      "published": "2026-12-16T04:34:09+00:00",
-      "summary": "Novo Nordisk Aktie: CagriSema klopft in Brasilien an&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUFYenFkX1VBVzM3U0RjejNWaGQwMnJ5dVZGdDE3VjFzaUxOdmctcEpVOEQ2Q1NWbEZZVjgzREN2Wk95NDlJMV9yWWpMS3FqMVpPLWFleWtadXllem1kM0dQTlJfVkdncS12WTVYdl8zbEJtSTFqSXYzUXliaGx1Rk5uODVvckpEdjdySXFkcVp4NXk1c0s3b2N1c1pCQ1hVcG9sa0Vn?oc=5"
-        }
-      ],
-      "query": "Hämophilie"
-    },
-    {
-      "id": "302e2aa862ad",
-      "title": "Novo Nordisk Aktie: Bluter-Spritze fordert Roche heraus - AktienCheck.de",
-      "published": "2026-12-15T12:02:17+00:00",
-      "summary": "Novo Nordisk Aktie: Bluter-Spritze fordert Roche heraus&nbsp;&nbsp;AktienCheck.de",
-      "sources": [
-        {
-          "name": "AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2tWRkxKVXoxQjE5ZVUyWWZ2NTBHaUxGRGJKNnpBZnRIUkFaTDVELXVxVUl1Q0tEM1REUTBXM2VNSm9XeG5GelBHdGJ3VHZBNXhLc19jaHI2ZVFSQVp5aDFURmtXYkZObEt5UmJJLXlzYmFncTZnWUdSYWhGYnoyMQ?oc=5"
-        }
-      ],
-      "query": "Hämophilie"
-    },
-    {
-      "id": "7a76fe75cfc8",
-      "title": "Novo Nordisk Aktie: Weniger Blutungen nach Umstieg auf Denecimig - Finanztrends",
-      "published": "2026-12-15T06:31:05+00:00",
-      "summary": "Novo Nordisk Aktie: Weniger Blutungen nach Umstieg auf Denecimig&nbsp;&nbsp;Finanztrends",
-      "sources": [
-        {
-          "name": "Finanztrends",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZURWckpZemZUNWMtNjNfQ3hjbURfckhRN0w5ZERqM1NGbC1MQjhlbGZoNkJLczRia0lObV93emM3Q1BDenhyN3dnQWR5UGxYMnE1UjRVcnZtbENJWWhQdkVYQnRNOTdiMjF0WUZKdEpZM1NuQUN3c3JnZG9VTkNTc1ZCR1ZkM0JpdmtaMEdLdmZhR1VJREtaMEJHVXFwUQ?oc=5"
-        }
-      ],
-      "query": "Hämophilie"
-    },
-    {
-      "id": "ab5aba8c04b7",
-      "title": "Metagenomi Therapeutics, Inc. präsentiert neue präklinische Daten zur Unterstützung der klinischen Entwicklung von MGX-001 als potenzielle einmalige Therapie für Hämophilie A - MarketScreener Schweiz",
-      "published": "2026-12-14T22:20:26+00:00",
-      "summary": "Metagenomi Therapeutics, Inc. präsentiert neue präklinische Daten zur Unterstützung der klinischen Entwicklung von MGX-001 als potenzielle einmalige Therapie für Hämophilie A&nbsp;&nbsp;MarketScreener Schweiz",
-      "sources": [
-        {
-          "name": "MarketScreener Schweiz",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZXNmWm1BcEZXQ1JfN2dzRFp0amxELTJ1YW9DdWExMkZrbHlnUzJWTU5MZy1Ua0RTNHhmcFh6N1k0a2FCNjdkV0tFYzBsSjRhenFWb2FQRGdSOUo4ZG5Ub2NZRVRMTmpiQ0pZQVg5MURGeFVUWWVTSTRfcjcxZHlSU3U2b3A0a3Q3ZnJiZU1ScUNLYlI1alYySFRKLWhIWVlNczE3aW9vVDhlQ2dac0k4cE9KcnV1MFVJeGJVQjBENUhGS21VcGpKOC1QNFlvSUJlYW1sZFY5WVpYMjdnam01NTlFX3lERUZPdV9samNyNFkwVUZHWVlneFZKZw?oc=5"
-        }
-      ],
-      "query": "Hämophilie"
-    },
-    {
-      "id": "6241372728e7",
-      "title": "Novo Nordisk ADR B Aktie: Denecimig schützt Kinder bis zu zwei Jahre - Goldesel.de",
-      "published": "2026-12-14T20:53:34+00:00",
-      "summary": "Novo Nordisk ADR B Aktie: Denecimig schützt Kinder bis zu zwei Jahre&nbsp;&nbsp;Goldesel.de",
-      "sources": [
-        {
-          "name": "Goldesel.de",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVllBME9UMlRpUXA4X0R6d00zb0VYUGhLcmlRMFl4cVlLQW8ybkU4QmRTWlhZWUdobnBsa1FuVGVlaUQxWTJlRHJfYTdBcnZWVkhMTmJxMkNRbE1xU3dNeUltOGVZMmJfeFV0NW5BUERabVI1T0Rxc2dvWnZEN194RVRDazV6dExnNkctWEFsWFQ0MWZjSFdsNUZ1UHFVbEZS?oc=5"
-        }
-      ],
-      "query": "Hämophilie"
-    },
-    {
-      "id": "a444e0d8473b",
-      "title": "Vorhofflimmern: Interdisziplinäre und patientenzentrierte Therapie - Deutsches Ärzteblatt",
-      "published": "2026-12-20T17:41:48+00:00",
-      "summary": "Vorhofflimmern: Interdisziplinäre und patientenzentrierte Therapie&nbsp;&nbsp;Deutsches Ärzteblatt",
-      "sources": [
-        {
-          "name": "Deutsches Ärzteblatt",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZzZOQVhaeGg2Qjl0MlY5cE5Pc0hPTmZBUWZJWEJLWGtFcFBnNTYzOTUwUklDLXVTaHR1UzEzU2QyTEhxZjJmSFAtNWpweGt5SWN2bE5pNXd5VlNNUXVNd0w0UG56OUZMcEI1NmNHVUt3Q29pdW8tTXhWRkhPckZ6NDQ1cW1zdDIzT3BPYUlIVkdnRmFtdlNwT0VFMUJSMkN1N3loZlhURXdoMmJOV1JOdDQzQmVCN3EyM3FYZDk0N2NoZm8xSTFGM1ZyWWxWdXctNU93?oc=5"
-        }
-      ],
-      "query": "Kardiomyopathie"
-    },
-    {
-      "id": "4ece4418f8d8",
-      "title": "HAYA Therapeutics schließt Teil 1 der Phase-1-Studie mit HTX-001 mit günstigem Sicherheitsprofil ab und verabreicht dem ersten Patienten mit nicht-obstruktiver hypertropher Kardiomyopathie (nHCM) die erste Dosis - Yahoo! Finanzen Deutschland",
-      "published": "2026-12-16T15:19:00+00:00",
-      "summary": "HAYA Therapeutics schließt Teil 1 der Phase-1-Studie mit HTX-001 mit günstigem Sicherheitsprofil ab und verabreicht dem ersten Patienten mit nicht-obstruktiver hypertropher Kardiomyopathie (nHCM) die erste Dosis&nbsp;&nbsp;Yahoo! Finanzen Deutschland",
-      "sources": [
-        {
-          "name": "Yahoo! Finanzen Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0N4Z2p1Ynp1S0I1UGlTODdHdHh5U3Y1YzhMdmRjV2lKSDVlbHhLS2xXYzFUeEE4N08wZW4tc0o4NFNNR3VSYUNxcFk3ODJoUFRwTkFMMFBDT1ZpWVp6cVNpaU5zcFJLeEZjLXNEUG5xTF9YWkNneW1aVklVTUFEZHRBTlNmMTVKSzJVbGZSOXFjMnhnek90Wk5n?oc=5"
-        }
-      ],
-      "query": "Kardiomyopathie"
-    },
-    {
-      "id": "9b373fe31595",
-      "title": "Coburger Radiomoderator: Wie Thomas Apfel sein Jahr mit Lungenkrebs meisterte - Neue Presse Coburg",
-      "published": "2026-12-21T08:00:00+00:00",
-      "summary": "Coburger Radiomoderator: Wie Thomas Apfel sein Jahr mit Lungenkrebs meisterte&nbsp;&nbsp;Neue Presse Coburg",
-      "sources": [
-        {
-          "name": "Neue Presse Coburg",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQajVpWmhpVVZhVU1kaUIxYWdJak13NHltMUhfMFVyZVJLdFFwZmVwbTZ6N3hUaFFiaERxNFI3d2JLV0V6SFh2Y3VOLVVRNS1jdmpLVl9OREdpcWRTMllOUG42dDdIRHZ2VnhSV3BkUTg0Q042aUhEYkRRVm4xakdMR2dxN2VWdWtfT3V4NFB1Qll2RXBaWVdaZ1FZN1pub1VQMGxKTV9GVDRfTUF1RTZVbzZ6UEdPU3poV2lveVVvZ3d1R0FxZWtkcFVRcFQ0U2w0Z2NGYlBzeTlJaHlBNUEtOFh1NF8?oc=5"
-        }
-      ],
-      "query": "Karzinom"
-    },
-    {
-      "id": "2a6d661c5242",
-      "title": "Magenkrebs: Was bringt Durvalumab zusätzlich zu FLOT? - Ärzte Zeitung",
-      "published": "2026-12-17T06:28:00+00:00",
-      "summary": "Magenkrebs: Was bringt Durvalumab zusätzlich zu FLOT?&nbsp;&nbsp;Ärzte Zeitung",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcXlNSXJiRExOLUgwMFZiWFhsZkI2SUFhZGxGLVh2RjRxNUFYZDZ2MVkzeG1VS1JFS2JCd0JMODh1S19vQktaTzBJaGFGT2hRV21VOWRBX1ZNaFpzN2dJVHBZcTBjTTJIRDRvODlJdmRVbzNsZlZiNDI0bkxfN1RnaGdEYk1JUERJWlh4TXJra3BxQ3BwWGJPendDNnh5cjRXeHFmVDEzYw?oc=5"
-        }
-      ],
-      "query": "Karzinom"
-    },
-    {
-      "id": "9b9afd7d8c86",
-      "title": "Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich. - Vietnam.vn",
-      "published": "2026-12-16T03:57:44+00:00",
-      "summary": "Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5"
-        }
-      ],
-      "query": "Karzinom"
-    },
-    {
-      "id": "b3c1a796f4c5",
-      "title": "Ministerium verwies auf Zigaretten: Warum der Staat einem krebskranken Soldaten 150.000 Euro zahlen muss - Frankfurter Rundschau",
-      "published": "2026-12-15T14:37:00+00:00",
-      "summary": "Ministerium verwies auf Zigaretten: Warum der Staat einem krebskranken Soldaten 150.000 Euro zahlen muss&nbsp;&nbsp;Frankfurter Rundschau",
-      "sources": [
-        {
-          "name": "Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXM4MFl2ellTS1VBR1I1TkNCX2pPWFp3QlEzbjJRRVpHbC1JdFlRWmdIVFZ0MGs4NzVmcjBsT3JKc29UZGFZY3d2MVhEdGpxSlRQR0ZYbXhVeUVkVFBYMkVNR1JvbzIyUkVYMUFIVVpWSVA4YWZlN09KSXRKY2F0WURPZFFKUjJuMVcxVDU4NFo2LXBIWlFBX0RBcU52Mmx5UlVIMklucw?oc=5"
-        }
-      ],
-      "query": "Karzinom"
-    },
-    {
-      "id": "7353c9a671e4",
-      "title": "„Klubbb3“-Star bei Silberhochzeit von Willem-Alexander und Máxima - Merkur.de",
-      "published": "2026-12-19T17:36:32+00:00",
-      "summary": "„Klubbb3“-Star bei Silberhochzeit von Willem-Alexander und Máxima&nbsp;&nbsp;Merkur.de",
+      "id": "0331ed37cad5",
+      "title": "Rückruf bei Rapunzel: Zwei Chargen Pinienkerne wegen Salmonellen nicht essen - Merkur.de",
+      "published": "2026-12-21T18:02:28+00:00",
+      "summary": "Rückruf bei Rapunzel: Zwei Chargen Pinienkerne wegen Salmonellen nicht essen&nbsp;&nbsp;Merkur.de",
       "sources": [
         {
           "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVZCUGw0TU5nNEUyTnQwbzUxc1JhaHdrNEcwZ0dFQ2gyRVJSaE5DM2xpZV9qbVRwN2RoY3hnTWhDY3VDNjhHWFA2dUxIZlN4a1RNdzJxb3R4Q3RjX1Jqb3MwN0c2Z0lZVU5UdzN1WWcwS0p4dk9WQmNPZzhPRXljUW1ydWJWZ1JJd09JUWVjWjBSZUpyT3ZiNnVHcnRhWnRrc2labDA5VGZIbEpQaUE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekRjejc2MU90MG9jbmpCU1BqYklnOGpxWHJxTFFsejB5SDdvWmpweTNNUkhwanVaVG1xZ2xDNlc2UlFIcnNVWEZGRWFnTG5ZcE9HbWpHYzNPQ2k1UUx6cE44ZlpJUDVLOWtQZzlWWjRwZmZjWlhERXNCaWRhOXIxeTZNYU1JV0Qwd0llSGpOQTd4NUI5NEFFWnRaNTBCU1VNa0NsQw?oc=5"
         }
       ],
-      "query": "Kehlkopfentzündung"
+      "query": "Salmonellose"
     },
     {
-      "id": "67ecaec594de",
-      "title": "Anhaltende Heiserkeit: Ein Warnzeichen für Kehlkopfkrebs. - Vietnam.vn",
-      "published": "2026-12-17T09:18:31+00:00",
-      "summary": "Anhaltende Heiserkeit: Ein Warnzeichen für Kehlkopfkrebs.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6dd636b9a775",
+      "title": "Spruce Biosciences: H.C. Wainwright bekräftigt Kaufempfehlung nach BLA-Einreichung - Investing.com Deutsch",
+      "published": "2026-12-21T11:58:00+00:00",
+      "summary": "Spruce Biosciences: H.C. Wainwright bekräftigt Kaufempfehlung nach BLA-Einreichung&nbsp;&nbsp;Investing.com Deutsch",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSWZkYndCdE5ZeDV0TmRqSVVJTTFvamN1MTRRWDdhclNzZ3ZXR0VENzI1V0JSWnB0M1A1cGFRVTZDTjlpUk1Mb3EyTFVEbjgwMURuX3ZLZzFEeFIwc21Vbm5WRmRUd1FKM09tdFpjdzd0UFJYZjFWMTBwaG9aMWd3V0xYVHYtdWZH?oc=5"
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMjdZYTZRX2dsSGU3RnRDemlZR3hYMS16NDdHWG9hczJib0tuRzZXNlpUN2lEcG9ySUJxUDZZWFBDbTBRNmItbFFORGx3TWlBU0U5SHBPS1hlWkFBV3A4Z2hiRGdVbE02ajR1bExYQV9ES001NUdYYzZkNzc0Um5aVmlfVWpoSi11LVFMMWxROHRfb2dzbzI2WXMxWmNYc2k1R2pNMlRMc2VsSDFndm9JaU9mSnROYjJKLVZCUlVjOElZQVJPWi1KM3FXRWhJQ3RvVHBz?oc=5"
         }
       ],
-      "query": "Kehlkopfentzündung"
+      "query": "Sanfilippo-Syndrom"
     },
     {
-      "id": "4fa5d5f2709c",
-      "title": "The Big Bang Theory - tele.at",
-      "published": "2026-12-16T03:41:49+00:00",
-      "summary": "The Big Bang Theory&nbsp;&nbsp;tele.at",
+      "id": "107d5f4e9080",
+      "title": "Berufliches Schulzentrum Wangen feiert Novembermarkt - Schwäbische",
+      "published": "2026-12-20T10:01:00+00:00",
+      "summary": "Berufliches Schulzentrum Wangen feiert Novembermarkt&nbsp;&nbsp;Schwäbische",
       "sources": [
         {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaW91dkhNWGpHZVh3TzdNS1d6Y1dycDhCVEF5Z05qQ0tHTzlvZk1WUE56Zm96WjA2d2tPN2FRZDhvVEQ2bE1yb2RBUFFXSWNfWG5JRERtUE1TN0xnRHBwNEJVcHlzeWlsZC1fUXF4ZWV0TTJvVmpSaGVadG43dW1sVkRoQ0JnSFNLWk9rdkZtNG5RbDJRQm1PRA?oc=5"
+          "name": "Schwäbische",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNkpyR1JGX1ZMQW05c1lYQ0pQNGR1MEtOTkJFZTVobVR4MXNLbVdJdGNSd05PZTVuRFh1cDFXbElkV3lYYkI0YUJPY2xLNWtNczRGb2RnaENlUzF1S1VlTnZjWGNqdVlsWnltem9wNE5YRzRONEQ0bE9qTDQ3QXc3c1NOci1UeTFGbzhsUjBmMHRzY2tGNEFYNXV3eVdjN1U3SjNQNFVrS1RMLWZIOUlSSGln?oc=5"
         }
       ],
-      "query": "Kehlkopfentzündung"
+      "query": "Sanfilippo-Syndrom"
     },
     {
-      "id": "d168e88cf757",
-      "title": "Die gute Nachricht des Tages: Erlangen tanzt gegen Kinderdemenz - Franken Fernsehen",
-      "published": "2026-12-20T16:16:47+00:00",
-      "summary": "Die gute Nachricht des Tages: Erlangen tanzt gegen Kinderdemenz&nbsp;&nbsp;Franken Fernsehen",
+      "id": "102353d8a017",
+      "title": "Dexamethason: BfArM ergänzt Sicherheitshinweise um zwei seltene Risiken - AD HOC NEWS",
+      "published": "2026-12-21T07:48:11+00:00",
+      "summary": "Dexamethason: BfArM ergänzt Sicherheitshinweise um zwei seltene Risiken&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "Franken Fernsehen",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xdlBlU180NTJYWHFxN0xXV1Exb3p6VHZDUzRkNzNVdC0xa3dmWHVqZTUtYVoxSHlzdUdyX2duTDFBNkRibmRucVBjWFNldWNPa3pWRjNQWWlVam83TmMtT3BzTWdaYXRBdHZLenkyQUlybi0yUjB3bzJmcko?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWUxyQ2Y1LVYyYmI4T2c5aVZURU50YzB5VEx0V09JMk43NjN6OEZGUUhQaTRaQ3RXNUZqaGZGZzZRazlXUDA0UVJ2b1JxdWcxdjhWZ0ZyOC1hVjFxRXE1UTBJOHVYT2lYZzQ2MVZJRU1OZmtRZVZtMk1wRDRZbTRVRnVHQXRZOU16bW5zNDYzRlB3Q19qWUFxOFFWaHlHMjExT1JPQXloNnQ1NWFKOVNreGFLWkZGemducXVjVg?oc=5"
         }
       ],
-      "query": "Kinderdemenz"
+      "query": "Schilddrüsenüberfunktion"
     },
     {
-      "id": "5b7197169306",
-      "title": "Kinderdemenz: Elias und die Hilfe für seine Familie - WAZ",
-      "published": "2026-12-15T16:38:13+00:00",
-      "summary": "Kinderdemenz: Elias und die Hilfe für seine Familie&nbsp;&nbsp;WAZ",
+      "id": "ce7175aef1e7",
+      "title": "Video: Was Sie über eine Schilddrüsenüberfunktion wissen sollten - RP Online",
+      "published": "2026-12-17T06:54:00+00:00",
+      "summary": "Video: Was Sie über eine Schilddrüsenüberfunktion wissen sollten&nbsp;&nbsp;RP Online",
       "sources": [
         {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGh5QmJ6MVZUckoyUEp6aVpad3E5NTB2eXlqQm13eFRyd2RtTEFNNC1fV25XaWczSklwVjljOFJTMEg0M3h4UnFldmNkZlc1bGlHMG9kalNjenVtd1JwVFFjdEFxdFJrWWtWaktfaDl2NjRWUHVacEFIM015dlF6RERUVEdvb2t6MmNxYzllUHZHUmJ6X09rSEIzREV4TTA?oc=5"
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSENhb2hfVFZrTDBDeUViQXFCUTRPOWZ1V19wN1RqU016WExJOE5PZ3BHU2N2czV4Q3Jrc3BZMEViQ0hUZ21fTV9kNExGSEpJc0V6MFpPRU9JdmdqWGZnZUlUWlZoUUt3UXZUcERYOGlpcTJpem1YYjQzX1d4cV9pSk0xcmZENzZlb0Jya01rMDM0NndCaTFRdjMwRTh0TVduRHc?oc=5"
         }
       ],
-      "query": "Kinderdemenz"
+      "query": "Schilddrüsenüberfunktion"
     },
     {
-      "id": "90a64814e46b",
-      "title": "Tambotatug Pelitecan verlängert Überleben bei rezidiviertem kleinzelligem Bronchialkarzinom - Gelbe Liste",
-      "published": "2026-12-16T08:48:05+00:00",
-      "summary": "Tambotatug Pelitecan verlängert Überleben bei rezidiviertem kleinzelligem Bronchialkarzinom&nbsp;&nbsp;Gelbe Liste",
+      "id": "8d1051570f40",
+      "title": "Video: So können Sie beim Heizen sparen - Saarbrücker Zeitung",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "Video: So können Sie beim Heizen sparen&nbsp;&nbsp;Saarbrücker Zeitung",
       "sources": [
         {
-          "name": "Gelbe Liste",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTFBHTURMdUl2bHBiWEhFd1VINjlJNjVDUVJkVjdUZXdBWWZiQ2VoNUZuNFFyWG14QzVOYzJ2SFNSVFpWY1FHSndONE42Z193elFmd0ZGeTZhZ00xOGVfX1RyQndLMzhGaDRGeE5WMFZ1OHM0bDA5bURhY2NnVGZ1clI0ZXZTNFNUVlFTUEFTUkQzU256UHRWOVNnUVQwU0J1?oc=5"
+          "name": "Saarbrücker Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3VUU2dkbVE1YTZDcHdRYzZNUElUdHNhMVRKTDA1MEdVU21paFhDV3owQzdjTWZSb0ZXOHlwS1lYandsY1lKRzZ5Q05YOVVjR2JaZEJsSWNHa19kbG5VSW1DQU5KdnpuOVoxV201Z1dESDZNYmN0TlphN1plc3BpdWN1ZUlmLWVnWHM0TDRGQ1hCa1c5ZTV4ag?oc=5"
         }
       ],
-      "query": "Kleinzelliges Lungenkarzinom"
+      "query": "Schilddrüsenüberfunktion"
+    },
+    {
+      "id": "32b0a148bc86",
+      "title": "Bombendrohung, Messer, Erpressung: Warum der Beschuldigte als freier Mann das Gericht in Cottbus verlässt - Lausitzer Rundschau",
+      "published": "2026-12-21T15:00:00+00:00",
+      "summary": "Bombendrohung, Messer, Erpressung: Warum der Beschuldigte als freier Mann das Gericht in Cottbus verlässt&nbsp;&nbsp;Lausitzer Rundschau",
+      "sources": [
+        {
+          "name": "Lausitzer Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOczJkWkpEOXRUZVBPR1pIYng3dlNBRkdKaV9fSHV0MHE3dzlwWDhZMHRMWmJQTDBoaC1CRXRSWW0xWWlKTmVEd1VpT0RKQmNQZHRINFFMMElXU2NIakg3azYteTRrQnpabkQ0Z0RJOEpQUlRMOF96SWhmalU3YTRhYVhZOHQzYzg5MFNoRWczT2xmSTM2c29VYkR6Q3Jid25tRUJBcHpyR3A4R2QzMzA5aF8wSnlzVzl6Tnoxemd6b2M0d09BMl9hTU1DYnRHRkI5QjluWmtteGZEY0VWUjl1djBHY0VhZVBhOURPQ0tFWjYxQTg0VmE3NGVB?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "fe6f09201ced",
+      "title": " Luis aus Südtirol: „Nemms es mit Humor und lochts drüber“ - stol.it",
+      "published": "2026-12-20T10:55:19+00:00",
+      "summary": " Luis aus Südtirol: „Nemms es mit Humor und lochts drüber“&nbsp;&nbsp;stol.it",
+      "sources": [
+        {
+          "name": "stol.it",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDZ4dDB6MzQzRXZscEVXWGcwUE9qTURCaF9oTWJpcTVreDk4emZEX0FlUXFMYVFMY1pRNTg4ZlIxbm5BaDRPTlJSVHlCU1RyRHFKYmk0bXZTNzlyeTVlRUJfWWFPa2s0WE9HdWlVNi14QmYtWXM4blVnMXhJS19jT3lyYzBqZnFrMnZ3TGtlaHNxOWVmVk1iYjRsUHZqZmphSFJsMA?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "dd0b0da8ff59",
+      "title": "FDA-Stopp bei Newron: Was der Rückschlag für Biotech-Investoren und Entwickler wie NeuroThera bedeutet - Small Microcap",
+      "published": "2026-12-20T07:03:00+00:00",
+      "summary": "FDA-Stopp bei Newron: Was der Rückschlag für Biotech-Investoren und Entwickler wie NeuroThera bedeutet&nbsp;&nbsp;Small Microcap",
+      "sources": [
+        {
+          "name": "Small Microcap",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWXNBRTU1SU40cWhoQnNzeGhkdE9HODd5cl8wZ245WjlJd1V0WWh3T09xZzlvYkM3QUV4Qldsb3h4ajU3cjZRZ1E0cWtsTjZJOEJHVE55a2V5SG9JOHdOQTFob3NCcGtReTFScjFMMEJaaXJNWU5OSlV6TnhubkhtUkRadi1HanhGbkR5ZktFajhqdlozX2YwQ0pObG9URzEyN0dhUGt1dFhvVWVDVGl1MGI0UDNKNHFxVndqZEZOTHpmaXJ5UHh6MnJB?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "8115ea11c0f8",
+      "title": "Newsletter - punkt4.info",
+      "published": "2026-12-19T15:12:52+00:00",
+      "summary": "Newsletter&nbsp;&nbsp;punkt4.info",
+      "sources": [
+        {
+          "name": "punkt4.info",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOX3dtZ3RxUUdxT0VhRXJUcjV0MTBqVmhMamtUak5hOEZscHlWYVpHOFRZX3VLeVZRQ2R1VHBVZ0JrSWcwa3ZpaEpPdVVwNmlPRzRYVHZfNXNEVVItWjNCSXdnTHYwVGVoNnZoaEE5NVdzaVhJZk1qcWJBM1lHZjR2bTIwQVBFdldrMWNmdGRISTFuUUxVX3hqdUFoX0E2V1VwWEw2ejBtX1hLczZuT0MyUlgzc09IQWFFMHJHR0x2Q1lSbldmWWdwUG1aTkR6Tm5FNmJhUjRpSEFuUHpTNHFKYld3ZUNNdXMzS2M2cXRYYW04dTU3N0xwc3czdFdBWnFTYVExWEpWOA?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "4fbcc1e315d2",
+      "title": "Die Schizophrenie des Interventionisten Howard Lutnick - Börsen-Zeitung",
+      "published": "2026-12-17T17:15:00+00:00",
+      "summary": "Die Schizophrenie des Interventionisten Howard Lutnick&nbsp;&nbsp;Börsen-Zeitung",
+      "sources": [
+        {
+          "name": "Börsen-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2tvNFdRU2F3T0VST0xGcnZ6MlhIRURsWUIzT2JxVmJHaGJ2amQxcm10VkNwOXEtb0dMMjBwQ1diRHFFSTVUTS1tSFVEZngyeHlyXzBSZUR4TEc0S3Q0TENKTUZnbk5WVHZ5ZmNLQVFPZ3hvVmJGMzdMVWE1d05GQzMwNDZXaFhuY2ZxdzdENWJCanM5bGE0d2tNSDc3OHNDaVFn?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "def99bc18909",
+      "title": "»Im Wahn entwickelt unser Sohn eine wahnsinnige Kraft. Auch mein Mann konnte ihn nicht bändigen« - Spiegel",
+      "published": "2026-12-17T04:30:26+00:00",
+      "summary": "»Im Wahn entwickelt unser Sohn eine wahnsinnige Kraft. Auch mein Mann konnte ihn nicht bändigen«&nbsp;&nbsp;Spiegel",
+      "sources": [
+        {
+          "name": "Spiegel",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPd3hHU0ROaVE4aUs1cjV3VUNMM05WV1AwR1ZMLTRpZ051OUhEbFFhUHB3YTNyWVlmZFhxbzE2a2VQMENURm1ydXdVeThJWnI1UVRFYS1YZlpOYm9XeUpPS21JakhIREpZRm9uYXE3ZldPZTZ0R3JxVkNJaFRoYWRSRHBLd3g2WEFNMWIxU1ZVVVc4bW1GSDBEMV9fSlNlbVZvUW16WU1WeFB5SDR3ak11YUU2aDlrbjNYSnoxcG5PbzBmalhkZjM4ZFBFRDZXRWcxeFUzUXRBLU5pcUVJZWZRdkE1a2gyMFNNejJ3MkU2UDVySGxFMlE?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "b60c71c4b683",
+      "title": "„Noch hochgefährlich“ - Lebenslang und Einweisung für Linzer Amokläufer - Kronen Zeitung",
+      "published": "2026-12-16T14:08:00+00:00",
+      "summary": "„Noch hochgefährlich“ - Lebenslang und Einweisung für Linzer Amokläufer&nbsp;&nbsp;Kronen Zeitung",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhWjRCMDZTUkZWamVXOVJEUGtZS29DVTBDT0FZMnYzbVpyUzQzMnJNbGtnTmpGLWNmUHppWjVKVHhmUQ?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "17dd0a0db34a",
+      "title": "Mordprozess Linz: Gutachterin attestiert Zurechnungsfähigkeit - austria.com",
+      "published": "2026-12-16T10:41:12+00:00",
+      "summary": "Mordprozess Linz: Gutachterin attestiert Zurechnungsfähigkeit&nbsp;&nbsp;austria.com",
+      "sources": [
+        {
+          "name": "austria.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFBZWnBHWnItaUZwTlJGZHo2Vm1JMVNYQXdBVEpNNE9YbkhucFA5RzRVXzVEM0F2NFV0eEZDcVJsVFhmeEpkV21od1lTR1JLN1Z2NmdKRTdYUmdfNjFfMVpSM0FlMEhDcmFaQnBMNXVGaTNrTkh3SHhoUWpwS09ZSGp3b19mRlVuVGg3S2F5WVdiWkNaQU05Q2ZjS1VMNWM3UGhWcw?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "dcbe66541476",
+      "title": "Rose - Eine unvergessliche Reise nach Paris im Cineplex Vilsbiburg - www.cineplex.de",
+      "published": "2026-12-15T18:51:24+00:00",
+      "summary": "Rose - Eine unvergessliche Reise nach Paris im Cineplex Vilsbiburg&nbsp;&nbsp;www.cineplex.de",
+      "sources": [
+        {
+          "name": "www.cineplex.de",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkcyN2ZCNjFENzY3cFlYWWN3UEhmLWtDRGhMZUl4MWo3ZmdVUzBScG5UX0JlRGZ1SE5SOWVYZTFjY3M1VE00QndYblFPcTYwTTg4YjAzcDViNHFZZXJpQVdJd0s2ZnNRT1lCSXozTGFvOTN3WWIxdDZFb3ZfdlRmVzUyRTNDc0lqbzNyamNmZHNWWnJwb2ZGNGctMklvLWY2UGc?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "a729bf33e004",
+      "title": "Prozess am Landgericht Mönchengladbach: Angeklagter (24) gesteht Auto-Diebstähle und Eingriff in Straßenverkehr - RP Online",
+      "published": "2026-12-15T16:13:00+00:00",
+      "summary": "Prozess am Landgericht Mönchengladbach: Angeklagter (24) gesteht Auto-Diebstähle und Eingriff in Straßenverkehr&nbsp;&nbsp;RP Online",
+      "sources": [
+        {
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUEVNSEhEOHJjY3Rvc0g2czBIYnI4Z0lrRkQyMzgtRlFIcXNYckZfekNMZ3BGYzhGSFBBZTM1dHdSbUpWVWxSV2h1ZFI4UmtDa1FNR3hHT2h1TlZpckpnZTFacTVoS2xFZDREcUFMSEVoUHJsSi1OSlUtRFE0Um9jLUNaTWI0SmNoeWtRV29nZ3lUVWo2ZmRkbm9Wd2N1eGJSUU1rNkpIbTlwQmdYcGtYeldINGFwRlBMVlZYSFRNZ0d1bkVMVmdnblhOMmNZMy1oX2tlOXBB?oc=5"
+        }
+      ],
+      "query": "Schizophrenie"
+    },
+    {
+      "id": "d79a7d07de1d",
+      "title": "Insomnie: Nutzen von medizinischem Cannabis noch nicht gesichert - mgb-medizin.de",
+      "published": "2026-12-21T17:56:36+00:00",
+      "summary": "Insomnie: Nutzen von medizinischem Cannabis noch nicht gesichert&nbsp;&nbsp;mgb-medizin.de",
+      "sources": [
+        {
+          "name": "mgb-medizin.de",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRlRwTEZZeVJ2VXR3OGtubXdocDl6YU5BdTd4cTNBY3VmY3pRZGE3cXQtSmo3dnhaY2hVUUlzODQ2aklaSmxuQ1VaQkIyWWJQb1kyZ3hrU3Jhb3ZuVWVRYWcwaGJXRmV6bDBESVhJU01Ia1RBZnQwOHgwb0U3azNCVjBYNU1QSWg4bkhjMmZrYlZVQWY3OVlOWGI4cURHMVlvXzRLNy1PajFuY3BnVF9jNC1fS2M?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "17d35ad932ae",
+      "title": "Montelukast bei Kleinkindern mit Schlafstörungen verbunden - imTicker",
+      "published": "2026-12-20T07:34:47+00:00",
+      "summary": "Montelukast bei Kleinkindern mit Schlafstörungen verbunden&nbsp;&nbsp;imTicker",
+      "sources": [
+        {
+          "name": "imTicker",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "74d595eaeea4",
+      "title": "Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe - Newsflash24",
+      "published": "2026-12-18T09:39:00+00:00",
+      "summary": "Genetischer Einfluss auf Schlafstörungen: Neue Erkenntnisse zur obstruktiven Schlafapnoe&nbsp;&nbsp;Newsflash24",
+      "sources": [
+        {
+          "name": "Newsflash24",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVg2Y0xoOWdBUi15ay1Qal9JQjllUk9KNG5vaGN6UE9ETUcxR2JMR0pteTNucGNNTldzZjk2WG1JMHlKeHVQYXlCYUYtNUFEcE9rWjUzTC1tLTIybHFtR19hcm9aVmdqaHJnSFlGbWJOMXVGV255TjUzOFBTdk1fUjRZSHR2ZmczRHpDOVY3OFJidFJfZ25TY3ZWMUhiUWNkS1BLb2M4TUp6NVk4aE4yU3FzblRqaENWQUpIR3NaUQ?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "5fa0f73f7031",
+      "title": "Sechs Tipps gegen Müdigkeit und Schlafstörungen in der Weihnachtszeit - Gazeta Express",
+      "published": "2026-12-17T19:26:00+00:00",
+      "summary": "Sechs Tipps gegen Müdigkeit und Schlafstörungen in der Weihnachtszeit&nbsp;&nbsp;Gazeta Express",
+      "sources": [
+        {
+          "name": "Gazeta Express",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZExpcFJCd2VSN2V2b0NFUVl4c1BzZHRtWXJpemJfTTBkd0c5NzZSdTF4TXFXeE83RUpKb0dUaUJQSHFGLUlYaWVvdnNicXlFX2lLWV9BcWVJV2xHckNLb0Fkc2NpckplWERiWXUzcVJGWXJKMzNmR0dELTNYbzctVnByQmU4d2w0MHc3MWFWT3V6aFFUbXRZaVZRQ2ZTRVRzNm13ZGhjdkhpVkxqOTBlVXM2SWlaVUFrU1pjM1BjZ1lIeGc0UkU2bg?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "90657768cdc7",
+      "title": "Erkältungssalbe hinters Ohr: Was der virale Schlaftrick taugt - Frankfurter Rundschau",
+      "published": "2026-12-17T11:25:00+00:00",
+      "summary": "Erkältungssalbe hinters Ohr: Was der virale Schlaftrick taugt&nbsp;&nbsp;Frankfurter Rundschau",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWI5TkNTRHdCeThNYzA5Y1RtSnctX1luWGduSk5xRG5TZDdVZG52VWkyaGxoblFvaTRvRnRsbE44Q3B2X0NMbUFTLU5YS2hrSEVidzBFNnFieEV3ZXRLRUs0WUZ1VThSQ0F1Yk9NcTRnRmxMeVZHSmIxbzVHYmoxMHpRejVrWUVnMjJtc3JuXzYxMk9CaTNPSkRHQ2M5UElnd1BUTDlR?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "a87ef40b45da",
+      "title": "Schlafstörungen - Quälende Nächte: Wenn Schlaf zur Belastung wird - Kronen Zeitung",
+      "published": "2026-12-17T09:00:00+00:00",
+      "summary": "Schlafstörungen - Quälende Nächte: Wenn Schlaf zur Belastung wird&nbsp;&nbsp;Kronen Zeitung",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WZnhOMnFJQmtCWDFCSGFiOE1MclFoQ3N1OTh0WFdhT3MyM1RFdVMzb3FScVJxT2hhVWd6b0FTNW5HZw?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "fffdf9f039ee",
+      "title": "Schlafgesundheit - Fast 40 Prozent der Menschen in der zweiten Lebenshälfte berichten von Schlafstörungen - Deutschlandfunk",
+      "published": "2026-12-17T06:11:10+00:00",
+      "summary": "Schlafgesundheit - Fast 40 Prozent der Menschen in der zweiten Lebenshälfte berichten von Schlafstörungen&nbsp;&nbsp;Deutschlandfunk",
+      "sources": [
+        {
+          "name": "Deutschlandfunk",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnZ1WlNRenlyS3hqOTJTY212S2tJR2RjdmJTNDNtZjNVNlpZd2dZRk45MXdDeVBvTW9SZEVzWkZDM1JaQUp1Q09NeVlqRVB2MC1VZ1YzZUZjWklyeUZxWm9XdDFWVFh3MnZ4U0FIMmtfYnRUdmZsMHpTNVNxNnBUV01XUmZTRkgzSDZ0a1ZmWU94NXhBYVJuYUN2eEJwMnlBNXl6TU5WR2dRLVF6MHR0eV9mQ2w1LUVsSWdCdTVKYTJLelBXUWx3?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "6d8a58b4a9a1",
+      "title": "Alkermes Soars 14% on Positive Sleep Disorder Trial Results: “An Exciting Development” - TIKR.com",
+      "published": "2026-12-16T15:22:48+00:00",
+      "summary": "Alkermes Soars 14% on Positive Sleep Disorder Trial Results: “An Exciting Development”&nbsp;&nbsp;TIKR.com",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWEktMG56LWhlX05remw4Q2N5NmxJLXpjT2pxZW5LblJPZnVpb3JtRTBPbnA2cVNLd2syZnlBdzNGOXhHQkx2M2dtcXQwTFdPSXkxbDdrVHZHSldiZXJCMEp0b093LVVYS3JBOEROa1JYUVVXbHBzUnphSG1mdU5LaXQzbGwzOWhieEJOTm1lOWtuR0lzVDdlMG1VcGI1SjNObTh3UGQtUHM2WU1WZGxJTg?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "197ce1fa7eb2",
+      "title": "Stress abbauen: Progressive Muskelentspannung im Alltag - Wochenblatt Reporter",
+      "published": "2026-12-16T09:00:32+00:00",
+      "summary": "Stress abbauen: Progressive Muskelentspannung im Alltag&nbsp;&nbsp;Wochenblatt Reporter",
+      "sources": [
+        {
+          "name": "Wochenblatt Reporter",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUnJFb1p6aHBHR2VDbjZpOGVsUnNwM2J2cm4wcDN2ZkFJUjQ4dHF0Vzk4ZWYyY1FRaE11RzdzTXhHS0FJOGxBb081d19DbDNzNGt0Q2QxQnRNdGFUWXd5aUpXb0FyOXFGdnE5aFBMb3FMbVo1Q2FZLWVlcEQwaVM2UTNTZmpIRTlOR0JTNTNQUExIUmNVS1psam1hOTdMUl9XOElPV3JnLTlCNEFfclE?oc=5"
+        }
+      ],
+      "query": "Schlafstörungen"
+    },
+    {
+      "id": "11ac80d40083",
+      "title": "Fotokunst in Leibnitz: Vom Luxus, genauer hinzuschauen - Kleine Zeitung",
+      "published": "2026-12-20T12:00:00+00:00",
+      "summary": "Fotokunst in Leibnitz: Vom Luxus, genauer hinzuschauen&nbsp;&nbsp;Kleine Zeitung",
+      "sources": [
+        {
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2g3VTBIYm8wS3lPdVFKd0taMEZ2a0wwMWdvSWRqOEV1eFZNWWUzZFRwOGg3SWtPSGdWa1NmbnVCd3gtc3QwdFF4X0NNcjFlQTRIX1RyM2RLSzNMUjZjRVE3UE1hYlczZ1BKNGd5bTZYSTJuZ1Y1MU1jc3NhUW9qVzEzcHlfNkVBMUZtUWc1NFh3LXR0SUZIT1BGcjZ6UDQ?oc=5"
+        }
+      ],
+      "query": "Schuppenflechte"
+    },
+    {
+      "id": "3fa6b260c68b",
+      "title": "Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll - Psoriasis-Netz",
+      "published": "2026-12-19T20:18:25+00:00",
+      "summary": "Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll&nbsp;&nbsp;Psoriasis-Netz",
+      "sources": [
+        {
+          "name": "Psoriasis-Netz",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5"
+        }
+      ],
+      "query": "Schuppenflechte"
+    },
+    {
+      "id": "bccb83671e18",
+      "title": "NextCure Aktie: Neustart als Avere - AktienCheck.de",
+      "published": "2026-12-16T00:03:07+00:00",
+      "summary": "NextCure Aktie: Neustart als Avere&nbsp;&nbsp;AktienCheck.de",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhWVFRazVOOEdSYk40UnpjRU9iN0RodmxIMkVQRk1tN2xRbk50YnFlRERTZUVFOGhrUWRNSkZ5WUFKVU9zVHNFd1p4bUNQYnMzWU5hbVN2SXBvMHJvS19fR0E0U2ZSSFFLU1dPTGpwdnhOZw?oc=5"
+        }
+      ],
+      "query": "Schuppenflechte"
+    },
+    {
+      "id": "d72f74c0aa3f",
+      "title": "Tiroler Ambulanz will Risikoschwangerschaftspätfolgen senken - Kleine Zeitung",
+      "published": "2026-12-19T19:03:00+00:00",
+      "summary": "Tiroler Ambulanz will Risikoschwangerschaftspätfolgen senken&nbsp;&nbsp;Kleine Zeitung",
+      "sources": [
+        {
+          "name": "Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa1JvVXpKOWN1TFZ0ZmNaeVVXRzVSWGlpNDY2cDF5QmJzY05MUGU5OXhTXzlCcExRUWhHTExuQ0l5SzlKYU84ODFob1MxSTF4MU1Qc2V5WGluX2VYVEhyUU9LNmV3VVBLWjNibE9MUDNSOGd1OTlQMlF3UjlKcVpoeGk2OTdEWVAwLVZ5NDBlY0hZa3BwdDZaMHFhcWFZQkxYNlp1RFAxVjZjYlE?oc=5"
+        }
+      ],
+      "query": "Schwangerschaftsvergiftung"
+    },
+    {
+      "id": "f995835d3320",
+      "title": "Vorschau: Sternstunden-Adventskalender • Deutschland 2026 - ARD Mediathek",
+      "published": "2026-12-21T21:26:21+00:00",
+      "summary": "Vorschau: Sternstunden-Adventskalender • Deutschland 2026&nbsp;&nbsp;ARD Mediathek",
+      "sources": [
+        {
+          "name": "ARD Mediathek",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBocmlTa2Z1WGJ5OXR2ZHpZLTVGVDJjZGVWbHM0bGpwam82QmtaTWFoTlVRb2VPQWlnWWd6dU4xMXRQRUNKUmJFQUpKM3NRZktuZTJDT0R1bGtPZ1ZaLW9PMmtldktIRGZUYVdhZ2lnX051QQ?oc=5"
+        }
+      ],
+      "query": "Speiseröhrenerkrankung"
+    },
+    {
+      "id": "6757359e47b6",
+      "title": "Studie: Bitte mehr Selbstbewusstsein! - Deutsches Ärzteblatt",
+      "published": "2026-12-20T20:47:33+00:00",
+      "summary": "Studie: Bitte mehr Selbstbewusstsein!&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDdrY2JnTFRlaXdVb3ZNLWhQWXlUZXRZUjVVamdIU211M2RselZrV1AxX2V4QmFrRjNCalVWSGVFQWlnc1Ztc0FZSXFYamY2V2ZmX3RmcW9FcnhYSERiZVI2QlA1S25PQmY5SVpDTjlmZTVpNGxOX2NtaVRPZ0RVSHpvOGI2RmlYTlM1bjllbXNvWTFMRUdYTlYtM0dGOEVQOWpnQzN5SE12QQ?oc=5"
+        }
+      ],
+      "query": "Spondylitis ankylosans"
+    },
+    {
+      "id": "73fec4b20a3e",
+      "title": "Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab - AD HOC NEWS",
+      "published": "2026-12-19T07:30:32+00:00",
+      "summary": "Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm5HLXlsajB5Rk9XTXE4dDdaN1BrXzJVdk9HazdYQ0Y4WXd0VnNWVUZIQVNJYjhnWm9WaGxURldNemozOXdKSnNzTS0zNjdlZFZTZE5INUIyY0g5TDNQQXotRDgwX0I1YWtKaWk2aVBsTW9SYUxtMnNSZWVKZlgyVTdXLWpVc1RhRDNVMW5tMGFCdjFqN25FbTdfMHNkUkZBYzlWVXdfYmhMYjVkZU5pREZ5WEd0a2RCSzQ5cWNjYmJnbXIy?oc=5"
+        }
+      ],
+      "query": "Spondylitis ankylosans"
     }
   ]
 }
