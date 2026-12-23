@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Docetaxelum. 7 vorhergesagte Indikationen."
 permalink: /news/docetaxelum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Docetaxelum
@@ -168,6 +168,16 @@ Quelle: [RND.de](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWG1IVFowck
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
 
 Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
+
+---
+
+### [Graue Haare und Krebs: Neue Studie zu einem Zusammenhang](https://news.google.com/rss/articles/CBMic0FVX3lxTE5VYzF6UUdnN1hYVWIxa0huRDJYWnhEbGhoV2xJZ2VpX0xaLVNzMG9mYnRLOG5JOVUxNEJ6NE95UUFwbkNXSTVUUVlDZ1loYlRYbWFvcXU3Y1liTm8zSW12VGxsR1pKMjNHR0p3QTJEclJjbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMic0FVX3lxTE5VYzF6UUdnN1hYVWIxa0huRDJYWnhEbGhoV2xJZ2VpX0xaLVNzMG9mYnRLOG5JOVUxNEJ6NE95UUFwbkNXSTVUUVlDZ1loYlRYbWFvcXU3Y1liTm8zSW12VGxsR1pKMjNHR0p3QTJEclJjbWc?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMijgFBVV95cUx
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE95Wi1XdWRoMGExUlBBX0FaUnJZMmVxRWNzb2NIYTRKX1JaVm9sZm9aazIwbWVhNl9RX2tNMUo4RTFUYVJuQ1R6VHU3ZTV1RjVBTzZUamFFZ3ZOUDJXY0szTWFzQ3dFWHhmRkZLdlB3?oc=5)
-
----
-
-### [Krebs im Rampenlicht: Wenn Prominente ihre Diagnose teilen - Fränkischer Tag](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYW5yNk54UHRtMlM0VlU2ZnBhWWVwNWczMmFlRzNIZkVCc2N3TG5sdzVDbzFRT2tDMDdKaWUyOEJHN1gzaFpfR0tSZ251NzdxSG00OWxCT25SdmZFa1d4Nl9WU3k2TjdzeHZnaUlPRlU3VGlta2dDNEJ4MXJ2aXh1SVR1c0xENkFpcmM1ZFNUOUh4QnpDWHB3ZVJ5OFdONWMtWHBNLXJVQ0FkYkcxbllEekJxTTJ1OHppX0tOYlhiTXV1OWc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Fränkischer Tag](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYW5yNk54UHRtMlM0VlU2ZnBhWWVwNWczMmFlRzNIZkVCc2N3TG5sdzVDbzFRT2tDMDdKaWUyOEJHN1gzaFpfR0tSZ251NzdxSG00OWxCT25SdmZFa1d4Nl9WU3k2TjdzeHZnaUlPRlU3VGlta2dDNEJ4MXJ2aXh1SVR1c0xENkFpcmM1ZFNUOUh4QnpDWHB3ZVJ5OFdONWMtWHBNLXJVQ0FkYkcxbllEekJxTTJ1OHppX0tOYlhiTXV1OWc?oc=5)
 
 ---
 

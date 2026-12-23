@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanibum. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanibum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Vandetanibum
@@ -171,6 +171,16 @@ Quelle: [RND.de](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWG1IVFowck
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
+
+---
+
+### [Graue Haare und Krebs: Neue Studie zu einem Zusammenhang](https://news.google.com/rss/articles/CBMic0FVX3lxTE5VYzF6UUdnN1hYVWIxa0huRDJYWnhEbGhoV2xJZ2VpX0xaLVNzMG9mYnRLOG5JOVUxNEJ6NE95UUFwbkNXSTVUUVlDZ1loYlRYbWFvcXU3Y1liTm8zSW12VGxsR1pKMjNHR0p3QTJEclJjbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMic0FVX3lxTE5VYzF6UUdnN1hYVWIxa0huRDJYWnhEbGhoV2xJZ2VpX0xaLVNzMG9mYnRLOG5JOVUxNEJ6NE95UUFwbkNXSTVUUVlDZ1loYlRYbWFvcXU3Y1liTm8zSW12VGxsR1pKMjNHR0p3QTJEclJjbWc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Quelle: [Joyn](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGthXzdWeW53
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWVidGYxRzMyUktmUnNqTmlSdzZlN3lZZTNMTVNMcFd2Rmw1eUcta0xpcFB4dFZJaUlyMmd6bEhSNHZoUDdyYW51UFBSVFdxVEdmYktkekVaa3ZzQ3Npbm5fWXZCLWt5eXNUZjRoRkVpQ3FVNTNKd1hjd2FwbXo1Umppcks?oc=5)
-
----
-
-### [Transmutex, «auf dem Weg über die Atomabfälle zum Kampf gegen den Krebs» - Le Temps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQlk0a3FiS0dReEJWSlZOMW5NWktxejJBbTFZakFXZjlsUDNpMTlkTXhwUC1GVHlCMDloR3JEYm95LVFuNlZNcFZlUHVGOVlQUWNoR2RydkEyUTFMTGRKSlA5ZHZmOTkySWs4TXRTMTRpeVZOWVN1UHZ2VWFYcjdwalVYclppMF9IQWowamZlcnZQWDMzenFSUGpaTTMwd25pWTdZaXlyei1LZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Le Temps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQlk0a3FiS0dReEJWSlZOMW5NWktxejJBbTFZakFXZjlsUDNpMTlkTXhwUC1GVHlCMDloR3JEYm95LVFuNlZNcFZlUHVGOVlQUWNoR2RydkEyUTFMTGRKSlA5ZHZmOTkySWs4TXRTMTRpeVZOWVN1UHZ2VWFYcjdwalVYclppMF9IQWowamZlcnZQWDMzenFSUGpaTTMwd25pWTdZaXlyei1LZw?oc=5)
 
 ---
 
