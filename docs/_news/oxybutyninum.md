@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Oxybutyninum. 3 vorhergesagte Indikationen."
 permalink: /news/oxybutyninum/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Oxybutyninum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Oxybutyninum?">
-<strong>Oxybutyninum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Oxybutyninum</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Oxybutyninum mit d
 <p><a href="{{ '/drugs/oxybutyninum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (8)
+
+### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
+
+<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „Restless-Legs-Syndrom (restless legs syndrome)“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+---
 
 ### [Young Sheldon - Ein Aufnäher, ein Modem und ein Magengeschwür (Comedyserie): Sonntag, 06.12., 13:25, puls 4](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUJHRjlxQk9IQW1yZVJzaXV0OVVEVGFrZ0djaDNYTWFreUJtaU5LRzdRZnNpMDU3ZnQwTlFWSjdybW1ldGRvNnJhMXF5dDk5cHJIN1pia0RxRWxGUXE5Zms1WGtpVURNWTJ5dThsU2M3ZGFfa2xLS2pISUJuUFZaV09KR1NSdXlYZ0lrSndEMXJfTkF4eExScHo4SWU1WlAwQVV3WVVmZzFXQjQ?oc=5)
 

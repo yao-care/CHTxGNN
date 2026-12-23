@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Morphinum. 10 vorhergesagte Indikationen."
 permalink: /news/morphinum/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Morphinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Morphinum?">
-<strong>Morphinum</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Morphinum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Morphinum mit den 
 <p><a href="{{ '/drugs/morphinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (13)
+
+### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
+
+<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+---
 
 ### [Migräne während der Periode: Medikament beugt Attacken vor](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVRGVi1JUHBINUc3SEZaenFDOUFvU1J4WFRmaHktRF82TlNaTU5PYlQxUDJLY1F4NkE1d0gyOGtDNktVc3lNQlQtQS1mdjlpUkFlcW4xcU40NFpEYmRIVEQyNzhhQjZ0VVBnYjBzYTg5ME90R2VnVG5wSHFDM09fbnF6N0E1MGhzbDZhNlFRUTU5bDduV3JpV0hyTzFveU5SbjZKVUd3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Clobazamum. 10 vorhergesagte Indikationen."
 permalink: /news/clobazamum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Clobazamum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Clobazamum?">
-<strong>Clobazamum</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Clobazamum</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Clobazamum mit den
 <p><a href="{{ '/drugs/clobazamum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (16)
+## Verwandte Nachrichten (17)
+
+### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
+
+<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+---
 
 ### [‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”](https://news.google.com/rss/articles/CBMiakFVX3lxTFB6TXREVXBPVWlGYXJRZ3p5ODdKd3hoVzA1ckVRS2hsVzduMUt4Z1hKYVYwTlBvVkZreVdMNktaLWxTcFJHM3ZLVHJRb29EODJVWWhMYVQwSURyUmFKOXd5elU4bGFiYWxCdmc?oc=5)
 
