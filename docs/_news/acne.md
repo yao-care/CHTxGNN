@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Akne (acne)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Akne (acne). 4 Beiträge, 17 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Akne (acne). 6 Beiträge, 17 verwandte Arzneimittel."
 permalink: /news/acne/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Akne (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Akne (acne)?">
-<strong>Akne (acne)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
+<strong>Akne (acne)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 17 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -50,7 +50,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Akne“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (6)
+
+### [Acne Studios - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2023 - Paris - FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRVRxYnZPcjVMaDVWMFRPdEM0b3RHMERjZGF3RmRGQjV5eXVYNHlYOU9fdEwyNlBkMlBJX0FzbTJSWWo1YUtsZXo1eWVUTC1rSmdYZmxsNGZ4MEs2S0tGX0U3YTM3MXRTQU9IVnlORUpSOXJDMVVLOA?oc=5)
+
+2026-12-23
+
+Quelle: [FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRVRxYnZPcjVMaDVWMFRPdEM0b3RHMERjZGF3RmRGQjV5eXVYNHlYOU9fdEwyNlBkMlBJX0FzbTJSWWo1YUtsZXo1eWVUTC1rSmdYZmxsNGZ4MEs2S0tGX0U3YTM3MXRTQU9IVnlORUpSOXJDMVVLOA?oc=5)
+
+---
+
+### [Zulassung: Secukinumab für Jugendliche mit Acne inversa](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlhUdXN0WHN1NGJkVkJVamtGYWVadlJENnB5NjBLN0doTUZQWWc5bF9vTUo4bnlMMWxvVVNvVlZrQk9NUkJuRzBCWmIxNDRPNURvS0gyaTcyc01JS3didVBQU2toZkJZX2xsbUlEbHVDbGlEVl9iSW5oUkxWQ1RyTkZRbHZoMXZiTTBkdUtFWTZSTG5Kb2N3RnZ3emo?oc=5)
+
+2026-12-21
+
+Quelle: [Journalmed.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlhUdXN0WHN1NGJkVkJVamtGYWVadlJENnB5NjBLN0doTUZQWWc5bF9vTUo4bnlMMWxvVVNvVlZrQk9NUkJuRzBCWmIxNDRPNURvS0gyaTcyc01JS3didVBQU2toZkJZX2xsbUlEbHVDbGlEVl9iSW5oUkxWQ1RyTkZRbHZoMXZiTTBkdUtFWTZSTG5Kb2N3RnZ3emo?oc=5)
+
+---
 
 ### [4 Schritte zu einer umfassenden Akne-Hautpflege mit den Kosmetikexperten von Trioderma.](https://news.google.com/rss/articles/CBMingFBVV95cUxPSlZraWdQRnNxMDhkczdNSG9sWWcwcGtud0tBc0pYWmVYMVhBc1I2eURWelRFWFVSb3NWTUNHUV9RMndPZEoyNDAzUC1hMk9tUTdvQVVtbWlzTkgtdDkwV2Y4MEV3bzVreDhfT0xpWEZwZFpSaExYQTR2blBGSFZRaUxGWVhwNXBtODd1T0h2SE5BLTUyM2w3Q0I1ZVZrdw?oc=5)
 

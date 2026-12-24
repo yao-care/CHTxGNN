@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Risdiplamum. 1 vorhergesagte Indikationen."
 permalink: /news/risdiplamum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Risdiplamum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Risdiplamum?">
-<strong>Risdiplamum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Risdiplamum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Risdiplamum mit de
 <p><a href="{{ '/drugs/risdiplamum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (6)
+
+### [Acne Studios - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2023 - Paris - FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRVRxYnZPcjVMaDVWMFRPdEM0b3RHMERjZGF3RmRGQjV5eXVYNHlYOU9fdEwyNlBkMlBJX0FzbTJSWWo1YUtsZXo1eWVUTC1rSmdYZmxsNGZ4MEs2S0tGX0U3YTM3MXRTQU9IVnlORUpSOXJDMVVLOA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Bezug: “acne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
+
+Quelle: [FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRVRxYnZPcjVMaDVWMFRPdEM0b3RHMERjZGF3RmRGQjV5eXVYNHlYOU9fdEwyNlBkMlBJX0FzbTJSWWo1YUtsZXo1eWVUTC1rSmdYZmxsNGZ4MEs2S0tGX0U3YTM3MXRTQU9IVnlORUpSOXJDMVVLOA?oc=5)
+
+---
+
+### [Zulassung: Secukinumab für Jugendliche mit Acne inversa](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlhUdXN0WHN1NGJkVkJVamtGYWVadlJENnB5NjBLN0doTUZQWWc5bF9vTUo4bnlMMWxvVVNvVlZrQk9NUkJuRzBCWmIxNDRPNURvS0gyaTcyc01JS3didVBQU2toZkJZX2xsbUlEbHVDbGlEVl9iSW5oUkxWQ1RyTkZRbHZoMXZiTTBkdUtFWTZSTG5Kb2N3RnZ3emo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Bezug: “acne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
+
+Quelle: [Journalmed.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlhUdXN0WHN1NGJkVkJVamtGYWVadlJENnB5NjBLN0doTUZQWWc5bF9vTUo4bnlMMWxvVVNvVlZrQk9NUkJuRzBCWmIxNDRPNURvS0gyaTcyc01JS3didVBQU2toZkJZX2xsbUlEbHVDbGlEVl9iSW5oUkxWQ1RyTkZRbHZoMXZiTTBkdUtFWTZSTG5Kb2N3RnZ3emo?oc=5)
+
+---
 
 ### [4 Schritte zu einer umfassenden Akne-Hautpflege mit den Kosmetikexperten von Trioderma.](https://news.google.com/rss/articles/CBMingFBVV95cUxPSlZraWdQRnNxMDhkczdNSG9sWWcwcGtud0tBc0pYWmVYMVhBc1I2eURWelRFWFVSb3NWTUNHUV9RMndPZEoyNDAzUC1hMk9tUTdvQVVtbWlzTkgtdDkwV2Y4MEV3bzVreDhfT0xpWEZwZFpSaExYQTR2blBGSFZRaUxGWVhwNXBtODd1T0h2SE5BLTUyM2w3Q0I1ZVZrdw?oc=5)
 

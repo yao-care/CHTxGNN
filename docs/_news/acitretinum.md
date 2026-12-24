@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Acitretinum. 4 vorhergesagte Indikationen."
 permalink: /news/acitretinum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Acitretinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Acitretinum?">
-<strong>Acitretinum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Acitretinum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acitretinum mit de
 <p><a href="{{ '/drugs/acitretinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (13)
+
+### [Acne Studios - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2023 - Paris - FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRVRxYnZPcjVMaDVWMFRPdEM0b3RHMERjZGF3RmRGQjV5eXVYNHlYOU9fdEwyNlBkMlBJX0FzbTJSWWo1YUtsZXo1eWVUTC1rSmdYZmxsNGZ4MEs2S0tGX0U3YTM3MXRTQU9IVnlORUpSOXJDMVVLOA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Bezug: “acne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
+
+Quelle: [FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRVRxYnZPcjVMaDVWMFRPdEM0b3RHMERjZGF3RmRGQjV5eXVYNHlYOU9fdEwyNlBkMlBJX0FzbTJSWWo1YUtsZXo1eWVUTC1rSmdYZmxsNGZ4MEs2S0tGX0U3YTM3MXRTQU9IVnlORUpSOXJDMVVLOA?oc=5)
+
+---
+
+### [Zulassung: Secukinumab für Jugendliche mit Acne inversa](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlhUdXN0WHN1NGJkVkJVamtGYWVadlJENnB5NjBLN0doTUZQWWc5bF9vTUo4bnlMMWxvVVNvVlZrQk9NUkJuRzBCWmIxNDRPNURvS0gyaTcyc01JS3didVBQU2toZkJZX2xsbUlEbHVDbGlEVl9iSW5oUkxWQ1RyTkZRbHZoMXZiTTBkdUtFWTZSTG5Kb2N3RnZ3emo?oc=5)
+
+2026-12-21 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Bezug: “acne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
+
+Quelle: [Journalmed.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlhUdXN0WHN1NGJkVkJVamtGYWVadlJENnB5NjBLN0doTUZQWWc5bF9vTUo4bnlMMWxvVVNvVlZrQk9NUkJuRzBCWmIxNDRPNURvS0gyaTcyc01JS3didVBQU2toZkJZX2xsbUlEbHVDbGlEVl9iSW5oUkxWQ1RyTkZRbHZoMXZiTTBkdUtFWTZSTG5Kb2N3RnZ3emo?oc=5)
+
+---
 
 ### [Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5)
 

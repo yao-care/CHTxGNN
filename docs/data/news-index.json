@@ -1,7 +1,232 @@
 {
-  "generated": "2026-12-24T17:57:31.466399+00:00",
-  "count": 493,
+  "generated": "2026-12-24T23:16:34.479223+00:00",
+  "count": 496,
   "news": [
+    {
+      "id": "a8bbdea2a96a",
+      "title": "Hepatitis B bekämpfen, bevor es zu spät ist.",
+      "published": "2026-12-24T10:52:52+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6ae81b07ed7",
+      "title": "Acne Studios - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2023 - Paris - FashionNetwork Deutschland",
+      "published": "2026-12-23T07:20:20+00:00",
+      "sources": [
+        {
+          "name": "FashionNetwork Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRVRxYnZPcjVMaDVWMFRPdEM0b3RHMERjZGF3RmRGQjV5eXVYNHlYOU9fdEwyNlBkMlBJX0FzbTJSWWo1YUtsZXo1eWVUTC1rSmdYZmxsNGZ4MEs2S0tGX0U3YTM3MXRTQU9IVnlORUpSOXJDMVVLOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acne",
+          "related_drugs": [
+            {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
+              "slug": "clotrimazolum",
+              "name": "Clotrimazolum",
+              "url": "/drugs/clotrimazolum/"
+            },
+            {
+              "slug": "ketoconazolum",
+              "name": "Ketoconazolum",
+              "url": "/drugs/ketoconazolum/"
+            },
+            {
+              "slug": "levonorgestrelum",
+              "name": "Levonorgestrelum",
+              "url": "/drugs/levonorgestrelum/"
+            },
+            {
+              "slug": "mebendazolum",
+              "name": "Mebendazolum",
+              "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66ae768d2412",
+      "title": "Zulassung: Secukinumab für Jugendliche mit Acne inversa",
+      "published": "2026-12-21T13:18:18+00:00",
+      "sources": [
+        {
+          "name": "Journalmed.de",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlhUdXN0WHN1NGJkVkJVamtGYWVadlJENnB5NjBLN0doTUZQWWc5bF9vTUo4bnlMMWxvVVNvVlZrQk9NUkJuRzBCWmIxNDRPNURvS0gyaTcyc01JS3didVBQU2toZkJZX2xsbUlEbHVDbGlEVl9iSW5oUkxWQ1RyTkZRbHZoMXZiTTBkdUtFWTZSTG5Kb2N3RnZ3emo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acne",
+          "related_drugs": [
+            {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
+              "slug": "clotrimazolum",
+              "name": "Clotrimazolum",
+              "url": "/drugs/clotrimazolum/"
+            },
+            {
+              "slug": "ketoconazolum",
+              "name": "Ketoconazolum",
+              "url": "/drugs/ketoconazolum/"
+            },
+            {
+              "slug": "levonorgestrelum",
+              "name": "Levonorgestrelum",
+              "url": "/drugs/levonorgestrelum/"
+            },
+            {
+              "slug": "mebendazolum",
+              "name": "Mebendazolum",
+              "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "e99caee4a975",
       "title": "Speicher ruft Polizei auf den Plan - St. Gallen 24",
@@ -701,76 +926,6 @@
           "name": "diabetes mellitus",
           "keyword": "Diabetes",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
         }
       ]
     },
