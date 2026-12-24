@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu PLAN (pla2g6-associated neurodegeneration)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu PLAN (pla2g6-associated neurodegeneration). 35 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu PLAN (pla2g6-associated neurodegeneration). 37 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/pla2g6-associated-neurodegeneration/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> hat derzeit <strong>35 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> hat derzeit <strong>37 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „PLAN“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (35)
+## Verwandte Nachrichten (37)
 
 ### [Speicher ruft Polizei auf den Plan - St. Gallen 24](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2UzeG5HU1k2Y2dEQm9FTGRseEVSUnF6YTA1cTBQRE0xcHhnbUdKMU9OdzBHMW9TckFYVW0xVmp5Y2pYNFRrTWV2cU1zRmhrbmVsWW5CUkF2Um5yUTg3VXlJSndoYUtwby1BaEctNHRrUmpQLTlPbDZXVGxsd21HcTJ3?oc=5)
 
@@ -72,6 +72,22 @@ Quelle: [DIE ZEIT](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRjFfMmhL
 2026-12-24
 
 Quelle: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ycDV5eE1yRC14US1rZ1MxbXN0OU5GWWFla0sxbk14dVdTbDUzWDdVYTR0S0Y3VDNLTHM2OVhyQlNlSzF5XzdnM2tqaU9uZ0E?oc=5)
+
+---
+
+### [Radikaler Plan: Galatasaray will Leroy Sané verschenken - Fussball Europa](https://news.google.com/rss/articles/CBMinwFBVV95cUxNXzhVazNybE8xSHNoNTVPb055Vkp3RlVvRDNKNlpSbUJFUW9NZXlqVFJDamJkRUZEcmpqWXF0NkJGRm5oRXQ4VFRWR2R6NWVKOW42cXRYUkUxMi1Jem5nVXU5R3ppT3lRbTltNHRlaFJwWThjUnRUc2p1aDJCV1k5UUFFMXBLVjhHVmdCc0wzMG84OU1EU09meHJnR1gzZTg?oc=5)
+
+2026-12-24
+
+Quelle: [Fussball Europa](https://news.google.com/rss/articles/CBMinwFBVV95cUxNXzhVazNybE8xSHNoNTVPb055Vkp3RlVvRDNKNlpSbUJFUW9NZXlqVFJDamJkRUZEcmpqWXF0NkJGRm5oRXQ4VFRWR2R6NWVKOW42cXRYUkUxMi1Jem5nVXU5R3ppT3lRbTltNHRlaFJwWThjUnRUc2p1aDJCV1k5UUFFMXBLVjhHVmdCc0wzMG84OU1EU09meHJnR1gzZTg?oc=5)
+
+---
+
+### [US-Richter stoppt Trumps Plan zur Abschiebung Tausender somalischer Flüchtlinge - upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXlGUGUyZGNIY0pySFA1Mzl1SHhHVXJyMkVzYzNPQVdfdV83WmhUbFl2Vi1vVGRaTDR0VkhpalZWZGJROFhieFAtZ0ZxTnpWR1ZOWkFhMlNLRFpfSXBtV29tWHBSTFd0M19hajg4cXNVOXlwWGRKeU5OZmJDRS1Db09PVU9CbHp3UXgtQ3cyZ2dBZ2N5REkxR3dGUlR2Y2Qzb2tJbmZNT3FmY0lHa0RzSkxn?oc=5)
+
+2026-12-24
+
+Quelle: [upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXlGUGUyZGNIY0pySFA1Mzl1SHhHVXJyMkVzYzNPQVdfdV83WmhUbFl2Vi1vVGRaTDR0VkhpalZWZGJROFhieFAtZ0ZxTnpWR1ZOWkFhMlNLRFpfSXBtV29tWHBSTFd0M19hajg4cXNVOXlwWGRKeU5OZmJDRS1Db09PVU9CbHp3UXgtQ3cyZ2dBZ2N5REkxR3dGUlR2Y2Qzb2tJbmZNT3FmY0lHa0RzSkxn?oc=5)
 
 ---
 

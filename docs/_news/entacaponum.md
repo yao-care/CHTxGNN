@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Entacaponum?">
-<strong>Entacaponum</strong> hat derzeit <strong>39 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Entacaponum</strong> hat derzeit <strong>41 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Entacaponum mit de
 <p><a href="{{ '/drugs/entacaponum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (39)
+## Verwandte Nachrichten (41)
 
 ### [Speicher ruft Polizei auf den Plan - St. Gallen 24](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2UzeG5HU1k2Y2dEQm9FTGRseEVSUnF6YTA1cTBQRE0xcHhnbUdKMU9OdzBHMW9TckFYVW0xVmp5Y2pYNFRrTWV2cU1zRmhrbmVsWW5CUkF2Um5yUTg3VXlJSndoYUtwby1BaEctNHRrUmpQLTlPbDZXVGxsd21HcTJ3?oc=5)
 
@@ -91,6 +91,26 @@ Quelle: [DIE ZEIT](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRjFfMmhL
 <span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
 
 Quelle: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ycDV5eE1yRC14US1rZ1MxbXN0OU5GWWFla0sxbk14dVdTbDUzWDdVYTR0S0Y3VDNLTHM2OVhyQlNlSzF5XzdnM2tqaU9uZ0E?oc=5)
+
+---
+
+### [Radikaler Plan: Galatasaray will Leroy Sané verschenken - Fussball Europa](https://news.google.com/rss/articles/CBMinwFBVV95cUxNXzhVazNybE8xSHNoNTVPb055Vkp3RlVvRDNKNlpSbUJFUW9NZXlqVFJDamJkRUZEcmpqWXF0NkJGRm5oRXQ4VFRWR2R6NWVKOW42cXRYUkUxMi1Jem5nVXU5R3ppT3lRbTltNHRlaFJwWThjUnRUc2p1aDJCV1k5UUFFMXBLVjhHVmdCc0wzMG84OU1EU09meHJnR1gzZTg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [Fussball Europa](https://news.google.com/rss/articles/CBMinwFBVV95cUxNXzhVazNybE8xSHNoNTVPb055Vkp3RlVvRDNKNlpSbUJFUW9NZXlqVFJDamJkRUZEcmpqWXF0NkJGRm5oRXQ4VFRWR2R6NWVKOW42cXRYUkUxMi1Jem5nVXU5R3ppT3lRbTltNHRlaFJwWThjUnRUc2p1aDJCV1k5UUFFMXBLVjhHVmdCc0wzMG84OU1EU09meHJnR1gzZTg?oc=5)
+
+---
+
+### [US-Richter stoppt Trumps Plan zur Abschiebung Tausender somalischer Flüchtlinge - upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXlGUGUyZGNIY0pySFA1Mzl1SHhHVXJyMkVzYzNPQVdfdV83WmhUbFl2Vi1vVGRaTDR0VkhpalZWZGJROFhieFAtZ0ZxTnpWR1ZOWkFhMlNLRFpfSXBtV29tWHBSTFd0M19hajg4cXNVOXlwWGRKeU5OZmJDRS1Db09PVU9CbHp3UXgtQ3cyZ2dBZ2N5REkxR3dGUlR2Y2Qzb2tJbmZNT3FmY0lHa0RzSkxn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [upday News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXlGUGUyZGNIY0pySFA1Mzl1SHhHVXJyMkVzYzNPQVdfdV83WmhUbFl2Vi1vVGRaTDR0VkhpalZWZGJROFhieFAtZ0ZxTnpWR1ZOWkFhMlNLRFpfSXBtV29tWHBSTFd0M19hajg4cXNVOXlwWGRKeU5OZmJDRS1Db09PVU9CbHp3UXgtQ3cyZ2dBZ2N5REkxR3dGUlR2Y2Qzb2tJbmZNT3FmY0lHa0RzSkxn?oc=5)
 
 ---
 
