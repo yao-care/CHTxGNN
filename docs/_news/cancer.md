@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Krebs (cancer)"
+title: "Nachrichten zu Onkologie (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Krebs (cancer). 50 Beiträge, 18 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Onkologie (cancer). 50 Beiträge, 18 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# Nachrichten zu Krebs (cancer)
+# Nachrichten zu Onkologie (cancer)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Krebs (cancer)?">
-<strong>Krebs (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Onkologie (cancer)?">
+<strong>Onkologie (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -45,11 +45,27 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und list
 
 ## Verwandte Nachrichten (50)
 
+### [Biotech-Investor im AKTIONÄR-Interview: "In der Onkologie gibt es weiterhin viel Bewegung" - Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJCUVBSMHZubnVMcE5ibFNRZTM2SG9nSmZfV3VxQlctM2VQQzBJRHRGZGdRSUw2cVNmX2NnNlNKSHk1RnkwTm5rZE5xdExITlg1WWpIX2RxaWQ4aFUyNDZ4cWM5VEFoQTA3WHBaU3Y1VTA4V3dKTV9JekVvNlZoZzRzZmtidldVYVU5dGRzaTRRRXFuelpuNEhMLXhUdEx5ZXZFSm1vWDhaSU5SY0o1M2psN1RIQW9wNDVNM2NQSTR4bU01QTZaQ0Q4aEJNT1djNUJ6a0lRblA4YnB5ZEZyMHNtSkFEWV8t?oc=5)
+
+2026-12-24
+
+Quelle: [Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJCUVBSMHZubnVMcE5ibFNRZTM2SG9nSmZfV3VxQlctM2VQQzBJRHRGZGdRSUw2cVNmX2NnNlNKSHk1RnkwTm5rZE5xdExITlg1WWpIX2RxaWQ4aFUyNDZ4cWM5VEFoQTA3WHBaU3Y1VTA4V3dKTV9JekVvNlZoZzRzZmtidldVYVU5dGRzaTRRRXFuelpuNEhMLXhUdEx5ZXZFSm1vWDhaSU5SY0o1M2psN1RIQW9wNDVNM2NQSTR4bU01QTZaQ0Q4aEJNT1djNUJ6a0lRblA4YnB5ZEZyMHNtSkFEWV8t?oc=5)
+
+---
+
 ### [Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5)
 
 2026-12-23
 
 Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5)
+
+---
+
+### [Ernährung bei Krebs: Warum Gewicht und Eiweißversorgung wichtig sind](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYzFKYmpFWE50bnpuUVlrU3MyaGJCczBGLVRBcmZ2N3NUVTNhd0ZoV2stSWtTQzAzZnBtUkJLOUVXQ1hhQXJheFJ3NFN0T3pDUHhpRHZXbkZQWThFT0ZzYlRFUFY1NVVlRWdjaGU5ZlpCWGxMYU9sY3VwTk5id1lQdTEzSGI2eEg5WmREcXpIbXNQNnVmMVdfQ3kwUEU0aWwzOVFlSzZ5ck1YNFVHTGZBRjJNUUs?oc=5)
+
+2026-12-23
+
+Quelle: [food-monitor](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYzFKYmpFWE50bnpuUVlrU3MyaGJCczBGLVRBcmZ2N3NUVTNhd0ZoV2stSWtTQzAzZnBtUkJLOUVXQ1hhQXJheFJ3NFN0T3pDUHhpRHZXbkZQWThFT0ZzYlRFUFY1NVVlRWdjaGU5ZlpCWGxMYU9sY3VwTk5id1lQdTEzSGI2eEg5WmREcXpIbXNQNnVmMVdfQ3kwUEU0aWwzOVFlSzZ5ck1YNFVHTGZBRjJNUUs?oc=5)
 
 ---
 
@@ -98,6 +114,14 @@ Quelle: [Joyn](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSXhaYmFtUGdI
 2026-12-23
 
 Quelle: [Denkstrom](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjhQQ2NVMkJHcF9pdmdMOU1Xc2h2Smh3eEVtcUlvZEZxNWZsZENBbkQ4bndLQmpMd1luaXpRTzZUeDZ1ajlva1NEdnpOcWpwTm0tQnJCZ3BkV291NUxsNWxyd1VoQTNDcnJJSFB1cFBITVZHd0ZhNWVPaURDZVdod0VZU3FIWl9udlozVW1R?oc=5)
+
+---
+
+### [Tumor verschwunden: Ärztin aus Ingolstadt nach moderner Behandlung krebsfrei](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
+
+2026-12-23
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
 
 ---
 
@@ -418,30 +442,6 @@ Quelle: [L'Unione Sarda](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbm
 2026-12-15
 
 Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHV3NHMtOGcxMW9QUVVnbURPcXhpYkVNclJoSUxoV3luYlNtdVE4aVFxN3JEVG13NTlJYXotQVRGZW5mdWZNVm9lZU81Um1ZMzZHMXZseFJCM2pIbzlLcmFiVzBpR2J5aFk4bXZuZzlzTGd6SmhIcU1mUVVkUmdxN2c3SDR6Nl9aNnp2a0s0MVBtNGcxVjVoSUtxNDhDODZadExLZXNxaDZ4dkhCT3RtWUVVZ05KcmgxQzh1X1NUN0JaSDNFZHR4c1BMSXIxZFlFN19KMkJrQ3poNU5BNUNIekF4SnhnOXk4YVJvZjhFTjFqQ0FBREM0?oc=5)
-
----
-
-### [Grails Krebs-Bluttest erhält US-Zulassung](https://news.google.com/rss/articles/CBMid0FVX3lxTE5IRXlydFl1cFBMaXFpMjRVTmp6aUNyc3pldDQ4bmpJS0hCOVg2NWxVamRhdk5TNlVtbDlLa3NHbWpiTWRfUlMxWTdkb3ZaY3ZRSC1MWDA1QWF4QXdjRE1vTnFyeTlqOHZ4VWVJcUlzR2RaYXRxWHNj?oc=5)
-
-2026-12-15
-
-Quelle: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5IRXlydFl1cFBMaXFpMjRVTmp6aUNyc3pldDQ4bmpJS0hCOVg2NWxVamRhdk5TNlVtbDlLa3NHbWpiTWRfUlMxWTdkb3ZaY3ZRSC1MWDA1QWF4QXdjRE1vTnFyeTlqOHZ4VWVJcUlzR2RaYXRxWHNj?oc=5)
-
----
-
-### [Grail Aktie: FDA lässt Galleri als Multi-Krebs-Bluttest zu](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3c3SWlfMF9sV0tRa3BldmpDYXFJTXp1WEFpWUtkNkxDRlh6amRfRlRReGZ2SFF3dGktaElyZlRuRXB6R3JDOTVDVDB0ZDBydmFGZENmdkpKWlhEQUMzM2g3VTFjenZ6cUtoUkMxRDBVOUxTYWJqdFVITUxBMzI4SUYwVld1OVRQNjZZSWlqV2FRMFk?oc=5)
-
-2026-12-15
-
-Quelle: [Goldesel.de](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3c3SWlfMF9sV0tRa3BldmpDYXFJTXp1WEFpWUtkNkxDRlh6amRfRlRReGZ2SFF3dGktaElyZlRuRXB6R3JDOTVDVDB0ZDBydmFGZENmdkpKWlhEQUMzM2g3VTFjenZ6cUtoUkMxRDBVOUxTYWJqdFVITUxBMzI4SUYwVld1OVRQNjZZSWlqV2FRMFk?oc=5) · [Goldesel.de](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHlLdFgyN25pUWo2Mk05Yi13bmhsQmhDTktwWVdwb3YyLWRlcW1PeUFWVE0wQS1YTkk1X2h0RHJnblpWb3AxcVh2bU5vcmlmRnRtMU9YdVV3LUhRcDBpQlJOLS1aNGtMbkg2N014MWM4WF9GbDF2amhLNTJpZ1JDSEVJMk9SMElaOTNrbDlR?oc=5)
-
----
-
-### [Krebs bei Katy Karrenbauer: So geht es ihr nach der ersten Chemotherapie](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGthXzdWeW53Q0NoWDVDOTlPU0VnVjhONWRBcVhsam1aUnIyRGExckl2Q2ZFaUFpWjFlNXZYSVVNS1lMOFhBODg4X2tBcjVvTV96eUpfVVZ4b2s1VTBSSkJtWTVCSTdETGlfVW9GUGR2MHlrREZyeFlhTHVDQmNMWGNwN3JkcWd1VUYwLTBlVVFFQVF0Y2k2ay12ZktrenlIRnlPZGhfZ2d2NFp6aU5XX0lNS3BSZw?oc=5)
-
-2026-12-15
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGthXzdWeW53Q0NoWDVDOTlPU0VnVjhONWRBcVhsam1aUnIyRGExckl2Q2ZFaUFpWjFlNXZYSVVNS1lMOFhBODg4X2tBcjVvTV96eUpfVVZ4b2s1VTBSSkJtWTVCSTdETGlfVW9GUGR2MHlrREZyeFlhTHVDQmNMWGNwN3JkcWd1VUYwLTBlVVFFQVF0Y2k2ay12ZktrenlIRnlPZGhfZ2d2NFp6aU5XX0lNS3BSZw?oc=5)
 
 ---
 

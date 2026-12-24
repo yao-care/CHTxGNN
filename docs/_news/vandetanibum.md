@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanibum. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanibum/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Vandetanibum
@@ -44,6 +44,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanibum mit d
 
 ## Verwandte Nachrichten (50)
 
+### [Biotech-Investor im AKTIONÄR-Interview: "In der Onkologie gibt es weiterhin viel Bewegung" - Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJCUVBSMHZubnVMcE5ibFNRZTM2SG9nSmZfV3VxQlctM2VQQzBJRHRGZGdRSUw2cVNmX2NnNlNKSHk1RnkwTm5rZE5xdExITlg1WWpIX2RxaWQ4aFUyNDZ4cWM5VEFoQTA3WHBaU3Y1VTA4V3dKTV9JekVvNlZoZzRzZmtidldVYVU5dGRzaTRRRXFuelpuNEhMLXhUdEx5ZXZFSm1vWDhaSU5SY0o1M2psN1RIQW9wNDVNM2NQSTR4bU01QTZaQ0Q4aEJNT1djNUJ6a0lRblA4YnB5ZEZyMHNtSkFEWV8t?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJCUVBSMHZubnVMcE5ibFNRZTM2SG9nSmZfV3VxQlctM2VQQzBJRHRGZGdRSUw2cVNmX2NnNlNKSHk1RnkwTm5rZE5xdExITlg1WWpIX2RxaWQ4aFUyNDZ4cWM5VEFoQTA3WHBaU3Y1VTA4V3dKTV9JekVvNlZoZzRzZmtidldVYVU5dGRzaTRRRXFuelpuNEhMLXhUdEx5ZXZFSm1vWDhaSU5SY0o1M2psN1RIQW9wNDVNM2NQSTR4bU01QTZaQ0Q4aEJNT1djNUJ6a0lRblA4YnB5ZEZyMHNtSkFEWV8t?oc=5)
+
+---
+
 ### [Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">Krebs</span>
@@ -51,6 +61,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanibum mit d
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5)
+
+---
+
+### [Ernährung bei Krebs: Warum Gewicht und Eiweißversorgung wichtig sind](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYzFKYmpFWE50bnpuUVlrU3MyaGJCczBGLVRBcmZ2N3NUVTNhd0ZoV2stSWtTQzAzZnBtUkJLOUVXQ1hhQXJheFJ3NFN0T3pDUHhpRHZXbkZQWThFT0ZzYlRFUFY1NVVlRWdjaGU5ZlpCWGxMYU9sY3VwTk5id1lQdTEzSGI2eEg5WmREcXpIbXNQNnVmMVdfQ3kwUEU0aWwzOVFlSzZ5ck1YNFVHTGZBRjJNUUs?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [food-monitor](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYzFKYmpFWE50bnpuUVlrU3MyaGJCczBGLVRBcmZ2N3NUVTNhd0ZoV2stSWtTQzAzZnBtUkJLOUVXQ1hhQXJheFJ3NFN0T3pDUHhpRHZXbkZQWThFT0ZzYlRFUFY1NVVlRWdjaGU5ZlpCWGxMYU9sY3VwTk5id1lQdTEzSGI2eEg5WmREcXpIbXNQNnVmMVdfQ3kwUEU0aWwzOVFlSzZ5ck1YNFVHTGZBRjJNUUs?oc=5)
 
 ---
 
@@ -111,6 +131,16 @@ Quelle: [Joyn](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSXhaYmFtUGdI
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Denkstrom](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjhQQ2NVMkJHcF9pdmdMOU1Xc2h2Smh3eEVtcUlvZEZxNWZsZENBbkQ4bndLQmpMd1luaXpRTzZUeDZ1ajlva1NEdnpOcWpwTm0tQnJCZ3BkV291NUxsNWxyd1VoQTNDcnJJSFB1cFBITVZHd0ZhNWVPaURDZVdod0VZU3FIWl9udlozVW1R?oc=5)
+
+---
+
+### [Tumor verschwunden: Ärztin aus Ingolstadt nach moderner Behandlung krebsfrei](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
 
 ---
 
@@ -181,6 +211,16 @@ Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxN
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [RegioTrends.de](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5)
+
+---
+
+### [Moderna Aktie: Nächster Test heißt Nierenkrebs! - Börse Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDJKS2hqNTdMSlhZY3FhTG1uLVNFOFZxMTVjYUFRNzkzTS1MYV9mV1NUV0tmQmU1YVV6WFBqbk5UUzBnS25VNUU5VTZQUUJXcE9LZTAyckY0M2lzcmV3bzhpNHBIYjl2ckIyQTJpVHlFRkRhUVFCcHJkRFlRQnRjSXVVYnVlSFBRR1FrZU5yTXU0ZVVZTmpPSzJSX2FibV9N?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Nierenkrebs</span>
+
+<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDJKS2hqNTdMSlhZY3FhTG1uLVNFOFZxMTVjYUFRNzkzTS1MYV9mV1NUV0tmQmU1YVV6WFBqbk5UUzBnS25VNUU5VTZQUUJXcE9LZTAyckY0M2lzcmV3bzhpNHBIYjl2ckIyQTJpVHlFRkRhUVFCcHJkRFlRQnRjSXVVYnVlSFBRR1FrZU5yTXU0ZVVZTmpPSzJSX2FibV9N?oc=5)
 
 ---
 
@@ -374,6 +414,16 @@ Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHh
 
 ---
 
+### [Moderna Aktie: Barclays spielt den Nierenkrebs durch - Börse Express](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnZVMGg1TGxrWFJJaGM3dlJ3c0FSMTd6OFZCTWdiUkdtSEhkczhqRDBhVmQ5QW1zckUwVmF2UE84aUhHWHg3Nk5PaWtiN2Z3eXI3R1RjaFUyZWVrd2NILS1PUm5yZDdpOWd1WXg0Vi1HREFWQXc5dnB6QjJHSlRUX3pZM1J6MlMwVFZDT21IYTI3aGtlQ01KaTB6eTh0ODYyWGNRZ2l3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Nierenkrebs</span>
+
+<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
+
+Quelle: [Börse Express](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnZVMGg1TGxrWFJJaGM3dlJ3c0FSMTd6OFZCTWdiUkdtSEhkczhqRDBhVmQ5QW1zckUwVmF2UE84aUhHWHg3Nk5PaWtiN2Z3eXI3R1RjaFUyZWVrd2NILS1PUm5yZDdpOWd1WXg0Vi1HREFWQXc5dnB6QjJHSlRUX3pZM1J6MlMwVFZDT21IYTI3aGtlQ01KaTB6eTh0ODYyWGNRZ2l3?oc=5)
+
+---
+
 ### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
 
 2026-12-18 <span class="news-indication-tag">Onkologie</span>
@@ -491,56 +541,6 @@ Quelle: [Investing.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDF
 <span class="news-basis">Bezug: “Karzinom” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5)
-
----
-
-### [Telix Pharmaceuticals reicht FDA-Antrag für Kandidaten zur Nierenkrebs-Bildgebung erneut ein - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ0NLUU4zWmxmUGh4T2ZDSDNob1ZpSlJfMHh3aXMtVzRoeTI0ZVg0Tm9jdHZyTmlWd3ZKWG5scE1QdTdJV0txQjl0dE5qNVRYZXREbkV1MTlEUlVZcGd5X2piU2p6a0RMMkRVWkpfbUdLa3c3ZGRCVlFCbWNQRHNYdS1ZNVBHSU8wNTNaUWRpLVdONW5uS2xJUlFkZWRiQlhicl9EbXMzY09FQmZvMFh1M3pBZVJhaXQ5VGF3dGR6bkcyYnd3Uy1yT2FBNmxCa2x4RjBqcWkxSm5NUHlWTXJnYUtNbXJJeG4wYXJsNDR4NzE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
-
-Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ0NLUU4zWmxmUGh4T2ZDSDNob1ZpSlJfMHh3aXMtVzRoeTI0ZVg0Tm9jdHZyTmlWd3ZKWG5scE1QdTdJV0txQjl0dE5qNVRYZXREbkV1MTlEUlVZcGd5X2piU2p6a0RMMkRVWkpfbUdLa3c3ZGRCVlFCbWNQRHNYdS1ZNVBHSU8wNTNaUWRpLVdONW5uS2xJUlFkZWRiQlhicl9EbXMzY09FQmZvMFh1M3pBZVJhaXQ5VGF3dGR6bkcyYnd3Uy1yT2FBNmxCa2x4RjBqcWkxSm5NUHlWTXJnYUtNbXJJeG4wYXJsNDR4NzE?oc=5)
-
----
-
-### [Telix Pharmaceuticals reicht FDA-Antrag für Kandidaten zur Nierenkrebs-Bildgebung erneut ein - MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUENKNmh6QnlmdEo3U29zWjBmREtGODlmcC1oSjVYVjBCbE1KX2NwbURGcEtVcXpSU1lOZGlCMXd4amNoTkJwVnRyemlYMmhKWWhDQVkxeHphNS1LMTVNRUNVVTA5Y1NlVlVGR1RHQmdSWl9ZcHc1YkZYMlBrYjFoa011aV9aUFUySjdObEZTZm42Qm1vbi1iTHFrbE81amxYQ1E5M2NueEp2MVhsUktRMy15c1k5V3lnclAwV2E4SUhiMUFuVUdEcXRDandqZ29wRjRNbjg4QmtaTVdPWnkta1hVZFpBUjhsQW5oMm5WdjM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
-
-Quelle: [MarketScreener Schweiz](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUENKNmh6QnlmdEo3U29zWjBmREtGODlmcC1oSjVYVjBCbE1KX2NwbURGcEtVcXpSU1lOZGlCMXd4amNoTkJwVnRyemlYMmhKWWhDQVkxeHphNS1LMTVNRUNVVTA5Y1NlVlVGR1RHQmdSWl9ZcHc1YkZYMlBrYjFoa011aV9aUFUySjdObEZTZm42Qm1vbi1iTHFrbE81amxYQ1E5M2NueEp2MVhsUktRMy15c1k5V3lnclAwV2E4SUhiMUFuVUdEcXRDandqZ29wRjRNbjg4QmtaTVdPWnkta1hVZFpBUjhsQW5oMm5WdjM?oc=5)
-
----
-
-### [Krebs besiegt – Italien-Europameister Acerbi tritt zurück](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1RwMUJIVVlHMnRZX0Z3Rkk2UGNYVXUzSzQxQlVRSm9lVHg1MDlsMDBlVGdBY3FIYVZOYmJXdEcwNlJLUTBYS2gzb0lFa0JqcGRuVHQxMTB3U19NanZTZEF5bUsyWnpuSWlrWkE5UF9vVVhVZnJjdDZxbERuQmFQMjBQU3Y1RTNyOUUtQ3lFN3h1MTFiUHB0X0xWVVFHeGh3NHh3dGJyUWhwZmNYSFU?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Blick](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1RwMUJIVVlHMnRZX0Z3Rkk2UGNYVXUzSzQxQlVRSm9lVHg1MDlsMDBlVGdBY3FIYVZOYmJXdEcwNlJLUTBYS2gzb0lFa0JqcGRuVHQxMTB3U19NanZTZEF5bUsyWnpuSWlrWkE5UF9vVVhVZnJjdDZxbERuQmFQMjBQU3Y1RTNyOUUtQ3lFN3h1MTFiUHB0X0xWVVFHeGh3NHh3dGJyUWhwZmNYSFU?oc=5)
-
----
-
-### [Diagnose Krebs: Rocklegende Toni Krahl sagt Tournee ab - Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT29oWEEtc0Z0NUI2RXRpUnA1ZjM5UHVDRjc2bzFkb2NnTF9NMVJvY0NyUEd3ZjQzY0dDMDhvVGVvcXk1cVpSNHk4QzB1akdtVXhwanBKMkxaQ3J5X0FWMDJMWXlENTJwM2taQlR1aEhKbGU0U213UnRHVXAxaFNmNmZfM1BaS1dHenhkZkdzUjR5OHBnMEtmQ3Qwa2ZYSDNRYWxLczRn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT29oWEEtc0Z0NUI2RXRpUnA1ZjM5UHVDRjc2bzFkb2NnTF9NMVJvY0NyUEd3ZjQzY0dDMDhvVGVvcXk1cVpSNHk4QzB1akdtVXhwanBKMkxaQ3J5X0FWMDJMWXlENTJwM2taQlR1aEhKbGU0U213UnRHVXAxaFNmNmZfM1BaS1dHenhkZkdzUjR5OHBnMEtmQ3Qwa2ZYSDNRYWxLczRn?oc=5)
-
----
-
-### [Amaroq Therapeutics ernennt die ehemalige Takeda-Onkologie-Führungskraft Dr. Rachael Brake zur CEO, um die Entwicklung präziser Krebsmedikamente voranzutreiben, die auf das regulatorische Genom abzielen - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
 
 ---
 

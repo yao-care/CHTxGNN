@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rasagilinum. 6 vorhergesagte Indikationen."
 permalink: /news/rasagilinum/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Rasagilinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rasagilinum?">
-<strong>Rasagilinum</strong> hat derzeit <strong>28 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Rasagilinum</strong> hat derzeit <strong>37 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,97 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rasagilinum mit de
 <p><a href="{{ '/drugs/rasagilinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (28)
+## Verwandte Nachrichten (37)
+
+### [Speicher ruft Polizei auf den Plan - St. Gallen 24](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2UzeG5HU1k2Y2dEQm9FTGRseEVSUnF6YTA1cTBQRE0xcHhnbUdKMU9OdzBHMW9TckFYVW0xVmp5Y2pYNFRrTWV2cU1zRmhrbmVsWW5CUkF2Um5yUTg3VXlJSndoYUtwby1BaEctNHRrUmpQLTlPbDZXVGxsd21HcTJ3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [St. Gallen 24](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2UzeG5HU1k2Y2dEQm9FTGRseEVSUnF6YTA1cTBQRE0xcHhnbUdKMU9OdzBHMW9TckFYVW0xVmp5Y2pYNFRrTWV2cU1zRmhrbmVsWW5CUkF2Um5yUTg3VXlJSndoYUtwby1BaEctNHRrUmpQLTlPbDZXVGxsd21HcTJ3?oc=5)
+
+---
+
+### [Nextensa Subscription Right Plan: Das ändert sich 2026](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWdTT3VFeW1hU1ZGaGJ0WU9wRktRWkgtN3lTRl9qVkZqTVNKdVI5SndwelRCRFI3dDJMNXRCY284MFdSajNEU21FN09SWTlxM0FjLWxwVklHenU4S2VxRXdaZXUtZHpZMXpyd0pjMnl4N0FkN010Q0E2SFR4YmxrYXJ2NThVU2stbW9JUmQ1WWdpeUwxQ0U5Nm5ZNm85RjZna21BSjUxYw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [InvestmentWeek](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWdTT3VFeW1hU1ZGaGJ0WU9wRktRWkgtN3lTRl9qVkZqTVNKdVI5SndwelRCRFI3dDJMNXRCY284MFdSajNEU21FN09SWTlxM0FjLWxwVklHenU4S2VxRXdaZXUtZHpZMXpyd0pjMnl4N0FkN010Q0E2SFR4YmxrYXJ2NThVU2stbW9JUmQ1WWdpeUwxQ0U5Nm5ZNm85RjZna21BSjUxYw?oc=5)
+
+---
+
+### [Madeleine Kröper (42) wird Managing Director Plan.Net Agentic AI bei der Serviceplan Group - FAMILIENUNTERNEHMEN im FOKUS](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnI4N3ZrU1ZqM1VRU2tQc3NFaHd6UExERXI2ZjQyWkhndjl4bmlsa0JUVHRYWFN5Szdjakx0X3hwVHZvcjNSdG5rYjVkZjhSVGg2SWxXTEtub2ZuaVpPQmNPYV84WjJuWFdRdHpJQUhoTUwtQ0NwbXV1bEFTb09XTUdETGFobndvZmJTUmEwSTI5YmxLTkhHR2hYSUhXRkdTYVQ3S29lREJzS0VHd3ZjZnVPNXdOR0hMUlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [FAMILIENUNTERNEHMEN im FOKUS](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnI4N3ZrU1ZqM1VRU2tQc3NFaHd6UExERXI2ZjQyWkhndjl4bmlsa0JUVHRYWFN5Szdjakx0X3hwVHZvcjNSdG5rYjVkZjhSVGg2SWxXTEtub2ZuaVpPQmNPYV84WjJuWFdRdHpJQUhoTUwtQ0NwbXV1bEFTb09XTUdETGFobndvZmJTUmEwSTI5YmxLTkhHR2hYSUhXRkdTYVQ3S29lREJzS0VHd3ZjZnVPNXdOR0hMUlE?oc=5)
+
+---
+
+### [Bahnhof Südkreuz: Verdächtiges Gepäckstück ruft Polizei auf den Plan - DIE ZEIT](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRjFfMmhLQVozQVZfQVRMa01kSjNqXzNBd19pUG0xZEs5czdOR2lIRUdRLTBTRi1zbDBWbnVDWWNLRVQwR1lOOUpFYXZWZGJzTmFWOFFHWXFqVlZzSzExaWR5aGl3MEVwTnEzSlUxcjhzeXJDeERRSWIySWVndFNkOEFBeTF4eWVoWmsyMUhOcURKSm8?oc=5)
+
+2026-12-24 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [DIE ZEIT](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRjFfMmhLQVozQVZfQVRMa01kSjNqXzNBd19pUG0xZEs5czdOR2lIRUdRLTBTRi1zbDBWbnVDWWNLRVQwR1lOOUpFYXZWZGJzTmFWOFFHWXFqVlZzSzExaWR5aGl3MEVwTnEzSlUxcjhzeXJDeERRSWIySWVndFNkOEFBeTF4eWVoWmsyMUhOcURKSm8?oc=5) · [STERN.de](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVzZXNERmQjhyRWFTUmxEeVlTN0d6ems0d0wteWIxeGhFOFBZQW9sWUYxTWo2VGhvZ1JpeG9SeVByVmZjNnY2aF8ydEE4a2I3dTRqbVNGUXNjcmJNRnBTT1p4WHlXMXRqZi1tT2wyOWdQc1VNQjNtc0haODgyWjBicXhUYWM3T2VBLXJIRXFEdUh4V0MtV0dNZVE2YzRtTlZiclc2akpkS2lhb3JieXhCQllxZW8wYkdWSkJqVFllT0o2UXFPYXdpQlJoQ3Znci1OZzVNX2U4cVRwN20xTWZGYkVR?oc=5)
+
+---
+
+### [Provinz Al-Quds: Plan des israelischen Feindes zur Erweiterung der Straße 437 und Änderung der Bauanweisungen in den Territorien des besetzten Al-Quds - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ycDV5eE1yRC14US1rZ1MxbXN0OU5GWWFla0sxbk14dVdTbDUzWDdVYTR0S0Y3VDNLTHM2OVhyQlNlSzF5XzdnM2tqaU9uZ0E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ycDV5eE1yRC14US1rZ1MxbXN0OU5GWWFla0sxbk14dVdTbDUzWDdVYTR0S0Y3VDNLTHM2OVhyQlNlSzF5XzdnM2tqaU9uZ0E?oc=5)
+
+---
+
+### [Ungarn stellt einen Plan in Höhe von 250 Milliarden HUF für Start-ups und Innovation vor - Daily News Hungary](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblZqNXBYQVFNaWxNQmFuYUpUZS04aGpoSU12SGhiUU9PcGd3SU1YVmJZM0lGSzNpX2ZZWTBJcERFZzlWTU1UMmdJeWFpQURQbkxKYW5jeHkxeFNFVFhvNVd6UFZKNHNrREk0ODZNdTZjdV9OaGUxMnBuTjlMSlhkQlVQQ2QzV2pScFpiTklmQXJCLVRBV2FvQ1pwT3dYVWQ4aDZvVzFzU3djLUV5Sy1xWUthY2tzLTYtOTRwOU11bFY?oc=5)
+
+2026-12-24 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [Daily News Hungary](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblZqNXBYQVFNaWxNQmFuYUpUZS04aGpoSU12SGhiUU9PcGd3SU1YVmJZM0lGSzNpX2ZZWTBJcERFZzlWTU1UMmdJeWFpQURQbkxKYW5jeHkxeFNFVFhvNVd6UFZKNHNrREk0ODZNdTZjdV9OaGUxMnBuTjlMSlhkQlVQQ2QzV2pScFpiTklmQXJCLVRBV2FvQ1pwT3dYVWQ4aDZvVzFzU3djLUV5Sy1xWUthY2tzLTYtOTRwOU11bFY?oc=5)
+
+---
+
+### [Altman stellt Plan für eine US-Behörde vor, die Spitzen-KI begrenzt - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnVhU2l3bW5MbFBaMXlyUnNCQXltRy1wVE53dldLWERVaTVBXzFLdklCZ0ZFQU5GdUtHdUdNaG9jUF9RaktfdUFvbU80WmRMOEw3VngyTmtVOU5Xd241NmtfbzJUMEJieENVal9fb0FFYjByTktlSkM3VkY2M1NlT3gyNC12WmZEbFdRVXh1cDJ5UU9x?oc=5)
+
+2026-12-24 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [Pasquale Pillitteri](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnVhU2l3bW5MbFBaMXlyUnNCQXltRy1wVE53dldLWERVaTVBXzFLdklCZ0ZFQU5GdUtHdUdNaG9jUF9RaktfdUFvbU80WmRMOEw3VngyTmtVOU5Xd241NmtfbzJUMEJieENVal9fb0FFYjByTktlSkM3VkY2M1NlT3gyNC12WmZEbFdRVXh1cDJ5UU9x?oc=5)
+
+---
+
+### [„Sturm der Liebe“-Vorschau: Massimo schmiedet einen geheimen Plan](https://news.google.com/rss/articles/CBMi1AFBVV95cUxON21NYXFqUkp4TjA4LWFlQ3c5Nm1VZks1NEtBdHMtQjFLQ096al9Cb09aMWRJaHJ1OGNiUFYzTFhFWXFfV0lhVllYbUhEejEyUjJLMU5ybXZxYTFLS1JFSVJPcTBaby01eno0alNtV2dOXzlfekduNF91YWhyVXl2eHdob05SN2VKRjlPSzYwWFVjMkFEZGJkT3RVQ2JtT1pnREx2Z1FtdUpDRXpVZ2E3bTluZTVFQ1hYb1BmandUcnBkeHpCYTktY2N1N01UV1pOYVVWYg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMi1AFBVV95cUxON21NYXFqUkp4TjA4LWFlQ3c5Nm1VZks1NEtBdHMtQjFLQ096al9Cb09aMWRJaHJ1OGNiUFYzTFhFWXFfV0lhVllYbUhEejEyUjJLMU5ybXZxYTFLS1JFSVJPcTBaby01eno0alNtV2dOXzlfekduNF91YWhyVXl2eHdob05SN2VKRjlPSzYwWFVjMkFEZGJkT3RVQ2JtT1pnREx2Z1FtdUpDRXpVZ2E3bTluZTVFQ1hYb1BmandUcnBkeHpCYTktY2N1N01UV1pOYVVWYg?oc=5)
+
+---
+
+### [US-Richter stoppt Plan der Trump-Regierung zur Ausweisung somalischer Flüchtlinge - Le Temps](https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0tIWWo1a0VQQjVWMzF1TWE0TkNFUUpTSURWQnE2OHltOVBERmlUMzdfMWJqbUg2bWNRY2hRMk1QMXgxcmswdm1yUFpzZ3dIUUYwcmZCWUZPR3hGZG4yMVI4ZmFSMWE3Y3c3YkUybGxKcGYzVG5qZklMYTVNdUE5YmZrdThpY19GLXZodDhtdndyZDhPWU5hclNmQlF0OUlHMUxzRVBYWm1YN2Q0TVlNSlhB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Bezug: “PLAN” → vorhergesagte Indikation „PLA2G6-associated neurodegeneration“ (L5)</span>
+
+Quelle: [Le Temps](https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0tIWWo1a0VQQjVWMzF1TWE0TkNFUUpTSURWQnE2OHltOVBERmlUMzdfMWJqbUg2bWNRY2hRMk1QMXgxcmswdm1yUFpzZ3dIUUYwcmZCWUZPR3hGZG4yMVI4ZmFSMWE3Y3c3YkUybGxKcGYzVG5qZklMYTVNdUE5YmZrdThpY19GLXZodDhtdndyZDhPWU5hclNmQlF0OUlHMUxzRVBYWm1YN2Q0TVlNSlhB?oc=5)
+
+---
 
 ### [Deutschlandchef Arnaud Sauret: Erst Mediamarkt, jetzt Ikea – Decathlons ungewöhnlicher Deutschland-Plan](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYnVFUVl6VGxRZXdKNDN6b2c5amlVbU9vTUpWZjVDeUJaVFhzcXhjSmluRU1yaER0Ujgya2JFek9hRG9sTkRFUGUxV0dxSzkzREVuQ3VOYXBNR3B2cjl0RnZRLUxuWE9acXRnR29XelY4VmR1djRYMkQtN0d0Sy1NdllFeVJVOHhNTGU1QWlrTXlWWEVINGU5d29Jek10cDc1dnNZUEZTR1R3OVFROTcxcVdqX3VwRjVaYlRWM213ZXFMTkpOX1E3ak9FWXZvbW0wQThMWHJzRlFVN1ozSEJDcDVtMUJvelBkdnB4ZG1jNWVfU2NfWV9XWg?oc=5)
 

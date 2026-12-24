@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Diabetes (diabetes mellitus)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Diabetes (diabetes mellitus). 3 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Diabetes (diabetes mellitus). 5 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Diabetes (diabetes mellitus)?">
-<strong>Diabetes (diabetes mellitus)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Diabetes (diabetes mellitus)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Diabetes“ und l
 </ul>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (5)
+
+### [Warum müssen ältere Erwachsene und Menschen mit Diabetes bei kaltem Wetter besondere Vorsichtsmaßnahmen gegen Nierensteine ​​treffen?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjh5eVFxd0RmQnUwUjFBMVAtSFB0VUxUbWJMMTZMbUtGcVI4VHJ3bFptVUtzMWctbm94QVQ0LTlKVnpEYUVhbXhNNlVhUkZMd21tNE5OX2NINjBNUmdHZXZSOUhzcC0wZmhndmFTVFZ4WEIweWtZVTdYeUVpcFVBMmU0R3V1RF9WNEdYVjJtaGQyTVcxOVR1N1prelZ0ZV9rci04YnhMSmU?oc=5)
+
+2026-12-22
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjh5eVFxd0RmQnUwUjFBMVAtSFB0VUxUbWJMMTZMbUtGcVI4VHJ3bFptVUtzMWctbm94QVQ0LTlKVnpEYUVhbXhNNlVhUkZMd21tNE5OX2NINjBNUmdHZXZSOUhzcC0wZmhndmFTVFZ4WEIweWtZVTdYeUVpcFVBMmU0R3V1RF9WNEdYVjJtaGQyTVcxOVR1N1prelZ0ZV9rci04YnhMSmU?oc=5)
+
+---
+
+### [Typ-2-Diabetes: Vitamin D und Omega-3-Fettsäuren erhalten Nierenfunktion nicht - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMWJaaU1pMVRXR0VNb05nUjhSUElMcFYtT2ozS1NUZXlLdTdKSXQ3MmJHVXpSSlMyOXg5Qk1rX21WWGNGRnRuRmxyY256X21rLUg4T09wT3ZKR2kxZGdWeFBNMU81WmdYUUVKaTlnOThrT2ZYMDFWUjh1S3dON1dMY253d3lodTh5V3Y2ZEtsVVFlcnBXZ1IwLUowSHAwUnVoZHRseFBxYUJBdE5zVUp1em9LSC1tVEtDODAwTFJncXM2SE5iaFcxZHlrUjVRVEtJRlZzT05vS1FyV3hqSE5MMElXaw?oc=5)
+
+2026-12-21
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMWJaaU1pMVRXR0VNb05nUjhSUElMcFYtT2ozS1NUZXlLdTdKSXQ3MmJHVXpSSlMyOXg5Qk1rX21WWGNGRnRuRmxyY256X21rLUg4T09wT3ZKR2kxZGdWeFBNMU81WmdYUUVKaTlnOThrT2ZYMDFWUjh1S3dON1dMY253d3lodTh5V3Y2ZEtsVVFlcnBXZ1IwLUowSHAwUnVoZHRseFBxYUJBdE5zVUp1em9LSC1tVEtDODAwTFJncXM2SE5iaFcxZHlrUjVRVEtJRlZzT05vS1FyV3hqSE5MMElXaw?oc=5)
+
+---
 
 ### [FDA genehmigt Eli Lillys Foundayo-Pille zur Behandlung von Typ-2-Diabetes](https://news.google.com/rss/articles/CBMingFBVV95cUxNOHVMVlhlazBhb0Ewd1N2ZWUtNDFCbVpxM0tNbFBYVDk4NVlqdlRDNlNaTjRFdDdvNzFhcGpRTmprbWFoLVZHVjl4dktsT2hSQUFVUUVjUGU2dzVMd2JCSFd0ZzRwam03UDZMak5vM054Rm5wQzdfVEd6UFc2Y3owZDFuSHAwYzNIcl9yZlZMQUlvUUsxZmRsNWxjUXh3Zw?oc=5)
 

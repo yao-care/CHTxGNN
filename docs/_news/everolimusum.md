@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Everolimusum. 8 vorhergesagte Indikationen."
 permalink: /news/everolimusum/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Everolimusum
@@ -42,6 +42,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Everolimusum mit d
 
 ## Verwandte Nachrichten (50)
 
+### [Biotech-Investor im AKTIONÄR-Interview: "In der Onkologie gibt es weiterhin viel Bewegung" - Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJCUVBSMHZubnVMcE5ibFNRZTM2SG9nSmZfV3VxQlctM2VQQzBJRHRGZGdRSUw2cVNmX2NnNlNKSHk1RnkwTm5rZE5xdExITlg1WWpIX2RxaWQ4aFUyNDZ4cWM5VEFoQTA3WHBaU3Y1VTA4V3dKTV9JekVvNlZoZzRzZmtidldVYVU5dGRzaTRRRXFuelpuNEhMLXhUdEx5ZXZFSm1vWDhaSU5SY0o1M2psN1RIQW9wNDVNM2NQSTR4bU01QTZaQ0Q4aEJNT1djNUJ6a0lRblA4YnB5ZEZyMHNtSkFEWV8t?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Onkologie</span>
+
+<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
+
+Quelle: [Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJCUVBSMHZubnVMcE5ibFNRZTM2SG9nSmZfV3VxQlctM2VQQzBJRHRGZGdRSUw2cVNmX2NnNlNKSHk1RnkwTm5rZE5xdExITlg1WWpIX2RxaWQ4aFUyNDZ4cWM5VEFoQTA3WHBaU3Y1VTA4V3dKTV9JekVvNlZoZzRzZmtidldVYVU5dGRzaTRRRXFuelpuNEhMLXhUdEx5ZXZFSm1vWDhaSU5SY0o1M2psN1RIQW9wNDVNM2NQSTR4bU01QTZaQ0Q4aEJNT1djNUJ6a0lRblA4YnB5ZEZyMHNtSkFEWV8t?oc=5)
+
+---
+
 ### [Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">Krebs</span>
@@ -49,6 +59,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Everolimusum mit d
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
 
 Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5)
+
+---
+
+### [Ernährung bei Krebs: Warum Gewicht und Eiweißversorgung wichtig sind](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYzFKYmpFWE50bnpuUVlrU3MyaGJCczBGLVRBcmZ2N3NUVTNhd0ZoV2stSWtTQzAzZnBtUkJLOUVXQ1hhQXJheFJ3NFN0T3pDUHhpRHZXbkZQWThFT0ZzYlRFUFY1NVVlRWdjaGU5ZlpCWGxMYU9sY3VwTk5id1lQdTEzSGI2eEg5WmREcXpIbXNQNnVmMVdfQ3kwUEU0aWwzOVFlSzZ5ck1YNFVHTGZBRjJNUUs?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
+
+Quelle: [food-monitor](https://news.google.com/rss/articles/CBMitAFBVV95cUxNYzFKYmpFWE50bnpuUVlrU3MyaGJCczBGLVRBcmZ2N3NUVTNhd0ZoV2stSWtTQzAzZnBtUkJLOUVXQ1hhQXJheFJ3NFN0T3pDUHhpRHZXbkZQWThFT0ZzYlRFUFY1NVVlRWdjaGU5ZlpCWGxMYU9sY3VwTk5id1lQdTEzSGI2eEg5WmREcXpIbXNQNnVmMVdfQ3kwUEU0aWwzOVFlSzZ5ck1YNFVHTGZBRjJNUUs?oc=5)
 
 ---
 
@@ -109,6 +129,16 @@ Quelle: [Joyn](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSXhaYmFtUGdI
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
 
 Quelle: [Denkstrom](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjhQQ2NVMkJHcF9pdmdMOU1Xc2h2Smh3eEVtcUlvZEZxNWZsZENBbkQ4bndLQmpMd1luaXpRTzZUeDZ1ajlva1NEdnpOcWpwTm0tQnJCZ3BkV291NUxsNWxyd1VoQTNDcnJJSFB1cFBITVZHd0ZhNWVPaURDZVdod0VZU3FIWl9udlozVW1R?oc=5)
+
+---
+
+### [Tumor verschwunden: Ärztin aus Ingolstadt nach moderner Behandlung krebsfrei](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZnJJNl9KWUdJeUFCbndTT1lsc3oxQXRJdWRQVEFLblFoLVlQakFDRVI0czhXRi1LT1VvWThweGFJMS03X2VrTmlFaG9LVnllVWozUWxkenFlQVhJUlNZYjVvV3R5TXlad2k5M3puQkFaNWpPUjI3MmMyc1ZablQ1UVdMTGdxa1U1Q0NKVkZmZnFRNEk2dHhhWXl6QlJULW1iN01LdmUtN3BITGh0OVl3aXRBazlqLVlkeklveWpYSG11WVUzRlI1SjUwUnkzaFBKdGc?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Quelle: [L'Unione Sarda](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbm
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
 
 Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHV3NHMtOGcxMW9QUVVnbURPcXhpYkVNclJoSUxoV3luYlNtdVE4aVFxN3JEVG13NTlJYXotQVRGZW5mdWZNVm9lZU81Um1ZMzZHMXZseFJCM2pIbzlLcmFiVzBpR2J5aFk4bXZuZzlzTGd6SmhIcU1mUVVkUmdxN2c3SDR6Nl9aNnp2a0s0MVBtNGcxVjVoSUtxNDhDODZadExLZXNxaDZ4dkhCT3RtWUVVZ05KcmgxQzh1X1NUN0JaSDNFZHR4c1BMSXIxZFlFN19KMkJrQ3poNU5BNUNIekF4SnhnOXk4YVJvZjhFTjFqQ0FBREM0?oc=5)
-
----
-
-### [Grails Krebs-Bluttest erhält US-Zulassung](https://news.google.com/rss/articles/CBMid0FVX3lxTE5IRXlydFl1cFBMaXFpMjRVTmp6aUNyc3pldDQ4bmpJS0hCOVg2NWxVamRhdk5TNlVtbDlLa3NHbWpiTWRfUlMxWTdkb3ZaY3ZRSC1MWDA1QWF4QXdjRE1vTnFyeTlqOHZ4VWVJcUlzR2RaYXRxWHNj?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
-
-Quelle: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5IRXlydFl1cFBMaXFpMjRVTmp6aUNyc3pldDQ4bmpJS0hCOVg2NWxVamRhdk5TNlVtbDlLa3NHbWpiTWRfUlMxWTdkb3ZaY3ZRSC1MWDA1QWF4QXdjRE1vTnFyeTlqOHZ4VWVJcUlzR2RaYXRxWHNj?oc=5)
-
----
-
-### [Grail Aktie: FDA lässt Galleri als Multi-Krebs-Bluttest zu](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3c3SWlfMF9sV0tRa3BldmpDYXFJTXp1WEFpWUtkNkxDRlh6amRfRlRReGZ2SFF3dGktaElyZlRuRXB6R3JDOTVDVDB0ZDBydmFGZENmdkpKWlhEQUMzM2g3VTFjenZ6cUtoUkMxRDBVOUxTYWJqdFVITUxBMzI4SUYwVld1OVRQNjZZSWlqV2FRMFk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
-
-Quelle: [Goldesel.de](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3c3SWlfMF9sV0tRa3BldmpDYXFJTXp1WEFpWUtkNkxDRlh6amRfRlRReGZ2SFF3dGktaElyZlRuRXB6R3JDOTVDVDB0ZDBydmFGZENmdkpKWlhEQUMzM2g3VTFjenZ6cUtoUkMxRDBVOUxTYWJqdFVITUxBMzI4SUYwVld1OVRQNjZZSWlqV2FRMFk?oc=5) · [Goldesel.de](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHlLdFgyN25pUWo2Mk05Yi13bmhsQmhDTktwWVdwb3YyLWRlcW1PeUFWVE0wQS1YTkk1X2h0RHJnblpWb3AxcVh2bU5vcmlmRnRtMU9YdVV3LUhRcDBpQlJOLS1aNGtMbkg2N014MWM4WF9GbDF2amhLNTJpZ1JDSEVJMk9SMElaOTNrbDlR?oc=5)
-
----
-
-### [Krebs bei Katy Karrenbauer: So geht es ihr nach der ersten Chemotherapie](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGthXzdWeW53Q0NoWDVDOTlPU0VnVjhONWRBcVhsam1aUnIyRGExckl2Q2ZFaUFpWjFlNXZYSVVNS1lMOFhBODg4X2tBcjVvTV96eUpfVVZ4b2s1VTBSSkJtWTVCSTdETGlfVW9GUGR2MHlrREZyeFlhTHVDQmNMWGNwN3JkcWd1VUYwLTBlVVFFQVF0Y2k2ay12ZktrenlIRnlPZGhfZ2d2NFp6aU5XX0lNS3BSZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Liposarkom (liposarcoma)“ (L3)</span>
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGthXzdWeW53Q0NoWDVDOTlPU0VnVjhONWRBcVhsam1aUnIyRGExckl2Q2ZFaUFpWjFlNXZYSVVNS1lMOFhBODg4X2tBcjVvTV96eUpfVVZ4b2s1VTBSSkJtWTVCSTdETGlfVW9GUGR2MHlrREZyeFlhTHVDQmNMWGNwN3JkcWd1VUYwLTBlVVFFQVF0Y2k2ay12ZktrenlIRnlPZGhfZ2d2NFp6aU5XX0lNS3BSZw?oc=5)
 
 ---
 
