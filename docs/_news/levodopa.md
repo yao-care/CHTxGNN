@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Levodopa. 1 vorhergesagte Indikationen."
 permalink: /news/levodopa/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu Levodopa
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Levodopa?">
-<strong>Levodopa</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Levodopa</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Levodopa mit den n
 <p><a href="{{ '/drugs/levodopa/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
+
+<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+---
 
 ### [Restless Legs: Warum der Eisenwert wichtig ist](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5)
 

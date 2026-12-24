@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Long-Covid (sequela of covid-19)"
+title: "Nachrichten zu Long Covid (sequela of covid-19)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Long-Covid (sequela of covid-19). 30 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 34 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
-# Nachrichten zu Long-Covid (sequela of covid-19)
+# Nachrichten zu Long Covid (sequela of covid-19)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Long-Covid (sequela of covid-19)?">
-<strong>Long-Covid (sequela of covid-19)</strong> hat derzeit <strong>30 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Long Covid (sequela of covid-19)?">
+<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>34 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long-Covid“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long Covid“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,39 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long-Covid“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (30)
+## Verwandte Nachrichten (34)
+
+### [Tulln bekommt Zentrum für ME/CFS und Long Covid](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYTXNLQXJ6QUlldUVtdTdOS1IyMDZMWnhQWGdWUDhYNWlLQzJrWmhtRUFBbWxNckpHdU1mVUxzek1peW0yY0huOC0xcw?oc=5)
+
+2026-12-22
+
+Quelle: [noe.ORF.at](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYTXNLQXJ6QUlldUVtdTdOS1IyMDZMWnhQWGdWUDhYNWlLQzJrWmhtRUFBbWxNckpHdU1mVUxzek1peW0yY0huOC0xcw?oc=5)
+
+---
+
+### [Long Covid: Symptome, Ursachen, Dauer und Behandlung - Forschung und Wissen](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NWFseEZSa0tZMGRJWVJMV0kyVFJTNzlfWXB4T2x1M2dkUENrTnhuai10UEN0Q1VnQmhzbEU2QjJXRThvZm9pN1NyNU5aTmVURDdkQ0FkbS1tMnFMRTFYRlZNSQ?oc=5)
+
+2026-12-22
+
+Quelle: [Forschung und Wissen](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NWFseEZSa0tZMGRJWVJMV0kyVFJTNzlfWXB4T2x1M2dkUENrTnhuai10UEN0Q1VnQmhzbEU2QjJXRThvZm9pN1NyNU5aTmVURDdkQ0FkbS1tMnFMRTFYRlZNSQ?oc=5)
+
+---
+
+### [„Ein bisschen niederschmetternd“: Auf Hoffnung folgt Enttäuschung für Long-Covid-Betroffene - Freie Presse](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbnZrRnc4OE1HNXRLSms0MjdRMlVpUmY5MUFBNlcyck90aFo0V0UzV3JYbzBIVkFKaUgteUE3WWpucTh4Y3BfbW1XNDlRd0xrUUJ1bzM0bVUwTmp6Z1ZZMjhOb0p0SFJRQUhRdW5qNXE2T29kbWx3Zi1zMmRZTXg2dlduV2hCbkFMaF9fSWRjelhzemo1R3JOcVY2WWlDWWZ4LUZCSVhoRW5qTHhFUUJwM21GenV1QmFnUnpoRTNqcUI0VDJBMkJSdjJ1RE1aajlXcmdmQ2pVYXA1Mm1LR2JEb01GUVRyTUYx?oc=5)
+
+2026-12-21
+
+Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbnZrRnc4OE1HNXRLSms0MjdRMlVpUmY5MUFBNlcyck90aFo0V0UzV3JYbzBIVkFKaUgteUE3WWpucTh4Y3BfbW1XNDlRd0xrUUJ1bzM0bVUwTmp6Z1ZZMjhOb0p0SFJRQUhRdW5qNXE2T29kbWx3Zi1zMmRZTXg2dlduV2hCbkFMaF9fSWRjelhzemo1R3JOcVY2WWlDWWZ4LUZCSVhoRW5qTHhFUUJwM21GenV1QmFnUnpoRTNqcUI0VDJBMkJSdjJ1RE1aajlXcmdmQ2pVYXA1Mm1LR2JEb01GUVRyTUYx?oc=5)
+
+---
+
+### [Long Covid und Psyche: Warum bei vielen Kranken Kopf und Körper falsch kommunizieren](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcnpQbmdvTVRqa2hqRE5FVjN3eXVtU2ZxTEZLYzQxTzc4WjNKZWNQM1BDWWp5VjM2LWNtWWZKaVpidnBFVjM4NjhwdDRGZG9tekVUbEE0MldhbTA0b3N1blNzazlOajc0LUNIcl93RDlyZE5KYWZ2dkl4MnpoQVpYZ3Q3NnRXcHZjUzJPSUpFTzhJRWFoYWlaM2VEUDNfS1RhOHY3a2E2ZktlbUZsendaYzk2bGRYU2E5TExCU3pPT2EwOVRsU3F0T0lnakZzNXEtVDRLQkFFLTNSaVlfcjdnZVg5UkVtbFlsVVlkOTVvTFp1UQ?oc=5)
+
+2026-12-18
+
+Quelle: [NZZ](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcnpQbmdvTVRqa2hqRE5FVjN3eXVtU2ZxTEZLYzQxTzc4WjNKZWNQM1BDWWp5VjM2LWNtWWZKaVpidnBFVjM4NjhwdDRGZG9tekVUbEE0MldhbTA0b3N1blNzazlOajc0LUNIcl93RDlyZE5KYWZ2dkl4MnpoQVpYZ3Q3NnRXcHZjUzJPSUpFTzhJRWFoYWlaM2VEUDNfS1RhOHY3a2E2ZktlbUZsendaYzk2bGRYU2E5TExCU3pPT2EwOVRsU3F0T0lnakZzNXEtVDRLQkFFLTNSaVlfcjdnZVg5UkVtbFlsVVlkOTVvTFp1UQ?oc=5)
+
+---
 
 ### [Kommentar zu Long-Covid-Infoportal: Ein erster Schritt mit vielen Mängeln](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNWRnTFNjSWNGSUF2N0VINjNac3V3U2k5OFBfcVR2SmlhSWU3TGxzNnRlQjE3QzFWRW82Yl9NNDl6MVBTQXJFQW9tUE5TMmpQdWRxRjBOaU5kS2tzMzViTnlPQUpLYXA1c3hVLTZVOXhIMTNKS2NPMFk2d0pkVkZVVWFWUGJtT1U5aW4taUI3bTZ0VDNRZ2kxTVFrdGdKVE1Gc2FWUFlFMG5KczRPX0dldjdPRXYzQVpTc0dV?oc=5)
 

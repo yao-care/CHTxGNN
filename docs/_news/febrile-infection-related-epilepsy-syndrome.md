@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu FIRES (febrile infection-related epilepsy syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu FIRES (febrile infection-related epilepsy syndrome). 11 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu FIRES (febrile infection-related epilepsy syndrome). 16 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „FIRES“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (16)
+
+### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTFpUXpIX1ptLVN1WXJXZnZULTFtR0VydVJRdGdoMTBHdXh2ZHZWc3BrRDVNM0VnWmp5aTZZYXZxT1R5VzFGd2RleXVnODh3QXZCbFQ2dlhBWTJnZXhSSjRGU3JqMC0xZmxFb2k0Q01JZm1oOTY2SlVWWnhGN3pBYXhvbkdUdmRzd1YwaDVWWVluTmxyemF0WUFJNVBWTDFua3BkUXpwQkhLUjlsek1yWkpOWTBMQ2tMakE?oc=5)
+
+2026-12-22
+
+Quelle: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTFpUXpIX1ptLVN1WXJXZnZULTFtR0VydVJRdGdoMTBHdXh2ZHZWc3BrRDVNM0VnWmp5aTZZYXZxT1R5VzFGd2RleXVnODh3QXZCbFQ2dlhBWTJnZXhSSjRGU3JqMC0xZmxFb2k0Q01JZm1oOTY2SlVWWnhGN3pBYXhvbkdUdmRzd1YwaDVWWVluTmxyemF0WUFJNVBWTDFua3BkUXpwQkhLUjlsek1yWkpOWTBMQ2tMakE?oc=5)
+
+---
+
+### [Haile-Selassie gewinnt Chicago Fires Saisonpreise 2026](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeG10YTdTdXBDd2gyRnFqUnQzSFkxNnF2cnZBZDRTYmRsT1dUalhFVjB5aWcwWDlWUUVGVkREekRVRm1nLUllYURyN0JoNXNiQkJ5U2VVWEJFbGxqOHFQbUJDR0ppSzlOSExmU2RJSzhMdmFHS2VOMFA1VWZPMjNoLWp1MnlrVFFSVVJEUERiQXJiN3ZxYTVUNE5zeVlfekNTQVVNeDA4emI2MHIwQkZGS1NaN1NVQQ?oc=5)
+
+2026-12-22
+
+Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeG10YTdTdXBDd2gyRnFqUnQzSFkxNnF2cnZBZDRTYmRsT1dUalhFVjB5aWcwWDlWUUVGVkREekRVRm1nLUllYURyN0JoNXNiQkJ5U2VVWEJFbGxqOHFQbUJDR0ppSzlOSExmU2RJSzhMdmFHS2VOMFA1VWZPMjNoLWp1MnlrVFFSVVJEUERiQXJiN3ZxYTVUNE5zeVlfekNTQVVNeDA4emI2MHIwQkZGS1NaN1NVQQ?oc=5)
+
+---
+
+### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXRjWFZYaFBNT0k3ZXA5cFBuYllmb011TEgxeElxSDZMbk1EVl9wcWxEWnJuR1pjMnkweF9TVzlVVlFOSlZOZzI4U2UzU1hSZkEycFh5Mkxoc0Fzcmt3NERBZmQyUUoxTlRiaTVvUU1CM3V0dE82ZnRvTFRjZzlsWGlsMHY1Y2U4QnVsc2d3Y2xDSmNXRmRXRFA4dGMwaUhNeTMtWXpvd3NiWDFXWVZUOFkyZw?oc=5)
+
+2026-12-21
+
+Quelle: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXRjWFZYaFBNT0k3ZXA5cFBuYllmb011TEgxeElxSDZMbk1EVl9wcWxEWnJuR1pjMnkweF9TVzlVVlFOSlZOZzI4U2UzU1hSZkEycFh5Mkxoc0Fzcmt3NERBZmQyUUoxTlRiaTVvUU1CM3V0dE82ZnRvTFRjZzlsWGlsMHY1Y2U4QnVsc2d3Y2xDSmNXRmRXRFA4dGMwaUhNeTMtWXpvd3NiWDFXWVZUOFkyZw?oc=5)
+
+---
+
+### [The Fires - Brennender Abgrund (Mystery & Thriller) – Stream: wo läuft der Film?](https://news.google.com/rss/articles/CBMickFVX3lxTFBnOXVrdDFVQjhvdndfSVI0TEkzRkJzREVGY2RqV1VRV2ZCUEhya3ZfdUdSNjZGRGxPYWRib2EtZXlwVkdySkEwaFdNSEZXS3UzY1IteUxBTi10Wmwwb1hGZnRrZjJPMjhiQzMzRWN6amNJQQ?oc=5)
+
+2026-12-19
+
+Quelle: [tele.at](https://news.google.com/rss/articles/CBMickFVX3lxTFBnOXVrdDFVQjhvdndfSVI0TEkzRkJzREVGY2RqV1VRV2ZCUEhya3ZfdUdSNjZGRGxPYWRib2EtZXlwVkdySkEwaFdNSEZXS3UzY1IteUxBTi10Wmwwb1hGZnRrZjJPMjhiQzMzRWN6amNJQQ?oc=5)
+
+---
+
+### [Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu](https://news.google.com/rss/articles/CBMiogFBVV95cUxPajRUVXM1a18zRmY3VkNaVmJsTWswLXpnV2J5WVYxMFFHeVZLcjdYYWZWVS03UWxZc1ZPUnpRWHhYRnBPdUFOYU5Md24tSTN3enVVdmtySXc3a0JvMDNJNHZ3Wk1JT0VBb21aeEQ4SlpkMzZ4ckd0eE9iSnVhdjJMU0s5NTR6RUlld1VYUVJhMFIyZ3ZMN0Q3MUhjYzNIWHJpdXc?oc=5)
+
+2026-12-18
+
+Quelle: [OneFootball](https://news.google.com/rss/articles/CBMiogFBVV95cUxPajRUVXM1a18zRmY3VkNaVmJsTWswLXpnV2J5WVYxMFFHeVZLcjdYYWZWVS03UWxZc1ZPUnpRWHhYRnBPdUFOYU5Md24tSTN3enVVdmtySXc3a0JvMDNJNHZ3Wk1JT0VBb21aeEQ4SlpkMzZ4ckd0eE9iSnVhdjJMU0s5NTR6RUlld1VYUVJhMFIyZ3ZMN0Q3MUhjYzNIWHJpdXc?oc=5)
+
+---
 
 ### [‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”](https://news.google.com/rss/articles/CBMiakFVX3lxTFB6TXREVXBPVWlGYXJRZ3p5ODdKd3hoVzA1ckVRS2hsVzduMUt4Z1hKYVYwTlBvVkZreVdMNktaLWxTcFJHM3ZLVHJRb29EODJVWWhMYVQwSURyUmFKOXd5elU4bGFiYWxCdmc?oc=5)
 

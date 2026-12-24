@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Drogenmissbrauch (substance abuse/dependence)"
+title: "Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Drogenmissbrauch (substance abuse/dependence). 23 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Drogenabhängigkeit (substance abuse/dependence). 26 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
-# Nachrichten zu Drogenmissbrauch (substance abuse/dependence)
+# Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Drogenmissbrauch (substance abuse/dependence)?">
-<strong>Drogenmissbrauch (substance abuse/dependence)</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Drogenabhängigkeit (substance abuse/dependence)?">
+<strong>Drogenabhängigkeit (substance abuse/dependence)</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenmissbrauch“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenabhängigkeit“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenmissbrauch�
 </ul>
 </div>
 
-## Verwandte Nachrichten (23)
+## Verwandte Nachrichten (26)
+
+### [Ho-Chi-Minh-Stadt unterstützt Menschen, die sich von Drogenabhängigkeit erholen, bei der Berufsausbildung und der Jobsuche.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1VOSmw5YXd5WDhTZTRuUFQ2MUZDMzRVUHBRU1RKdGdSM2szNzZJWnBJZVFfZDdjelR5aTFaLWJsREswUDloYU1FTjNrUFpqdXV0RmZlY21RcDhteUdmSTNfNVRFYVBHM2lKMEtGbGFvX0RPTUFOcUlXWGZ4R0ppLV9HRi1vRXdBeks2WnNWZkZQWG1xUElUNDJB?oc=5)
+
+2026-12-23
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1VOSmw5YXd5WDhTZTRuUFQ2MUZDMzRVUHBRU1RKdGdSM2szNzZJWnBJZVFfZDdjelR5aTFaLWJsREswUDloYU1FTjNrUFpqdXV0RmZlY21RcDhteUdmSTNfNVRFYVBHM2lKMEtGbGFvX0RPTUFOcUlXWGZ4R0ppLV9HRi1vRXdBeks2WnNWZkZQWG1xUElUNDJB?oc=5)
+
+---
+
+### [„Von Tür zu Tür gehen, jedes Haus überprüfen, jede Person identifizieren“, um den Drogenmissbrauch zu bekämpfen.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOERadUdORklyMGpnUWl0Q1pCUW1JUFoxQlhrMWFyMm9lVTd4YVl0V2poaU90cXNMMUd6SzROZ0VmQlNhNU0weEdDNXpUOUNyS001QkpIY29fcW5Hbnl1REkwQkl6cndXbW1vNGRHYS1JaURwY00tcmF2X3Q3dDAwcU9KNEt0Nk81WE1kcy1jVkxYYXNOV3N4YklB?oc=5)
+
+2026-12-22
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOERadUdORklyMGpnUWl0Q1pCUW1JUFoxQlhrMWFyMm9lVTd4YVl0V2poaU90cXNMMUd6SzROZ0VmQlNhNU0weEdDNXpUOUNyS001QkpIY29fcW5Hbnl1REkwQkl6cndXbW1vNGRHYS1JaURwY00tcmF2X3Q3dDAwcU9KNEt0Nk81WE1kcy1jVkxYYXNOV3N4YklB?oc=5)
+
+---
+
+### [Verbesserung der Effektivität der Koordination bei der Behandlung von Drogenabhängigkeit in Haftanstalten.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNlNES3hTRUduVFJUY21PWmUyN1pLZXlPekx1RV82YTY5bGwxdHdZdm9zbTU1ajB3Vm9VRUVZVTlvbkl0TGZ3d3I1T05SbzZQQlFIRmN2enZBcllRaFJGQmk3dmhGZWNCaFVkb1daSzFjNzJESFRPOExOcVRTSzRhTl9qOXZkOVhUX2Fyd3pWRDNaVWozME5yWnRUMlNUdFRTQzJ2N3pJcDM0MEU?oc=5)
+
+2026-12-22
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNlNES3hTRUduVFJUY21PWmUyN1pLZXlPekx1RV82YTY5bGwxdHdZdm9zbTU1ajB3Vm9VRUVZVTlvbkl0TGZ3d3I1T05SbzZQQlFIRmN2enZBcllRaFJGQmk3dmhGZWNCaFVkb1daSzFjNzJESFRPOExOcVRTSzRhTl9qOXZkOVhUX2Fyd3pWRDNaVWozME5yWnRUMlNUdFRTQzJ2N3pJcDM0MEU?oc=5)
+
+---
 
 ### [Thanh Binh ist entschlossen, den Drogenmissbrauch zu bekämpfen.](https://news.google.com/rss/articles/CBMid0FVX3lxTE0yeWx2eWxST0I5dFFnbGZ3bHRMdlJ1VTA2Q3hEN01la3B2Q2R4LVRiRThuWFM3djRLMXFEeGxOM1BCaXhSN0RrMXdWQ0RUNXNWX2swVHJHanRfRjFZeFFCQUlaTFRVUFlab0VzWU0zOUpXdk1PdFk4?oc=5)
 

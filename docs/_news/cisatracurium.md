@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu CISATRACURIUM. 10 vorhergesagte Indikationen."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Nachrichten zu CISATRACURIUM
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu CISATRACURIUM?">
-<strong>CISATRACURIUM</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>CISATRACURIUM</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für CISATRACURIUM mit 
 <li><strong>Evidenzniveau</strong>: L5</li>
 <li><strong>Vorhergesagte Indikationen (10)</strong>:<ul>
 <li>Cauda-equina-Syndrom (cauda equina syndrome)</li>
-<li>preeclampsia</li>
+<li class="indication-matched">preeclampsia<span class="indication-tag">📰 Präeklampsie</span></li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>Migräne (migraine disorder)</li>
 <li>thrombotic disease</li>
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für CISATRACURIUM mit 
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (11)
+
+### [Routinetest im Blut soll Risiko für Präeklampsie in früher Schwangerschaft zeigen](https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXVoQlVqZWlBcDcwbGg5c0xsNFc4Q1hocGRJUjdHbUVhYldoNmVxcl9nRXo0bDB0cmkzSGlXeHp4bHlCSUJOS0dSeGdkbi1qTm5WVlBGOU02T3R5QkVpN1dRUVBDaE9ULVFvVC1YeWtrVm1mLWF4dW9zd0VJNWljajI3dnRhSzBLS2drMTYyaTJfUGktZWNEeDJ1Y1lyUjZyVlVtV0lSSzBtNkJ3MFRJM082cUhXc1k?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Präeklampsie</span>
+
+<span class="news-basis">Bezug: “Präeklampsie” → vorhergesagte Indikation „preeclampsia“ (L5)</span>
+
+Quelle: [Euronews](https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXVoQlVqZWlBcDcwbGg5c0xsNFc4Q1hocGRJUjdHbUVhYldoNmVxcl9nRXo0bDB0cmkzSGlXeHp4bHlCSUJOS0dSeGdkbi1qTm5WVlBGOU02T3R5QkVpN1dRUVBDaE9ULVFvVC1YeWtrVm1mLWF4dW9zd0VJNWljajI3dnRhSzBLS2drMTYyaTJfUGktZWNEeDJ1Y1lyUjZyVlVtV0lSSzBtNkJ3MFRJM082cUhXc1k?oc=5)
+
+---
 
 ### [Krämpfe, Blähungen, Durchfall: Was wirklich gegen den Reizdarm hilft](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5pSWtzNVlRVGY1UGxUT21IOXJTRjJ2Ny12RnZDY1RESXBEdFJTa1BZSlhUQnNhSmFNVEVOXzktT1ltRmo1aGdRYzdocHUwSldRTmxuOVdPUENkZHFLQXJxX0w1N0N5X1ZjbTVhX1B4NGZkSTRWM1c5dnktUzVQWjJNNmw0X0RPMldZZms5QVNkMXR3ZXh3Y1k4Ykl1ZDB1eGc?oc=5)
 

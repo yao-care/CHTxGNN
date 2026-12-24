@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Restless Legs (restless legs syndrome)"
+title: "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Restless Legs (restless legs syndrome). 5 Beiträge, 10 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Restless-Legs-Syndrom (restless legs syndrome). 6 Beiträge, 10 verwandte Arzneimittel."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# Nachrichten zu Restless Legs (restless legs syndrome)
+# Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Restless Legs (restless legs syndrome)?">
-<strong>Restless Legs (restless legs syndrome)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Restless-Legs-Syndrom (restless legs syndrome)?">
+<strong>Restless-Legs-Syndrom (restless legs syndrome)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Restless Legs“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Restless-Legs-Syndrom“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Restless Legs“ 
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+2026-12-23
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+---
 
 ### [Restless Legs: Warum der Eisenwert wichtig ist](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEtKQU5VMkczSHFRNkZHdG0zek9ncFAzallRUEJCZlZkV09OaEFRcHhZSi1oWUd2emNqaEJlVHBsQU1PZDRrTGEwYnozUDlMVHFacWVEb0x5a0tVSWtTWUJHWDFFVzRnTkR0c0VrWXFuN09vM1FGTExSQXRtdFNWMjAtc1RKRlZaaXVNU1lKVElaQkNmVktxcg?oc=5)
 
