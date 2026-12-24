@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dasatinibum. 9 vorhergesagte Indikationen."
 permalink: /news/dasatinibum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Dasatinibum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dasatinibum?">
-<strong>Dasatinibum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Dasatinibum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dasatinibum mit de
 <p><a href="{{ '/drugs/dasatinibum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Ladera Ranch: Ewing-Sarkom-Rate rund 7.5-mal höher als erwartet](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzlmMmItQzFWMF9JbkE3QW9NRGtYVjFvZFJSTnBKTWF5VjZ3dUZmTHM5TkNETEVfeUcyXzVDUmJPankwZHc4Q0NFdzBjX25hWTZWMHdpVEpCT1Nad0pndDJDWVpjOVlsNW1LYWVCa2lmSVVfQkRUbGo2ZnFaTHl4MlFDWDBaZy1UWVQyWUd2UTdTZWhmZ3RpYkFjaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Ewing-Sarkom</span>
+
+<span class="news-basis">Bezug: “Ewing-Sarkom” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L5)</span>
+
+Quelle: [Periskopi](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzlmMmItQzFWMF9JbkE3QW9NRGtYVjFvZFJSTnBKTWF5VjZ3dUZmTHM5TkNETEVfeUcyXzVDUmJPankwZHc4Q0NFdzBjX25hWTZWMHdpVEpCT1Nad0pndDJDWVpjOVlsNW1LYWVCa2lmSVVfQkRUbGo2ZnFaTHl4MlFDWDBaZy1UWVQyWUd2UTdTZWhmZ3RpYkFjaw?oc=5)
+
+---
 
 ### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
 

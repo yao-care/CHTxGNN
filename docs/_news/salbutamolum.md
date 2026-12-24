@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Salbutamolum. 8 vorhergesagte Indikationen."
 permalink: /news/salbutamolum/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Salbutamolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Salbutamolum?">
-<strong>Salbutamolum</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Salbutamolum</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <p><a href="{{ '/drugs/salbutamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (18)
+## Verwandte Nachrichten (23)
+
+### [Sport nach Erkältung oder Grippe: Warum Geduld jetzt entscheidet - Dosya Haber](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHZFQWFWZm1RWGR4Y2FxaVVmN3RzZnhmUWU0Y2FRMXRDamRIdzNJbTBJYWZDRzlYZDBQQUFyckhZWXpldnNQVHV6QXlaY19OeGludHVQOUxIRk1SOXhDMjl3andvdkhVdFVKc0xjeHQ2OS15d3pZWjQ4bEd3eU4zaDU1U0JTV1dCX1NvS1JjSmFBUEdIOGRSSEQ1ZnNwMlQyeWFXVWJ4blZKVHM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHZFQWFWZm1RWGR4Y2FxaVVmN3RzZnhmUWU0Y2FRMXRDamRIdzNJbTBJYWZDRzlYZDBQQUFyckhZWXpldnNQVHV6QXlaY19OeGludHVQOUxIRk1SOXhDMjl3andvdkhVdFVKc0xjeHQ2OS15d3pZWjQ4bEd3eU4zaDU1U0JTV1dCX1NvS1JjSmFBUEdIOGRSSEQ1ZnNwMlQyeWFXVWJ4blZKVHM?oc=5)
+
+---
+
+### [Wann und wie beginne ich nach Krankheit oder Erkältung wieder mit Sport? Sechs wichtige Tipps - Der Standard](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3pCSVZLR0ZpUUtHc21PVlpLR09IVk9vSzZNVzVaU0xZX2lsSTI0NEg4TW5va0FHYmJSd1dHZlBXclVwNWtPZDZrT21COHFIX1dEdzFJdGRJMGlLczF2OTM2Nk10UURSVC1qZ0IxdHFpN090LVBiOUVlSjBLSDdHcHVqcmQzVEJNZnhOUmFVUjUwZFl5dU1wX28zc3dZN1p3RUtHMERYcHVtVTloSjZKR1IxdjZ2bEJ6bkJKNmNWS2tnMXpseGVfLUUxbXItQ2MxX0xXN2xoMA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [Der Standard](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3pCSVZLR0ZpUUtHc21PVlpLR09IVk9vSzZNVzVaU0xZX2lsSTI0NEg4TW5va0FHYmJSd1dHZlBXclVwNWtPZDZrT21COHFIX1dEdzFJdGRJMGlLczF2OTM2Nk10UURSVC1qZ0IxdHFpN090LVBiOUVlSjBLSDdHcHVqcmQzVEJNZnhOUmFVUjUwZFl5dU1wX28zc3dZN1p3RUtHMERYcHVtVTloSjZKR1IxdjZ2bEJ6bkJKNmNWS2tnMXpseGVfLUUxbXItQ2MxX0xXN2xoMA?oc=5)
+
+---
+
+### [Erkältung oder ist die Tanne schuld? Woran Sie das Weihnachtsbaum-Syndrom erkennen](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTHFoT1RBbUR2X25MZXNNU09MRWpVaGVKdjF6OTVjY2liNl9wRHdoSTJ5SkZwY2tiUThZSF85YlhOTE5fT3NobktNYUozOFZiRFktSHJpZHUzWkR2OUgzeGU1VU9ZU1NNbjRyR2MtcFdISUVmcWdaWHl6Zkczb1h1a1NmVlFHczg4OG42WnJ0MzBWNE1ucnRVZFJsU2VZYndQMWN3X1ZnOUFtbUxfc3hOelNwd2xnVUxreHA4UGk3NzlGa045cUhUczRYYzE0dlhiLVNuUEpFdEtZU0VfWVdrWGIzSUxmZ182bnNTWUhpd05hSGRrM3daNEtRMDY?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [CHIP](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTHFoT1RBbUR2X25MZXNNU09MRWpVaGVKdjF6OTVjY2liNl9wRHdoSTJ5SkZwY2tiUThZSF85YlhOTE5fT3NobktNYUozOFZiRFktSHJpZHUzWkR2OUgzeGU1VU9ZU1NNbjRyR2MtcFdISUVmcWdaWHl6Zkczb1h1a1NmVlFHczg4OG42WnJ0MzBWNE1ucnRVZFJsU2VZYndQMWN3X1ZnOUFtbUxfc3hOelNwd2xnVUxreHA4UGk3NzlGa045cUhUczRYYzE0dlhiLVNuUEpFdEtZU0VfWVdrWGIzSUxmZ182bnNTWUhpd05hSGRrM3daNEtRMDY?oc=5)
+
+---
+
+### [Erkältung, Grippe oder Corona? So unterscheiden sich die Symptome](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUTQwa1A5WlBmSjVJS1ozd1dOUEx4X1FjUzBzV2lzRzFNcFNaOVpYX1VRUHRVUmRRNHZRZXUxUnhxQ0JzRURaTzZ6dmE3bUlNWDFQTU4ydjlhdnpETHFRamZ5a0NxOGEzRV95WUE5c2FfVzY1d0ZtbHk0cmFxOThYbjFGSi0xZXdaQmNaUnMwWGg5ZnAwN2ZRMEFhQmdyN3RlVm5lWWE3dlQ0UER0NmpCd0F5M2cydkZKUk9KbnlLekl0X3dPUzhFSVJlOA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [RND.de](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUTQwa1A5WlBmSjVJS1ozd1dOUEx4X1FjUzBzV2lzRzFNcFNaOVpYX1VRUHRVUmRRNHZRZXUxUnhxQ0JzRURaTzZ6dmE3bUlNWDFQTU4ydjlhdnpETHFRamZ5a0NxOGEzRV95WUE5c2FfVzY1d0ZtbHk0cmFxOThYbjFGSi0xZXdaQmNaUnMwWGg5ZnAwN2ZRMEFhQmdyN3RlVm5lWWE3dlQ0UER0NmpCd0F5M2cydkZKUk9KbnlLekl0X3dPUzhFSVJlOA?oc=5)
+
+---
+
+### [Covid, Grippe oder Erkältung: So zeigen sich die Symptome](https://news.google.com/rss/articles/CBMitwFBVV95cUxOc0xSbU9pSjVrNUdUZ1ktV1B6QnczTVM2aFA3eGNsUjF4dHBwRXpfYzhLMXNBRkhhMU50SlRiR2FFeU1BaU44WmpsU0JqX1MwcEg5LW5pcTIwRUpkQzRVenJHcUF4Z0l3MUtGVlBUb051RUJ5UEZad2RrTmt3U2U5aExZM0VSbHdXTnlseXV4YktTUjZqV3lDc3E4Y3VBVUZjM0xNM3hqRlpTY0NhbHhpdlBmYmhyZnM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Erkältung</span>
+
+<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
+
+Quelle: [Beobachter](https://news.google.com/rss/articles/CBMitwFBVV95cUxOc0xSbU9pSjVrNUdUZ1ktV1B6QnczTVM2aFA3eGNsUjF4dHBwRXpfYzhLMXNBRkhhMU50SlRiR2FFeU1BaU44WmpsU0JqX1MwcEg5LW5pcTIwRUpkQzRVenJHcUF4Z0l3MUtGVlBUb051RUJ5UEZad2RrTmt3U2U5aExZM0VSbHdXTnlseXV4YktTUjZqV3lDc3E4Y3VBVUZjM0xNM3hqRlpTY0NhbHhpdlBmYmhyZnM?oc=5)
+
+---
 
 ### [Grippe, Erkältung oder Corona? Diese Symptome machen den Unterschied](https://news.google.com/rss/articles/CBMimgFBVV95cUxPakNsejhJQVpSME9yYV9XRVBiSlM2UGk2d0o1TklSN3RUeVhmYnZiVThQSXNDLUUwLTJHdTVpX2RvdGFPUG9xM0dhZ0VnUzhDeXdGNWw4RUFPbHduY1c1UnFVeWQtUlp3enJPenFyM2RhRUs1V1RBNUE1M2FIdmR0c0NDRUhMTkI3VUp5S1F5YVMzclVaU3pkMGF3?oc=5)
 

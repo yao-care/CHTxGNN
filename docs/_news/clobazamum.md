@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Clobazamum. 10 vorhergesagte Indikationen."
 permalink: /news/clobazamum/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Clobazamum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Clobazamum?">
-<strong>Clobazamum</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Clobazamum</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Clobazamum mit den
 <p><a href="{{ '/drugs/clobazamum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (17)
+## Verwandte Nachrichten (22)
 
 ### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
 
@@ -51,6 +51,56 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Clobazamum mit den
 <span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+---
+
+### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTFpUXpIX1ptLVN1WXJXZnZULTFtR0VydVJRdGdoMTBHdXh2ZHZWc3BrRDVNM0VnWmp5aTZZYXZxT1R5VzFGd2RleXVnODh3QXZCbFQ2dlhBWTJnZXhSSjRGU3JqMC0xZmxFb2k0Q01JZm1oOTY2SlVWWnhGN3pBYXhvbkdUdmRzd1YwaDVWWVluTmxyemF0WUFJNVBWTDFua3BkUXpwQkhLUjlsek1yWkpOWTBMQ2tMakE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Bezug: “FIRES” → vorhergesagte Indikation „Fieberhaftes infektionsassoziiertes Epilepsiesyndrom (febrile infection-related epilepsy syndrome)“ (L5)</span>
+
+Quelle: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTFpUXpIX1ptLVN1WXJXZnZULTFtR0VydVJRdGdoMTBHdXh2ZHZWc3BrRDVNM0VnWmp5aTZZYXZxT1R5VzFGd2RleXVnODh3QXZCbFQ2dlhBWTJnZXhSSjRGU3JqMC0xZmxFb2k0Q01JZm1oOTY2SlVWWnhGN3pBYXhvbkdUdmRzd1YwaDVWWVluTmxyemF0WUFJNVBWTDFua3BkUXpwQkhLUjlsek1yWkpOWTBMQ2tMakE?oc=5)
+
+---
+
+### [Haile-Selassie gewinnt Chicago Fires Saisonpreise 2026](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeG10YTdTdXBDd2gyRnFqUnQzSFkxNnF2cnZBZDRTYmRsT1dUalhFVjB5aWcwWDlWUUVGVkREekRVRm1nLUllYURyN0JoNXNiQkJ5U2VVWEJFbGxqOHFQbUJDR0ppSzlOSExmU2RJSzhMdmFHS2VOMFA1VWZPMjNoLWp1MnlrVFFSVVJEUERiQXJiN3ZxYTVUNE5zeVlfekNTQVVNeDA4emI2MHIwQkZGS1NaN1NVQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Bezug: “FIRES” → vorhergesagte Indikation „Fieberhaftes infektionsassoziiertes Epilepsiesyndrom (febrile infection-related epilepsy syndrome)“ (L5)</span>
+
+Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeG10YTdTdXBDd2gyRnFqUnQzSFkxNnF2cnZBZDRTYmRsT1dUalhFVjB5aWcwWDlWUUVGVkREekRVRm1nLUllYURyN0JoNXNiQkJ5U2VVWEJFbGxqOHFQbUJDR0ppSzlOSExmU2RJSzhMdmFHS2VOMFA1VWZPMjNoLWp1MnlrVFFSVVJEUERiQXJiN3ZxYTVUNE5zeVlfekNTQVVNeDA4emI2MHIwQkZGS1NaN1NVQQ?oc=5)
+
+---
+
+### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXRjWFZYaFBNT0k3ZXA5cFBuYllmb011TEgxeElxSDZMbk1EVl9wcWxEWnJuR1pjMnkweF9TVzlVVlFOSlZOZzI4U2UzU1hSZkEycFh5Mkxoc0Fzcmt3NERBZmQyUUoxTlRiaTVvUU1CM3V0dE82ZnRvTFRjZzlsWGlsMHY1Y2U4QnVsc2d3Y2xDSmNXRmRXRFA4dGMwaUhNeTMtWXpvd3NiWDFXWVZUOFkyZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Bezug: “FIRES” → vorhergesagte Indikation „Fieberhaftes infektionsassoziiertes Epilepsiesyndrom (febrile infection-related epilepsy syndrome)“ (L5)</span>
+
+Quelle: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXRjWFZYaFBNT0k3ZXA5cFBuYllmb011TEgxeElxSDZMbk1EVl9wcWxEWnJuR1pjMnkweF9TVzlVVlFOSlZOZzI4U2UzU1hSZkEycFh5Mkxoc0Fzcmt3NERBZmQyUUoxTlRiaTVvUU1CM3V0dE82ZnRvTFRjZzlsWGlsMHY1Y2U4QnVsc2d3Y2xDSmNXRmRXRFA4dGMwaUhNeTMtWXpvd3NiWDFXWVZUOFkyZw?oc=5)
+
+---
+
+### [The Fires - Brennender Abgrund (Mystery & Thriller) – Stream: wo läuft der Film?](https://news.google.com/rss/articles/CBMickFVX3lxTFBnOXVrdDFVQjhvdndfSVI0TEkzRkJzREVGY2RqV1VRV2ZCUEhya3ZfdUdSNjZGRGxPYWRib2EtZXlwVkdySkEwaFdNSEZXS3UzY1IteUxBTi10Wmwwb1hGZnRrZjJPMjhiQzMzRWN6amNJQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Bezug: “FIRES” → vorhergesagte Indikation „Fieberhaftes infektionsassoziiertes Epilepsiesyndrom (febrile infection-related epilepsy syndrome)“ (L5)</span>
+
+Quelle: [tele.at](https://news.google.com/rss/articles/CBMickFVX3lxTFBnOXVrdDFVQjhvdndfSVI0TEkzRkJzREVGY2RqV1VRV2ZCUEhya3ZfdUdSNjZGRGxPYWRib2EtZXlwVkdySkEwaFdNSEZXS3UzY1IteUxBTi10Wmwwb1hGZnRrZjJPMjhiQzMzRWN6amNJQQ?oc=5)
+
+---
+
+### [Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu](https://news.google.com/rss/articles/CBMiogFBVV95cUxPajRUVXM1a18zRmY3VkNaVmJsTWswLXpnV2J5WVYxMFFHeVZLcjdYYWZWVS03UWxZc1ZPUnpRWHhYRnBPdUFOYU5Md24tSTN3enVVdmtySXc3a0JvMDNJNHZ3Wk1JT0VBb21aeEQ4SlpkMzZ4ckd0eE9iSnVhdjJMU0s5NTR6RUlld1VYUVJhMFIyZ3ZMN0Q3MUhjYzNIWHJpdXc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Bezug: “FIRES” → vorhergesagte Indikation „Fieberhaftes infektionsassoziiertes Epilepsiesyndrom (febrile infection-related epilepsy syndrome)“ (L5)</span>
+
+Quelle: [OneFootball](https://news.google.com/rss/articles/CBMiogFBVV95cUxPajRUVXM1a18zRmY3VkNaVmJsTWswLXpnV2J5WVYxMFFHeVZLcjdYYWZWVS03UWxZc1ZPUnpRWHhYRnBPdUFOYU5Md24tSTN3enVVdmtySXc3a0JvMDNJNHZ3Wk1JT0VBb21aeEQ4SlpkMzZ4ckd0eE9iSnVhdjJMU0s5NTR6RUlld1VYUVJhMFIyZ3ZMN0Q3MUhjYzNIWHJpdXc?oc=5)
 
 ---
 

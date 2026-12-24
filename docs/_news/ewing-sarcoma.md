@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Ewing-Sarkom (ewing sarcoma)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Ewing-Sarkom (ewing sarcoma). 2 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Ewing-Sarkom (ewing sarcoma). 3 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/ewing-sarcoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Ewing-Sarkom (ewing sarcoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ewing-Sarkom (ewing sarcoma)?">
-<strong>Ewing-Sarkom (ewing sarcoma)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Ewing-Sarkom (ewing sarcoma)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Ewing-Sarkom“ u
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Ladera Ranch: Ewing-Sarkom-Rate rund 7.5-mal höher als erwartet](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzlmMmItQzFWMF9JbkE3QW9NRGtYVjFvZFJSTnBKTWF5VjZ3dUZmTHM5TkNETEVfeUcyXzVDUmJPankwZHc4Q0NFdzBjX25hWTZWMHdpVEpCT1Nad0pndDJDWVpjOVlsNW1LYWVCa2lmSVVfQkRUbGo2ZnFaTHl4MlFDWDBaZy1UWVQyWUd2UTdTZWhmZ3RpYkFjaw?oc=5)
+
+2026-12-22
+
+Quelle: [Periskopi](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzlmMmItQzFWMF9JbkE3QW9NRGtYVjFvZFJSTnBKTWF5VjZ3dUZmTHM5TkNETEVfeUcyXzVDUmJPankwZHc4Q0NFdzBjX25hWTZWMHdpVEpCT1Nad0pndDJDWVpjOVlsNW1LYWVCa2lmSVVfQkRUbGo2ZnFaTHl4MlFDWDBaZy1UWVQyWUd2UTdTZWhmZ3RpYkFjaw?oc=5)
+
+---
 
 ### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
 

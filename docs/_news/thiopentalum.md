@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Thiopentalum. 8 vorhergesagte Indikationen."
 permalink: /news/thiopentalum/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Thiopentalum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Thiopentalum?">
-<strong>Thiopentalum</strong> hat derzeit <strong>30 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Thiopentalum</strong> hat derzeit <strong>33 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Thiopentalum mit d
 <p><a href="{{ '/drugs/thiopentalum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (30)
+## Verwandte Nachrichten (33)
+
+### [Ho-Chi-Minh-Stadt unterstützt Menschen, die sich von Drogenabhängigkeit erholen, bei der Berufsausbildung und der Jobsuche.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1VOSmw5YXd5WDhTZTRuUFQ2MUZDMzRVUHBRU1RKdGdSM2szNzZJWnBJZVFfZDdjelR5aTFaLWJsREswUDloYU1FTjNrUFpqdXV0RmZlY21RcDhteUdmSTNfNVRFYVBHM2lKMEtGbGFvX0RPTUFOcUlXWGZ4R0ppLV9HRi1vRXdBeks2WnNWZkZQWG1xUElUNDJB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Drogenabhängigkeit</span>
+
+<span class="news-basis">Bezug: “Drogenabhängigkeit” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1VOSmw5YXd5WDhTZTRuUFQ2MUZDMzRVUHBRU1RKdGdSM2szNzZJWnBJZVFfZDdjelR5aTFaLWJsREswUDloYU1FTjNrUFpqdXV0RmZlY21RcDhteUdmSTNfNVRFYVBHM2lKMEtGbGFvX0RPTUFOcUlXWGZ4R0ppLV9HRi1vRXdBeks2WnNWZkZQWG1xUElUNDJB?oc=5)
+
+---
+
+### [„Von Tür zu Tür gehen, jedes Haus überprüfen, jede Person identifizieren“, um den Drogenmissbrauch zu bekämpfen.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOERadUdORklyMGpnUWl0Q1pCUW1JUFoxQlhrMWFyMm9lVTd4YVl0V2poaU90cXNMMUd6SzROZ0VmQlNhNU0weEdDNXpUOUNyS001QkpIY29fcW5Hbnl1REkwQkl6cndXbW1vNGRHYS1JaURwY00tcmF2X3Q3dDAwcU9KNEt0Nk81WE1kcy1jVkxYYXNOV3N4YklB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Drogenmissbrauch</span>
+
+<span class="news-basis">Bezug: “Drogenmissbrauch” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOERadUdORklyMGpnUWl0Q1pCUW1JUFoxQlhrMWFyMm9lVTd4YVl0V2poaU90cXNMMUd6SzROZ0VmQlNhNU0weEdDNXpUOUNyS001QkpIY29fcW5Hbnl1REkwQkl6cndXbW1vNGRHYS1JaURwY00tcmF2X3Q3dDAwcU9KNEt0Nk81WE1kcy1jVkxYYXNOV3N4YklB?oc=5)
+
+---
+
+### [Verbesserung der Effektivität der Koordination bei der Behandlung von Drogenabhängigkeit in Haftanstalten.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNlNES3hTRUduVFJUY21PWmUyN1pLZXlPekx1RV82YTY5bGwxdHdZdm9zbTU1ajB3Vm9VRUVZVTlvbkl0TGZ3d3I1T05SbzZQQlFIRmN2enZBcllRaFJGQmk3dmhGZWNCaFVkb1daSzFjNzJESFRPOExOcVRTSzRhTl9qOXZkOVhUX2Fyd3pWRDNaVWozME5yWnRUMlNUdFRTQzJ2N3pJcDM0MEU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Drogenabhängigkeit</span>
+
+<span class="news-basis">Bezug: “Drogenabhängigkeit” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNlNES3hTRUduVFJUY21PWmUyN1pLZXlPekx1RV82YTY5bGwxdHdZdm9zbTU1ajB3Vm9VRUVZVTlvbkl0TGZ3d3I1T05SbzZQQlFIRmN2enZBcllRaFJGQmk3dmhGZWNCaFVkb1daSzFjNzJESFRPOExOcVRTSzRhTl9qOXZkOVhUX2Fyd3pWRDNaVWozME5yWnRUMlNUdFRTQzJ2N3pJcDM0MEU?oc=5)
+
+---
 
 ### [Thanh Binh ist entschlossen, den Drogenmissbrauch zu bekämpfen.](https://news.google.com/rss/articles/CBMid0FVX3lxTE0yeWx2eWxST0I5dFFnbGZ3bHRMdlJ1VTA2Q3hEN01la3B2Q2R4LVRiRThuWFM3djRLMXFEeGxOM1BCaXhSN0RrMXdWQ0RUNXNWX2swVHJHanRfRjFZeFFCQUlaTFRVUFlab0VzWU0zOUpXdk1PdFk4?oc=5)
 

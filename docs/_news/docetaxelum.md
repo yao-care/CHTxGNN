@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Docetaxelum. 7 vorhergesagte Indikationen."
 permalink: /news/docetaxelum/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nachrichten zu Docetaxelum
@@ -108,6 +108,16 @@ Quelle: [Joyn](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSXhaYmFtUGdI
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
 
 Quelle: [Denkstrom](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjhQQ2NVMkJHcF9pdmdMOU1Xc2h2Smh3eEVtcUlvZEZxNWZsZENBbkQ4bndLQmpMd1luaXpRTzZUeDZ1ajlva1NEdnpOcWpwTm0tQnJCZ3BkV291NUxsNWxyd1VoQTNDcnJJSFB1cFBITVZHd0ZhNWVPaURDZVdod0VZU3FIWl9udlozVW1R?oc=5)
+
+---
+
+### [Ladera Ranch: Ewing-Sarkom-Rate rund 7.5-mal höher als erwartet](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzlmMmItQzFWMF9JbkE3QW9NRGtYVjFvZFJSTnBKTWF5VjZ3dUZmTHM5TkNETEVfeUcyXzVDUmJPankwZHc4Q0NFdzBjX25hWTZWMHdpVEpCT1Nad0pndDJDWVpjOVlsNW1LYWVCa2lmSVVfQkRUbGo2ZnFaTHl4MlFDWDBaZy1UWVQyWUd2UTdTZWhmZ3RpYkFjaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Ewing-Sarkom</span>
+
+<span class="news-basis">Bezug: “Ewing-Sarkom” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [Periskopi](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzlmMmItQzFWMF9JbkE3QW9NRGtYVjFvZFJSTnBKTWF5VjZ3dUZmTHM5TkNETEVfeUcyXzVDUmJPankwZHc4Q0NFdzBjX25hWTZWMHdpVEpCT1Nad0pndDJDWVpjOVlsNW1LYWVCa2lmSVVfQkRUbGo2ZnFaTHl4MlFDWDBaZy1UWVQyWUd2UTdTZWhmZ3RpYkFjaw?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHV
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
 
 Quelle: [TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE5IRXlydFl1cFBMaXFpMjRVTmp6aUNyc3pldDQ4bmpJS0hCOVg2NWxVamRhdk5TNlVtbDlLa3NHbWpiTWRfUlMxWTdkb3ZaY3ZRSC1MWDA1QWF4QXdjRE1vTnFyeTlqOHZ4VWVJcUlzR2RaYXRxWHNj?oc=5)
-
----
-
-### [Grail Aktie: FDA lässt Galleri als Multi-Krebs-Bluttest zu](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3c3SWlfMF9sV0tRa3BldmpDYXFJTXp1WEFpWUtkNkxDRlh6amRfRlRReGZ2SFF3dGktaElyZlRuRXB6R3JDOTVDVDB0ZDBydmFGZENmdkpKWlhEQUMzM2g3VTFjenZ6cUtoUkMxRDBVOUxTYWJqdFVITUxBMzI4SUYwVld1OVRQNjZZSWlqV2FRMFk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Goldesel.de](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3c3SWlfMF9sV0tRa3BldmpDYXFJTXp1WEFpWUtkNkxDRlh6amRfRlRReGZ2SFF3dGktaElyZlRuRXB6R3JDOTVDVDB0ZDBydmFGZENmdkpKWlhEQUMzM2g3VTFjenZ6cUtoUkMxRDBVOUxTYWJqdFVITUxBMzI4SUYwVld1OVRQNjZZSWlqV2FRMFk?oc=5) · [Goldesel.de](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHlLdFgyN25pUWo2Mk05Yi13bmhsQmhDTktwWVdwb3YyLWRlcW1PeUFWVE0wQS1YTkk1X2h0RHJnblpWb3AxcVh2bU5vcmlmRnRtMU9YdVV3LUhRcDBpQlJOLS1aNGtMbkg2N014MWM4WF9GbDF2amhLNTJpZ1JDSEVJMk9SMElaOTNrbDlR?oc=5)
 
 ---
 
