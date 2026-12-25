@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Trifarotenum. 2 vorhergesagte Indikationen."
 permalink: /news/trifarotenum/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Trifarotenum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Trifarotenum?">
-<strong>Trifarotenum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Trifarotenum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Trifarotenum mit d
 <p><a href="{{ '/drugs/trifarotenum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
 
 ### [Acne Studios - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2023 - Paris - FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRVRxYnZPcjVMaDVWMFRPdEM0b3RHMERjZGF3RmRGQjV5eXVYNHlYOU9fdEwyNlBkMlBJX0FzbTJSWWo1YUtsZXo1eWVUTC1rSmdYZmxsNGZ4MEs2S0tGX0U3YTM3MXRTQU9IVnlORUpSOXJDMVVLOA?oc=5)
 
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Trifarotenum mit d
 <span class="news-basis">Bezug: “acne” → ursprüngliche Indikation</span>
 
 Quelle: [FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRVRxYnZPcjVMaDVWMFRPdEM0b3RHMERjZGF3RmRGQjV5eXVYNHlYOU9fdEwyNlBkMlBJX0FzbTJSWWo1YUtsZXo1eWVUTC1rSmdYZmxsNGZ4MEs2S0tGX0U3YTM3MXRTQU9IVnlORUpSOXJDMVVLOA?oc=5)
+
+---
+
+### [Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027!](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGZGQ3hrMi10c0xVb0pHVVdIb3lMQU5mLWhrZ3diQzRaN3BLMGdqRml6YUdabkxLMVl0alJ3dnVNQV91aU5XZV9jYmhjdmY2ejR4Z3owV3ZUdWRiNVZYWFQ1WnIzQUMyNzVmb2xVUTc1dm43NVdUUE1vNjdsUVVGaHJ5Z0t0QzZ3WUFNMW92MDhTSlJQaGRiZg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Akne</span>
+
+<span class="news-basis">Bezug: “Akne” → ursprüngliche Indikation</span>
+
+Quelle: [soundchecker.koeln](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGZGQ3hrMi10c0xVb0pHVVdIb3lMQU5mLWhrZ3diQzRaN3BLMGdqRml6YUdabkxLMVl0alJ3dnVNQV91aU5XZV9jYmhjdmY2ejR4Z3owV3ZUdWRiNVZYWFQ1WnIzQUMyNzVmb2xVUTc1dm43NVdUUE1vNjdsUVVGaHJ5Z0t0QzZ3WUFNMW92MDhTSlJQaGRiZg?oc=5)
 
 ---
 

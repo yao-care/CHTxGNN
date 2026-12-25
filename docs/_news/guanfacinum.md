@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Guanfacinum. 7 vorhergesagte Indikationen."
 permalink: /news/guanfacinum/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Guanfacinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Guanfacinum?">
-<strong>Guanfacinum</strong> hat derzeit <strong>38 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Guanfacinum</strong> hat derzeit <strong>43 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Guanfacinum mit de
 <p><a href="{{ '/drugs/guanfacinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (38)
+## Verwandte Nachrichten (43)
 
 ### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
 
@@ -48,6 +48,56 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Guanfacinum mit de
 <span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
+
+---
+
+### [ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → ursprüngliche Indikation</span>
+
+Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5)
+
+---
+
+### [Wohnen wie Paris Hilton: Wie richtet man das Zuhause ADHS‑freundlich ein?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbDEzbFh3eFRlSjZTeTNoQzU1dFJPbnc2OFFPeXc3aXlRb1FaLVpnOHpmNUJZVWtiZkFmc1Y2OVQ2LXFyUWp2eFhESEIwS0pSbnM1LVAzS3ZVZzJpYU9jS21qVmlNbTJKbDkwbDBTSXpZWXBsTkZiZTBRbWJpS3FKXzJHTERXcUN0MGR4eklOcGVJV1JXbU5zUEoySHJyY25wTEctS29MQ2t5bC1aLWpneng4cDUxNmVS?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → ursprüngliche Indikation</span>
+
+Quelle: [derStandard.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbDEzbFh3eFRlSjZTeTNoQzU1dFJPbnc2OFFPeXc3aXlRb1FaLVpnOHpmNUJZVWtiZkFmc1Y2OVQ2LXFyUWp2eFhESEIwS0pSbnM1LVAzS3ZVZzJpYU9jS21qVmlNbTJKbDkwbDBTSXpZWXBsTkZiZTBRbWJpS3FKXzJHTERXcUN0MGR4eklOcGVJV1JXbU5zUEoySHJyY25wTEctS29MQ2t5bC1aLWpneng4cDUxNmVS?oc=5)
+
+---
+
+### [Methylphenidat & Co.: ADHS-Medikamente in der Schwangerschaft sicher - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → ursprüngliche Indikation</span>
+
+Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5)
+
+---
+
+### [Ins Gymi mit ADHS](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QajllN200WVRsbXFtd25iLU1hQkVGeXp4dGY2c3dMNHBKWm85Mzh4VXp4eFdHLWNwal9ma0FmZGZaeVhqd0RJUjM5V2dmQ2dKbWdMS09lb1N2cjlGZm5CdU1R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → ursprüngliche Indikation</span>
+
+Quelle: [Aarau24](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QajllN200WVRsbXFtd25iLU1hQkVGeXp4dGY2c3dMNHBKWm85Mzh4VXp4eFdHLWNwal9ma0FmZGZaeVhqd0RJUjM5V2dmQ2dKbWdMS09lb1N2cjlGZm5CdU1R?oc=5)
+
+---
+
+### [Haßfurt: Mit Oxycodon gegen ADHS – 19-Jähriger am Amtsgericht verurteilt](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkNoS1dxODZIZWxYeEx0bDV4REhQRVRzdWVnRnZkYjNvbWdIOXV6X25lRGd3elJNSThuOG1PV0V4a05RR2F0b1pTWkFnVVEtZjJLb3ZKLVNOanNjRlZjbFJEZkw5bkRrS21UTVVzekMtYkkzWlNpRFRsVDFZYk9WWWh1NWlrVzVPZ0NoeWNzLUp4TEJtdTVUMGpKR250dTdPVXN4WHZ6SnR6OTg5YUptZmkzUERxUzFDWWlaQXJ2em9LMThLMFFDcW1B?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → ursprüngliche Indikation</span>
+
+Quelle: [Main-Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkNoS1dxODZIZWxYeEx0bDV4REhQRVRzdWVnRnZkYjNvbWdIOXV6X25lRGd3elJNSThuOG1PV0V4a05RR2F0b1pTWkFnVVEtZjJLb3ZKLVNOanNjRlZjbFJEZkw5bkRrS21UTVVzekMtYkkzWlNpRFRsVDFZYk9WWWh1NWlrVzVPZ0NoeWNzLUp4TEJtdTVUMGpKR250dTdPVXN4WHZ6SnR6OTg5YUptZmkzUERxUzFDWWlaQXJ2em9LMThLMFFDcW1B?oc=5)
 
 ---
 

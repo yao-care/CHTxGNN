@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Salbutamolum. 8 vorhergesagte Indikationen."
 permalink: /news/salbutamolum/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Salbutamolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Salbutamolum?">
-<strong>Salbutamolum</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Salbutamolum</strong> hat derzeit <strong>24 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <p><a href="{{ '/drugs/salbutamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (23)
+## Verwandte Nachrichten (24)
+
+### [TGA-Rückruf: Pflanzliches Erkältungsmittel kann Anaphylaxie auslösen - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Bezug: “Anaphylaxie” → vorhergesagte Indikation „anaphylaxis“ (L5)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
+
+---
 
 ### [Sport nach Erkältung oder Grippe: Warum Geduld jetzt entscheidet - Dosya Haber](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHZFQWFWZm1RWGR4Y2FxaVVmN3RzZnhmUWU0Y2FRMXRDamRIdzNJbTBJYWZDRzlYZDBQQUFyckhZWXpldnNQVHV6QXlaY19OeGludHVQOUxIRk1SOXhDMjl3andvdkhVdFVKc0xjeHQ2OS15d3pZWjQ4bEd3eU4zaDU1U0JTV1dCX1NvS1JjSmFBUEdIOGRSSEQ1ZnNwMlQyeWFXVWJ4blZKVHM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sulthiame. 10 vorhergesagte Indikationen."
 permalink: /news/sulthiame/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Sulthiame
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sulthiame?">
-<strong>Sulthiame</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sulthiame</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sulthiame mit den 
 <p><a href="{{ '/drugs/sulthiame/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [TGA-Rückruf: Pflanzliches Erkältungsmittel kann Anaphylaxie auslösen - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Bezug: “Anaphylaxie” → vorhergesagte Indikation „anaphylaxis“ (L5)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
+
+---
 
 ### [Dysautonomie: Die unsichtbare Krankheit, von der Millionen Menschen weltweit betroffen sind - Stars Insider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOXzlHWm9ZZXZlTldGeS01ZTFRVHljWWFMZlNwRGRSbjdjeUNPbVpEbkI0NVdyU1N2TTJWVlBWUkVZdVZxLWJmdnlwWWp4TWk5NTRxZHY5cFlnTURMdWVBQ3NOVjE2bDFITUxjZnVxWUtxRUlJUUFsc2xaWFB2UmxMaDBjTXVVUGV0UFVEWkMxeEs4RnBTaVRQWVoxdE1XbnJZRUkycWtPQWFrSU1hTlJKbXR2Yl82TVNYSEgwUjVabU9wczdUZ0pQWWkwaW5OdVNZeHd2M0Nn?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Urofollitropinum. 9 vorhergesagte Indikationen."
 permalink: /news/urofollitropinum/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Urofollitropinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Urofollitropinum?">
-<strong>Urofollitropinum</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Urofollitropinum</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Urofollitropinum m
 <p><a href="{{ '/drugs/urofollitropinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (14)
+## Verwandte Nachrichten (15)
+
+### [Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl8wREp2SktlOEJXQzhQWWppQkdfRWtUOVZsbzBKT2ZZM2ZaWXJlbndiWDJ5S1FNTHJOQ3dadmdnZENiNHhqLTU0ajRwUmlNRF8wUlZ1NEtBSjZYb0dLWHZBMkRiSzQwcTh5Yzc5ZTRSOHZJeFM4VWx5ZWNXeGtSZ0p5TEJ5ckZvYWtRZ0F5ck5OSy1aUXR1VjF6Q3ZkMmt4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Raynaud-Syndrom</span>
+
+<span class="news-basis">Bezug: “Raynaud-Syndrom” → vorhergesagte Indikation „Raynaud disease“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl8wREp2SktlOEJXQzhQWWppQkdfRWtUOVZsbzBKT2ZZM2ZaWXJlbndiWDJ5S1FNTHJOQ3dadmdnZENiNHhqLTU0ajRwUmlNRF8wUlZ1NEtBSjZYb0dLWHZBMkRiSzQwcTh5Yzc5ZTRSOHZJeFM4VWx5ZWNXeGtSZ0p5TEJ5ckZvYWtRZ0F5ck5OSy1aUXR1VjF6Q3ZkMmt4?oc=5)
+
+---
 
 ### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
 

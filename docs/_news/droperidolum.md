@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Droperidolum. 10 vorhergesagte Indikationen."
 permalink: /news/droperidolum/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Droperidolum
@@ -74,6 +74,26 @@ Quelle: [CHIP](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTHFoT1RBbUR2
 
 ---
 
+### [ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5)
+
+---
+
+### [Wohnen wie Paris Hilton: Wie richtet man das Zuhause ADHS‑freundlich ein?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbDEzbFh3eFRlSjZTeTNoQzU1dFJPbnc2OFFPeXc3aXlRb1FaLVpnOHpmNUJZVWtiZkFmc1Y2OVQ2LXFyUWp2eFhESEIwS0pSbnM1LVAzS3ZVZzJpYU9jS21qVmlNbTJKbDkwbDBTSXpZWXBsTkZiZTBRbWJpS3FKXzJHTERXcUN0MGR4eklOcGVJV1JXbU5zUEoySHJyY25wTEctS29MQ2t5bC1aLWpneng4cDUxNmVS?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [derStandard.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbDEzbFh3eFRlSjZTeTNoQzU1dFJPbnc2OFFPeXc3aXlRb1FaLVpnOHpmNUJZVWtiZkFmc1Y2OVQ2LXFyUWp2eFhESEIwS0pSbnM1LVAzS3ZVZzJpYU9jS21qVmlNbTJKbDkwbDBTSXpZWXBsTkZiZTBRbWJpS3FKXzJHTERXcUN0MGR4eklOcGVJV1JXbU5zUEoySHJyY25wTEctS29MQ2t5bC1aLWpneng4cDUxNmVS?oc=5)
+
+---
+
 ### [Erkältung, Grippe oder Corona? So unterscheiden sich die Symptome](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUTQwa1A5WlBmSjVJS1ozd1dOUEx4X1FjUzBzV2lzRzFNcFNaOVpYX1VRUHRVUmRRNHZRZXUxUnhxQ0JzRURaTzZ6dmE3bUlNWDFQTU4ydjlhdnpETHFRamZ5a0NxOGEzRV95WUE5c2FfVzY1d0ZtbHk0cmFxOThYbjFGSi0xZXdaQmNaUnMwWGg5ZnAwN2ZRMEFhQmdyN3RlVm5lWWE3dlQ0UER0NmpCd0F5M2cydkZKUk9KbnlLekl0X3dPUzhFSVJlOA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Erkältung</span>
@@ -104,6 +124,16 @@ Quelle: [Joyn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPakNsejhJQVpS
 
 ---
 
+### [Methylphenidat & Co.: ADHS-Medikamente in der Schwangerschaft sicher - Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0dVVHdnYldxd1o3ejNta1hXUU1sODBoYUJBa1kwQVdSYUZURmRjUG5MNkNyZ3FZYTFKZ2Q3Z3F4SHhFXzRzZHFLTHYxalVXYWM0OGV5ckxHQjlia1NiUGRHNHNHZV9pS1N6WDNzeW9UUmIzak1mdm8wYnFpTzR6b0pka0llT0lOb0kxeUFuY21wSmVkeUNwRA?oc=5)
+
+---
+
 ### [Grippe, Erkältung oder Corona: Die Unterschiede](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGtMU29wa2VyU2g5RVg1ODJpdzdudVItZU1vNkp2Z3hSQTJ5eHBDQ0ZydV8wTmJqOGtXS0FLaVgyaFpFay1MRlhFUE9mY0tNZ29LSUhQaGdZNVJ3RHJvZ1VPVkdodFBJaVM1eXh6NnJJNVNTbnoyT1ctMmNDaFdybTdKbm1CX002RE9xNDA3VERBWGh2Ymc4?oc=5)
 
 2026-12-21 <span class="news-indication-tag">Erkältung</span>
@@ -111,6 +141,26 @@ Quelle: [Joyn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPakNsejhJQVpS
 <span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
 
 Quelle: [GMX](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGtMU29wa2VyU2g5RVg1ODJpdzdudVItZU1vNkp2Z3hSQTJ5eHBDQ0ZydV8wTmJqOGtXS0FLaVgyaFpFay1MRlhFUE9mY0tNZ29LSUhQaGdZNVJ3RHJvZ1VPVkdodFBJaVM1eXh6NnJJNVNTbnoyT1ctMmNDaFdybTdKbm1CX002RE9xNDA3VERBWGh2Ymc4?oc=5) · [Joyn](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdEtRZ1BTalotUzNqWkpoUnNZczI4YXhPaTNmTUsyT1pqSURmVElQN0RXNDdGNVRKNl9oeUh3MUdVdHoyTEdDbHBrRjRUX0ZFQ1cwc2xZRnZkZFVKc1lMQlNjVUZReXBrM0pWQ3dYS1hEMlJyVEViLTQ1RzQ1MGI0RDMtNml4WEFzdzdXUTRldlYyekJVVmpFQ1RZdG1fdDVMY1JYbw?oc=5)
+
+---
+
+### [Ins Gymi mit ADHS](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QajllN200WVRsbXFtd25iLU1hQkVGeXp4dGY2c3dMNHBKWm85Mzh4VXp4eFdHLWNwal9ma0FmZGZaeVhqd0RJUjM5V2dmQ2dKbWdMS09lb1N2cjlGZm5CdU1R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [Aarau24](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QajllN200WVRsbXFtd25iLU1hQkVGeXp4dGY2c3dMNHBKWm85Mzh4VXp4eFdHLWNwal9ma0FmZGZaeVhqd0RJUjM5V2dmQ2dKbWdMS09lb1N2cjlGZm5CdU1R?oc=5)
+
+---
+
+### [Haßfurt: Mit Oxycodon gegen ADHS – 19-Jähriger am Amtsgericht verurteilt](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkNoS1dxODZIZWxYeEx0bDV4REhQRVRzdWVnRnZkYjNvbWdIOXV6X25lRGd3elJNSThuOG1PV0V4a05RR2F0b1pTWkFnVVEtZjJLb3ZKLVNOanNjRlZjbFJEZkw5bkRrS21UTVVzekMtYkkzWlNpRFRsVDFZYk9WWWh1NWlrVzVPZ0NoeWNzLUp4TEJtdTVUMGpKR250dTdPVXN4WHZ6SnR6OTg5YUptZmkzUERxUzFDWWlaQXJ2em9LMThLMFFDcW1B?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [Main-Post](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkNoS1dxODZIZWxYeEx0bDV4REhQRVRzdWVnRnZkYjNvbWdIOXV6X25lRGd3elJNSThuOG1PV0V4a05RR2F0b1pTWkFnVVEtZjJLb3ZKLVNOanNjRlZjbFJEZkw5bkRrS21UTVVzekMtYkkzWlNpRFRsVDFZYk9WWWh1NWlrVzVPZ0NoeWNzLUp4TEJtdTVUMGpKR250dTdPVXN4WHZ6SnR6OTg5YUptZmkzUERxUzFDWWlaQXJ2em9LMThLMFFDcW1B?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Quelle: [noz.de](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGo4Z0UweU
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
 
 Quelle: [Blick](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDFGeWVsVEJsVW5GQ3A4SmREUGFEamkxOWxWNG5NdF9hc2E2Mm94bFRyNDdGQkFONF92dDJZekNoRGZKSWlPejJFVTFLb1p3U1d2SEpHYXBleUdJRHlaZ2RkeEJfSmF5RWZlWWhQVUN0ZmRMRDg3RzVnTzlNZzd5al9zYUcxR1lQWVBwV1ZDMkdfS3g3RzhwOWZtUWhmdFl2?oc=5)
-
----
-
-### [Extrazeit und Pausen bringen ADHS-Betroffenen nichts](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaEdoNlI3QzR2M3Z0SHoweUtoTmhOSjMwZFFxOVR4Nzdsem5JUkFDM1paNXctNExhd21NUnVXamt4Tk5nbW9qNlEzY0xqUER0eXNlMXlFT3Q0U2tEaHNBaURKaTA4S2dRTlF4aXQ1bWE3dm42bjdoeld2NmViM3FhVGt0YzBwTzFtazBjTUk4Q1hKX1lLSmJMUWhaX1A?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
-
-Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaEdoNlI3QzR2M3Z0SHoweUtoTmhOSjMwZFFxOVR4Nzdsem5JUkFDM1paNXctNExhd21NUnVXamt4Tk5nbW9qNlEzY0xqUER0eXNlMXlFT3Q0U2tEaHNBaURKaTA4S2dRTlF4aXQ1bWE3dm42bjdoeld2NmViM3FhVGt0YzBwTzFtazBjTUk4Q1hKX1lLSmJMUWhaX1A?oc=5)
-
----
-
-### [ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
-
-Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
-
----
-
-### [Reizüberflutung: So erging es Marco mit ADHS im "Forsthaus"](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
-
-Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5)
-
----
-
-### [Husten nach Erkältung? Arzt warnt vor „kalter“ Lungenentzündung - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMizAFBVV95cUxOekVvNXczQ2hRQU5OSG9rNnI0N0NyUnAwbDE5dmdtTmVMbHp1aTV4cWJEdF9idUVKa2xLVXhocHJhdzJ0SzhuYTNzWS1oMzhyTzRrLU84dUp1Y2lIVDlqREpBdklLVU04aHM0Y1FYVE50NV9aZlBKeGhPRVMxazg0TlJiMkFMX0NGUGl2Y0RxMGFDY2k0X1F3ZFQyaFptdjBrQUtwdVptSGlTSnlBOVdMdUVpSmZScXI4MTBmNnFkNFpUVUZyQTV1bHdrZWc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Erkältung</span>
-
-<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
-
-Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMizAFBVV95cUxOekVvNXczQ2hRQU5OSG9rNnI0N0NyUnAwbDE5dmdtTmVMbHp1aTV4cWJEdF9idUVKa2xLVXhocHJhdzJ0SzhuYTNzWS1oMzhyTzRrLU84dUp1Y2lIVDlqREpBdklLVU04aHM0Y1FYVE50NV9aZlBKeGhPRVMxazg0TlJiMkFMX0NGUGl2Y0RxMGFDY2k0X1F3ZFQyaFptdjBrQUtwdVptSGlTSnlBOVdMdUVpSmZScXI4MTBmNnFkNFpUVUZyQTV1bHdrZWc?oc=5)
-
----
-
-### [Holunder bei Erkältung: Wie gut das alte Hausmittel wirkt - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Erkältung</span>
-
-<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
-
-Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5)
 
 ---
 

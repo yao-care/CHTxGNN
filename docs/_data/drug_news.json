@@ -59,17 +59,17 @@
     {
       "url": "/news/acitretinum/",
       "title": "Nachrichten zu Acitretinum",
-      "count": 13
+      "count": 14
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 7
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
       "count": 7
-    },
-    {
-      "url": "/news/acne/",
-      "title": "Nachrichten zu Akne (acne)",
-      "count": 6
     }
   ],
   "/drugs/adalimumabum/": [
@@ -88,12 +88,12 @@
     {
       "url": "/news/adapalenum/",
       "title": "Nachrichten zu Adapalenum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/agomelatinum/": [
@@ -278,12 +278,12 @@
     {
       "url": "/news/baclofenum/",
       "title": "Nachrichten zu Baclofenum",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     }
   ],
   "/drugs/bendamustinum/": [
@@ -539,12 +539,17 @@
     {
       "url": "/news/camphor/",
       "title": "Nachrichten zu Camphor",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 6
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Nachrichten zu Raynaud-Syndrom (raynaud disease)",
+      "count": 1
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -650,12 +655,12 @@
     {
       "url": "/news/clindamycinum/",
       "title": "Nachrichten zu Clindamycinum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/clobazamum/": [
@@ -715,24 +720,24 @@
     {
       "url": "/news/clotrimazolum/",
       "title": "Nachrichten zu Clotrimazolum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/clozapinum/": [
     {
       "url": "/news/clozapinum/",
       "title": "Nachrichten zu Clozapinum",
-      "count": 32
+      "count": 37
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -846,6 +851,18 @@
       "count": 1
     }
   ],
+  "/drugs/degarelixum/": [
+    {
+      "url": "/news/degarelixum/",
+      "title": "Nachrichten zu Degarelixum",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Nachrichten zu Kälteurtikaria (cold urticaria)",
+      "count": 1
+    }
+  ],
   "/drugs/denosumabum/": [
     {
       "url": "/news/denosumabum/",
@@ -927,12 +944,12 @@
     {
       "url": "/news/diazepamum/",
       "title": "Nachrichten zu Diazepamum",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/insomnia/",
@@ -952,11 +969,23 @@
       "count": 13
     }
   ],
+  "/drugs/dimenhydrinatum/": [
+    {
+      "url": "/news/dimenhydrinatum/",
+      "title": "Nachrichten zu Dimenhydrinatum",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Nachrichten zu Kälteurtikaria (cold urticaria)",
+      "count": 1
+    }
+  ],
   "/drugs/dobutaminum/": [
     {
       "url": "/news/dobutaminum/",
       "title": "Nachrichten zu Dobutaminum",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
@@ -967,6 +996,11 @@
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 6
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Nachrichten zu Raynaud-Syndrom (raynaud disease)",
+      "count": 1
     }
   ],
   "/drugs/docetaxelum/": [
@@ -1046,7 +1080,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/common-cold/",
@@ -1201,12 +1235,12 @@
     {
       "url": "/news/erythromycinum/",
       "title": "Nachrichten zu Erythromycinum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/esketaminum/": [
@@ -1517,6 +1551,11 @@
     {
       "url": "/news/granisetronum/",
       "title": "Nachrichten zu Granisetronum",
+      "count": 2
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Nachrichten zu Kälteurtikaria (cold urticaria)",
       "count": 1
     },
     {
@@ -1529,12 +1568,12 @@
     {
       "url": "/news/guanfacinum/",
       "title": "Nachrichten zu Guanfacinum",
-      "count": 38
+      "count": 43
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1626,12 +1665,12 @@
     {
       "url": "/news/indacaterolum/",
       "title": "Nachrichten zu Indacaterolum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/indometacinum/": [
@@ -1703,24 +1742,24 @@
     {
       "url": "/news/isotretinoinum/",
       "title": "Nachrichten zu Isotretinoinum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/ketoconazolum/": [
     {
       "url": "/news/ketoconazolum/",
       "title": "Nachrichten zu Ketoconazolum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/lacosamidum/": [
@@ -1833,12 +1872,12 @@
     {
       "url": "/news/levonorgestrelum/",
       "title": "Nachrichten zu Levonorgestrelum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/lifitegrastum/": [
@@ -1900,12 +1939,12 @@
     {
       "url": "/news/mebendazolum/",
       "title": "Nachrichten zu Mebendazolum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/memantinum/": [
@@ -1970,19 +2009,19 @@
     {
       "url": "/news/methioninum/",
       "title": "Nachrichten zu Methioninum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/methocarbamolum/": [
     {
       "url": "/news/methocarbamolum/",
       "title": "Nachrichten zu Methocarbamolum",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1992,7 +2031,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/methotrexatum/": [
@@ -2079,12 +2118,12 @@
     {
       "url": "/news/minocyclinum/",
       "title": "Nachrichten zu Minocyclinum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/minoxidilum/": [
@@ -2267,12 +2306,12 @@
     {
       "url": "/news/nortriptylinum/",
       "title": "Nachrichten zu Nortriptylinum",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     }
   ],
   "/drugs/ofatumumabum/": [
@@ -2525,12 +2564,12 @@
     {
       "url": "/news/pitolisantum/",
       "title": "Nachrichten zu Pitolisantum",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/insomnia/",
@@ -2559,12 +2598,12 @@
     {
       "url": "/news/pramipexolum/",
       "title": "Nachrichten zu Pramipexolum",
-      "count": 38
+      "count": 43
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/schizophrenia/",
@@ -2731,12 +2770,12 @@
     {
       "url": "/news/regadenosonum/",
       "title": "Nachrichten zu Regadenosonum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/regorafenibum/": [
@@ -2859,12 +2898,12 @@
     {
       "url": "/news/risdiplamum/",
       "title": "Nachrichten zu Risdiplamum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/rivaroxabanum/": [
@@ -2905,12 +2944,12 @@
     {
       "url": "/news/ropinirolum/",
       "title": "Nachrichten zu Ropinirolum",
-      "count": 38
+      "count": 43
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/schizophrenia/",
@@ -2946,12 +2985,12 @@
     {
       "url": "/news/rotigotinum/",
       "title": "Nachrichten zu Rotigotinum",
-      "count": 38
+      "count": 43
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/schizophrenia/",
@@ -2992,7 +3031,7 @@
     {
       "url": "/news/salbutamolum/",
       "title": "Nachrichten zu Salbutamolum",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/common-cold/",
@@ -3002,7 +3041,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/selpercatinibum/": [
@@ -3130,12 +3169,12 @@
     {
       "url": "/news/solriamfetolum/",
       "title": "Nachrichten zu Solriamfetolum",
-      "count": 33
+      "count": 38
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -3188,7 +3227,7 @@
     {
       "url": "/news/sulthiame/",
       "title": "Nachrichten zu Sulthiame",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -3196,13 +3235,13 @@
       "count": 4
     },
     {
-      "url": "/news/autonomic-nervous-system-disease/",
-      "title": "Nachrichten zu Dysautonomie (autonomic nervous system disease)",
-      "count": 1
-    },
-    {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
+      "count": 2
+    },
+    {
+      "url": "/news/autonomic-nervous-system-disease/",
+      "title": "Nachrichten zu Dysautonomie (autonomic nervous system disease)",
       "count": 1
     }
   ],
@@ -3343,7 +3382,7 @@
     {
       "url": "/news/terazosinum/",
       "title": "Nachrichten zu Terazosinum",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
@@ -3354,18 +3393,23 @@
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 6
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Nachrichten zu Raynaud-Syndrom (raynaud disease)",
+      "count": 1
     }
   ],
   "/drugs/tetracyclinum/": [
     {
       "url": "/news/tetracyclinum/",
       "title": "Nachrichten zu Tetracyclinum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/tezacaftor/": [
@@ -3573,12 +3617,12 @@
     {
       "url": "/news/trifarotenum/",
       "title": "Nachrichten zu Trifarotenum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/tropicamidum/": [
@@ -3648,7 +3692,7 @@
     {
       "url": "/news/urofollitropinum/",
       "title": "Nachrichten zu Urofollitropinum",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -3664,6 +3708,11 @@
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Nachrichten zu POTS (postural orthostatic tachycardia syndrome)",
       "count": 2
+    },
+    {
+      "url": "/news/raynaud-disease/",
+      "title": "Nachrichten zu Raynaud-Syndrom (raynaud disease)",
+      "count": 1
     }
   ],
   "/drugs/ustekinumabum/": [
