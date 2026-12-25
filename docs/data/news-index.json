@@ -1,7 +1,482 @@
 {
-  "generated": "2026-12-25T18:05:32.837280+00:00",
-  "count": 517,
+  "generated": "2026-12-25T23:14:34.713941+00:00",
+  "count": 521,
   "news": [
+    {
+      "id": "6adb8602df1d",
+      "title": "Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“",
+      "published": "2026-12-25T07:53:00+00:00",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e2f35edb5c7",
+      "title": "Mehr ADHS-Medikamente für Erwachsene - besonders bei Frauen",
+      "published": "2026-12-25T02:40:00+00:00",
+      "sources": [
+        {
+          "name": "EU-Schwerbehinderung",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUZyWjVFRllmb2pDTXhFUWpsRlpRN3g2dlh6TVVRNUxkWkV3VTJSemExNlQyX0Y5el9TNGFxakNhYWpVWlVsMG5QSlE4ZG1XLWlCNHdGd29YXzlObnVyOXpyeF9mZU5PVUlKaVlFN3REcmRGR1p1ZmNoRmZ6Ui1qd2hrQTg2bVZLT0Q0R25uSlB2d0xBNzc1aEdERXNGZUwtazlvaU9xVFA2NTRtalFRRlZ4UzRjMlR6QUNv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b722745320e",
+      "title": "Warum Menschen mit ADHS anders lieben",
+      "published": "2026-12-23T15:06:00+00:00",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVJtSkcyVndMWThoSXZOMEtkblNObFVvcGZ0ODhPRlVRekRDMWVZUVBIWk11VFhxM0ZoNW9WOFNpcmt4aVI0c1cyRDBNckdzZE1CWHZ3blAxOGlFdXBQd1RBby1yaXo5aFEwV0VVeXhWUmhFVExHcy1jSllVbG8wTXVVSW1pMU4zUlhCLWtGVWN0RHZOazZENXp2RFVkYmZZN1NmS1NWQlBRb29EOFhkNllfOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "745c13375381",
+      "title": "ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber",
+      "published": "2026-12-22T19:04:00+00:00",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "badcb70e64af",
+      "title": "Wohnen wie Paris Hilton: Wie richtet man das Zuhause ADHS‑freundlich ein? - Der Standard",
+      "published": "2026-12-22T18:48:00+00:00",
+      "sources": [
+        {
+          "name": "Der Standard",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWs2dHAzWENtLUZ4RXZzMUc2U0pmT0ZWeEYyYTZJRXNrY1ZxbGs4OUt2bmhXeWE4ZEktb2E0eV9KR3Z1NElZNUR4WEE3OE1PbGlySEtxQ05zazV6QUJjbGJoNFBsS1dzSHRhaTBkb2dDcnU3VEJlZVlxZ19LQXJyNDNHQ3NvSE91aTJFa1BLQ0NvZ05tT3RFZ0lXeXhYd3ZpbjBtZngwMk5HbG4yV2lkc2JXM0lmeG5QZlNUZEJCN29yQ3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "878c96e138f2",
+      "title": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027!",
+      "published": "2026-12-21T18:13:23+00:00",
+      "sources": [
+        {
+          "name": "soundchecker.koeln",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGZGQ3hrMi10c0xVb0pHVVdIb3lMQU5mLWhrZ3diQzRaN3BLMGdqRml6YUdabkxLMVl0alJ3dnVNQV91aU5XZV9jYmhjdmY2ejR4Z3owV3ZUdWRiNVZYWFQ1WnIzQUMyNzVmb2xVUTc1dm43NVdUUE1vNjdsUVVGaHJ5Z0t0QzZ3WUFNMW92MDhTSlJQaGRiZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Akne",
+          "related_drugs": [
+            {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
+              "slug": "clotrimazolum",
+              "name": "Clotrimazolum",
+              "url": "/drugs/clotrimazolum/"
+            },
+            {
+              "slug": "ketoconazolum",
+              "name": "Ketoconazolum",
+              "url": "/drugs/ketoconazolum/"
+            },
+            {
+              "slug": "levonorgestrelum",
+              "name": "Levonorgestrelum",
+              "url": "/drugs/levonorgestrelum/"
+            },
+            {
+              "slug": "mebendazolum",
+              "name": "Mebendazolum",
+              "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "51a84c584a3e",
       "title": "Leben mit Demenz – Wenn Erinnerungen verblassen",
@@ -328,76 +803,6 @@
       ]
     },
     {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a81fdfc4c50d",
       "title": "Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.",
       "published": "2026-12-25T02:16:35+00:00",
@@ -518,76 +923,6 @@
       ]
     },
     {
-      "id": "745c13375381",
-      "title": "ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber",
-      "published": "2026-12-22T19:04:00+00:00",
-      "sources": [
-        {
-          "name": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b7c9045cfb1d",
       "title": "Wohnen wie Paris Hilton: Wie richtet man das Zuhause ADHS‑freundlich ein?",
       "published": "2026-12-22T18:48:00+00:00",
@@ -652,61 +987,6 @@
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "878c96e138f2",
-      "title": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027!",
-      "published": "2026-12-21T18:13:23+00:00",
-      "sources": [
-        {
-          "name": "soundchecker.koeln",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGZGQ3hrMi10c0xVb0pHVVdIb3lMQU5mLWhrZ3diQzRaN3BLMGdqRml6YUdabkxLMVl0alJ3dnVNQV91aU5XZV9jYmhjdmY2ejR4Z3owV3ZUdWRiNVZYWFQ1WnIzQUMyNzVmb2xVUTc1dm43NVdUUE1vNjdsUVVGaHJ5Z0t0QzZ3WUFNMW92MDhTSlJQaGRiZg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Akne",
-          "related_drugs": [
-            {
-              "slug": "acitretinum",
-              "name": "Acitretinum",
-              "url": "/drugs/acitretinum/"
-            },
-            {
-              "slug": "clotrimazolum",
-              "name": "Clotrimazolum",
-              "url": "/drugs/clotrimazolum/"
-            },
-            {
-              "slug": "ketoconazolum",
-              "name": "Ketoconazolum",
-              "url": "/drugs/ketoconazolum/"
-            },
-            {
-              "slug": "levonorgestrelum",
-              "name": "Levonorgestrelum",
-              "url": "/drugs/levonorgestrelum/"
-            },
-            {
-              "slug": "mebendazolum",
-              "name": "Mebendazolum",
-              "url": "/drugs/mebendazolum/"
-            },
-            {
-              "slug": "methioninum",
-              "name": "Methioninum",
-              "url": "/drugs/methioninum/"
-            },
-            {
-              "slug": "risdiplamum",
-              "name": "Risdiplamum",
-              "url": "/drugs/risdiplamum/"
             }
           ]
         }

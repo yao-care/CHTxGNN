@@ -1,8 +1,778 @@
 {
-  "last_updated": "2026-12-25T18:05:32.564481+00:00",
-  "total_count": 517,
-  "matched_count": 517,
+  "last_updated": "2026-12-25T23:14:34.611089+00:00",
+  "total_count": 570,
+  "matched_count": 521,
   "news": [
+    {
+      "id": "c4cd2b4a5530",
+      "title": "Allergien: Vorsicht bei unbewiesenen Methoden - PTA IN LOVE",
+      "published": "2026-12-25T12:04:39+00:00",
+      "summary": "Allergien: Vorsicht bei unbewiesenen Methoden&nbsp;&nbsp;PTA IN LOVE",
+      "sources": [
+        {
+          "name": "PTA IN LOVE",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGeFpmMElSVlMzN2R4Mm9QaE5FWmIxbG4wWkxhdDlTM0FxUTZwVGc4Z1NpZy10cXFOTTFlUFJjcWFlNDZWOURjY3F0TG03N1dMOGtKRjVoajFVcUFIOWFwSmw1YXpEd0thSTFXVzVqS2U3Sm9MX1hFWnFKMDE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6adb8602df1d",
+      "title": "Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“",
+      "published": "2026-12-25T07:53:00+00:00",
+      "summary": "Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“&nbsp;&nbsp;STERN.de",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS"
+        }
+      ]
+    },
+    {
+      "id": "55d77f360260",
+      "title": "Schulung zu den neuen Vorschriften im Vergabeverfahren für Arzneimittel und medizinische Produkte.",
+      "published": "2026-12-25T07:52:24+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcGVfb1VWVkFVV3JnLWt4eERkNmVXX2otZER1MmxZVjRsd0xzNGVTZDNuU0h2TUpac3NSZVNQMVZBZTBhcUV4S05rTk5sd2I4YTNzWWxmZmloZG5QUGg0bUNZQXRIOVl4RUNUTzV2dGR3U3Y5MWFRT1o0VDRGcEtKNlBGYzFlcjg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e6e9402456ca",
+      "title": "Medroxyprogesteronacetat: Bundesgesundheitsministerium stellt Versorgungsmangel bei Krebsmedikamenten fest - Das Verbraucherschutzforum",
+      "published": "2026-12-25T05:55:27+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Das Verbraucherschutzforum",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX3JRN3NNX1pscnk0aWdzcnlWOTFUQ0hkZDFpelhNZW9kRzkzUktaYmIwN2c2b2F2dEM5NXhBLVNfdVN4ZmJxVkd3dldldV9QN29CTlFybUlmeS1zdE9nV1BORkd3ZU5lSVEzZTlWM0I3SFFSWXNWWVRxVXZrRXBnV3k5em5aUndoS2VhMlZlSnF1aEdDVWxZLVNfeWt1V0RzNEQ5R2JaS2dwSVRtdVZFR2EweEhwVk9PZ2lBTzV3T00zWnV1TTJaSEFfSllXQ1NRTkw2Zk1IUVo2d2FvelZFc2dnWlJWWFhpZS1lYjBxMk8weW1s?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "618b6961c8c8",
+      "title": "Darum können Patienten nun bei der Sparkasse Gelsenkirchen ihre Rezepte einlösen",
+      "published": "2026-12-25T05:04:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "WAZ",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNmF6ZTJPVmdXZDMxS1hDN25ZMnJvMWhUOTJYX0FHNmtzd0tJXzZIdjlYaC1QV01WVm1IX013LWFWc1l4c2xILXQ4MlJzYkhzOC1SS3dpMFJGRndmNmQ3N092NVgyUTdhVk9KTUdMczBIZU8wRlFNZjgzdDNtbDNQYW01RzRockV3SF9zcFlNS1NTVFpPRUY2ejBtTkIwUEZfTnczVkJjeEIzREhjVXhKa2dLMGMyTVoxbE1OMlZMUjU4UncwTGtsUGtvUmZMR0FpQjlIWmszdXY5bTZiNEE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d2f831fb6eef",
+      "title": "Acnes erweitert sein Hautpflegeangebot, um spezifischen individuellen Bedürfnissen gerecht zu werden.",
+      "published": "2026-12-25T03:48:44+00:00",
+      "summary": "Acnes erweitert sein Hautpflegeangebot, um spezifischen individuellen Bedürfnissen gerecht zu werden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcVhHNVVlUWd4aWxYZU9pb0NXdzR3ejd1YzU5Q3R0ZnZ5RHM1Zk5GQm1peWszYXlYaWsyRWV5T1dxenMtcWU2a2JnMU9oOE1HVmxMV3ZGaFV2MVNKREJueUZDSXVRR1p6VXFZS0pYbkdMQ1RxUm5vMnRJMWRFRjYwNEpwcm05ZE5uU2FQeHdCUnExRVNINXc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2e2f35edb5c7",
+      "title": "Mehr ADHS-Medikamente für Erwachsene - besonders bei Frauen",
+      "published": "2026-12-25T02:40:00+00:00",
+      "summary": "Mehr ADHS-Medikamente für Erwachsene - besonders bei Frauen&nbsp;&nbsp;EU-Schwerbehinderung",
+      "sources": [
+        {
+          "name": "EU-Schwerbehinderung",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUZyWjVFRllmb2pDTXhFUWpsRlpRN3g2dlh6TVVRNUxkWkV3VTJSemExNlQyX0Y5el9TNGFxakNhYWpVWlVsMG5QSlE4ZG1XLWlCNHdGd29YXzlObnVyOXpyeF9mZU5PVUlKaVlFN3REcmRGR1p1ZmNoRmZ6Ui1qd2hrQTg2bVZLT0Q0R25uSlB2d0xBNzc1aEdERXNGZUwtazlvaU9xVFA2NTRtalFRRlZ4UzRjMlR6QUNv?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS"
+        }
+      ]
+    },
+    {
+      "id": "854519283518",
+      "title": "Der Schauspieler Bruce Willis verliert nach und nach seine Fähigkeit zu sprechen.",
+      "published": "2026-12-25T02:12:58+00:00",
+      "summary": "Der Schauspieler Bruce Willis verliert nach und nach seine Fähigkeit zu sprechen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ubHMxV3R6Z0VnWHRXU01sbGRWMXlMTnV6YlpTeFJoSkI3dzM2X29sOVNDbzhPMEtZRWIwMEJXMHJ0Ujc4VnRKVVFFcDU0aVF2M3VhQWN6VmF6aldXQUU3TURsS2M4VTVOczl6WEtQMW0ycTZy?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "31e732e8577d",
+      "title": "Ab 40: Japanerinnen schwören auf diese Pflegeprodukte für schöne Haut – ich habe sie ausprobiert",
+      "published": "2026-12-24T15:55:00+00:00",
+      "summary": "Ab 40: Japanerinnen schwören auf diese Pflegeprodukte für schöne Haut – ich habe sie ausprobiert&nbsp;&nbsp;CHIP",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPejlibDJwNlZJQlYwMTFJV2R0aUJtd2huaGstTTM0aklJZ1FZeHZzakhCMlAtTU1rd2J5UmNEcFpGRU9PVy1UY3lwVWJPN3FiamNoVVg4UUc0QTczdFRtNlVnMWFOQlJuM2JPZmVSOXhFNlU0UkFkQ2NLVUwwNUlUdU9JTG92MHJXSzhldExfamNzWERpd1JaalJQWlNRNXl5bXMyMXB1Ym9BTklRUVNUdEdWSkhrWV9MT3FsdTdtT1RwTEg1MnpxUEdtVmQzYWFENFl1cXlQSjVCU2JjeksyUV8wZzJEMHY2QWpOQUJHUzFrTUFsWWJ3M0Q4eGJTSWUzWG1wWUhhU0JoR2VvV0ZZ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7b131e300ece",
+      "title": "Die Kontrolle über den Arzneimittelmarkt muss verschärft und gefälschte Produkte verhindert werden.",
+      "published": "2026-12-24T11:47:39+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVJtaHdJLUtCUFFnaWZ2Mk11TEZoM0hybWZPYkl5N3BXZlRCc2dCTEZPQWllcURZOXZ0SDBtS1ZIMW1zcDNxd2FnM1FyMThjRVdQMlJaRkM3T1BBR2xpdFpNNzBRWVgzRzY1bVdORUoxbzNDdlM4amhYSFpLWnFDMkJvd0M?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "01c85fcfb3ef",
+      "title": "Nach Novo Nordisk & Eli Lilly: Diese 5 Pharma- und Biotech-Trends dominieren das Börsenjahr 2027",
+      "published": "2026-12-24T07:58:32+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zdUZVRG85a2JyVTBQajBBVzk4MHREOEl2NkJYRUJUZlN6MHlDN1VIRXMySDFFVXZkVEg0MFBfQVJTMmQ3amFFNnJOOVZQTkl5bUtQbS1jbUhhYVdNclN5MTU5eThqdjR0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d7c8cca8bde0",
+      "title": "Vitamin D: Warum niedrige Blutwerte im Winter anders zu bewerten sind",
+      "published": "2026-12-24T05:15:08+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVJUM3JCTFVUSWhFemZNOHJGcTl0TlpVRW9zejFQVkpFcV93RFRhYnZSQmN0TGVMNHhvd3pEQjFmUnFXMTdvc1hnblprTFdaRGFaaWhkZTZfd2tQdk1QNklNWTlKSW8tTUF0VEhnRkdYemlvanp4a2ZFY19wV2w4VFpYT2dNYldzeVZEV1YwZy1RemtCbnNxNzU3eW1HN0t2LVg1dTlGYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dadbecdef9db",
+      "title": "Gesundheitsministerium und Arzneimittelbehörde verurteilen den Angriff des saudischen Feindes auf drei pharmazeutische Fabriken in Sanaa - وكالة سبأ",
+      "published": "2026-12-23T19:08:28+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "وكالة سبأ",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4S19lSklhOUllckNYdnRoVWIwaGViZjZaVWF6MnFVTm0tcHZHQUo4ekxxREoyakVua0haRGxkTDZ1R2locTRSdFV0R09MMHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3f7c947d4655",
+      "title": "Oldenburg: Extrem erniedrigende Taten – Vergewaltiger zu 13 Jahren Haft verurteilt",
+      "published": "2026-12-23T15:43:00+00:00",
+      "summary": "Oldenburg: Extrem erniedrigende Taten – Vergewaltiger zu 13 Jahren Haft verurteilt&nbsp;&nbsp;Spiegel",
+      "sources": [
+        {
+          "name": "Spiegel",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNFZKb3JpY1RwWVMtM3BiYk9NMjk0aHRHcmxlVURSbkszMmx4VkFLMVJuU0hacUx1eVdkSkdtOGtqRHM0WkwyTnVpaF9vYWt5d1VnV09xNFdUNU1KQi1uNnk0V3pIaGxNUHBlQ3lOWHJUdTV2WlhzWk1iVlFmWnVjSkJMMGE5SHI0V25YclJabDhSM1hzYy15bEhqeE1MZE9qNU45b3BuZDRJZFZfclhjNVNld1gtU1Z4dkhPSmUtcXpqemFmRUFzOFNoNkVZWXFSVEg0UGpDWWlJckVxbFEwSk9XY24xQlFnb0dheVhR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2b722745320e",
+      "title": "Warum Menschen mit ADHS anders lieben",
+      "published": "2026-12-23T15:06:00+00:00",
+      "summary": "Warum Menschen mit ADHS anders lieben&nbsp;&nbsp;STERN.de",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVJtSkcyVndMWThoSXZOMEtkblNObFVvcGZ0ODhPRlVRekRDMWVZUVBIWk11VFhxM0ZoNW9WOFNpcmt4aVI0c1cyRDBNckdzZE1CWHZ3blAxOGlFdXBQd1RBby1yaXo5aFEwV0VVeXhWUmhFVExHcy1jSllVbG8wTXVVSW1pMU4zUlhCLWtGVWN0RHZOazZENXp2RFVkYmZZN1NmS1NWQlBRb29EOFhkNllfOA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS"
+        }
+      ]
+    },
+    {
+      "id": "c0eacb2a8f57",
+      "title": "Pankreaskrebs: Wie ein neues Medikament die Lebenszeit verlängern könnte",
+      "published": "2026-12-23T11:34:56+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "T-Online",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkFrSXY5a3NxTVNsWG5hUld6VGhBUmY4azA4SG9FYWE3UlJvUHZENllRc09xTHJLTWo3MTd4M2Q1dFkyQUNYeEFUWk9aaHBFMFh5clRJZ0tGZkxGVk1TVGlTVnYya0hqOEF4eWU4M3BYb01VcTVQSG11dEZHc2lKU0tUMjV3LThEdXphbzZ2Vk5PY1FkNHF0ZmZHblMwVnkxNGlDWjU1T1ZxOUMzUWtQUHBaeUZGUUw2X0paQzkxRmNkalBNYmlr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0bd32bdfd233",
+      "title": "Hybride Angriffe: CDU-Politiker Streeck rät jedem Haushalt zu Medikamentenvorrat - Apotheken Umschau",
+      "published": "2026-12-23T10:10:28+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Apotheken Umschau",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeE5QRVBlaWJXWGRYb1kwZGRwTi11Z2FmOFdpODZ6RExjZGdDWkVZQ0FNSjlFbWVSVk5SQ05PcGlVd3JXZHk2UTRmSEhDNmxlaFFPaTh5aWNfVnIzbHFyRlB6OEU0NHIxUm56SllmYUEzSWc4Y3Boc21ZaUxLcnJ1RUNmaFNtZWFXc2hMWTBjd3B6eWNRWGd1ZnZ0X3V6TmYyMFlSTS1xRW43cjA5cU43TUJVd3V4TzBsN1R4OHBkdUJRdDRrVVlCU0dMNA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "533003f38894",
+      "title": "Über die Feiertage: Notdienst-Apotheken sichern die Arzneimittelversorgung - Wuppertaler Rundschau",
+      "published": "2026-12-23T09:30:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Wuppertaler Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT3ZNcFFDNlZwMC03SWNLT1JobEJ2SWdWYlhjV0RLMi1WZ2NNT1pxYnhINW12T1ZwWUJOcmhVTkswUWJ5MXNDXzV3d0xJUGVJUEFUZUw3ZmNqbmFGSTRYUHI0ZmptVEpFdG9kcjlZLVItZ2pGazBjUW93QVoyVmdBUTVTTkU3bmhlbEZmdkNFclhMNmRNenlVSTF0ZEM5Y1lGNnRQYXd4a09RaFVhbTI3a3ZB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ac7099a82e1e",
+      "title": "Weihnachten & Silvester: Gerlach informiert über den Apothekennotdienst - Pharmazeutische Zeitung",
+      "published": "2026-12-23T09:25:12+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUkzVkVuUUpsSWh6YjBWOU5EbTRwWUxsd3hoVWV5ZHV1MkMzMTM1emNPUDZudlphbzdjMS1jTG1scHpCaC1VaW16NzhnaDFpbm5UanVQYTRZdU5abHRGNlFCRm1fRGphZFJpblFBTWxzWmxlanJxQ0hFVm9nWUZnOHR1Q19SeDBrNUxXMEV0NGlSNGRYLWFJQUhn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f101787024f1",
+      "title": "Neue Corona-Variante Perijove: Was über Verbreitung und Risiko bekannt ist",
+      "published": "2026-12-23T09:10:24+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSUlMX2FteTY1djA4Nk1QTjlWRWZNZ3Q3U3ZhWUVSU2RfdjhrcU81Q2ZLOFZmbldERTl5V0ZpN2xCN05DNlRTM0dVbF90VjRBWXlhbEY2cDg0QzZndHp0ZzFMV0xVQ1lMS1d2enZqaXFKcGl4aTVfMTlseThvamVRSHVDZ2dzbWRJTlJRanV6dGMzS3JkcUQteHVyRktZTlEzTUFLaDc1YjRaSWlIcGFF?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3bbce63238d3",
+      "title": "Über 474.000 Euro an Spendengeldern für zahlreiche Projekte",
+      "published": "2026-12-23T08:57:00+00:00",
+      "summary": "Über 474.000 Euro an Spendengeldern für zahlreiche Projekte&nbsp;&nbsp;Schwäbische",
+      "sources": [
+        {
+          "name": "Schwäbische",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTZESV84VTN5dTFOcmlmUmIxVW5tVVlTcjlwdXBhXzdhdWJCdzhILWhXSThlTjhKcGtwRnhoOTZPM0JkZFJsNEZUaW1iQl9FaGc5bFBGOFZIeDdaMUVKRG90N25KRm9OX0dhOUNXOHFnWjhtRThFbHIxYXZvTVA2elFTZTdFMGtmczBvMWx4RUV1a2h3djRlTFBRaUNUUS1mNGZNak1RZlZRUGlYLUcwc0xIdGk1bzdiYktHbQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1c852d275a41",
+      "title": "Kritische Infrastruktur: Streeck fordert »nationalen Resilienztag« mit Apotheken - Pharmazeutische Zeitung",
+      "published": "2026-12-23T07:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhDTVRESFo2VTBGVDMtbFR0Uy1fUDltLWZ1MFpnZ1VZWHIzRXoxMGxYMGtyWU9sWFlvTkRKVHFmVl9MbjJxbFhONHNqblFhY3hOY2NHODV5QzlTSmttYW4ycEtsNkVsaU1ocUFCd0xaY3U1Zzlma2RSSkJhTEtWMGFDajFIOEZuUmVZNDEzN3pGUm00aFhNdUJSNkZzMngzMVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8afbfa2db0cc",
+      "title": "Kurze Videos fesseln die Schüler stundenlang, warum können sie sich dann im Unterricht nicht konzentrieren?",
+      "published": "2026-12-22T23:12:40+00:00",
+      "summary": "Kurze Videos fesseln die Schüler stundenlang, warum können sie sich dann im Unterricht nicht konzentrieren?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVHpsYVV2ZXhyc2JSSXhmZ0F3dUZwMVdWekRjYUk0VDZlZnBxS1VZZlUzMzJfWVhKRWtBMmp4dEhSM2ZMSmZKYXExSGdIU3JyMXZRbHNlLU1zWjJVYXM4R0VnY21fdml1VWtYNkhZNEhRcXhyV0JTXzNzUWJVN1REc1lxRmQ2Q19jWjFaSm4zM3hDTXNyOVNQZkR2SlRGekFraG5mZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "745c13375381",
+      "title": "ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber",
+      "published": "2026-12-22T19:04:00+00:00",
+      "summary": "ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS"
+        }
+      ]
+    },
+    {
+      "id": "badcb70e64af",
+      "title": "Wohnen wie Paris Hilton: Wie richtet man das Zuhause ADHS‑freundlich ein? - Der Standard",
+      "published": "2026-12-22T18:48:00+00:00",
+      "summary": "Wohnen wie Paris Hilton: Wie richtet man das Zuhause ADHS‑freundlich ein?&nbsp;&nbsp;Der Standard",
+      "sources": [
+        {
+          "name": "Der Standard",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWs2dHAzWENtLUZ4RXZzMUc2U0pmT0ZWeEYyYTZJRXNrY1ZxbGs4OUt2bmhXeWE4ZEktb2E0eV9KR3Z1NElZNUR4WEE3OE1PbGlySEtxQ05zazV6QUJjbGJoNFBsS1dzSHRhaTBkb2dDcnU3VEJlZVlxZ19LQXJyNDNHQ3NvSE91aTJFa1BLQ0NvZ05tT3RFZ0lXeXhYd3ZpbjBtZngwMk5HbG4yV2lkc2JXM0lmeG5QZlNUZEJCN29yQ3M?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS"
+        }
+      ]
+    },
+    {
+      "id": "6d867678bada",
+      "title": "Zuzahlung für Medikamente steigt 2027: So können Patienten sparen",
+      "published": "2026-12-22T15:21:45+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "WEB.DE",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd3I1SFcyWDZpWUVJM1NrVTJuY0J1MzRxVXZtU3phOUxXNENPU0d2akJ0U1BwcTNyMjNWNjJuQTJ5WkhLRThveDVMMlNYWmU5ZUVlR0l2YjQwR0pHUk5ZN2Y1ajJ0QTRLekNmY0xxa3FIbkZXaTNGdTlPOFpEQWhKODBrMWJ6NFFUR0hTS2tjS2s?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "494762d0d69f",
+      "title": "Rückrufaktion bei Fressnapf: Vogelfutter kann allergische Reaktionen auslösen",
+      "published": "2026-12-22T13:16:41+00:00",
+      "summary": "Rückrufaktion bei Fressnapf: Vogelfutter kann allergische Reaktionen auslösen&nbsp;&nbsp;Nordbayern",
+      "sources": [
+        {
+          "name": "Nordbayern",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFBkSEViQWsya2t2Q00yWnZTYlFNRDhhbU1sTkdsNnpBd205N3lsWEtaTW5HaGU1Q3JXZDgxMDNRajBCOGNaSGJyZ01kcWFUTUk3X0JoMWFKSlZkNXE1Q2tkZ1JWcFhNN0xRc0pKME9tbUVNRUJxb1p3cUljNjFnNkpaeTRyZ2R0cWh2aTV4Nm81ZjFOZzF2VjJocGp3YW9oRnN1eG9wVUxkRjlGbnRiV3JmeVV2Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5115b50846c5",
+      "title": "Ski alpin: Leiden ihrer Mutter prägte Skistar Vonn",
+      "published": "2026-12-22T12:44:50+00:00",
+      "summary": "Ski alpin: Leiden ihrer Mutter prägte Skistar Vonn&nbsp;&nbsp;sport.ORF.at",
+      "sources": [
+        {
+          "name": "sport.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80cGl0TmswN0lzRk54SmJKZE9TRy1BWGhJcTdYOHJWT2Ryd1ZPNGpVV1JSamJONldCWVh1OHAwanlsQXUxajdzcmpNX09Ndw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "18045622f6d4",
+      "title": "Gasexplosion in Weimar: Gesuchter Notarzt tot aufgefunden - Dosya Haber",
+      "published": "2026-12-22T11:59:56+00:00",
+      "summary": "Gasexplosion in Weimar: Gesuchter Notarzt tot aufgefunden&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaERza2NkUnJ1bms2Y0RRb3hGalJPUjI1Wmp6RnpQSndDVVlhVm9fYmZPV1d3aHgzbzRHYzBFeVI5YU51MHd0UGdxWWNjSzBQLV9JZE5SZmdlR19CUUtQdGVXYVptNlJYVFZrOW5fcTEzOWFOWVN2ZWR6OWNodl9OdHRyelVUM2xka2cxa25kZ0dCQnNBellQYnB1Y0Z4Nmhz?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "83b35b99174d",
+      "title": "Kräutergarten: Brennnessel im TV Programm: 25.12. - 08:55 - BonGusto",
+      "published": "2026-12-22T11:53:11+00:00",
+      "summary": "Kräutergarten: Brennnessel im TV Programm: 25.12. - 08:55 - BonGusto&nbsp;&nbsp;HÖRZU",
+      "sources": [
+        {
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcmNKbHdnN2E1V2xQVVRPR3E1OFZROVhIM09oeVc2MjBTbFcxbXZZekVaT2prWVF6QW1ldEgwSGN4R0dVNjVGX0hUcmFzU1I3dWVhMW5IQzI0bUFMNVJuc0dVLVNLM1ROY3d2QmpTWTBoZXpFd0dUM2dsVXVOSkVRWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7af3d2cacfb6",
+      "title": "Inkretinmimetika: Fachleute warnen vor Mangelernährung – News - Deutsches Ärzteblatt",
+      "published": "2026-12-22T11:23:03+00:00",
+      "summary": "Inkretinmimetika: Fachleute warnen vor Mangelernährung – News&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnVFNW5IMHJMN3lGX0JrZlN5Tk9zeFFDV2hDYk04cW95S2QxUDRGZHhPUkd4aG56Q1BqeDZ1enZhOHI1MnpvN2R0ek9YeXBNS1JyaXJPRTV4d0NJUnNqTldsYTlaUFJnMWUzUHVqNjdocnJWVlZtVkx0TDZVbWhMWXBlLVRsMk5lUk91NE51bjZaLVc3eFZlTTd1RS1ud3ByMVBvb1VTVUFpWm8xYldJZFNySDZsWVFrcjNaZ3RUSTh0dkdtV1R2TjlUVG0wcFRUWTRFb1Vn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "81d6e0588e28",
+      "title": "ALS: Protein KCC2 könnte neue Ansätze für Diagnose und Therapie eröffnen - Biermann Medizin",
+      "published": "2026-12-22T10:02:59+00:00",
+      "summary": "ALS: Protein KCC2 könnte neue Ansätze für Diagnose und Therapie eröffnen&nbsp;&nbsp;Biermann Medizin",
+      "sources": [
+        {
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWkRZa2lUTFVlNUtKMjUtWWhPY2I1MG9zbVpBcnJ3SHhzOVppVmFGSGFXNzFWNFpRVTg1MWphZnBUd2NZM2FkUXhXek5yY1JqZUtya1FBMXdCSFBLRzBscTYtc1I2ZHBWTnZzVlJTYkJ4SXZoRk9ZdmlKeFdQeUY5aFZna0dyVzVnb0pFbDdyN0dlVTU0QlU3X2xwMEJON1BUM3gtTmhZcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0bb1c7b595b4",
+      "title": "46 Schwangere betroffen: Medikamentenskandal erschüttert Klinik in New York - Berliner Morgenpost",
+      "published": "2026-12-22T08:39:13+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Berliner Morgenpost",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbXR0RThkTDItRmpBaW5nX25mSGp4czNONS12NlRTa25pSXIySTRqR3lrX1dmYmFtejFuOXVVNHN6aktHRVlRYlZTMGdOWTlVZGVwRWxkT3hPcmI0Y25nckRKN3UxSUtsVXdHcG5xSVRidzhpQVJ3ZFJiQmdBenBHWENkNEF1alJlOG1JR2Q4UTI3bjJ2WFZkOTI2Q05mb2J4cFBLWWtZWnpDamVPM3pBSUpyWEhTZEpLTmVIRmgxRXQybGstWXZzVkZCeEo?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3f3eed27dc91",
+      "title": "Hilfe bei Reizüberflutung durch neuroinklusive Büros - Haufe. Intelligenz, die bewegt.",
+      "published": "2026-12-22T08:30:00+00:00",
+      "summary": "Hilfe bei Reizüberflutung durch neuroinklusive Büros&nbsp;&nbsp;Haufe. Intelligenz, die bewegt.",
+      "sources": [
+        {
+          "name": "Haufe. Intelligenz, die bewegt.",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGJRX1p0S25yOHI5Vm85dTM0cVItSlUyV1ZNQ2xGNHlZMjdPa0p0SHJINDh1RWZhUXg0T0Z6UjFoWmNFeER6M21tU3h5ZDduN2xfZkIyYTN3aFBEZU1ZVjc2XzhGUHJkM0NTVGhfNkZNWEs2VW9KdUpFQjEzRmdmdmtvR0JqRjBFLXB4N1VId1dYSmRnS0cwZkMtWTVoRjFocVpzZzVYeFlhU3FhRkxLdWVqdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b36243aafe23",
+      "title": "Alkohol, Tabak, Medikamente: Was wird 2027 alles teurer?",
+      "published": "2026-12-22T07:02:58+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "FAZ",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT002QWdWTVdXeU83N3JXamdsNjJHczd1ZktrWmtmZzEzMEx3LTZxM3RGTjRSY1lhWVFrVTZvWkJXQlhqSTEyTWg4VFJHalM2QzBPZHJYSFlBMHpkS3lMOFBKTGVuNDgwMEdFaVBCRl9SeUhOaUMxeGlrV0RBWVhlUm9Dd1pNOFVhX3k4ZHJ0Rkc1XzQ5LTM2M0J4TDJZeEtTTEZLU0NtTldFczEtQndUaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "878c96e138f2",
+      "title": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027!",
+      "published": "2026-12-21T18:13:23+00:00",
+      "summary": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027!&nbsp;&nbsp;soundchecker.koeln",
+      "sources": [
+        {
+          "name": "soundchecker.koeln",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGZGQ3hrMi10c0xVb0pHVVdIb3lMQU5mLWhrZ3diQzRaN3BLMGdqRml6YUdabkxLMVl0alJ3dnVNQV91aU5XZV9jYmhjdmY2ejR4Z3owV3ZUdWRiNVZYWFQ1WnIzQUMyNzVmb2xVUTc1dm43NVdUUE1vNjdsUVVGaHJ5Z0t0QzZ3WUFNMW92MDhTSlJQaGRiZg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Akne"
+        }
+      ]
+    },
+    {
+      "id": "4cfffe728586",
+      "title": "Bayer zieht Medikament Kerendia vom deutschen Markt zurück – 21 000 Patienten betroffen - Gesundheit - SZ.de",
+      "published": "2026-12-21T14:46:32+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "SZ.de",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlVxdVRWZ0pkdmRzSGxzOEtpWEdlUGU3YmdKV1lYZGtxdkdCOERrWHA4VExTLTBLbTZNNHZSdHVFWVktZ2dXOTNmWkVVdl9SaTVkcGlZVTZhb1E1R2pTaEM3Z3BDM08zRmtGNUlIX3JVU09WRUEyMDZLSFJqUGJaRjhnUVlBYU52Zm9IQlBORVYzUkd4RHVTZFE4VVBaWjFa?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7b86065722e5",
+      "title": "Volle Praxen, Hamsterkäufe in den Apotheken – „Die Leute versuchen vorzukaufen“ - RP Online",
+      "published": "2026-12-21T12:48:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "RP Online",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORktYUEd4TmlIbmhOWWVpTGlEbUtJU2hvUXRNelRRdGF1TmgzYlNJRm9CSDZUcEdKNW80M0VmOHBOTDJ3MEIxSTRuNzVVSk91T3dwYlpZR2lENHJ5WE5YVVkxb1lTZERlTEttU2dKY0haVFhqSDFZVmtIcGVHOXZuXzBfMTR6WTB2T1JpNWJqMWt4YnlyemdIVFpvV2YxNXhQcnNCNDh0Uzh6M2VvSU1xbGZSVWdtN0FmTDgxRS1XOXNETU9USksxWlI5THJwSm9QS1JORGVXck15X3FYeC1zdnE0WXdhRGItdVJicQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8405bbd58e52",
+      "title": "Lebensfroh trotz unheilbarer Krankheit: So will ein ALS-Patient andere inspirieren",
+      "published": "2026-12-21T11:06:00+00:00",
+      "summary": "Lebensfroh trotz unheilbarer Krankheit: So will ein ALS-Patient andere inspirieren&nbsp;&nbsp;NDR.de",
+      "sources": [
+        {
+          "name": "NDR.de",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbHlIZmF3dlpIQWxEYlkyalVoa2RCZFJYaVRVdnJ1TF8wQjJjMDZrZGN3OVZ6MVE1Q0RRcjEzVko4WXM0ZldocGFINjYwcTVjRVVlS3I4Y1dhbk4wTEhsSHpDNC1ZT3hmRGR3bDcySUtWMnVSTS1pOFZ3dnFNMkRkcjFQal9VWjlWQy04OHlQS2Y2eXlyd2dEck04VWpZekxTQWZhLW5MSVNfRXZwcmhMV25IR1NqTmRTTzlvMHhOOTlnNnhVcHFqWjRqV1ZQQzU4ZjEwSktGaGlNX3k5Sm9UZUh3V2d2T29lRnpQR0ZwRW8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0468e0c90c15",
+      "title": "Umfrage zu GKV-Sparplänen: Mehrheit würde Zuzahlungen komplett abschaffen - Pharmazeutische Zeitung",
+      "published": "2026-12-21T08:30:08+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Pharmazeutische Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTm5Zb1c0YVhsT0VDNEhkbDNxdkpaU3AxV2x5NFVuTExHWEZEeUE2dUxCeE50MGxJVkFFU3NWLUJmb1QyVjdLTlEwdEhBQTItSC1wNHdwOE9mMkxWTzZRREVodjNaeHpOeUdIcjk3eTRVM0FkN0hXb2w2RmxxYVZkVVEyQjFHU1NQbWhSbDhYU0RUbF9zTVlyTGN3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e21d12f1a31b",
+      "title": "Test: Der beste Porenreiniger",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "Test: Der beste Porenreiniger&nbsp;&nbsp;FAZ",
+      "sources": [
+        {
+          "name": "FAZ",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QdlJvaUNqWnJaVWNDUk5NUnlGVDRqcnI5ME5OeENJRnd6czRLc3VkYmZDaTJ2SDlxcHMxd1JCUjhieEhEcV9nRnhYZURZU254R2tCZ1lPOHVOUlhvdmVta19IZ2FrdmhXNWI0dU1R?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9f6b2db5de1b",
+      "title": "Beste LED-Maske 2027: 5 Testsieger im Vergleich - Harper’s BAZAAR",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "Beste LED-Maske 2027: 5 Testsieger im Vergleich&nbsp;&nbsp;Harper’s BAZAAR",
+      "sources": [
+        {
+          "name": "Harper’s BAZAAR",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UaUJZN05VVlR2UExSbnhYMmM0cURmWEFMU19aWFMyQjl4VGhxN08xX1pxUHhLajRoX0tselhpMklsSUgwWW1sNHJ6QU1GTHdKYkN2ZkdiMHpXWjlKX2ZmRGEtcnFwNWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f8693062abd0",
+      "title": "Medikamente, Zahnersatz, Klinik: Diese Änderungen kommen 2027 auf Versicherte zu",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "oekotest.de",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUjcxM21QUUtCYWVJX3NuNXIwRE9XNXo2cGl0eHkzV1lyRzRFd1lSVjB6bUlfNUJTTEc5WlRvUERxNzAxdUpmUjJVWDF1b19EalZFQlZuRFdIQnJOQ1Z5em01c3lTaS1BeWN6ZTdZamtrYTBCNW4xMWRGaWxHcm9UUEd1NjJORndaOXZHMW9oXzZ2Y1ZGQ1RHMFdQSnJPakEzWHNKdHVnbS02dzlYM084bGlkNFFacHFjZUl0Tl9td1VzZXdnX24zQWtCU2c0UzFJcmNxYVpR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3e5e0139aeef",
+      "title": "Mechanismen zur Reduzierung der finanziellen Belastung durch Medikamente für Patienten verbessern.",
+      "published": "2026-12-21T07:52:18+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeldKcGZLclZhZTZQTVdzT2lNbExJMFlpUHVTYkkzZ2FQRHBFQ3BCRE1RX0MyME01MjkzQ3IyNmVURDdzMWlsOHVhVFRFaXE3VjdaeUFyRkJ3elpsVzlXbDl2UlptbkVKUW1MaHdObC1tRmRNNERwb1pJWEhYNFAtbnNpY2NPemN6a1V3QmFnSzg2OVRQZEs0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9dba43a24290",
+      "title": "KI-Hoffnung zerschlagen: Absci-Aktie bricht ein – Hair-Loss-Mittel enttäuscht",
+      "published": "2026-12-20T15:00:00+00:00",
+      "summary": "KI-Hoffnung zerschlagen: Absci-Aktie bricht ein – Hair-Loss-Mittel enttäuscht&nbsp;&nbsp;InvestmentWeek",
+      "sources": [
+        {
+          "name": "InvestmentWeek",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbE1ic2xLZUVOZXBmWmdvV2hPTmNYWFZhSWdmS1Vxem1GWUM5bWI4U05GcVltSmVSU1FhZVpqUGdreF96MXp5Qllzc19FVmZRQ2YzNmVBSFhaWUpFYnluVWRteElRMGhKVXh3OG1ZVzhrYzZXSzhxWXlTNy1wb0otYjFOZXNQWlo1TzloQjVMMHpJZjl1LW9BZ3BFcEZPMFZvd3VSS0RwSnZnUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ce71edc3b0b1",
+      "title": "Gesundheitsversorgung: Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente",
+      "published": "2026-12-20T02:00:07+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Handelsblatt",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQTdJN0pHbmxkLWRRV2ZQOHVLS2Q0bVRQcG9PaVo2VXBVVEQ0MFp6N1hPNHlYaFluVmRGX2R6QVpCOG44UnprcWp3Rmx0S0tKcHp5anVBX0NYQWZ5blRQa0tEWDMxbEx6SWtLTnRzc2hWaTFka0xkY0hac1JFZUd1dTk5TFpEczNBd0ROYnNDZllJNTI4NG9Hd2tuVzJrWTVOcHBIYnNURENFUUlNeFNJRmw5UXFSa3pRS0Q2S1Y4eV9TUGlQbnFrODM4dkVMWmdkbkh5ZzBNRUo0S1VTcE0yaQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b76be715aeba",
+      "title": "13 internationale Todesfälle, die uns 2026 das Herz gebrochen haben",
+      "published": "2026-12-19T12:00:00+00:00",
+      "summary": "13 internationale Todesfälle, die uns 2026 das Herz gebrochen haben&nbsp;&nbsp;Promipool",
+      "sources": [
+        {
+          "name": "Promipool",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQlp0ckxHMmlUNGlJU2FUcWlKM2hGakh3amVqb2FjTFhjUnIxcTlIYXZFM0psVlRnQnp1aFF5dmtjNDEybWw3Znktc2tJWmU2Skh1dmo4V2pxTHByelFrTmFMd3h6VVFjU1ExQ2hPTl9VZ0dVd29rWDgwR1FjQ3VuZ3lHekx0ampRcFBQSFhQZ2JsOHZTdnVqSXdHay0yeUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a11370bed06c",
+      "title": "Umweltfolgen von Medikamenten: Nur ein Bruchteil dringt in die Haut ein - DIE ZEIT",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaEZ6RGxiRzdjSzVaeUFIX0dNd1l6Q3NuREN3YzFvUVBiRm5BNWFMT1lVamk2UTlDeUJ1cUlLcGpjRExSRGhqUVUtY1NZeVB2b2VpQzNSOXZ6Q3JScjZERm1SejVoUnpnU0MwcUtXeWhKc1ZHUXNmc1RnMTlubmtlTTF4NmJabkc5TVVlMHZNUDlDanBRX0FTdVhhYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d3af73966602",
+      "title": "Diese gängigen Medikamente können die Darmflora jahrelang beeinflussen",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZm5YOVZSQzdmeUhkZE1YdlJ3ampoMXJOX3ZsWWxHcHRhandlODNnUTRQdThYMER4d3lSUTFWbGd4bjhDUzRBcjhZR3ZlM2VXbURFUFNxUXBINXVQT1AzNWk1S1k3LWtxXzl1Y2ctX2kteE1wQjE1MzJLMU9pS1phblNjRmdKOHlxUks1QjB0M1puYjNEbnhFS3M2Z0FMU2dlTlM5N1doMkxnNi1v?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS"
+        }
+      ]
+    },
+    {
+      "id": "3089f99604d6",
+      "title": "Fünf Medikamente oder mehr? Wann die Therapie zum Risiko werden kann",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2h4anRUanRtT01QQ0Q0OXpBRUxIZHNTT2ptYWRRcWVuSlFKYVU4NFR2OHFCNTk1LTVNZkJ0YWFmTEFGUzB0amdWWU9Cb1YxOF9CQmx3TmxYb1ZEQ3I4T1RyaFJ2OVhBczlvWWgzMUFlSkhJNVhXMkVYc2ZVcVY1WGp2dndEekg1Ny1iOEZaS3hubDgxeFlKYTU2Qy01bGRWNE9JTWtn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "054c2beef78c",
+      "title": "Marktgröße, Marktanteil für natürliche Gesundheitsmedikamente | Prognose [2034] - Fortune Business Insights",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Fortune Business Insights",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm9jWnMyZy1ubkhPQXFmQ1dzUmtCU0V4X0dTMlEzZnpVeEVnVmxNU0VweEJsR2hNakhlN0JxRk9kMVVhVFZFNWhpXzhtR2g3cTdRQVM5d1lON25zT1FXV3hJNlJ1dDY5R2JUUld0UGRadUs4aFM5elJ6Z0RqX3BFS1ZEcERJUUh0MldhbVRybzN6anhOZnRHMw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b944961e0a30",
+      "title": "Arzneimittel in der EU: Zahlen und Fakten - Council, European Union",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Council, European Union",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF94bmUzamRGanBqU2pxZ0VsQVRPM3V0cHdiaEZ6N2o1R1I3QnVZLUIyOTV4bGF1TjdsalFqZnNBaExCSFp3OGh3Q1BDNFJLTFYyMi02Vkg3alU5UHZlY1lKNXNweDNGSk85Ql9KWGJBMVNyNWdNSml0MV9EeVc5akg2d20?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "28b452c5f612",
+      "title": "Modernes Epidemiegesetz noch immer ausständig - Der Rechnungshof",
+      "published": "2026-11-27T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Der Rechnungshof",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHJLazZVamc0WVNLZ1BzYTc5ZVBzUk9tNUZaR2QwRjJHNXhMRzg0ZndkMXJkWWJWSEFUNEJMZW53bkw4RG1YeTkxWnVOWFcyXzRDZTdoT0lGNTNQRlN1TWdINkRmdFY4QWRFWU5LdmFOX0F3ZXRuWFFzWUd5QUwzWDRxaUR2VklrdHgxaXVkZU4yRGlQV18welpBZmx5WVlhMldmVU84WFM1cU1vR1Br?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b5af068bb4f7",
+      "title": "Gesundheit: Pharmaverband befürchtet „Therapieroulette“ durch Rabattverträge",
+      "published": "2026-11-26T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Handelsblatt",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckUyclJJX3VZR2lheWFqZW1sYThLaG0xdE16UWRMNjFkRXBUQnNJNHJfbG9HdkQxUUwyX0Y0X0xVbEhidmk5bFVpLUpvT2RsQkR3SDFZZTREbDJWWWV1M2Z5cGZQSkN3S21ramswa2pyZDNwMzFPYk9TX0llaDNjWVM4REFBTURZLVBNMWpkYUpnaVctZl9vRERGekZJREg1U2hmY2R4dXNTQXdGV3JLM3FFQXlCalNialZseWlpXzgtWThCNVdiVDJsMndQZW43TDl4SThR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "98f6dc3ba26f",
+      "title": "Medikamente werden 2027 teurer: Zuzahlung steigt um 50 Prozent",
+      "published": "2026-11-26T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUlEQl9GcEJsZW1zUlNuNkFna1dIRVlJWDhjbXdlWWZJUXJzRFVLSDlRRk1lZXhPM3VpMWhfZUhRWUg5SUFRbjctTVJlTHVESVJKeHU3V2Z2ZnczZXVMYk1EUVBiX3BJbHVuQWliNWtiNl9WV0hFQ244cFAydnM5WGhPdElfMkNNVUZ6Q1BiQjJjamZqRFhuU2JORE55UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "51a84c584a3e",
       "title": "Leben mit Demenz – Wenn Erinnerungen verblassen",
@@ -251,25 +1021,6 @@
       ]
     },
     {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS"
-        }
-      ]
-    },
-    {
       "id": "a81fdfc4c50d",
       "title": "Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.",
       "published": "2026-12-25T02:16:35+00:00",
@@ -327,25 +1078,6 @@
       ]
     },
     {
-      "id": "745c13375381",
-      "title": "ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber",
-      "published": "2026-12-22T19:04:00+00:00",
-      "summary": "ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern&nbsp;&nbsp;Dosya Haber",
-      "sources": [
-        {
-          "name": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS"
-        }
-      ]
-    },
-    {
       "id": "b7c9045cfb1d",
       "title": "Wohnen wie Paris Hilton: Wie richtet man das Zuhause ADHS‑freundlich ein?",
       "published": "2026-12-22T18:48:00+00:00",
@@ -361,25 +1093,6 @@
           "type": "indication",
           "name": "attention deficit-hyperactivity disorder",
           "keyword": "ADHS"
-        }
-      ]
-    },
-    {
-      "id": "878c96e138f2",
-      "title": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027!",
-      "published": "2026-12-21T18:13:23+00:00",
-      "summary": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027!&nbsp;&nbsp;soundchecker.koeln",
-      "sources": [
-        {
-          "name": "soundchecker.koeln",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGZGQ3hrMi10c0xVb0pHVVdIb3lMQU5mLWhrZ3diQzRaN3BLMGdqRml6YUdabkxLMVl0alJ3dnVNQV91aU5XZV9jYmhjdmY2ejR4Z3owV3ZUdWRiNVZYWFQ1WnIzQUMyNzVmb2xVUTc1dm43NVdUUE1vNjdsUVVGaHJ5Z0t0QzZ3WUFNMW92MDhTSlJQaGRiZg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Akne"
         }
       ]
     },

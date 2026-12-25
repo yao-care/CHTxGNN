@@ -1,69 +1,395 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-25T17:57:22.327201+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-25T23:12:30.241067+00:00",
+  "count": 25,
   "queries": [
-    "Spezifische Entwicklungsstörung",
-    "Spinalkanalstenose der Lendenwirbelsäule",
-    "Spondylitis ankylosans",
-    "Sportherz",
-    "Sportlerherz",
-    "Staphylokokken-Pneumonie",
-    "Staphylokokken-bedingtes Syndrom der verbrühten Haut",
-    "Stauungsinsuffizienz",
-    "Steissbeinhypermobilität",
-    "Stielwarze",
-    "Stiff-Man-Syndrom",
-    "Stiff-Person-Syndrom",
-    "Stimmbandpolyp",
-    "Stimmlippenpolyp",
-    "Stirnhöhlenpolyp",
-    "Stomatitis ulcerosa",
-    "Streptokokken-Pneumonie",
-    "Strongyloidose",
-    "Strophulus",
-    "Störung des Tyrosinstoffwechsels",
-    "Substanzabhängigkeit",
-    "Suchterkrankung",
-    "Syndrom der unruhigen Beine",
-    "Syringom",
-    "Szirrhus des Magens",
-    "TFE3-Nierenzellkarzinom",
-    "TNF-Rezeptor-assoziiertes periodisches Syndrom",
-    "TRAPS",
-    "Tabakabhängigkeit",
-    "Tay-Sachs-Krankheit",
-    "Tay-Sachs-Syndrom",
-    "Tendinitis calcarea",
-    "Tendinosis calcarea",
-    "Testotoxikose",
-    "Tetrahydrobiopterinmangel",
-    "Tetrasomie 18p",
-    "Thrombophilie",
-    "Thrombotische Erkrankung",
-    "Thrombozytenmangel",
-    "Thrombozytopenie",
-    "Tourette",
-    "Tourette-Syndrom",
-    "Trachealstenose",
-    "Transaldolase-Mangel",
-    "Translokationsnierenzellkarzinom",
-    "Trichotillomanie",
-    "Trigeminus-Nerventumor",
-    "Trigeminusneoplasie",
-    "Trigeminusnerv-Neoplasie",
-    "Trigeminusnerven-Neoplasie",
-    "Trigeminusneuralgie",
-    "Trisomie 5p",
-    "Trockenes Auge",
-    "Truncus-coeliacus-Kompressionssyndrom",
-    "Tränendrüsenprolaps",
-    "Tubargravidität",
-    "Tubenkatarrh",
-    "Tumor",
-    "Turner-Syndrom",
-    "Typhus"
+    "zystische Echinokokkose",
+    "zystisches Teratom",
+    "Ösophagus-Candidose",
+    "Ösophaguserkrankung",
+    "Ösophagusulkus",
+    "Ösophagusvarizen ohne Blutung",
+    "Ösophagusvarizenblutung",
+    "Übergangszellkarzinom",
+    "16p11.2-Deletion",
+    "16p11.2-Mikrodeletionssyndrom",
+    "5q-Syndrom",
+    "ACE-Hemmer-induziertes Angioödem",
+    "ADA-Mangel",
+    "ADA-SCID",
+    "ADHS",
+    "AL-Amyloidose",
+    "ALK-positives grosszelliges B-Zell-Lymphom",
+    "Aarskog-Scott-Syndrom",
+    "Aarskog-Syndrom",
+    "Abdominalschwangerschaft",
+    "Achlorhydrie",
+    "Acne keloidalis nuchae",
+    "Acne vulgaris",
+    "Adenokarzinom des Dickdarms",
+    "Adenokarzinom des Lig. uteri",
+    "Adenosarkom",
+    "Adenose der Brust",
+    "Adenosquamöses Gallenblasenkarzinom",
+    "Adulte Polyglucosan-Körper-Krankheit",
+    "Aggressive systemische Mastozytose",
+    "Agoraphobie",
+    "Akne",
+    "Aknekeloid",
+    "Akrodermatitis chronica atrophicans",
+    "Akromesomele Dysplasie Typ Campailla-Martinelli",
+    "Akromesomele Dysplasie Typ Hunter-Thompson",
+    "Akute Uratnephropathie",
+    "Akute ansteckende Bindehautentzündung",
+    "Akute intermittierende Porphyrie",
+    "Akute weibliche Beckenperitonitis",
+    "Akutes Cor pulmonale",
+    "Alkaptonurie",
+    "Alkoholdelir",
+    "Alkoholentzugsdelir",
+    "Allergische Urtikaria",
+    "Allergisches Asthma",
+    "Alopezie",
+    "Altersstar",
+    "Alterswarze",
+    "Alterswarzen",
+    "Ambras-Syndrom",
+    "Ambras-Typ der Hypertrichosis universalis congenita",
+    "Amenorrhoe",
+    "Amenorrhö",
+    "Amyotrophe Lateralsklerose",
+    "Amöbendysenterie",
+    "Amöbenruhr",
+    "Analatresie",
+    "Analbuminämie",
+    "Analpolyp"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 0,
+  "news": [
+    {
+      "id": "6adb8602df1d",
+      "title": "Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“ - STERN.de",
+      "published": "2026-12-25T07:53:00+00:00",
+      "summary": "Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“&nbsp;&nbsp;STERN.de",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "2e2f35edb5c7",
+      "title": "Mehr ADHS-Medikamente für Erwachsene - besonders bei Frauen - EU-Schwerbehinderung",
+      "published": "2026-12-25T02:40:00+00:00",
+      "summary": "Mehr ADHS-Medikamente für Erwachsene - besonders bei Frauen&nbsp;&nbsp;EU-Schwerbehinderung",
+      "sources": [
+        {
+          "name": "EU-Schwerbehinderung",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUZyWjVFRllmb2pDTXhFUWpsRlpRN3g2dlh6TVVRNUxkWkV3VTJSemExNlQyX0Y5el9TNGFxakNhYWpVWlVsMG5QSlE4ZG1XLWlCNHdGd29YXzlObnVyOXpyeF9mZU5PVUlKaVlFN3REcmRGR1p1ZmNoRmZ6Ui1qd2hrQTg2bVZLT0Q0R25uSlB2d0xBNzc1aEdERXNGZUwtazlvaU9xVFA2NTRtalFRRlZ4UzRjMlR6QUNv?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "3f7c947d4655",
+      "title": "Oldenburg: Extrem erniedrigende Taten – Vergewaltiger zu 13 Jahren Haft verurteilt - Spiegel",
+      "published": "2026-12-23T15:43:00+00:00",
+      "summary": "Oldenburg: Extrem erniedrigende Taten – Vergewaltiger zu 13 Jahren Haft verurteilt&nbsp;&nbsp;Spiegel",
+      "sources": [
+        {
+          "name": "Spiegel",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNFZKb3JpY1RwWVMtM3BiYk9NMjk0aHRHcmxlVURSbkszMmx4VkFLMVJuU0hacUx1eVdkSkdtOGtqRHM0WkwyTnVpaF9vYWt5d1VnV09xNFdUNU1KQi1uNnk0V3pIaGxNUHBlQ3lOWHJUdTV2WlhzWk1iVlFmWnVjSkJMMGE5SHI0V25YclJabDhSM1hzYy15bEhqeE1MZE9qNU45b3BuZDRJZFZfclhjNVNld1gtU1Z4dkhPSmUtcXpqemFmRUFzOFNoNkVZWXFSVEg0UGpDWWlJckVxbFEwSk9XY24xQlFnb0dheVhR?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "2b722745320e",
+      "title": "Warum Menschen mit ADHS anders lieben - STERN.de",
+      "published": "2026-12-23T15:06:00+00:00",
+      "summary": "Warum Menschen mit ADHS anders lieben&nbsp;&nbsp;STERN.de",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVJtSkcyVndMWThoSXZOMEtkblNObFVvcGZ0ODhPRlVRekRDMWVZUVBIWk11VFhxM0ZoNW9WOFNpcmt4aVI0c1cyRDBNckdzZE1CWHZ3blAxOGlFdXBQd1RBby1yaXo5aFEwV0VVeXhWUmhFVExHcy1jSllVbG8wTXVVSW1pMU4zUlhCLWtGVWN0RHZOazZENXp2RFVkYmZZN1NmS1NWQlBRb29EOFhkNllfOA?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "3bbce63238d3",
+      "title": "Über 474.000 Euro an Spendengeldern für zahlreiche Projekte - Schwäbische",
+      "published": "2026-12-23T08:57:00+00:00",
+      "summary": "Über 474.000 Euro an Spendengeldern für zahlreiche Projekte&nbsp;&nbsp;Schwäbische",
+      "sources": [
+        {
+          "name": "Schwäbische",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTZESV84VTN5dTFOcmlmUmIxVW5tVVlTcjlwdXBhXzdhdWJCdzhILWhXSThlTjhKcGtwRnhoOTZPM0JkZFJsNEZUaW1iQl9FaGc5bFBGOFZIeDdaMUVKRG90N25KRm9OX0dhOUNXOHFnWjhtRThFbHIxYXZvTVA2elFTZTdFMGtmczBvMWx4RUV1a2h3djRlTFBRaUNUUS1mNGZNak1RZlZRUGlYLUcwc0xIdGk1bzdiYktHbQ?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "8afbfa2db0cc",
+      "title": "Kurze Videos fesseln die Schüler stundenlang, warum können sie sich dann im Unterricht nicht konzentrieren? - Vietnam.vn",
+      "published": "2026-12-22T23:12:40+00:00",
+      "summary": "Kurze Videos fesseln die Schüler stundenlang, warum können sie sich dann im Unterricht nicht konzentrieren?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVHpsYVV2ZXhyc2JSSXhmZ0F3dUZwMVdWekRjYUk0VDZlZnBxS1VZZlUzMzJfWVhKRWtBMmp4dEhSM2ZMSmZKYXExSGdIU3JyMXZRbHNlLU1zWjJVYXM4R0VnY21fdml1VWtYNkhZNEhRcXhyV0JTXzNzUWJVN1REc1lxRmQ2Q19jWjFaSm4zM3hDTXNyOVNQZkR2SlRGekFraG5mZw?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "745c13375381",
+      "title": "ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber",
+      "published": "2026-12-22T19:04:00+00:00",
+      "summary": "ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "badcb70e64af",
+      "title": "Wohnen wie Paris Hilton: Wie richtet man das Zuhause ADHS‑freundlich ein? - Der Standard",
+      "published": "2026-12-22T18:48:00+00:00",
+      "summary": "Wohnen wie Paris Hilton: Wie richtet man das Zuhause ADHS‑freundlich ein?&nbsp;&nbsp;Der Standard",
+      "sources": [
+        {
+          "name": "Der Standard",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWs2dHAzWENtLUZ4RXZzMUc2U0pmT0ZWeEYyYTZJRXNrY1ZxbGs4OUt2bmhXeWE4ZEktb2E0eV9KR3Z1NElZNUR4WEE3OE1PbGlySEtxQ05zazV6QUJjbGJoNFBsS1dzSHRhaTBkb2dDcnU3VEJlZVlxZ19LQXJyNDNHQ3NvSE91aTJFa1BLQ0NvZ05tT3RFZ0lXeXhYd3ZpbjBtZngwMk5HbG4yV2lkc2JXM0lmeG5QZlNUZEJCN29yQ3M?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "18045622f6d4",
+      "title": "Gasexplosion in Weimar: Gesuchter Notarzt tot aufgefunden - Dosya Haber",
+      "published": "2026-12-22T11:59:56+00:00",
+      "summary": "Gasexplosion in Weimar: Gesuchter Notarzt tot aufgefunden&nbsp;&nbsp;Dosya Haber",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaERza2NkUnJ1bms2Y0RRb3hGalJPUjI1Wmp6RnpQSndDVVlhVm9fYmZPV1d3aHgzbzRHYzBFeVI5YU51MHd0UGdxWWNjSzBQLV9JZE5SZmdlR19CUUtQdGVXYVptNlJYVFZrOW5fcTEzOWFOWVN2ZWR6OWNodl9OdHRyelVUM2xka2cxa25kZ0dCQnNBellQYnB1Y0Z4Nmhz?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "3f3eed27dc91",
+      "title": "Hilfe bei Reizüberflutung durch neuroinklusive Büros - Haufe. Intelligenz, die bewegt.",
+      "published": "2026-12-22T08:30:00+00:00",
+      "summary": "Hilfe bei Reizüberflutung durch neuroinklusive Büros&nbsp;&nbsp;Haufe. Intelligenz, die bewegt.",
+      "sources": [
+        {
+          "name": "Haufe. Intelligenz, die bewegt.",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGJRX1p0S25yOHI5Vm85dTM0cVItSlUyV1ZNQ2xGNHlZMjdPa0p0SHJINDh1RWZhUXg0T0Z6UjFoWmNFeER6M21tU3h5ZDduN2xfZkIyYTN3aFBEZU1ZVjc2XzhGUHJkM0NTVGhfNkZNWEs2VW9KdUpFQjEzRmdmdmtvR0JqRjBFLXB4N1VId1dYSmRnS0cwZkMtWTVoRjFocVpzZzVYeFlhU3FhRkxLdWVqdw?oc=5"
+        }
+      ],
+      "query": "ADHS"
+    },
+    {
+      "id": "d2f831fb6eef",
+      "title": "Acnes erweitert sein Hautpflegeangebot, um spezifischen individuellen Bedürfnissen gerecht zu werden. - Vietnam.vn",
+      "published": "2026-12-25T03:48:44+00:00",
+      "summary": "Acnes erweitert sein Hautpflegeangebot, um spezifischen individuellen Bedürfnissen gerecht zu werden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcVhHNVVlUWd4aWxYZU9pb0NXdzR3ejd1YzU5Q3R0ZnZ5RHM1Zk5GQm1peWszYXlYaWsyRWV5T1dxenMtcWU2a2JnMU9oOE1HVmxMV3ZGaFV2MVNKREJueUZDSXVRR1p6VXFZS0pYbkdMQ1RxUm5vMnRJMWRFRjYwNEpwcm05ZE5uU2FQeHdCUnExRVNINXc?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "31e732e8577d",
+      "title": "Ab 40: Japanerinnen schwören auf diese Pflegeprodukte für schöne Haut – ich habe sie ausprobiert - CHIP",
+      "published": "2026-12-24T15:55:00+00:00",
+      "summary": "Ab 40: Japanerinnen schwören auf diese Pflegeprodukte für schöne Haut – ich habe sie ausprobiert&nbsp;&nbsp;CHIP",
+      "sources": [
+        {
+          "name": "CHIP",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPejlibDJwNlZJQlYwMTFJV2R0aUJtd2huaGstTTM0aklJZ1FZeHZzakhCMlAtTU1rd2J5UmNEcFpGRU9PVy1UY3lwVWJPN3FiamNoVVg4UUc0QTczdFRtNlVnMWFOQlJuM2JPZmVSOXhFNlU0UkFkQ2NLVUwwNUlUdU9JTG92MHJXSzhldExfamNzWERpd1JaalJQWlNRNXl5bXMyMXB1Ym9BTklRUVNUdEdWSkhrWV9MT3FsdTdtT1RwTEg1MnpxUEdtVmQzYWFENFl1cXlQSjVCU2JjeksyUV8wZzJEMHY2QWpOQUJHUzFrTUFsWWJ3M0Q4eGJTSWUzWG1wWUhhU0JoR2VvV0ZZ?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "83b35b99174d",
+      "title": "Kräutergarten: Brennnessel im TV Programm: 25.12. - 08:55 - BonGusto - HÖRZU",
+      "published": "2026-12-22T11:53:11+00:00",
+      "summary": "Kräutergarten: Brennnessel im TV Programm: 25.12. - 08:55 - BonGusto&nbsp;&nbsp;HÖRZU",
+      "sources": [
+        {
+          "name": "HÖRZU",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcmNKbHdnN2E1V2xQVVRPR3E1OFZROVhIM09oeVc2MjBTbFcxbXZZekVaT2prWVF6QW1ldEgwSGN4R0dVNjVGX0hUcmFzU1I3dWVhMW5IQzI0bUFMNVJuc0dVLVNLM1ROY3d2QmpTWTBoZXpFd0dUM2dsVXVOSkVRWQ?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "7af3d2cacfb6",
+      "title": "Inkretinmimetika: Fachleute warnen vor Mangelernährung – News - Deutsches Ärzteblatt",
+      "published": "2026-12-22T11:23:03+00:00",
+      "summary": "Inkretinmimetika: Fachleute warnen vor Mangelernährung – News&nbsp;&nbsp;Deutsches Ärzteblatt",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnVFNW5IMHJMN3lGX0JrZlN5Tk9zeFFDV2hDYk04cW95S2QxUDRGZHhPUkd4aG56Q1BqeDZ1enZhOHI1MnpvN2R0ek9YeXBNS1JyaXJPRTV4d0NJUnNqTldsYTlaUFJnMWUzUHVqNjdocnJWVlZtVkx0TDZVbWhMWXBlLVRsMk5lUk91NE51bjZaLVc3eFZlTTd1RS1ud3ByMVBvb1VTVUFpWm8xYldJZFNySDZsWVFrcjNaZ3RUSTh0dkdtV1R2TjlUVG0wcFRUWTRFb1Vn?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "878c96e138f2",
+      "title": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027! - soundchecker.koeln",
+      "published": "2026-12-21T18:13:23+00:00",
+      "summary": "Matthias Ziller (Akne Kid Joe) – Roman „Am End“ erscheint im März 2027!&nbsp;&nbsp;soundchecker.koeln",
+      "sources": [
+        {
+          "name": "soundchecker.koeln",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGZGQ3hrMi10c0xVb0pHVVdIb3lMQU5mLWhrZ3diQzRaN3BLMGdqRml6YUdabkxLMVl0alJ3dnVNQV91aU5XZV9jYmhjdmY2ejR4Z3owV3ZUdWRiNVZYWFQ1WnIzQUMyNzVmb2xVUTc1dm43NVdUUE1vNjdsUVVGaHJ5Z0t0QzZ3WUFNMW92MDhTSlJQaGRiZg?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "e21d12f1a31b",
+      "title": "Test: Der beste Porenreiniger - FAZ",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "Test: Der beste Porenreiniger&nbsp;&nbsp;FAZ",
+      "sources": [
+        {
+          "name": "FAZ",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QdlJvaUNqWnJaVWNDUk5NUnlGVDRqcnI5ME5OeENJRnd6czRLc3VkYmZDaTJ2SDlxcHMxd1JCUjhieEhEcV9nRnhYZURZU254R2tCZ1lPOHVOUlhvdmVta19IZ2FrdmhXNWI0dU1R?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "9f6b2db5de1b",
+      "title": "Beste LED-Maske 2027: 5 Testsieger im Vergleich - Harper’s BAZAAR",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "Beste LED-Maske 2027: 5 Testsieger im Vergleich&nbsp;&nbsp;Harper’s BAZAAR",
+      "sources": [
+        {
+          "name": "Harper’s BAZAAR",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UaUJZN05VVlR2UExSbnhYMmM0cURmWEFMU19aWFMyQjl4VGhxN08xX1pxUHhLajRoX0tselhpMklsSUgwWW1sNHJ6QU1GTHdKYkN2ZkdiMHpXWjlKX2ZmRGEtcnFwNWc?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "c4cd2b4a5530",
+      "title": "Allergien: Vorsicht bei unbewiesenen Methoden - PTA IN LOVE",
+      "published": "2026-12-25T12:04:39+00:00",
+      "summary": "Allergien: Vorsicht bei unbewiesenen Methoden&nbsp;&nbsp;PTA IN LOVE",
+      "sources": [
+        {
+          "name": "PTA IN LOVE",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGeFpmMElSVlMzN2R4Mm9QaE5FWmIxbG4wWkxhdDlTM0FxUTZwVGc4Z1NpZy10cXFOTTFlUFJjcWFlNDZWOURjY3F0TG03N1dMOGtKRjVoajFVcUFIOWFwSmw1YXpEd0thSTFXVzVqS2U3Sm9MX1hFWnFKMDE?oc=5"
+        }
+      ],
+      "query": "Allergisches Asthma"
+    },
+    {
+      "id": "494762d0d69f",
+      "title": "Rückrufaktion bei Fressnapf: Vogelfutter kann allergische Reaktionen auslösen - Nordbayern",
+      "published": "2026-12-22T13:16:41+00:00",
+      "summary": "Rückrufaktion bei Fressnapf: Vogelfutter kann allergische Reaktionen auslösen&nbsp;&nbsp;Nordbayern",
+      "sources": [
+        {
+          "name": "Nordbayern",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFBkSEViQWsya2t2Q00yWnZTYlFNRDhhbU1sTkdsNnpBd205N3lsWEtaTW5HaGU1Q3JXZDgxMDNRajBCOGNaSGJyZ01kcWFUTUk3X0JoMWFKSlZkNXE1Q2tkZ1JWcFhNN0xRc0pKME9tbUVNRUJxb1p3cUljNjFnNkpaeTRyZ2R0cWh2aTV4Nm81ZjFOZzF2VjJocGp3YW9oRnN1eG9wVUxkRjlGbnRiV3JmeVV2Zw?oc=5"
+        }
+      ],
+      "query": "Allergisches Asthma"
+    },
+    {
+      "id": "9dba43a24290",
+      "title": "KI-Hoffnung zerschlagen: Absci-Aktie bricht ein – Hair-Loss-Mittel enttäuscht - InvestmentWeek",
+      "published": "2026-12-20T15:00:00+00:00",
+      "summary": "KI-Hoffnung zerschlagen: Absci-Aktie bricht ein – Hair-Loss-Mittel enttäuscht&nbsp;&nbsp;InvestmentWeek",
+      "sources": [
+        {
+          "name": "InvestmentWeek",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbE1ic2xLZUVOZXBmWmdvV2hPTmNYWFZhSWdmS1Vxem1GWUM5bWI4U05GcVltSmVSU1FhZVpqUGdreF96MXp5Qllzc19FVmZRQ2YzNmVBSFhaWUpFYnluVWRteElRMGhKVXh3OG1ZVzhrYzZXSzhxWXlTNy1wb0otYjFOZXNQWlo1TzloQjVMMHpJZjl1LW9BZ3BFcEZPMFZvd3VSS0RwSnZnUQ?oc=5"
+        }
+      ],
+      "query": "Alopezie"
+    },
+    {
+      "id": "854519283518",
+      "title": "Der Schauspieler Bruce Willis verliert nach und nach seine Fähigkeit zu sprechen. - Vietnam.vn",
+      "published": "2026-12-25T02:12:58+00:00",
+      "summary": "Der Schauspieler Bruce Willis verliert nach und nach seine Fähigkeit zu sprechen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ubHMxV3R6Z0VnWHRXU01sbGRWMXlMTnV6YlpTeFJoSkI3dzM2X29sOVNDbzhPMEtZRWIwMEJXMHJ0Ujc4VnRKVVFFcDU0aVF2M3VhQWN6VmF6aldXQUU3TURsS2M4VTVOczl6WEtQMW0ycTZy?oc=5"
+        }
+      ],
+      "query": "Amyotrophe Lateralsklerose"
+    },
+    {
+      "id": "5115b50846c5",
+      "title": "Ski alpin: Leiden ihrer Mutter prägte Skistar Vonn - sport.ORF.at",
+      "published": "2026-12-22T12:44:50+00:00",
+      "summary": "Ski alpin: Leiden ihrer Mutter prägte Skistar Vonn&nbsp;&nbsp;sport.ORF.at",
+      "sources": [
+        {
+          "name": "sport.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80cGl0TmswN0lzRk54SmJKZE9TRy1BWGhJcTdYOHJWT2Ryd1ZPNGpVV1JSamJONldCWVh1OHAwanlsQXUxajdzcmpNX09Ndw?oc=5"
+        }
+      ],
+      "query": "Amyotrophe Lateralsklerose"
+    },
+    {
+      "id": "81d6e0588e28",
+      "title": "ALS: Protein KCC2 könnte neue Ansätze für Diagnose und Therapie eröffnen - Biermann Medizin",
+      "published": "2026-12-22T10:02:59+00:00",
+      "summary": "ALS: Protein KCC2 könnte neue Ansätze für Diagnose und Therapie eröffnen&nbsp;&nbsp;Biermann Medizin",
+      "sources": [
+        {
+          "name": "Biermann Medizin",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWkRZa2lUTFVlNUtKMjUtWWhPY2I1MG9zbVpBcnJ3SHhzOVppVmFGSGFXNzFWNFpRVTg1MWphZnBUd2NZM2FkUXhXek5yY1JqZUtya1FBMXdCSFBLRzBscTYtc1I2ZHBWTnZzVlJTYkJ4SXZoRk9ZdmlKeFdQeUY5aFZna0dyVzVnb0pFbDdyN0dlVTU0QlU3X2xwMEJON1BUM3gtTmhZcw?oc=5"
+        }
+      ],
+      "query": "Amyotrophe Lateralsklerose"
+    },
+    {
+      "id": "8405bbd58e52",
+      "title": "Lebensfroh trotz unheilbarer Krankheit: So will ein ALS-Patient andere inspirieren - NDR.de",
+      "published": "2026-12-21T11:06:00+00:00",
+      "summary": "Lebensfroh trotz unheilbarer Krankheit: So will ein ALS-Patient andere inspirieren&nbsp;&nbsp;NDR.de",
+      "sources": [
+        {
+          "name": "NDR.de",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbHlIZmF3dlpIQWxEYlkyalVoa2RCZFJYaVRVdnJ1TF8wQjJjMDZrZGN3OVZ6MVE1Q0RRcjEzVko4WXM0ZldocGFINjYwcTVjRVVlS3I4Y1dhbk4wTEhsSHpDNC1ZT3hmRGR3bDcySUtWMnVSTS1pOFZ3dnFNMkRkcjFQal9VWjlWQy04OHlQS2Y2eXlyd2dEck04VWpZekxTQWZhLW5MSVNfRXZwcmhMV25IR1NqTmRTTzlvMHhOOTlnNnhVcHFqWjRqV1ZQQzU4ZjEwSktGaGlNX3k5Sm9UZUh3V2d2T29lRnpQR0ZwRW8?oc=5"
+        }
+      ],
+      "query": "Amyotrophe Lateralsklerose"
+    },
+    {
+      "id": "b76be715aeba",
+      "title": "13 internationale Todesfälle, die uns 2026 das Herz gebrochen haben - Promipool",
+      "published": "2026-12-19T12:00:00+00:00",
+      "summary": "13 internationale Todesfälle, die uns 2026 das Herz gebrochen haben&nbsp;&nbsp;Promipool",
+      "sources": [
+        {
+          "name": "Promipool",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQlp0ckxHMmlUNGlJU2FUcWlKM2hGakh3amVqb2FjTFhjUnIxcTlIYXZFM0psVlRnQnp1aFF5dmtjNDEybWw3Znktc2tJWmU2Skh1dmo4V2pxTHByelFrTmFMd3h6VVFjU1ExQ2hPTl9VZ0dVd29rWDgwR1FjQ3VuZ3lHekx0ampRcFBQSFhQZ2JsOHZTdnVqSXdHay0yeUE?oc=5"
+        }
+      ],
+      "query": "Amyotrophe Lateralsklerose"
+    }
+  ]
 }

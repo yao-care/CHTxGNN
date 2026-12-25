@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 36 Beiträge, 18 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 40 Beiträge, 18 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-25
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>36 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>40 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -47,13 +47,45 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (36)
+## Verwandte Nachrichten (40)
+
+### [Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
+
+2026-12-25
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
+
+---
+
+### [Mehr ADHS-Medikamente für Erwachsene - besonders bei Frauen](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUZyWjVFRllmb2pDTXhFUWpsRlpRN3g2dlh6TVVRNUxkWkV3VTJSemExNlQyX0Y5el9TNGFxakNhYWpVWlVsMG5QSlE4ZG1XLWlCNHdGd29YXzlObnVyOXpyeF9mZU5PVUlKaVlFN3REcmRGR1p1ZmNoRmZ6Ui1qd2hrQTg2bVZLT0Q0R25uSlB2d0xBNzc1aEdERXNGZUwtazlvaU9xVFA2NTRtalFRRlZ4UzRjMlR6QUNv?oc=5)
+
+2026-12-25
+
+Quelle: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUZyWjVFRllmb2pDTXhFUWpsRlpRN3g2dlh6TVVRNUxkWkV3VTJSemExNlQyX0Y5el9TNGFxakNhYWpVWlVsMG5QSlE4ZG1XLWlCNHdGd29YXzlObnVyOXpyeF9mZU5PVUlKaVlFN3REcmRGR1p1ZmNoRmZ6Ui1qd2hrQTg2bVZLT0Q0R25uSlB2d0xBNzc1aEdERXNGZUwtazlvaU9xVFA2NTRtalFRRlZ4UzRjMlR6QUNv?oc=5)
+
+---
+
+### [Warum Menschen mit ADHS anders lieben](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVJtSkcyVndMWThoSXZOMEtkblNObFVvcGZ0ODhPRlVRekRDMWVZUVBIWk11VFhxM0ZoNW9WOFNpcmt4aVI0c1cyRDBNckdzZE1CWHZ3blAxOGlFdXBQd1RBby1yaXo5aFEwV0VVeXhWUmhFVExHcy1jSllVbG8wTXVVSW1pMU4zUlhCLWtGVWN0RHZOazZENXp2RFVkYmZZN1NmS1NWQlBRb29EOFhkNllfOA?oc=5)
+
+2026-12-23
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVJtSkcyVndMWThoSXZOMEtkblNObFVvcGZ0ODhPRlVRekRDMWVZUVBIWk11VFhxM0ZoNW9WOFNpcmt4aVI0c1cyRDBNckdzZE1CWHZ3blAxOGlFdXBQd1RBby1yaXo5aFEwV0VVeXhWUmhFVExHcy1jSllVbG8wTXVVSW1pMU4zUlhCLWtGVWN0RHZOazZENXp2RFVkYmZZN1NmS1NWQlBRb29EOFhkNllfOA?oc=5)
+
+---
 
 ### [ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5)
 
 2026-12-22
 
 Quelle: [Dosya Haber](https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5)
+
+---
+
+### [Wohnen wie Paris Hilton: Wie richtet man das Zuhause ADHS‑freundlich ein? - Der Standard](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWs2dHAzWENtLUZ4RXZzMUc2U0pmT0ZWeEYyYTZJRXNrY1ZxbGs4OUt2bmhXeWE4ZEktb2E0eV9KR3Z1NElZNUR4WEE3OE1PbGlySEtxQ05zazV6QUJjbGJoNFBsS1dzSHRhaTBkb2dDcnU3VEJlZVlxZ19LQXJyNDNHQ3NvSE91aTJFa1BLQ0NvZ05tT3RFZ0lXeXhYd3ZpbjBtZngwMk5HbG4yV2lkc2JXM0lmeG5QZlNUZEJCN29yQ3M?oc=5)
+
+2026-12-22
+
+Quelle: [Der Standard](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWs2dHAzWENtLUZ4RXZzMUc2U0pmT0ZWeEYyYTZJRXNrY1ZxbGs4OUt2bmhXeWE4ZEktb2E0eV9KR3Z1NElZNUR4WEE3OE1PbGlySEtxQ05zazV6QUJjbGJoNFBsS1dzSHRhaTBkb2dDcnU3VEJlZVlxZ19LQXJyNDNHQ3NvSE91aTJFa1BLQ0NvZ05tT3RFZ0lXeXhYd3ZpbjBtZngwMk5HbG4yV2lkc2JXM0lmeG5QZlNUZEJCN29yQ3M?oc=5)
 
 ---
 
