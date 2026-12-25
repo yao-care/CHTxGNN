@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Aciclovirum. 10 vorhergesagte Indikationen."
 permalink: /news/aciclovirum/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Aciclovirum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Aciclovirum?">
-<strong>Aciclovirum</strong> hat derzeit <strong>34 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Aciclovirum</strong> hat derzeit <strong>35 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Aciclovirum mit de
 <p><a href="{{ '/drugs/aciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (34)
+## Verwandte Nachrichten (35)
+
+### [Long Covid & ME/CFS - Hilfe, wenn das ganze Leben zum Leidensweg wird - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1KN3prMV8zOExyaGYtX1NIeU15eERfeTBQYldQejhrXzcyVXFMOXpiaHNwVk9sNFU5U1gwR1JUZ2dGZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1KN3prMV8zOExyaGYtX1NIeU15eERfeTBQYldQejhrXzcyVXFMOXpiaHNwVk9sNFU5U1gwR1JUZ2dGZw?oc=5)
+
+---
 
 ### [Tulln bekommt Zentrum für ME/CFS und Long Covid](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYTXNLQXJ6QUlldUVtdTdOS1IyMDZMWnhQWGdWUDhYNWlLQzJrWmhtRUFBbWxNckpHdU1mVUxzek1peW0yY0huOC0xcw?oc=5)
 

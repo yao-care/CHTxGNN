@@ -1,7 +1,402 @@
 {
-  "generated": "2026-12-25T03:25:24.444278+00:00",
-  "count": 505,
+  "generated": "2026-12-25T11:07:12.605757+00:00",
+  "count": 517,
   "news": [
+    {
+      "id": "51a84c584a3e",
+      "title": "Leben mit Demenz – Wenn Erinnerungen verblassen",
+      "published": "2026-12-25T09:34:56+00:00",
+      "sources": [
+        {
+          "name": "Nau.ch",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "70598cffd73e",
+      "title": "Leben mit Demenz: Wie ist es, wenn die Ehefrau keine Erinnerung mehr an Weihnachten hat?",
+      "published": "2026-12-25T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "HNA",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXBlMGg0TkkzekJsSmxzMVNKS0RmWmJBTy1CRmZpaUZtRlRHaGVtQkw1ZjhSYUNSbjhmWnJCT1ZSSlJuMnZQTE9GV1oxLUpBZGdHd01CT3pMOVNTZjZpZG1aXzNGU1RDTnR6YlAySF85Q3JtUWVqR0hrNTd3bGtYbXZraW5ETVNmZ09hOGhDOUtfRWV0Z0VEWGhRdlRfS3FWdWFDMThDRjRJaVM4N2JEN1FQdFp3SkFuSlBkb3RIVjliZFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c9744e7eac5b",
+      "title": "Junge erleidet nach 3 Wochen Bauchschmerzen einen Magendurchbruch; Ärzte warnen vor gefährlichen Anzeichen.",
+      "published": "2026-12-24T14:34:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVFh2OUtoZ3JTOUo1dWl3UEpqRWlEM04tMjhqWFVJMnZPMjE0YTh0elFxMk9IakNSWlo0VWIyVG5vQVpmODB2QmZJeHBHbUU5bzR6UnZQWFhrTG1QLVl2Y2RRZ2Q1Zzh6TGRTVnc0dy1HZDhvZlRFU2t0OGRiR0lEeEswbmRmZE1JT3h2bi1sb3V0c2NqVTdrREEzY2ZHdFBfeTZz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer perforation",
+          "keyword": "Magendurchbruch",
+          "related_drugs": [
+            {
+              "slug": "metoclopramidum",
+              "name": "Metoclopramidum",
+              "url": "/drugs/metoclopramidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6da58125a224",
+      "title": "Fall: Wiederkehrende Brustenge und Linksschenkelblock – doch das Herz ist nicht der Auslöser",
+      "published": "2026-12-24T07:15:01+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3pxYUlsYl9yYkQ2WGNIZTFubkQtZWpGZWgzRzRFa0dvUTE2UlB3a0NQODdPN0xlZ3U4d3BpVnFuS0lBQzY5YUFJdWJiWHM4Tndvc2c1V0txQURQTkJwUVlUS3M4ZHJiVV9wcEplMDdrZ29kWVp1RzVweHZWTi1kNUZvRTlfZ0pDZ25pUEszSk0tNXpUZlZ3RWV2X3o0cVI3bU9WczlXcU9HLXRucG02Mg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsolete bundle branch block",
+          "keyword": "Linksschenkelblock",
+          "related_drugs": [
+            {
+              "slug": "adenosinum",
+              "name": "Adenosinum",
+              "url": "/drugs/adenosinum/"
+            },
+            {
+              "slug": "methocarbamolum",
+              "name": "Methocarbamolum",
+              "url": "/drugs/methocarbamolum/"
+            },
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "valine",
+              "name": "Valine",
+              "url": "/drugs/valine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6971e69d0d8",
+      "title": "Ein männlicher Student in Ho-Chi-Minh-Stadt ertrug Magenschmerzen beim Lernen für Prüfungen, was zu einem Magendurchbruch führte.",
+      "published": "2026-12-24T06:00:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZDF5WURpTDE1MlZfYlhvU2k1b3RxM0lxOWtDZGVpYWhTdnJtU1lhTzJSd2I4QnVhaUppaUJ2NWo4aVRJeTRkSUFrdzJGMTN1NTU3QlJEaDk0cU5yUllGNm1Oc2VmNEgxWVhtaE9TalZ6LXBaaVhoS1NicWl3RDUxQlR5THlfZmxxNmRkc2JNUjI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer perforation",
+          "keyword": "Magendurchbruch",
+          "related_drugs": [
+            {
+              "slug": "metoclopramidum",
+              "name": "Metoclopramidum",
+              "url": "/drugs/metoclopramidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bea250b7badd",
+      "title": "Ein männlicher Student, der während seiner Prüfungsvorbereitung drei Wochen lang unter Magenschmerzen litt, erlitt einen Magendurchbruch.",
+      "published": "2026-12-23T14:59:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaS1TTzN0NXl6eWNfNjBUUjN3VXhGQ2tOb0hFU2g3eXdXQ1QtQS1ueUM5UkNZZGl0c2dyMmZqUmZna201ajhMby02aDZsMl9fWkV5aDdYeWhhYTJlT0xyU3A5RGJsRnB0VTNjY2tKOThiR0FfYnZqUkRCVGZ3eWN6ZzBVUWNfWnA5WWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer perforation",
+          "keyword": "Magendurchbruch",
+          "related_drugs": [
+            {
+              "slug": "metoclopramidum",
+              "name": "Metoclopramidum",
+              "url": "/drugs/metoclopramidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1911cc3f3e4b",
+      "title": "Kurz vor den Prüfungen wurde ein männlicher Student in Ho-Chi-Minh-Stadt mit einem Magendurchbruch ins Krankenhaus eingeliefert.",
+      "published": "2026-12-23T11:06:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd05IS2ktUFllQU1hZnc3dk5abVpUOVpUMXRWYXVIb0NQMDdreTVDbnBQSFB4NElWVEQzTWRacG1fSUVXemdsbXAwWHhHajNrUkhBTkRoNXRybDcwOW5GWlJkMGZZSS0zZFhYaml5bTlZU0ZybmxFYjhUcE1YY19SckRScVYtNmkzSEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer perforation",
+          "keyword": "Magendurchbruch",
+          "related_drugs": [
+            {
+              "slug": "metoclopramidum",
+              "name": "Metoclopramidum",
+              "url": "/drugs/metoclopramidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef233cf70d78",
+      "title": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten",
+      "published": "2026-12-23T05:26:00+00:00",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkgySzMxeFFIY1FMcV82MnVNOUhzcGZEQ3ZydGhjZmlSYlNmT0NCWGdTRGhZVXNXeHpwVXNXVURValc0TUhyaTBVdXZCRktCbGlVaHFIOGQ4Z184cDRZb2lIR2UzSGl5YWtaV1MwSXY2LTJMT3dnNWxRa3NKRFA3Q1Z3MWNjNWFULVlzaXlOSFBRcHQ2TkJN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6ea981d369bf",
+      "title": "Long Covid & ME/CFS - Hilfe, wenn das ganze Leben zum Leidensweg wird - Kronen Zeitung",
+      "published": "2026-12-23T04:15:00+00:00",
+      "sources": [
+        {
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1KN3prMV8zOExyaGYtX1NIeU15eERfeTBQYldQejhrXzcyVXFMOXpiaHNwVk9sNFU5U1gwR1JUZ2dGZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff127c55381d",
+      "title": "Tulln bekommt Zentrum für ME/CFS und Long Covid",
+      "published": "2026-12-22T18:29:28+00:00",
+      "sources": [
+        {
+          "name": "noe.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYTXNLQXJ6QUlldUVtdTdOS1IyMDZMWnhQWGdWUDhYNWlLQzJrWmhtRUFBbWxNckpHdU1mVUxzek1peW0yY0huOC0xcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2434219bd4b3",
+      "title": "Wetter Mals: 14-Tage-Trend & Regenradar",
+      "published": "2026-12-20T09:26:37+00:00",
+      "sources": [
+        {
+          "name": "wetter.net",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45MHlSbU1uSHZTWU1JUTFRMWpaVHFtT1ZLZy15ZTFSUWRHak50djY0UWsyTHFBd01UZ1NRZTl3UXpRNUxLaEZVSmhlUXVUWEsxNkZXTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "MALS",
+          "related_drugs": [
+            {
+              "slug": "amorolfinum",
+              "name": "Amorolfinum",
+              "url": "/drugs/amorolfinum/"
+            },
+            {
+              "slug": "bezlotoxumabum",
+              "name": "Bezlotoxumabum",
+              "url": "/drugs/bezlotoxumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0abba9ae552",
+      "title": "Todesursache bei Demenz und Parkinson: Nicht die Hirnerkrankung selbst tötet",
+      "published": "2026-12-20T04:39:00+00:00",
+      "sources": [
+        {
+          "name": "GMX",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM0pPNmdpRjlBUVJ0czc1M0I4QlU0STZkMXI1OG10LXFCUWNaSlc1YjBtNkxrR2htQVl4Zlp1Ul9jelY0VWpaVmNwX1pVSkNHTlFKU25zXzBCQTBpTjdYcWxlc1VWdm9fNjBwaDg3SWRVdmtMakRpY0pIQ0dWME9tQk9PbnRvTHgyVkU4SnVoWkFpN3FZTE5GTkxiYWlBeDlF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b94bc51b0e9d",
+      "title": "Einmal Lesen pro Woche: Wie sich Demenz bekämpfen lässt",
+      "published": "2026-12-19T12:40:00+00:00",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa05nZjZMS2U4OHdraDdWWUpHSDIzREpZY2hKZEk3dnVOQ3JwNGNfdk1jZU9VU3lRUi1vODhadHVmQ3hiYzJvcjNqSWExcWRhcW5UNzZNaVlERnE5QzRYaVREajZ0Wmkwek45WmMyRHc2OUU3YU81dFEyOHBJUG9BQTNwZnVMb3F3b3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a81fdfc4c50d",
       "title": "Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.",
@@ -465,76 +860,6 @@
         {
           "name": "Main-Post",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkNoS1dxODZIZWxYeEx0bDV4REhQRVRzdWVnRnZkYjNvbWdIOXV6X25lRGd3elJNSThuOG1PV0V4a05RR2F0b1pTWkFnVVEtZjJLb3ZKLVNOanNjRlZjbFJEZkw5bkRrS21UTVVzekMtYkkzWlNpRFRsVDFZYk9WWWh1NWlrVzVPZ0NoeWNzLUp4TEJtdTVUMGpKR250dTdPVXN4WHZ6SnR6OTg5YUptZmkzUERxUzFDWWlaQXJ2em9LMThLMFFDcW1B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
         }
       ],
       "keywords": [
@@ -3131,36 +3456,6 @@
               "slug": "vandetanibum",
               "name": "Vandetanibum",
               "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ff127c55381d",
-      "title": "Tulln bekommt Zentrum für ME/CFS und Long Covid",
-      "published": "2026-12-22T18:29:28+00:00",
-      "sources": [
-        {
-          "name": "noe.ORF.at",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYTXNLQXJ6QUlldUVtdTdOS1IyMDZMWnhQWGdWUDhYNWlLQzJrWmhtRUFBbWxNckpHdU1mVUxzek1peW0yY0huOC0xcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
             }
           ]
         }

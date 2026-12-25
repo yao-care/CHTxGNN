@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Thiopentalum. 8 vorhergesagte Indikationen."
 permalink: /news/thiopentalum/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Thiopentalum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Thiopentalum?">
-<strong>Thiopentalum</strong> hat derzeit <strong>33 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Thiopentalum</strong> hat derzeit <strong>34 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Thiopentalum mit d
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 Migräne</span></li>
 <li>Tourette syndrome</li>
 <li>migraine with brainstem aura</li>
-<li>obsolete bundle branch block</li>
+<li class="indication-matched">obsolete bundle branch block<span class="indication-tag">📰 Linksschenkelblock</span></li>
 <li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 Drogenabhängigkeit</span></li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 </ul></li>
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Thiopentalum mit d
 <p><a href="{{ '/drugs/thiopentalum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (33)
+## Verwandte Nachrichten (34)
+
+### [Fall: Wiederkehrende Brustenge und Linksschenkelblock – doch das Herz ist nicht der Auslöser](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3pxYUlsYl9yYkQ2WGNIZTFubkQtZWpGZWgzRzRFa0dvUTE2UlB3a0NQODdPN0xlZ3U4d3BpVnFuS0lBQzY5YUFJdWJiWHM4Tndvc2c1V0txQURQTkJwUVlUS3M4ZHJiVV9wcEplMDdrZ29kWVp1RzVweHZWTi1kNUZvRTlfZ0pDZ25pUEszSk0tNXpUZlZ3RWV2X3o0cVI3bU9WczlXcU9HLXRucG02Mg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Linksschenkelblock</span>
+
+<span class="news-basis">Bezug: “Linksschenkelblock” → vorhergesagte Indikation „obsolete bundle branch block“ (L5)</span>
+
+Quelle: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3pxYUlsYl9yYkQ2WGNIZTFubkQtZWpGZWgzRzRFa0dvUTE2UlB3a0NQODdPN0xlZ3U4d3BpVnFuS0lBQzY5YUFJdWJiWHM4Tndvc2c1V0txQURQTkJwUVlUS3M4ZHJiVV9wcEplMDdrZ29kWVp1RzVweHZWTi1kNUZvRTlfZ0pDZ25pUEszSk0tNXpUZlZ3RWV2X3o0cVI3bU9WczlXcU9HLXRucG02Mg?oc=5)
+
+---
 
 ### [Ho-Chi-Minh-Stadt unterstützt Menschen, die sich von Drogenabhängigkeit erholen, bei der Berufsausbildung und der Jobsuche.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1VOSmw5YXd5WDhTZTRuUFQ2MUZDMzRVUHBRU1RKdGdSM2szNzZJWnBJZVFfZDdjelR5aTFaLWJsREswUDloYU1FTjNrUFpqdXV0RmZlY21RcDhteUdmSTNfNVRFYVBHM2lKMEtGbGFvX0RPTUFOcUlXWGZ4R0ppLV9HRi1vRXdBeks2WnNWZkZQWG1xUElUNDJB?oc=5)
 

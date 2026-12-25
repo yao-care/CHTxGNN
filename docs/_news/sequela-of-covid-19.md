@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Long Covid (sequela of covid-19)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 34 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 35 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Long Covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Long Covid (sequela of covid-19)?">
-<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>34 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>35 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long Covid“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (34)
+## Verwandte Nachrichten (35)
+
+### [Long Covid & ME/CFS - Hilfe, wenn das ganze Leben zum Leidensweg wird - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1KN3prMV8zOExyaGYtX1NIeU15eERfeTBQYldQejhrXzcyVXFMOXpiaHNwVk9sNFU5U1gwR1JUZ2dGZw?oc=5)
+
+2026-12-23
+
+Quelle: [Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1KN3prMV8zOExyaGYtX1NIeU15eERfeTBQYldQejhrXzcyVXFMOXpiaHNwVk9sNFU5U1gwR1JUZ2dGZw?oc=5)
+
+---
 
 ### [Tulln bekommt Zentrum für ME/CFS und Long Covid](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYTXNLQXJ6QUlldUVtdTdOS1IyMDZMWnhQWGdWUDhYNWlLQzJrWmhtRUFBbWxNckpHdU1mVUxzek1peW0yY0huOC0xcw?oc=5)
 

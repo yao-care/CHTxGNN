@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Memantinum. 4 vorhergesagte Indikationen."
 permalink: /news/memantinum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu Memantinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Memantinum?">
-<strong>Memantinum</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Memantinum</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,57 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Memantinum mit den
 <p><a href="{{ '/drugs/memantinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (21)
+## Verwandte Nachrichten (26)
+
+### [Leben mit Demenz – Wenn Erinnerungen verblassen](https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [Nau.ch](https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5)
+
+---
+
+### [Leben mit Demenz: Wie ist es, wenn die Ehefrau keine Erinnerung mehr an Weihnachten hat?](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXBlMGg0TkkzekJsSmxzMVNKS0RmWmJBTy1CRmZpaUZtRlRHaGVtQkw1ZjhSYUNSbjhmWnJCT1ZSSlJuMnZQTE9GV1oxLUpBZGdHd01CT3pMOVNTZjZpZG1aXzNGU1RDTnR6YlAySF85Q3JtUWVqR0hrNTd3bGtYbXZraW5ETVNmZ09hOGhDOUtfRWV0Z0VEWGhRdlRfS3FWdWFDMThDRjRJaVM4N2JEN1FQdFp3SkFuSlBkb3RIVjliZFU?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [HNA](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXBlMGg0TkkzekJsSmxzMVNKS0RmWmJBTy1CRmZpaUZtRlRHaGVtQkw1ZjhSYUNSbjhmWnJCT1ZSSlJuMnZQTE9GV1oxLUpBZGdHd01CT3pMOVNTZjZpZG1aXzNGU1RDTnR6YlAySF85Q3JtUWVqR0hrNTd3bGtYbXZraW5ETVNmZ09hOGhDOUtfRWV0Z0VEWGhRdlRfS3FWdWFDMThDRjRJaVM4N2JEN1FQdFp3SkFuSlBkb3RIVjliZFU?oc=5)
+
+---
+
+### [Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkgySzMxeFFIY1FMcV82MnVNOUhzcGZEQ3ZydGhjZmlSYlNmT0NCWGdTRGhZVXNXeHpwVXNXVURValc0TUhyaTBVdXZCRktCbGlVaHFIOGQ4Z184cDRZb2lIR2UzSGl5YWtaV1MwSXY2LTJMT3dnNWxRa3NKRFA3Q1Z3MWNjNWFULVlzaXlOSFBRcHQ2TkJN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkgySzMxeFFIY1FMcV82MnVNOUhzcGZEQ3ZydGhjZmlSYlNmT0NCWGdTRGhZVXNXeHpwVXNXVURValc0TUhyaTBVdXZCRktCbGlVaHFIOGQ4Z184cDRZb2lIR2UzSGl5YWtaV1MwSXY2LTJMT3dnNWxRa3NKRFA3Q1Z3MWNjNWFULVlzaXlOSFBRcHQ2TkJN?oc=5)
+
+---
+
+### [Todesursache bei Demenz und Parkinson: Nicht die Hirnerkrankung selbst tötet](https://news.google.com/rss/articles/CBMioAFBVV95cUxPM0pPNmdpRjlBUVJ0czc1M0I4QlU0STZkMXI1OG10LXFCUWNaSlc1YjBtNkxrR2htQVl4Zlp1Ul9jelY0VWpaVmNwX1pVSkNHTlFKU25zXzBCQTBpTjdYcWxlc1VWdm9fNjBwaDg3SWRVdmtMakRpY0pIQ0dWME9tQk9PbnRvTHgyVkU4SnVoWkFpN3FZTE5GTkxiYWlBeDlF?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [GMX](https://news.google.com/rss/articles/CBMioAFBVV95cUxPM0pPNmdpRjlBUVJ0czc1M0I4QlU0STZkMXI1OG10LXFCUWNaSlc1YjBtNkxrR2htQVl4Zlp1Ul9jelY0VWpaVmNwX1pVSkNHTlFKU25zXzBCQTBpTjdYcWxlc1VWdm9fNjBwaDg3SWRVdmtMakRpY0pIQ0dWME9tQk9PbnRvTHgyVkU4SnVoWkFpN3FZTE5GTkxiYWlBeDlF?oc=5)
+
+---
+
+### [Einmal Lesen pro Woche: Wie sich Demenz bekämpfen lässt](https://news.google.com/rss/articles/CBMiigFBVV95cUxOa05nZjZMS2U4OHdraDdWWUpHSDIzREpZY2hKZEk3dnVOQ3JwNGNfdk1jZU9VU3lRUi1vODhadHVmQ3hiYzJvcjNqSWExcWRhcW5UNzZNaVlERnE5QzRYaVREajZ0Wmkwek45WmMyRHc2OUU3YU81dFEyOHBJUG9BQTNwZnVMb3F3b3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Demenz</span>
+
+<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
+
+Quelle: [STERN.de](https://news.google.com/rss/articles/CBMiigFBVV95cUxOa05nZjZMS2U4OHdraDdWWUpHSDIzREpZY2hKZEk3dnVOQ3JwNGNfdk1jZU9VU3lRUi1vODhadHVmQ3hiYzJvcjNqSWExcWRhcW5UNzZNaVlERnE5QzRYaVREajZ0Wmkwek45WmMyRHc2OUU3YU81dFEyOHBJUG9BQTNwZnVMb3F3b3c?oc=5)
+
+---
 
 ### [Nicht die Hirnerkrankung selbst ist tödlich: Woran Demenz-Patienten oft sterben](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRjRpR1llbmNNU040QWpRTXBoMjg5aXo0UGR1QXg1SndnNFFaU01raDc4cW5LeldBOHRnVzhUMlVXdXg0VlVVR01aajhpaUZFeFFyb1VWVnhZbnpHNWRfX0h0SlNFV0x0akpaNHdvT2taMXNOQ3lrYnkwSndPcHM4V1ZjOGFYWHJteXJfZmlVdGFlNnpRX3VpVHNRVGh1Y0hJbkM0LQ?oc=5)
 

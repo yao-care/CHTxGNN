@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu MALS (celiac trunk compression syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu MALS (celiac trunk compression syndrome). 6 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu MALS (celiac trunk compression syndrome). 7 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/celiac-trunk-compression-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Nachrichten zu MALS (celiac trunk compression syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu MALS (celiac trunk compression syndrome)?">
-<strong>MALS (celiac trunk compression syndrome)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>MALS (celiac trunk compression syndrome)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „MALS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Wetter Mals: 14-Tage-Trend & Regenradar](https://news.google.com/rss/articles/CBMiVEFVX3lxTE45MHlSbU1uSHZTWU1JUTFRMWpaVHFtT1ZLZy15ZTFSUWRHak50djY0UWsyTHFBd01UZ1NRZTl3UXpRNUxLaEZVSmhlUXVUWEsxNkZXTg?oc=5)
+
+2026-12-20
+
+Quelle: [wetter.net](https://news.google.com/rss/articles/CBMiVEFVX3lxTE45MHlSbU1uSHZTWU1JUTFRMWpaVHFtT1ZLZy15ZTFSUWRHak50djY0UWsyTHFBd01UZ1NRZTl3UXpRNUxLaEZVSmhlUXVUWEsxNkZXTg?oc=5)
+
+---
 
 ### [Wieder stündliche Zugverbindungen zwischen Mals und Meran](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRzN3Mk51V2FmcnlsUmM2R3A0T213UXZNaFJ5YVNNU01GR2pCdWpSU3AzY0NBVGRLbkJPWVgzOXBFYW1SS0hpSWxFSDVqbmgxdk9LTzJJNDk2YUxTN1NHOHhsejRiZXVQY0xBbUFHQ29XSlFwbTVUcDRYWWh6WkN0V2hCSXhLeU1iN3I4NUVTNFUzNVFTSUI1UzZlU2Mzd1ZrV1YwcjliMHFCV2lJLWhKb2hnYy1sRXlydnI4MmE4TDA1VmttaWRqQW4zWTRGc0xXQnVBSTI3Z2RYYzVWMmdWSjQ2WU9ORnROR0HSAe8BQVVfeXFMTV9UNEw0S3ZCWjJ4b1BSVFBSN2k5TnltQWIxM2Y1NHRmV1VFRzBySHhBeHVTZUFnV0E4UlkxMGlEaVpYOTdGQ1Y1S1lqRVlCWmYwZFhIRUhORkZFQnhvRWdWZEtMbWZESmZmSzJzRDNZX2hscjA1TEc1ZHN0N0lnYXNyXy15dXZWRUR1b2RET0pUZWJBdXdJRG81VlVfY3BibUd4eUJTT3VqaXMxOU5fSFE2Y0hZbGtncFp6OHpkelgzMVRVVGFRLTNaUG9iTjBMU2w5ZGh0QUlUdjVYMVRibTJGbDVFaVVwTzNPclRJSkk?oc=5)
 

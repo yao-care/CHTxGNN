@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Methocarbamolum?">
-<strong>Methocarbamolum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Methocarbamolum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Methocarbamolum mi
 <li>ventricular tachycardia</li>
 <li>food-dependent exercise-induced anaphylaxis</li>
 <li>conjunctivitis</li>
-<li>obsolete bundle branch block</li>
+<li class="indication-matched">obsolete bundle branch block<span class="indication-tag">📰 Linksschenkelblock</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/methocarbamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
 
 ### [TGA-Rückruf: Pflanzliches Erkältungsmittel kann Anaphylaxie auslösen - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Methocarbamolum mi
 <span class="news-basis">Bezug: “Anaphylaxie” → vorhergesagte Indikation „anaphylaxis“ (L5)</span>
 
 Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
+
+---
+
+### [Fall: Wiederkehrende Brustenge und Linksschenkelblock – doch das Herz ist nicht der Auslöser](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3pxYUlsYl9yYkQ2WGNIZTFubkQtZWpGZWgzRzRFa0dvUTE2UlB3a0NQODdPN0xlZ3U4d3BpVnFuS0lBQzY5YUFJdWJiWHM4Tndvc2c1V0txQURQTkJwUVlUS3M4ZHJiVV9wcEplMDdrZ29kWVp1RzVweHZWTi1kNUZvRTlfZ0pDZ25pUEszSk0tNXpUZlZ3RWV2X3o0cVI3bU9WczlXcU9HLXRucG02Mg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Linksschenkelblock</span>
+
+<span class="news-basis">Bezug: “Linksschenkelblock” → vorhergesagte Indikation „obsolete bundle branch block“ (L5)</span>
+
+Quelle: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3pxYUlsYl9yYkQ2WGNIZTFubkQtZWpGZWgzRzRFa0dvUTE2UlB3a0NQODdPN0xlZ3U4d3BpVnFuS0lBQzY5YUFJdWJiWHM4Tndvc2c1V0txQURQTkJwUVlUS3M4ZHJiVV9wcEplMDdrZ29kWVp1RzVweHZWTi1kNUZvRTlfZ0pDZ25pUEszSk0tNXpUZlZ3RWV2X3o0cVI3bU9WczlXcU9HLXRucG02Mg?oc=5)
 
 ---
 
