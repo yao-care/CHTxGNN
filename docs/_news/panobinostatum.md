@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Panobinostatum. 1 vorhergesagte Indikationen."
 permalink: /news/panobinostatum/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Panobinostatum
@@ -34,6 +34,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Panobinostatum mit
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Ein Herz für den kleinen Kämpfer - Cancer Fighters](https://news.google.com/rss/articles/CBMif0FVX3lxTFAxUnZEUTJBSFNHR25LYWtWSlJmRE1ocEh2M3JOdnlPajVWQ3BfUFZnbmFQenc1OFFPT0xKOURhaXZpNlkzRFo0Y2lMNTctYjByWnQ2cDAtQzc1R3pGaFp5ZmdiczZNblppRVF3dDNBMHdNUHl1T1I0RmFoekVXMzg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
+
+Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMif0FVX3lxTFAxUnZEUTJBSFNHR25LYWtWSlJmRE1ocEh2M3JOdnlPajVWQ3BfUFZnbmFQenc1OFFPT0xKOURhaXZpNlkzRFo0Y2lMNTctYjByWnQ2cDAtQzc1R3pGaFp5ZmdiczZNblppRVF3dDNBMHdNUHl1T1I0RmFoekVXMzg?oc=5)
+
+---
 
 ### [Biotech-Investor im AKTIONÄR-Interview: "In der Onkologie gibt es weiterhin viel Bewegung" - Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJCUVBSMHZubnVMcE5ibFNRZTM2SG9nSmZfV3VxQlctM2VQQzBJRHRGZGdRSUw2cVNmX2NnNlNKSHk1RnkwTm5rZE5xdExITlg1WWpIX2RxaWQ4aFUyNDZ4cWM5VEFoQTA3WHBaU3Y1VTA4V3dKTV9JekVvNlZoZzRzZmtidldVYVU5dGRzaTRRRXFuelpuNEhMLXhUdEx5ZXZFSm1vWDhaSU5SY0o1M2psN1RIQW9wNDVNM2NQSTR4bU01QTZaQ0Q4aEJNT1djNUJ6a0lRblA4YnB5ZEZyMHNtSkFEWV8t?oc=5)
 
@@ -522,16 +532,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rd
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
 
 Quelle: [L'Unione Sarda](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmhfS2RZMHBRdXdYYmVldWZDckswZVBOdDdrS19GdmRsbnY0T1BBVjRFVUIwLXFrQzU3VTc0WGFjS2s2YlQ0NURweEpBOE44WnpCRXFFbzZvRVF6T2pZRENpV0tmcUNpUHdkLWxWMVBmMG8tQzVpdUVKOG55eVR6YjRORjhpTEU2eGNSUDNkRmRLLWFLSVllMnhzM201b3Bndk1lS1JqRWFXbXJhemtqT3RmVzN5RG9pc2FHMXFmSWhCcVBYLXfSAc4BQVVfeXFMTVVYbGpFckRteVhTLVlmZXZYQzJnWmtoa3diZnpkY0VXVUJNdnhKTE9GaXF0M3JiM3lMNi1CZU1FdWVreFA2X1g4UkFzNjc3alRlRklYRG9WaUdjTG9wUXowYzVWQUNHbVpGUzdFdzVnc1pVdEw4eDJkLTBFTnBjM29BV1hUZkktb1hDeWROTTc4STB2WFRCSzBCNHZpSnRfZmJWSFNPMy10R001NTNfQ3dpcVVaVmZuNnprM1F1cUVnQlpjMDdUVWJRTzNvYkE?oc=5)
-
----
-
-### [Toni Krahl an Krebs erkrankt - ARD Mediathek](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHV3NHMtOGcxMW9QUVVnbURPcXhpYkVNclJoSUxoV3luYlNtdVE4aVFxN3JEVG13NTlJYXotQVRGZW5mdWZNVm9lZU81Um1ZMzZHMXZseFJCM2pIbzlLcmFiVzBpR2J5aFk4bXZuZzlzTGd6SmhIcU1mUVVkUmdxN2c3SDR6Nl9aNnp2a0s0MVBtNGcxVjVoSUtxNDhDODZadExLZXNxaDZ4dkhCT3RtWUVVZ05KcmgxQzh1X1NUN0JaSDNFZHR4c1BMSXIxZFlFN19KMkJrQ3poNU5BNUNIekF4SnhnOXk4YVJvZjhFTjFqQ0FBREM0?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
-
-Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHV3NHMtOGcxMW9QUVVnbURPcXhpYkVNclJoSUxoV3luYlNtdVE4aVFxN3JEVG13NTlJYXotQVRGZW5mdWZNVm9lZU81Um1ZMzZHMXZseFJCM2pIbzlLcmFiVzBpR2J5aFk4bXZuZzlzTGd6SmhIcU1mUVVkUmdxN2c3SDR6Nl9aNnp2a0s0MVBtNGcxVjVoSUtxNDhDODZadExLZXNxaDZ4dkhCT3RtWUVVZ05KcmgxQzh1X1NUN0JaSDNFZHR4c1BMSXIxZFlFN19KMkJrQ3poNU5BNUNIekF4SnhnOXk4YVJvZjhFTjFqQ0FBREM0?oc=5)
 
 ---
 

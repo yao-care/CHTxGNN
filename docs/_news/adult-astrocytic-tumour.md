@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Astrozytom (adult astrocytic tumour)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Astrozytom (adult astrocytic tumour). 1 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Astrozytom (adult astrocytic tumour). 2 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/adult-astrocytic-tumour/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Astrozytom (adult astrocytic tumour)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Astrozytom (adult astrocytic tumour)?">
-<strong>Astrozytom (adult astrocytic tumour)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Astrozytom (adult astrocytic tumour)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Astrozytom“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Tovorafenib bei pilozytischem Astrozytom: Voraussetzungen der vorläufigen Kostenübernahme im einstweiligen Rechtsschutz](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMjNSRF9OTElKaG5Qd3BBeWdGeWVIbHlsVGhuZzA4ZDZ2LWZWX21TMVczS2FjNWhsMHNGbjd1S3RPM195T2Z3aGRwbjRfNUI3VE5STkM1VlhuYlRLQ3ZkdV83TV92b2FJLWhoSDFtQXlCTmNuM0VhUlZTTHRxbWVIYVJfWUxSVkV5akotMFRnYm5XQnM0bG1LRDRwOXpSYjc1c052UXZpUjA0ZnhkLXZtNWd3NV85YlBZSFQ4U1lpdWNMNW5NV185c3VXRU5VVGtCNWhaUlJuc3hYa2RSZGJ1WnN2SW5adWdnZ3NCWFd4Q0V0Z29iYi11dE53?oc=5)
+
+2026-12-23
+
+Quelle: [Anwalt.de](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMjNSRF9OTElKaG5Qd3BBeWdGeWVIbHlsVGhuZzA4ZDZ2LWZWX21TMVczS2FjNWhsMHNGbjd1S3RPM195T2Z3aGRwbjRfNUI3VE5STkM1VlhuYlRLQ3ZkdV83TV92b2FJLWhoSDFtQXlCTmNuM0VhUlZTTHRxbWVIYVJfWUxSVkV5akotMFRnYm5XQnM0bG1LRDRwOXpSYjc1c052UXZpUjA0ZnhkLXZtNWd3NV85YlBZSFQ4U1lpdWNMNW5NV185c3VXRU5VVGtCNWhaUlJuc3hYa2RSZGJ1WnN2SW5adWdnZ3NCWFd4Q0V0Z29iYi11dE53?oc=5)
+
+---
 
 ### [Pilomyxoides Astrozytom! Bitte hilf meiner Tochter! - Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybVhwR1lLX0d4QzhfNEdHMXFkUUhKU3paX0Y5NkFXMThjVVYxOUQ2RVFaT2VwbnZDeDlDR254Uy1FLTBYeEtjMUFMa1lwRzEwN0NDbGVrdzJwTkgzYjBrM2tZYlJrakhDU1ZwcXpjejM?oc=5)
 

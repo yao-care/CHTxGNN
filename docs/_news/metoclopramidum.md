@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Metoclopramidum. 2 vorhergesagte Indikationen."
 permalink: /news/metoclopramidum/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Metoclopramidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Metoclopramidum?">
-<strong>Metoclopramidum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Metoclopramidum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Metoclopramidum mi
 <p><a href="{{ '/drugs/metoclopramidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
 
 ### [Junge erleidet nach 3 Wochen Bauchschmerzen einen Magendurchbruch; Ärzte warnen vor gefährlichen Anzeichen.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVFh2OUtoZ3JTOUo1dWl3UEpqRWlEM04tMjhqWFVJMnZPMjE0YTh0elFxMk9IakNSWlo0VWIyVG5vQVpmODB2QmZJeHBHbUU5bzR6UnZQWFhrTG1QLVl2Y2RRZ2Q1Zzh6TGRTVnc0dy1HZDhvZlRFU2t0OGRiR0lEeEswbmRmZE1JT3h2bi1sb3V0c2NqVTdrREEzY2ZHdFBfeTZz?oc=5)
 
@@ -53,6 +53,16 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVFh2OU
 <span class="news-basis">Bezug: “Magendurchbruch” → vorhergesagte Indikation „peptic ulcer perforation“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZDF5WURpTDE1MlZfYlhvU2k1b3RxM0lxOWtDZGVpYWhTdnJtU1lhTzJSd2I4QnVhaUppaUJ2NWo4aVRJeTRkSUFrdzJGMTN1NTU3QlJEaDk0cU5yUllGNm1Oc2VmNEgxWVhtaE9TalZ6LXBaaVhoS1NicWl3RDUxQlR5THlfZmxxNmRkc2JNUjI?oc=5)
+
+---
+
+### [Ein männlicher Student musste mit einem Magendurchbruch ins Krankenhaus eingeliefert werden, nachdem er vor einer Prüfung anhaltende Bauchschmerzen verspürt hatte.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMDBmOEdtZFd6b2NrRXhTamF0VXdmNzhDcGJVcHFFMm5DaXRhNHprSFprZUNMNGZrX1pEUkdvcms3MTNnYWFGMUljTVFMa0FnQ185ejJYc0tfM2ZyYzF1b29LdXVOeTI4UzlUYzk4cldwY2hUWkpIdzU2V3pQM1dlSU11cGFpNHZTd2RPcDhYcFFubkJIUHdpNGRNeVA5YWs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Magendurchbruch</span>
+
+<span class="news-basis">Bezug: “Magendurchbruch” → vorhergesagte Indikation „peptic ulcer perforation“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMDBmOEdtZFd6b2NrRXhTamF0VXdmNzhDcGJVcHFFMm5DaXRhNHprSFprZUNMNGZrX1pEUkdvcms3MTNnYWFGMUljTVFMa0FnQ185ejJYc0tfM2ZyYzF1b29LdXVOeTI4UzlUYzk4cldwY2hUWkpIdzU2V3pQM1dlSU11cGFpNHZTd2RPcDhYcFFubkJIUHdpNGRNeVA5YWs?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Magendurchbruch (peptic ulcer perforation)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Magendurchbruch (peptic ulcer perforation). 4 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Magendurchbruch (peptic ulcer perforation). 5 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/peptic-ulcer-perforation/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Magendurchbruch (peptic ulcer perforation)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Magendurchbruch (peptic ulcer perforation)?">
-<strong>Magendurchbruch (peptic ulcer perforation)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Magendurchbruch (peptic ulcer perforation)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Magendurchbruch�
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
 
 ### [Junge erleidet nach 3 Wochen Bauchschmerzen einen Magendurchbruch; Ärzte warnen vor gefährlichen Anzeichen.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVFh2OUtoZ3JTOUo1dWl3UEpqRWlEM04tMjhqWFVJMnZPMjE0YTh0elFxMk9IakNSWlo0VWIyVG5vQVpmODB2QmZJeHBHbUU5bzR6UnZQWFhrTG1QLVl2Y2RRZ2Q1Zzh6TGRTVnc0dy1HZDhvZlRFU2t0OGRiR0lEeEswbmRmZE1JT3h2bi1sb3V0c2NqVTdrREEzY2ZHdFBfeTZz?oc=5)
 
@@ -45,6 +45,14 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVFh2OU
 2026-12-24
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZDF5WURpTDE1MlZfYlhvU2k1b3RxM0lxOWtDZGVpYWhTdnJtU1lhTzJSd2I4QnVhaUppaUJ2NWo4aVRJeTRkSUFrdzJGMTN1NTU3QlJEaDk0cU5yUllGNm1Oc2VmNEgxWVhtaE9TalZ6LXBaaVhoS1NicWl3RDUxQlR5THlfZmxxNmRkc2JNUjI?oc=5)
+
+---
+
+### [Ein männlicher Student musste mit einem Magendurchbruch ins Krankenhaus eingeliefert werden, nachdem er vor einer Prüfung anhaltende Bauchschmerzen verspürt hatte.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMDBmOEdtZFd6b2NrRXhTamF0VXdmNzhDcGJVcHFFMm5DaXRhNHprSFprZUNMNGZrX1pEUkdvcms3MTNnYWFGMUljTVFMa0FnQ185ejJYc0tfM2ZyYzF1b29LdXVOeTI4UzlUYzk4cldwY2hUWkpIdzU2V3pQM1dlSU11cGFpNHZTd2RPcDhYcFFubkJIUHdpNGRNeVA5YWs?oc=5)
+
+2026-12-24
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMDBmOEdtZFd6b2NrRXhTamF0VXdmNzhDcGJVcHFFMm5DaXRhNHprSFprZUNMNGZrX1pEUkdvcms3MTNnYWFGMUljTVFMa0FnQ185ejJYc0tfM2ZyYzF1b29LdXVOeTI4UzlUYzk4cldwY2hUWkpIdzU2V3pQM1dlSU11cGFpNHZTd2RPcDhYcFFubkJIUHdpNGRNeVA5YWs?oc=5)
 
 ---
 
