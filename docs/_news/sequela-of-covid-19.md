@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Long Covid (sequela of covid-19)"
+title: "Nachrichten zu Post-Covid (sequela of covid-19)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 35 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Post-Covid (sequela of covid-19). 36 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
-# Nachrichten zu Long Covid (sequela of covid-19)
+# Nachrichten zu Post-Covid (sequela of covid-19)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Long Covid (sequela of covid-19)?">
-<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>35 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Post-Covid (sequela of covid-19)?">
+<strong>Post-Covid (sequela of covid-19)</strong> hat derzeit <strong>36 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long Covid“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Post-Covid“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long Covid“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (35)
+## Verwandte Nachrichten (36)
+
+### [Post-Covid: 94 Studien zeigen, wann die Beschwerden nachlassen](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTms1cjZQZXNPcHhXSWlZNUpnMlp4S0NjQ2hOT1c4d1A2Z1R6Q2M2M2htZ2J2N3llTHZxUFlsVERaN19NZnlfeDF6QWRGbDFIUXVmYV9xaW1mSkJuWEJqMi1wNHl5MXRvb1pqa19sU3p0RUd1MExPOFBJeHBjcFBkT0tfOUVlMVdQYjBrRWt0alJLSXl3dDkya2JLdWVDcGZtUzJsT0dlX0VYcURXczg1aHEwU2F0SE5CcWRmSA?oc=5)
+
+2026-12-25
+
+Quelle: [Handelsblatt](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTms1cjZQZXNPcHhXSWlZNUpnMlp4S0NjQ2hOT1c4d1A2Z1R6Q2M2M2htZ2J2N3llTHZxUFlsVERaN19NZnlfeDF6QWRGbDFIUXVmYV9xaW1mSkJuWEJqMi1wNHl5MXRvb1pqa19sU3p0RUd1MExPOFBJeHBjcFBkT0tfOUVlMVdQYjBrRWt0alJLSXl3dDkya2JLdWVDcGZtUzJsT0dlX0VYcURXczg1aHEwU2F0SE5CcWRmSA?oc=5)
+
+---
 
 ### [Long Covid & ME/CFS - Hilfe, wenn das ganze Leben zum Leidensweg wird - Kronen Zeitung](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1KN3prMV8zOExyaGYtX1NIeU15eERfeTBQYldQejhrXzcyVXFMOXpiaHNwVk9sNFU5U1gwR1JUZ2dGZw?oc=5)
 
