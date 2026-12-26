@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu FIRES (febrile infection-related epilepsy syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu FIRES (febrile infection-related epilepsy syndrome). 16 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu FIRES (febrile infection-related epilepsy syndrome). 17 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „FIRES“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (16)
+## Verwandte Nachrichten (17)
 
 ### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTFpUXpIX1ptLVN1WXJXZnZULTFtR0VydVJRdGdoMTBHdXh2ZHZWc3BrRDVNM0VnWmp5aTZZYXZxT1R5VzFGd2RleXVnODh3QXZCbFQ2dlhBWTJnZXhSSjRGU3JqMC0xZmxFb2k0Q01JZm1oOTY2SlVWWnhGN3pBYXhvbkdUdmRzd1YwaDVWWVluTmxyemF0WUFJNVBWTDFua3BkUXpwQkhLUjlsek1yWkpOWTBMQ2tMakE?oc=5)
 
@@ -53,6 +53,14 @@ Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeG10Y
 2026-12-21
 
 Quelle: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXRjWFZYaFBNT0k3ZXA5cFBuYllmb011TEgxeElxSDZMbk1EVl9wcWxEWnJuR1pjMnkweF9TVzlVVlFOSlZOZzI4U2UzU1hSZkEycFh5Mkxoc0Fzcmt3NERBZmQyUUoxTlRiaTVvUU1CM3V0dE82ZnRvTFRjZzlsWGlsMHY1Y2U4QnVsc2d3Y2xDSmNXRmRXRFA4dGMwaUhNeTMtWXpvd3NiWDFXWVZUOFkyZw?oc=5)
+
+---
+
+### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUh1ak9SbTc3dVJnWTNJaURUSW8wYy1TdnNtQXVYZWhRMWYtc09qWmtmTjd6bjFPTXQ3R2hoWmxIZXAtOE9HMlZlUTJxWkY3OE0yYmg5TkNpUklUdy1VRlFtemtLQjZ1S3JXYUJtOTZSbnktMDlleFNqd0VUU3U2bzVkenlEYTktV0JPNHlaYlBKSTJUM2dJcHZaa2o2UHBEZkQ4b1NfMk81VGJoY0Q5VHNwOA?oc=5)
+
+2026-12-21
+
+Quelle: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUh1ak9SbTc3dVJnWTNJaURUSW8wYy1TdnNtQXVYZWhRMWYtc09qWmtmTjd6bjFPTXQ3R2hoWmxIZXAtOE9HMlZlUTJxWkY3OE0yYmg5TkNpUklUdy1VRlFtemtLQjZ1S3JXYUJtOTZSbnktMDlleFNqd0VUU3U2bzVkenlEYTktV0JPNHlaYlBKSTJUM2dJcHZaa2o2UHBEZkQ4b1NfMk81VGJoY0Q5VHNwOA?oc=5)
 
 ---
 

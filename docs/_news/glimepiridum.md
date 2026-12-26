@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Glimepiridum. 9 vorhergesagte Indikationen."
 permalink: /news/glimepiridum/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Glimepiridum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Glimepiridum?">
-<strong>Glimepiridum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Glimepiridum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Glimepiridum mit d
 <p><a href="{{ '/drugs/glimepiridum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
 
 ### [Warum müssen ältere Erwachsene und Menschen mit Diabetes bei kaltem Wetter besondere Vorsichtsmaßnahmen gegen Nierensteine ​​treffen?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjh5eVFxd0RmQnUwUjFBMVAtSFB0VUxUbWJMMTZMbUtGcVI4VHJ3bFptVUtzMWctbm94QVQ0LTlKVnpEYUVhbXhNNlVhUkZMd21tNE5OX2NINjBNUmdHZXZSOUhzcC0wZmhndmFTVFZ4WEIweWtZVTdYeUVpcFVBMmU0R3V1RF9WNEdYVjJtaGQyTVcxOVR1N1prelZ0ZV9rci04YnhMSmU?oc=5)
 
@@ -50,6 +50,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Glimepiridum mit d
 <span class="news-basis">Bezug: “Diabetes” → ursprüngliche Indikation</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjh5eVFxd0RmQnUwUjFBMVAtSFB0VUxUbWJMMTZMbUtGcVI4VHJ3bFptVUtzMWctbm94QVQ0LTlKVnpEYUVhbXhNNlVhUkZMd21tNE5OX2NINjBNUmdHZXZSOUhzcC0wZmhndmFTVFZ4WEIweWtZVTdYeUVpcFVBMmU0R3V1RF9WNEdYVjJtaGQyTVcxOVR1N1prelZ0ZV9rci04YnhMSmU?oc=5)
+
+---
+
+### [Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Diabetes</span> <span class="news-indication-tag">Gicht</span>
+
+<span class="news-basis">Bezug: “Diabetes” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5)
 
 ---
 

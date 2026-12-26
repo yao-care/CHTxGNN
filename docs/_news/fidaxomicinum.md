@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Fidaxomicinum. 9 vorhergesagte Indikationen."
 permalink: /news/fidaxomicinum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Fidaxomicinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Fidaxomicinum?">
-<strong>Fidaxomicinum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Fidaxomicinum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Fidaxomicinum mit 
 <p><a href="{{ '/drugs/fidaxomicinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Gerstenkorn Baumschule: Familieninterne Betriebsübergabe](https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Gerstenkorn</span>
+
+<span class="news-basis">Bezug: “Gerstenkorn” → vorhergesagte Indikation „hordeolum“ (L5)</span>
+
+Quelle: [Gabot.de](https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5)
+
+---
 
 ### [Heiko Gerstenkorn führt Frachtabfertiger am Flughafen Hannover künftig allein](https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1F4OVhqMlZDUXEybmNFLTJFVnV5OThYcnJHQmh2N3RzNGJSRFhhTFBUc0NybW9NVTFLVUdHSFlTVGFLN3lMMWhNRVp5U3hya2xMdlFBbDFpVFlncFRLdnFFT2tBM2V2b2pyb3RTMk9zaVVSLW9LSTlPSWJxMHZjOXJSd2V0RkJiTERLZVRxSWFZaXA2MllGbzh0MjlrcjA?oc=5)
 

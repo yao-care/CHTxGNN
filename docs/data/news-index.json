@@ -1,7 +1,373 @@
 {
-  "generated": "2026-12-25T23:14:34.713941+00:00",
-  "count": 521,
+  "generated": "2026-12-26T03:24:24.658904+00:00",
+  "count": 526,
   "news": [
+    {
+      "id": "1bd0c08ec5e0",
+      "title": "Harnsäure im Blut: Was hohe Werte bedeuten und wann Gicht infrage kommt",
+      "published": "2026-12-25T12:15:45+00:00",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vNVlKbTF6R1gyTFhWd1Eyd29jSDl1ZU9ZTWFQdDhzSFZQTm5ic1RNWHBqeDN2OGFldVozdDZ4NU9VZ1ZyNjNQbnh5QVJjb1RucmxsZFNwbHk0eGQ4YmdBN2dYb3ZCb3JUeDVUTE5OLWtGdmRlRE1QaFhzdF80Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht",
+          "related_drugs": [
+            {
+              "slug": "bosentanum",
+              "name": "Bosentanum",
+              "url": "/drugs/bosentanum/"
+            },
+            {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e0e8e492852",
+      "title": "Gerstenkorn Baumschule: Familieninterne Betriebsübergabe",
+      "published": "2026-12-24T07:07:19+00:00",
+      "sources": [
+        {
+          "name": "Gabot.de",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hordeolum",
+          "keyword": "Gerstenkorn",
+          "related_drugs": [
+            {
+              "slug": "fidaxomicinum",
+              "name": "Fidaxomicinum",
+              "url": "/drugs/fidaxomicinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51b3e2f3ebb0",
+      "title": "Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory",
+      "published": "2026-12-22T05:26:45+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTFpUXpIX1ptLVN1WXJXZnZULTFtR0VydVJRdGdoMTBHdXh2ZHZWc3BrRDVNM0VnWmp5aTZZYXZxT1R5VzFGd2RleXVnODh3QXZCbFQ2dlhBWTJnZXhSSjRGU3JqMC0xZmxFb2k0Q01JZm1oOTY2SlVWWnhGN3pBYXhvbkdUdmRzd1YwaDVWWVluTmxyemF0WUFJNVBWTDFua3BkUXpwQkhLUjlsek1yWkpOWTBMQ2tMakE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "27baa8631561",
+      "title": "Haile-Selassie gewinnt Chicago Fires Saisonpreise 2026",
+      "published": "2026-12-22T03:30:44+00:00",
+      "sources": [
+        {
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeG10YTdTdXBDd2gyRnFqUnQzSFkxNnF2cnZBZDRTYmRsT1dUalhFVjB5aWcwWDlWUUVGVkREekRVRm1nLUllYURyN0JoNXNiQkJ5U2VVWEJFbGxqOHFQbUJDR0ppSzlOSExmU2RJSzhMdmFHS2VOMFA1VWZPMjNoLWp1MnlrVFFSVVJEUERiQXJiN3ZxYTVUNE5zeVlfekNTQVVNeDA4emI2MHIwQkZGS1NaN1NVQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5bc9a1d9331",
+      "title": "Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung",
+      "published": "2026-12-22T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht",
+          "related_drugs": [
+            {
+              "slug": "bosentanum",
+              "name": "Bosentanum",
+              "url": "/drugs/bosentanum/"
+            },
+            {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cab156dc28c5",
+      "title": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd",
+      "published": "2026-12-21T08:52:40+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUh1ak9SbTc3dVJnWTNJaURUSW8wYy1TdnNtQXVYZWhRMWYtc09qWmtmTjd6bjFPTXQ3R2hoWmxIZXAtOE9HMlZlUTJxWkY3OE0yYmg5TkNpUklUdy1VRlFtemtLQjZ1S3JXYUJtOTZSbnktMDlleFNqd0VUU3U2bzVkenlEYTktV0JPNHlaYlBKSTJUM2dJcHZaa2o2UHBEZkQ4b1NfMk81VGJoY0Q5VHNwOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff2754cd4988",
+      "title": "Der Albtraum von „verkrampften Beinen und schlaflosen Nächten“ aufgrund von Gicht und der Weg zurück zu flexiblen Beinen im Alter von 54 Jahren.",
+      "published": "2026-12-21T04:58:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVMyTGx4TlJGQ09ta3otQVZpLS1sandWVUJta3NJaDNYZXgzS1liRWc0dFJUb0xoV0M0dWtKSkNjdXB1VDJ0Si1pYkpxY3dfbFR6Ul9rWTNmdXRBclZJQmh0SnNpa3RNZVpDX2JiX245d3Q1cDRBLXVpc1Fmb0Zic3ZQTkRneVBlWGRPNmdERTR4bFJHQVM4LTlrbV9iMHMycnZ0cDRndU1BRHZsWWFSUFpDNWJPS2VBUjlId2FILXFqZHM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht",
+          "related_drugs": [
+            {
+              "slug": "bosentanum",
+              "name": "Bosentanum",
+              "url": "/drugs/bosentanum/"
+            },
+            {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6aeaaa5a0d69",
+      "title": "Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm",
+      "published": "2026-12-20T00:08:30+00:00",
+      "sources": [
+        {
+          "name": "TV Spielfilm",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fatty acid hydroxylase-associated neurodegeneration",
+          "keyword": "FAHN",
+          "related_drugs": [
+            {
+              "slug": "miglustatum",
+              "name": "Miglustatum",
+              "url": "/drugs/miglustatum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "6adb8602df1d",
       "title": "Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“",
@@ -402,76 +768,6 @@
               "slug": "risdiplamum",
               "name": "Risdiplamum",
               "url": "/drugs/risdiplamum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -2490,56 +2786,6 @@
       ]
     },
     {
-      "id": "51b3e2f3ebb0",
-      "title": "Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory",
-      "published": "2026-12-22T05:26:45+00:00",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTFpUXpIX1ptLVN1WXJXZnZULTFtR0VydVJRdGdoMTBHdXh2ZHZWc3BrRDVNM0VnWmp5aTZZYXZxT1R5VzFGd2RleXVnODh3QXZCbFQ2dlhBWTJnZXhSSjRGU3JqMC0xZmxFb2k0Q01JZm1oOTY2SlVWWnhGN3pBYXhvbkdUdmRzd1YwaDVWWVluTmxyemF0WUFJNVBWTDFua3BkUXpwQkhLUjlsek1yWkpOWTBMQ2tMakE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazamum",
-              "name": "Clobazamum",
-              "url": "/drugs/clobazamum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "27baa8631561",
-      "title": "Haile-Selassie gewinnt Chicago Fires Saisonpreise 2026",
-      "published": "2026-12-22T03:30:44+00:00",
-      "sources": [
-        {
-          "name": "KarloBag.eu",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeG10YTdTdXBDd2gyRnFqUnQzSFkxNnF2cnZBZDRTYmRsT1dUalhFVjB5aWcwWDlWUUVGVkREekRVRm1nLUllYURyN0JoNXNiQkJ5U2VVWEJFbGxqOHFQbUJDR0ppSzlOSExmU2RJSzhMdmFHS2VOMFA1VWZPMjNoLWp1MnlrVFFSVVJEUERiQXJiN3ZxYTVUNE5zeVlfekNTQVVNeDA4emI2MHIwQkZGS1NaN1NVQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazamum",
-              "name": "Clobazamum",
-              "url": "/drugs/clobazamum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "61fb3996d11b",
       "title": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd",
       "published": "2026-12-21T09:06:52+00:00",
@@ -2609,31 +2855,6 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6aeaaa5a0d69",
-      "title": "Weihnachtszauber mit Marcus Fahn im TV - Sendung - TV Spielfilm",
-      "published": "2026-12-20T00:08:30+00:00",
-      "sources": [
-        {
-          "name": "TV Spielfilm",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHBLSy1WM3VSY0ZaUGk5X3NJcm5HdzhlU3MwVHNfT05vaEZPYlk3SlBMc0F0cVZnUnItSnhBUE80T3EtcVVkRFBmN3hRNENUWHE4Rzk5cm9ZZlpZbGRpRUVJaVRpelVUcW54VkxYdHJocEdPbFRwNkFhM01tQVloTTJ6MndxeHRUa0IySnRmTVdpZk9fbmYxOTMta0pISkc2M2dqUlI2LU00dGxsUXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fatty acid hydroxylase-associated neurodegeneration",
-          "keyword": "FAHN",
-          "related_drugs": [
-            {
-              "slug": "miglustatum",
-              "name": "Miglustatum",
-              "url": "/drugs/miglustatum/"
             }
           ]
         }

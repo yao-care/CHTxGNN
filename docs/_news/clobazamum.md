@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Clobazamum. 10 vorhergesagte Indikationen."
 permalink: /news/clobazamum/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Clobazamum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Clobazamum?">
-<strong>Clobazamum</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Clobazamum</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Clobazamum mit den
 <p><a href="{{ '/drugs/clobazamum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (23)
 
 ### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
 
@@ -81,6 +81,16 @@ Quelle: [KarloBag.eu](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeG10Y
 <span class="news-basis">Bezug: “FIRES” → vorhergesagte Indikation „Fieberhaftes infektionsassoziiertes Epilepsiesyndrom (febrile infection-related epilepsy syndrome)“ (L5)</span>
 
 Quelle: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXRjWFZYaFBNT0k3ZXA5cFBuYllmb011TEgxeElxSDZMbk1EVl9wcWxEWnJuR1pjMnkweF9TVzlVVlFOSlZOZzI4U2UzU1hSZkEycFh5Mkxoc0Fzcmt3NERBZmQyUUoxTlRiaTVvUU1CM3V0dE82ZnRvTFRjZzlsWGlsMHY1Y2U4QnVsc2d3Y2xDSmNXRmRXRFA4dGMwaUhNeTMtWXpvd3NiWDFXWVZUOFkyZw?oc=5)
+
+---
+
+### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUh1ak9SbTc3dVJnWTNJaURUSW8wYy1TdnNtQXVYZWhRMWYtc09qWmtmTjd6bjFPTXQ3R2hoWmxIZXAtOE9HMlZlUTJxWkY3OE0yYmg5TkNpUklUdy1VRlFtemtLQjZ1S3JXYUJtOTZSbnktMDlleFNqd0VUU3U2bzVkenlEYTktV0JPNHlaYlBKSTJUM2dJcHZaa2o2UHBEZkQ4b1NfMk81VGJoY0Q5VHNwOA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Bezug: “FIRES” → vorhergesagte Indikation „Fieberhaftes infektionsassoziiertes Epilepsiesyndrom (febrile infection-related epilepsy syndrome)“ (L5)</span>
+
+Quelle: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUh1ak9SbTc3dVJnWTNJaURUSW8wYy1TdnNtQXVYZWhRMWYtc09qWmtmTjd6bjFPTXQ3R2hoWmxIZXAtOE9HMlZlUTJxWkY3OE0yYmg5TkNpUklUdy1VRlFtemtLQjZ1S3JXYUJtOTZSbnktMDlleFNqd0VUU3U2bzVkenlEYTktV0JPNHlaYlBKSTJUM2dJcHZaa2o2UHBEZkQ4b1NfMk81VGJoY0Q5VHNwOA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Gerstenkorn (hordeolum)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Gerstenkorn (hordeolum). 2 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Gerstenkorn (hordeolum). 3 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/hordeolum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Gerstenkorn (hordeolum)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Gerstenkorn (hordeolum)?">
-<strong>Gerstenkorn (hordeolum)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Gerstenkorn (hordeolum)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Gerstenkorn“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Gerstenkorn Baumschule: Familieninterne Betriebsübergabe](https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5)
+
+2026-12-24
+
+Quelle: [Gabot.de](https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0pvZWQ5NE1JN2ZCbEJmamZqVEtwTUg4ajBlTkVjZWcxMER3bDY4VF9GMkhJdjlMMkNZaEZaV0dEd0pNd0NEVjFGR0xxVTJYc2xsS204V21mOXpSTUlsUzBtYy15NGFUOVlfemM5b2RodHIyeHJpbWNicEtCRmpZcmN1LXRvcWhCc1lfSlNEYXdlU3ZJWEZGaWhiUTlFdw?oc=5)
+
+---
 
 ### [Heiko Gerstenkorn führt Frachtabfertiger am Flughafen Hannover künftig allein](https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1F4OVhqMlZDUXEybmNFLTJFVnV5OThYcnJHQmh2N3RzNGJSRFhhTFBUc0NybW9NVTFLVUdHSFlTVGFLN3lMMWhNRVp5U3hya2xMdlFBbDFpVFlncFRLdnFFT2tBM2V2b2pyb3RTMk9zaVVSLW9LSTlPSWJxMHZjOXJSd2V0RkJiTERLZVRxSWFZaXA2MllGbzh0MjlrcjA?oc=5)
 
