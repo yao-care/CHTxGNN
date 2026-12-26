@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bimatoprostum. 10 vorhergesagte Indikationen."
 permalink: /news/bimatoprostum/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Bimatoprostum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bimatoprostum?">
-<strong>Bimatoprostum</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bimatoprostum</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bimatoprostum mit 
 <p><a href="{{ '/drugs/bimatoprostum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (15)
+## Verwandte Nachrichten (16)
+
+### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Hypertonie</span>
+
+<span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
+
+---
 
 ### [Haarausfall im Alter von 24 Jahren](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
 

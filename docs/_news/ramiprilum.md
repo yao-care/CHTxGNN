@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ramiprilum. 9 vorhergesagte Indikationen."
 permalink: /news/ramiprilum/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Ramiprilum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ramiprilum?">
-<strong>Ramiprilum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Ramiprilum</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ramiprilum mit den
 <p><a href="{{ '/drugs/ramiprilum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (8)
+
+### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Hypertonie</span>
+
+<span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
+
+---
 
 ### [Hirnblutung, Koma – Ski-Star hat über Rückkehr auf Sturz-Piste entschieden](https://news.google.com/rss/articles/CBMikwFBVV95cUxONDlvNlZidXl6dm9Ic21xbzkwVlhIenNiS0EwQ3htVjJwQWNBdXppOG8wNlBWeVNkNHVoUUhrMERNNkhoWFltTWJMdGFBZDdZUHNMUW1qNjBpLUJrdUd1Qm9oQUlzUmJFTnFjSVlsWUlTaTZsa0hEdHYtOFlEOTVFc0lINnJCcFBfUm5zS0VMdGd0eU0?oc=5)
 

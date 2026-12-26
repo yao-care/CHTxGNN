@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Sotaterceptum. 10 vorhergesagte Indikationen."
 permalink: /news/sotaterceptum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Nachrichten zu Sotaterceptum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Sotaterceptum?">
-<strong>Sotaterceptum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Sotaterceptum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Sotaterceptum mit 
 <p><a href="{{ '/drugs/sotaterceptum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (5)
+
+### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Hypertonie</span>
+
+<span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
+
+Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
+
+---
 
 ### [Bluthochdruck: Ab wann wird’s gefährlich – und welche einfache Veränderung Ihren Wert deutlich senkt](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkNHdlk0cUxZZTNpZXlZcnZRdnJUUE5GLW9kRVVqdFJDS091cGswZ3pMUGU0UUlQTmtwZzBhaTZoM1B2RVhQRU9QN21QMUJfbTJoVHFmZDZzY2FCd2wwMU9vZ3RJdjVFUnZBNFU1MThHMkg3VW1jZ0ZTYzdwZVBqT2JTMy1OcnR4NWlBRm9lalpXeEJqeXg4bWpKanY1ZzB3RlZGNVBmODRqMGY5Mk93b0NHN3Y3WWlQUm9Z?oc=5)
 

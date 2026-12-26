@@ -1,64 +1,23 @@
 {
-  "generated": "2026-12-26T10:38:35.183469+00:00",
-  "count": 527,
+  "generated": "2026-12-26T16:40:33.965836+00:00",
+  "count": 528,
   "news": [
     {
-      "id": "fd3004fa622c",
-      "title": "Post-Covid: 94 Studien zeigen, wann die Beschwerden nachlassen",
-      "published": "2026-12-25T08:18:43+00:00",
+      "id": "e2d346ae649a",
+      "title": "Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung",
+      "published": "2026-12-23T03:10:00+00:00",
       "sources": [
         {
-          "name": "Handelsblatt",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTms1cjZQZXNPcHhXSWlZNUpnMlp4S0NjQ2hOT1c4d1A2Z1R6Q2M2M2htZ2J2N3llTHZxUFlsVERaN19NZnlfeDF6QWRGbDFIUXVmYV9xaW1mSkJuWEJqMi1wNHl5MXRvb1pqa19sU3p0RUd1MExPOFBJeHBjcFBkT0tfOUVlMVdQYjBrRWt0alJLSXl3dDkya2JLdWVDcGZtUzJsT0dlX0VYcURXczg1aHEwU2F0SE5CcWRmSA?oc=5"
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Post-Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "793e2b74d0d8",
-      "title": "Long Covid: Symptome, Ursachen, Dauer und Behandlung - Forschung und Wissen",
-      "published": "2026-12-22T05:32:25+00:00",
-      "sources": [
-        {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NWFseEZSa0tZMGRJWVJMV0kyVFJTNzlfWXB4T2x1M2dkUENrTnhuai10UEN0Q1VnQmhzbEU2QjJXRThvZm9pN1NyNU5aTmVURDdkQ0FkbS1tMnFMRTFYRlZNSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid",
-          "related_drugs": [
-            {
-              "slug": "aciclovirum",
-              "name": "Aciclovirum",
-              "url": "/drugs/aciclovirum/"
-            },
-            {
-              "slug": "famciclovirum",
-              "name": "Famciclovirum",
-              "url": "/drugs/famciclovirum/"
-            }
-          ]
+          "name": "hypertension",
+          "keyword": "Hypertonie",
+          "related_drugs": []
         }
       ]
     },
@@ -127,6 +86,66 @@
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd3004fa622c",
+      "title": "Post-Covid: 94 Studien zeigen, wann die Beschwerden nachlassen",
+      "published": "2026-12-25T08:18:43+00:00",
+      "sources": [
+        {
+          "name": "Handelsblatt",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTms1cjZQZXNPcHhXSWlZNUpnMlp4S0NjQ2hOT1c4d1A2Z1R6Q2M2M2htZ2J2N3llTHZxUFlsVERaN19NZnlfeDF6QWRGbDFIUXVmYV9xaW1mSkJuWEJqMi1wNHl5MXRvb1pqa19sU3p0RUd1MExPOFBJeHBjcFBkT0tfOUVlMVdQYjBrRWt0alJLSXl3dDkya2JLdWVDcGZtUzJsT0dlX0VYcURXczg1aHEwU2F0SE5CcWRmSA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Post-Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "793e2b74d0d8",
+      "title": "Long Covid: Symptome, Ursachen, Dauer und Behandlung - Forschung und Wissen",
+      "published": "2026-12-22T05:32:25+00:00",
+      "sources": [
+        {
+          "name": "Forschung und Wissen",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NWFseEZSa0tZMGRJWVJMV0kyVFJTNzlfWXB4T2x1M2dkUENrTnhuai10UEN0Q1VnQmhzbEU2QjJXRThvZm9pN1NyNU5aTmVURDdkQ0FkbS1tMnFMRTFYRlZNSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
             }
           ]
         }
