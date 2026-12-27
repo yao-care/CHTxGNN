@@ -44,6 +44,36 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanibum mit d
 
 ## Verwandte Nachrichten (50)
 
+### [Patrice Aminati: Gehirn-OP wegen Metastasen? Nächster Rückschlag im Kampf gegen den Krebs!](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhEc1BFaVplZV9ueDV4VzctT2ZRY1pDbTE3ZUR6aWNXWmRwRWJPZTVVUFB4MkR1el9uaVU3UUNUNXVqcVVpa2dkZHhHeXVFVVFXdHUtZDk2eXBQOEZnUC1LNl8wc0JkLXVKYTJGQlRMU3luVVBZUXJMUkFNTW0tYmhucjRmVVI3VEstem5EWnQwMUlNZUVxblJKX1IwOExkTFRoS2p5MnNBTVFDSFk2ZDBNeHJwdWlNLWdJTWRpa3FCZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Schlagerpuls](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhEc1BFaVplZV9ueDV4VzctT2ZRY1pDbTE3ZUR6aWNXWmRwRWJPZTVVUFB4MkR1el9uaVU3UUNUNXVqcVVpa2dkZHhHeXVFVVFXdHUtZDk2eXBQOEZnUC1LNl8wc0JkLXVKYTJGQlRMU3luVVBZUXJMUkFNTW0tYmhucjRmVVI3VEstem5EWnQwMUlNZUVxblJKX1IwOExkTFRoS2p5MnNBTVFDSFk2ZDBNeHJwdWlNLWdJTWRpa3FCZw?oc=5)
+
+---
+
+### [Krebs-Rückschlag für Patrice Aminati](https://news.google.com/rss/articles/CBMiekFVX3lxTE52M292SHpYeHRuNUlWeDgzQWZjTVFYSjF3UDFoeDY2TU5ZNG1GR25EMXF0blIzWlhDeUVpZzVlUjJMelM2Yl9QbllZZ0tUVzRuVXptbDd6UVFMOWFGeGhCSnBwVWpoelh3S21wWkpfZTdrRnRialVlVVRR0gF_QVVfeXFMT19wSTRpdVBYZjRQQU96TEhYTGg0MU9NVks1V1BOWkRaQ1RIMjhyRmtoXzYtRXZISVlqRlRKNC11c2tUbHhnQ1BScEktaVFzV3R0b3ExX1FIbTFiVmdjNjhhM1BlMlhkRy1YRFBtODFHSE5mMUdLbWtMUS1icFRXRQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [oe24](https://news.google.com/rss/articles/CBMiekFVX3lxTE52M292SHpYeHRuNUlWeDgzQWZjTVFYSjF3UDFoeDY2TU5ZNG1GR25EMXF0blIzWlhDeUVpZzVlUjJMelM2Yl9QbllZZ0tUVzRuVXptbDd6UVFMOWFGeGhCSnBwVWpoelh3S21wWkpfZTdrRnRialVlVVRR0gF_QVVfeXFMT19wSTRpdVBYZjRQQU96TEhYTGg0MU9NVks1V1BOWkRaQ1RIMjhyRmtoXzYtRXZISVlqRlRKNC11c2tUbHhnQ1BScEktaVFzV3R0b3ExX1FIbTFiVmdjNjhhM1BlMlhkRy1YRFBtODFHSE5mMUdLbWtMUS1icFRXRQ?oc=5)
+
+---
+
+### [Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+---
+
 ### [Ein Herz für den kleinen Kämpfer - Cancer Fighters](https://news.google.com/rss/articles/CBMif0FVX3lxTFAxUnZEUTJBSFNHR25LYWtWSlJmRE1ocEh2M3JOdnlPajVWQ3BfUFZnbmFQenc1OFFPT0xKOURhaXZpNlkzRFo0Y2lMNTctYjByWnQ2cDAtQzc1R3pGaFp5ZmdiczZNblppRVF3dDNBMHdNUHl1T1I0RmFoekVXMzg?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span>
@@ -511,36 +541,6 @@ Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV9
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNSmN2dUJCMTFrdkVUWkY2TDRlcTBjRFRtbzlwQWNhWTdWa1lDTl9YVFBmRWhsSUQwS2hteEROTjN6UWhtRUdHb0RwTmJSZzFlSEhkZHlnZmU3VGJUSHVmVF9jbVQ1RWJ4cFZYSElrMDFHWE5QaFNMUnpVVXp1X0NvUVI3Q2VnUDZNaEZPRDM1eG5yeTVjY0xsdXA4Rzlxdw?oc=5)
-
----
-
-### [Krebs auf der Spur – mit einem Pieks](https://news.google.com/rss/articles/CBMib0FVX3lxTE43Ympxc0tZVC1zYmpXSXlkR2VyN0twZF9hMU96MTRNUXVGQnZiN2trYmI4SEVzbTllNExPT3VVdDd2ZjNYQzFuQmxlcG5JbjlRSWNzXzBTbW5zbzh4QTU3eXdVb05NS1d6WWZvZDNWONIBdEFVX3lxTFBWZWxCVGk1YTdVeEp5Yk1wNmNnNXpEcVBHZnRRZDc1QUk1WkxTXzJxWkRLajNXc0xDQjRGZ1RsVG9fck84ZzJ2d3ljUHNZVnRqVF9lQmhBUlBoTkxaQTdnUXllclRpWGRjbDBIX19FM0tZeVJ2?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [SZ.de](https://news.google.com/rss/articles/CBMib0FVX3lxTE43Ympxc0tZVC1zYmpXSXlkR2VyN0twZF9hMU96MTRNUXVGQnZiN2trYmI4SEVzbTllNExPT3VVdDd2ZjNYQzFuQmxlcG5JbjlRSWNzXzBTbW5zbzh4QTU3eXdVb05NS1d6WWZvZDNWONIBdEFVX3lxTFBWZWxCVGk1YTdVeEp5Yk1wNmNnNXpEcVBHZnRRZDc1QUk1WkxTXzJxWkRLajNXc0xDQjRGZ1RsVG9fck84ZzJ2d3ljUHNZVnRqVF9lQmhBUlBoTkxaQTdnUXllclRpWGRjbDBIX19FM0tZeVJ2?oc=5)
-
----
-
-### [Krebs wurde in einem Muttermal in einer empfindlichen Körperregion entdeckt; die neunmonatige Behandlung kostete 700 Millionen VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
-
----
-
-### [Heidelberg Pharma: Telix startet neuen FDA-Anlauf für Nierenkrebs-Diagnostikum](https://news.google.com/rss/articles/CBMifEFVX3lxTE0wanZQNmtkeklsUUhqaHRmRGZ6RHpjNmtSYS1RTklrdDFUVVBYNzY3ZEx5NEhiaklodjd0bDlMQXlFNVRJa243UzRQbG1keGEybGg0Z0RrQk5KdW5NWUozdVhpUkhHX2NHUGhJUHhkVGNfVGpYcFZ5R19KRFY?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
-
-Quelle: [4investors.de](https://news.google.com/rss/articles/CBMifEFVX3lxTE0wanZQNmtkeklsUUhqaHRmRGZ6RHpjNmtSYS1RTklrdDFUVVBYNzY3ZEx5NEhiaklodjd0bDlMQXlFNVRJa243UzRQbG1keGEybGg0Z0RrQk5KdW5NWUozdVhpUkhHX2NHUGhJUHhkVGNfVGpYcFZ5R19KRFY?oc=5)
 
 ---
 

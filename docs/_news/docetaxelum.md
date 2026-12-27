@@ -41,6 +41,36 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Docetaxelum mit de
 
 ## Verwandte Nachrichten (50)
 
+### [Patrice Aminati: Gehirn-OP wegen Metastasen? Nächster Rückschlag im Kampf gegen den Krebs!](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhEc1BFaVplZV9ueDV4VzctT2ZRY1pDbTE3ZUR6aWNXWmRwRWJPZTVVUFB4MkR1el9uaVU3UUNUNXVqcVVpa2dkZHhHeXVFVVFXdHUtZDk2eXBQOEZnUC1LNl8wc0JkLXVKYTJGQlRMU3luVVBZUXJMUkFNTW0tYmhucjRmVVI3VEstem5EWnQwMUlNZUVxblJKX1IwOExkTFRoS2p5MnNBTVFDSFk2ZDBNeHJwdWlNLWdJTWRpa3FCZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [Schlagerpuls](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhEc1BFaVplZV9ueDV4VzctT2ZRY1pDbTE3ZUR6aWNXWmRwRWJPZTVVUFB4MkR1el9uaVU3UUNUNXVqcVVpa2dkZHhHeXVFVVFXdHUtZDk2eXBQOEZnUC1LNl8wc0JkLXVKYTJGQlRMU3luVVBZUXJMUkFNTW0tYmhucjRmVVI3VEstem5EWnQwMUlNZUVxblJKX1IwOExkTFRoS2p5MnNBTVFDSFk2ZDBNeHJwdWlNLWdJTWRpa3FCZw?oc=5)
+
+---
+
+### [Krebs-Rückschlag für Patrice Aminati](https://news.google.com/rss/articles/CBMiekFVX3lxTE52M292SHpYeHRuNUlWeDgzQWZjTVFYSjF3UDFoeDY2TU5ZNG1GR25EMXF0blIzWlhDeUVpZzVlUjJMelM2Yl9QbllZZ0tUVzRuVXptbDd6UVFMOWFGeGhCSnBwVWpoelh3S21wWkpfZTdrRnRialVlVVRR0gF_QVVfeXFMT19wSTRpdVBYZjRQQU96TEhYTGg0MU9NVks1V1BOWkRaQ1RIMjhyRmtoXzYtRXZISVlqRlRKNC11c2tUbHhnQ1BScEktaVFzV3R0b3ExX1FIbTFiVmdjNjhhM1BlMlhkRy1YRFBtODFHSE5mMUdLbWtMUS1icFRXRQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [oe24](https://news.google.com/rss/articles/CBMiekFVX3lxTE52M292SHpYeHRuNUlWeDgzQWZjTVFYSjF3UDFoeDY2TU5ZNG1GR25EMXF0blIzWlhDeUVpZzVlUjJMelM2Yl9QbllZZ0tUVzRuVXptbDd6UVFMOWFGeGhCSnBwVWpoelh3S21wWkpfZTdrRnRialVlVVRR0gF_QVVfeXFMT19wSTRpdVBYZjRQQU96TEhYTGg0MU9NVks1V1BOWkRaQ1RIMjhyRmtoXzYtRXZISVlqRlRKNC11c2tUbHhnQ1BScEktaVFzV3R0b3ExX1FIbTFiVmdjNjhhM1BlMlhkRy1YRFBtODFHSE5mMUdLbWtMUS1icFRXRQ?oc=5)
+
+---
+
+### [Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+---
+
 ### [Ein Herz für den kleinen Kämpfer - Cancer Fighters](https://news.google.com/rss/articles/CBMif0FVX3lxTFAxUnZEUTJBSFNHR25LYWtWSlJmRE1ocEh2M3JOdnlPajVWQ3BfUFZnbmFQenc1OFFPT0xKOURhaXZpNlkzRFo0Y2lMNTctYjByWnQ2cDAtQzc1R3pGaFp5ZmdiczZNblppRVF3dDNBMHdNUHl1T1I0RmFoekVXMzg?oc=5)
 
 2026-12-26 <span class="news-indication-tag">cancer</span>
@@ -508,36 +538,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOT
 <span class="news-basis">Bezug: “Ewing-Sarkom” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
 
 Quelle: [Biermann Medizin](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdzAtUDFMYjMtQTl4OG9Ec1JsRXJERThyYWpLbmtYaDVoZ1B4Z19LTkRIYXQ4NFp0M3Z2TjFDUUdHdHhQN042Z0dUYnZTbkQtdjc3Qmc5WWp5eExGQzNUb0F2aEZ0VmVubmNwSWZ1T0JGNkktSnd4VE9GTGpGTGVZcTVQcmJCMmZYbXNXM1NGczR4ZWEzUzRLZDI2TFl1VkRvbkhHUUFsN2Nnc05HRnRmVw?oc=5)
-
----
-
-### [Medulläres Schilddrüsenkarzinom: Wird bei einer Person dieses Karzinom diagnostiziert, ist eine Risikobewertung für die gesamte Familie erforderlich.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Karzinom</span>
-
-<span class="news-basis">Bezug: “Karzinom” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aHlSVGQ4YXRxenNjTEhvT05FQzRYX0ZtUlVMQ0ZqSkF5cFNZMDV3N0QyWG56MmtxR1haVE9fNmpnZlpDOGwydkczTmwxQkRpQjYtZWtMbFdwUHROT3QxYnBZTEdsTGVyRHpCY3pmTHdmXy13VmhjcmxrY2RtR19LNUJETllIeWxGMUdrcGsxcWRsd09pckM4RVBBRE1Sa3c?oc=5)
-
----
-
-### [Krebs besiegt – Italien-Europameister Acerbi tritt zurück](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1RwMUJIVVlHMnRZX0Z3Rkk2UGNYVXUzSzQxQlVRSm9lVHg1MDlsMDBlVGdBY3FIYVZOYmJXdEcwNlJLUTBYS2gzb0lFa0JqcGRuVHQxMTB3U19NanZTZEF5bUsyWnpuSWlrWkE5UF9vVVhVZnJjdDZxbERuQmFQMjBQU3Y1RTNyOUUtQ3lFN3h1MTFiUHB0X0xWVVFHeGh3NHh3dGJyUWhwZmNYSFU?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Blick](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1RwMUJIVVlHMnRZX0Z3Rkk2UGNYVXUzSzQxQlVRSm9lVHg1MDlsMDBlVGdBY3FIYVZOYmJXdEcwNlJLUTBYS2gzb0lFa0JqcGRuVHQxMTB3U19NanZTZEF5bUsyWnpuSWlrWkE5UF9vVVhVZnJjdDZxbERuQmFQMjBQU3Y1RTNyOUUtQ3lFN3h1MTFiUHB0X0xWVVFHeGh3NHh3dGJyUWhwZmNYSFU?oc=5)
-
----
-
-### [Diagnose Krebs: Rocklegende Toni Krahl sagt Tournee ab - Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT29oWEEtc0Z0NUI2RXRpUnA1ZjM5UHVDRjc2bzFkb2NnTF9NMVJvY0NyUEd3ZjQzY0dDMDhvVGVvcXk1cVpSNHk4QzB1akdtVXhwanBKMkxaQ3J5X0FWMDJMWXlENTJwM2taQlR1aEhKbGU0U213UnRHVXAxaFNmNmZfM1BaS1dHenhkZkdzUjR5OHBnMEtmQ3Qwa2ZYSDNRYWxLczRn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT29oWEEtc0Z0NUI2RXRpUnA1ZjM5UHVDRjc2bzFkb2NnTF9NMVJvY0NyUEd3ZjQzY0dDMDhvVGVvcXk1cVpSNHk4QzB1akdtVXhwanBKMkxaQ3J5X0FWMDJMWXlENTJwM2taQlR1aEhKbGU0U213UnRHVXAxaFNmNmZfM1BaS1dHenhkZkdzUjR5OHBnMEtmQ3Qwa2ZYSDNRYWxLczRn?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Onkologie (cancer)"
+title: "Nachrichten zu Krebs (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Onkologie (cancer). 50 Beiträge, 18 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Krebs (cancer). 50 Beiträge, 18 verwandte Arzneimittel."
 permalink: /news/cancer/
 last_modified_at: 2026-12-27
 ---
 
-# Nachrichten zu Onkologie (cancer)
+# Nachrichten zu Krebs (cancer)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Onkologie (cancer)?">
-<strong>Onkologie (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Krebs (cancer)?">
+<strong>Krebs (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,30 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und 
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Patrice Aminati: Gehirn-OP wegen Metastasen? Nächster Rückschlag im Kampf gegen den Krebs!](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhEc1BFaVplZV9ueDV4VzctT2ZRY1pDbTE3ZUR6aWNXWmRwRWJPZTVVUFB4MkR1el9uaVU3UUNUNXVqcVVpa2dkZHhHeXVFVVFXdHUtZDk2eXBQOEZnUC1LNl8wc0JkLXVKYTJGQlRMU3luVVBZUXJMUkFNTW0tYmhucjRmVVI3VEstem5EWnQwMUlNZUVxblJKX1IwOExkTFRoS2p5MnNBTVFDSFk2ZDBNeHJwdWlNLWdJTWRpa3FCZw?oc=5)
+
+2026-12-26
+
+Quelle: [Schlagerpuls](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhEc1BFaVplZV9ueDV4VzctT2ZRY1pDbTE3ZUR6aWNXWmRwRWJPZTVVUFB4MkR1el9uaVU3UUNUNXVqcVVpa2dkZHhHeXVFVVFXdHUtZDk2eXBQOEZnUC1LNl8wc0JkLXVKYTJGQlRMU3luVVBZUXJMUkFNTW0tYmhucjRmVVI3VEstem5EWnQwMUlNZUVxblJKX1IwOExkTFRoS2p5MnNBTVFDSFk2ZDBNeHJwdWlNLWdJTWRpa3FCZw?oc=5)
+
+---
+
+### [Krebs-Rückschlag für Patrice Aminati](https://news.google.com/rss/articles/CBMiekFVX3lxTE52M292SHpYeHRuNUlWeDgzQWZjTVFYSjF3UDFoeDY2TU5ZNG1GR25EMXF0blIzWlhDeUVpZzVlUjJMelM2Yl9QbllZZ0tUVzRuVXptbDd6UVFMOWFGeGhCSnBwVWpoelh3S21wWkpfZTdrRnRialVlVVRR0gF_QVVfeXFMT19wSTRpdVBYZjRQQU96TEhYTGg0MU9NVks1V1BOWkRaQ1RIMjhyRmtoXzYtRXZISVlqRlRKNC11c2tUbHhnQ1BScEktaVFzV3R0b3ExX1FIbTFiVmdjNjhhM1BlMlhkRy1YRFBtODFHSE5mMUdLbWtMUS1icFRXRQ?oc=5)
+
+2026-12-26
+
+Quelle: [oe24](https://news.google.com/rss/articles/CBMiekFVX3lxTE52M292SHpYeHRuNUlWeDgzQWZjTVFYSjF3UDFoeDY2TU5ZNG1GR25EMXF0blIzWlhDeUVpZzVlUjJMelM2Yl9QbllZZ0tUVzRuVXptbDd6UVFMOWFGeGhCSnBwVWpoelh3S21wWkpfZTdrRnRialVlVVRR0gF_QVVfeXFMT19wSTRpdVBYZjRQQU96TEhYTGg0MU9NVks1V1BOWkRaQ1RIMjhyRmtoXzYtRXZISVlqRlRKNC11c2tUbHhnQ1BScEktaVFzV3R0b3ExX1FIbTFiVmdjNjhhM1BlMlhkRy1YRFBtODFHSE5mMUdLbWtMUS1icFRXRQ?oc=5)
+
+---
+
+### [Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+2026-12-26
+
+Quelle: [BILD](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5)
+
+---
 
 ### [Ein Herz für den kleinen Kämpfer - Cancer Fighters](https://news.google.com/rss/articles/CBMif0FVX3lxTFAxUnZEUTJBSFNHR25LYWtWSlJmRE1ocEh2M3JOdnlPajVWQ3BfUFZnbmFQenc1OFFPT0xKOURhaXZpNlkzRFo0Y2lMNTctYjByWnQ2cDAtQzc1R3pGaFp5ZmdiczZNblppRVF3dDNBMHdNUHl1T1I0RmFoekVXMzg?oc=5)
 
@@ -418,30 +442,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmt5aH
 2026-12-15
 
 Quelle: [Blick](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1RwMUJIVVlHMnRZX0Z3Rkk2UGNYVXUzSzQxQlVRSm9lVHg1MDlsMDBlVGdBY3FIYVZOYmJXdEcwNlJLUTBYS2gzb0lFa0JqcGRuVHQxMTB3U19NanZTZEF5bUsyWnpuSWlrWkE5UF9vVVhVZnJjdDZxbERuQmFQMjBQU3Y1RTNyOUUtQ3lFN3h1MTFiUHB0X0xWVVFHeGh3NHh3dGJyUWhwZmNYSFU?oc=5)
-
----
-
-### [Diagnose Krebs: Rocklegende Toni Krahl sagt Tournee ab - Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT29oWEEtc0Z0NUI2RXRpUnA1ZjM5UHVDRjc2bzFkb2NnTF9NMVJvY0NyUEd3ZjQzY0dDMDhvVGVvcXk1cVpSNHk4QzB1akdtVXhwanBKMkxaQ3J5X0FWMDJMWXlENTJwM2taQlR1aEhKbGU0U213UnRHVXAxaFNmNmZfM1BaS1dHenhkZkdzUjR5OHBnMEtmQ3Qwa2ZYSDNRYWxLczRn?oc=5)
-
-2026-12-15
-
-Quelle: [Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT29oWEEtc0Z0NUI2RXRpUnA1ZjM5UHVDRjc2bzFkb2NnTF9NMVJvY0NyUEd3ZjQzY0dDMDhvVGVvcXk1cVpSNHk4QzB1akdtVXhwanBKMkxaQ3J5X0FWMDJMWXlENTJwM2taQlR1aEhKbGU0U213UnRHVXAxaFNmNmZfM1BaS1dHenhkZkdzUjR5OHBnMEtmQ3Qwa2ZYSDNRYWxLczRn?oc=5)
-
----
-
-### [Amaroq Therapeutics ernennt die ehemalige Takeda-Onkologie-Führungskraft Dr. Rachael Brake zur CEO, um die Entwicklung präziser Krebsmedikamente voranzutreiben, die auf das regulatorische Genom abzielen - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
-
-2026-12-15
-
-Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
-
----
-
-### [Der 17-jährige Bartek kämpft gegen Hodgkin-Lymphom! - Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
-
-2026-12-15
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
 
 ---
 
