@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Long Covid (sequela of covid-19)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 37 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 38 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sequela-of-covid-19/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Long Covid (sequela of covid-19)?">
-<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>37 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>38 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long Covid“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (37)
+## Verwandte Nachrichten (38)
+
+### [Long Covid & ME/CFS: Arzt Ralf Harun Zwick erklärt Symptome und Therapiemöglichkeiten](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHlfX3I1c3o4bnA2NjRjakEyR3FDT3h1Vk9VWFlQVU9ZOWdJTV8xQWNjU2gtem1pZEtFN3B5Q3VkY2hlbGdERElQZmcwT1Jzdno5dUVFdE1tX1lIVXJnMHpKTnlVM2pIS0tNdFBpUFpwUmIzUU5TLS1iOWJvWFJxdHhPNGN6OXRZeXFVSVhQQ3FVWU0wcVRKMnVRa21UZFpqRzdQNm9tYzNZMXlaWXlJVQ?oc=5)
+
+2026-12-27
+
+Quelle: [MeinBezirk.at](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHlfX3I1c3o4bnA2NjRjakEyR3FDT3h1Vk9VWFlQVU9ZOWdJTV8xQWNjU2gtem1pZEtFN3B5Q3VkY2hlbGdERElQZmcwT1Jzdno5dUVFdE1tX1lIVXJnMHpKTnlVM2pIS0tNdFBpUFpwUmIzUU5TLS1iOWJvWFJxdHhPNGN6OXRZeXFVSVhQQ3FVWU0wcVRKMnVRa21UZFpqRzdQNm9tYzNZMXlaWXlJVQ?oc=5)
+
+---
 
 ### [Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten - AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEZKcHR3VHd0QnlNaUhXdjdhVFUtdHByZjVtZmVNYmpBWE9kWEdvZWxTY294cE1HY0t5d29IY043dWVWanVsLWkwcTZWdlNZX0ZkNElGc0s3QU1TLUVRN1VKczZaRExBT1pCbnJTT3hqdWwzY1pNSE1ZdVVnR3JOMG9wU2xGdk01ZVNnY1B2cTByMUsyRWNMN0JCZEZpNWN3dldBSEczM2ota1ZVQmhBaXo1NS1PWnFWNkw3RA?oc=5)
 

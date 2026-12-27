@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu MALS (celiac trunk compression syndrome)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu MALS (celiac trunk compression syndrome). 7 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu MALS (celiac trunk compression syndrome). 9 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/celiac-trunk-compression-syndrome/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu MALS (celiac trunk compression syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu MALS (celiac trunk compression syndrome)?">
-<strong>MALS (celiac trunk compression syndrome)</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>MALS (celiac trunk compression syndrome)</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „MALS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (9)
+
+### [Gollimarkt Mals 2027: jahrhundertealte Tradition im Vinschgau](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNHp6RFZfSVZDX1dPSmZvTmlRekJFT2tjWEFuVFgtTURJYWZDVHJ0Wk8xVGxCckxyZ3RXeDA0N2VXNzZ1SHdxM2hfUVVtb2p1aFJwVEVwTVp0NnZRaC1qLVZn?oc=5)
+
+2026-12-27
+
+Quelle: [italien.news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNHp6RFZfSVZDX1dPSmZvTmlRekJFT2tjWEFuVFgtTURJYWZDVHJ0Wk8xVGxCckxyZ3RXeDA0N2VXNzZ1SHdxM2hfUVVtb2p1aFJwVEVwTVp0NnZRaC1qLVZn?oc=5)
+
+---
+
+### [Georgimarkt Mals: traditioneller Frühlingsmarkt 2027](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4NWdmYVZiS3Q1YlRycFBOaTJleDIzQzdMU08yalpZOTZmSnMxNEZJN1JYU2VpZFRrdWExR1RmbzEycHlkako3dzBPUlhha3NkTDk4MUNnYkhaRE5pMWNqbGw0OA?oc=5)
+
+2026-12-27
+
+Quelle: [italien.news](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4NWdmYVZiS3Q1YlRycFBOaTJleDIzQzdMU08yalpZOTZmSnMxNEZJN1JYU2VpZFRrdWExR1RmbzEycHlkako3dzBPUlhha3NkTDk4MUNnYkhaRE5pMWNqbGw0OA?oc=5)
+
+---
 
 ### [Wetter Mals: 14-Tage-Trend & Regenradar](https://news.google.com/rss/articles/CBMiVEFVX3lxTE45MHlSbU1uSHZTWU1JUTFRMWpaVHFtT1ZLZy15ZTFSUWRHak50djY0UWsyTHFBd01UZ1NRZTl3UXpRNUxLaEZVSmhlUXVUWEsxNkZXTg?oc=5)
 

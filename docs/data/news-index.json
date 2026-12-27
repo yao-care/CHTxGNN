@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T19:11:50.153582+00:00",
-  "count": 547,
+  "generated": "2026-12-27T23:17:33.294087+00:00",
+  "count": 550,
   "news": [
     {
       "id": "6f9858354705",
@@ -93,6 +93,36 @@
       ]
     },
     {
+      "id": "117d8475793c",
+      "title": "Long Covid & ME/CFS: Arzt Ralf Harun Zwick erklärt Symptome und Therapiemöglichkeiten",
+      "published": "2026-12-27T13:00:06+00:00",
+      "sources": [
+        {
+          "name": "MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHlfX3I1c3o4bnA2NjRjakEyR3FDT3h1Vk9VWFlQVU9ZOWdJTV8xQWNjU2gtem1pZEtFN3B5Q3VkY2hlbGdERElQZmcwT1Jzdno5dUVFdE1tX1lIVXJnMHpKTnlVM2pIS0tNdFBpUFpwUmIzUU5TLS1iOWJvWFJxdHhPNGN6OXRZeXFVSVhQQ3FVWU0wcVRKMnVRa21UZFpqRzdQNm9tYzNZMXlaWXlJVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid",
+          "related_drugs": [
+            {
+              "slug": "aciclovirum",
+              "name": "Aciclovirum",
+              "url": "/drugs/aciclovirum/"
+            },
+            {
+              "slug": "famciclovirum",
+              "name": "Famciclovirum",
+              "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "e6c5e504ed2f",
       "title": "Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten - AD HOC NEWS",
       "published": "2026-12-27T10:09:15+00:00",
@@ -117,6 +147,66 @@
               "slug": "famciclovirum",
               "name": "Famciclovirum",
               "url": "/drugs/famciclovirum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73faef51dd45",
+      "title": "Gollimarkt Mals 2027: jahrhundertealte Tradition im Vinschgau",
+      "published": "2026-12-27T01:03:48+00:00",
+      "sources": [
+        {
+          "name": "italien.news",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNHp6RFZfSVZDX1dPSmZvTmlRekJFT2tjWEFuVFgtTURJYWZDVHJ0Wk8xVGxCckxyZ3RXeDA0N2VXNzZ1SHdxM2hfUVVtb2p1aFJwVEVwTVp0NnZRaC1qLVZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "MALS",
+          "related_drugs": [
+            {
+              "slug": "amorolfinum",
+              "name": "Amorolfinum",
+              "url": "/drugs/amorolfinum/"
+            },
+            {
+              "slug": "bezlotoxumabum",
+              "name": "Bezlotoxumabum",
+              "url": "/drugs/bezlotoxumabum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f76a056982df",
+      "title": "Georgimarkt Mals: traditioneller Frühlingsmarkt 2027",
+      "published": "2026-12-27T01:03:44+00:00",
+      "sources": [
+        {
+          "name": "italien.news",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4NWdmYVZiS3Q1YlRycFBOaTJleDIzQzdMU08yalpZOTZmSnMxNEZJN1JYU2VpZFRrdWExR1RmbzEycHlkako3dzBPUlhha3NkTDk4MUNnYkhaRE5pMWNqbGw0OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "celiac trunk compression syndrome",
+          "keyword": "MALS",
+          "related_drugs": [
+            {
+              "slug": "amorolfinum",
+              "name": "Amorolfinum",
+              "url": "/drugs/amorolfinum/"
+            },
+            {
+              "slug": "bezlotoxumabum",
+              "name": "Bezlotoxumabum",
+              "url": "/drugs/bezlotoxumabum/"
             }
           ]
         }
@@ -153,27 +243,174 @@
       ]
     },
     {
-      "id": "cab156dc28c5",
-      "title": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd",
-      "published": "2026-12-21T08:52:40+00:00",
+      "id": "51a84c584a3e",
+      "title": "Leben mit Demenz – Wenn Erinnerungen verblassen",
+      "published": "2026-12-25T09:34:56+00:00",
       "sources": [
         {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUh1ak9SbTc3dVJnWTNJaURUSW8wYy1TdnNtQXVYZWhRMWYtc09qWmtmTjd6bjFPTXQ3R2hoWmxIZXAtOE9HMlZlUTJxWkY3OE0yYmg5TkNpUklUdy1VRlFtemtLQjZ1S3JXYUJtOTZSbnktMDlleFNqd0VUU3U2bzVkenlEYTktV0JPNHlaYlBKSTJUM2dJcHZaa2o2UHBEZkQ4b1NfMk81VGJoY0Q5VHNwOA?oc=5"
+          "name": "Nau.ch",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "70598cffd73e",
+      "title": "Leben mit Demenz: Wie ist es, wenn die Ehefrau keine Erinnerung mehr an Weihnachten hat?",
+      "published": "2026-12-25T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "HNA",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXBlMGg0TkkzekJsSmxzMVNKS0RmWmJBTy1CRmZpaUZtRlRHaGVtQkw1ZjhSYUNSbjhmWnJCT1ZSSlJuMnZQTE9GV1oxLUpBZGdHd01CT3pMOVNTZjZpZG1aXzNGU1RDTnR6YlAySF85Q3JtUWVqR0hrNTd3bGtYbXZraW5ETVNmZ09hOGhDOUtfRWV0Z0VEWGhRdlRfS3FWdWFDMThDRjRJaVM4N2JEN1FQdFp3SkFuSlBkb3RIVjliZFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c9744e7eac5b",
+      "title": "Junge erleidet nach 3 Wochen Bauchschmerzen einen Magendurchbruch; Ärzte warnen vor gefährlichen Anzeichen.",
+      "published": "2026-12-24T14:34:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVFh2OUtoZ3JTOUo1dWl3UEpqRWlEM04tMjhqWFVJMnZPMjE0YTh0elFxMk9IakNSWlo0VWIyVG5vQVpmODB2QmZJeHBHbUU5bzR6UnZQWFhrTG1QLVl2Y2RRZ2Q1Zzh6TGRTVnc0dy1HZDhvZlRFU2t0OGRiR0lEeEswbmRmZE1JT3h2bi1sb3V0c2NqVTdrREEzY2ZHdFBfeTZz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer perforation",
+          "keyword": "Magendurchbruch",
           "related_drugs": [
             {
-              "slug": "clobazamum",
-              "name": "Clobazamum",
-              "url": "/drugs/clobazamum/"
+              "slug": "metoclopramidum",
+              "name": "Metoclopramidum",
+              "url": "/drugs/metoclopramidum/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "6da58125a224",
+      "title": "Fall: Wiederkehrende Brustenge und Linksschenkelblock – doch das Herz ist nicht der Auslöser",
+      "published": "2026-12-24T07:15:01+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3pxYUlsYl9yYkQ2WGNIZTFubkQtZWpGZWgzRzRFa0dvUTE2UlB3a0NQODdPN0xlZ3U4d3BpVnFuS0lBQzY5YUFJdWJiWHM4Tndvc2c1V0txQURQTkJwUVlUS3M4ZHJiVV9wcEplMDdrZ29kWVp1RzVweHZWTi1kNUZvRTlfZ0pDZ25pUEszSk0tNXpUZlZ3RWV2X3o0cVI3bU9WczlXcU9HLXRucG02Mg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsolete bundle branch block",
+          "keyword": "Linksschenkelblock",
+          "related_drugs": [
+            {
+              "slug": "adenosinum",
+              "name": "Adenosinum",
+              "url": "/drugs/adenosinum/"
+            },
+            {
+              "slug": "methocarbamolum",
+              "name": "Methocarbamolum",
+              "url": "/drugs/methocarbamolum/"
+            },
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "valine",
+              "name": "Valine",
+              "url": "/drugs/valine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bea250b7badd",
+      "title": "Ein männlicher Student, der während seiner Prüfungsvorbereitung drei Wochen lang unter Magenschmerzen litt, erlitt einen Magendurchbruch.",
+      "published": "2026-12-23T14:59:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaS1TTzN0NXl6eWNfNjBUUjN3VXhGQ2tOb0hFU2g3eXdXQ1QtQS1ueUM5UkNZZGl0c2dyMmZqUmZna201ajhMby02aDZsMl9fWkV5aDdYeWhhYTJlT0xyU3A5RGJsRnB0VTNjY2tKOThiR0FfYnZqUkRCVGZ3eWN6ZzBVUWNfWnA5WWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer perforation",
+          "keyword": "Magendurchbruch",
+          "related_drugs": [
+            {
+              "slug": "metoclopramidum",
+              "name": "Metoclopramidum",
+              "url": "/drugs/metoclopramidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1911cc3f3e4b",
+      "title": "Kurz vor den Prüfungen wurde ein männlicher Student in Ho-Chi-Minh-Stadt mit einem Magendurchbruch ins Krankenhaus eingeliefert.",
+      "published": "2026-12-23T11:06:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd05IS2ktUFllQU1hZnc3dk5abVpUOVpUMXRWYXVIb0NQMDdreTVDbnBQSFB4NElWVEQzTWRacG1fSUVXemdsbXAwWHhHajNrUkhBTkRoNXRybDcwOW5GWlJkMGZZSS0zZFhYaml5bTlZU0ZybmxFYjhUcE1YY19SckRScVYtNmkzSEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer perforation",
+          "keyword": "Magendurchbruch",
+          "related_drugs": [
+            {
+              "slug": "metoclopramidum",
+              "name": "Metoclopramidum",
+              "url": "/drugs/metoclopramidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef233cf70d78",
+      "title": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten",
+      "published": "2026-12-23T05:26:00+00:00",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkgySzMxeFFIY1FMcV82MnVNOUhzcGZEQ3ZydGhjZmlSYlNmT0NCWGdTRGhZVXNXeHpwVXNXVURValc0TUhyaTBVdXZCRktCbGlVaHFIOGQ4Z184cDRZb2lIR2UzSGl5YWtaV1MwSXY2LTJMT3dnNWxRa3NKRFA3Q1Z3MWNjNWFULVlzaXlOSFBRcHQ2TkJN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Demenz",
+          "related_drugs": []
         }
       ]
     },
@@ -242,6 +479,31 @@
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cab156dc28c5",
+      "title": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd",
+      "published": "2026-12-21T08:52:40+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUh1ak9SbTc3dVJnWTNJaURUSW8wYy1TdnNtQXVYZWhRMWYtc09qWmtmTjd6bjFPTXQ3R2hoWmxIZXAtOE9HMlZlUTJxWkY3OE0yYmg5TkNpUklUdy1VRlFtemtLQjZ1S3JXYUJtOTZSbnktMDlleFNqd0VUU3U2bzVkenlEYTktV0JPNHlaYlBKSTJUM2dJcHZaa2o2UHBEZkQ4b1NfMk81VGJoY0Q5VHNwOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazamum",
+              "name": "Clobazamum",
+              "url": "/drugs/clobazamum/"
             }
           ]
         }
@@ -1668,31 +1930,6 @@
       ]
     },
     {
-      "id": "bea250b7badd",
-      "title": "Ein männlicher Student, der während seiner Prüfungsvorbereitung drei Wochen lang unter Magenschmerzen litt, erlitt einen Magendurchbruch.",
-      "published": "2026-12-23T14:59:33+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaS1TTzN0NXl6eWNfNjBUUjN3VXhGQ2tOb0hFU2g3eXdXQ1QtQS1ueUM5UkNZZGl0c2dyMmZqUmZna201ajhMby02aDZsMl9fWkV5aDdYeWhhYTJlT0xyU3A5RGJsRnB0VTNjY2tKOThiR0FfYnZqUkRCVGZ3eWN6ZzBVUWNfWnA5WWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer perforation",
-          "keyword": "Magendurchbruch",
-          "related_drugs": [
-            {
-              "slug": "metoclopramidum",
-              "name": "Metoclopramidum",
-              "url": "/drugs/metoclopramidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "745c13375381",
       "title": "ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber",
       "published": "2026-12-22T19:04:00+00:00",
@@ -2287,109 +2524,6 @@
       ]
     },
     {
-      "id": "51a84c584a3e",
-      "title": "Leben mit Demenz – Wenn Erinnerungen verblassen",
-      "published": "2026-12-25T09:34:56+00:00",
-      "sources": [
-        {
-          "name": "Nau.ch",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "70598cffd73e",
-      "title": "Leben mit Demenz: Wie ist es, wenn die Ehefrau keine Erinnerung mehr an Weihnachten hat?",
-      "published": "2026-12-25T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "HNA",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXBlMGg0TkkzekJsSmxzMVNKS0RmWmJBTy1CRmZpaUZtRlRHaGVtQkw1ZjhSYUNSbjhmWnJCT1ZSSlJuMnZQTE9GV1oxLUpBZGdHd01CT3pMOVNTZjZpZG1aXzNGU1RDTnR6YlAySF85Q3JtUWVqR0hrNTd3bGtYbXZraW5ETVNmZ09hOGhDOUtfRWV0Z0VEWGhRdlRfS3FWdWFDMThDRjRJaVM4N2JEN1FQdFp3SkFuSlBkb3RIVjliZFU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "c9744e7eac5b",
-      "title": "Junge erleidet nach 3 Wochen Bauchschmerzen einen Magendurchbruch; Ärzte warnen vor gefährlichen Anzeichen.",
-      "published": "2026-12-24T14:34:44+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVFh2OUtoZ3JTOUo1dWl3UEpqRWlEM04tMjhqWFVJMnZPMjE0YTh0elFxMk9IakNSWlo0VWIyVG5vQVpmODB2QmZJeHBHbUU5bzR6UnZQWFhrTG1QLVl2Y2RRZ2Q1Zzh6TGRTVnc0dy1HZDhvZlRFU2t0OGRiR0lEeEswbmRmZE1JT3h2bi1sb3V0c2NqVTdrREEzY2ZHdFBfeTZz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer perforation",
-          "keyword": "Magendurchbruch",
-          "related_drugs": [
-            {
-              "slug": "metoclopramidum",
-              "name": "Metoclopramidum",
-              "url": "/drugs/metoclopramidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6da58125a224",
-      "title": "Fall: Wiederkehrende Brustenge und Linksschenkelblock – doch das Herz ist nicht der Auslöser",
-      "published": "2026-12-24T07:15:01+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3pxYUlsYl9yYkQ2WGNIZTFubkQtZWpGZWgzRzRFa0dvUTE2UlB3a0NQODdPN0xlZ3U4d3BpVnFuS0lBQzY5YUFJdWJiWHM4Tndvc2c1V0txQURQTkJwUVlUS3M4ZHJiVV9wcEplMDdrZ29kWVp1RzVweHZWTi1kNUZvRTlfZ0pDZ25pUEszSk0tNXpUZlZ3RWV2X3o0cVI3bU9WczlXcU9HLXRucG02Mg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obsolete bundle branch block",
-          "keyword": "Linksschenkelblock",
-          "related_drugs": [
-            {
-              "slug": "adenosinum",
-              "name": "Adenosinum",
-              "url": "/drugs/adenosinum/"
-            },
-            {
-              "slug": "methocarbamolum",
-              "name": "Methocarbamolum",
-              "url": "/drugs/methocarbamolum/"
-            },
-            {
-              "slug": "thiopentalum",
-              "name": "Thiopentalum",
-              "url": "/drugs/thiopentalum/"
-            },
-            {
-              "slug": "valine",
-              "name": "Valine",
-              "url": "/drugs/valine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f6971e69d0d8",
       "title": "Ein männlicher Student in Ho-Chi-Minh-Stadt ertrug Magenschmerzen beim Lernen für Prüfungen, was zu einem Magendurchbruch führte.",
       "published": "2026-12-24T06:00:41+00:00",
@@ -2411,50 +2545,6 @@
               "url": "/drugs/metoclopramidum/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "1911cc3f3e4b",
-      "title": "Kurz vor den Prüfungen wurde ein männlicher Student in Ho-Chi-Minh-Stadt mit einem Magendurchbruch ins Krankenhaus eingeliefert.",
-      "published": "2026-12-23T11:06:30+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd05IS2ktUFllQU1hZnc3dk5abVpUOVpUMXRWYXVIb0NQMDdreTVDbnBQSFB4NElWVEQzTWRacG1fSUVXemdsbXAwWHhHajNrUkhBTkRoNXRybDcwOW5GWlJkMGZZSS0zZFhYaml5bTlZU0ZybmxFYjhUcE1YY19SckRScVYtNmkzSEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer perforation",
-          "keyword": "Magendurchbruch",
-          "related_drugs": [
-            {
-              "slug": "metoclopramidum",
-              "name": "Metoclopramidum",
-              "url": "/drugs/metoclopramidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ef233cf70d78",
-      "title": "Wenn Oma plötzlich anders ist: Was Kinder über Demenz wissen sollten",
-      "published": "2026-12-23T05:26:00+00:00",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkgySzMxeFFIY1FMcV82MnVNOUhzcGZEQ3ZydGhjZmlSYlNmT0NCWGdTRGhZVXNXeHpwVXNXVURValc0TUhyaTBVdXZCRktCbGlVaHFIOGQ4Z184cDRZb2lIR2UzSGl5YWtaV1MwSXY2LTJMT3dnNWxRa3NKRFA3Q1Z3MWNjNWFULVlzaXlOSFBRcHQ2TkJN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
         }
       ]
     },

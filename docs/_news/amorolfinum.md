@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Amorolfinum. 10 vorhergesagte Indikationen."
 permalink: /news/amorolfinum/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Amorolfinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Amorolfinum?">
-<strong>Amorolfinum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Amorolfinum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Amorolfinum mit de
 <p><a href="{{ '/drugs/amorolfinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (9)
+
+### [Gollimarkt Mals 2027: jahrhundertealte Tradition im Vinschgau](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNHp6RFZfSVZDX1dPSmZvTmlRekJFT2tjWEFuVFgtTURJYWZDVHJ0Wk8xVGxCckxyZ3RXeDA0N2VXNzZ1SHdxM2hfUVVtb2p1aFJwVEVwTVp0NnZRaC1qLVZn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">MALS</span>
+
+<span class="news-basis">Bezug: “MALS” → vorhergesagte Indikation „celiac trunk compression syndrome“ (L5)</span>
+
+Quelle: [italien.news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNHp6RFZfSVZDX1dPSmZvTmlRekJFT2tjWEFuVFgtTURJYWZDVHJ0Wk8xVGxCckxyZ3RXeDA0N2VXNzZ1SHdxM2hfUVVtb2p1aFJwVEVwTVp0NnZRaC1qLVZn?oc=5)
+
+---
+
+### [Georgimarkt Mals: traditioneller Frühlingsmarkt 2027](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4NWdmYVZiS3Q1YlRycFBOaTJleDIzQzdMU08yalpZOTZmSnMxNEZJN1JYU2VpZFRrdWExR1RmbzEycHlkako3dzBPUlhha3NkTDk4MUNnYkhaRE5pMWNqbGw0OA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">MALS</span>
+
+<span class="news-basis">Bezug: “MALS” → vorhergesagte Indikation „celiac trunk compression syndrome“ (L5)</span>
+
+Quelle: [italien.news](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4NWdmYVZiS3Q1YlRycFBOaTJleDIzQzdMU08yalpZOTZmSnMxNEZJN1JYU2VpZFRrdWExR1RmbzEycHlkako3dzBPUlhha3NkTDk4MUNnYkhaRE5pMWNqbGw0OA?oc=5)
+
+---
 
 ### [Wetter Mals: 14-Tage-Trend & Regenradar](https://news.google.com/rss/articles/CBMiVEFVX3lxTE45MHlSbU1uSHZTWU1JUTFRMWpaVHFtT1ZLZy15ZTFSUWRHak50djY0UWsyTHFBd01UZ1NRZTl3UXpRNUxLaEZVSmhlUXVUWEsxNkZXTg?oc=5)
 
