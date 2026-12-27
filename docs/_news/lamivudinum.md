@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Lamivudinum. 5 vorhergesagte Indikationen."
 permalink: /news/lamivudinum/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Lamivudinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Lamivudinum?">
-<strong>Lamivudinum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Lamivudinum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Lamivudinum mit de
 <p><a href="{{ '/drugs/lamivudinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
 
 ### [Hepatitis B bekämpfen, bevor es zu spät ist.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
 
@@ -46,6 +46,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Lamivudinum mit de
 <span class="news-basis">Bezug: “Hepatitis B” → ursprüngliche Indikation</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
+
+---
+
+### [Schutz von Kindern, deren Mütter mit HIV oder Hepatitis B infiziert sind.](https://news.google.com/rss/articles/CBMie0FVX3lxTE9nUTE3QlREOW56TlRpSFFxN2tYRkJzTjI1anVoZWh0OEY3MjhPc2hQaWxqbkh6N2hINUNpTDJhTWIwcjI4Y1Rob2FVWUF4b284blJ6bkxGR2pLQzlXV0xVaGpjc19fVnNua1hUN2VfMjR3dnY5UWJpRWhMcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Hepatitis B</span>
+
+<span class="news-basis">Bezug: “Hepatitis B” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9nUTE3QlREOW56TlRpSFFxN2tYRkJzTjI1anVoZWh0OEY3MjhPc2hQaWxqbkh6N2hINUNpTDJhTWIwcjI4Y1Rob2FVWUF4b284blJ6bkxGR2pLQzlXV0xVaGpjc19fVnNua1hUN2VfMjR3dnY5UWJpRWhMcw?oc=5)
 
 ---
 

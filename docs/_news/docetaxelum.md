@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Docetaxelum. 7 vorhergesagte Indikationen."
 permalink: /news/docetaxelum/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Docetaxelum
@@ -58,6 +58,16 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMif0FVX3lxTFAxU
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
 
 Quelle: [Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJCUVBSMHZubnVMcE5ibFNRZTM2SG9nSmZfV3VxQlctM2VQQzBJRHRGZGdRSUw2cVNmX2NnNlNKSHk1RnkwTm5rZE5xdExITlg1WWpIX2RxaWQ4aFUyNDZ4cWM5VEFoQTA3WHBaU3Y1VTA4V3dKTV9JekVvNlZoZzRzZmtidldVYVU5dGRzaTRRRXFuelpuNEhMLXhUdEx5ZXZFSm1vWDhaSU5SY0o1M2psN1RIQW9wNDVNM2NQSTR4bU01QTZaQ0Q4aEJNT1djNUJ6a0lRblA4YnB5ZEZyMHNtSkFEWV8t?oc=5)
+
+---
+
+### [Spritzen direkt in den Tumor – neue Therapie lässt weißen Hautkrebs schrumpfen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWk1CblhUWFZEeHZ4Zk52QnBMY0pHVGROb2x3ZTcxV1cxaDM2QXkzdW9NOEwxTzU3QnEtMnBoQ2dUYm1DeFI1NnVEV0RXaXJNZy1UTDdnc3k5X1FYcTRhemFQNVRSbGw5SlFTVk1JUW1lSm1oNG5iMDl6Tm5fd01CM2NvR3hVRWlRUFpLNjZNa1FnZ2pENzNDNFJXZXVSX0ZEdXhmMHhCV0gzTkp1MWJoSmU5dm1PRkZFcEhQSg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWk1CblhUWFZEeHZ4Zk52QnBMY0pHVGROb2x3ZTcxV1cxaDM2QXkzdW9NOEwxTzU3QnEtMnBoQ2dUYm1DeFI1NnVEV0RXaXJNZy1UTDdnc3k5X1FYcTRhemFQNVRSbGw5SlFTVk1JUW1lSm1oNG5iMDl6Tm5fd01CM2NvR3hVRWlRUFpLNjZNa1FnZ2pENzNDNFJXZXVSX0ZEdXhmMHhCV0gzTkp1MWJoSmU5dm1PRkZFcEhQSg?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Quelle: [Blick](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hjS1drN1R
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
 
 Quelle: [Leipziger Zeitung](https://news.google.com/rss/articles/CBMipgFBVV95cUxPT29oWEEtc0Z0NUI2RXRpUnA1ZjM5UHVDRjc2bzFkb2NnTF9NMVJvY0NyUEd3ZjQzY0dDMDhvVGVvcXk1cVpSNHk4QzB1akdtVXhwanBKMkxaQ3J5X0FWMDJMWXlENTJwM2taQlR1aEhKbGU0U213UnRHVXAxaFNmNmZfM1BaS1dHenhkZkdzUjR5OHBnMEtmQ3Qwa2ZYSDNRYWxLczRn?oc=5)
-
----
-
-### [Amaroq Therapeutics ernennt die ehemalige Takeda-Onkologie-Führungskraft Dr. Rachael Brake zur CEO, um die Entwicklung präziser Krebsmedikamente voranzutreiben, die auf das regulatorische Genom abzielen - Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnlDdmg3Z3duOEdteWU1eEQxZ1NNREk3dlRsaGFqX1FiNVJvWGxGOTBiMDJkSnphT2NudVlKSk93YlBoZkQ0b0FBZzVLSERZekZuUnFnVzdmNEtLLXJjaWVDMlZlQ1E?oc=5)
 
 ---
 

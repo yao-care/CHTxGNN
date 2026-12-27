@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tenofovirum. 3 vorhergesagte Indikationen."
 permalink: /news/tenofovirum/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Tenofovirum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tenofovirum?">
-<strong>Tenofovirum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Tenofovirum</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tenofovirum mit de
 <p><a href="{{ '/drugs/tenofovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (8)
 
 ### [Hepatitis B bekämpfen, bevor es zu spät ist.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
 
@@ -44,6 +44,26 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tenofovirum mit de
 <span class="news-basis">Bezug: “Hepatitis B” → ursprüngliche Indikation</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
+
+---
+
+### [An Giang beugt dem Risiko einer HIV-Infektion proaktiv vor.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">HIV-Infektion</span>
+
+<span class="news-basis">Bezug: “HIV-Infektion” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
+
+---
+
+### [Schutz von Kindern, deren Mütter mit HIV oder Hepatitis B infiziert sind.](https://news.google.com/rss/articles/CBMie0FVX3lxTE9nUTE3QlREOW56TlRpSFFxN2tYRkJzTjI1anVoZWh0OEY3MjhPc2hQaWxqbkh6N2hINUNpTDJhTWIwcjI4Y1Rob2FVWUF4b284blJ6bkxGR2pLQzlXV0xVaGpjc19fVnNua1hUN2VfMjR3dnY5UWJpRWhMcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Hepatitis B</span>
+
+<span class="news-basis">Bezug: “Hepatitis B” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9nUTE3QlREOW56TlRpSFFxN2tYRkJzTjI1anVoZWh0OEY3MjhPc2hQaWxqbkh6N2hINUNpTDJhTWIwcjI4Y1Rob2FVWUF4b284blJ6bkxGR2pLQzlXV0xVaGpjc19fVnNua1hUN2VfMjR3dnY5UWJpRWhMcw?oc=5)
 
 ---
 

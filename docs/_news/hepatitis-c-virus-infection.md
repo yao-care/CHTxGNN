@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hepatitis C (hepatitis c virus infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hepatitis C (hepatitis c virus infection). 8 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hepatitis C (hepatitis c virus infection). 9 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Hepatitis C (hepatitis c virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis C (hepatitis c virus infection)?">
-<strong>Hepatitis C (hepatitis c virus infection)</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Hepatitis C (hepatitis c virus infection)</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hepatitis C“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (9)
+
+### [Hepatitis C: Erstattungsbetrag für Harvoni vereinbart - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWl9Ta055S2M3VFhsRURyS1MwNEZlRUgzQVlIXzBOQWRndGF0RHdvNTc2ejk2OWNYOHh5UHpUalVhbmlIa0lfU1BGYkNqUVRjNDFoam8zNDQ5c3MyQms5Z0pVUWlSWElPNkNvaHBLUFNXT0FuSGVCODhBUGZIZFlYeG1wcEphT3lubzdta3BOSzRIRW53ZFdvMllxdEZLQW1SVDJfa1kyeUE5SGVmWVB6aGZhNzdUUzhucGNOY0V4eTRLQQ?oc=5)
+
+2026-12-21
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWl9Ta055S2M3VFhsRURyS1MwNEZlRUgzQVlIXzBOQWRndGF0RHdvNTc2ejk2OWNYOHh5UHpUalVhbmlIa0lfU1BGYkNqUVRjNDFoam8zNDQ5c3MyQms5Z0pVUWlSWElPNkNvaHBLUFNXT0FuSGVCODhBUGZIZFlYeG1wcEphT3lubzdta3BOSzRIRW53ZFdvMllxdEZLQW1SVDJfa1kyeUE5SGVmWVB6aGZhNzdUUzhucGNOY0V4eTRLQQ?oc=5)
+
+---
 
 ### [Hepatitis C erhöht Leberkrebsrisiko drastisch: Warum viele Infizierte keine Therapie erhalten - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXlGT3NHNDZqS19ZT3RvTE1NZWhUYmJQQld5TTAzR2lqS21OTWVaUC1uQlpCV1dtWXpDZWUxaTFRU0dlckxhOTI0X01OYW9UTnFmaDVCQmdTOVF1UGJKbmVaYUlmMWdiLThTYkJSUkdiaVlfUk5VM0k2NXRCaVBYUlp2eFBSQi1KQVdROFN0OG5SZkZqNkFSRmExbXUzdWNiV2ZnQ2ptbm1hcHNjaVRPNjJadnpyZXdEZEVjY0Y2VkhiNzMyRk9aZkVINENuV010UVI4RlNfcw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Milrinonum. 9 vorhergesagte Indikationen."
 permalink: /news/milrinonum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Milrinonum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Milrinonum?">
-<strong>Milrinonum</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Milrinonum</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Milrinonum mit den
 <p><a href="{{ '/drugs/milrinonum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (19)
+## Verwandte Nachrichten (20)
+
+### [Nach Haarausfall: Lizzo gibt Einblick in Haartransplantation](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczkwN1RjakJuZkFSM0JmTlBjc1JyQnBXaTRhdFZIdGFRaVdUc1dyOC00WWVISjNRTUJZN1FBUVMyX1dvU0NoRzdXaVQ3bVJRa3Bibi1zZDZJWU4ySGFKVjJkSXR4OTNNbUJON0pld0NjY2pCQnYySTR5MFFRUmpJZFl1ek9wcmpKRS0tYlBwTUE5TUhva1Qyd216YVpNUXQ5cHBnYUVqZDFmdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „Alopezie (alopecia)“ (L5)</span>
+
+Quelle: [Promiflash](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczkwN1RjakJuZkFSM0JmTlBjc1JyQnBXaTRhdFZIdGFRaVdUc1dyOC00WWVISjNRTUJZN1FBUVMyX1dvU0NoRzdXaVQ3bVJRa3Bibi1zZDZJWU4ySGFKVjJkSXR4OTNNbUJON0pld0NjY2pCQnYySTR5MFFRUmpJZFl1ek9wcmpKRS0tYlBwTUE5TUhva1Qyd216YVpNUXQ5cHBnYUVqZDFmdw?oc=5)
+
+---
 
 ### [Haarausfall im Alter von 24 Jahren](https://news.google.com/rss/articles/CBMiVkFVX3lxTE94UmJ3ZG5ZLVZHTnN0N3RJS013YWc4bkRpRTRMNDZTU0RyNGxDLTF0M3B2a3Q0VDFRWVpvRWNESXZFMTRnTzlqN01uWVBPTlR0R1FtSGNR?oc=5)
 

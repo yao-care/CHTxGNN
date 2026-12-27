@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivastigminum. 1 vorhergesagte Indikationen."
 permalink: /news/rivastigminum/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Rivastigminum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigminum?">
-<strong>Rivastigminum</strong> hat derzeit <strong>24 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigminum</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigminum mit 
 <p><a href="{{ '/drugs/rivastigminum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (24)
+## Verwandte Nachrichten (26)
 
 ### [Leben mit Demenz – Wenn Erinnerungen verblassen](https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5)
 
@@ -62,6 +62,26 @@ Quelle: [HNA](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXBlMGg0Tkkze
 <span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
 
 Quelle: [STERN.de](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkgySzMxeFFIY1FMcV82MnVNOUhzcGZEQ3ZydGhjZmlSYlNmT0NCWGdTRGhZVXNXeHpwVXNXVURValc0TUhyaTBVdXZCRktCbGlVaHFIOGQ4Z184cDRZb2lIR2UzSGl5YWtaV1MwSXY2LTJMT3dnNWxRa3NKRFA3Q1Z3MWNjNWFULVlzaXlOSFBRcHQ2TkJN?oc=5)
+
+---
+
+### [Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → vorhergesagte Indikation „Glaukom (glaucoma)“ (L5)</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+---
+
+### [Bausch + Lomb Corporation erhält FDA-510(k)-Zulassung für ELIOS-System zur Behandlung von Glaukom - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjlOSGVGamViV0tGTXdoM0IzLWFOVjRsY3hnUnBoLUxyY1Q2eU1MbzBlX0Qtd2FKVFZrR25rNkYwQ1BjS2l0VGRsQnI3YmNLOWlVR0JTN2dzTlYxUjRhT0F5MWU0MlJabnA1XzJnV1ZwR1BFdWVYaThEUFc0Q0pacXUtQzkyREFLMDRUR3FIdGFWNXdUMFYxVm9qZlVfMFkzaDZsYUF6X1VRZlktb0VXYzQzLUg4aHhvTWhFbkNnX3Z1ZG5GZzdteG9NRWw2cy1DRXNReHpQc1RQM0Q5Rkg4MF82QkNDbkJNYTktM21ZdkFPR0Nm?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → vorhergesagte Indikation „Glaukom (glaucoma)“ (L5)</span>
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjlOSGVGamViV0tGTXdoM0IzLWFOVjRsY3hnUnBoLUxyY1Q2eU1MbzBlX0Qtd2FKVFZrR25rNkYwQ1BjS2l0VGRsQnI3YmNLOWlVR0JTN2dzTlYxUjRhT0F5MWU0MlJabnA1XzJnV1ZwR1BFdWVYaThEUFc0Q0pacXUtQzkyREFLMDRUR3FIdGFWNXdUMFYxVm9qZlVfMFkzaDZsYUF6X1VRZlktb0VXYzQzLUg4aHhvTWhFbkNnX3Z1ZG5GZzdteG9NRWw2cy1DRXNReHpQc1RQM0Q5Rkg4MF82QkNDbkJNYTktM21ZdkFPR0Nm?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Acetazolamidum. 10 vorhergesagte Indikationen."
 permalink: /news/acetazolamidum/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Acetazolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Acetazolamidum?">
-<strong>Acetazolamidum</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Acetazolamidum</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <p><a href="{{ '/drugs/acetazolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (12)
+
+### [Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
+
+---
+
+### [Bausch + Lomb Corporation erhält FDA-510(k)-Zulassung für ELIOS-System zur Behandlung von Glaukom - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjlOSGVGamViV0tGTXdoM0IzLWFOVjRsY3hnUnBoLUxyY1Q2eU1MbzBlX0Qtd2FKVFZrR25rNkYwQ1BjS2l0VGRsQnI3YmNLOWlVR0JTN2dzTlYxUjRhT0F5MWU0MlJabnA1XzJnV1ZwR1BFdWVYaThEUFc0Q0pacXUtQzkyREFLMDRUR3FIdGFWNXdUMFYxVm9qZlVfMFkzaDZsYUF6X1VRZlktb0VXYzQzLUg4aHhvTWhFbkNnX3Z1ZG5GZzdteG9NRWw2cy1DRXNReHpQc1RQM0Q5Rkg4MF82QkNDbkJNYTktM21ZdkFPR0Nm?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Glaukom</span>
+
+<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
+
+Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjlOSGVGamViV0tGTXdoM0IzLWFOVjRsY3hnUnBoLUxyY1Q2eU1MbzBlX0Qtd2FKVFZrR25rNkYwQ1BjS2l0VGRsQnI3YmNLOWlVR0JTN2dzTlYxUjRhT0F5MWU0MlJabnA1XzJnV1ZwR1BFdWVYaThEUFc0Q0pacXUtQzkyREFLMDRUR3FIdGFWNXdUMFYxVm9qZlVfMFkzaDZsYUF6X1VRZlktb0VXYzQzLUg4aHhvTWhFbkNnX3Z1ZG5GZzdteG9NRWw2cy1DRXNReHpQc1RQM0Q5Rkg4MF82QkNDbkJNYTktM21ZdkFPR0Nm?oc=5)
+
+---
 
 ### [Echte Storys, die jeder nahe gehen: "Hallo Grüner Star"](https://news.google.com/rss/articles/CBMimgFBVV95cUxQODc0T1FEeXNpb2lOcUtXQkx4NzR3RG0xUXl5TW5EUEJzX3NLaHlEVjlXVWRaVElUTHJnNFktOVVhQ3FLV1lpRUF6bU13X3huekJjcndLQ2ZKRTI4bjQtajVuUHI3dmdrNGNBLWkzUTZZTmpFbnB2ektPNTVJQUxFT09TUS1aUjJtVVhReDVhVHNVZ1EyMVIyWEV3?oc=5)
 

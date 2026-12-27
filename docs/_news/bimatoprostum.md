@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bimatoprostum. 10 vorhergesagte Indikationen."
 permalink: /news/bimatoprostum/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Bimatoprostum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bimatoprostum?">
-<strong>Bimatoprostum</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bimatoprostum</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bimatoprostum mit 
 <p><a href="{{ '/drugs/bimatoprostum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (16)
+## Verwandte Nachrichten (17)
+
+### [Nach Haarausfall: Lizzo gibt Einblick in Haartransplantation](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczkwN1RjakJuZkFSM0JmTlBjc1JyQnBXaTRhdFZIdGFRaVdUc1dyOC00WWVISjNRTUJZN1FBUVMyX1dvU0NoRzdXaVQ3bVJRa3Bibi1zZDZJWU4ySGFKVjJkSXR4OTNNbUJON0pld0NjY2pCQnYySTR5MFFRUmpJZFl1ek9wcmpKRS0tYlBwTUE5TUhva1Qyd216YVpNUXQ5cHBnYUVqZDFmdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [Promiflash](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczkwN1RjakJuZkFSM0JmTlBjc1JyQnBXaTRhdFZIdGFRaVdUc1dyOC00WWVISjNRTUJZN1FBUVMyX1dvU0NoRzdXaVQ3bVJRa3Bibi1zZDZJWU4ySGFKVjJkSXR4OTNNbUJON0pld0NjY2pCQnYySTR5MFFRUmpJZFl1ek9wcmpKRS0tYlBwTUE5TUhva1Qyd216YVpNUXQ5cHBnYUVqZDFmdw?oc=5)
+
+---
 
 ### [Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXlJdFp5N21MM1BLdXdKWTV5TUIyTXREcDREZnFJMXNhMFNnQTBQZllwVEYtakoyXzVDdV83ZFhseElVZkFpaW9jS0tfRDdLU3g0QWVfcWhOZUc0OHRNcmxjT05ua3VWMGRsclJoeVdnbzJObExVNjQxczJ4TFVZb3AxNC1pWEFoVFUwM2FET1hnYmh2cC16b3JFS20tUmZpTlNEbXJlRHc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Cabazitaxelum. 10 vorhergesagte Indikationen."
 permalink: /news/cabazitaxelum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Cabazitaxelum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Cabazitaxelum?">
-<strong>Cabazitaxelum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Cabazitaxelum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cabazitaxelum mit 
 <p><a href="{{ '/drugs/cabazitaxelum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [An Giang beugt dem Risiko einer HIV-Infektion proaktiv vor.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">HIV-Infektion</span>
+
+<span class="news-basis">Bezug: “HIV-Infektion” → vorhergesagte Indikation „HIV infectious disease“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
+
+---
 
 ### [Video: Was Sie über eine Schilddrüsenüberfunktion wissen sollten - RP Online](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSENhb2hfVFZrTDBDeUViQXFCUTRPOWZ1V19wN1RqU016WExJOE5PZ3BHU2N2czV4Q3Jrc3BZMEViQ0hUZ21fTV9kNExGSEpJc0V6MFpPRU9JdmdqWGZnZUlUWlZoUUt3UXZUcERYOGlpcTJpem1YYjQzX1d4cV9pSk0xcmZENzZlb0Jya01rMDM0NndCaTFRdjMwRTh0TVduRHc?oc=5)
 

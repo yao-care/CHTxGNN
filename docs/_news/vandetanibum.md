@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanibum. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanibum/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Vandetanibum
@@ -61,6 +61,16 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMif0FVX3lxTFAxU
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJCUVBSMHZubnVMcE5ibFNRZTM2SG9nSmZfV3VxQlctM2VQQzBJRHRGZGdRSUw2cVNmX2NnNlNKSHk1RnkwTm5rZE5xdExITlg1WWpIX2RxaWQ4aFUyNDZ4cWM5VEFoQTA3WHBaU3Y1VTA4V3dKTV9JekVvNlZoZzRzZmtidldVYVU5dGRzaTRRRXFuelpuNEhMLXhUdEx5ZXZFSm1vWDhaSU5SY0o1M2psN1RIQW9wNDVNM2NQSTR4bU01QTZaQ0Q4aEJNT1djNUJ6a0lRblA4YnB5ZEZyMHNtSkFEWV8t?oc=5)
+
+---
+
+### [Spritzen direkt in den Tumor – neue Therapie lässt weißen Hautkrebs schrumpfen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWk1CblhUWFZEeHZ4Zk52QnBMY0pHVGROb2x3ZTcxV1cxaDM2QXkzdW9NOEwxTzU3QnEtMnBoQ2dUYm1DeFI1NnVEV0RXaXJNZy1UTDdnc3k5X1FYcTRhemFQNVRSbGw5SlFTVk1JUW1lSm1oNG5iMDl6Tm5fd01CM2NvR3hVRWlRUFpLNjZNa1FnZ2pENzNDNFJXZXVSX0ZEdXhmMHhCV0gzTkp1MWJoSmU5dm1PRkZFcEhQSg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWk1CblhUWFZEeHZ4Zk52QnBMY0pHVGROb2x3ZTcxV1cxaDM2QXkzdW9NOEwxTzU3QnEtMnBoQ2dUYm1DeFI1NnVEV0RXaXJNZy1UTDdnc3k5X1FYcTRhemFQNVRSbGw5SlFTVk1JUW1lSm1oNG5iMDl6Tm5fd01CM2NvR3hVRWlRUFpLNjZNa1FnZ2pENzNDNFJXZXVSX0ZEdXhmMHhCV0gzTkp1MWJoSmU5dm1PRkZFcEhQSg?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOT
 <span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
 
 Quelle: [4investors.de](https://news.google.com/rss/articles/CBMifEFVX3lxTE0wanZQNmtkeklsUUhqaHRmRGZ6RHpjNmtSYS1RTklrdDFUVVBYNzY3ZEx5NEhiaklodjd0bDlMQXlFNVRJa243UzRQbG1keGEybGg0Z0RrQk5KdW5NWUozdVhpUkhHX2NHUGhJUHhkVGNfVGpYcFZ5R19KRFY?oc=5)
-
----
-
-### [Heidelberg Pharma: Telix reicht BLA für Nierenkrebs-Diagnostikum erneut bei FDA ein](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDFPdWMycW16MFFnQzExTG1KYmZEX0x4aGJwZXZldVB4SnYwa1RRdzRXbE9jMi1tRnZDTlNwa3l2SnMxakZuOTRXeFkyX3MySXZSVGVXMjVOTDdaUGZJR2Rndi1KWEdDWWxSQl9qMjM4a29GZS1GcFBqU1lLdHltVzNNdmROMnp5aHFpV0U2OFpkUmZwczduWHJVQVFaZmY2LUMwemZZZ3c1YnpXTmtNU2thVGlYcDVfejc4T3NtMVdGY003cHVPOEg2aU9wNERNQkpSSnpB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Nierenkrebs</span>
-
-<span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
-
-Quelle: [Investing.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDFPdWMycW16MFFnQzExTG1KYmZEX0x4aGJwZXZldVB4SnYwa1RRdzRXbE9jMi1tRnZDTlNwa3l2SnMxakZuOTRXeFkyX3MySXZSVGVXMjVOTDdaUGZJR2Rndi1KWEdDWWxSQl9qMjM4a29GZS1GcFBqU1lLdHltVzNNdmROMnp5aHFpV0U2OFpkUmZwczduWHJVQVFaZmY2LUMwemZZZ3c1YnpXTmtNU2thVGlYcDVfejc4T3NtMVdGY003cHVPOEg2aU9wNERNQkpSSnpB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Micafunginum. 1 vorhergesagte Indikationen."
 permalink: /news/micafunginum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Micafunginum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Micafunginum?">
-<strong>Micafunginum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Micafunginum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Micafunginum mit d
 <p><a href="{{ '/drugs/micafunginum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Rezidivierender Harnwegsinfekt: Er ist wieder da - DocCheck News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnNFS2ZpMk5HUHFPb2szRTVONEl4R0hheHhtQWk2R1lFRS1ReWp6WFA5NzR5RmZnOUdPVG1LLUNjVmJWSDhIbDZUa3pUWVM2cVc5VWFJeHRsN0EtZktWSlVuSUNiMENWRGRLdnJic1pmVzI3YnZkZEUzZnBJTHRJdDhqZmtJdEswYXRTSHhkcVF0TDhoN1JvV0t3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Harnwegsinfekt</span>
+
+<span class="news-basis">Bezug: “Harnwegsinfekt” → vorhergesagte Indikation „Harnwegsinfektion (urinary tract infection (disease))“ (L3)</span>
+
+Quelle: [DocCheck News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnNFS2ZpMk5HUHFPb2szRTVONEl4R0hheHhtQWk2R1lFRS1ReWp6WFA5NzR5RmZnOUdPVG1LLUNjVmJWSDhIbDZUa3pUWVM2cVc5VWFJeHRsN0EtZktWSlVuSUNiMENWRGRLdnJic1pmVzI3YnZkZEUzZnBJTHRJdDhqZmtJdEswYXRTSHhkcVF0TDhoN1JvV0t3?oc=5) · [doccheck.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oT1BaNEZPTFVERDdkdkdXVWE5MjZVYTA0R1RDQTZkY2RJTDgwNVBXOWtSby1FSWxBTklHWXBGQktFdjBEdUpwRWFRcmNSd1ZJOGs4?oc=5)
+
+---
 
 ### [Wie es zu einer Blasenentzündung kommt – und was hilft - Weser Kurier](https://news.google.com/rss/articles/CBMiwgFBVV95cUxON3Q1dHIyWjBhRElaTG5OVDV6YlNtbFBnQlFVbXR4VFF2YmNoOXhlanhzdWkxQVRxcE1SQ3ZPRUZ5b3pmcTdtR214bXJ2ZTZ1cUQtWHFaRGFtU3V6MmY5VVlSWGUzZ2JLYUhpZVRvNDlmcndNM1I3bV94LVlIa01VYmpmNEZKQkZ6RzRIcHp1c2tEOWE0SFQ3T2RpeERhSVRWOG1HUkFnWUdIZHpTajBPSW9tVk9pODlJMEFfM3FQZ1VJdw?oc=5)
 

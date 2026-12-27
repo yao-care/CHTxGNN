@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Glecaprevir. 10 vorhergesagte Indikationen."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Glecaprevir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Glecaprevir?">
-<strong>Glecaprevir</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Glecaprevir</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Glecaprevir mit de
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (16)
+## Verwandte Nachrichten (21)
 
 ### [Hepatitis B bekämpfen, bevor es zu spät ist.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
 
@@ -51,6 +51,56 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Glecaprevir mit de
 <span class="news-basis">Bezug: “Hepatitis B” → vorhergesagte Indikation „Hepatitis-B-Virusinfektion (hepatitis B virus infection)“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
+
+---
+
+### [An Giang beugt dem Risiko einer HIV-Infektion proaktiv vor.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">HIV-Infektion</span>
+
+<span class="news-basis">Bezug: “HIV-Infektion” → vorhergesagte Indikation „HIV-Infektionskrankheit (HIV infectious disease)“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
+
+---
+
+### [Schutz von Kindern, deren Mütter mit HIV oder Hepatitis B infiziert sind.](https://news.google.com/rss/articles/CBMie0FVX3lxTE9nUTE3QlREOW56TlRpSFFxN2tYRkJzTjI1anVoZWh0OEY3MjhPc2hQaWxqbkh6N2hINUNpTDJhTWIwcjI4Y1Rob2FVWUF4b284blJ6bkxGR2pLQzlXV0xVaGpjc19fVnNua1hUN2VfMjR3dnY5UWJpRWhMcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Hepatitis B</span>
+
+<span class="news-basis">Bezug: “Hepatitis B” → vorhergesagte Indikation „Hepatitis-B-Virusinfektion (hepatitis B virus infection)“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE9nUTE3QlREOW56TlRpSFFxN2tYRkJzTjI1anVoZWh0OEY3MjhPc2hQaWxqbkh6N2hINUNpTDJhTWIwcjI4Y1Rob2FVWUF4b284blJ6bkxGR2pLQzlXV0xVaGpjc19fVnNua1hUN2VfMjR3dnY5UWJpRWhMcw?oc=5)
+
+---
+
+### [Hepatitis C: Erstattungsbetrag für Harvoni vereinbart - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWl9Ta055S2M3VFhsRURyS1MwNEZlRUgzQVlIXzBOQWRndGF0RHdvNTc2ejk2OWNYOHh5UHpUalVhbmlIa0lfU1BGYkNqUVRjNDFoam8zNDQ5c3MyQms5Z0pVUWlSWElPNkNvaHBLUFNXT0FuSGVCODhBUGZIZFlYeG1wcEphT3lubzdta3BOSzRIRW53ZFdvMllxdEZLQW1SVDJfa1kyeUE5SGVmWVB6aGZhNzdUUzhucGNOY0V4eTRLQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Hepatitis C</span>
+
+<span class="news-basis">Bezug: “Hepatitis C” → ursprüngliche Indikation</span>
+
+Quelle: [Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWl9Ta055S2M3VFhsRURyS1MwNEZlRUgzQVlIXzBOQWRndGF0RHdvNTc2ejk2OWNYOHh5UHpUalVhbmlIa0lfU1BGYkNqUVRjNDFoam8zNDQ5c3MyQms5Z0pVUWlSWElPNkNvaHBLUFNXT0FuSGVCODhBUGZIZFlYeG1wcEphT3lubzdta3BOSzRIRW53ZFdvMllxdEZLQW1SVDJfa1kyeUE5SGVmWVB6aGZhNzdUUzhucGNOY0V4eTRLQQ?oc=5)
+
+---
+
+### [21.12.26 - Polen: Über 2.000 Hepatitis A Fälle in 2026](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWklmX2Z5SlZ6aGRzLWRGX3RNeF9YdWE2NDdwUHYxXy1RTlFWSWwxTGhpR2k1MGx6Skg1VkpXdHFFQjFNZkVyblJDSGR3RnQ5S3U5SW1PZW5EY0d2SmNHdHdIVTRORk1GNmN3Rks3enBYQUthWVZCS05NV2VZOWJabmJPc1JXMnY1RlUw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Hepatitis A</span>
+
+<span class="news-basis">Bezug: “Hepatitis A” → vorhergesagte Indikation „hepatitis A virus infection“ (L5)</span>
+
+Quelle: [Tropeninstitut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWklmX2Z5SlZ6aGRzLWRGX3RNeF9YdWE2NDdwUHYxXy1RTlFWSWwxTGhpR2k1MGx6Skg1VkpXdHFFQjFNZkVyblJDSGR3RnQ5S3U5SW1PZW5EY0d2SmNHdHdIVTRORk1GNmN3Rks3enBYQUthWVZCS05NV2VZOWJabmJPc1JXMnY1RlUw?oc=5)
+
+---
+
+### [Hepatitis A in Hamburger Schule ausgebrochen: Virus hat Folgen für Ferienbetreuung - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaHdxN3ptVl9nMWEtU3dFbkFtTlpHX1kyMVNlbVh0NS0wQTRuajc1UTJTOVRLM3htb2EweEVqYi1NdVJaR1NiZmU1UXZLWWthcmhyRTRCZWpWU01JQ3Z6UHhQcG9FWmw5WVh3UGhidHEtU1RfekVVbzAtc1R1Q2V4M0piU0M0VU5CZTlmZ2k2UkdBRmdRVm1hWWxUMGNtT0g0Wi1MWHBkRDg3elVtXzJkOHgydG81bWMtcDZxekMzN0RJSUtuYVQyVWR3MGRZRFdBNzRwUm1Vc2U4eWpNRzVPTg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Hepatitis A</span>
+
+<span class="news-basis">Bezug: “Hepatitis A” → vorhergesagte Indikation „hepatitis A virus infection“ (L5)</span>
+
+Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaHdxN3ptVl9nMWEtU3dFbkFtTlpHX1kyMVNlbVh0NS0wQTRuajc1UTJTOVRLM3htb2EweEVqYi1NdVJaR1NiZmU1UXZLWWthcmhyRTRCZWpWU01JQ3Z6UHhQcG9FWmw5WVh3UGhidHEtU1RfekVVbzAtc1R1Q2V4M0piU0M0VU5CZTlmZ2k2UkdBRmdRVm1hWWxUMGNtT0g0Wi1MWHBkRDg3elVtXzJkOHgydG81bWMtcDZxekMzN0RJSUtuYVQyVWR3MGRZRFdBNzRwUm1Vc2U4eWpNRzVPTg?oc=5)
 
 ---
 

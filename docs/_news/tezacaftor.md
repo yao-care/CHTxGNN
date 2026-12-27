@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tezacaftor. 3 vorhergesagte Indikationen."
 permalink: /news/tezacaftor/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Tezacaftor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tezacaftor?">
-<strong>Tezacaftor</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Tezacaftor</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tezacaftor mit den
 <p><a href="{{ '/drugs/tezacaftor/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (8)
+
+### [An Giang beugt dem Risiko einer HIV-Infektion proaktiv vor.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">HIV-Infektion</span>
+
+<span class="news-basis">Bezug: “HIV-Infektion” → vorhergesagte Indikation „HIV-Infektionskrankheit (HIV infectious disease)“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
+
+---
 
 ### [Lincoln: Funde an einem mittelalterlichen Lepra-Spital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdlN1JtbUY1VUEycllVY09KdzFGS3A4bUtzVjgzR3pUSXQ5R1NMMlZUWWtSbFBxeU43OUpPOFVaWWZwQUJhQzEyRjlxT19QZEFsMWFvUElmR3dOdE9fLUNTOFpzbm9WcHJ6MlliV1Y3YktmRVY4Z2Q5Tlk1WVk4SHhHWTNQdlU0N3N3MEdURFNlVU9sa0VyUHUxWkoxOXFaU3d1b3U5MklpUnNzRktGaHFzY1dSdjNKMWc?oc=5)
 

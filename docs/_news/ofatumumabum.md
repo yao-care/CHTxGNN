@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ofatumumabum. 4 vorhergesagte Indikationen."
 permalink: /news/ofatumumabum/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Ofatumumabum
@@ -55,6 +55,16 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMif0FVX3lxTFAxU
 <span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJCUVBSMHZubnVMcE5ibFNRZTM2SG9nSmZfV3VxQlctM2VQQzBJRHRGZGdRSUw2cVNmX2NnNlNKSHk1RnkwTm5rZE5xdExITlg1WWpIX2RxaWQ4aFUyNDZ4cWM5VEFoQTA3WHBaU3Y1VTA4V3dKTV9JekVvNlZoZzRzZmtidldVYVU5dGRzaTRRRXFuelpuNEhMLXhUdEx5ZXZFSm1vWDhaSU5SY0o1M2psN1RIQW9wNDVNM2NQSTR4bU01QTZaQ0Q4aEJNT1djNUJ6a0lRblA4YnB5ZEZyMHNtSkFEWV8t?oc=5)
+
+---
+
+### [Spritzen direkt in den Tumor – neue Therapie lässt weißen Hautkrebs schrumpfen - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWk1CblhUWFZEeHZ4Zk52QnBMY0pHVGROb2x3ZTcxV1cxaDM2QXkzdW9NOEwxTzU3QnEtMnBoQ2dUYm1DeFI1NnVEV0RXaXJNZy1UTDdnc3k5X1FYcTRhemFQNVRSbGw5SlFTVk1JUW1lSm1oNG5iMDl6Tm5fd01CM2NvR3hVRWlRUFpLNjZNa1FnZ2pENzNDNFJXZXVSX0ZEdXhmMHhCV0gzTkp1MWJoSmU5dm1PRkZFcEhQSg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWk1CblhUWFZEeHZ4Zk52QnBMY0pHVGROb2x3ZTcxV1cxaDM2QXkzdW9NOEwxTzU3QnEtMnBoQ2dUYm1DeFI1NnVEV0RXaXJNZy1UTDdnc3k5X1FYcTRhemFQNVRSbGw5SlFTVk1JUW1lSm1oNG5iMDl6Tm5fd01CM2NvR3hVRWlRUFpLNjZNa1FnZ2pENzNDNFJXZXVSX0ZEdXhmMHhCV0gzTkp1MWJoSmU5dm1PRkZFcEhQSg?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzdnl
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdHFxb2NUaU1YSXAyV01FYmdibEZOcDNxTjRFUi1CY0NwMVdoSTlTSmduUnZ3THREN1RWWE1helNHVkszNUY2NFpPR1hneUFfTzNqMXJtZ2R1dDBiT3JGMkhGeTFXYTZmeHlvTg?oc=5)
-
----
-
-### [Isili, Weihnachten in der Onkologie am Freitag für die „Humanisierung der Pflege“ - L'Unione Sarda](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmhfS2RZMHBRdXdYYmVldWZDckswZVBOdDdrS19GdmRsbnY0T1BBVjRFVUIwLXFrQzU3VTc0WGFjS2s2YlQ0NURweEpBOE44WnpCRXFFbzZvRVF6T2pZRENpV0tmcUNpUHdkLWxWMVBmMG8tQzVpdUVKOG55eVR6YjRORjhpTEU2eGNSUDNkRmRLLWFLSVllMnhzM201b3Bndk1lS1JqRWFXbXJhemtqT3RmVzN5RG9pc2FHMXFmSWhCcVBYLXfSAc4BQVVfeXFMTVVYbGpFckRteVhTLVlmZXZYQzJnWmtoa3diZnpkY0VXVUJNdnhKTE9GaXF0M3JiM3lMNi1CZU1FdWVreFA2X1g4UkFzNjc3alRlRklYRG9WaUdjTG9wUXowYzVWQUNHbVpGUzdFdzVnc1pVdEw4eDJkLTBFTnBjM29BV1hUZkktb1hDeWROTTc4STB2WFRCSzBCNHZpSnRfZmJWSFNPMy10R001NTNfQ3dpcVVaVmZuNnprM1F1cUVnQlpjMDdUVWJRTzNvYkE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [L'Unione Sarda](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmhfS2RZMHBRdXdYYmVldWZDckswZVBOdDdrS19GdmRsbnY0T1BBVjRFVUIwLXFrQzU3VTc0WGFjS2s2YlQ0NURweEpBOE44WnpCRXFFbzZvRVF6T2pZRENpV0tmcUNpUHdkLWxWMVBmMG8tQzVpdUVKOG55eVR6YjRORjhpTEU2eGNSUDNkRmRLLWFLSVllMnhzM201b3Bndk1lS1JqRWFXbXJhemtqT3RmVzN5RG9pc2FHMXFmSWhCcVBYLXfSAc4BQVVfeXFMTVVYbGpFckRteVhTLVlmZXZYQzJnWmtoa3diZnpkY0VXVUJNdnhKTE9GaXF0M3JiM3lMNi1CZU1FdWVreFA2X1g4UkFzNjc3alRlRklYRG9WaUdjTG9wUXowYzVWQUNHbVpGUzdFdzVnc1pVdEw4eDJkLTBFTnBjM29BV1hUZkktb1hDeWROTTc4STB2WFRCSzBCNHZpSnRfZmJWSFNPMy10R001NTNfQ3dpcVVaVmZuNnprM1F1cUVnQlpjMDdUVWJRTzNvYkE?oc=5)
 
 ---
 

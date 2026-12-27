@@ -1,7 +1,837 @@
 {
-  "generated": "2026-12-26T20:29:27.007944+00:00",
-  "count": 531,
+  "generated": "2026-12-27T00:03:12.526223+00:00",
+  "count": 541,
   "news": [
+    {
+      "id": "1bd0c08ec5e0",
+      "title": "Harnsäure im Blut: Was hohe Werte bedeuten und wann Gicht infrage kommt",
+      "published": "2026-12-25T12:15:45+00:00",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vNVlKbTF6R1gyTFhWd1Eyd29jSDl1ZU9ZTWFQdDhzSFZQTm5ic1RNWHBqeDN2OGFldVozdDZ4NU9VZ1ZyNjNQbnh5QVJjb1RucmxsZFNwbHk0eGQ4YmdBN2dYb3ZCb3JUeDVUTE5OLWtGdmRlRE1QaFhzdF80Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht",
+          "related_drugs": [
+            {
+              "slug": "bosentanum",
+              "name": "Bosentanum",
+              "url": "/drugs/bosentanum/"
+            },
+            {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7fa1cb888b1e",
+      "title": "Nach Haarausfall: Lizzo gibt Einblick in Haartransplantation",
+      "published": "2026-12-24T23:30:00+00:00",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczkwN1RjakJuZkFSM0JmTlBjc1JyQnBXaTRhdFZIdGFRaVdUc1dyOC00WWVISjNRTUJZN1FBUVMyX1dvU0NoRzdXaVQ3bVJRa3Bibi1zZDZJWU4ySGFKVjJkSXR4OTNNbUJON0pld0NjY2pCQnYySTR5MFFRUmpJZFl1ek9wcmpKRS0tYlBwTUE5TUhva1Qyd216YVpNUXQ5cHBnYUVqZDFmdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "Haarausfall",
+          "related_drugs": [
+            {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
+              "slug": "bimatoprostum",
+              "name": "Bimatoprostum",
+              "url": "/drugs/bimatoprostum/"
+            },
+            {
+              "slug": "diazoxidum",
+              "name": "Diazoxidum",
+              "url": "/drugs/diazoxidum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
+              "slug": "dorzolamidum",
+              "name": "Dorzolamidum",
+              "url": "/drugs/dorzolamidum/"
+            },
+            {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
+              "slug": "moxonidinum",
+              "name": "Moxonidinum",
+              "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
+            },
+            {
+              "slug": "tamsulosinum",
+              "name": "Tamsulosinum",
+              "url": "/drugs/tamsulosinum/"
+            },
+            {
+              "slug": "tenoxicamum",
+              "name": "Tenoxicamum",
+              "url": "/drugs/tenoxicamum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1132fe2805dd",
+      "title": "An Giang beugt dem Risiko einer HIV-Infektion proaktiv vor.",
+      "published": "2026-12-24T06:51:18+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "HIV-Infektion",
+          "related_drugs": [
+            {
+              "slug": "atorvastatinum",
+              "name": "Atorvastatinum",
+              "url": "/drugs/atorvastatinum/"
+            },
+            {
+              "slug": "cabazitaxelum",
+              "name": "Cabazitaxelum",
+              "url": "/drugs/cabazitaxelum/"
+            },
+            {
+              "slug": "darolutamidum",
+              "name": "Darolutamidum",
+              "url": "/drugs/darolutamidum/"
+            },
+            {
+              "slug": "deferasiroxum",
+              "name": "Deferasiroxum",
+              "url": "/drugs/deferasiroxum/"
+            },
+            {
+              "slug": "eltrombopagum",
+              "name": "Eltrombopagum",
+              "url": "/drugs/eltrombopagum/"
+            },
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "fluvastatinum",
+              "name": "Fluvastatinum",
+              "url": "/drugs/fluvastatinum/"
+            },
+            {
+              "slug": "fulvestrantum",
+              "name": "Fulvestrantum",
+              "url": "/drugs/fulvestrantum/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "lurbinectedinum",
+              "name": "Lurbinectedinum",
+              "url": "/drugs/lurbinectedinum/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "pitavastatinum",
+              "name": "Pitavastatinum",
+              "url": "/drugs/pitavastatinum/"
+            },
+            {
+              "slug": "prucalopridum",
+              "name": "Prucalopridum",
+              "url": "/drugs/prucalopridum/"
+            },
+            {
+              "slug": "remdesivirum",
+              "name": "Remdesivirum",
+              "url": "/drugs/remdesivirum/"
+            },
+            {
+              "slug": "rifabutinum",
+              "name": "Rifabutinum",
+              "url": "/drugs/rifabutinum/"
+            },
+            {
+              "slug": "rifampicinum",
+              "name": "Rifampicinum",
+              "url": "/drugs/rifampicinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
+            },
+            {
+              "slug": "rosuvastatinum",
+              "name": "Rosuvastatinum",
+              "url": "/drugs/rosuvastatinum/"
+            },
+            {
+              "slug": "simvastatinum",
+              "name": "Simvastatinum",
+              "url": "/drugs/simvastatinum/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20f83b48a89e",
+      "title": "Spritzen direkt in den Tumor – neue Therapie lässt weißen Hautkrebs schrumpfen - Frankfurter Rundschau",
+      "published": "2026-12-24T06:10:00+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWk1CblhUWFZEeHZ4Zk52QnBMY0pHVGROb2x3ZTcxV1cxaDM2QXkzdW9NOEwxTzU3QnEtMnBoQ2dUYm1DeFI1NnVEV0RXaXJNZy1UTDdnc3k5X1FYcTRhemFQNVRSbGw5SlFTVk1JUW1lSm1oNG5iMDl6Tm5fd01CM2NvR3hVRWlRUFpLNjZNa1FnZ2pENzNDNFJXZXVSX0ZEdXhmMHhCV0gzTkp1MWJoSmU5dm1PRkZFcEhQSg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aca67dab3529",
+      "title": "Schutz von Kindern, deren Mütter mit HIV oder Hepatitis B infiziert sind.",
+      "published": "2026-12-22T05:31:22+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nUTE3QlREOW56TlRpSFFxN2tYRkJzTjI1anVoZWh0OEY3MjhPc2hQaWxqbkh6N2hINUNpTDJhTWIwcjI4Y1Rob2FVWUF4b284blJ6bkxGR2pLQzlXV0xVaGpjc19fVnNua1hUN2VfMjR3dnY5UWJpRWhMcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5bc9a1d9331",
+      "title": "Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung",
+      "published": "2026-12-22T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "Ärzte Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "Diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht",
+          "related_drugs": [
+            {
+              "slug": "bosentanum",
+              "name": "Bosentanum",
+              "url": "/drugs/bosentanum/"
+            },
+            {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "399437b52aec",
+      "title": "Hepatitis C: Erstattungsbetrag für Harvoni vereinbart - Deutsches Ärzteblatt",
+      "published": "2026-12-21T23:18:11+00:00",
+      "sources": [
+        {
+          "name": "Deutsches Ärzteblatt",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWl9Ta055S2M3VFhsRURyS1MwNEZlRUgzQVlIXzBOQWRndGF0RHdvNTc2ejk2OWNYOHh5UHpUalVhbmlIa0lfU1BGYkNqUVRjNDFoam8zNDQ5c3MyQms5Z0pVUWlSWElPNkNvaHBLUFNXT0FuSGVCODhBUGZIZFlYeG1wcEphT3lubzdta3BOSzRIRW53ZFdvMllxdEZLQW1SVDJfa1kyeUE5SGVmWVB6aGZhNzdUUzhucGNOY0V4eTRLQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis c virus infection",
+          "keyword": "Hepatitis C",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "telbivudinum",
+              "name": "Telbivudinum",
+              "url": "/drugs/telbivudinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6be6f9b6c880",
+      "title": "Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch",
+      "published": "2026-12-21T12:06:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Deutsch",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "Glaukom",
+          "related_drugs": [
+            {
+              "slug": "amifampridinum",
+              "name": "Amifampridinum",
+              "url": "/drugs/amifampridinum/"
+            },
+            {
+              "slug": "cabergolinum",
+              "name": "Cabergolinum",
+              "url": "/drugs/cabergolinum/"
+            },
+            {
+              "slug": "rivastigminum",
+              "name": "Rivastigminum",
+              "url": "/drugs/rivastigminum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "557559e92b96",
+      "title": "Bausch + Lomb Corporation erhält FDA-510(k)-Zulassung für ELIOS-System zur Behandlung von Glaukom - MarketScreener Deutschland",
+      "published": "2026-12-21T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjlOSGVGamViV0tGTXdoM0IzLWFOVjRsY3hnUnBoLUxyY1Q2eU1MbzBlX0Qtd2FKVFZrR25rNkYwQ1BjS2l0VGRsQnI3YmNLOWlVR0JTN2dzTlYxUjRhT0F5MWU0MlJabnA1XzJnV1ZwR1BFdWVYaThEUFc0Q0pacXUtQzkyREFLMDRUR3FIdGFWNXdUMFYxVm9qZlVfMFkzaDZsYUF6X1VRZlktb0VXYzQzLUg4aHhvTWhFbkNnX3Z1ZG5GZzdteG9NRWw2cy1DRXNReHpQc1RQM0Q5Rkg4MF82QkNDbkJNYTktM21ZdkFPR0Nm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "Glaukom",
+          "related_drugs": [
+            {
+              "slug": "amifampridinum",
+              "name": "Amifampridinum",
+              "url": "/drugs/amifampridinum/"
+            },
+            {
+              "slug": "cabergolinum",
+              "name": "Cabergolinum",
+              "url": "/drugs/cabergolinum/"
+            },
+            {
+              "slug": "rivastigminum",
+              "name": "Rivastigminum",
+              "url": "/drugs/rivastigminum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d622ee207735",
+      "title": "Rezidivierender Harnwegsinfekt: Er ist wieder da - DocCheck News",
+      "published": "2026-12-21T11:54:47+00:00",
+      "sources": [
+        {
+          "name": "DocCheck News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnNFS2ZpMk5HUHFPb2szRTVONEl4R0hheHhtQWk2R1lFRS1ReWp6WFA5NzR5RmZnOUdPVG1LLUNjVmJWSDhIbDZUa3pUWVM2cVc5VWFJeHRsN0EtZktWSlVuSUNiMENWRGRLdnJic1pmVzI3YnZkZEUzZnBJTHRJdDhqZmtJdEswYXRTSHhkcVF0TDhoN1JvV0t3?oc=5"
+        },
+        {
+          "name": "doccheck.com",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oT1BaNEZPTFVERDdkdkdXVWE5MjZVYTA0R1RDQTZkY2RJTDgwNVBXOWtSby1FSWxBTklHWXBGQktFdjBEdUpwRWFRcmNSd1ZJOGs4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Harnwegsinfekt",
+          "related_drugs": [
+            {
+              "slug": "micafunginum",
+              "name": "Micafunginum",
+              "url": "/drugs/micafunginum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f552dc4cb99f",
+      "title": "21.12.26 - Polen: Über 2.000 Hepatitis A Fälle in 2026",
+      "published": "2026-12-21T11:32:31+00:00",
+      "sources": [
+        {
+          "name": "Tropeninstitut",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWklmX2Z5SlZ6aGRzLWRGX3RNeF9YdWE2NDdwUHYxXy1RTlFWSWwxTGhpR2k1MGx6Skg1VkpXdHFFQjFNZkVyblJDSGR3RnQ5S3U5SW1PZW5EY0d2SmNHdHdIVTRORk1GNmN3Rks3enBYQUthWVZCS05NV2VZOWJabmJPc1JXMnY1RlUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis a virus infection",
+          "keyword": "Hepatitis A",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5a78d4a0778",
+      "title": "Hepatitis A in Hamburger Schule ausgebrochen: Virus hat Folgen für Ferienbetreuung - Hamburger Abendblatt",
+      "published": "2026-12-21T07:19:00+00:00",
+      "sources": [
+        {
+          "name": "Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaHdxN3ptVl9nMWEtU3dFbkFtTlpHX1kyMVNlbVh0NS0wQTRuajc1UTJTOVRLM3htb2EweEVqYi1NdVJaR1NiZmU1UXZLWWthcmhyRTRCZWpWU01JQ3Z6UHhQcG9FWmw5WVh3UGhidHEtU1RfekVVbzAtc1R1Q2V4M0piU0M0VU5CZTlmZ2k2UkdBRmdRVm1hWWxUMGNtT0g0Wi1MWHBkRDg3elVtXzJkOHgydG81bWMtcDZxekMzN0RJSUtuYVQyVWR3MGRZRFdBNzRwUm1Vc2U4eWpNRzVPTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis a virus infection",
+          "keyword": "Hepatitis A",
+          "related_drugs": [
+            {
+              "slug": "entecavirum",
+              "name": "Entecavirum",
+              "url": "/drugs/entecavirum/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff2754cd4988",
+      "title": "Der Albtraum von „verkrampften Beinen und schlaflosen Nächten“ aufgrund von Gicht und der Weg zurück zu flexiblen Beinen im Alter von 54 Jahren.",
+      "published": "2026-12-21T04:58:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVMyTGx4TlJGQ09ta3otQVZpLS1sandWVUJta3NJaDNYZXgzS1liRWc0dFJUb0xoV0M0dWtKSkNjdXB1VDJ0Si1pYkpxY3dfbFR6Ul9rWTNmdXRBclZJQmh0SnNpa3RNZVpDX2JiX245d3Q1cDRBLXVpc1Fmb0Zic3ZQTkRneVBlWGRPNmdERTR4bFJHQVM4LTlrbV9iMHMycnZ0cDRndU1BRHZsWWFSUFpDNWJPS2VBUjlId2FILXFqZHM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gicht",
+          "related_drugs": [
+            {
+              "slug": "bosentanum",
+              "name": "Bosentanum",
+              "url": "/drugs/bosentanum/"
+            },
+            {
+              "slug": "carbocisteinum",
+              "name": "Carbocisteinum",
+              "url": "/drugs/carbocisteinum/"
+            },
+            {
+              "slug": "daptomycinum",
+              "name": "Daptomycinum",
+              "url": "/drugs/daptomycinum/"
+            },
+            {
+              "slug": "levocarnitinum",
+              "name": "Levocarnitinum",
+              "url": "/drugs/levocarnitinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "nitrofurantoinum",
+              "name": "Nitrofurantoinum",
+              "url": "/drugs/nitrofurantoinum/"
+            },
+            {
+              "slug": "rivaroxabanum",
+              "name": "Rivaroxabanum",
+              "url": "/drugs/rivaroxabanum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "eabef38789d6",
       "title": "Ein Herz für den kleinen Kämpfer - Cancer Fighters",
@@ -568,76 +1398,6 @@
       ]
     },
     {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e2d346ae649a",
       "title": "Bei therapieresistenter Hypertonie schon an primären Hyperaldosteronismus gedacht? - Ärzte Zeitung",
       "published": "2026-12-23T03:10:00+00:00",
@@ -711,61 +1471,6 @@
               "slug": "famciclovirum",
               "name": "Famciclovirum",
               "url": "/drugs/famciclovirum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1bd0c08ec5e0",
-      "title": "Harnsäure im Blut: Was hohe Werte bedeuten und wann Gicht infrage kommt",
-      "published": "2026-12-25T12:15:45+00:00",
-      "sources": [
-        {
-          "name": "Reporteri.net",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vNVlKbTF6R1gyTFhWd1Eyd29jSDl1ZU9ZTWFQdDhzSFZQTm5ic1RNWHBqeDN2OGFldVozdDZ4NU9VZ1ZyNjNQbnh5QVJjb1RucmxsZFNwbHk0eGQ4YmdBN2dYb3ZCb3JUeDVUTE5OLWtGdmRlRE1QaFhzdF80Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gicht",
-          "related_drugs": [
-            {
-              "slug": "bosentanum",
-              "name": "Bosentanum",
-              "url": "/drugs/bosentanum/"
-            },
-            {
-              "slug": "carbocisteinum",
-              "name": "Carbocisteinum",
-              "url": "/drugs/carbocisteinum/"
-            },
-            {
-              "slug": "daptomycinum",
-              "name": "Daptomycinum",
-              "url": "/drugs/daptomycinum/"
-            },
-            {
-              "slug": "levocarnitinum",
-              "name": "Levocarnitinum",
-              "url": "/drugs/levocarnitinum/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "nitrofurantoinum",
-              "name": "Nitrofurantoinum",
-              "url": "/drugs/nitrofurantoinum/"
-            },
-            {
-              "slug": "rivaroxabanum",
-              "name": "Rivaroxabanum",
-              "url": "/drugs/rivaroxabanum/"
             }
           ]
         }
@@ -847,67 +1552,6 @@
       ]
     },
     {
-      "id": "b5bc9a1d9331",
-      "title": "Gicht bei Typ-2-Diabetes: Amputationsrisiko wohl deutlich erhöht - Ärzte Zeitung",
-      "published": "2026-12-22T03:00:00+00:00",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFTdUlwejFJM0Q3R3JnU1JkQkJCdUM4b0ZwbVhHYktaUzRpMm9OYVJFMXBKZFYyWHMtb1FUcWcwWjNvY2dDOThneU01eG82TDVhU3RJZjhHVkZZN2lhdjRJM1BiZFk4Y0EybzY4TVFfZEJrcGVrVGZ1Y2tBemVUckdLbTljOHdFUmVEQWdMNFdUS2JUZ3I3eGxSZHJub0xPTWZhTkNhcXVLa2k5aEJMUVMwVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "Diabetes",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gicht",
-          "related_drugs": [
-            {
-              "slug": "bosentanum",
-              "name": "Bosentanum",
-              "url": "/drugs/bosentanum/"
-            },
-            {
-              "slug": "carbocisteinum",
-              "name": "Carbocisteinum",
-              "url": "/drugs/carbocisteinum/"
-            },
-            {
-              "slug": "daptomycinum",
-              "name": "Daptomycinum",
-              "url": "/drugs/daptomycinum/"
-            },
-            {
-              "slug": "levocarnitinum",
-              "name": "Levocarnitinum",
-              "url": "/drugs/levocarnitinum/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "nitrofurantoinum",
-              "name": "Nitrofurantoinum",
-              "url": "/drugs/nitrofurantoinum/"
-            },
-            {
-              "slug": "rivaroxabanum",
-              "name": "Rivaroxabanum",
-              "url": "/drugs/rivaroxabanum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cab156dc28c5",
       "title": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd",
       "published": "2026-12-21T08:52:40+00:00",
@@ -927,61 +1571,6 @@
               "slug": "clobazamum",
               "name": "Clobazamum",
               "url": "/drugs/clobazamum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ff2754cd4988",
-      "title": "Der Albtraum von „verkrampften Beinen und schlaflosen Nächten“ aufgrund von Gicht und der Weg zurück zu flexiblen Beinen im Alter von 54 Jahren.",
-      "published": "2026-12-21T04:58:17+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVMyTGx4TlJGQ09ta3otQVZpLS1sandWVUJta3NJaDNYZXgzS1liRWc0dFJUb0xoV0M0dWtKSkNjdXB1VDJ0Si1pYkpxY3dfbFR6Ul9rWTNmdXRBclZJQmh0SnNpa3RNZVpDX2JiX245d3Q1cDRBLXVpc1Fmb0Zic3ZQTkRneVBlWGRPNmdERTR4bFJHQVM4LTlrbV9iMHMycnZ0cDRndU1BRHZsWWFSUFpDNWJPS2VBUjlId2FILXFqZHM0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "Gicht",
-          "related_drugs": [
-            {
-              "slug": "bosentanum",
-              "name": "Bosentanum",
-              "url": "/drugs/bosentanum/"
-            },
-            {
-              "slug": "carbocisteinum",
-              "name": "Carbocisteinum",
-              "url": "/drugs/carbocisteinum/"
-            },
-            {
-              "slug": "daptomycinum",
-              "name": "Daptomycinum",
-              "url": "/drugs/daptomycinum/"
-            },
-            {
-              "slug": "levocarnitinum",
-              "name": "Levocarnitinum",
-              "url": "/drugs/levocarnitinum/"
-            },
-            {
-              "slug": "metamizole",
-              "name": "Metamizole",
-              "url": "/drugs/metamizole/"
-            },
-            {
-              "slug": "nitrofurantoinum",
-              "name": "Nitrofurantoinum",
-              "url": "/drugs/nitrofurantoinum/"
-            },
-            {
-              "slug": "rivaroxabanum",
-              "name": "Rivaroxabanum",
-              "url": "/drugs/rivaroxabanum/"
             }
           ]
         }

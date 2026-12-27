@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Blasenentzündung (urinary tract infection)"
+title: "Nachrichten zu Harnwegsinfekt (urinary tract infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Blasenentzündung (urinary tract infection). 3 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Harnwegsinfekt (urinary tract infection). 4 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/urinary-tract-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
-# Nachrichten zu Blasenentzündung (urinary tract infection)
+# Nachrichten zu Harnwegsinfekt (urinary tract infection)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Blasenentzündung (urinary tract infection)?">
-<strong>Blasenentzündung (urinary tract infection)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Harnwegsinfekt (urinary tract infection)?">
+<strong>Harnwegsinfekt (urinary tract infection)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenentzündung“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Harnwegsinfekt“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Blasenentzündung
 </ul>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Rezidivierender Harnwegsinfekt: Er ist wieder da - DocCheck News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnNFS2ZpMk5HUHFPb2szRTVONEl4R0hheHhtQWk2R1lFRS1ReWp6WFA5NzR5RmZnOUdPVG1LLUNjVmJWSDhIbDZUa3pUWVM2cVc5VWFJeHRsN0EtZktWSlVuSUNiMENWRGRLdnJic1pmVzI3YnZkZEUzZnBJTHRJdDhqZmtJdEswYXRTSHhkcVF0TDhoN1JvV0t3?oc=5)
+
+2026-12-21
+
+Quelle: [DocCheck News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnNFS2ZpMk5HUHFPb2szRTVONEl4R0hheHhtQWk2R1lFRS1ReWp6WFA5NzR5RmZnOUdPVG1LLUNjVmJWSDhIbDZUa3pUWVM2cVc5VWFJeHRsN0EtZktWSlVuSUNiMENWRGRLdnJic1pmVzI3YnZkZEUzZnBJTHRJdDhqZmtJdEswYXRTSHhkcVF0TDhoN1JvV0t3?oc=5) · [doccheck.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oT1BaNEZPTFVERDdkdkdXVWE5MjZVYTA0R1RDQTZkY2RJTDgwNVBXOWtSby1FSWxBTklHWXBGQktFdjBEdUpwRWFRcmNSd1ZJOGs4?oc=5)
+
+---
 
 ### [Wie es zu einer Blasenentzündung kommt – und was hilft - Weser Kurier](https://news.google.com/rss/articles/CBMiwgFBVV95cUxON3Q1dHIyWjBhRElaTG5OVDV6YlNtbFBnQlFVbXR4VFF2YmNoOXhlanhzdWkxQVRxcE1SQ3ZPRUZ5b3pmcTdtR214bXJ2ZTZ1cUQtWHFaRGFtU3V6MmY5VVlSWGUzZ2JLYUhpZVRvNDlmcndNM1I3bV94LVlIa01VYmpmNEZKQkZ6RzRIcHp1c2tEOWE0SFQ3T2RpeERhSVRWOG1HUkFnWUdIZHpTajBPSW9tVk9pODlJMEFfM3FQZ1VJdw?oc=5)
 
