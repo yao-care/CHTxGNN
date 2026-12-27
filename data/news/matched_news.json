@@ -1,8 +1,59 @@
 {
-  "last_updated": "2026-12-27T14:00:47.636281+00:00",
-  "total_count": 586,
-  "matched_count": 545,
+  "last_updated": "2026-12-27T19:11:49.864226+00:00",
+  "total_count": 588,
+  "matched_count": 547,
   "news": [
+    {
+      "id": "6f9858354705",
+      "title": "Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus",
+      "published": "2026-12-27T16:42:41+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "fc6d4c2392e6",
+      "title": "Millionen vom Staat, Medikamente aus eigener Tasche: Weltbank zeigt Mängel im Gesundheitswesen auf",
+      "published": "2026-12-27T15:32:39+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa3FPZVdJdHMzb1g0QUx1cU9kR19odS0zdWo3aXZ0dDI5VlJSd0xmWkppcFEtWW5ocmtGeDAyanBkSnJ5NHRNeEhWR1g0ZUU4LS1SV3YxcktiMm5WSmZOVHl3ZlVoMXQyblFjZ0xBVlpoZUQ2Q2tPRklOT0VpR2p5YjNPTC1XTDA1dUxPbmJhUHN3TGJW?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e6c5e504ed2f",
+      "title": "Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten - AD HOC NEWS",
+      "published": "2026-12-27T10:09:15+00:00",
+      "summary": "Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEZKcHR3VHd0QnlNaUhXdjdhVFUtdHByZjVtZmVNYmpBWE9kWEdvZWxTY294cE1HY0t5d29IY043dWVWanVsLWkwcTZWdlNZX0ZkNElGc0s3QU1TLUVRN1VKczZaRExBT1pCbnJTT3hqdWwzY1pNSE1ZdVVnR3JOMG9wU2xGdk01ZVNnY1B2cTByMUsyRWNMN0JCZEZpNWN3dldBSEczM2ota1ZVQmhBaXo1NS1PWnFWNkw3RA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid"
+        }
+      ]
+    },
     {
       "id": "4181885c6824",
       "title": "Gesundheitsversorgung: Arzneimittelengpässe und Ärztemangel bereiten Sorgen",
@@ -17,36 +68,17 @@
       "matched_keywords": []
     },
     {
-      "id": "15478665ded1",
-      "title": "Nick Cannon spricht offen über seine Persönlichkeitsstörung",
-      "published": "2026-12-26T18:18:00+00:00",
-      "summary": "Nick Cannon spricht offen über seine Persönlichkeitsstörung&nbsp;&nbsp;Promiflash",
+      "id": "e516a1077ce1",
+      "title": "Kniearthrose: Neue Abnehmspritze halbiert die Schmerzen",
+      "published": "2026-12-26T13:05:00+00:00",
+      "summary": "Kniearthrose: Neue Abnehmspritze halbiert die Schmerzen&nbsp;&nbsp;Merkur.de",
       "sources": [
         {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMzRGNTA4NmF3ZjZQcnNjT0hMc2wzVEFaOVdZdGdkWkFJRHU4c0RGYWNYTUVvWW1EdlV3VVhwakk3Y3V0WnhwWFRYcHZWZU8zV0FfbkhWY2xvWkRuV0xEVUY4NEJ2VHlzd0dhZlN4UmtQMXFadDRZU1g4UkRPc3FDaGhaWU9DQlBNMXEtUmdDU1lrTDFpTGVhcjQ1XzFGVkNiV3daN1IzM2RpMkRwQVE?oc=5"
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUWpNdEE5WmpRRlpaTEFKNnZqVmVTLTNpRjJpT2U5OGxmQ1Y4SDkwZjYzcDVIWndmU28zaHBLQWdDNXZvQzdydFg3X2tJODA2cTAtVDdXRHkybEQ4VWllNy15Skdka1JuejJQNlI1Mk9WNnBRZDFmNzdISnAtYjJ0dW8yc3pYcW50VnZHX3BkNTljSU1FbHloSm53a3FIbjg?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "f68d14bc783a",
-      "title": "Patrice Aminati: Gehirn-OP wegen Metastasen? Nächster Rückschlag im Kampf gegen den Krebs!",
-      "published": "2026-12-26T13:17:33+00:00",
-      "summary": "Patrice Aminati: Gehirn-OP wegen Metastasen? Nächster Rückschlag im Kampf gegen den Krebs!&nbsp;&nbsp;Schlagerpuls",
-      "sources": [
-        {
-          "name": "Schlagerpuls",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhEc1BFaVplZV9ueDV4VzctT2ZRY1pDbTE3ZUR6aWNXWmRwRWJPZTVVUFB4MkR1el9uaVU3UUNUNXVqcVVpa2dkZHhHeXVFVVFXdHUtZDk2eXBQOEZnUC1LNl8wc0JkLXVKYTJGQlRMU3luVVBZUXJMUkFNTW0tYmhucjRmVVI3VEstem5EWnQwMUlNZUVxblJKX1IwOExkTFRoS2p5MnNBTVFDSFk2ZDBNeHJwdWlNLWdJTWRpa3FCZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
     },
     {
       "id": "a1da0debebc3",
@@ -60,44 +92,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "29fac44b16e2",
-      "title": "Krebs-Rückschlag für Patrice Aminati",
-      "published": "2026-12-26T11:56:14+00:00",
-      "summary": "Krebs-Rückschlag für Patrice Aminati&nbsp;&nbsp;oe24",
-      "sources": [
-        {
-          "name": "oe24",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52M292SHpYeHRuNUlWeDgzQWZjTVFYSjF3UDFoeDY2TU5ZNG1GR25EMXF0blIzWlhDeUVpZzVlUjJMelM2Yl9QbllZZ0tUVzRuVXptbDd6UVFMOWFGeGhCSnBwVWpoelh3S21wWkpfZTdrRnRialVlVVRR0gF_QVVfeXFMT19wSTRpdVBYZjRQQU96TEhYTGg0MU9NVks1V1BOWkRaQ1RIMjhyRmtoXzYtRXZISVlqRlRKNC11c2tUbHhnQ1BScEktaVFzV3R0b3ExX1FIbTFiVmdjNjhhM1BlMlhkRy1YRFBtODFHSE5mMUdLbWtMUS1icFRXRQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "94922fd20a64",
-      "title": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati",
-      "published": "2026-12-26T11:04:22+00:00",
-      "summary": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati&nbsp;&nbsp;BILD",
-      "sources": [
-        {
-          "name": "BILD",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
     },
     {
       "id": "269935f6abd3",
@@ -126,27 +120,40 @@
       "matched_keywords": []
     },
     {
-      "id": "9255d412d1a6",
-      "title": "Unterschätzte Gefahr für Frauen ab 30: Hashimoto, die Volkskrankheit, die kaum jemand kennt - Augsburger Allgemeine",
-      "published": "2026-12-26T03:34:09+00:00",
-      "summary": "Unterschätzte Gefahr für Frauen ab 30: Hashimoto, die Volkskrankheit, die kaum jemand kennt&nbsp;&nbsp;Augsburger Allgemeine",
+      "id": "c9ed1c7183b9",
+      "title": "Sanofi setzt auf seltene Krankheiten - was NurExones Orphan-Drug-Status tatsächlich bringt",
+      "published": "2026-12-26T06:57:00+00:00",
+      "summary": "Sanofi setzt auf seltene Krankheiten - was NurExones Orphan-Drug-Status tatsächlich bringt&nbsp;&nbsp;FinanzNachrichten.de",
       "sources": [
         {
-          "name": "Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOems0bVc0NXJoZ1FoRHlJbXdiZFlXNzhqdHdaUHhjNHUtbGxPQWx0dHlPaFJ5aDBzNGxDUVl0Ni0zNWRMdlVFVl9ZbE1tMXRYajBKZHdaU3VwYnFBeTMzTTJ5anowT0tZNmhUR19WVDQzVHVrMnZpakpSeGdTdnZQbndhdE9wbHcxY3I3S0hINEhHekVKVkNaUDMzNXVUeHBpSTNTYUluRDhBckt4NkFCTVUzYnVlaXpuQlN5MXZTYUlWYS1jS0RZZGdybnh4bUQ2ZnUybmh2b2IxZUhobW5kYmtHWFFwUQ?oc=5"
+          "name": "FinanzNachrichten.de",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMmYwM3VzdEY1b0Nud0VTc2MwaEF1QlRDTnlVaWpTdS1GM1hTeFI1X0hvQk5hTUxkM1Z6X1dpTlZwOUxNVnc0UFRjM2wtWWRfN3ozM0xSMEZjQXJzOW1zWHh5REc0ajI2ZkFJTDdKWGJpNTJkbnBOc0h0YmpOTU9MUWxjbkE5VzVJYXl2c2V1ZEx3TmFLWmNKb25KWHVDQTEya2IzY3M3dGwtbHEwWENxNnFmMVZ3Z0d2U3Q1cl9lN2JTb3c3ZHpVeGZzRHZNb1JjVzNjSXVsMC1lSU8wRjhyUlF0MGRxLW5JNkJMMHpiMzM?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "3ef7d971e810",
-      "title": "Warum kann eine kleine Infektion dazu führen, dass eine ganze Reihe von Organen im Körper nicht mehr richtig funktionieren?",
-      "published": "2026-12-26T02:25:03+00:00",
-      "summary": "Warum kann eine kleine Infektion dazu führen, dass eine ganze Reihe von Organen im Körper nicht mehr richtig funktionieren?&nbsp;&nbsp;Vietnam.vn",
+      "id": "4ef26463d73a",
+      "title": "Chronische Schmerzen – was tun? Tipps für ein schmerzfreieres Leben von Prof- Dietrich Grönemeyer",
+      "published": "2026-12-25T23:03:00+00:00",
+      "summary": "Chronische Schmerzen – was tun? Tipps für ein schmerzfreieres Leben von Prof- Dietrich Grönemeyer&nbsp;&nbsp;SWR",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRjV1VjB6N1FyaVVCcjBicDNOLVF4YTBGd094VTBLZ2NPQVhtX0tJM0M4dC1tUTk1MDdMb2lnMkJ3UTY0OGdQa3FjbkxXcUw3cWVQdUxGNW9EeTZiaGU4U2tWUkpTSFJTWllMaWJYUzJKemhCN0lwXzhob05lakMyTTB3cDRVWnNTWF8wREVHODdfQnBVeElNUE1IN1Y2UWJPeTNhVVl5UXhXdw?oc=5"
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGhuaHZKUjBqTVFLdERNNTBjN2kxeGQ3a05EbnB2SXIxWkJBbjdqV0w4R0tvd2xnYVp4bU1id1VKYTRsRTJ1anBrcU96MWktaW00OGpaYmRaYXdUbXYyN2Izb3IxUUtweDNYdmNDWmhiMW9PUE1YVHp5ZnNJLVVmNHZsdnhfSFZEMzJheDcwdWY3Y3c4ck5pZ200MA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6bda80eca04c",
+      "title": "Feuerwehr Pillichsdorf will letzten Traum von Kameraden erfüllen - NÖN.at - Niederösterreichische Nachrichten",
+      "published": "2026-12-25T21:00:00+00:00",
+      "summary": "Feuerwehr Pillichsdorf will letzten Traum von Kameraden erfüllen&nbsp;&nbsp;NÖN.at - Niederösterreichische Nachrichten",
+      "sources": [
+        {
+          "name": "NÖN.at - Niederösterreichische Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcEVlY1RraWU4Njg4X2tWbkk1SUZ0MnByNE12Q2ZyckFXNjVmVm9MeTdyT1V3TVRTcUlDNkVOdXFjU0hNNEdnakdaRTZQREc1Mnh6NEtUanFWeVRWSkd1WFRCRm5XbXlGbllRVmlDLTVUdzNKd3JOVXdWVU5VUTBSVmNPek9rOTVEWWNfV2hEazRCaGpZdjVpeXQ1SFVNeVhjRkJQYU83VXFILWxPelR3VGljRUFZa0w4SDlv?oc=5"
         }
       ],
       "matched_keywords": []
@@ -171,14 +178,27 @@
       ]
     },
     {
-      "id": "c75fab04c1ea",
-      "title": "Florian David Fitz: \"Liebesgeschichte muss ja nicht heißen, dass man heiratet\"",
-      "published": "2026-12-25T07:00:00+00:00",
-      "summary": "Florian David Fitz: \"Liebesgeschichte muss ja nicht heißen, dass man heiratet\"&nbsp;&nbsp;GALA.de",
+      "id": "6ec739c1c963",
+      "title": "Blutdruck 250/120: Ärzte öffnen blockierte Nierenarterie eines 21-Jährigen in Dubai",
+      "published": "2026-12-25T13:47:15+00:00",
+      "summary": "Blutdruck 250/120: Ärzte öffnen blockierte Nierenarterie eines 21-Jährigen in Dubai&nbsp;&nbsp;Periskopi",
       "sources": [
         {
-          "name": "GALA.de",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX2YwREx2NkRvZ2ZheDIyV1ZHUjMxV0xzZTl0RFBCakNoX2tFQkkxd0ZMdllyZlZKZkZMSXBESDhQU1dPMTd3TV9OZXE5MjZ1Sl82N0dxS3gwam9jLUdPSExHaWp5TUJIUE9OM3NQY2RZR09IUHMtbGNKWm45OXZ2QXFneDNFcWVhRXhkWkw2b3A0cnZrWVM3QkZhelI4d2thdGdrRVV4ZldiZHNjeldTeHJuQUJJdTZaWWN4SnpYWnZXTzUzT21kdm5qQmtfclNMRVZJ?oc=5"
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1hBald0ekNENWxOVEkwbmpPcWViWndtUXlUUXFMNnA0NFNfLXFiTjV1YXBlRGhyajJMQ1NZaERMSUVtZlc2cDlkbExBcTdQX2xCYlNoN2RhWVM0V3dZTklOUXJZaF96VjlpTVF1alFaaEY2bUdQdlhZaVZUcFA0UVNJYklvMDhmRUZLNFVBcXFzZ1hEYnpsWjZXQ2VwdHNVd0s2ZVNoOTY4dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d6cc24e38e53",
+      "title": "Das feurige siebte Mal auf der Weltausstellung",
+      "published": "2026-12-25T11:10:54+00:00",
+      "summary": "Das feurige siebte Mal auf der Weltausstellung&nbsp;&nbsp;Portal.hr",
+      "sources": [
+        {
+          "name": "Portal.hr",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOazlTRGIwZ2Qxd1hreUZ3cHFYRmtLS2R3S1BnY3ZWZFFlRFl6NXJYZ3J5UzVlamhVTFIxQ19YbE5RaERwZkwtMXNMWFlWQjc2RmlYMjctYW9YTWhVR0dsTmVVSDhiZkF4SVJfb2VGb2NRTHhwMTVXRDlLUTJSVXZfVlVxN2RNTzNBX1k4?oc=5"
         }
       ],
       "matched_keywords": []
@@ -192,6 +212,19 @@
         {
           "name": "WAZ",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNmF6ZTJPVmdXZDMxS1hDN25ZMnJvMWhUOTJYX0FHNmtzd0tJXzZIdjlYaC1QV01WVm1IX013LWFWc1l4c2xILXQ4MlJzYkhzOC1SS3dpMFJGRndmNmQ3N092NVgyUTdhVk9KTUdMczBIZU8wRlFNZjgzdDNtbDNQYW01RzRockV3SF9zcFlNS1NTVFpPRUY2ejBtTkIwUEZfTnczVkJjeEIzREhjVXhKa2dLMGMyTVoxbE1OMlZMUjU4UncwTGtsUGtvUmZMR0FpQjlIWmszdXY5bTZiNEE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b228c361ee58",
+      "title": "Sogar bei Notfällen: KI knickt bei Widerworten schnell ein",
+      "published": "2026-12-25T04:31:42+00:00",
+      "summary": "Sogar bei Notfällen: KI knickt bei Widerworten schnell ein&nbsp;&nbsp;fnp.de",
+      "sources": [
+        {
+          "name": "fnp.de",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRHRpaE5idE9SN1RmOVdDd184Q2Q5UGZOeHZ3ZmVVYUVRLXdVU0p1bFg1TlhqUi1IOVlHQzNrSlEzWmhuTVN3bXIyQ2JpODhkX2lwV25EYURKeVZMLUNxR1ZmVHlWM0JGSUVtOHVEN2pvRDFWZkRjNm1ndWpjLWdVdGpWRHFDTWhrUnJaMU96VW96clh2VHJlTFJWSmZpV1A0?oc=5"
         }
       ],
       "matched_keywords": []
@@ -223,19 +256,6 @@
       "matched_keywords": []
     },
     {
-      "id": "93081b74c5fa",
-      "title": "Tetsuya Chiba gestorben: der Zeichner von Ashita no Joe",
-      "published": "2026-12-24T11:25:47+00:00",
-      "summary": "Tetsuya Chiba gestorben: der Zeichner von Ashita no Joe&nbsp;&nbsp;FuransuJapon",
-      "sources": [
-        {
-          "name": "FuransuJapon",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92QjNISUxhQnF5aWdWVkdOLXNvY1BXOXB1YVpZZUQ3cURSUjNWMGI5MnptdVRrLWo3OFJkYlhpZWFTcUFSQi1WX1AxS1YxM3FtUlhkWmZoNkMteHRaVUdRUGU5X2VBM3ZHeFNQWXoyMUJ6akxx?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a4bce7cf6bd1",
       "title": "Abnehmspritze: „Die schlimmsten drei Wochen meines Lebens“ – die Folgen nach dem Absetzen",
       "published": "2026-12-24T08:00:00+00:00",
@@ -262,6 +282,19 @@
       "matched_keywords": []
     },
     {
+      "id": "187fe69172c8",
+      "title": "Vater bricht beim Spielen zusammen, rettet fünf Menschenleben und spendet Haut",
+      "published": "2026-12-24T02:45:17+00:00",
+      "summary": "Vater bricht beim Spielen zusammen, rettet fünf Menschenleben und spendet Haut&nbsp;&nbsp;재경일보",
+      "sources": [
+        {
+          "name": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjZ25kSS1qLU95VVFtMmowZW1ONWFMVHY2WFdmMEFwYWJtMVpLdXMzVnVVckRsMEtQT1ZqRHBNbUpMRFFzeFppa3I4ejhoeVBJMDFHQ1AzczExeWt5dXBnVA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "dadbecdef9db",
       "title": "Gesundheitsministerium und Arzneimittelbehörde verurteilen den Angriff des saudischen Feindes auf drei pharmazeutische Fabriken in Sanaa - وكالة سبأ",
       "published": "2026-12-23T19:08:28+00:00",
@@ -275,14 +308,27 @@
       "matched_keywords": []
     },
     {
-      "id": "ce78f0a53791",
-      "title": "Extreme Kälte kann bei Menschen mit Autoimmunerkrankungen zu Akronekrose der Extremitäten und anaphylaktischem Schock führen.",
-      "published": "2026-12-23T13:20:27+00:00",
-      "summary": "Extreme Kälte kann bei Menschen mit Autoimmunerkrankungen zu Akronekrose der Extremitäten und anaphylaktischem Schock führen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "02e9c1b674d5",
+      "title": "Wie Pedro Cueto trotz Amputation von der Formel 1 träumt - Mindener Tageblatt",
+      "published": "2026-12-23T13:15:09+00:00",
+      "summary": "Wie Pedro Cueto trotz Amputation von der Formel 1 träumt&nbsp;&nbsp;Mindener Tageblatt",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc0FTd19UWlJVM1F2Ry1oLXBvOHJ6S3NtUEZyYjNGUGRuVkFMUGo3blYtbXI2OGkxN0RoSjNHQlNGYTlUSGJVU2dSaWw1UDZPOWJrcndVY09QSjcwdF9MUFFxQm1LMXNwbTFlaF92dW83RTJTbE04V2hjaTg0bHp5MEFBa3RJbVJoRHM5UkF2RUF5THdpNlhtWlBTNlQ4dw?oc=5"
+          "name": "Mindener Tageblatt",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd0hmeXJGWFNOaWpxbGgxWWNCT1NXdk5VRVN1Y3N6Xy1SbjZ2RmFLWXpxc0s0aEI2YUpZeEpuU1JUY01LZnBFRlZOaHBqWldQbjNXY2tHZlM3VGdRVGtXOUlhRWJFOV81UDV0ekRMSjR1Mmw4bmtid05LNFVXdW5XRVExWGlzbWVoMlNvQ0s4ZTNKOEJRcjgzZFJvU21pVHNENGFQdG1OcFZVdDF2YUdpUGZSZHlBUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a7ec4c7f059c",
+      "title": "Pedro Cueto fährt trotz Beinamputation weiter im Gokart und träumt von Formel 1 - AD HOC NEWS",
+      "published": "2026-12-23T13:15:09+00:00",
+      "summary": "Pedro Cueto fährt trotz Beinamputation weiter im Gokart und träumt von Formel 1&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ0NZVk41LWhKeEhBUVYtZjJiSDdCa2tWeTVDakZGX2ZrUldrNUV1MHVDdUlQblQtYlhXaHlUcjJ3dTg1bUlON0RjWE5zcmlfdkhLTUlBb3NnSTNSeFZXU3lOOUNQVHdlcUZicDJTdXRlOTFUZmYtUHFYNmNRNWl2Q0h6aUFid1JkUUJqWjZINm92Q3B2cUM4WXJfTFJBYlJ0aXd0YU9ZbkQ5Z2hMQXBHNXM4MC1tMENMbmk3VGVaOGhOekptTU9KOWJfNy12NTA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -353,40 +399,14 @@
       "matched_keywords": []
     },
     {
-      "id": "1c852d275a41",
-      "title": "Kritische Infrastruktur: Streeck fordert »nationalen Resilienztag« mit Apotheken - Pharmazeutische Zeitung",
-      "published": "2026-12-23T07:00:00+00:00",
-      "summary": "",
+      "id": "11209175deac",
+      "title": "Pedro Cueto fährt nach Beinamputation wieder Gokart - AD HOC NEWS",
+      "published": "2026-12-23T08:44:04+00:00",
+      "summary": "Pedro Cueto fährt nach Beinamputation wieder Gokart&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "Pharmazeutische Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhDTVRESFo2VTBGVDMtbFR0Uy1fUDltLWZ1MFpnZ1VZWHIzRXoxMGxYMGtyWU9sWFlvTkRKVHFmVl9MbjJxbFhONHNqblFhY3hOY2NHODV5QzlTSmttYW4ycEtsNkVsaU1ocUFCd0xaY3U1Zzlma2RSSkJhTEtWMGFDajFIOEZuUmVZNDEzN3pGUm00aFhNdUJSNkZzMngzMVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4e4319a830e2",
-      "title": "Wie floh Kaan H. aus der Forensik in Bremen-Ost? Bericht: über ein Bürofenster aufs Dach",
-      "published": "2026-12-22T15:23:13+00:00",
-      "summary": "Wie floh Kaan H. aus der Forensik in Bremen-Ost? Bericht: über ein Bürofenster aufs Dach&nbsp;&nbsp;Nacionale",
-      "sources": [
-        {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRVpZMkpILUR0VTdhSXJpMlNMRjc5VzhCd0pOcUhPQ0R4R2NWZDF5M1I3cFdyZ3I4MXRMTXlXaVU2Tm1CcnNRZDN4aG9PYU92S25YRENqdl9fWmI3TEdLTl9idGlQNGh5Y1FlTU1GQTdPclJyQTBpVzJ5RkdYNmUtUFlmWHRMYkFlU2ZVMVYwMFEzcThRZjk1aERpdGg4Y1N6YVVzSXVsZ2NwVDdUcG9KQw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "831c74143669",
-      "title": "Diagnose MDS stellt Michaelas Leben auf den Kopf: Pongauer Dreifach-Mama (38) braucht dringend Stammzellspende",
-      "published": "2026-12-22T15:23:00+00:00",
-      "summary": "Diagnose MDS stellt Michaelas Leben auf den Kopf: Pongauer Dreifach-Mama (38) braucht dringend Stammzellspende&nbsp;&nbsp;salzburg24",
-      "sources": [
-        {
-          "name": "salzburg24",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVmsyRnowSzgzai0yQzQ1U3RYRTB5SkwwUlZWNlFBeDZDNjUzV1hnRGxSeTVvckxOaFkxc0dRaG1weFZTQmxIZ21RTDFMWjNGNDBUVHMxSW84TGRoc3JYcmZZYXdPQklDUTNEeTRpc1EtcnNOR2xOcmJsOFlBQzRpaEx6OWZzeHBoWXlkUXZKQ0hhQWFKRlFIT2hDbElYYzdFZndzczFrdHBMeDY4UmY5dm1MQi1kR1Z0TE1ZbUlJSENxUmJKMXdYYzVwOW4wUE05M2NZdEVxM3VveGxVZjQyTDYyOVlhbnFMSkhLNzhIbV8yYnViU1d0cWF4QTlSWFdoeGc?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaTh2R0JzWHJDQngtSURkYkFjMjNnVTVKM2VqcFdnbXN3c05TbmJuNC1qSU9vZTRQekxKZ3JtTkRKdG1TZEE3ZTYxWE5TbnNtUzZodEQ5cC15dlJHNTdFcFlSUDBYSmxQc0N4LVZkMWlaY2hCRjZYQjVHa2E2M0NQXzd2ZEdGWmpUZWhOLXRPSVBBdjd5QVhKSXJ0WHhHTER5NTRhcUZLZWo?oc=5"
         }
       ],
       "matched_keywords": []
@@ -405,14 +425,14 @@
       "matched_keywords": []
     },
     {
-      "id": "0315c78ce663",
-      "title": "EU-Pharmapaket tritt in Kraft: BPI fordert zügige Umsetzung ohne deutsche Sonderpflichten",
-      "published": "2026-12-22T11:34:48+00:00",
-      "summary": "",
+      "id": "fb787db143d4",
+      "title": "Village in Fear - Mother of Four Accused of Arson: “I Didn’t Do It!” - Kronen Zeitung",
+      "published": "2026-12-22T12:36:00+00:00",
+      "summary": "Village in Fear - Mother of Four Accused of Arson: “I Didn’t Do It!”&nbsp;&nbsp;Kronen Zeitung",
       "sources": [
         {
-          "name": "Presseportal",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40azhNa09JZ01YRjh3NHBUeHplUVlMZGw2em83WjBEMy1jdjZlQU1ydkNTM1JVVnFjNUV4ZFFkNGdJLW11OEFvYzk1dHYybTFGbmk2NE1YQQ?oc=5"
+          "name": "Kronen Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA5M1NVbnVLNTY5RHkxNzVyWHpkYzBkZWE0Tjk0ejZMUVhhSWdRbEpmZ1htRGhQbkQtWDNfb0J3N3pPQQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -431,23 +451,17 @@
       "matched_keywords": []
     },
     {
-      "id": "793e2b74d0d8",
-      "title": "Long Covid: Symptome, Ursachen, Dauer und Behandlung - Forschung und Wissen",
-      "published": "2026-12-22T05:32:25+00:00",
-      "summary": "Long Covid: Symptome, Ursachen, Dauer und Behandlung&nbsp;&nbsp;Forschung und Wissen",
+      "id": "222fd49b7343",
+      "title": "Medikation unter der Lupe: Rückblick auf das Webinarjahr 2026 - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-22T02:00:00+00:00",
+      "summary": "Medikation unter der Lupe: Rückblick auf das Webinarjahr 2026&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
       "sources": [
         {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NWFseEZSa0tZMGRJWVJMV0kyVFJTNzlfWXB4T2x1M2dkUENrTnhuai10UEN0Q1VnQmhzbEU2QjJXRThvZm9pN1NyNU5aTmVURDdkQ0FkbS1tMnFMRTFYRlZNSQ?oc=5"
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1JoTTVDejZORFZHWldlSXZPZXdXVGRvX2I5bGJMVkw1VFJUTHhSRlJ3VUxubUpMakM2LXNlQzN4Wi1QODZhVm5leXlaRVhtd2hWbnk2ZGFnMmo5Z0dsMHVQaUZZTEk5QjM0bWdldEljbmNYM2JrU1h0Sjg5UC10YUZJNjlKMUdYT3laNU9udWlOLWV2c2tOYXhhRkxKSXdlVl9Hd2U3bw?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "Long Covid"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "4cfffe728586",
@@ -476,66 +490,33 @@
       "matched_keywords": []
     },
     {
-      "id": "b26915cac4c4",
-      "title": "Kokosnusskäferlarven, eine ungewöhnliche Delikatesse, aber Vorsicht vor möglichen Gesundheitsrisiken.",
-      "published": "2026-12-21T02:50:13+00:00",
-      "summary": "Kokosnusskäferlarven, eine ungewöhnliche Delikatesse, aber Vorsicht vor möglichen Gesundheitsrisiken.&nbsp;&nbsp;Vietnam.vn",
+      "id": "cab156dc28c5",
+      "title": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd",
+      "published": "2026-12-21T08:52:40+00:00",
+      "summary": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd&nbsp;&nbsp;OneFootball",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTA4LXdVYzJDVllsVEZaSUw0NllVeHRiaXhPRngtQWhMdUV3dE5Cc2dGTldHRHIyZHlScmVySWY5TGkwV1Qyc0pSa3J0d0pGNE9fQXVJZUtJTnBVZFVIY19jc1BGRlpRNkZOMDdhMnhtWFp3U2FqaHA3LTlZdTZfOWNuRS1BdTZVNG9LTTRhU24?oc=5"
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUh1ak9SbTc3dVJnWTNJaURUSW8wYy1TdnNtQXVYZWhRMWYtc09qWmtmTjd6bjFPTXQ3R2hoWmxIZXAtOE9HMlZlUTJxWkY3OE0yYmg5TkNpUklUdy1VRlFtemtLQjZ1S3JXYUJtOTZSbnktMDlleFNqd0VUU3U2bzVkenlEYTktV0JPNHlaYlBKSTJUM2dJcHZaa2o2UHBEZkQ4b1NfMk81VGJoY0Q5VHNwOA?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d8618983ebd3",
-      "title": "Biowetter Langenfeld heute: Welche Wetter-Beschwerden aktuell zu erwarten sind",
-      "published": "2026-12-21T01:39:00+00:00",
-      "summary": "Biowetter Langenfeld heute: Welche Wetter-Beschwerden aktuell zu erwarten sind&nbsp;&nbsp;News.de",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "News.de",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcHFDUGdzT1FzUWd4QU42TnF2T1JvdWlhbEZaTTFranBXdDhfWFdPeEU1MVVEVFphZHdWakVtd1RMVGVYN0M2Vi0teEYwMlY4dVNURmQ0NVJfeXNtX28zdWJnTVRCYjUtN3IxVHBOcHJWajlWcjJMWFo2aVVfM1UzT3E4alNkUy1VeHFkRkc1YktYNkRxMDQ5b292WnFuX0RHV0l3WnhsUjVxc01EZUczUjJBQ1lQVDV1aG4zRF9HNkdIY09DWWw4dlZ4dENVQkV2b0c2a0I1b1ZOQkVpbVN3MFhZeUtJUWJ0aTZ1amM5eEd6RUoxN3VNLTVjRUluZ3ZLM2JDdW1sd3U3WmRuenc?oc=5"
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
-      "id": "e8a00134dc2a",
-      "title": "In „Kochschule Schwarz“ kochen Juden für den Führer",
-      "published": "2026-12-20T17:42:53+00:00",
-      "summary": "In „Kochschule Schwarz“ kochen Juden für den Führer&nbsp;&nbsp;FAZ",
+      "id": "6eb5ff9fc54f",
+      "title": "Chronische Schmerzen: Warum Krafttraining das Nervensystem bremsen kann - AD HOC NEWS",
+      "published": "2026-12-20T19:30:55+00:00",
+      "summary": "Chronische Schmerzen: Warum Krafttraining das Nervensystem bremsen kann&nbsp;&nbsp;AD HOC NEWS",
       "sources": [
         {
-          "name": "FAZ",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORkgwMDdUQm51a0FfcEJ4aWlwMWlzY0tDTUw4Ti1VNThxbmRPSWlhbkREaGhURzdSaGJfYkJMb2tLaVRQQ2xlNjVqcklZYXFOTDR0Sk40aEl5aTN3ZjhfWGl4UUxXU2p5dHFPaHpzTnJlakhuc2FtQlZSVWJtRWFUenQzaUozUlBLb24xS1E4aVMxeVhRckNCN3ZOUG9QT3VVOVliODBDcm1hc3dnMjMteWRJQjlnMzE3ODl3czJUTDUzZUR3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b0f43edd670d",
-      "title": "„Bottrop hält zusammen“: 802 Menschen lassen sich für kranken Marlon registrieren",
-      "published": "2026-12-20T16:00:38+00:00",
-      "summary": "„Bottrop hält zusammen“: 802 Menschen lassen sich für kranken Marlon registrieren&nbsp;&nbsp;WAZ",
-      "sources": [
-        {
-          "name": "WAZ",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVTBEVWdyeWd5SDJRTjJpT3VqLU01dWhsX2hXWGhHek5KSG5UcVFzRjhEUEtWQ2Y5RUFINU9zSGJ0eDNLdE1jUHRZbVg1bEl4cnBjbDlla0pURkFPNFNlQ1BKVk43X2hoMTNWYlhMNGhwaTJuMEpnQzJQV3hTb251RHVjVEZDWUZENXRWNXZQeWZxNUFYQ1BMSG9zQkFvTkdsUTdKY19IcURyOGZUT25qaWJDRUs4RVFSd2pZdFNyYjJTYmY1R3kzU2kxVjNQYXNpa2Y0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6ea3e8fb7ea8",
-      "title": "Narzissmus in der Familie: „Niemand machte mich so wütend wie mein Bruder“ - Berliner Morgenpost",
-      "published": "2026-12-20T16:00:00+00:00",
-      "summary": "Narzissmus in der Familie: „Niemand machte mich so wütend wie mein Bruder“&nbsp;&nbsp;Berliner Morgenpost",
-      "sources": [
-        {
-          "name": "Berliner Morgenpost",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2Mxd21OQk5vdnhRR21YTVdBWENfeE9NbmxsTUU0V2lNV1dBcmpKbmV4dWVMLV9GemJBazJmYnNhSG1NRFRfdXdsWURMY2N1eERjaUpOMW0wbFYyTzAtcDN1cDR5SmZEZkFKQl8wLXdlTER0eExvTlE1RVVoWDg3N1dvOUZqY3lReHRDWFBmLXd3OHdOQkd1MDZMdF9tMWlHRmdibFY5MjRNQzdGanVjWkFYc01LWWMxaGpPLWRLUUtrY2xTYy11VU5CeVE1Tl8wVEVWMHZDekJWbDNhdzBTMHVR?oc=5"
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFFoS18xVFdLeW9faEVZNEZIZW9wMUE2M3N2UHZxQ25uVEJQNzJiSW1FWVcyMmFKT0g2cDBtX3B2UlU4UTAtYmQ5MWhneThrM1MtbjhMbjdPbUxPYU1NaGI2N2pneVdZVzd5TzBBNHU4bms1dEJheFMzRTBleFl4cVpVci1CTVJiaDdCeWIzQTJwVE1WcTBSaXhzWEU5a1BBRDNIb3ViUHNESFphcXRLa2JRZVdkTEU0cUZZ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -549,19 +530,6 @@
         {
           "name": "Handelsblatt",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQTdJN0pHbmxkLWRRV2ZQOHVLS2Q0bVRQcG9PaVo2VXBVVEQ0MFp6N1hPNHlYaFluVmRGX2R6QVpCOG44UnprcWp3Rmx0S0tKcHp5anVBX0NYQWZ5blRQa0tEWDMxbEx6SWtLTnRzc2hWaTFka0xkY0hac1JFZUd1dTk5TFpEczNBd0ROYnNDZllJNTI4NG9Hd2tuVzJrWTVOcHBIYnNURENFUUlNeFNJRmw5UXFSa3pRS0Q2S1Y4eV9TUGlQbnFrODM4dkVMWmdkbkh5ZzBNRUo0S1VTcE0yaQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "db9927b7ec1a",
-      "title": "Lieferengpässe bei versorgungskritischen Arzneimitteln nehmen zu - gesundheit adhoc",
-      "published": "2026-12-16T14:20:24+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "gesundheit adhoc",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUFRcGotRHdONk1zb0JFNk9hSWFwaVNYbkd5TTl6QjAwQ3JKNnBYYUpFZWFSbURTeUo1TFVhQkdDdWtwZENSWUhySTFoWG9DclNzZFdMX3RhV212aHg2RDA0MnJrcDlYV2tPRU1jLV9hSVBwWW5pUi1WSzRud0ZhS05mV2xmd1lVRnV3OVJtNXl4cDM2YllUY0JEdGlBYms?oc=5"
         }
       ],
       "matched_keywords": []
@@ -625,6 +593,19 @@
       "matched_keywords": []
     },
     {
+      "id": "054c2beef78c",
+      "title": "Marktgröße, Marktanteil für natürliche Gesundheitsmedikamente | Prognose [2034] - Fortune Business Insights",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Fortune Business Insights",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm9jWnMyZy1ubkhPQXFmQ1dzUmtCU0V4X0dTMlEzZnpVeEVnVmxNU0VweEJsR2hNakhlN0JxRk9kMVVhVFZFNWhpXzhtR2g3cTdRQVM5d1lON25zT1FXV3hJNlJ1dDY5R2JUUld0UGRadUs4aFM5elJ6Z0RqX3BFS1ZEcERJUUh0MldhbVRybzN6anhOZnRHMw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "b944961e0a30",
       "title": "Arzneimittel in der EU: Zahlen und Fakten - Council, European Union",
       "published": "2026-12-01T08:00:00+00:00",
@@ -649,6 +630,82 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "f68d14bc783a",
+      "title": "Patrice Aminati: Gehirn-OP wegen Metastasen? Nächster Rückschlag im Kampf gegen den Krebs!",
+      "published": "2026-12-26T13:17:33+00:00",
+      "summary": "Patrice Aminati: Gehirn-OP wegen Metastasen? Nächster Rückschlag im Kampf gegen den Krebs!&nbsp;&nbsp;Schlagerpuls",
+      "sources": [
+        {
+          "name": "Schlagerpuls",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhEc1BFaVplZV9ueDV4VzctT2ZRY1pDbTE3ZUR6aWNXWmRwRWJPZTVVUFB4MkR1el9uaVU3UUNUNXVqcVVpa2dkZHhHeXVFVVFXdHUtZDk2eXBQOEZnUC1LNl8wc0JkLXVKYTJGQlRMU3luVVBZUXJMUkFNTW0tYmhucjRmVVI3VEstem5EWnQwMUlNZUVxblJKX1IwOExkTFRoS2p5MnNBTVFDSFk2ZDBNeHJwdWlNLWdJTWRpa3FCZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "29fac44b16e2",
+      "title": "Krebs-Rückschlag für Patrice Aminati",
+      "published": "2026-12-26T11:56:14+00:00",
+      "summary": "Krebs-Rückschlag für Patrice Aminati&nbsp;&nbsp;oe24",
+      "sources": [
+        {
+          "name": "oe24",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52M292SHpYeHRuNUlWeDgzQWZjTVFYSjF3UDFoeDY2TU5ZNG1GR25EMXF0blIzWlhDeUVpZzVlUjJMelM2Yl9QbllZZ0tUVzRuVXptbDd6UVFMOWFGeGhCSnBwVWpoelh3S21wWkpfZTdrRnRialVlVVRR0gF_QVVfeXFMT19wSTRpdVBYZjRQQU96TEhYTGg0MU9NVks1V1BOWkRaQ1RIMjhyRmtoXzYtRXZISVlqRlRKNC11c2tUbHhnQ1BScEktaVFzV3R0b3ExX1FIbTFiVmdjNjhhM1BlMlhkRy1YRFBtODFHSE5mMUdLbWtMUS1icFRXRQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "94922fd20a64",
+      "title": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati",
+      "published": "2026-12-26T11:04:22+00:00",
+      "summary": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati&nbsp;&nbsp;BILD",
+      "sources": [
+        {
+          "name": "BILD",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLS1tWlJpQ19pdjVOT2FXZVljclpPUmxjc3Vza05UR2tteDNESF9fVlVkSmFJbXBiSW5HQ3dDaXJkSS1qTVZDVkFvUzE1NDFRTENSSzlYWTBGUzNKYWN1YzhPVHBubklVSHotSXhOZTFtZUtlZW9mQjYtNUxUUFQza3RKLUxjRnFLdG5jeEVwbURJT1VSVmVad1JjWFIzdEtPdDNuNzdPME9WVnh1ZFRxX1hLbHd5dDZRWWF1SjRDTGtuM0lwXzlWYnlBYWVmLXc4TGoySUVXVVJxdHZf?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "793e2b74d0d8",
+      "title": "Long Covid: Symptome, Ursachen, Dauer und Behandlung - Forschung und Wissen",
+      "published": "2026-12-22T05:32:25+00:00",
+      "summary": "Long Covid: Symptome, Ursachen, Dauer und Behandlung&nbsp;&nbsp;Forschung und Wissen",
+      "sources": [
+        {
+          "name": "Forschung und Wissen",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NWFseEZSa0tZMGRJWVJMV0kyVFJTNzlfWXB4T2x1M2dkUENrTnhuai10UEN0Q1VnQmhzbEU2QjJXRThvZm9pN1NyNU5aTmVURDdkQ0FkbS1tMnFMRTFYRlZNSQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "Long Covid"
+        }
+      ]
     },
     {
       "id": "fd3004fa622c",
@@ -1200,25 +1257,6 @@
         {
           "name": "KarloBag.eu",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeG10YTdTdXBDd2gyRnFqUnQzSFkxNnF2cnZBZDRTYmRsT1dUalhFVjB5aWcwWDlWUUVGVkREekRVRm1nLUllYURyN0JoNXNiQkJ5U2VVWEJFbGxqOHFQbUJDR0ppSzlOSExmU2RJSzhMdmFHS2VOMFA1VWZPMjNoLWp1MnlrVFFSVVJEUERiQXJiN3ZxYTVUNE5zeVlfekNTQVVNeDA4emI2MHIwQkZGS1NaN1NVQQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES"
-        }
-      ]
-    },
-    {
-      "id": "cab156dc28c5",
-      "title": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd",
-      "published": "2026-12-21T08:52:40+00:00",
-      "summary": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd&nbsp;&nbsp;OneFootball",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUh1ak9SbTc3dVJnWTNJaURUSW8wYy1TdnNtQXVYZWhRMWYtc09qWmtmTjd6bjFPTXQ3R2hoWmxIZXAtOE9HMlZlUTJxWkY3OE0yYmg5TkNpUklUdy1VRlFtemtLQjZ1S3JXYUJtOTZSbnktMDlleFNqd0VUU3U2bzVkenlEYTktV0JPNHlaYlBKSTJUM2dJcHZaa2o2UHBEZkQ4b1NfMk81VGJoY0Q5VHNwOA?oc=5"
         }
       ],
       "matched_keywords": [

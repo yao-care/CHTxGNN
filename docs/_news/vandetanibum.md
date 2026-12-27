@@ -44,6 +44,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanibum mit d
 
 ## Verwandte Nachrichten (50)
 
+### [Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [aktien.news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5)
+
+---
+
 ### [Patrice Aminati: Gehirn-OP wegen Metastasen? Nächster Rückschlag im Kampf gegen den Krebs!](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHhEc1BFaVplZV9ueDV4VzctT2ZRY1pDbTE3ZUR6aWNXWmRwRWJPZTVVUFB4MkR1el9uaVU3UUNUNXVqcVVpa2dkZHhHeXVFVVFXdHUtZDk2eXBQOEZnUC1LNl8wc0JkLXVKYTJGQlRMU3luVVBZUXJMUkFNTW0tYmhucjRmVVI3VEstem5EWnQwMUlNZUVxblJKX1IwOExkTFRoS2p5MnNBTVFDSFk2ZDBNeHJwdWlNLWdJTWRpa3FCZw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">Krebs</span>
@@ -531,16 +541,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE5yb
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
-
----
-
-### [Ein 20-jähriger Mann entdeckt nach tagelangen Brustschmerzen einen seltenen, bösartigen Tumor.](https://news.google.com/rss/articles/CBMingFBVV95cUxNSmN2dUJCMTFrdkVUWkY2TDRlcTBjRFRtbzlwQWNhWTdWa1lDTl9YVFBmRWhsSUQwS2hteEROTjN6UWhtRUdHb0RwTmJSZzFlSEhkZHlnZmU3VGJUSHVmVF9jbVQ1RWJ4cFZYSElrMDFHWE5QaFNMUnpVVXp1X0NvUVI3Q2VnUDZNaEZPRDM1eG5yeTVjY0xsdXA4Rzlxdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNSmN2dUJCMTFrdkVUWkY2TDRlcTBjRFRtbzlwQWNhWTdWa1lDTl9YVFBmRWhsSUQwS2hteEROTjN6UWhtRUdHb0RwTmJSZzFlSEhkZHlnZmU3VGJUSHVmVF9jbVQ1RWJ4cFZYSElrMDFHWE5QaFNMUnpVVXp1X0NvUVI3Q2VnUDZNaEZPRDM1eG5yeTVjY0xsdXA4Rzlxdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Aciclovirum. 10 vorhergesagte Indikationen."
 permalink: /news/aciclovirum/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Aciclovirum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Aciclovirum?">
-<strong>Aciclovirum</strong> hat derzeit <strong>36 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Aciclovirum</strong> hat derzeit <strong>37 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Aciclovirum mit de
 <p><a href="{{ '/drugs/aciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (36)
+## Verwandte Nachrichten (37)
+
+### [Long Covid: NIH plant LDN-Studie mit 1.300 Teilnehmern an 120 Standorten - AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEZKcHR3VHd0QnlNaUhXdjdhVFUtdHByZjVtZmVNYmpBWE9kWEdvZWxTY294cE1HY0t5d29IY043dWVWanVsLWkwcTZWdlNZX0ZkNElGc0s3QU1TLUVRN1VKczZaRExBT1pCbnJTT3hqdWwzY1pNSE1ZdVVnR3JOMG9wU2xGdk01ZVNnY1B2cTByMUsyRWNMN0JCZEZpNWN3dldBSEczM2ota1ZVQmhBaXo1NS1PWnFWNkw3RA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEZKcHR3VHd0QnlNaUhXdjdhVFUtdHByZjVtZmVNYmpBWE9kWEdvZWxTY294cE1HY0t5d29IY043dWVWanVsLWkwcTZWdlNZX0ZkNElGc0s3QU1TLUVRN1VKczZaRExBT1pCbnJTT3hqdWwzY1pNSE1ZdVVnR3JOMG9wU2xGdk01ZVNnY1B2cTByMUsyRWNMN0JCZEZpNWN3dldBSEczM2ota1ZVQmhBaXo1NS1PWnFWNkw3RA?oc=5)
+
+---
 
 ### [Post-Covid: 94 Studien zeigen, wann die Beschwerden nachlassen](https://news.google.com/rss/articles/CBMivAFBVV95cUxNTms1cjZQZXNPcHhXSWlZNUpnMlp4S0NjQ2hOT1c4d1A2Z1R6Q2M2M2htZ2J2N3llTHZxUFlsVERaN19NZnlfeDF6QWRGbDFIUXVmYV9xaW1mSkJuWEJqMi1wNHl5MXRvb1pqa19sU3p0RUd1MExPOFBJeHBjcFBkT0tfOUVlMVdQYjBrRWt0alJLSXl3dDkya2JLdWVDcGZtUzJsT0dlX0VYcURXczg1aHEwU2F0SE5CcWRmSA?oc=5)
 
