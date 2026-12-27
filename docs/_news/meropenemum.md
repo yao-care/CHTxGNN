@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Meropenemum. 7 vorhergesagte Indikationen."
 permalink: /news/meropenemum/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-27
 ---
 
 # Nachrichten zu Meropenemum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Meropenemum?">
-<strong>Meropenemum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Meropenemum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Meropenemum mit de
 <p><a href="{{ '/drugs/meropenemum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Kommt 2027 eine Impfung gegen Borreliose? - Oberösterreichische Nachrichten](https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Borreliose</span>
+
+<span class="news-basis">Bezug: “Borreliose” → vorhergesagte Indikation „Lyme disease“ (L5)</span>
+
+Quelle: [Oberösterreichische Nachrichten](https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5)
+
+---
 
 ### [Impfstoff gegen Lyme-Borreliose bei Pferden bedingt zugelassen](https://news.google.com/rss/articles/CBMihwFBVV95cUxObko3NTFPVG1fSnpLXzNjNjQ5T295ejg4SDNRQmxhTjdjZU9BUThZTkY1LVVQeEIyVk1nSm5SV0lpWmhuczVTbWtLbzhHSF9JcXktLWJQZm9qdWw1X0VZSFhLNDZzWmlhX2Z4V2NZUlRSNWhJdlRmZlZCRjRRLXFvNXFENllvQUE?oc=5)
 
