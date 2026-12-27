@@ -1,4 +1,14 @@
 {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+{%- comment -%}
+2026-12-27 用戶決定（試行，只有本站）：只有模型預測的 L5 藥物頁與單則新聞頁不讓 Google 收錄，Bing 等其他搜尋引擎照收、頁面不刪。
+藥物頁依 front matter 的 evidence_level 自動判斷，等級變了標記跟著變。Google 用的 sitemap 由 scripts/google_index_scope.py 在建置後排除這些頁。
+不可改用 robots.txt 擋（擋了 Google 就讀不到這個標記）。評估日與退回方式見 seo-ops playbooks/chtxgnn.yao.care.md。
+{%- endcomment -%}
+{%- assign google_off = false -%}
+{%- if page.collection == 'drugs' and page.evidence_level == 'L5' -%}{%- assign google_off = true -%}{%- endif -%}
+{%- if page.collection == 'news' -%}{%- assign google_off = true -%}{%- endif -%}
+{%- if google_off and page.noindex != true %}<meta name="googlebot" content="noindex">
+{% endif -%}
 {% include hreflang.html %}
 <!-- Security: Content Security Policy -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://d3js.org https://cdn.jsdelivr.net https://giscus.app https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://rxnav.nlm.nih.gov https://giscus.app https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com; frame-src https://giscus.app; font-src 'self'; object-src 'none'; base-uri 'self';">

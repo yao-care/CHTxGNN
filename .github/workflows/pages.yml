@@ -8,6 +8,7 @@ on:
       - '.github/workflows/pages.yml'
       - 'scripts/stamp_sitemap_lastmod.py'
       - 'scripts/stamp_fhir_counts.py'
+      - 'scripts/google_index_scope.py'
   workflow_dispatch:
 
 permissions:
@@ -59,6 +60,12 @@ jobs:
       # 失敗不擋部署。
       - name: Stamp FHIR resource counts
         run: python3 scripts/stamp_fhir_counts.py ./_site/fhir --bundle
+
+      # 2026-12-27 用戶決定（試行，只有本站）：L5 藥物頁與單則新聞頁只擋 Google（head_custom.html 的 meta googlebot）。
+      # 這一步要排在 lastmod 之後：先把完整清單存成 sitemap-bing.xml，再把這些頁移出 Google 用的 sitemap.xml。
+      # 失敗不擋部署（腳本會發 ::warning::，sitemap.xml 維持完整清單）。
+      - name: Split sitemap for Google and Bing
+        run: python3 scripts/google_index_scope.py ./_site
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
