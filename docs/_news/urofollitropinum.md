@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Urofollitropinum. 9 vorhergesagte Indikationen."
 permalink: /news/urofollitropinum/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Urofollitropinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Urofollitropinum?">
-<strong>Urofollitropinum</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Urofollitropinum</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Urofollitropinum m
 <p><a href="{{ '/drugs/urofollitropinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (15)
+## Verwandte Nachrichten (16)
 
 ### [Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl8wREp2SktlOEJXQzhQWWppQkdfRWtUOVZsbzBKT2ZZM2ZaWXJlbndiWDJ5S1FNTHJOQ3dadmdnZENiNHhqLTU0ajRwUmlNRF8wUlZ1NEtBSjZYb0dLWHZBMkRiSzQwcTh5Yzc5ZTRSOHZJeFM4VWx5ZWNXeGtSZ0p5TEJ5ckZvYWtRZ0F5ck5OSy1aUXR1VjF6Q3ZkMmt4?oc=5)
 
@@ -50,6 +50,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Urofollitropinum m
 <span class="news-basis">Bezug: “Raynaud-Syndrom” → vorhergesagte Indikation „Raynaud disease“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl8wREp2SktlOEJXQzhQWWppQkdfRWtUOVZsbzBKT2ZZM2ZaWXJlbndiWDJ5S1FNTHJOQ3dadmdnZENiNHhqLTU0ajRwUmlNRF8wUlZ1NEtBSjZYb0dLWHZBMkRiSzQwcTh5Yzc5ZTRSOHZJeFM4VWx5ZWNXeGtSZ0p5TEJ5ckZvYWtRZ0F5ck5OSy1aUXR1VjF6Q3ZkMmt4?oc=5)
+
+---
+
+### [4 Pots Riches Xmas: Super Wheel Power Chance Slot Review by Playson](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMllTUnU5ZXVXLVBBcVoycEhaNTFMYm9kTEkwZWxJa0xfUDRtRXRsSE83eXdCNlhtVFhndHRtZXUxamJHU3M1aU1KVjBvZ0s0cG4wOWVQNzlFTTJsWmtoRl8wWGE5REx5bjBUeV92UDg2VXlLU2FCZEFyMGwwOThOVWdEZy02bWdxUDNXX19HZTBScTVFLTFFRnFmSHF4U2ZO0gGmAUFVX3lxTE5OVjQzTEJIWlBMYUFqWDFVN2Y2eDJDb2ZmRlF6bmZqU0c4NjQ0Y0lwX1p6Wkkxd1hyYVpkNS02cEJrTjItdGlZclhGZUxHSXhHRjNFXzcxYkNMMlhmU3VZNGM0UHJBbENENEctRjBfbXpVall1aDBLN1o5blhWZ3lZVEgtMDM2Uy1vcGxuUmRIRVNwSlJTMnpiM2hPYTkxOHVnSTlLaUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Bezug: “POTS” → vorhergesagte Indikation „postural orthostatic tachycardia syndrome“ (L5)</span>
+
+Quelle: [Tribuna.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMllTUnU5ZXVXLVBBcVoycEhaNTFMYm9kTEkwZWxJa0xfUDRtRXRsSE83eXdCNlhtVFhndHRtZXUxamJHU3M1aU1KVjBvZ0s0cG4wOWVQNzlFTTJsWmtoRl8wWGE5REx5bjBUeV92UDg2VXlLU2FCZEFyMGwwOThOVWdEZy02bWdxUDNXX19HZTBScTVFLTFFRnFmSHF4U2ZO0gGmAUFVX3lxTE5OVjQzTEJIWlBMYUFqWDFVN2Y2eDJDb2ZmRlF6bmZqU0c4NjQ0Y0lwX1p6Wkkxd1hyYVpkNS02cEJrTjItdGlZclhGZUxHSXhHRjNFXzcxYkNMMlhmU3VZNGM0UHJBbENENEctRjBfbXpVall1aDBLN1o5blhWZ3lZVEgtMDM2Uy1vcGxuUmRIRVNwSlJTMnpiM2hPYTkxOHVnSTlLaUE?oc=5)
 
 ---
 

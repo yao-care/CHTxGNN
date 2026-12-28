@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tyrosine. 10 vorhergesagte Indikationen."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Tyrosine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tyrosine?">
-<strong>Tyrosine</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Tyrosine</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tyrosine mit den n
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [4 Pots Riches Xmas: Super Wheel Power Chance Slot Review by Playson](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMllTUnU5ZXVXLVBBcVoycEhaNTFMYm9kTEkwZWxJa0xfUDRtRXRsSE83eXdCNlhtVFhndHRtZXUxamJHU3M1aU1KVjBvZ0s0cG4wOWVQNzlFTTJsWmtoRl8wWGE5REx5bjBUeV92UDg2VXlLU2FCZEFyMGwwOThOVWdEZy02bWdxUDNXX19HZTBScTVFLTFFRnFmSHF4U2ZO0gGmAUFVX3lxTE5OVjQzTEJIWlBMYUFqWDFVN2Y2eDJDb2ZmRlF6bmZqU0c4NjQ0Y0lwX1p6Wkkxd1hyYVpkNS02cEJrTjItdGlZclhGZUxHSXhHRjNFXzcxYkNMMlhmU3VZNGM0UHJBbENENEctRjBfbXpVall1aDBLN1o5blhWZ3lZVEgtMDM2Uy1vcGxuUmRIRVNwSlJTMnpiM2hPYTkxOHVnSTlLaUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Bezug: “POTS” → vorhergesagte Indikation „postural orthostatic tachycardia syndrome“ (L5)</span>
+
+Quelle: [Tribuna.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMllTUnU5ZXVXLVBBcVoycEhaNTFMYm9kTEkwZWxJa0xfUDRtRXRsSE83eXdCNlhtVFhndHRtZXUxamJHU3M1aU1KVjBvZ0s0cG4wOWVQNzlFTTJsWmtoRl8wWGE5REx5bjBUeV92UDg2VXlLU2FCZEFyMGwwOThOVWdEZy02bWdxUDNXX19HZTBScTVFLTFFRnFmSHF4U2ZO0gGmAUFVX3lxTE5OVjQzTEJIWlBMYUFqWDFVN2Y2eDJDb2ZmRlF6bmZqU0c4NjQ0Y0lwX1p6Wkkxd1hyYVpkNS02cEJrTjItdGlZclhGZUxHSXhHRjNFXzcxYkNMMlhmU3VZNGM0UHJBbENENEctRjBfbXpVall1aDBLN1o5blhWZ3lZVEgtMDM2Uy1vcGxuUmRIRVNwSlJTMnpiM2hPYTkxOHVnSTlLaUE?oc=5)
+
+---
 
 ### [Video: Was Sie über eine Schilddrüsenüberfunktion wissen sollten - RP Online](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSENhb2hfVFZrTDBDeUViQXFCUTRPOWZ1V19wN1RqU016WExJOE5PZ3BHU2N2czV4Q3Jrc3BZMEViQ0hUZ21fTV9kNExGSEpJc0V6MFpPRU9JdmdqWGZnZUlUWlZoUUt3UXZUcERYOGlpcTJpem1YYjQzX1d4cV9pSk0xcmZENzZlb0Jya01rMDM0NndCaTFRdjMwRTh0TVduRHc?oc=5)
 

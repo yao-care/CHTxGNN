@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dexmethylphenidatum. 10 vorhergesagte Indikationen."
 permalink: /news/dexmethylphenidatum/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Dexmethylphenidatum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dexmethylphenidatum?">
-<strong>Dexmethylphenidatum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Dexmethylphenidatum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dexmethylphenidatu
 <p><a href="{{ '/drugs/dexmethylphenidatum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [4 Pots Riches Xmas: Super Wheel Power Chance Slot Review by Playson](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMllTUnU5ZXVXLVBBcVoycEhaNTFMYm9kTEkwZWxJa0xfUDRtRXRsSE83eXdCNlhtVFhndHRtZXUxamJHU3M1aU1KVjBvZ0s0cG4wOWVQNzlFTTJsWmtoRl8wWGE5REx5bjBUeV92UDg2VXlLU2FCZEFyMGwwOThOVWdEZy02bWdxUDNXX19HZTBScTVFLTFFRnFmSHF4U2ZO0gGmAUFVX3lxTE5OVjQzTEJIWlBMYUFqWDFVN2Y2eDJDb2ZmRlF6bmZqU0c4NjQ0Y0lwX1p6Wkkxd1hyYVpkNS02cEJrTjItdGlZclhGZUxHSXhHRjNFXzcxYkNMMlhmU3VZNGM0UHJBbENENEctRjBfbXpVall1aDBLN1o5blhWZ3lZVEgtMDM2Uy1vcGxuUmRIRVNwSlJTMnpiM2hPYTkxOHVnSTlLaUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Bezug: “POTS” → vorhergesagte Indikation „postural orthostatic tachycardia syndrome“ (L5)</span>
+
+Quelle: [Tribuna.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMllTUnU5ZXVXLVBBcVoycEhaNTFMYm9kTEkwZWxJa0xfUDRtRXRsSE83eXdCNlhtVFhndHRtZXUxamJHU3M1aU1KVjBvZ0s0cG4wOWVQNzlFTTJsWmtoRl8wWGE5REx5bjBUeV92UDg2VXlLU2FCZEFyMGwwOThOVWdEZy02bWdxUDNXX19HZTBScTVFLTFFRnFmSHF4U2ZO0gGmAUFVX3lxTE5OVjQzTEJIWlBMYUFqWDFVN2Y2eDJDb2ZmRlF6bmZqU0c4NjQ0Y0lwX1p6Wkkxd1hyYVpkNS02cEJrTjItdGlZclhGZUxHSXhHRjNFXzcxYkNMMlhmU3VZNGM0UHJBbENENEctRjBfbXpVall1aDBLN1o5blhWZ3lZVEgtMDM2Uy1vcGxuUmRIRVNwSlJTMnpiM2hPYTkxOHVnSTlLaUE?oc=5)
+
+---
 
 ### [Verizon Communications-Aktie: FCC billigt POTS-Abschaltung - AD HOC NEWS](https://news.google.com/rss/articles/CBMivAFBVV95cUxONTcwYWExbWE1WEY3UEdYd3U5Nmp1a09WbENjWEl6V2JNNklFZWdvUURldThqaGZLOXF1LWJST0FqYUF1T0xZcEI4LXNFNzJEVnZYU3ZlV05COVkzTjlVZWVGZlZua3FKY2VXT0dtYkVMN3M1aHFySWdQWmFBcUs3YXNHaEVFLVRFdnZxdk5qUXlOTzJvd2g1clBYdi1BUzVGVzhONHJGNjR1d0Zyd0lISHZtd1hOWXZrUU9hXw?oc=5)
 

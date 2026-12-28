@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Solriamfetolum. 10 vorhergesagte Indikationen."
 permalink: /news/solriamfetolum/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Solriamfetolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Solriamfetolum?">
-<strong>Solriamfetolum</strong> hat derzeit <strong>42 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Solriamfetolum</strong> hat derzeit <strong>43 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Solriamfetolum mit
 <p><a href="{{ '/drugs/solriamfetolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (42)
+## Verwandte Nachrichten (43)
 
 ### [Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
 
@@ -61,6 +61,16 @@ Quelle: [STERN.de](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19n
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (attention deficit-hyperactivity disorder)“ (L1)</span>
 
 Quelle: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUZyWjVFRllmb2pDTXhFUWpsRlpRN3g2dlh6TVVRNUxkWkV3VTJSemExNlQyX0Y5el9TNGFxakNhYWpVWlVsMG5QSlE4ZG1XLWlCNHdGd29YXzlObnVyOXpyeF9mZU5PVUlKaVlFN3REcmRGR1p1ZmNoRmZ6Ui1qd2hrQTg2bVZLT0Q0R25uSlB2d0xBNzc1aEdERXNGZUwtazlvaU9xVFA2NTRtalFRRlZ4UzRjMlR6QUNv?oc=5)
+
+---
+
+### [4 Pots Riches Xmas: Super Wheel Power Chance Slot Review by Playson](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMllTUnU5ZXVXLVBBcVoycEhaNTFMYm9kTEkwZWxJa0xfUDRtRXRsSE83eXdCNlhtVFhndHRtZXUxamJHU3M1aU1KVjBvZ0s0cG4wOWVQNzlFTTJsWmtoRl8wWGE5REx5bjBUeV92UDg2VXlLU2FCZEFyMGwwOThOVWdEZy02bWdxUDNXX19HZTBScTVFLTFFRnFmSHF4U2ZO0gGmAUFVX3lxTE5OVjQzTEJIWlBMYUFqWDFVN2Y2eDJDb2ZmRlF6bmZqU0c4NjQ0Y0lwX1p6Wkkxd1hyYVpkNS02cEJrTjItdGlZclhGZUxHSXhHRjNFXzcxYkNMMlhmU3VZNGM0UHJBbENENEctRjBfbXpVall1aDBLN1o5blhWZ3lZVEgtMDM2Uy1vcGxuUmRIRVNwSlJTMnpiM2hPYTkxOHVnSTlLaUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Bezug: “POTS” → vorhergesagte Indikation „postural orthostatic tachycardia syndrome“ (L5)</span>
+
+Quelle: [Tribuna.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMllTUnU5ZXVXLVBBcVoycEhaNTFMYm9kTEkwZWxJa0xfUDRtRXRsSE83eXdCNlhtVFhndHRtZXUxamJHU3M1aU1KVjBvZ0s0cG4wOWVQNzlFTTJsWmtoRl8wWGE5REx5bjBUeV92UDg2VXlLU2FCZEFyMGwwOThOVWdEZy02bWdxUDNXX19HZTBScTVFLTFFRnFmSHF4U2ZO0gGmAUFVX3lxTE5OVjQzTEJIWlBMYUFqWDFVN2Y2eDJDb2ZmRlF6bmZqU0c4NjQ0Y0lwX1p6Wkkxd1hyYVpkNS02cEJrTjItdGlZclhGZUxHSXhHRjNFXzcxYkNMMlhmU3VZNGM0UHJBbENENEctRjBfbXpVall1aDBLN1o5blhWZ3lZVEgtMDM2Uy1vcGxuUmRIRVNwSlJTMnpiM2hPYTkxOHVnSTlLaUE?oc=5)
 
 ---
 
