@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T03:20:26.415313+00:00",
+  "generated": "2026-12-28T12:28:23.667141+00:00",
   "count": 550,
   "news": [
     {
@@ -123,6 +123,76 @@
       ]
     },
     {
+      "id": "6adb8602df1d",
+      "title": "Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“",
+      "published": "2026-12-25T07:53:00+00:00",
+      "sources": [
+        {
+          "name": "STERN.de",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "a81fdfc4c50d",
       "title": "Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.",
       "published": "2026-12-25T02:16:35+00:00",
@@ -192,6 +262,241 @@
               "slug": "granisetronum",
               "name": "Granisetronum",
               "url": "/drugs/granisetronum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fab41496fb97",
+      "title": "TGA-Rückruf: Pflanzliches Erkältungsmittel kann Anaphylaxie auslösen - AD HOC NEWS",
+      "published": "2026-12-24T21:39:22+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "Anaphylaxie",
+          "related_drugs": [
+            {
+              "slug": "indacaterolum",
+              "name": "Indacaterolum",
+              "url": "/drugs/indacaterolum/"
+            },
+            {
+              "slug": "methocarbamolum",
+              "name": "Methocarbamolum",
+              "url": "/drugs/methocarbamolum/"
+            },
+            {
+              "slug": "regadenosonum",
+              "name": "Regadenosonum",
+              "url": "/drugs/regadenosonum/"
+            },
+            {
+              "slug": "salbutamolum",
+              "name": "Salbutamolum",
+              "url": "/drugs/salbutamolum/"
+            },
+            {
+              "slug": "sulthiame",
+              "name": "Sulthiame",
+              "url": "/drugs/sulthiame/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f94ff005f0d",
+      "title": "Tovorafenib bei pilozytischem Astrozytom: Voraussetzungen der vorläufigen Kostenübernahme im einstweiligen Rechtsschutz",
+      "published": "2026-12-23T21:21:00+00:00",
+      "sources": [
+        {
+          "name": "Anwalt.de",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMjNSRF9OTElKaG5Qd3BBeWdGeWVIbHlsVGhuZzA4ZDZ2LWZWX21TMVczS2FjNWhsMHNGbjd1S3RPM195T2Z3aGRwbjRfNUI3VE5STkM1VlhuYlRLQ3ZkdV83TV92b2FJLWhoSDFtQXlCTmNuM0VhUlZTTHRxbWVIYVJfWUxSVkV5akotMFRnYm5XQnM0bG1LRDRwOXpSYjc1c052UXZpUjA0ZnhkLXZtNWd3NV85YlBZSFQ4U1lpdWNMNW5NV185c3VXRU5VVGtCNWhaUlJuc3hYa2RSZGJ1WnN2SW5adWdnZ3NCWFd4Q0V0Z29iYi11dE53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "adult astrocytic tumour",
+          "keyword": "Astrozytom",
+          "related_drugs": [
+            {
+              "slug": "bleomycinum",
+              "name": "Bleomycinum",
+              "url": "/drugs/bleomycinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bea250b7badd",
+      "title": "Ein männlicher Student, der während seiner Prüfungsvorbereitung drei Wochen lang unter Magenschmerzen litt, erlitt einen Magendurchbruch.",
+      "published": "2026-12-23T14:59:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaS1TTzN0NXl6eWNfNjBUUjN3VXhGQ2tOb0hFU2g3eXdXQ1QtQS1ueUM5UkNZZGl0c2dyMmZqUmZna201ajhMby02aDZsMl9fWkV5aDdYeWhhYTJlT0xyU3A5RGJsRnB0VTNjY2tKOThiR0FfYnZqUkRCVGZ3eWN6ZzBVUWNfWnA5WWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer perforation",
+          "keyword": "Magendurchbruch",
+          "related_drugs": [
+            {
+              "slug": "metoclopramidum",
+              "name": "Metoclopramidum",
+              "url": "/drugs/metoclopramidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "745c13375381",
+      "title": "ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber",
+      "published": "2026-12-22T19:04:00+00:00",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -287,76 +592,6 @@
               "slug": "ziconotidum",
               "name": "Ziconotidum",
               "url": "/drugs/ziconotidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -580,31 +815,6 @@
               "slug": "valine",
               "name": "Valine",
               "url": "/drugs/valine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bea250b7badd",
-      "title": "Ein männlicher Student, der während seiner Prüfungsvorbereitung drei Wochen lang unter Magenschmerzen litt, erlitt einen Magendurchbruch.",
-      "published": "2026-12-23T14:59:33+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaS1TTzN0NXl6eWNfNjBUUjN3VXhGQ2tOb0hFU2g3eXdXQ1QtQS1ueUM5UkNZZGl0c2dyMmZqUmZna201ajhMby02aDZsMl9fWkV5aDdYeWhhYTJlT0xyU3A5RGJsRnB0VTNjY2tKOThiR0FfYnZqUkRCVGZ3eWN6ZzBVUWNfWnA5WWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer perforation",
-          "keyword": "Magendurchbruch",
-          "related_drugs": [
-            {
-              "slug": "metoclopramidum",
-              "name": "Metoclopramidum",
-              "url": "/drugs/metoclopramidum/"
             }
           ]
         }
@@ -1860,121 +2070,6 @@
       ]
     },
     {
-      "id": "6adb8602df1d",
-      "title": "Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“",
-      "published": "2026-12-25T07:53:00+00:00",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fab41496fb97",
-      "title": "TGA-Rückruf: Pflanzliches Erkältungsmittel kann Anaphylaxie auslösen - AD HOC NEWS",
-      "published": "2026-12-24T21:39:22+00:00",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "Anaphylaxie",
-          "related_drugs": [
-            {
-              "slug": "indacaterolum",
-              "name": "Indacaterolum",
-              "url": "/drugs/indacaterolum/"
-            },
-            {
-              "slug": "methocarbamolum",
-              "name": "Methocarbamolum",
-              "url": "/drugs/methocarbamolum/"
-            },
-            {
-              "slug": "regadenosonum",
-              "name": "Regadenosonum",
-              "url": "/drugs/regadenosonum/"
-            },
-            {
-              "slug": "salbutamolum",
-              "name": "Salbutamolum",
-              "url": "/drugs/salbutamolum/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0297b630b050",
       "title": "Ein männlicher Student musste mit einem Magendurchbruch ins Krankenhaus eingeliefert werden, nachdem er vor einer Prüfung anhaltende Bauchschmerzen verspürt hatte.",
       "published": "2026-12-24T05:28:16+00:00",
@@ -1994,101 +2089,6 @@
               "slug": "metoclopramidum",
               "name": "Metoclopramidum",
               "url": "/drugs/metoclopramidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8f94ff005f0d",
-      "title": "Tovorafenib bei pilozytischem Astrozytom: Voraussetzungen der vorläufigen Kostenübernahme im einstweiligen Rechtsschutz",
-      "published": "2026-12-23T21:21:00+00:00",
-      "sources": [
-        {
-          "name": "Anwalt.de",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMjNSRF9OTElKaG5Qd3BBeWdGeWVIbHlsVGhuZzA4ZDZ2LWZWX21TMVczS2FjNWhsMHNGbjd1S3RPM195T2Z3aGRwbjRfNUI3VE5STkM1VlhuYlRLQ3ZkdV83TV92b2FJLWhoSDFtQXlCTmNuM0VhUlZTTHRxbWVIYVJfWUxSVkV5akotMFRnYm5XQnM0bG1LRDRwOXpSYjc1c052UXZpUjA0ZnhkLXZtNWd3NV85YlBZSFQ4U1lpdWNMNW5NV185c3VXRU5VVGtCNWhaUlJuc3hYa2RSZGJ1WnN2SW5adWdnZ3NCWFd4Q0V0Z29iYi11dE53?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "adult astrocytic tumour",
-          "keyword": "Astrozytom",
-          "related_drugs": [
-            {
-              "slug": "bleomycinum",
-              "name": "Bleomycinum",
-              "url": "/drugs/bleomycinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "745c13375381",
-      "title": "ADHS-freundlich wohnen: Wie Ordnungssysteme den Alltag erleichtern - Dosya Haber",
-      "published": "2026-12-22T19:04:00+00:00",
-      "sources": [
-        {
-          "name": "Dosya Haber",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2pFc3NtcGgzeHdGTHVDV2tmM3QwSWhjVXNuWjlEejhBU3pZU3RsczVhc19waE9EbmoyWlFHbHFQTURSVWtoMTBYdHVyQmN3WXc1QzhhdE5nVFBRN0szTDNQNUVvMzFINTVLb2pQbWtmTWtZLS1VRHJIa2gxeXNENzU2c1kyZS1XdEExaS1sOFhzcEF1ZGdPdC01cWdhYlMzTy1jRGEzYko5bXEw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
