@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Docetaxelum. 7 vorhergesagte Indikationen."
 permalink: /news/docetaxelum/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Docetaxelum
@@ -40,6 +40,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Docetaxelum mit de
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Ein kleines Mädchen, das einen Rucksack trägt, der größer ist als sie selbst, befindet sich im Innenhof des K-Krankenhauses, wo sie gegen Krebs behandelt wird.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFRNWlfdjJUVEszamEzZWpVUzVYaXlWQXBtd1BJZE5oS0stSGxKM2sxdWprZ3lNZWRzd0ZLdGVfeDZua0Z5RVJ4VmlCWW55bU5MVHVVa0lhZmRSbE4tN1RSbmpSZHFKc1M5Q3g1b3JBdU1BVHNyLXZ4R3RaQUdVNHlzUGhVbE1scE1paTY4cVpiOERYUm5nRHpjVzdVWlRG?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFRNWlfdjJUVEszamEzZWpVUzVYaXlWQXBtd1BJZE5oS0stSGxKM2sxdWprZ3lNZWRzd0ZLdGVfeDZua0Z5RVJ4VmlCWW55bU5MVHVVa0lhZmRSbE4tN1RSbmpSZHFKc1M5Q3g1b3JBdU1BVHNyLXZ4R3RaQUdVNHlzUGhVbE1scE1paTY4cVpiOERYUm5nRHpjVzdVWlRG?oc=5)
+
+---
 
 ### [Neue Medikamente 2027: Krebs, Abnehmen und Herz im Fokus](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5)
 
@@ -528,16 +538,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNSmN2dU
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
 
 Quelle: [SZ.de](https://news.google.com/rss/articles/CBMib0FVX3lxTE43Ympxc0tZVC1zYmpXSXlkR2VyN0twZF9hMU96MTRNUXVGQnZiN2trYmI4SEVzbTllNExPT3VVdDd2ZjNYQzFuQmxlcG5JbjlRSWNzXzBTbW5zbzh4QTU3eXdVb05NS1d6WWZvZDNWONIBdEFVX3lxTFBWZWxCVGk1YTdVeEp5Yk1wNmNnNXpEcVBHZnRRZDc1QUk1WkxTXzJxWkRLajNXc0xDQjRGZ1RsVG9fck84ZzJ2d3ljUHNZVnRqVF9lQmhBUlBoTkxaQTdnUXllclRpWGRjbDBIX19FM0tZeVJ2?oc=5)
-
----
-
-### [Krebs wurde in einem Muttermal in einer empfindlichen Körperregion entdeckt; die neunmonatige Behandlung kostete 700 Millionen VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Ewing-Sarkom (Ewing sarcoma)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
 
 ---
 

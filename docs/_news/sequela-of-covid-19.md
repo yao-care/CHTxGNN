@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Long Covid (sequela of covid-19)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 38 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 39 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Long Covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Long Covid (sequela of covid-19)?">
-<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>38 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>39 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long Covid“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (38)
+## Verwandte Nachrichten (39)
+
+### [Erfolg trotz Long Covid: Absolventin der Uni Bielefeld gehört zu den Besten bundesweit - Neue Westfälische](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbXJTRG1rQWUxcTVKRldyMVdMRE1zZzdJaHR4eDdobEZOZGlZYW1EZGQycTJja2pOcktyQmQ0WXBQX093R3Z6WGpNWkhHaHRrWW5FcFphWjM2MVoyUjNiQWhPaE5ZNWtHQ2pZb25mRlhNNl9TZ2hyY1NBUmhGcHRLZG43UWp3dTd2cF9oT0hoQWhSZTk1ak80R2NnMGRyUmx4ci0yalNUdzh4MVRXcFJDbm9pMlpWYXVZbkxwWExDcW9NbHU1VDE0dUtFYmdDdkc1d0JZTHhWdw?oc=5)
+
+2026-12-28
+
+Quelle: [Neue Westfälische](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbXJTRG1rQWUxcTVKRldyMVdMRE1zZzdJaHR4eDdobEZOZGlZYW1EZGQycTJja2pOcktyQmQ0WXBQX093R3Z6WGpNWkhHaHRrWW5FcFphWjM2MVoyUjNiQWhPaE5ZNWtHQ2pZb25mRlhNNl9TZ2hyY1NBUmhGcHRLZG43UWp3dTd2cF9oT0hoQWhSZTk1ak80R2NnMGRyUmx4ci0yalNUdzh4MVRXcFJDbm9pMlpWYXVZbkxwWExDcW9NbHU1VDE0dUtFYmdDdkc1d0JZTHhWdw?oc=5)
+
+---
 
 ### [Long Covid & ME/CFS: Arzt Ralf Harun Zwick erklärt Symptome und Therapiemöglichkeiten](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHlfX3I1c3o4bnA2NjRjakEyR3FDT3h1Vk9VWFlQVU9ZOWdJTV8xQWNjU2gtem1pZEtFN3B5Q3VkY2hlbGdERElQZmcwT1Jzdno5dUVFdE1tX1lIVXJnMHpKTnlVM2pIS0tNdFBpUFpwUmIzUU5TLS1iOWJvWFJxdHhPNGN6OXRZeXFVSVhQQ3FVWU0wcVRKMnVRa21UZFpqRzdQNm9tYzNZMXlaWXlJVQ?oc=5)
 

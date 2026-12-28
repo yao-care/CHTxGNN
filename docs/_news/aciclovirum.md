@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Aciclovirum. 10 vorhergesagte Indikationen."
 permalink: /news/aciclovirum/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nachrichten zu Aciclovirum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Aciclovirum?">
-<strong>Aciclovirum</strong> hat derzeit <strong>38 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Aciclovirum</strong> hat derzeit <strong>39 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Aciclovirum mit de
 <p><a href="{{ '/drugs/aciclovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (38)
+## Verwandte Nachrichten (39)
+
+### [Erfolg trotz Long Covid: Absolventin der Uni Bielefeld gehört zu den Besten bundesweit - Neue Westfälische](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbXJTRG1rQWUxcTVKRldyMVdMRE1zZzdJaHR4eDdobEZOZGlZYW1EZGQycTJja2pOcktyQmQ0WXBQX093R3Z6WGpNWkhHaHRrWW5FcFphWjM2MVoyUjNiQWhPaE5ZNWtHQ2pZb25mRlhNNl9TZ2hyY1NBUmhGcHRLZG43UWp3dTd2cF9oT0hoQWhSZTk1ak80R2NnMGRyUmx4ci0yalNUdzh4MVRXcFJDbm9pMlpWYXVZbkxwWExDcW9NbHU1VDE0dUtFYmdDdkc1d0JZTHhWdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Long Covid</span>
+
+<span class="news-basis">Bezug: “Long Covid” → vorhergesagte Indikation „sequela of COVID-19“ (L5)</span>
+
+Quelle: [Neue Westfälische](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbXJTRG1rQWUxcTVKRldyMVdMRE1zZzdJaHR4eDdobEZOZGlZYW1EZGQycTJja2pOcktyQmQ0WXBQX093R3Z6WGpNWkhHaHRrWW5FcFphWjM2MVoyUjNiQWhPaE5ZNWtHQ2pZb25mRlhNNl9TZ2hyY1NBUmhGcHRLZG43UWp3dTd2cF9oT0hoQWhSZTk1ak80R2NnMGRyUmx4ci0yalNUdzh4MVRXcFJDbm9pMlpWYXVZbkxwWExDcW9NbHU1VDE0dUtFYmdDdkc1d0JZTHhWdw?oc=5)
+
+---
 
 ### [Long Covid & ME/CFS: Arzt Ralf Harun Zwick erklärt Symptome und Therapiemöglichkeiten](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHlfX3I1c3o4bnA2NjRjakEyR3FDT3h1Vk9VWFlQVU9ZOWdJTV8xQWNjU2gtem1pZEtFN3B5Q3VkY2hlbGdERElQZmcwT1Jzdno5dUVFdE1tX1lIVXJnMHpKTnlVM2pIS0tNdFBpUFpwUmIzUU5TLS1iOWJvWFJxdHhPNGN6OXRZeXFVSVhQQ3FVWU0wcVRKMnVRa21UZFpqRzdQNm9tYzNZMXlaWXlJVQ?oc=5)
 
