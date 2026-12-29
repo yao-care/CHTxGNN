@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Atomoxetinum. 10 vorhergesagte Indikationen."
 permalink: /news/atomoxetinum/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Atomoxetinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Atomoxetinum?">
-<strong>Atomoxetinum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Atomoxetinum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Atomoxetinum mit d
 <p><a href="{{ '/drugs/atomoxetinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (9)
+
+### [„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Tourette-Syndrom</span>
+
+<span class="news-basis">Bezug: “Tourette-Syndrom” → vorhergesagte Indikation „Tourette syndrome“ (L5)</span>
+
+Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
+
+---
+
+### [Mannheimer Pianistin Umiko Vettermann: nichtbinär, Tourette - Mannheimer Morgen](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS3hHdTlSbi1PLWEtYW9DVWtOMF9CdXMwQm9WMmFUcEVaMmpab21zQTFqMWk2Q241NnBXSHpYUUxHWmUtMzRadUZleUVIbUllVXFQQ0pjeUQ4M0NZRndyR0g2eV96eVJKYTJpVFVYYlpkRXpyWjlNQ2NITlp5Z0hyVENiYjhsUVpnZ1ktcUtMVXJocG8wbDI3V25Rc29vaFhJMmc3NnlvWVVzQVRQM3lGOXIwbjFXNnJwYkZFRGNxVmUyaHlHaFAxLVRod25FZkZ6cVN5ZWJPSXduYTQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Bezug: “Tourette” → vorhergesagte Indikation „Tourette syndrome“ (L5)</span>
+
+Quelle: [Mannheimer Morgen](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS3hHdTlSbi1PLWEtYW9DVWtOMF9CdXMwQm9WMmFUcEVaMmpab21zQTFqMWk2Q241NnBXSHpYUUxHWmUtMzRadUZleUVIbUllVXFQQ0pjeUQ4M0NZRndyR0g2eV96eVJKYTJpVFVYYlpkRXpyWjlNQ2NITlp5Z0hyVENiYjhsUVpnZ1ktcUtMVXJocG8wbDI3V25Rc29vaFhJMmc3NnlvWVVzQVRQM3lGOXIwbjFXNnJwYkZFRGNxVmUyaHlHaFAxLVRod25FZkZ6cVN5ZWJPSXduYTQ?oc=5)
+
+---
 
 ### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
 

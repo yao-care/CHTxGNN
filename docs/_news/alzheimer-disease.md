@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Demenz (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 19 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 20 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Demenz (alzheimer disease)?">
-<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und lis
 </ul>
 </div>
 
-## Verwandte Nachrichten (19)
+## Verwandte Nachrichten (20)
 
 ### [Leben mit Demenz – Wenn Erinnerungen verblassen](https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5)
 
@@ -55,6 +55,14 @@ Quelle: [HNA](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXBlMGg0Tkkze
 2026-12-23
 
 Quelle: [STERN.de](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkgySzMxeFFIY1FMcV82MnVNOUhzcGZEQ3ZydGhjZmlSYlNmT0NCWGdTRGhZVXNXeHpwVXNXVURValc0TUhyaTBVdXZCRktCbGlVaHFIOGQ4Z184cDRZb2lIR2UzSGl5YWtaV1MwSXY2LTJMT3dnNWxRa3NKRFA3Q1Z3MWNjNWFULVlzaXlOSFBRcHQ2TkJN?oc=5)
+
+---
+
+### [THC und CBD gegen Demenz-Unruhe: Neue US-Studie überrascht mit starken Daten](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5)
+
+2026-12-23
+
+Quelle: [FinanzNachrichten.de](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHFXT21zQnVOaDQybnRiSzZIV3V1UmlySUl3SzFtNEZONksyaHdjcmFKMnI1aFpUOFUtS3JhcFNpalQ5WDZmOWRLN1VzZDRERnNqbzRza1k4WVFaaXZUTUVzR3ZWRzVVSEh0ZmQtYzdoRTZtb0drc1EzY2FsV0JSV2EtRDBuSDl3ejU4WFdNUndhQXAwbHhKMnpma0RVektjSVAza2g4YnZzWU9MbUUtS0RrSEowNUxGMTlzamF6YV94VlVpZW5haDBmajJVTVoxMXdpZGJ5a2gzZ2tKeGdN?oc=5)
 
 ---
 

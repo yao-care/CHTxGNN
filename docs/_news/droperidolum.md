@@ -54,6 +54,26 @@ Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2x
 
 ---
 
+### [„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Tourette-Syndrom</span>
+
+<span class="news-basis">Bezug: “Tourette-Syndrom” → vorhergesagte Indikation „Tourette-Syndrom (Tourette syndrome)“ (L5)</span>
+
+Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
+
+---
+
+### [Mannheimer Pianistin Umiko Vettermann: nichtbinär, Tourette - Mannheimer Morgen](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS3hHdTlSbi1PLWEtYW9DVWtOMF9CdXMwQm9WMmFUcEVaMmpab21zQTFqMWk2Q241NnBXSHpYUUxHWmUtMzRadUZleUVIbUllVXFQQ0pjeUQ4M0NZRndyR0g2eV96eVJKYTJpVFVYYlpkRXpyWjlNQ2NITlp5Z0hyVENiYjhsUVpnZ1ktcUtMVXJocG8wbDI3V25Rc29vaFhJMmc3NnlvWVVzQVRQM3lGOXIwbjFXNnJwYkZFRGNxVmUyaHlHaFAxLVRod25FZkZ6cVN5ZWJPSXduYTQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Bezug: “Tourette” → vorhergesagte Indikation „Tourette-Syndrom (Tourette syndrome)“ (L5)</span>
+
+Quelle: [Mannheimer Morgen](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS3hHdTlSbi1PLWEtYW9DVWtOMF9CdXMwQm9WMmFUcEVaMmpab21zQTFqMWk2Q241NnBXSHpYUUxHWmUtMzRadUZleUVIbUllVXFQQ0pjeUQ4M0NZRndyR0g2eV96eVJKYTJpVFVYYlpkRXpyWjlNQ2NITlp5Z0hyVENiYjhsUVpnZ1ktcUtMVXJocG8wbDI3V25Rc29vaFhJMmc3NnlvWVVzQVRQM3lGOXIwbjFXNnJwYkZFRGNxVmUyaHlHaFAxLVRod25FZkZ6cVN5ZWJPSXduYTQ?oc=5)
+
+---
+
 ### [Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
 
 2026-12-25 <span class="news-indication-tag">ADHS</span>
@@ -521,26 +541,6 @@ Quelle: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi1wFBVV95
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
 
 Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFpXd0pHRnQtTlowQ2VGZ2kwQ0JnU2NGcWtPZlAxLWZNRGd0VXVOLUtzMl9Kd2hqMXA4LXJwWHlZUGh0N2xrZHZrVUowR3g5SXpHcFFHRGVSWTY2ZXlwcFpxUVRXcThoUGNsaUNPYUFjRmhqN182bXRyUmFWQ0pOZW1RWDQzMkdaSFVUa1cwWmNpZjFDUUtsbU0tdk9BV0tncUE?oc=5)
-
----
-
-### [Jakob Dusek kämpft sich trotz Erkältung auf Weltcup-Rang vier - NÖN.at - Niederösterreichische Nachrichten](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdkdwTVNQZTVxelE2eUNpLVptMkpnaGZvd1EtcHVER1VHUl9FNUJyRWgtWWt5Q2RXQUVIbnlIM3lfWm5NQTd2U1FickNXNTRVbkRuMWNNbE1kMmw4OWpMSnZtdTR6a1I3OXB5WUJsT0lzZGJUSm5MbjdnTlhrVmdSOHdnVTZYYkxaSldNVU9Wc3hERGg5WEpVQXJENDFDSFYwSThoajM5eVZjLVpWaThhNk1UaEtpcTNLdzdtZF93?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Erkältung</span>
-
-<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
-
-Quelle: [NÖN.at - Niederösterreichische Nachrichten](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdkdwTVNQZTVxelE2eUNpLVptMkpnaGZvd1EtcHVER1VHUl9FNUJyRWgtWWt5Q2RXQUVIbnlIM3lfWm5NQTd2U1FickNXNTRVbkRuMWNNbE1kMmw4OWpMSnZtdTR6a1I3OXB5WUJsT0lzZGJUSm5MbjdnTlhrVmdSOHdnVTZYYkxaSldNVU9Wc3hERGg5WEpVQXJENDFDSFYwSThoajM5eVZjLVpWaThhNk1UaEtpcTNLdzdtZF93?oc=5)
-
----
-
-### [Erkältung: Warmes Bier als Immun-Booster? Dr. Riedl erklärt Wirkung - Hamburger Abendblatt](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlFkekN4NER4dmtYSURVb3AzVTNHRFlpMW50SGtzTm56QXlCSktOTVdKcGRyTzY2cjMzTTAtRWJvYVJaVTgtZExIWnRjV29rNGl1bjhmSXd5UDdHUjg4RVYwQ0J3R2VkSnZNdkVvMmVmbDBiRENrVm1pMVZxY2lVSTJEYTlrZjZ1TzI1YVhxM0FsSjRTaTIwQU1EdkZvZ1dPN2ZvakFQcHR2dzhiLVVLTG5vQTVMV1JTbUxVUmNVVlBaclJqWlVrMUxR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">Erkältung</span>
-
-<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
-
-Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlFkekN4NER4dmtYSURVb3AzVTNHRFlpMW50SGtzTm56QXlCSktOTVdKcGRyTzY2cjMzTTAtRWJvYVJaVTgtZExIWnRjV29rNGl1bjhmSXd5UDdHUjg4RVYwQ0J3R2VkSnZNdkVvMmVmbDBiRENrVm1pMVZxY2lVSTJEYTlrZjZ1TzI1YVhxM0FsSjRTaTIwQU1EdkZvZ1dPN2ZvakFQcHR2dzhiLVVLTG5vQTVMV1JTbUxVUmNVVlBaclJqWlVrMUxR?oc=5)
 
 ---
 

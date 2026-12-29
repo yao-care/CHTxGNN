@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Methotrexatum. 7 vorhergesagte Indikationen."
 permalink: /news/methotrexatum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Methotrexatum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Methotrexatum?">
-<strong>Methotrexatum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Methotrexatum</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Methotrexatum mit 
 <p><a href="{{ '/drugs/methotrexatum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (12)
 
 ### [Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5)
 
@@ -158,16 +158,6 @@ Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV9
 <span class="news-basis">Bezug: “arthritis” → ursprüngliche Indikation</span>
 
 Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMitwFBVV95cUxNREp6S0k4M2hSWHhiMjVrQXh1SEh6anN4OENHSHpWMjZBUk1HWk84bTBaWmhrZHNlb2ZUV2tHcE1BQW1qeGNDVHprM1VDOXFacmd1WVl6RmlqbzdwWG9FaWQ1bzd4QmZmQXhqdnpCVGM1MVI1T09ITXU4YzZ3Q25waEl4a2RxRFUzUjE1YklITHM0WWZYSHZkZGl2WjFZaE5US1d3MFJSMmY2MGZNbXhIbkphdlQ0QWM?oc=5)
-
----
-
-### [Seltene Krebserkrankung: Dieter Nuhr hat das Hodgkin-Lymphom – was man wissen sollte - RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Hodgkin-Lymphom</span>
-
-<span class="news-basis">Bezug: “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkins lymphoma“ (L5)</span>
-
-Quelle: [RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
 
 ---
 

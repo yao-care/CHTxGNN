@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Venetoclaxum. 6 vorhergesagte Indikationen."
 permalink: /news/venetoclaxum/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Venetoclaxum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Venetoclaxum?">
-<strong>Venetoclaxum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Venetoclaxum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Venetoclaxum mit d
 <p><a href="{{ '/drugs/venetoclaxum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (5)
 
 ### [Ladera Ranch: Ewing-Sarkom-Rate rund 7.5-mal höher als erwartet](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzlmMmItQzFWMF9JbkE3QW9NRGtYVjFvZFJSTnBKTWF5VjZ3dUZmTHM5TkNETEVfeUcyXzVDUmJPankwZHc4Q0NFdzBjX25hWTZWMHdpVEpCT1Nad0pndDJDWVpjOVlsNW1LYWVCa2lmSVVfQkRUbGo2ZnFaTHl4MlFDWDBaZy1UWVQyWUd2UTdTZWhmZ3RpYkFjaw?oc=5)
 
@@ -87,16 +87,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMibEFVX3lxTE1rd
 <span class="news-basis">Bezug: “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L5)</span>
 
 Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMizAFBVV95cUxORkQ0ZlEwa0tLaDg0ZmhjZzdRVkFQam43bUJnSDd2M2VFckc3ZlFDRmNLVEFpRTc1Tm1uMC1QSXdLZHZObDkxaHBDVEMxbFZqNVRLMUJwdDBwamFpNkx2amJTc2dSODVFQmlWRlBOY0ZSRFdPdjhXbUdrNGp2RWg5OHB5QTVSZXdaZHUybjNVWXpoQnpZeG1tQk9GajRJYXdwdG9fREVaRFRWZENSZ21Rd0JxNklTdFctaEVYdG1Rckliam5xSlpoM3duZ3c?oc=5)
-
----
-
-### [Seltene Krebserkrankung: Dieter Nuhr hat das Hodgkin-Lymphom – was man wissen sollte - RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Hodgkin-Lymphom</span>
-
-<span class="news-basis">Bezug: “Hodgkin-Lymphom” → vorhergesagte Indikation „Hodgkin-Lymphom (Hodgkins lymphoma)“ (L5)</span>
-
-Quelle: [RP Online](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZiUVU2cnBza3FuQ0tIQ01xc0hVUFBhZjdTdDF5cXplbWpDcGoxc2RBZlVxTDFJdUE4Y0FJZnpCb2FZY1N0OFlJYmI4Rkp1WHBicjBIT2QwR2FWOUM2czNRTktsZnl4b3phYy1MTUVScGZvSmJtZy1qWGpfcmdYOWpNRGI5OVJDeFVmNjlYZ3pPYVI1UlhjZU1GZjRHVG9zQWV2TWNRdw?oc=5)
 
 ---
 
