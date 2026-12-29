@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pitolisantum. 3 vorhergesagte Indikationen."
 permalink: /news/pitolisantum/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Pitolisantum
@@ -36,6 +36,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pitolisantum mit d
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+---
 
 ### [Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
 
@@ -524,16 +534,6 @@ Quelle: [Blick](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDFGeWVsVEJ
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
 
 Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaEdoNlI3QzR2M3Z0SHoweUtoTmhOSjMwZFFxOVR4Nzdsem5JUkFDM1paNXctNExhd21NUnVXamt4Tk5nbW9qNlEzY0xqUER0eXNlMXlFT3Q0U2tEaHNBaURKaTA4S2dRTlF4aXQ1bWE3dm42bjdoeld2NmViM3FhVGt0YzBwTzFtazBjTUk4Q1hKX1lLSmJMUWhaX1A?oc=5)
-
----
-
-### [ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
-
-Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
 
 ---
 

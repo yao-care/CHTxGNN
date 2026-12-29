@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Clozapinum. 9 vorhergesagte Indikationen."
 permalink: /news/clozapinum/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Clozapinum
@@ -42,6 +42,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Clozapinum mit den
 </div>
 
 ## Verwandte Nachrichten (41)
+
+### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+---
 
 ### [Mutter von ADHS-Kindern: „Bin kein Fan von bedürfnisorientierter Erziehung“](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUHZFT19nUTNDclVRN2g5X0JUWGxRZ1p2d05BUTd5M0ZtaEtWOXVPSk9NYUpHd1ZpT3lrbHNNRDJobnBsRG1DTlR2V0pKSV9DSV9XbjFMdWdrMHprWk5RTjhSQktYWVRVZFM2U0xETUwxQ1lHRDVWUkFsTm5oTk13VVlkR1UwUC01bU42WUp6OC00UE5IM2pQdkFpZHJTNUZXVE93VzBNYlBzenc?oc=5)
 
@@ -440,16 +450,6 @@ Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeV
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
 
 Quelle: [Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
-
----
-
-### [ADHS und Abhängigkeit: Neue Onlinegruppe bietet Betroffenen in Witten Austausch - WAZ | Westdeutsche Allgemeine Zeitung](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmNMNlpkblI3X3gtbFZkSlJTdTFfTFhIVkp0YW43YU8ySERMdlc0cWVEM0xUSU1jd3VNVUFJdnlwSm5IUVY5NUI0aHA2dTlnRkJ5UjVObXNySS1UMVJYM0p4RXZ4X0hoVXVFWng3Y19FQ3czS055V0o4SmgzOEgwRXVIV0h2T004VWptZE1JQ1duTEZHX2t1a29EeVh1VFVuWEp1eGdrWEJWelZqYm5ERFY5REw4SVBLSE4wSlE0M1htYnloQ1hLOFlGNDU0blRj?oc=5)
-
-2026-11-29 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
-
-Quelle: [WAZ | Westdeutsche Allgemeine Zeitung](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmNMNlpkblI3X3gtbFZkSlJTdTFfTFhIVkp0YW43YU8ySERMdlc0cWVEM0xUSU1jd3VNVUFJdnlwSm5IUVY5NUI0aHA2dTlnRkJ5UjVObXNySS1UMVJYM0p4RXZ4X0hoVXVFWng3Y19FQ3czS055V0o4SmgzOEgwRXVIV0h2T004VWptZE1JQ1duTEZHX2t1a29EeVh1VFVuWEp1eGdrWEJWelZqYm5ERFY5REw4SVBLSE4wSlE0M1htYnloQ1hLOFlGNDU0blRj?oc=5)
 
 ---
 

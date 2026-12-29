@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Demenz (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 20 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Demenz (alzheimer disease). 19 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Demenz (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Demenz (alzheimer disease)?">
-<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Demenz (alzheimer disease)</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Demenz“ und lis
 </ul>
 </div>
 
-## Verwandte Nachrichten (20)
+## Verwandte Nachrichten (19)
 
 ### [Leben mit Demenz – Wenn Erinnerungen verblassen](https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5)
 
@@ -183,14 +183,6 @@ Quelle: [STERN.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXFuTUVy
 2026-12-02
 
 Quelle: [Biermann Medizin](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0NBaWpvU3J2RFJEVXI3Qm1FS18zTll3ZHVwZkhobFNidjYwWElyU0ZZNk9zYm5ZNGs2ckdrUjloU1NMNkt2em4xTGFNZV9mdjVDZjVtNVlCeWZnYk1VVXZ4M1lEdVdJNENpd3Rrc25tSUU0Vnl5U0ZBdGxlQ1VBNkZ6ekhsYk9sM1FqWFJMYnd3SUc5bXhCQzZLYjdmTTQ1YjUxWV9YT1dKeVpRYjBZLVpLbw?oc=5)
-
----
-
-### [Eckart von Hirschhausen: „Demenz-Risiko lässt sich fast um die Hälfte reduzieren“ - Berliner Morgenpost](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJIMk1JU2ZUOFhNN2VXeDlhaEE1Nk5MTGZ5OGhEVVZPMkgyd0E2ck5Pa1pFQVRiUGJvU2Zrem4xbzhqR1lmRVFsMXBjR2ZhWFpxNUx2SnFiSVFxME56S2p1cmZEbzExcWcwNzVjOGFyOUIwSEpqTUxRaS1Vc0xxNUtYWGxUX3FvR0tFdlkyaEZENU8tQWxJWVY2bS1UTUR1OXFjV0FidnRTSFNsdEZkLVhqaHAyZDdQbTNzSA?oc=5)
-
-2026-11-29
-
-Quelle: [Berliner Morgenpost](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJIMk1JU2ZUOFhNN2VXeDlhaEE1Nk5MTGZ5OGhEVVZPMkgyd0E2ck5Pa1pFQVRiUGJvU2Zrem4xbzhqR1lmRVFsMXBjR2ZhWFpxNUx2SnFiSVFxME56S2p1cmZEbzExcWcwNzVjOGFyOUIwSEpqTUxRaS1Vc0xxNUtYWGxUX3FvR0tFdlkyaEZENU8tQWxJWVY2bS1UTUR1OXFjV0FidnRTSFNsdEZkLVhqaHAyZDdQbTNzSA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Rivastigminum. 1 vorhergesagte Indikationen."
 permalink: /news/rivastigminum/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Rivastigminum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigminum?">
-<strong>Rivastigminum</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigminum</strong> hat derzeit <strong>25 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigminum mit 
 <p><a href="{{ '/drugs/rivastigminum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (26)
+## Verwandte Nachrichten (25)
 
 ### [Leben mit Demenz – Wenn Erinnerungen verblassen](https://news.google.com/rss/articles/CBMijgFBVV95cUxONUg3SXpFU1ZwNEZGMlpyenRQNElRRktyVFpBT3B2UzdPaFIwTkQ0M2dsb0ZLMGFSTWF0VGJVNGNxYzdULXphQlFmVzJ3bGExLU0xNENLLXFpVTVOaWdiZzVjMnE5Z0Q4M0RFbW5uOWRlQWVLUVdLOGs0dmFVRmRvSkU4N2s4dDQwcy1aQWpn?oc=5)
 
@@ -282,16 +282,6 @@ Quelle: [STERN.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXFuTUVy
 <span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
 
 Quelle: [Biermann Medizin](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0NBaWpvU3J2RFJEVXI3Qm1FS18zTll3ZHVwZkhobFNidjYwWElyU0ZZNk9zYm5ZNGs2ckdrUjloU1NMNkt2em4xTGFNZV9mdjVDZjVtNVlCeWZnYk1VVXZ4M1lEdVdJNENpd3Rrc25tSUU0Vnl5U0ZBdGxlQ1VBNkZ6ekhsYk9sM1FqWFJMYnd3SUc5bXhCQzZLYjdmTTQ1YjUxWV9YT1dKeVpRYjBZLVpLbw?oc=5)
-
----
-
-### [Eckart von Hirschhausen: „Demenz-Risiko lässt sich fast um die Hälfte reduzieren“ - Berliner Morgenpost](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJIMk1JU2ZUOFhNN2VXeDlhaEE1Nk5MTGZ5OGhEVVZPMkgyd0E2ck5Pa1pFQVRiUGJvU2Zrem4xbzhqR1lmRVFsMXBjR2ZhWFpxNUx2SnFiSVFxME56S2p1cmZEbzExcWcwNzVjOGFyOUIwSEpqTUxRaS1Vc0xxNUtYWGxUX3FvR0tFdlkyaEZENU8tQWxJWVY2bS1UTUR1OXFjV0FidnRTSFNsdEZkLVhqaHAyZDdQbTNzSA?oc=5)
-
-2026-11-29 <span class="news-indication-tag">Demenz</span>
-
-<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
-
-Quelle: [Berliner Morgenpost](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJIMk1JU2ZUOFhNN2VXeDlhaEE1Nk5MTGZ5OGhEVVZPMkgyd0E2ck5Pa1pFQVRiUGJvU2Zrem4xbzhqR1lmRVFsMXBjR2ZhWFpxNUx2SnFiSVFxME56S2p1cmZEbzExcWcwNzVjOGFyOUIwSEpqTUxRaS1Vc0xxNUtYWGxUX3FvR0tFdlkyaEZENU8tQWxJWVY2bS1UTUR1OXFjV0FidnRTSFNsdEZkLVhqaHAyZDdQbTNzSA?oc=5)
 
 ---
 

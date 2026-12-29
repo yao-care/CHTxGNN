@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Lenalidomidum. 4 vorhergesagte Indikationen."
 permalink: /news/lenalidomidum/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Lenalidomidum
@@ -45,6 +45,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Lenalidomidum mit 
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFRNWlfdjJUVEszamEzZWpVUzVYaXlWQXBtd1BJZE5oS0stSGxKM2sxdWprZ3lNZWRzd0ZLdGVfeDZua0Z5RVJ4VmlCWW55bU5MVHVVa0lhZmRSbE4tN1RSbmpSZHFKc1M5Q3g1b3JBdU1BVHNyLXZ4R3RaQUdVNHlzUGhVbE1scE1paTY4cVpiOERYUm5nRHpjVzdVWlRG?oc=5)
+
+---
+
+### [Nach Krebs-Diagnose: Johann Lafer kaufte Perücke für 3.500 Euro – warum er sie nie öffentlich trug](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMk53S2t6ZXJmS1NoUTExY3pGNnBMX2RJMkJUclMwNlBWWXNLenFEWlI4RC1lUW9oWTZnVThSZ0RlUHpfQ0V0S0UyUl9RZmN1Tld2Z09hbFdkeEZNUzUtTWxfVTctOGZIclhOWjNqdEphUW9TMGVScWFVQ0JTRHNNdl93N3pRamJNQ3ZldmZzNEZJTmRmX19fdkdYbXJQNTZQSTVJUTdlNUp6d0N0cktoQnlOQm56WG1RdnB0VnJGN1JOR1E0YlZ4bHktUEhlalVFdEo4elNTQkFYZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMk53S2t6ZXJmS1NoUTExY3pGNnBMX2RJMkJUclMwNlBWWXNLenFEWlI4RC1lUW9oWTZnVThSZ0RlUHpfQ0V0S0UyUl9RZmN1Tld2Z09hbFdkeEZNUzUtTWxfVTctOGZIclhOWjNqdEphUW9TMGVScWFVQ0JTRHNNdl93N3pRamJNQ3ZldmZzNEZJTmRmX19fdkdYbXJQNTZQSTVJUTdlNUp6d0N0cktoQnlOQm56WG1RdnB0VnJGN1JOR1E0YlZ4bHktUEhlalVFdEo4elNTQkFYZw?oc=5)
 
 ---
 
@@ -115,6 +125,16 @@ Quelle: [Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJ
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWk1CblhUWFZEeHZ4Zk52QnBMY0pHVGROb2x3ZTcxV1cxaDM2QXkzdW9NOEwxTzU3QnEtMnBoQ2dUYm1DeFI1NnVEV0RXaXJNZy1UTDdnc3k5X1FYcTRhemFQNVRSbGw5SlFTVk1JUW1lSm1oNG5iMDl6Tm5fd01CM2NvR3hVRWlRUFpLNjZNa1FnZ2pENzNDNFJXZXVSX0ZEdXhmMHhCV0gzTkp1MWJoSmU5dm1PRkZFcEhQSg?oc=5)
+
+---
+
+### [Starkes Schwitzen in der Nacht: Wann kann es ein Warnzeichen für Krebs sein? - Gazeta Express](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmRNdUFNZ2pHS2NUSWs5aFZBN0lTOUlSTmZzTHBuUURoNWlnbmFlZ0lMWWpOMkNWUmFBNXdPZ0t1Rjdhem15eWNWZDJiVW1aQUd4U0dNLWd2dDZKR2lUbnYwVGVCckY2bGJUR1BWekVGODJ3OGN5RGcwVzVVTWQtU3NfSVh1SXN5bFZna0Q2eFptcVg3ZHVhVHZqeXQ1RWJPRlRCTGlZNUh3dGlqV1pPUllEQXBfRkFKZjVTTGVPYkk0SlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
+
+Quelle: [Gazeta Express](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmRNdUFNZ2pHS2NUSWs5aFZBN0lTOUlSTmZzTHBuUURoNWlnbmFlZ0lMWWpOMkNWUmFBNXdPZ0t1Rjdhem15eWNWZDJiVW1aQUd4U0dNLWd2dDZKR2lUbnYwVGVCckY2bGJUR1BWekVGODJ3OGN5RGcwVzVVTWQtU3NfSVh1SXN5bFZna0Q2eFptcVg3ZHVhVHZqeXQ1RWJPRlRCTGlZNUh3dGlqV1pPUllEQXBfRkFKZjVTTGVPYkk0SlE?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV9
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNSmN2dUJCMTFrdkVUWkY2TDRlcTBjRFRtbzlwQWNhWTdWa1lDTl9YVFBmRWhsSUQwS2hteEROTjN6UWhtRUdHb0RwTmJSZzFlSEhkZHlnZmU3VGJUSHVmVF9jbVQ1RWJ4cFZYSElrMDFHWE5QaFNMUnpVVXp1X0NvUVI3Q2VnUDZNaEZPRDM1eG5yeTVjY0xsdXA4Rzlxdw?oc=5)
-
----
-
-### [Krebs auf der Spur – mit einem Pieks](https://news.google.com/rss/articles/CBMib0FVX3lxTE43Ympxc0tZVC1zYmpXSXlkR2VyN0twZF9hMU96MTRNUXVGQnZiN2trYmI4SEVzbTllNExPT3VVdDd2ZjNYQzFuQmxlcG5JbjlRSWNzXzBTbW5zbzh4QTU3eXdVb05NS1d6WWZvZDNWONIBdEFVX3lxTFBWZWxCVGk1YTdVeEp5Yk1wNmNnNXpEcVBHZnRRZDc1QUk1WkxTXzJxWkRLajNXc0xDQjRGZ1RsVG9fck84ZzJ2d3ljUHNZVnRqVF9lQmhBUlBoTkxaQTdnUXllclRpWGRjbDBIX19FM0tZeVJ2?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
-
-Quelle: [SZ.de](https://news.google.com/rss/articles/CBMib0FVX3lxTE43Ympxc0tZVC1zYmpXSXlkR2VyN0twZF9hMU96MTRNUXVGQnZiN2trYmI4SEVzbTllNExPT3VVdDd2ZjNYQzFuQmxlcG5JbjlRSWNzXzBTbW5zbzh4QTU3eXdVb05NS1d6WWZvZDNWONIBdEFVX3lxTFBWZWxCVGk1YTdVeEp5Yk1wNmNnNXpEcVBHZnRRZDc1QUk1WkxTXzJxWkRLajNXc0xDQjRGZ1RsVG9fck84ZzJ2d3ljUHNZVnRqVF9lQmhBUlBoTkxaQTdnUXllclRpWGRjbDBIX19FM0tZeVJ2?oc=5)
-
----
-
-### [Krebs wurde in einem Muttermal in einer empfindlichen Körperregion entdeckt; die neunmonatige Behandlung kostete 700 Millionen VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
-
-2026-12-16 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmNkOTJrdnc5T1lNR1hYOVpxNGlBMl9ZUS1DTVdqanh6Z0F4OFJpM2ttVFAtU2kxZ0ZIbmU3YmpMSVhIZkxoaERqdmlHYVJ1RGlVUVUxZXZfZVphTkZ0MWc3RTUyRnlLWlMtYWVkbHU4TmpBcTZjeFZkVFBheFF0TkJpVlZYdkZqbkpQbHlRNDBvV01hR0N5cnlubzRwMTVFQmNkMTQybFo?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vandetanibum. 10 vorhergesagte Indikationen."
 permalink: /news/vandetanibum/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Vandetanibum
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vandetanibum mit d
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFRNWlfdjJUVEszamEzZWpVUzVYaXlWQXBtd1BJZE5oS0stSGxKM2sxdWprZ3lNZWRzd0ZLdGVfeDZua0Z5RVJ4VmlCWW55bU5MVHVVa0lhZmRSbE4tN1RSbmpSZHFKc1M5Q3g1b3JBdU1BVHNyLXZ4R3RaQUdVNHlzUGhVbE1scE1paTY4cVpiOERYUm5nRHpjVzdVWlRG?oc=5)
+
+---
+
+### [Nach Krebs-Diagnose: Johann Lafer kaufte Perücke für 3.500 Euro – warum er sie nie öffentlich trug](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMk53S2t6ZXJmS1NoUTExY3pGNnBMX2RJMkJUclMwNlBWWXNLenFEWlI4RC1lUW9oWTZnVThSZ0RlUHpfQ0V0S0UyUl9RZmN1Tld2Z09hbFdkeEZNUzUtTWxfVTctOGZIclhOWjNqdEphUW9TMGVScWFVQ0JTRHNNdl93N3pRamJNQ3ZldmZzNEZJTmRmX19fdkdYbXJQNTZQSTVJUTdlNUp6d0N0cktoQnlOQm56WG1RdnB0VnJGN1JOR1E0YlZ4bHktUEhlalVFdEo4elNTQkFYZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMk53S2t6ZXJmS1NoUTExY3pGNnBMX2RJMkJUclMwNlBWWXNLenFEWlI4RC1lUW9oWTZnVThSZ0RlUHpfQ0V0S0UyUl9RZmN1Tld2Z09hbFdkeEZNUzUtTWxfVTctOGZIclhOWjNqdEphUW9TMGVScWFVQ0JTRHNNdl93N3pRamJNQ3ZldmZzNEZJTmRmX19fdkdYbXJQNTZQSTVJUTdlNUp6d0N0cktoQnlOQm56WG1RdnB0VnJGN1JOR1E0YlZ4bHktUEhlalVFdEo4elNTQkFYZw?oc=5)
 
 ---
 
@@ -121,6 +131,16 @@ Quelle: [Der Aktionär](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeVJ
 <span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWk1CblhUWFZEeHZ4Zk52QnBMY0pHVGROb2x3ZTcxV1cxaDM2QXkzdW9NOEwxTzU3QnEtMnBoQ2dUYm1DeFI1NnVEV0RXaXJNZy1UTDdnc3k5X1FYcTRhemFQNVRSbGw5SlFTVk1JUW1lSm1oNG5iMDl6Tm5fd01CM2NvR3hVRWlRUFpLNjZNa1FnZ2pENzNDNFJXZXVSX0ZEdXhmMHhCV0gzTkp1MWJoSmU5dm1PRkZFcEhQSg?oc=5)
+
+---
+
+### [Starkes Schwitzen in der Nacht: Wann kann es ein Warnzeichen für Krebs sein? - Gazeta Express](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmRNdUFNZ2pHS2NUSWs5aFZBN0lTOUlSTmZzTHBuUURoNWlnbmFlZ0lMWWpOMkNWUmFBNXdPZ0t1Rjdhem15eWNWZDJiVW1aQUd4U0dNLWd2dDZKR2lUbnYwVGVCckY2bGJUR1BWekVGODJ3OGN5RGcwVzVVTWQtU3NfSVh1SXN5bFZna0Q2eFptcVg3ZHVhVHZqeXQ1RWJPRlRCTGlZNUh3dGlqV1pPUllEQXBfRkFKZjVTTGVPYkk0SlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
+
+Quelle: [Gazeta Express](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmRNdUFNZ2pHS2NUSWs5aFZBN0lTOUlSTmZzTHBuUURoNWlnbmFlZ0lMWWpOMkNWUmFBNXdPZ0t1Rjdhem15eWNWZDJiVW1aQUd4U0dNLWd2dDZKR2lUbnYwVGVCckY2bGJUR1BWekVGODJ3OGN5RGcwVzVVTWQtU3NfSVh1SXN5bFZna0Q2eFptcVg3ZHVhVHZqeXQ1RWJPRlRCTGlZNUh3dGlqV1pPUllEQXBfRkFKZjVTTGVPYkk0SlE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Quelle: [HNA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95d
 <span class="news-basis">Bezug: “Nierenkrebs” → vorhergesagte Indikation „renal carcinoma“ (L5)</span>
 
 Quelle: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGtHbXpSUXpIbDd0UXh0OGdubVVCdWhBVEUtRWFheEQ0N3Y4bWZCYVd3MWRiZ25RTTI0Z1U5TlZKSnhvRmFaYVJoQnc1aHlKWkl2YUZfXzl6eFBDUFREMFNrRVc2MVJDMzJ5cEg3cmZwSDRoeGVIMXdHeUR4aWRvQXl2RUNsWlJxRmdOSzU0UkVRc2FnMkNmQk9CU0tvVmJTR2l5X0Y2dVNCa3ZVUEhWVWNhOTVZWkN5bVI3NzMzTWtHMkFDdGc?oc=5)
-
----
-
-### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Ewing-Sarkom</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
-
----
-
-### [Pilomyxoides Astrozytom! Bitte hilf meiner Tochter! - Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybVhwR1lLX0d4QzhfNEdHMXFkUUhKU3paX0Y5NkFXMThjVVYxOUQ2RVFaT2VwbnZDeDlDR254Uy1FLTBYeEtjMUFMa1lwRzEwN0NDbGVrdzJwTkgzYjBrM2tZYlJrakhDU1ZwcXpjejM?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Astrozytom</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Nierenzellkarzinom (renal cell carcinoma (disease))“ (L3)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybVhwR1lLX0d4QzhfNEdHMXFkUUhKU3paX0Y5NkFXMThjVVYxOUQ2RVFaT2VwbnZDeDlDR254Uy1FLTBYeEtjMUFMa1lwRzEwN0NDbGVrdzJwTkgzYjBrM2tZYlJrakhDU1ZwcXpjejM?oc=5)
 
 ---
 

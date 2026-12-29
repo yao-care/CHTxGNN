@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Amlodipinum. 9 vorhergesagte Indikationen."
 permalink: /news/amlodipinum/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-29
 ---
 
 # Nachrichten zu Amlodipinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Amlodipinum?">
-<strong>Amlodipinum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Amlodipinum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Amlodipinum mit de
 <p><a href="{{ '/drugs/amlodipinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (7)
+
+### [Seminarist erleidet Hirnblutung Tage nach Audienz bei Papst Leo XIV.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWtRaVBJRWVfeGZRZ1RGTWdSWGtvYklBWTJMUU96RjVhNW8xWjlwaC1HNG5KRXE3Rl9qX0s3Z3RVUlM5ZzBtY0VkRUU4ZmVuVWhsYy12Y2FBdDZRbV9BcFlnZmo5bEhHUXhZNGhyQ1hJenNPaTVUMzkyeXpOeWhDYzVhdUxacXR4azJLV2dFTQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Periskopi](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWtRaVBJRWVfeGZRZ1RGTWdSWGtvYklBWTJMUU96RjVhNW8xWjlwaC1HNG5KRXE3Rl9qX0s3Z3RVUlM5ZzBtY0VkRUU4ZmVuVWhsYy12Y2FBdDZRbV9BcFlnZmo5bEhHUXhZNGhyQ1hJenNPaTVUMzkyeXpOeWhDYzVhdUxacXR4azJLV2dFTQ?oc=5)
+
+---
+
+### [Ein Polizist aus der Polizeistation spendet Blutplättchen, um einen Patienten mit Hirnblutung in kritischem Zustand zu retten.](https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0RwUWNyREo1S0F4eXVyTEVKdzhhWlh4a1Rkc1owdGNqMnFiVDJzajZpN2hZeHp4aWxTa3NhY3Y2TkI0ZUVfYk5ucXhpTlVLUDVwQ1JFajdiZjl3Y3MwQlczYklpTmhyM3BIckhhdVhRMUlQX0pNRlFmNUZwRHA5bjlldkwxclNxSHlXSjBlampTWVBOSTFuNUFkaUIxMlphb1JlWFVjVEtqdTlh?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Hirnblutung</span>
+
+<span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0RwUWNyREo1S0F4eXVyTEVKdzhhWlh4a1Rkc1owdGNqMnFiVDJzajZpN2hZeHp4aWxTa3NhY3Y2TkI0ZUVfYk5ucXhpTlVLUDVwQ1JFajdiZjl3Y3MwQlczYklpTmhyM3BIckhhdVhRMUlQX0pNRlFmNUZwRHA5bjlldkwxclNxSHlXSjBlampTWVBOSTFuNUFkaUIxMlphb1JlWFVjVEtqdTlh?oc=5)
+
+---
 
 ### [Hirnblutung, Koma – Ski-Star hat über Rückkehr auf Sturz-Piste entschieden](https://news.google.com/rss/articles/CBMikwFBVV95cUxONDlvNlZidXl6dm9Ic21xbzkwVlhIenNiS0EwQ3htVjJwQWNBdXppOG8wNlBWeVNkNHVoUUhrMERNNkhoWFltTWJMdGFBZDdZUHNMUW1qNjBpLUJrdUd1Qm9oQUlzUmJFTnFjSVlsWUlTaTZsa0hEdHYtOFlEOTVFc0lINnJCcFBfUm5zS0VMdGd0eU0?oc=5)
 
