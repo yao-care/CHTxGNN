@@ -35,6 +35,46 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Panobinostatum mit
 
 ## Verwandte Nachrichten (50)
 
+### [Injektion in einen einzigen Tumor vernichtet Krebs überall - Forschung und Wissen](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZnYxbUlKNS1kblNlejgzNlFPTkxwWFoyQWN1OFZkbUJmc3Z6c212Nlgtbmh0RnJWYzFDX2VfX1lucFA1R2JiZ2dZMjd1ZFFXb1F2eHpZQWhvT1pibjJXbG9zY0NVMUNkRkJrdS1pclAzRjNSTDV3cFlpQ042Q0JPaTViQjlUTHV2eElweFdTM1dINEhvdGoxdFY5MU1QVHI0ZEtPY0lmWmpVcXRhTFdCSXEzTTFBWWZva19NQzZHYWFPZUk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
+
+Quelle: [Forschung und Wissen](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZnYxbUlKNS1kblNlejgzNlFPTkxwWFoyQWN1OFZkbUJmc3Z6c212Nlgtbmh0RnJWYzFDX2VfX1lucFA1R2JiZ2dZMjd1ZFFXb1F2eHpZQWhvT1pibjJXbG9zY0NVMUNkRkJrdS1pclAzRjNSTDV3cFlpQ042Q0JPaTViQjlUTHV2eElweFdTM1dINEhvdGoxdFY5MU1QVHI0ZEtPY0lmWmpVcXRhTFdCSXEzTTFBWWZva19NQzZHYWFPZUk?oc=5)
+
+---
+
+### [Furioses Comeback nach Krebs-Schock: Schandmaul zurück in den Charts - und wieder auf Tour](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSk1JZDB1cjdkQlVkVHl4ZlZHYktVMnp1NlByS0h1YlZsTVhKVWJzdUszZVMyNWgzYUN6blRjMjJrZ25OZllfejg1TzRRU3BHcnpZaURIQUxvWUc0cGtKenlqUXVfVEp2endxUU1malFIZk5HaDNkNnd0S3ZNY2Q3WmVPZkRnV25yQTBNclRlZWVJMjdLVjZ5S0dqWEtPZjBQMnV5SzF2VWRoTmRYR3VRUENOcG1HZVdaRHRmdVJDNmFzRjFORmR5Z2RiMExyU1pTb0RBNHdBMC1kUzFjbkpwa2hCV3NTZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
+
+Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSk1JZDB1cjdkQlVkVHl4ZlZHYktVMnp1NlByS0h1YlZsTVhKVWJzdUszZVMyNWgzYUN6blRjMjJrZ25OZllfejg1TzRRU3BHcnpZaURIQUxvWUc0cGtKenlqUXVfVEp2endxUU1malFIZk5HaDNkNnd0S3ZNY2Q3WmVPZkRnV25yQTBNclRlZWVJMjdLVjZ5S0dqWEtPZjBQMnV5SzF2VWRoTmRYR3VRUENOcG1HZVdaRHRmdVJDNmFzRjFORmR5Z2RiMExyU1pTb0RBNHdBMC1kUzFjbkpwa2hCV3NTZw?oc=5)
+
+---
+
+### [Insolvenz und Tumor-OP: Patricia Blanco hatte "schlimmstes Jahr meines Lebens" - t-online](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUHRteGRuS25BblQ3OU5pTG84M1phcndKQ0g5cTBzRHo1d3FZQU05R2d1UGNtTk9ORUVUTTRMWFVvU2Vndm56ZkE3UDFFX2FfSEpRaUFKbnZtRktiZHpSTm1iV0thX0x2VTJ4alpld3ROdjZXbkJvdnBOLTFva0ZQVWlobWZwN1AzY2EyT1VEUUVoeWlTbFRiNWlVbEwtTWlYd1FFczNHMFdmRE04eW5kdXotUERiYUxxSmhKQW15YUpoNTg3UmZSMThRRVJXQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
+
+Quelle: [t-online – Hamburg](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUHRteGRuS25BblQ3OU5pTG84M1phcndKQ0g5cTBzRHo1d3FZQU05R2d1UGNtTk9ORUVUTTRMWFVvU2Vndm56ZkE3UDFFX2FfSEpRaUFKbnZtRktiZHpSTm1iV0thX0x2VTJ4alpld3ROdjZXbkJvdnBOLTFva0ZQVWlobWZwN1AzY2EyT1VEUUVoeWlTbFRiNWlVbEwtTWlYd1FFczNHMFdmRE04eW5kdXotUERiYUxxSmhKQW15YUpoNTg3UmZSMThRRVJXQQ?oc=5)
+
+---
+
+### [An einem vier Tage alten Säugling mit einem massiven Tumor, der mehr als die Hälfte seines Körpergewichts wog, wurde eine bemerkenswerte Operation durchgeführt.](https://news.google.com/rss/articles/CBMixAFBVV95cUxQdHU1M0I2WnlGeVA0MXpmVE1iNkhFTEQzSzUzMlNiTDZrUjdXNzJDZGdZLW45cndJZ2tCakxqQ3RJeGIzd3VaSm1HcU1IT3J6b0wzd2FWRUxEM3BSUlN3SDVtb0E0c2kxZVlVbTFSQjBfaG85VDZ5VmhISlJ0aThsRnVKLXk0alV2VURzMW1kNnAwbElqS183amU2TERMdlVTZmpwdnZkTUVzYXVaT1BpSWpSUHZEZkxWQm4wNTdCSVdWT3Ix?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Tumor</span>
+
+<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxQdHU1M0I2WnlGeVA0MXpmVE1iNkhFTEQzSzUzMlNiTDZrUjdXNzJDZGdZLW45cndJZ2tCakxqQ3RJeGIzd3VaSm1HcU1IT3J6b0wzd2FWRUxEM3BSUlN3SDVtb0E0c2kxZVlVbTFSQjBfaG85VDZ5VmhISlJ0aThsRnVKLXk0alV2VURzMW1kNnAwbElqS183amU2TERMdlVTZmpwdnZkTUVzYXVaT1BpSWpSUHZEZkxWQm4wNTdCSVdWT3Ix?oc=5)
+
+---
+
 ### [Ein kleines Mädchen, das einen Rucksack trägt, der größer ist als sie selbst, befindet sich im Innenhof des K-Krankenhauses, wo sie gegen Krebs behandelt wird.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFRNWlfdjJUVEszamEzZWpVUzVYaXlWQXBtd1BJZE5oS0stSGxKM2sxdWprZ3lNZWRzd0ZLdGVfeDZua0Z5RVJ4VmlCWW55bU5MVHVVa0lhZmRSbE4tN1RSbmpSZHFKc1M5Q3g1b3JBdU1BVHNyLXZ4R3RaQUdVNHlzUGhVbE1scE1paTY4cVpiOERYUm5nRHpjVzdVWlRG?oc=5)
 
 2026-12-28 <span class="news-indication-tag">Krebs</span>
@@ -492,46 +532,6 @@ Quelle: [RTL.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTjU4cV9LLU
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
 
 Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
-
----
-
-### [Der Leiter der Onkologie im Bach-Mai-Krankenhaus erläutert die Personengruppen, die ein Leberkrebs-Screening benötigen.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Onkologie</span>
-
-<span class="news-basis">Bezug: “Onkologie” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTQwZkNhWDJTeFltM0pGMnBoWGdzdjBTbWVJX2pvcjZrcjRidUpMbTJaS3psZXJuWTk1M2dZNmJBTXY0TlNPOXdsQ3h0SkQ4ekkzeUxEUFJmLThwWlNjdTZnZDJWVUFNYm45NWpMVjN6aVBJZmU2R0JhTXcwT0Jhb21RUm1lVkZBemZTYkhvd1A2TDljVWRkX3RPOUxkUVozM3puRm1PcktudUU?oc=5)
-
----
-
-### [Unheilbar an Krebs erkrankt: Wie sich Patrice Aminati ihren Abschied vorstellt – „Es ist an der Zeit“](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
-
-Quelle: [HNA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVVkU1FTVG95dTNvTzAzYzFaS3lfUS1SanZ1a294SE84cDJPNXYyS2UxRXRWUlRrbDk4R3g1TjQteHQ0cjhLM2dQbUZxZ3lFZVlaNkZ6dDV0d0dXNE1ZdzBGWjBpY0xRVXFvZU1jdjhyMnBnLW90OHFEZnlzdGk0eXJTVkkzUW9Yd09GNjFTUEpnc0hEVUt0NmxTVkVMRGJhdU1pNVRZYjFMeGxLZWIzN2RmQ1N1aEVla2NBdm14dTdRVXVLdjNac0VJckthYnQt?oc=5)
-
----
-
-### [Ewing-Sarkom! Die 8 Monate alte Marysia kämpft um ihre Gesundheit! - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Ewing-Sarkom</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR0JkczdxVXpMdDBUdV9oWkp3d2NHOUtaaDhBM3VWSXNIblB3OHdOLTRSdlpKUjZuYjNOU2N6SlRQUTRyeGdzc3lHTlg0elNkQ2ZoeHdINXc4Y0FpQkZmUDFvVXRoZ1k?oc=5)
-
----
-
-### [Pilomyxoides Astrozytom! Bitte hilf meiner Tochter! - Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybVhwR1lLX0d4QzhfNEdHMXFkUUhKU3paX0Y5NkFXMThjVVYxOUQ2RVFaT2VwbnZDeDlDR254Uy1FLTBYeEtjMUFMa1lwRzEwN0NDbGVrdzJwTkgzYjBrM2tZYlJrakhDU1ZwcXpjejM?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">Astrozytom</span>
-
-<span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Myeloische Leukämie (myeloid leukemia)“ (L2)</span>
-
-Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybVhwR1lLX0d4QzhfNEdHMXFkUUhKU3paX0Y5NkFXMThjVVYxOUQ2RVFaT2VwbnZDeDlDR254Uy1FLTBYeEtjMUFMa1lwRzEwN0NDbGVrdzJwTkgzYjBrM2tZYlJrakhDU1ZwcXpjejM?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Modafinilum. 1 vorhergesagte Indikationen."
 permalink: /news/modafinilum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Modafinilum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Modafinilum?">
-<strong>Modafinilum</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Modafinilum</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Modafinilum mit de
 <p><a href="{{ '/drugs/modafinilum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (16)
+## Verwandte Nachrichten (15)
 
 ### [Montelukast bei Kleinkindern mit Schlafstörungen verbunden](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5)
 
@@ -182,16 +182,6 @@ Quelle: [БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxT
 <span class="news-basis">Bezug: “insomnia” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
 
 Quelle: [ByteFM](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ21sT3JuYmZXQnBkS0xNYkdFT2NSb19CSTZ1QkZUZnAyU2t2ZVZiSGtTZktvRC0tQnpOdUF3dDYtZU1ZRlF1M0ZnOWdrTXpXTURsdXFLWmZCYWloSWxibGtvaXIwcUpYeXg4dUZlWExXQllEZExKNTlBaVVQV2xVeS1B?oc=5)
-
----
-
-### [Narkolepsie: Übermüdet, überfordert und übersehen - DocCheck News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzRmalgzZ3M5bmtzclpaUVoyc0laS3RvZXljeDlCaW9nWW1nb2pZX0VoRWd0SUpVdEJaM21ab0R2RnNlUFBkd1hFU1hsRlMxbU1iMVkxMTdraHFiSDlCdFk1WjNvZTE4ajY0blVhakVFcURJblowend6ZGx2Z3Q1ZjlQczItdlc0bWZMMzIyS3J0ZU5XV2twV3FWaWVYaEE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Narkolepsie</span>
-
-<span class="news-basis">Bezug: “Narkolepsie” → ursprüngliche Indikation</span>
-
-Quelle: [DocCheck News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzRmalgzZ3M5bmtzclpaUVoyc0laS3RvZXljeDlCaW9nWW1nb2pZX0VoRWd0SUpVdEJaM21ab0R2RnNlUFBkd1hFU1hsRlMxbU1iMVkxMTdraHFiSDlCdFk1WjNvZTE4ajY0blVhakVFcURJblowend6ZGx2Z3Q1ZjlQczItdlc0bWZMMzIyS3J0ZU5XV2twV3FWaWVYaEE?oc=5)
 
 ---
 

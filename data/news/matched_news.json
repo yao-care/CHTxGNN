@@ -1,26 +1,252 @@
 {
-  "last_updated": "2026-12-30T09:55:42.997631+00:00",
-  "total_count": 636,
-  "matched_count": 559,
+  "last_updated": "2026-12-30T18:03:15.476022+00:00",
+  "total_count": 614,
+  "matched_count": 560,
   "news": [
     {
-      "id": "298e6a3c7b41",
-      "title": "Alzheimer vor 65: Hörprobleme treten schon lange vor der Diagnose häufiger auf",
-      "published": "2026-12-30T09:17:09+00:00",
-      "summary": "",
+      "id": "70a2df493db2",
+      "title": "Luzern behandelt Lungenkrebs erstmals mit Mikrowellenstrahlung - Luzerner Zeitung",
+      "published": "2026-12-30T16:00:00+00:00",
+      "summary": "Luzern behandelt Lungenkrebs erstmals mit Mikrowellenstrahlung&nbsp;&nbsp;Luzerner Zeitung",
       "sources": [
         {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5"
+          "name": "Luzerner Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMHlhNndoeWtMOGtOWVJuVTFCVzBmTmxSVzVtT2E2N1hiS2txLTB2MWZvN2NMYlhGZUUzcHJXM0V2RV9oZWlXdm5memlFcGpETjdiSTh2b3R1RU01WmRUbXF1WlJseG81Ym82Y0RTZl85MEJxdktkYTIwM3hOckNZMDRjYkRjYWdXdUx1REQ0ZGlnX21qVnRGc1JDd05BWE4xNEFkcjZGNnpha0ViWkh3R0M2T2hwOGM4WjBRZ0hzNE10VFFrSXVSamR6cktLQWpPR085bDVB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "087c6a31dd5b",
+      "title": "Injektion in einen einzigen Tumor vernichtet Krebs überall - Forschung und Wissen",
+      "published": "2026-12-30T15:31:47+00:00",
+      "summary": "Injektion in einen einzigen Tumor vernichtet Krebs überall&nbsp;&nbsp;Forschung und Wissen",
+      "sources": [
+        {
+          "name": "Forschung und Wissen",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZnYxbUlKNS1kblNlejgzNlFPTkxwWFoyQWN1OFZkbUJmc3Z6c212Nlgtbmh0RnJWYzFDX2VfX1lucFA1R2JiZ2dZMjd1ZFFXb1F2eHpZQWhvT1pibjJXbG9zY0NVMUNkRkJrdS1pclAzRjNSTDV3cFlpQ042Q0JPaTViQjlUTHV2eElweFdTM1dINEhvdGoxdFY5MU1QVHI0ZEtPY0lmWmpVcXRhTFdCSXEzTTFBWWZva19NQzZHYWFPZUk?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Alzheimer"
+          "name": "cancer",
+          "keyword": "Krebs"
         }
       ]
+    },
+    {
+      "id": "73313c050b5e",
+      "title": "Furioses Comeback nach Krebs-Schock: Schandmaul zurück in den Charts - und wieder auf Tour",
+      "published": "2026-12-30T14:38:00+00:00",
+      "summary": "Furioses Comeback nach Krebs-Schock: Schandmaul zurück in den Charts - und wieder auf Tour&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSk1JZDB1cjdkQlVkVHl4ZlZHYktVMnp1NlByS0h1YlZsTVhKVWJzdUszZVMyNWgzYUN6blRjMjJrZ25OZllfejg1TzRRU3BHcnpZaURIQUxvWUc0cGtKenlqUXVfVEp2endxUU1malFIZk5HaDNkNnd0S3ZNY2Q3WmVPZkRnV25yQTBNclRlZWVJMjdLVjZ5S0dqWEtPZjBQMnV5SzF2VWRoTmRYR3VRUENOcG1HZVdaRHRmdVJDNmFzRjFORmR5Z2RiMExyU1pTb0RBNHdBMC1kUzFjbkpwa2hCV3NTZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "00770db549d4",
+      "title": "Der USR-Abgeordnete Emanuel Ungureanu befürwortet die Aufnahme der Immuntherapie für Kinder mit Leukämie in die Liste der erstattungsfähigen Medikamente",
+      "published": "2026-12-30T14:07:59+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlktQkRBQ1ZzV3UyemtlYzhlRmNTWFRsTVBKajZDa3VmUGxleEZQYXoyTnRzOS1rLTJtMEllNnlRX3lzQXhFaUVwUF9kbElJenQtaGIzc3R2d3Q4V1BfakV0UlduOUxERkdIUzZFYUhtVUd2TEhxMktHeFR5bU1tY2NyaEVyRGlDX0llUkQ3QnZ3OERidThud04tTnRVS1ViVm9uRkdfd0hrTU93dE9felR3NDdGaWFDSDRjS1dPOXY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "baf0b0a05003",
+      "title": "Insolvenz und Tumor-OP: Patricia Blanco hatte \"schlimmstes Jahr meines Lebens\" - t-online",
+      "published": "2026-12-30T11:48:00+00:00",
+      "summary": "Insolvenz und Tumor-OP: Patricia Blanco hatte \"schlimmstes Jahr meines Lebens\"&nbsp;&nbsp;t-online – Hamburg",
+      "sources": [
+        {
+          "name": "t-online – Hamburg",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUHRteGRuS25BblQ3OU5pTG84M1phcndKQ0g5cTBzRHo1d3FZQU05R2d1UGNtTk9ORUVUTTRMWFVvU2Vndm56ZkE3UDFFX2FfSEpRaUFKbnZtRktiZHpSTm1iV0thX0x2VTJ4alpld3ROdjZXbkJvdnBOLTFva0ZQVWlobWZwN1AzY2EyT1VEUUVoeWlTbFRiNWlVbEwtTWlYd1FFczNHMFdmRE04eW5kdXotUERiYUxxSmhKQW15YUpoNTg3UmZSMThRRVJXQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Tumor"
+        }
+      ]
+    },
+    {
+      "id": "3a3942c326c4",
+      "title": "An einem vier Tage alten Säugling mit einem massiven Tumor, der mehr als die Hälfte seines Körpergewichts wog, wurde eine bemerkenswerte Operation durchgeführt.",
+      "published": "2026-12-30T11:47:22+00:00",
+      "summary": "An einem vier Tage alten Säugling mit einem massiven Tumor, der mehr als die Hälfte seines Körpergewichts wog, wurde eine bemerkenswerte Operation durchgeführt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdHU1M0I2WnlGeVA0MXpmVE1iNkhFTEQzSzUzMlNiTDZrUjdXNzJDZGdZLW45cndJZ2tCakxqQ3RJeGIzd3VaSm1HcU1IT3J6b0wzd2FWRUxEM3BSUlN3SDVtb0E0c2kxZVlVbTFSQjBfaG85VDZ5VmhISlJ0aThsRnVKLXk0alV2VURzMW1kNnAwbElqS183amU2TERMdlVTZmpwdnZkTUVzYXVaT1BpSWpSUHZEZkxWQm4wNTdCSVdWT3Ix?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Tumor"
+        }
+      ]
+    },
+    {
+      "id": "67aa71f11765",
+      "title": "Fieber senken oder lieber aushalten? Wann Medikamente sinnvoll sind",
+      "published": "2026-12-30T11:32:36+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWjZWZnZWdGc3ZlFJdjhhYWlQQlNPbUM1N1o2Ri15alZzT3psdjVSbUc0Z2lScGFuQ0t2UHZMRnFXWGxxRS1pcktITm1nWUhjUnpGbUttVlpUbGt1Vloza3ZpZ21PN1pOd3pXOF9rNDFQNVlBaENRLTNmN2JaSjI2YjFKM3pzMTZYajJ0dkk3YlhyNUZNbFN5elhLRkpLZGhLVzJDaA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "691f33b3638e",
+      "title": "Limburg: Neuer Linearbeschleuniger für die Krebsbehandlung",
+      "published": "2026-12-30T11:24:27+00:00",
+      "summary": "Limburg: Neuer Linearbeschleuniger für die Krebsbehandlung&nbsp;&nbsp;WW-Kurier",
+      "sources": [
+        {
+          "name": "WW-Kurier",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1oxb0hQRE1YUDBQVDd3dVpRSkF2c2gyajFKZ09lUHo5SWlqdlp2ZEw1V0ZvTHRrMDVsV1JWdklMM1RTQml2R2w2TUtDMDRZbFdEZnlGMEZoTHNoLWdMVnFjNDl2VGxXbzVLb3NCNTh3aVY4WXdERjNXR3dDTFZYdVRkZVB4aG1nYklid0Z4MGMwSXpUSXVjZHdkR1U4ZHpuLUJCSXBhYVhJdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "652ee9f27dba",
+      "title": "Schwangerschaft: Was zusätzliche Vitamine und Mineralstoffe bringen",
+      "published": "2026-12-30T10:49:05+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ3BOdGh6U2RLYXJuY2V4UzJMa0J1bkZNc2tmM2tIb2h4aVA3TTFkNzAtZy1PazFKWU5rMThkVlZSa0lIWGs1bW1vZFdBamJnc1k5ZHFwblRYQXNUUHA4STM5clk0UXN2OXNsRHNZbEFrY3M3RFRzSFJ0X0ktYmZMbnZON1YxNEpYazEwWThqLXI3YTJMTDRnZzN2M240RnFQeTE1ZGpn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ed6eebce87d1",
+      "title": "Medizinisches Cannabis könnte Opioide bei chronischen Schmerzen fast ersetzen",
+      "published": "2026-12-30T10:26:39+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aktien.news",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNckVEMkVxbEJSR3RuSWVZWXhVZk9pU2wySXJGVmQ1d3ExaGgzTDEtcm1FTkwyeUVEZk5QSFRteTV0cnNDRlk5c3U4Nng3aXNGR05OSXBPMzJNa1ZCb2d0Y1RncVhDd2xSZWZWaFdKX2tOY3VlU0RDaTExY3RqMkdBVkpjcGpfMHRiOGRmR1VwaVRJLWZLTlJLUVJiR3RZc2VrRkQ4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "53579c4b73ee",
+      "title": "Apotheken 2027: Was sich ab Januar für Kunden ändert - Berliner Zeitung",
+      "published": "2026-12-30T10:16:29+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Berliner Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVVqS3h3a2pfOTJEdW9oMERjU1paYWExTGVvSFZDOEZzNUtrUjUtcEhSMEU5VnR1bTgzYUt4LUxSSUh0bzdtUXg3U0tTbWNLTEVxLXB5ZXZTRHZSanZSV21kSFBTSmE5Y2NkZjNmOVVvVlNOdmdqajNYT0hYaEF3Q1FWcmNRZndKc2hmRlFabXBSTWhDejFnR1hmZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7fa81b61e291",
+      "title": "Statine im Alter absetzen: Wie sicher ist das?",
+      "published": "2026-12-30T10:05:01+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUljakVUTlJCelVIdlVuRmRYdkdITnFxa0gzNndrczVlbGo0amdheTBfNVdra3pSQWtqak1mdWk5bjdESW9qWWcyeW5kNWNHTFZodjNKLWNwbUJCTnN1eTI5alN0UGctWF83eERRZ1pzN1hWNzdfb1lITGQtdzZOMERHMXZSR1E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f480eabb1001",
+      "title": "Zwischen Diagnose und Dankbarkeit – wie Ema Mayer aus Weiler ins neue Jahr geht - Gmünder Tagespost",
+      "published": "2026-12-30T10:00:00+00:00",
+      "summary": "Zwischen Diagnose und Dankbarkeit – wie Ema Mayer aus Weiler ins neue Jahr geht&nbsp;&nbsp;Gmünder Tagespost",
+      "sources": [
+        {
+          "name": "Gmünder Tagespost",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSWRna0Z1QmNNSDcxeHpOZ1dLUC1Ua2k0WGd5ZEExSlFMWS00bW9Qc1pQLTM3TmlBNExaOGxvVWxwZ3hiQzFGaGZ0anVNQTltWDNkWF9SUXZuNDVJcXpOQUwwRTBmSFlEckRrSklEQ21xT2JmbnMtcTRYdDVJX3ZUWFBtY1BmaDd6dXVIUno2X0phTWhVLUlJa0d5V0FTeHlqa2JTbmNOblRNbFFuaXhfUm9jUm9JLW5KOGRFVXJJQXR6SExxd3RiVHBaNXh1UE1QTW9MdlhB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a6f16028a6ab",
+      "title": "Erfolgreiche Operation zur Entfernung eines 2,5 kg schweren Eierstocktumors bei einer schwangeren Frau.",
+      "published": "2026-12-30T09:59:41+00:00",
+      "summary": "Erfolgreiche Operation zur Entfernung eines 2,5 kg schweren Eierstocktumors bei einer schwangeren Frau.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeHl5ODA4X3UxTmpJMTdNTWhnV0ZxZEw1U3ZzbXhyRzR3bmNsdGh5a1BrN3hBZW1yX291OFkySXJ1MFl1VGZaQUU0c2g4dm5tM0FCelZ6MTZHWHI1Z25wY2pnNU5BRW5LbTN0eENtamhaU2YzLWFUSHdEZnJRWmdsWUFFOFlnT3FrcGV1N0NyWm5YT2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e21e538ea757",
+      "title": "Chirurgische Entfernung eines 2,5 kg schweren Ovarialteratoms bei einer in der 14. Schwangerschaftswoche befindlichen Frau.",
+      "published": "2026-12-30T09:57:53+00:00",
+      "summary": "Chirurgische Entfernung eines 2,5 kg schweren Ovarialteratoms bei einer in der 14. Schwangerschaftswoche befindlichen Frau.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0luNlczOUlFQUhnOS0xeUNwNFU1anFQai16eml5ZnpSSnJabFZnZTBkU1k5UExDUVhUSjAxaGpvYVV2cXdCazhLVkV3QlpHZmZnMkRrMWxLUmVnN3ljSGN4Z0ZudWFzdGxnekhQeWN4VHhnQWFXeTRqNXk2cS0wRThwaEZub2VZRE5N?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "55e520292e3d",
+      "title": "28.23.5.1 ProGRP bei Gesunden und bei benignen Erkrankungen",
+      "published": "2026-12-30T08:54:20+00:00",
+      "summary": "28.23.5.1 ProGRP bei Gesunden und bei benignen Erkrankungen&nbsp;&nbsp;MedLabPortal",
+      "sources": [
+        {
+          "name": "MedLabPortal",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLT1VjWXhoVjNNZ3NjemU5WG0tbXFEX1llbGgzRlRMNXp5QkdaS2drUGlpMEZsZXZPWl93X0ZlNnhkdnFySEtZWVZLRlB6ZUdFTUF4TFR6dmdZaUVESWFIX0NSYXQwUGFPYkJyS0FB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9342d9efb302",
+      "title": "Abnehmpillen könnten den Alterungsprozess verlangsamen.",
+      "published": "2026-12-30T08:42:19+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tVndtVGNuMlJBZ2FUQjk0S3pvT2ZjSXlhODJubjhjcnBFUkkxaEc3WVRQeXRKb3JNMnF1Vy1WOGxUeGJnWDY3bkxxc1hJalRYSWkzZ0EzWGhHZU1mYnVZUW5IREE5LU5sOWFvWnBPVnVnZ1Nmay1jZ2JVMU1CMVU?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "8148295928b5",
@@ -49,27 +275,40 @@
       "matched_keywords": []
     },
     {
-      "id": "c87ce6c11881",
-      "title": "Nach dem Tod ihres Mannes: Katrin Nickel will nicht zerbrechen - Badische Neueste Nachrichten",
-      "published": "2026-12-30T04:55:00+00:00",
-      "summary": "Nach dem Tod ihres Mannes: Katrin Nickel will nicht zerbrechen&nbsp;&nbsp;Badische Neueste Nachrichten",
+      "id": "974c7f362553",
+      "title": "Buch zu Mainz unter Napoleon: schön-schaurige Stadtgeschichte",
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "Buch zu Mainz unter Napoleon: schön-schaurige Stadtgeschichte&nbsp;&nbsp;FAZ",
       "sources": [
         {
-          "name": "Badische Neueste Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPck1reEFYN3JDNWxlcFozeVZveWs5Z2haMmR5c0JvY2pGTnZmVWt5dE5SNVE3ZmtmM2dsb3BaRkZndlhjRDNtakRUbFZyZlU5M19HYXNpbGhiT2xxOERIVDVyU2NDZ2FUWjJNbUo3d2NNaFhPX21CeURJeFhhVjJHQnhDOWxFd292WEhNXzZjNEhXaXdaUWIza3lldw?oc=5"
+          "name": "FAZ",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUE0UmMyeGpnazl0N2g5am5peTE0MXFIS191c0RTSEY2UUphcUV1U1RRRjBxZjdkNDdUekV5aXo3TFV2aFVtN3FCeDc1MmJ4dXVjZEhXS3V4QkZhb3BGSEgtNF8yNFZrcHRsUlVUS0RaaFhqSzNOV0xCS3EtU2ltSzdVajZiQ0lVSEM3MmcxS0hpTzB2LXhRVVdScFdyLU40QnA4TVQ4VVRaYlMwV3pDLXRSb0FUQ2l2TWdaTklBUmJ2UTJVMjBmbWVjN25KbkZfUmlaSA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "624c3e6d5d45",
-      "title": "Ärzte des People's Hospital 115 warnen davor, dass Stress das Herz stillschweigend \"zerstört\".",
-      "published": "2026-12-30T03:50:51+00:00",
-      "summary": "Ärzte des People's Hospital 115 warnen davor, dass Stress das Herz stillschweigend \"zerstört\".&nbsp;&nbsp;Vietnam.vn",
+      "id": "ca1a20f3e54a",
+      "title": "Highlights 2026: Longevity – Vitamin D könnte Krebssterblichkeit senken",
+      "published": "2026-12-30T04:19:19+00:00",
+      "summary": "Highlights 2026: Longevity – Vitamin D könnte Krebssterblichkeit senken&nbsp;&nbsp;MedLabPortal",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM0V4WXFNRGp0cDR3elg4ZkEzbUtxUW8wVnc3WlBWN3JQVHZaYWxYRVJfVG1pamM0dGRLR2pvZ1N5QmpQOU9VbldmbXBhVENfNVllc3RmeVRtQXNZeUtySk9ESmhUZ1c3LXZEbEU2dW5GRFRMYkJmaTBiTVlPYmItYVdjeWMxOWlxS3FQSVZHRWc5bHNERl8wOUdyamJMX2hJX0E?oc=5"
+          "name": "MedLabPortal",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPblF4cGpGanhoVWdEa0ExM0V6eUt6NkJnUWZkODREaWREMFlZOHZ4Z3V6OHVuOTNKaE5TR0JDRWplYWdwOHFmZHQxVU84N1ZNYVZqazVCd0g3UkM1bTBjUkZYaU9aeFMwaVBUVVpaVkpKUTFCbUMwM2RUOEtPTHhoVXpHMzRtQjJWVFpvRGJpSmFmdzE4SmQ4QTRn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ef7f14cc693d",
+      "title": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann",
+      "published": "2026-12-30T00:59:10+00:00",
+      "summary": "Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann&nbsp;&nbsp;DerWesten",
+      "sources": [
+        {
+          "name": "DerWesten",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGE4aFkyVTlrRms3aTRTQlFtc2E5b3JkMXVncFZRNms5eFlJTFhTdGI1NXFKaHVjLUl4dE8ycG9nZVpqaHItM0VCN0pSOThWTzNkMXg4LWVBeHYxa1dBQ3pfYmNXQmVqb04waGJ2S18zbjRuRGswb0hSeVFFYlJIa0pNQ0ZNN09ubFI0SVNwV3JhV09iOVdR?oc=5"
         }
       ],
       "matched_keywords": []
@@ -88,14 +327,27 @@
       "matched_keywords": []
     },
     {
-      "id": "67aa71f11765",
-      "title": "Fieber senken oder lieber aushalten? Wann Medikamente sinnvoll sind",
-      "published": "2026-12-29T23:06:41+00:00",
-      "summary": "",
+      "id": "9ef5bd5a2d8b",
+      "title": "Supplementation von Vitamin D bei Krebspatienten - Deutsche Apotheker Zeitung, DAZ",
+      "published": "2026-12-30T00:00:00+00:00",
+      "summary": "Supplementation von Vitamin D bei Krebspatienten&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
       "sources": [
         {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWjZWZnZWdGc3ZlFJdjhhYWlQQlNPbUM1N1o2Ri15alZzT3psdjVSbUc0Z2lScGFuQ0t2UHZMRnFXWGxxRS1pcktITm1nWUhjUnpGbUttVlpUbGt1Vloza3ZpZ21PN1pOd3pXOF9rNDFQNVlBaENRLTNmN2JaSjI2YjFKM3pzMTZYajJ0dkk3YlhyNUZNbFN5elhLRkpLZGhLVzJDaA?oc=5"
+          "name": "Deutsche Apotheker Zeitung, DAZ",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb1BKbjQ0emU3UG1MeXN3MHVYbnFXRV9xOFVEQW9PV3VyWi1jVWJzWGRTZF9vWUlFUk5nbjB1MlJQc0RNQnJ1b0t3WkZkY0ctVkJja2cxWmlaR2t5aTlaQTdvOWM5VllxcXN0Z3gxZUo4UWdtMUg1N211azRRejBmN25pLVpNTmpzcmVZZmIySlQ1YldIdGFHT1M0djJIMFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5d4597f00836",
+      "title": "Müdigkeit trotz Schlaf: Vitamin-D-, B12- oder Eisenmangel als mögliche Ursache - AD HOC NEWS",
+      "published": "2026-12-29T23:06:45+00:00",
+      "summary": "Müdigkeit trotz Schlaf: Vitamin-D-, B12- oder Eisenmangel als mögliche Ursache&nbsp;&nbsp;AD HOC NEWS",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOXBWcDBUUGNBR2lndGpnU3FOYjJQVUQ2aXdqcUVxWXBaV2lWMDM2eU5ZZlpPYmtITkpxSmxqYTZfbHBIS0VMX0hFa3p6X0w1WTB1ZzVkS2FKM3E3dGpLcC0wbkJRLXhCc0JjY3lsek5RREZqZHc5ZTdxU1BWWDFlU0pCTy1VMVMzb2hSanNTT2tUbE5NZWQ4M1BfNkhJbm92c2ZiMHNrNUpJZ2h5bzg3WXEwZjN2MTBwdFlMcWw2cHVGazA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -114,6 +366,19 @@
       "matched_keywords": []
     },
     {
+      "id": "2ff4833bc618",
+      "title": "Vitamin D im Winter: Wer tatsächlich Tabletten braucht und wer darauf verzichten kann",
+      "published": "2026-12-29T17:23:00+00:00",
+      "summary": "Vitamin D im Winter: Wer tatsächlich Tabletten braucht und wer darauf verzichten kann&nbsp;&nbsp;Joyn",
+      "sources": [
+        {
+          "name": "Joyn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNktKMm1EcVdLT1FwcXd6eEo1ZmIzcURmUy15OEc0LVoxZV9IZmc1ZWplbm96QzU4YWtQQzRNMWtGM0czamM3WkZCRll6YVVULVdXa3Z3NVVxZnE4VXJ0MTIxUExSdG1sV2RZS0ZiRzhzX0xnWVRxTVhpczd4SzA5cEZWTThhNWZidXBuZy10VmNSS1k0T2NYQ2pkUnZ4ZDZDWUpmN2JUa2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "39733e2c52b0",
       "title": "Medikamente, Klinik, Pflege: Hier wird Gesundheit 2027 teurer - Freie Presse",
       "published": "2026-12-29T17:00:00+00:00",
@@ -127,19 +392,6 @@
       "matched_keywords": []
     },
     {
-      "id": "fa4a1030331e",
-      "title": "Herz und Kälte: Risiken in der kalten Jahreszeit - Il Mattino",
-      "published": "2026-12-29T16:25:30+00:00",
-      "summary": "Herz und Kälte: Risiken in der kalten Jahreszeit&nbsp;&nbsp;Il Mattino",
-      "sources": [
-        {
-          "name": "Il Mattino",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXRCb05CeXRJU0FyRENoZ1AxVDIxeTVIRnd6X2hCWGRPWUpjcGhQaFVPR2p5azBXYmJoM1lKdzRONHhCSTBhanlaX2NhRnBMd2RuVmk5eDdXbmN2aE9YUFVJMFNzZ1llODlmWmxiMmJObGdqX0xJRHlyN3pkTWl5TWVfUDZkeDVyVE12QUNvUDRvUdIBlwFBVV95cUxQT01LZC1sVTZTNXJJUFZrTkhyX1hRU1p5b1M5NDFabll0cjd6QWh2dDFSek9lVDRIc1NIMXFwNS1OSW9qQ0FacEE2cGZaY0tqTk5BOU5vS3NBaHd0QVBWdFh6RTVLNV9rcjdtUnBEbmgwRmZWWktzZ2dqUFBjcW9ZNEVoY29wTTZBUjZZeDFxTWkzeUZHSFNV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "1d1493194e61",
       "title": "Medikamente, Zahnersatz, Pflege: Was sich 2027 für Versicherte ändert",
       "published": "2026-12-29T15:44:50+00:00",
@@ -148,19 +400,6 @@
         {
           "name": "RND.de",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHdHTm51LUZpbUgxc1ZydjRwc1Z6Q2JUWTdTS201WnBLczVnSURZWHNfbmhSVkRkOURLZEpnR3pGbUVoWFlnSDQ5OWN4OEFQZ0NqSGd6STRrUDZTRWJad2tjb0lGUW5uUVo5czBSYWtjX3M5bUFWdFJJSWdITkNvNGlzdkROM3E1dVZxSEM0SVNsY2p1RnRpVWVqcmNLWWhVRmVSVFFZdWIxTjlkWDlVX0NRM2hBV0xaWm5IcjdqcGV3ZG9YZm5wYzln?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4e66754160a8",
-      "title": "Francesco Bagnaia hat das Gefühl, dass die Aprilia RS-GP die Schwierigkeiten von Ducati umkehrt - Motorcycle Sports",
-      "published": "2026-12-29T14:54:27+00:00",
-      "summary": "Francesco Bagnaia hat das Gefühl, dass die Aprilia RS-GP die Schwierigkeiten von Ducati umkehrt&nbsp;&nbsp;Motorcycle Sports",
-      "sources": [
-        {
-          "name": "Motorcycle Sports",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmxYY1lXT2VmUlhkeFBwbWd3LTdzQmRzRGw5NFVzZW5lY2JpLUxKMFhiODY5bERnQmdFQXBrWFQ0WmlNSTRrT05ja1dEVzhpYjU0bVdPVWl6OGZfX3ZRZ2NuR3VGQ2hPN09fQUlQMjJHYVF4bi1lZmR1RGJBSzZCOHRoVkRDNzJTdllrUHcwUHVaUE1CdHU5em5RekMwaUFDc3VvZVAzdHZzYjQ2WUhsX2ExNTUxQUhxcXF5SkJkalphWGQ4SVE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -192,32 +431,6 @@
       "matched_keywords": []
     },
     {
-      "id": "5ea30cbf3132",
-      "title": "„Meine Schwester starb einen langsamen Tod“: Künstliche Ernährung wurde eingestellt - Discover SWNS",
-      "published": "2026-12-29T13:59:45+00:00",
-      "summary": "„Meine Schwester starb einen langsamen Tod“: Künstliche Ernährung wurde eingestellt&nbsp;&nbsp;Discover SWNS",
-      "sources": [
-        {
-          "name": "Discover SWNS",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdl9EclY5bEYxdDBRZmZMMkVvb3dQQ2Y4R3p5S0d6anlMUkpyRFhIRFpmNFEwaEtHRVY4Ym9Bak1yd3NtUDktdjB3T0d5TnhVRjRBVW9CNG1TWTJrcE9PdWVnY2RjVTJ6dkxvUFp1SjUzUUx1d0k3SVIyOEtvOEFxYXB1NTNBSVRvRFFRVnNtT3ViOU9VVnQwcTZMdkNzYVQwaHpBcjFJWnd1S0IzaFJlekhoX3RWd0tCcGt6cg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8fd7057dfde7",
-      "title": "Teuer erkaufte Gesundheit: Wo Kassenpatienten ab Januar 2027 mehr zahlen",
-      "published": "2026-12-29T13:07:25+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Nordsee-Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQklOUHJoUV9LdHdtalpHZ0l0c2d6aVk0cU00X1lrVS1UYUV5dHctZW4yZ1VxY0YtZUE0b0JUYk02dDF1VGdFVktFQ19UcUhYUndTYlZvOVhhMTVGSkkzdFRFZFFJc3BpSGVHMGc0aFZ1cDBLTkIycHl0Nnd3NmRKcmVKZ3VENDlwTUFRZTVoTk9ndTJzbzM3Nmh5dmZTaG83cEtES3Q0YVVzZ0tpM0xaOWdPUG91dkd1clF2c0xjdWpwRTd2SzlpOWxlQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a8b5ffd8f6c4",
       "title": "Hilft Wassereis gegen Übelkeit nach einer Narkose?",
       "published": "2026-12-29T09:43:03+00:00",
@@ -231,72 +444,14 @@
       "matched_keywords": []
     },
     {
-      "id": "873a39a13892",
-      "title": "ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse",
-      "published": "2026-12-29T09:18:26+00:00",
-      "summary": "",
+      "id": "9099d800335f",
+      "title": "Vitamin D: Warum die Wintersonne nicht reicht – und Tabletten trotzdem oft unnötig sind",
+      "published": "2026-12-29T08:05:15+00:00",
+      "summary": "Vitamin D: Warum die Wintersonne nicht reicht – und Tabletten trotzdem oft unnötig sind&nbsp;&nbsp;Nordsee-Zeitung",
       "sources": [
         {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS"
-        }
-      ]
-    },
-    {
-      "id": "222d6e7db00f",
-      "title": "Mila (7) hat selbst einen schweren Herzfehler – und beschenkt zum zweiten Mal 300 kranke Kinder in der UMG - GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
-      "published": "2026-12-29T08:00:00+00:00",
-      "summary": "Mila (7) hat selbst einen schweren Herzfehler – und beschenkt zum zweiten Mal 300 kranke Kinder in der UMG&nbsp;&nbsp;GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
-      "sources": [
-        {
-          "name": "GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQzNTYXh5elNUYU1XbnlMa013eFRYamg5enVZWUlTbndrVDRuOU8za0xxUnIxRHltRHF4d1pHem1mZXQ5Vk1DdmFSZF8tOWpTZmVXWmdiUXdxU0Z2UTBURmhzODFHWEdiOW5DNVpfc1hGa3ZFY241Z0Y0c2ZQWGZKalhodWtWelB0U2YxcUlMLTVLb0lWZy05MVBjc2l6YXJrQWdKRzhfU3g1VXNFR09ybks1aHVpaC01UEFXS0RjN3JoX3EtNW05UnBfMlVOXzRmN0gwcW1HaG5TVkw1RkREQ0VUeEthY19tZEVjR0ZYRXBNcGhpbVVoOUhxV25lRGpWZGRmQTNqbw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9756cc59b411",
-      "title": "Judith Lefeber mit nur 45 Jahren verstorben. Angehörige und Wegbegleiter trauern um die DSDS-Teilnehmerin",
-      "published": "2026-12-29T07:31:07+00:00",
-      "summary": "Judith Lefeber mit nur 45 Jahren verstorben. Angehörige und Wegbegleiter trauern um die DSDS-Teilnehmerin&nbsp;&nbsp;BRIGITTE.de",
-      "sources": [
-        {
-          "name": "BRIGITTE.de",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcExla3B1QjZVTGtDZkQ3dWVkeVRJYkZPb2xYenNpT0ZjTlJIU0luZV9IT3NtLTZVSkVzUWJyVXZZblo5enFTMVB2Sm9NdU41Q0p0VkhZbGpNRmJnNFVGYnFxMFBHRUdCSGNxV3dFM0gxZkhiMGZnSXNZZ3BFZy1DZmxzR3JMTEhlYTVQcE9FYmQwZ1hRcGdkRlY3WS12SThFdkF2ZEdFRlpOSXhPamI3WjBkZWgtYkVyQkRoYjVn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "64c4de04e45f",
-      "title": "Stress bei jungen Menschen: Die Gefahren des Termindrucks.",
-      "published": "2026-12-29T07:31:04+00:00",
-      "summary": "Stress bei jungen Menschen: Die Gefahren des Termindrucks.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pNzItUU1fVDVGOUNIektWbF80OHZlOE8ybFFGMGNONmtaMG5QdTdPUnhfZWJfcFhpZGwySGhvcGhuNllmSlFFWkRiUjl4UUd5TnpXV2VIbE1YNVFocnUwYi10UDIxNWFzQ3RYRnBEVXBmR2h2SHZvRjFpN00?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "64f997631dc5",
-      "title": "Medikamente lassen gefährliche Ablagerungen in Herzgefäßen schrumpfen - Forschung und Wissen",
-      "published": "2026-12-29T06:24:22+00:00",
-      "summary": "Medikamente lassen gefährliche Ablagerungen in Herzgefäßen schrumpfen&nbsp;&nbsp;Forschung und Wissen",
-      "sources": [
-        {
-          "name": "Forschung und Wissen",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMUxhbXZ4dDBORFpjc00tSDRRNnRUYnhHa1ZoMHB6YnhSZVJySVdYZUtxcHlDZ2ZHM1RaOGhWMmREOFZ2eXcyZ00yQ3VEVkwxTXFwd2s4dV92T2F3cERDRGFYOWxKUmwtQWFlREVoZUxWYXd4TklRUTRybzVRQXVDYVkzLVdNMkhDZC1Ga3ZQVkE0OHItY3JpMzEyaUZ5X3Azcy1QdzRYOHhxZ0xlZEpWSkFsQjVCNGtFdjFNUkxxWUhxWHRfUF8zb1pxMFRLQXFJaURWMQ?oc=5"
+          "name": "Nordsee-Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR3ktWlNaeVN4U1pmbERVMkE5Q211QUM1elc1NXlmd09CWmhuNW5SNVY3VkN2RnRWWU5HYTRJaWlQX1V6d3pQT1RUWXhDMDVRZ0VQNGhoLXpQVHZ0YTN4TEhJSVFzOWl5OENPenpQU1hpUjFiMG9HUncyQXBRYVNEemFwN0xURGpDMU41MGE3QTZIYWYtem4zT2JjbnV1NWJGYjd2U1dJS29VcUQyd0R1WnV1NTJXVHBSVU83UXNJX2NUOE94Nl9Yb2ZRbVZMWDdNLXJ1SlNtdG9JcVByVlE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -315,45 +470,6 @@
       "matched_keywords": []
     },
     {
-      "id": "58371a563d92",
-      "title": "Ärzte warnen vor gefährlichen Herz-Kreislauf-Symptomen bei extremer Kälte.",
-      "published": "2026-12-29T05:14:37+00:00",
-      "summary": "Ärzte warnen vor gefährlichen Herz-Kreislauf-Symptomen bei extremer Kälte.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZmE4TzNoa2NZR19QalJkaVZnZ2w2aU1kWGRRTXlSZmd6bHVKRjNnZlpoXzZzYS1McGRBbzFBRlBVNURNSGwycE1iejJGVnQxVldVZUJzR2VBRldhT0NfZFo0OFc1OE9MdkJZYjYyV2FWQWtubVhBdlV6V1p6MnhYN3U5TWFpMGxKRk5ZVENmUVZ6N2trTjRHeWxn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b96f87e10097",
-      "title": "Beherrschung der IVUS-Technik, erfolgreiche Intervention bei einem komplexen Fall von koronarer Herzkrankheit.",
-      "published": "2026-12-29T04:31:56+00:00",
-      "summary": "Beherrschung der IVUS-Technik, erfolgreiche Intervention bei einem komplexen Fall von koronarer Herzkrankheit.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTZla1RSMDBrWjlZT1ZsVmw2cUJsRXdrMzZnTzRLRXh2U1YzLWZrNWhMUnFNbVUyNURYUDlRa0xVZUo2MmVyclNsRTdIX3NPZUg0bnpMYzQwck1HUlBVNGhfMXZLT3p1cHpQSDhzS3Y0WHZFanBDS3NsZGcxek5JcmFKYmI4N1cta2NRREZfRXpJUnVxbFNQUjZnaw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4b3c7f7861ad",
-      "title": "Augengesundheit: Rückblick auf DAZ-Beiträge 2026 - Deutsche Apotheker Zeitung, DAZ",
-      "published": "2026-12-29T03:00:00+00:00",
-      "summary": "Augengesundheit: Rückblick auf DAZ-Beiträge 2026&nbsp;&nbsp;Deutsche Apotheker Zeitung, DAZ",
-      "sources": [
-        {
-          "name": "Deutsche Apotheker Zeitung, DAZ",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUG9xOVZuczFlM1FSZDVCX3ZrQTA2REx0Z2tSb1BiVjBqWGJ1Ni1yU3NjdDdfZG9TdHE1eHcxdXc4TENxUmJFS0laYTNLbWhTaVd3SEE1cmM4Wlc3THBXWFNQR0VPTXZ2alpnNy1PenlGS01hQzd1Q2xoZEp6eEp6YklEZkJNQmFYSUtJU1E4MGxfYmQ4VHc1OXhB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "16265d509562",
       "title": "45 Prozent Zuwachs bei pDL - Pharmazeutische Zeitung",
       "published": "2026-12-28T14:05:52+00:00",
@@ -362,19 +478,6 @@
         {
           "name": "Pharmazeutische Zeitung",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5dVlaX2lwNzR1WFg0cFRLeXAwRzd5Q21XQU9ScTJSS0Yzazd0RmNXQTdET0NNR2tzQ1hVXzlRMHQyTFhhSFpxR01XdkZ3ZF93UFM0Zl92blRpT2tyTF9qbXNsSDBMV0FyMldGcFptZmo0QnVFVjZWMGR0Y0MxUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "10f3fc95b634",
-      "title": "Gefährliche Gesundheitstipps von KI bei Widerspruch",
-      "published": "2026-12-28T13:28:58+00:00",
-      "summary": "Gefährliche Gesundheitstipps von KI bei Widerspruch&nbsp;&nbsp;Mimikama",
-      "sources": [
-        {
-          "name": "Mimikama",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qV3JxWGtJSHZDR1VqZEFiNG5IRmFwdF93Q3lGa2RMbDNacGg4QVQzVkJlalZXVG4xQlRXU0hkVFltcXlnX2RoUEJJRGxLN2ZSbmlyVS1rWkdoc3ZrblVhV0JxVE1vYmFjVnlCbzY3bjFLVHhjQXQ1bG9B?oc=5"
         }
       ],
       "matched_keywords": []
@@ -393,32 +496,6 @@
       "matched_keywords": []
     },
     {
-      "id": "bffab202c36d",
-      "title": "Johann Lafer stellt Freundschaft mit Horst Lichter infrage",
-      "published": "2026-12-28T11:36:00+00:00",
-      "summary": "Johann Lafer stellt Freundschaft mit Horst Lichter infrage&nbsp;&nbsp;Promiflash",
-      "sources": [
-        {
-          "name": "Promiflash",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLVM3Z0N4UHk3dU1ZWkx5WDNhMTJ4dm82d1ZzYWhMSUM4RTk4bGQ3V1hRQlZ1UU85UFI1SlVnd2hDQUQ1c3JwSFRuQm85Z0d2RlFOTFBXblpnWm15OFVqa01OTU5kMldJWmFmT2d5a1RYSWlNV2tfYThKWVRaN0lyYktZbFV1dG1idG42bFhTNi1CZFNoVDYtNUp2REdNT0tBaWlrVkFxdS0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0c64db60d0b0",
-      "title": "Bayer Aktie: Glyphosat-Zahlungen liegen erst mal still - Börse Express",
-      "published": "2026-12-28T11:04:05+00:00",
-      "summary": "Bayer Aktie: Glyphosat-Zahlungen liegen erst mal still&nbsp;&nbsp;Börse Express",
-      "sources": [
-        {
-          "name": "Börse Express",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRk9GMDA2WERLYUh5WnNYTWR4ZjNxU2FOSzlXd3NtVUpnNzRtZ0lJanQzMmJ2QU1zYlpOR0NTQmx1YldiVDlsWWprbWlQSFlnbU5QVW5WakdCLXVUNFprSVVEVHR4N1Q1UXY1d1h5RFMxM2p2aFJyaDdzUTFxdlp6RlJSNmowNjBpQjM4WFk5MWdJNUZRRXhscXFkbEFtVXlpWGtWc09GTHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "666e5f223bc2",
       "title": "Medikamente und Inhalation: Diese Apothekenangebote sind besonders gefragt",
       "published": "2026-12-28T10:43:53+00:00",
@@ -430,38 +507,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "e1c2f4bf1abe",
-      "title": "Bayer: Glyphosat-Sammelvergleich in den USA wird angefochten - Manager Magazin",
-      "published": "2026-12-28T10:43:00+00:00",
-      "summary": "Bayer: Glyphosat-Sammelvergleich in den USA wird angefochten&nbsp;&nbsp;Manager Magazin",
-      "sources": [
-        {
-          "name": "Manager Magazin",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOUhQUVNrRHFrcjM2UU9HNnFyRDlYT1huZUR2SksyVGl4X0ZvNmpERFNMLTA4Tkl4NVdaMlV0d2FWdmg4SlVMQlRjS182VlJGQnZldXI5Skk3enBKV0M1a0w4T2JNVHFsaFdDZ1h6Z0NGNjNhWV9wbGdHeXcwc0d5OHR4T01qV05uMFdpeVh5eV8zZ1I1LTE2UjFGMnlUd3hRX2FxcktwTWUwOGo0dWFEUGlzMDFCTUFzY0pNQ2JNXzFZNlVjanJHc1ZGTVhucXo4UU4xY2F5N0NzZzE2R0JCVFZIWmJjZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "688da25df133",
-      "title": "Nach Krebs-Diagnose: Johann Lafer kaufte Perücke für 3.500 Euro – warum er sie nie öffentlich trug",
-      "published": "2026-12-28T09:03:52+00:00",
-      "summary": "Nach Krebs-Diagnose: Johann Lafer kaufte Perücke für 3.500 Euro – warum er sie nie öffentlich trug&nbsp;&nbsp;Merkur.de",
-      "sources": [
-        {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMk53S2t6ZXJmS1NoUTExY3pGNnBMX2RJMkJUclMwNlBWWXNLenFEWlI4RC1lUW9oWTZnVThSZ0RlUHpfQ0V0S0UyUl9RZmN1Tld2Z09hbFdkeEZNUzUtTWxfVTctOGZIclhOWjNqdEphUW9TMGVScWFVQ0JTRHNNdl93N3pRamJNQ3ZldmZzNEZJTmRmX19fdkdYbXJQNTZQSTVJUTdlNUp6d0N0cktoQnlOQm56WG1RdnB0VnJGN1JOR1E0YlZ4bHktUEhlalVFdEo4elNTQkFYZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
     },
     {
       "id": "662c7e31562e",
@@ -477,40 +522,47 @@
       "matched_keywords": []
     },
     {
-      "id": "da2693261045",
-      "title": "Seminarist erleidet Hirnblutung Tage nach Audienz bei Papst Leo XIV.",
-      "published": "2026-12-27T21:04:20+00:00",
-      "summary": "Seminarist erleidet Hirnblutung Tage nach Audienz bei Papst Leo XIV.&nbsp;&nbsp;Periskopi",
+      "id": "69eb0bdc7029",
+      "title": "Ich erforsche Vitamin D seit 40 Jahren – so viel solltet ihr täglich einnehmen - Business Insider Deutschland",
+      "published": "2026-12-28T08:25:00+00:00",
+      "summary": "Ich erforsche Vitamin D seit 40 Jahren – so viel solltet ihr täglich einnehmen&nbsp;&nbsp;Business Insider Deutschland",
       "sources": [
         {
-          "name": "Periskopi",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWtRaVBJRWVfeGZRZ1RGTWdSWGtvYklBWTJMUU96RjVhNW8xWjlwaC1HNG5KRXE3Rl9qX0s3Z3RVUlM5ZzBtY0VkRUU4ZmVuVWhsYy12Y2FBdDZRbV9BcFlnZmo5bEhHUXhZNGhyQ1hJenNPaTVUMzkyeXpOeWhDYzVhdUxacXR4azJLV2dFTQ?oc=5"
+          "name": "Business Insider Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN1MwbXN1N05CLTl3dFRpcXpxRm1LZ2ZSb1FxQUFyc1Q4SnVRNG5KZmJJV2ZrVWpyeXVGcWMxS1dLbDRueml3NVBtV19Rd0I4TWUzNElwVnBHcVJkNmg3Z0JsT3VOUHRUWjBVMXFLNDZrX2t6VFRvUDQ3VjNkbDJWUl9fUGJ6UzllOVdySEFNSzlkSElxRzg1M2xwZ296LVBvOGdfZzI0NmdyemF2ZzkyTDZGeUFnbkcwWmFBVTRBSWJzV0pMSW9hUHl6ai1tTGhnSWRCMTJRZm0?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "Hirnblutung"
-        }
-      ]
+      "matched_keywords": []
     },
     {
-      "id": "7008366a2714",
-      "title": "Francesco Vairano wurde wegen einer Gehirnblutung ins Krankenhaus in Neapel eingeliefert",
-      "published": "2026-12-27T17:38:00+00:00",
-      "summary": "Francesco Vairano wurde wegen einer Gehirnblutung ins Krankenhaus in Neapel eingeliefert&nbsp;&nbsp;Notizie.it",
+      "id": "0454ee730fb3",
+      "title": "„Warum sollte mein Leben weniger wert sein“ - Stuttgarter Nachrichten",
+      "published": "2026-12-28T08:14:01+00:00",
+      "summary": "„Warum sollte mein Leben weniger wert sein“&nbsp;&nbsp;Stuttgarter Nachrichten",
       "sources": [
         {
-          "name": "Notizie.it",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTnJwN2hBbVNjZTI3Z1ozaUZwSmQ3Wk1kNFBLRDdLVms4dkJUQlEtMmRISXpLLWZWWTJQcXY0dm84eF9YSnpqQjdtd1BzeFRubl9sbjVrSVczNkNIM3oyemJrY0JTNXJUVXRBejN6U2tZTTlURnRDeUd5WE11S0Q4TUt0c0k1bUhMSUdDdkZ0SC0zUXJmZWs4VVY3Vzdxa0FMOUpmWFFiZlo5YVl6Zl9aMy1EOEVmUQ?oc=5"
+          "name": "Stuttgarter Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ1NqbHpwQmJtWi1uemduVnlnYzlLX094X3BycS1FV09BNjBGQ3JKUFdjSXowTWRQVGU5d2VNRmxYeWhTeWZyUW93aWNPSTZITWV4SjZmV1kycEQ1c1hVUWQ5RG13anlNZTZLQktUTHpaTXc3UFlMVnRxU1hlYzN1VEJxNzhlX0l2S01FeUhuUlVKbTE5cmZETkhuam50Tnd4VW1wdU1aUE9sVGE2LTY0RU5vTnVSZlFsRVcyZXFYZVpidkRUTXRlTGVMVFRYOEltS09JVFFHZFU5OUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "432e28c758c6",
+      "title": "Vitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind",
+      "published": "2026-12-27T23:00:00+00:00",
+      "summary": "Vitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind&nbsp;&nbsp;SWR",
+      "sources": [
+        {
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0RKTUItdW1pMmt6cGRQMHFYX25TWTExZUdaRmVBbEJka1dtRnQ3M3c1ekFZS0Y2ZzBrb2tfY0NtRzJVbjVwSExPSVYzZ3FlZjdrbzVtckdfMXR0MmxjY1Y5TG9oRWpIdDZwcTFQSjMyS3dWbUxwZ0NBWFk4SkxLeVRaWWhFdWw2SmNaRG04RmsxUGxkMjBtZW9EUUJITGphdTctd3hfTmp5UE0?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "Gehirnblutung"
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "Vitamin-D-Mangel"
         }
       ]
     },
@@ -547,144 +599,27 @@
       "matched_keywords": []
     },
     {
-      "id": "52d93154f691",
-      "title": "Selbst an bitterkalten Tagen schießt der Blutdruck noch in die Höhe, selbst ohne Kopfschmerzen.",
-      "published": "2026-12-27T15:31:38+00:00",
-      "summary": "Selbst an bitterkalten Tagen schießt der Blutdruck noch in die Höhe, selbst ohne Kopfschmerzen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3378bc00e33f",
+      "title": "Heightmaxxing: Wenn Jugendliche Krebsmedikamente nehmen, um größer zu werden - Frankfurter Rundschau",
+      "published": "2026-12-27T14:37:19+00:00",
+      "summary": "Heightmaxxing: Wenn Jugendliche Krebsmedikamente nehmen, um größer zu werden&nbsp;&nbsp;Frankfurter Rundschau",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNnNUZExSWXNWdEQ1VzZKdGxtMXJ1Z0Zxc21CN3FmUjJRd3h6ckJFZF92cGxPOWFsbThHTjBrak5UbjdRVTJuT01tMFdqaTRhelRFV08taGVNWjgyaU1QZTdNSDNRV3lpWVBRWi1SN0RVOV9qTTNWbjJPeFo3TzYtbFA3R2w0Sm8?oc=5"
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXk1bjBxNjJZZHpIVkVjeFE5NHJwWFNWR1cwb21ENG1xb055cEhwRmNsMVRCdzAta2NaU0RjQVN1TWtYYTRhSU5NQ21BRFppakctaXZ6WU1oS2NublRnVHlwWmhSb1hGb3YtUmN0NWNLVkRsVTlWVVNDRGVXUTFjNC1uempBSjRCNF9SZzZUZ3hjVkZxdGZpTGlyQmRxcm1Dc1JrMWRYZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "7960b59e50c8",
-      "title": "Ein 35-jähriger Schimpanse schrieb Geschichte, indem er als erster seiner Art einen Herzschrittmacher erhielt - Noticias Ambientales",
-      "published": "2026-12-27T12:15:49+00:00",
-      "summary": "Ein 35-jähriger Schimpanse schrieb Geschichte, indem er als erster seiner Art einen Herzschrittmacher erhielt&nbsp;&nbsp;Noticias Ambientales",
+      "id": "45283673a917",
+      "title": "„Typhus, Cholera – dann wäre Kiew nicht mehr bewohnbar“",
+      "published": "2026-12-27T06:50:51+00:00",
+      "summary": "„Typhus, Cholera – dann wäre Kiew nicht mehr bewohnbar“&nbsp;&nbsp;WELT",
       "sources": [
         {
-          "name": "Noticias Ambientales",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORk44S3ZXN2xGVEdnb0R6XzZNRFVMTWd4N1ZNd0ZOamZ2SkNZMFhYN2Q5Y3BJUWlaRU5kaF9rV18waUdXeHRhSDB3YkJHNFFkaFNmTVp4emdZRzhsMmNKOEhoLVVfUTJFLVk4UFE2ekVDcnFGQUNHV1hvbWQydk93eTdSWDRRMmZWTU1mVDlhRHBNNnBIQ1BJZkhJY2w0MlZaOHExS1pQTjFiZGlCeHBwbTdzZ1U5N2hwb1VySG1FWk9wTS12SFVMYkVscmFHbW1zN3pUZ244dklUVFk5cVN0cnlWNEZHMzFWYXfSAe8BQVVfeXFMTXJlOEpQaVRDbDlmQmQ3czNqUldoYzR6NnR4bVhmMDU0akdBME1pRGROSk8xZ2RjaDB4Q2RIRHNWMnRnb0xSYjJQOGgtOW5QYld5b0liMjdLSVlzUTh4bnRmSDlZMldkZmx1ZXV4MkcxMXZzVjlBdDBXS3RjWnFFWnRkSHBZczFsd0FNeFZyVVBMaHBqX005SGV0SExtallDaUJ5QVVPVmhUaERiWjJVUG84LThWWWZIb3NBSkd0SS00S2FZdTN0RXUzYXh4VWVTQ1dTQl9XdlRoeFA4MG5IMHJheDNZVFVuLThaRjBySzA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b1d9197ee17e",
-      "title": "Schwer erkrankt aufgrund einer Herbizidvergiftung.",
-      "published": "2026-12-27T07:53:35+00:00",
-      "summary": "Schwer erkrankt aufgrund einer Herbizidvergiftung.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00aVg4clpvcmY2VmNhZlZoN0d6b3JuWTVUMkFiY0dfX0RxN0tSM25CeGlicjhXN3VWZTVXT2FHeFUtY2c3UTJCckZvb1Axd2o0cGF5dHpMRkdmbEZxZFFpdm9iejlIN1FqWHNIVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d03c43fe2fdc",
-      "title": "Mehr als neun Stunden Schlaf erhöhen Sterberisiko bei Herzpatienten - Kurdistan TV",
-      "published": "2026-12-27T07:11:24+00:00",
-      "summary": "Mehr als neun Stunden Schlaf erhöhen Sterberisiko bei Herzpatienten&nbsp;&nbsp;Kurdistan TV",
-      "sources": [
-        {
-          "name": "Kurdistan TV",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSRmFWamtnLXJGR0hGbVc2TkliQ29TR052R0hNN0htZUxfNXVDdndPMGE2dk45Z0FfaHNYeFZLWk5FTGNXSHNkRmt1eFZkdk9JOW5Pb1c1TTd4UG1CVUlENDdKbW1PUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8b2cbd69178c",
-      "title": "Zwei Patienten, die schon vom Gehen erschöpft waren, konnten ihre Herzklappen ohne offene Operation reparieren lassen.",
-      "published": "2026-12-27T01:19:30+00:00",
-      "summary": "Zwei Patienten, die schon vom Gehen erschöpft waren, konnten ihre Herzklappen ohne offene Operation reparieren lassen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdVJ5YVJraWt1dk1raURrQTN6WjZ2OXBGY2hYdExuVHFtOWV2Ri1yQ2NXQ042Um1KTklLdElYVlRTc2lmeG5xSm93UE5yMy1ISVZkU3Y5bTVDUGtUSWVyMzFaU2tvSUljaF9ac29TS0YzWnpETmZRN0JBU3g0MWVvMkJGS2RNYlNQcDNuM0ZRQ1VZT3I5TFJueQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1a57a976525c",
-      "title": "Herzinsuffizienz-Studie: sST2 sinkt, doch Ursache bleibt ungeklärt - AD HOC NEWS",
-      "published": "2026-12-26T22:39:14+00:00",
-      "summary": "Herzinsuffizienz-Studie: sST2 sinkt, doch Ursache bleibt ungeklärt&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamRfX1dLWXpnZzJDcF83ZUloYVpUVDdncEhsdDJET0NjaVU5cjBXd0lDTUFKM0Fic1YzbGVOTy00RS0wVDEybm5FS1lOaFQ2eWI1WU12ZW5FM01CMlE4YU1LQks1RlhoRUJPLXVlU0pDbHFjUXZRVTJLRDFLVDNuaFNWanZyc0lPeGJLeXBrS3preVRRZXVOckl4SDliTFNfNlBYMkVnLV9kRnpoRWppTHRPM3o?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e71394966ff0",
-      "title": "Dave wollte Weihnachtsgeschenke verteilen – jetzt trauern acht Kinder um ihren Papa",
-      "published": "2026-12-26T19:47:23+00:00",
-      "summary": "Dave wollte Weihnachtsgeschenke verteilen – jetzt trauern acht Kinder um ihren Papa&nbsp;&nbsp;RTL.de",
-      "sources": [
-        {
-          "name": "RTL.de",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZDNOaVhCSnhwbXU4MFFkUVVtN2dBRWZjTjNsNjBnMThYQV92LVZEdEdBM25sOEtCZkhJNkdEX2p3dHBSa01tY25wcDNfMlZwWTBxUG5mb2RUbnNCbV9nN2xVQU5FU09JcUxQWnQ3cVhic0l6aC03d21SS1NtVl9QUTQyY05LWndneEdqSWdYelRFekYwMG9xc0NpR3JlaENfSkVTQ0hwRVdST25MeHd0b2FhbEpnUWpYeXBQX2dJVkZ5Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "37b071d0df85",
-      "title": "Isolde Barth ist tot: Die deutsche Schauspielerin ist im Alter von 78 Jahren überraschend verstorben",
-      "published": "2026-12-26T16:49:01+00:00",
-      "summary": "Isolde Barth ist tot: Die deutsche Schauspielerin ist im Alter von 78 Jahren überraschend verstorben&nbsp;&nbsp;BRIGITTE.de",
-      "sources": [
-        {
-          "name": "BRIGITTE.de",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjI5N1ZLQkw4WWhLUHBGZkk2WWZlaUNyY2FMZUg0MGo2Z0o4SGo0SFRodGlmVlBjUTdKV0VxSFpGMXRNYjFKRnVXY2tkeEZ1cm9yekx4NllrdkU1Ni1YbGloQWRKVVpENWRsNUpWTEtSZ183R0p5NGRsdjVPYlBLM3NONmJqOEhXRzRTOVB0ekM5VnExY1VtaVVYdzdYY0RYbW0tQmIybEFTZzFITXhtUHBZazlSZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "816c25c58ed7",
-      "title": "Sehr traurig: Deutsche Stars, die 2026 von uns gegangen sind",
-      "published": "2026-12-26T15:25:00+00:00",
-      "summary": "Sehr traurig: Deutsche Stars, die 2026 von uns gegangen sind&nbsp;&nbsp;Promipool",
-      "sources": [
-        {
-          "name": "Promipool",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2R2RHJzSkpCQThQSDJVYjhkVXAzSzdQNlhyRFJDTGswNnIzOTBTdFJpUzMxajFwMURIUUNBWDNQRkN2ekpBMmJ3NEM2NER5LVBUa0NtZTgxT1FGLXlBLWt1V0ZOLThhcHBzbFBRTGVUOFhudHVrdkhxZ3A0Ukc0ODRLU19EM3RxNjB4aGJxU3RaUzQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5d1357268172",
-      "title": "Bei zwei älteren Patienten wurde eine Mitralklappenrekonstruktion ohne offene Herzoperation durchgeführt.",
-      "published": "2026-12-26T13:46:24+00:00",
-      "summary": "Bei zwei älteren Patienten wurde eine Mitralklappenrekonstruktion ohne offene Herzoperation durchgeführt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWNNcTZreE9EY2pZMG5rY1lwZTdLeG55R2FKNWlKSWlrclV6TTAzSTZmQVQ2N3N2TjZQLWhpWFN4RWFOMXJVR2lIR0ZIenUwLVR6NDVyRmUtMlR2bFhzS3hLOFk5TzdHNE42TDk3SmkxV1N3OEJWN08wMnBjVWQ2MXIzbVhzbEYySUJoOUtTY0w3NlR0SnJCTVRrVXQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d93b47a262a6",
-      "title": "Die Reparatur der Mitralklappe mithilfe eines Mitralklappenclips hilft älteren Menschen, größere Operationen zu vermeiden.",
-      "published": "2026-12-26T13:19:07+00:00",
-      "summary": "Die Reparatur der Mitralklappe mithilfe eines Mitralklappenclips hilft älteren Menschen, größere Operationen zu vermeiden.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYTBOWTBheEZLTWpkQ2tLcXJ5akNWVlprSGQ1VmRucjlfVmJqa3htd3Z1U19kcUw4SC1DeEllSmd5b2xyLWoxOUhzMFB2Q29MUGVXbnJTYk5uZnB0NmQyTzJIOG5sRU9wcjhPd01wQUdMRHFSalBvTWlzanlTT1M1VlcyQ0RVZjVQRlZIalZydzFPSmxsMDZoQlhiWQ?oc=5"
+          "name": "WELT",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeUJfQVNxTDd0T2g3a3FVQnNPUFBESVo2NXE5b290eWJ5N2pQc1dJMkZEWkZsY19RbjFjNmt2Nkc0WDNvWGQ4WGFrOUsybm5hSXdJMW8xbGF2eTNzVzE1UHV3UzVjWnl0R1Q5MF9QVjhWcFFKTVNfdDVhWWo4SWlEcGFwVllOQVVOY2VtYWVMX0g5d1hsQms4dU5fdjNBVS13aGZSZVEtamEwb1Z2YWhDdWVTRjFZQzRhOVl5NHBUUTNJOE9FQTZ3XzFWQ1lRck1wa2FjckJEQXlDQ1E?oc=5"
         }
       ],
       "matched_keywords": []
@@ -698,19 +633,6 @@
         {
           "name": "Berliner Morgenpost",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYkJUaG5tQkt3SXIwdFBvb0lPdnM5VjhtNGMzNWhGU0xZZjRXYzVnb2VrdmNfUnNOeFppZzI3LWxYd3NUa2lXVHVheklfRnpSMkplb1hFS1oxTjdYaEJzeW1oRHgwY0RyakxYQTFNZ1FTWVhvdU41TGNza3lPdktTZ3hFOVJQYmR3SVptU29FLTYxZHRXaTRUMjdFYVRGREtWaXVQNEgwMzE1cDI1MGNmVjg0LXNLZm1lNEFtWkFlVmVmLWtHeVFsT2ZSbmNyVTBQQXVHNU9SQk5RZHM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b8015e85bc11",
-      "title": "Ein neuer Meilenstein in der interventionellen Kardiologie im Krankenhaus 19-8.",
-      "published": "2026-12-26T12:21:29+00:00",
-      "summary": "Ein neuer Meilenstein in der interventionellen Kardiologie im Krankenhaus 19-8.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkdvbGpkV1VxY3V3cHdWNVJubDE0RXpPVWNCNGd4UmlxVVVnZ1BtNHp3VVNPVVMzTmxLS0ExNG1HT0RQaHNPamJ6a2U1UW1XaEpoQjRZZkdXODBtTHY5NGMzNUN1WTBlSURGek84Ul9BMzdGY0xaS1pMUk1IcXV5YUhaQmdqZEJZ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -742,90 +664,6 @@
       "matched_keywords": []
     },
     {
-      "id": "dcd2d931ed3a",
-      "title": "„Ich kapituliere“: Der Moment, der Horst Seehofer nach schwerer Herzerkrankung das Leben rettete",
-      "published": "2026-12-26T09:00:00+00:00",
-      "summary": "„Ich kapituliere“: Der Moment, der Horst Seehofer nach schwerer Herzerkrankung das Leben rettete&nbsp;&nbsp;Merkur.de",
-      "sources": [
-        {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWF8wX09icG42T1VKTjh5akxpYnVqVlZiRmF2cXJoNG50cVBEOFdBMGc1dkU0ZGVWdnlJaThfZDVON1JqcDVjMlN3bS1yenlYM1dUWmotUmN1ZEtLZjJqb3A5eUEtU1RhcGVzSXB4NEtUQjZxelhFOV9YbmFhQXZycnZkRllkMkIzN2JYTXNsUGZKaTBkZmw4NFhMOUE4TlBsMGxVamQzYmRqT1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7bbd75e2e21f",
-      "title": "Johann Lafer nach Krebsdiagnose: Kam von ZDF-Kollege Horst Lichter wirklich keine Nachricht?",
-      "published": "2026-12-26T08:10:08+00:00",
-      "summary": "Johann Lafer nach Krebsdiagnose: Kam von ZDF-Kollege Horst Lichter wirklich keine Nachricht?&nbsp;&nbsp;Merkur.de",
-      "sources": [
-        {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQjBTRU9acEM1RXl1LUkzY21Nd2NRak5iNW5UbWVhd1BzSzBfQmk4Q3dJd3FyYkdwazd2bHBaOE50Wmk4cGRqcDMzd0d6MWw4ajFZYktZVmRxX2FfRFRCaFNLM1RJOE92enk3SC1WMGVJZ0pTdmdWSGRDSkV0WWswazZ6QzMxc3dpdnA1bU9jX1hhTHRIYmdzeXAzQTJGTmhfaEJIdHBkZzFVUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "023444d04498",
-      "title": "Der Flug verzögerte sich, da ein „besonderer Passagier“ erwartet wurde.",
-      "published": "2026-12-26T03:06:58+00:00",
-      "summary": "Der Flug verzögerte sich, da ein „besonderer Passagier“ erwartet wurde.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcHFhSWF3clFpYktLUy1xNjVoRzRaTFhyWHl4TzFSM1V2SGhyc1lIQU9nV3hpSm5acVVYT3FwZE12bkl1NlNXMVRXeE9NVTN5OFFIZElkTncyZFY4dWUwcFRVbkJ0N1c2QmZ4aHhVRUhWUnRtaHpUR2hXcXpNY203MkZxcFRTNmM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a196210d85e9",
-      "title": "Animal Park: Zoo-Geschichten aus Longleat",
-      "published": "2026-12-25T21:38:37+00:00",
-      "summary": "Animal Park: Zoo-Geschichten aus Longleat&nbsp;&nbsp;tele.at",
-      "sources": [
-        {
-          "name": "tele.at",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOTREZ2pKQlNLZUlFLTZfcUh2WnhUVUljUEI2RDhyQmh4c2VqdjY2YjVUVGlMVnQ4MDV5YUR3d2M1eXlDczVKSEpKbjZ0UlZMa1J3aFJKX2NxbWd1MHBHemFhc21SdFZ1TzBxcEpaY29peGE0VDFreHZzOVFfa0M4MXpEYXQ1eS1OZXRwcHZEZkJXU21yMEpvYU9HVTBjQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7f6248d41ba3",
-      "title": "Trauriges Weihnachten: 4 „Kevin - Allein in New York“-Stars 2026 gestorben",
-      "published": "2026-12-25T12:24:00+00:00",
-      "summary": "Trauriges Weihnachten: 4 „Kevin - Allein in New York“-Stars 2026 gestorben&nbsp;&nbsp;Promipool",
-      "sources": [
-        {
-          "name": "Promipool",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUdfa2otY2lKc0lvRlgtemZ3UEI0c2hrRVI5X1k1STNGM1gtQmdjWGxpWWxDTkUwRmUtYXpJNzNaaEVSakItOGlWcjNyZi1fM0MxS3VqRzE3a1JYYTdRWFViRHdIWUkyZmZKRzdOWXRHeEl4M2lHdW9oMkhwMGFEaFdYWGRBdHI4QXYzZHg2VzFGeS1YSTZzeExESVpUZGxoYWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "183ba7f6a794",
-      "title": "Ein Polizist aus der Polizeistation spendet Blutplättchen, um einen Patienten mit Hirnblutung in kritischem Zustand zu retten.",
-      "published": "2026-12-25T11:01:56+00:00",
-      "summary": "Ein Polizist aus der Polizeistation spendet Blutplättchen, um einen Patienten mit Hirnblutung in kritischem Zustand zu retten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0RwUWNyREo1S0F4eXVyTEVKdzhhWlh4a1Rkc1owdGNqMnFiVDJzajZpN2hZeHp4aWxTa3NhY3Y2TkI0ZUVfYk5ucXhpTlVLUDVwQ1JFajdiZjl3Y3MwQlczYklpTmhyM3BIckhhdVhRMUlQX0pNRlFmNUZwRHA5bjlldkwxclNxSHlXSjBlampTWVBOSTFuNUFkaUIxMlphb1JlWFVjVEtqdTlh?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "Hirnblutung"
-        }
-      ]
-    },
-    {
       "id": "49a9826f5117",
       "title": "Das Gesundheitsministerium fordert, dass während des Tet-Festes eine ausreichende Medikamentenversorgung sichergestellt und Engpässe verhindert werden.",
       "published": "2026-12-25T09:53:50+00:00",
@@ -839,195 +677,27 @@
       "matched_keywords": []
     },
     {
-      "id": "307a7a94762b",
-      "title": "Zwei Herzoperationen retten Neugeborenes mit komplexem angeborenen Herzfehler.",
-      "published": "2026-12-25T05:06:00+00:00",
-      "summary": "Zwei Herzoperationen retten Neugeborenes mit komplexem angeborenen Herzfehler.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7b217138f454",
+      "title": "In welchem ​​Zusammenhang steht Vitamin D mit der Überlebensrate von Krebspatienten?",
+      "published": "2026-12-24T12:04:29+00:00",
+      "summary": "In welchem ​​Zusammenhang steht Vitamin D mit der Überlebensrate von Krebspatienten?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWRTODAtejYwLUlzbnktNUU3Z1dPWjdWLTdQTC1LWFRtQnRQNkZWeXdlNnhRaFc2WHRKeUZTa09SZEwwYmUyZERHN3J3a25SeDJtNUhBOU9kTlFpVEV4M21fbjUyTWhMaHVzWjhidkF2TVFEczdtV1VUUlFTVmxXODNUMFpjYmlwdUpodzdrMmJmcm1FQXZ3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTGlKajhLZ0d1SUNMdmEzZWJGbGZFeGlUREdFU3hSVk04bEYzQnhxYm1sTlNRQ3VrR2R6dERjMFFKdEFlcGRwb2VBaFg5Y2Fvd1J2ckhfY2U4X2lySjZpcUJFSW8xY3ZTMGk3MVAzYXpZUW5STWR3M0FoclJoMG5fdVlKNjkyT3NqOUR3Vk5rYmxiYncxZmc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b852423f0fa2",
-      "title": "Ich hoffe, genug Geld für die medizinische Behandlung zu haben, damit ich für mein Kind sorgen kann.",
-      "published": "2026-12-25T05:00:36+00:00",
-      "summary": "Ich hoffe, genug Geld für die medizinische Behandlung zu haben, damit ich für mein Kind sorgen kann.&nbsp;&nbsp;Vietnam.vn",
+      "id": "98040c82cea0",
+      "title": "Vitamin D: Was tun bei einer Überdosierung? - Augsburger Allgemeine",
+      "published": "2026-12-24T05:26:21+00:00",
+      "summary": "Vitamin D: Was tun bei einer Überdosierung?&nbsp;&nbsp;Augsburger Allgemeine",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YZl8tcU4wVE16UHp1YUJrZG9kVGxHSnRzSkxGVWJ1cG1BSnZ4aklPd09tS3pwTGlWLXpYUFlHQXVZTTFYa2lhcWZpN3NKN1lvS3VkSW82NEoyZWFZVEpUNUlYcW1EWXhQQmgtNXVxaHA0ZGFj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5e1cf6e184d0",
-      "title": "Vor zehn Jahren starb die Poplegende George Michael - Südtirol News",
-      "published": "2026-12-25T05:00:16+00:00",
-      "summary": "Vor zehn Jahren starb die Poplegende George Michael&nbsp;&nbsp;Südtirol News",
-      "sources": [
-        {
-          "name": "Südtirol News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFE1UFpQMWZBT0haOWYxNHJVVWRWbE5QRkRaZHJlbnlKaHR2OFZoZGNMNHRHZURmMHh2S1EwM0JkM1MxSFZFZkZWSnREZnhUN0xudzRMWTk0ZjJTNXd0bTA1SFNyMTg2S2dQMFJJdkJub3BOS2dRYlFRR0d1WVZ1Y3VkdlV6QWs4UXc4dDVHNjVIZ0NHckJOT3A5MkhtdERQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3f053337dcbe",
-      "title": "Macron greift in Streit um Zugang zu neuem Pankreaskrebs-Medikament Rasonque ein",
-      "published": "2026-12-24T17:33:06+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTGhzdjc4OHBSMFplNm1aSnJzOWcxaXBXUC1FSUNGMFd3dXZ4VFVCRXZLWkpBYmxBTmJuS3JQWWx4bWZETzJadXNpVFMwX2g3aGY1ZkhlaTFUZzY2MVNmRkVNSGxENXdTZXNuTDBHaGY1N3ZnT1VBZmVXczNVaEpkNDIwV3ZtOWctTGViVnpWUERBYUdPNExRWmNoX0hhUmEwVXpFOC0zbkluWEpKT2c1UGlLOEVxdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a6f606022654",
-      "title": "Johann Lafer: Krebsbehandlung und Unterstützung der Fans",
-      "published": "2026-12-24T16:15:01+00:00",
-      "summary": "Johann Lafer: Krebsbehandlung und Unterstützung der Fans&nbsp;&nbsp;KarloBag.eu",
-      "sources": [
-        {
-          "name": "KarloBag.eu",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa3l2NHVCRUhNaUdySzFFLUN3ODE2Y0lqRVRWNkN3RFNMQlZpNUZJaTVBbVZ6WlRPVGJlbEp3VlUzMzFQRWkyRGpPUk5XWmRGLUtfOWdoSTh5SFpfRWRYQ2ZwZ21ldkFrc0NFM3lnWlFlc3BFSTR4bG96S2VQTldIZFZWTVppS0EwcTN1VzA3eXNsbFBtTWRQS0hhNHJ0VmNOZ01GbDVfYjdrdmwtVWYtdVk5TW1aWnh4ejlpNWd5ZDU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b741fb3fa5d2",
-      "title": "Nach schwierigem Jahr: Johann Lafer dankt seinen Fans",
-      "published": "2026-12-24T15:33:41+00:00",
-      "summary": "Nach schwierigem Jahr: Johann Lafer dankt seinen Fans&nbsp;&nbsp;Viply",
-      "sources": [
-        {
-          "name": "Viply",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVVdCc0E5RC1HTkZibXdVaXFtNmlvMVphdVJ5aFFPYnR1U2VraDZPMmNQT3lWazllc0N5RHhDbEVGTTZNZXR1WmdlM2xOOWN1MlE3YWZEekdCUVQwYnJrd3R2R3RRc3phZm9PdVEyUmNTeEVyQzlQRFY0MjNqczhpOTVkdTRodw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5a08c8230451",
-      "title": "Familie Schneider aus Lengfeld: Das größte Geschenk ist das Leben",
-      "published": "2026-12-24T09:00:00+00:00",
-      "summary": "Familie Schneider aus Lengfeld: Das größte Geschenk ist das Leben&nbsp;&nbsp;inSüdthüringen",
-      "sources": [
-        {
-          "name": "inSüdthüringen",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMHk1dnhPV3lLb2hiM0p1clNMdnh6NHBLakxkYUpQbVk2cGdnSDE0aUM5VjNiT2J0TnBZRDhtSS1US3gwVUdUb1I5Q1h0V2hsZUJPVG5pb0p5NnZSM1laZEw5SjdPYUtweTJBM0hmQTdnN2ZmbFdtMkNUcTFaWVRoS0NQMU9lNHh2V0Njc1c1eEJVSlVtQ3ljbHU0UXRkWWNFX2Y5QjBQZnc1SjFYMHBFd2Z6SzhYYk9vcFd3cmtHSE1rd0NsdDMxWl9HRGZCTDhoSFdFVi1RTnNiRUJsQUZHTw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "15af3369b24e",
-      "title": "3100 Angriffe in zehn Monaten! Wie Bahn-Personal bespuckt, bedroht und geschlagen wird - Berliner Kurier",
-      "published": "2026-12-24T08:50:34+00:00",
-      "summary": "3100 Angriffe in zehn Monaten! Wie Bahn-Personal bespuckt, bedroht und geschlagen wird&nbsp;&nbsp;Berliner Kurier",
-      "sources": [
-        {
-          "name": "Berliner Kurier",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORjZFLUFNUmhIS243NFk5UnBQN1RFRFFsa3hnd0JCTkpGOGhKWktFN0hWTW9DOW01RUhMVlZOWFMxc1JNTmRqMFFXYmRBNlpOZEJHTVY1ZE84amQ2MGxMc2tSNkREZVBMRE55WnlVcm9NQ2d6dG5pRkZ3MHVCeEU4VHgwU1BHWnRiSUlpUHc1UQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d7c8cca8bde0",
-      "title": "Vitamin D: Warum niedrige Blutwerte im Winter anders zu bewerten sind",
-      "published": "2026-12-24T05:15:08+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVJUM3JCTFVUSWhFemZNOHJGcTl0TlpVRW9zejFQVkpFcV93RFRhYnZSQmN0TGVMNHhvd3pEQjFmUnFXMTdvc1hnblprTFdaRGFaaWhkZTZfd2tQdk1QNklNWTlKSW8tTUF0VEhnRkdYemlvanp4a2ZFY19wV2w4VFpYT2dNYldzeVZEV1YwZy1RemtCbnNxNzU3eW1HN0t2LVg1dTlGYw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d4558f22d916",
-      "title": "Clint Eastwood: Geht seine älteste Tochter leer aus?",
-      "published": "2026-12-24T02:11:01+00:00",
-      "summary": "Clint Eastwood: Geht seine älteste Tochter leer aus?&nbsp;&nbsp;Nau.ch",
-      "sources": [
-        {
-          "name": "Nau.ch",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUVVbDJRam14a1dCaUpiMG1RNFQwQ2lPM21rdUZ5MzMwVk13dUJZanlCbjZmMkdIU0VKT2JBdkZOc0w3Y09aWHZDN0lyOUl5S2tvUnhualdVdEpxRVFwaEpycHJsY3NDamVrYWJzemNzaEJEMi1QNW5wbVpadnE3dU1hVm1xVE5zcXBESkhia0QxUXVz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f7e10e2acc65",
-      "title": "Glück trotz langer Leidensgeschichte",
-      "published": "2026-12-23T21:00:00+00:00",
-      "summary": "Glück trotz langer Leidensgeschichte&nbsp;&nbsp;nnz-online",
-      "sources": [
-        {
-          "name": "nnz-online",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjYWJSNXBqNmVYVzB5d05TSGhuMzQyXy1DN29OUmQwZEVwdW1SMU1BY3R0djU0QW9QQ2RSVFZHeFNDYjYzRlptMjA2cWdnYm1FbWZhVjZTVWlXMklycXBVNzZSQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ab83b61332e6",
-      "title": "Starkes Schwitzen in der Nacht: Wann kann es ein Warnzeichen für Krebs sein? - Gazeta Express",
-      "published": "2026-12-23T18:34:00+00:00",
-      "summary": "Starkes Schwitzen in der Nacht: Wann kann es ein Warnzeichen für Krebs sein?&nbsp;&nbsp;Gazeta Express",
-      "sources": [
-        {
-          "name": "Gazeta Express",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmRNdUFNZ2pHS2NUSWs5aFZBN0lTOUlSTmZzTHBuUURoNWlnbmFlZ0lMWWpOMkNWUmFBNXdPZ0t1Rjdhem15eWNWZDJiVW1aQUd4U0dNLWd2dDZKR2lUbnYwVGVCckY2bGJUR1BWekVGODJ3OGN5RGcwVzVVTWQtU3NfSVh1SXN5bFZna0Q2eFptcVg3ZHVhVHZqeXQ1RWJPRlRCTGlZNUh3dGlqV1pPUllEQXBfRkFKZjVTTGVPYkk0SlE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "015f34eb990a",
-      "title": "Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden",
-      "published": "2026-12-23T15:34:40+00:00",
-      "summary": "Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden&nbsp;&nbsp;Merkur.de",
-      "sources": [
-        {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs"
-        }
-      ]
-    },
-    {
-      "id": "4974fd826ee8",
-      "title": "Postbus-Team hilft, dass Benjamin weiter E-Rolli-Fußball spielen kann - NÖN.at - Niederösterreichische Nachrichten",
-      "published": "2026-12-23T12:30:00+00:00",
-      "summary": "Postbus-Team hilft, dass Benjamin weiter E-Rolli-Fußball spielen kann&nbsp;&nbsp;NÖN.at - Niederösterreichische Nachrichten",
-      "sources": [
-        {
-          "name": "NÖN.at - Niederösterreichische Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXc0T19TR0U1MDBFMnJLcEt0c1BxS0pCTlRPcUFvcjgweWx1a19GSWhRVUhUTE1ieUZsdEhmNFhuWWxiZzJvbGdpVzVMdi1wZzE5ZHdzdVVUYjZ0cHpXT2I3TDdpWl9TcG1XNTkxTkkzVDA3bldyODB6dTBOZ3NLZTcwQ2ZqOVJMbENxUHh0M2lyR2ZqN19DZHZPSDd2bkhMMnY3Y3dZeFVHeGRwSGE3dEJVTGNXWjU5R1JwdU5DQW5rSS02STJ1c2hBc25QNjUzTFE?oc=5"
+          "name": "Augsburger Allgemeine",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNkFKcGNZT1ZPcmNZdHpZRHFyVHdSV1lTbVUxV3FBT3NlMS11OF9DZWFuaEVkUm1aOXI4cThSU2NfVDliWnFfZmd2Vlp4NmFtTC1GbXFkS09ORV9OelMtTW1kSTlfT0loOFJ6clVNaGV6NE9HdmtzV0VHbFl1cXZqZDlWX181cWEyczdSUXVlZy0ySXl2VVl6TFUwWTBSRnVuVnpDMzNRQ19MM1d3U2VZ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1054,19 +724,6 @@
         {
           "name": "Handelsblatt",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQTdJN0pHbmxkLWRRV2ZQOHVLS2Q0bVRQcG9PaVo2VXBVVEQ0MFp6N1hPNHlYaFluVmRGX2R6QVpCOG44UnprcWp3Rmx0S0tKcHp5anVBX0NYQWZ5blRQa0tEWDMxbEx6SWtLTnRzc2hWaTFka0xkY0hac1JFZUd1dTk5TFpEczNBd0ROYnNDZllJNTI4NG9Hd2tuVzJrWTVOcHBIYnNURENFUUlNeFNJRmw5UXFSa3pRS0Q2S1Y4eV9TUGlQbnFrODM4dkVMWmdkbkh5ZzBNRUo0S1VTcE0yaQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "db9927b7ec1a",
-      "title": "Lieferengpässe bei versorgungskritischen Arzneimitteln nehmen zu - gesundheit adhoc",
-      "published": "2026-12-16T14:20:24+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "gesundheit adhoc",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUFRcGotRHdONk1zb0JFNk9hSWFwaVNYbkd5TTl6QjAwQ3JKNnBYYUpFZWFSbURTeUo1TFVhQkdDdWtwZENSWUhySTFoWG9DclNzZFdMX3RhV212aHg2RDA0MnJrcDlYV2tPRU1jLV9hSVBwWW5pUi1WSzRud0ZhS05mV2xmd1lVRnV3OVJtNXl4cDM2YllUY0JEdGlBYms?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1130,19 +787,6 @@
       "matched_keywords": []
     },
     {
-      "id": "054c2beef78c",
-      "title": "Marktgröße, Marktanteil für natürliche Gesundheitsmedikamente | Prognose [2034] - Fortune Business Insights",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Fortune Business Insights",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm9jWnMyZy1ubkhPQXFmQ1dzUmtCU0V4X0dTMlEzZnpVeEVnVmxNU0VweEJsR2hNakhlN0JxRk9kMVVhVFZFNWhpXzhtR2g3cTdRQVM5d1lON25zT1FXV3hJNlJ1dDY5R2JUUld0UGRadUs4aFM5elJ6Z0RqX3BFS1ZEcERJUUh0MldhbVRybzN6anhOZnRHMw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "b944961e0a30",
       "title": "Arzneimittel in der EU: Zahlen und Fakten - Council, European Union",
       "published": "2026-12-01T08:00:00+00:00",
@@ -1193,6 +837,158 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "298e6a3c7b41",
+      "title": "Alzheimer vor 65: Hörprobleme treten schon lange vor der Diagnose häufiger auf",
+      "published": "2026-12-30T09:17:09+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer"
+        }
+      ]
+    },
+    {
+      "id": "873a39a13892",
+      "title": "ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse",
+      "published": "2026-12-29T09:18:26+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS"
+        }
+      ]
+    },
+    {
+      "id": "688da25df133",
+      "title": "Nach Krebs-Diagnose: Johann Lafer kaufte Perücke für 3.500 Euro – warum er sie nie öffentlich trug",
+      "published": "2026-12-28T09:03:52+00:00",
+      "summary": "Nach Krebs-Diagnose: Johann Lafer kaufte Perücke für 3.500 Euro – warum er sie nie öffentlich trug&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMk53S2t6ZXJmS1NoUTExY3pGNnBMX2RJMkJUclMwNlBWWXNLenFEWlI4RC1lUW9oWTZnVThSZ0RlUHpfQ0V0S0UyUl9RZmN1Tld2Z09hbFdkeEZNUzUtTWxfVTctOGZIclhOWjNqdEphUW9TMGVScWFVQ0JTRHNNdl93N3pRamJNQ3ZldmZzNEZJTmRmX19fdkdYbXJQNTZQSTVJUTdlNUp6d0N0cktoQnlOQm56WG1RdnB0VnJGN1JOR1E0YlZ4bHktUEhlalVFdEo4elNTQkFYZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "da2693261045",
+      "title": "Seminarist erleidet Hirnblutung Tage nach Audienz bei Papst Leo XIV.",
+      "published": "2026-12-27T21:04:20+00:00",
+      "summary": "Seminarist erleidet Hirnblutung Tage nach Audienz bei Papst Leo XIV.&nbsp;&nbsp;Periskopi",
+      "sources": [
+        {
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWtRaVBJRWVfeGZRZ1RGTWdSWGtvYklBWTJMUU96RjVhNW8xWjlwaC1HNG5KRXE3Rl9qX0s3Z3RVUlM5ZzBtY0VkRUU4ZmVuVWhsYy12Y2FBdDZRbV9BcFlnZmo5bEhHUXhZNGhyQ1hJenNPaTVUMzkyeXpOeWhDYzVhdUxacXR4azJLV2dFTQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Hirnblutung"
+        }
+      ]
+    },
+    {
+      "id": "7008366a2714",
+      "title": "Francesco Vairano wurde wegen einer Gehirnblutung ins Krankenhaus in Neapel eingeliefert",
+      "published": "2026-12-27T17:38:00+00:00",
+      "summary": "Francesco Vairano wurde wegen einer Gehirnblutung ins Krankenhaus in Neapel eingeliefert&nbsp;&nbsp;Notizie.it",
+      "sources": [
+        {
+          "name": "Notizie.it",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTnJwN2hBbVNjZTI3Z1ozaUZwSmQ3Wk1kNFBLRDdLVms4dkJUQlEtMmRISXpLLWZWWTJQcXY0dm84eF9YSnpqQjdtd1BzeFRubl9sbjVrSVczNkNIM3oyemJrY0JTNXJUVXRBejN6U2tZTTlURnRDeUd5WE11S0Q4TUt0c0k1bUhMSUdDdkZ0SC0zUXJmZWs4VVY3Vzdxa0FMOUpmWFFiZlo5YVl6Zl9aMy1EOEVmUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Gehirnblutung"
+        }
+      ]
+    },
+    {
+      "id": "183ba7f6a794",
+      "title": "Ein Polizist aus der Polizeistation spendet Blutplättchen, um einen Patienten mit Hirnblutung in kritischem Zustand zu retten.",
+      "published": "2026-12-25T11:01:56+00:00",
+      "summary": "Ein Polizist aus der Polizeistation spendet Blutplättchen, um einen Patienten mit Hirnblutung in kritischem Zustand zu retten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0RwUWNyREo1S0F4eXVyTEVKdzhhWlh4a1Rkc1owdGNqMnFiVDJzajZpN2hZeHp4aWxTa3NhY3Y2TkI0ZUVfYk5ucXhpTlVLUDVwQ1JFajdiZjl3Y3MwQlczYklpTmhyM3BIckhhdVhRMUlQX0pNRlFmNUZwRHA5bjlldkwxclNxSHlXSjBlampTWVBOSTFuNUFkaUIxMlphb1JlWFVjVEtqdTlh?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Hirnblutung"
+        }
+      ]
+    },
+    {
+      "id": "ab83b61332e6",
+      "title": "Starkes Schwitzen in der Nacht: Wann kann es ein Warnzeichen für Krebs sein? - Gazeta Express",
+      "published": "2026-12-23T18:34:00+00:00",
+      "summary": "Starkes Schwitzen in der Nacht: Wann kann es ein Warnzeichen für Krebs sein?&nbsp;&nbsp;Gazeta Express",
+      "sources": [
+        {
+          "name": "Gazeta Express",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmRNdUFNZ2pHS2NUSWs5aFZBN0lTOUlSTmZzTHBuUURoNWlnbmFlZ0lMWWpOMkNWUmFBNXdPZ0t1Rjdhem15eWNWZDJiVW1aQUd4U0dNLWd2dDZKR2lUbnYwVGVCckY2bGJUR1BWekVGODJ3OGN5RGcwVzVVTWQtU3NfSVh1SXN5bFZna0Q2eFptcVg3ZHVhVHZqeXQ1RWJPRlRCTGlZNUh3dGlqV1pPUllEQXBfRkFKZjVTTGVPYkk0SlE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
+    },
+    {
+      "id": "015f34eb990a",
+      "title": "Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden",
+      "published": "2026-12-23T15:34:40+00:00",
+      "summary": "Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden&nbsp;&nbsp;Merkur.de",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs"
+        }
+      ]
     },
     {
       "id": "3fef8c138130",
@@ -10619,25 +10415,6 @@
       ]
     },
     {
-      "id": "abae5a8dc90c",
-      "title": "Petosemtamab: hohes Ansprechren bei metastasiertem Darmkrebs - JOURNAL ONKOLOGIE",
-      "published": "2026-11-30T11:00:59+00:00",
-      "summary": "Petosemtamab: hohes Ansprechren bei metastasiertem Darmkrebs&nbsp;&nbsp;JOURNAL ONKOLOGIE",
-      "sources": [
-        {
-          "name": "JOURNAL ONKOLOGIE",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTJkdnpXcnhLekRJTlBsbkdMdk8ybDhwN2JQQkdpdEhfbDY5UDY0NTlTY0JQODhRY2twcUItUnNyWW9IYjM3M09hRThva3pvSDN2bmtQVUVtc253ejhFc2dKd1BfcUVvbFNROHBrZUdvb3pUa2FhOHdIVTVqUnRFbTJ0c0hTVHdMQTI0LWN5NXhSalVOOXBzREliNkU?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Onkologie"
-        }
-      ]
-    },
-    {
       "id": "44eeac538612",
       "title": "Alleinerziehend mit einem Sohn mit ADHS: So hat eine Mellerin ihren Alltag neu organisiert",
       "published": "2026-12-06T13:10:00+00:00",
@@ -11005,44 +10782,6 @@
           "type": "indication",
           "name": "neurotic disorder",
           "keyword": "Neurose"
-        }
-      ]
-    },
-    {
-      "id": "24e48f277b9d",
-      "title": "Narkolepsie: Übermüdet, überfordert und übersehen - DocCheck News",
-      "published": "2026-11-30T14:34:57+00:00",
-      "summary": "Narkolepsie: Übermüdet, überfordert und übersehen&nbsp;&nbsp;DocCheck News",
-      "sources": [
-        {
-          "name": "DocCheck News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzRmalgzZ3M5bmtzclpaUVoyc0laS3RvZXljeDlCaW9nWW1nb2pZX0VoRWd0SUpVdEJaM21ab0R2RnNlUFBkd1hFU1hsRlMxbU1iMVkxMTdraHFiSDlCdFk1WjNvZTE4ajY0blVhakVFcURJblowend6ZGx2Z3Q1ZjlQczItdlc0bWZMMzIyS3J0ZU5XV2twV3FWaWVYaEE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "narcolepsy",
-          "keyword": "Narkolepsie"
-        }
-      ]
-    },
-    {
-      "id": "77bdfcff9d1f",
-      "title": "Med Uni Graz: Licht gegen Mundsoor – Projekt mit Äthiopien",
-      "published": "2026-11-30T11:55:16+00:00",
-      "summary": "Med Uni Graz: Licht gegen Mundsoor – Projekt mit Äthiopien&nbsp;&nbsp;austria.com",
-      "sources": [
-        {
-          "name": "austria.com",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcFFSY3dNcjQxNzFfM19TUThUN1duS0lUSWp2UHhkWk5ZVXRGZXpXSERVMUd1d0tEV09xZmx4RGpCRFR6OXZnam8wbFpHaVYtWkhTU1JLUk9kd2w0WHpfdDdRbEU1bTcxamEwanRtbTlkaV9SMVpsYks2X1hJTDlqRzFXejVQYjNPOXlNNExoNmxWZGppS281RFdMTHBQZTJR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "oral candidiasis",
-          "keyword": "Mundsoor"
         }
       ]
     },
@@ -11742,25 +11481,6 @@
           "type": "indication",
           "name": "vulvar neoplasm",
           "keyword": "Vulvakarzinom"
-        }
-      ]
-    },
-    {
-      "id": "5c016fe1ec66",
-      "title": "Schwedische Studie zu Vitamin-D-Mangel: Der Zeitpunkt der Blutabnahme ist entscheidend",
-      "published": "2026-11-30T12:10:00+00:00",
-      "summary": "Schwedische Studie zu Vitamin-D-Mangel: Der Zeitpunkt der Blutabnahme ist entscheidend&nbsp;&nbsp;CHIP",
-      "sources": [
-        {
-          "name": "CHIP",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOS1ENGhsckdRVDhDc3FLNmhtaktYN3ZHTnVXZzVnajQxQnd4NnlxalR0UUt3Yi1IWmpqY0c1LUtKYUdFNllWdUM1MFhncm9fVWwyYkwtSHM1aWREZjI4MXRoRExNQXg4dEtZQUF0a0hLV0Q0dVZGUGJ3NUxWWWRvY19xVEhLbWl6X2kwdU5nVWZhRkViV2VVYVFvLU1oazBFWVY3YWpGZERNbkZ2S0ZDeEJOQ0I0dFZtRUJkWDVpRzdhTDVUaUxTeWZNeVh0ZFUxU0R5aFhxQ240aktHNFpXLXlsYmtKWjZBV1BQQ0lwM2FJblRrQ2V6bXg5QzRySWpD?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "obsolete vitamin d deficiency",
-          "keyword": "Vitamin-D-Mangel"
         }
       ]
     }
