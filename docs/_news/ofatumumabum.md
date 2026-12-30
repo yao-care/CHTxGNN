@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ofatumumabum. 4 vorhergesagte Indikationen."
 permalink: /news/ofatumumabum/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Ofatumumabum
@@ -65,6 +65,26 @@ Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMk53S2t
 <span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [aktien.news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5)
+
+---
+
+### [Neuer Krebs-Rückschlag bei Patrice Aminati (31)](https://news.google.com/rss/articles/CBMiowFBVV95cUxNajhmbHp3S3NBY3JCU1ZzX2ZUOEZkZkE4NnBjWFpCMmFPMFB2c2Zpb3hDRlN2MHFWSHkxWHUyZlU1eXlFVTh6ZDY1Z2dFa0YyZkRpTUNFUWhDTXZOc3pHbjkwVDd0S1RpaWdrLS16Ml9fZHJKemVVZmFPb244dVMtNG1qQV9QeDNWR0tHT2pBTXBCNkllNkp4QUxmUjl0eVBhWG9z?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [Blick](https://news.google.com/rss/articles/CBMiowFBVV95cUxNajhmbHp3S3NBY3JCU1ZzX2ZUOEZkZkE4NnBjWFpCMmFPMFB2c2Zpb3hDRlN2MHFWSHkxWHUyZlU1eXlFVTh6ZDY1Z2dFa0YyZkRpTUNFUWhDTXZOc3pHbjkwVDd0S1RpaWdrLS16Ml9fZHJKemVVZmFPb244dVMtNG1qQV9QeDNWR0tHT2pBTXBCNkllNkp4QUxmUjl0eVBhWG9z?oc=5)
+
+---
+
+### ["Wenige Asse im Ärmel": Dresdnerin Patrice Aminati muss neuen Krebs-Rückschlag verkraften - t-online](https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tmaHV2bU5PZ2gzWDNlRGJiY29kMDRHbFF6SDM3anM0cV9TMzI3ZnJKN2kxajJ3Sll5SzdMR0tUcnJMZG5UMmZfWmpKeEQxdm05LTlKdTlrazZGNGJQMDRwbXE1S0poRkQzU2VtMC1KWEpCcnJ2MlNRY1N2ZmhJanRkMlpxREZ5NGNKU0xoOVpZMEQ5NXdtU0V0WlBUN0ZEZnVYdUt2MmhYQnowX3kxTUM2akplUG1VWktLTm5vaUZ1QmI1Q1E2dzJSNUw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Krebs</span>
+
+<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
+
+Quelle: [t-online – Dresden](https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tmaHV2bU5PZ2gzWDNlRGJiY29kMDRHbFF6SDM3anM0cV9TMzI3ZnJKN2kxajJ3Sll5SzdMR0tUcnJMZG5UMmZfWmpKeEQxdm05LTlKdTlrazZGNGJQMDRwbXE1S0poRkQzU2VtMC1KWEpCcnJ2MlNRY1N2ZmhJanRkMlpxREZ5NGNKU0xoOVpZMEQ5NXdtU0V0WlBUN0ZEZnVYdUt2MmhYQnowX3kxTUM2akplUG1VWktLTm5vaUZ1QmI1Q1E2dzJSNUw?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR
 <span class="news-basis">Bezug: “cancer” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMicEFVX3lxTE5ybVhwR1lLX0d4QzhfNEdHMXFkUUhKU3paX0Y5NkFXMThjVVYxOUQ2RVFaT2VwbnZDeDlDR254Uy1FLTBYeEtjMUFMa1lwRzEwN0NDbGVrdzJwTkgzYjBrM2tZYlJrakhDU1ZwcXpjejM?oc=5)
-
----
-
-### [Fischöl gegen Krebs? Studie zeigt überraschende Wirkung von Omega-3-Fettsäuren - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Krebs</span>
-
-<span class="news-basis">Bezug: “Krebs” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjR0S3RFdHl0WTktUzlSX3ptTUFwY2pyQ3RFVWVTSDA0T3FXbWRJbmdfZmpxcExrUnNLMXlVUE5sZzVEY2Rsa3hLRnJIZkN0MlVUUTU4QzRSSGdBUXFnZjJWcUNQSzl1M0hBbDJGbVFwT01xQVQyelZjRGhaMzZYMHRuTDlzQ09hRDJpQ1UtLW9wTlRDdDUtZnh5Yw?oc=5)
-
----
-
-### [Ein 20-jähriger Mann entdeckt nach tagelangen Brustschmerzen einen seltenen, bösartigen Tumor.](https://news.google.com/rss/articles/CBMingFBVV95cUxNSmN2dUJCMTFrdkVUWkY2TDRlcTBjRFRtbzlwQWNhWTdWa1lDTl9YVFBmRWhsSUQwS2hteEROTjN6UWhtRUdHb0RwTmJSZzFlSEhkZHlnZmU3VGJUSHVmVF9jbVQ1RWJ4cFZYSElrMDFHWE5QaFNMUnpVVXp1X0NvUVI3Q2VnUDZNaEZPRDM1eG5yeTVjY0xsdXA4Rzlxdw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Tumor</span>
-
-<span class="news-basis">Bezug: “Tumor” → vorhergesagte Indikation „Follikuläres Lymphom (follicular lymphoma)“ (L2)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNSmN2dUJCMTFrdkVUWkY2TDRlcTBjRFRtbzlwQWNhWTdWa1lDTl9YVFBmRWhsSUQwS2hteEROTjN6UWhtRUdHb0RwTmJSZzFlSEhkZHlnZmU3VGJUSHVmVF9jbVQ1RWJ4cFZYSElrMDFHWE5QaFNMUnpVVXp1X0NvUVI3Q2VnUDZNaEZPRDM1eG5yeTVjY0xsdXA4Rzlxdw?oc=5)
 
 ---
 
