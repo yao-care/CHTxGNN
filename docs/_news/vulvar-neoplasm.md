@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Vulvakarzinom (vulvar neoplasm)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Vulvakarzinom (vulvar neoplasm). 4 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Vulvakarzinom (vulvar neoplasm). 3 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/vulvar-neoplasm/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Vulvakarzinom (vulvar neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vulvakarzinom (vulvar neoplasm)?">
-<strong>Vulvakarzinom (vulvar neoplasm)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Vulvakarzinom (vulvar neoplasm)</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Vulvakarzinom“ 
 </ul>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (3)
 
 ### [Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht - mgo medizin](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5)
 
@@ -53,14 +53,6 @@ Quelle: [Medscape](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFRLSWNV
 2026-12-01
 
 Quelle: [medonline](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzNadUZtT3BiLWpIQnhPNjZhN0NWZWVMc3VlV1VNR1dsMlJsd2kzNk8xSGVtV1c5RGp1VDRQbDdGanZ4dXZzVzEzZ2c3cGZhYmZ0UTktek9FaGRnYWlLX1JjM1IyRGtfLVhwQUt0WnVFbnUycW5nZUJVY3RlNDhTVHFfTkJyZ3psU2c?oc=5)
-
----
-
-### [Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TTVBHblhjM2FMbnR1MTR1bDNldENndHlEVVFZanV1OXh5czZxb3pmZWhtS1NNNEZTc2ZidklIMUFWNHRDdl9UbDEwaDluX09ueXMwVzIxNHF5WW5IZlFadUh3WkY2UVhjNmdrWG1TXzUzSnZWYnZscHVpVmg?oc=5)
-
-2026-11-30
-
-Quelle: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TTVBHblhjM2FMbnR1MTR1bDNldENndHlEVVFZanV1OXh5czZxb3pmZWhtS1NNNEZTc2ZidklIMUFWNHRDdl9UbDEwaDluX09ueXMwVzIxNHF5WW5IZlFadUh3WkY2UVhjNmdrWG1TXzUzSnZWYnZscHVpVmg?oc=5)
 
 ---
 

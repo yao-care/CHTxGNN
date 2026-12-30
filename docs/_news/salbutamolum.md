@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Salbutamolum. 8 vorhergesagte Indikationen."
 permalink: /news/salbutamolum/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Salbutamolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Salbutamolum?">
-<strong>Salbutamolum</strong> hat derzeit <strong>24 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Salbutamolum</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <p><a href="{{ '/drugs/salbutamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (24)
+## Verwandte Nachrichten (23)
 
 ### [TGA-Rückruf: Pflanzliches Erkältungsmittel kann Anaphylaxie auslösen - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
 
@@ -269,16 +269,6 @@ Quelle: [weekend.at](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ09TbE
 <span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
 
 Quelle: [Gesundheitskasse](https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZmd5ZF9Ubmo3YkNRVEJlMGtnVzhDZnhYSEVmeG1hRWRFR3BqR2JrdzRtNjFMMk13YVJhb2wwUjJpVThzTkprYnBBNVRYMkw4MlFQQzR3UUh0NTVZdlhSTnRBUnJhMDVGLUwzb0V1ZG9jVlVLSU1SQzVON3g?oc=5)
-
----
-
-### [Orexo hat zulassungsrelevante Studie zu OX640 gegen Anaphylaxie gestartet - MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Anaphylaxie</span>
-
-<span class="news-basis">Bezug: “Anaphylaxie” → vorhergesagte Indikation „anaphylaxis“ (L5)</span>
-
-Quelle: [MarketScreener Deutschland](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5)
 
 ---
 

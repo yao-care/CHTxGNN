@@ -1,7 +1,26 @@
 {
-  "generated": "2026-12-30T02:17:02.791540+00:00",
+  "generated": "2026-12-30T09:55:43.278261+00:00",
   "count": 559,
   "news": [
+    {
+      "id": "298e6a3c7b41",
+      "title": "Alzheimer vor 65: Hörprobleme treten schon lange vor der Diagnose häufiger auf",
+      "published": "2026-12-30T09:17:09+00:00",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "873a39a13892",
       "title": "ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse",
@@ -67,6 +86,166 @@
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "688da25df133",
+      "title": "Nach Krebs-Diagnose: Johann Lafer kaufte Perücke für 3.500 Euro – warum er sie nie öffentlich trug",
+      "published": "2026-12-28T09:03:52+00:00",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMk53S2t6ZXJmS1NoUTExY3pGNnBMX2RJMkJUclMwNlBWWXNLenFEWlI4RC1lUW9oWTZnVThSZ0RlUHpfQ0V0S0UyUl9RZmN1Tld2Z09hbFdkeEZNUzUtTWxfVTctOGZIclhOWjNqdEphUW9TMGVScWFVQ0JTRHNNdl93N3pRamJNQ3ZldmZzNEZJTmRmX19fdkdYbXJQNTZQSTVJUTdlNUp6d0N0cktoQnlOQm56WG1RdnB0VnJGN1JOR1E0YlZ4bHktUEhlalVFdEo4elNTQkFYZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da2693261045",
+      "title": "Seminarist erleidet Hirnblutung Tage nach Audienz bei Papst Leo XIV.",
+      "published": "2026-12-27T21:04:20+00:00",
+      "sources": [
+        {
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWtRaVBJRWVfeGZRZ1RGTWdSWGtvYklBWTJMUU96RjVhNW8xWjlwaC1HNG5KRXE3Rl9qX0s3Z3RVUlM5ZzBtY0VkRUU4ZmVuVWhsYy12Y2FBdDZRbV9BcFlnZmo5bEhHUXhZNGhyQ1hJenNPaTVUMzkyeXpOeWhDYzVhdUxacXR4azJLV2dFTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Hirnblutung",
+          "related_drugs": [
+            {
+              "slug": "amlodipinum",
+              "name": "Amlodipinum",
+              "url": "/drugs/amlodipinum/"
+            },
+            {
+              "slug": "ramiprilum",
+              "name": "Ramiprilum",
+              "url": "/drugs/ramiprilum/"
+            },
+            {
+              "slug": "telmisartanum",
+              "name": "Telmisartanum",
+              "url": "/drugs/telmisartanum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7008366a2714",
+      "title": "Francesco Vairano wurde wegen einer Gehirnblutung ins Krankenhaus in Neapel eingeliefert",
+      "published": "2026-12-27T17:38:00+00:00",
+      "sources": [
+        {
+          "name": "Notizie.it",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTnJwN2hBbVNjZTI3Z1ozaUZwSmQ3Wk1kNFBLRDdLVms4dkJUQlEtMmRISXpLLWZWWTJQcXY0dm84eF9YSnpqQjdtd1BzeFRubl9sbjVrSVczNkNIM3oyemJrY0JTNXJUVXRBejN6U2tZTTlURnRDeUd5WE11S0Q4TUt0c0k1bUhMSUdDdkZ0SC0zUXJmZWs4VVY3Vzdxa0FMOUpmWFFiZlo5YVl6Zl9aMy1EOEVmUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Gehirnblutung",
+          "related_drugs": [
+            {
+              "slug": "amlodipinum",
+              "name": "Amlodipinum",
+              "url": "/drugs/amlodipinum/"
+            },
+            {
+              "slug": "ramiprilum",
+              "name": "Ramiprilum",
+              "url": "/drugs/ramiprilum/"
+            },
+            {
+              "slug": "telmisartanum",
+              "name": "Telmisartanum",
+              "url": "/drugs/telmisartanum/"
             }
           ]
         }
@@ -157,6 +336,291 @@
               "slug": "vandetanibum",
               "name": "Vandetanibum",
               "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "183ba7f6a794",
+      "title": "Ein Polizist aus der Polizeistation spendet Blutplättchen, um einen Patienten mit Hirnblutung in kritischem Zustand zu retten.",
+      "published": "2026-12-25T11:01:56+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0RwUWNyREo1S0F4eXVyTEVKdzhhWlh4a1Rkc1owdGNqMnFiVDJzajZpN2hZeHp4aWxTa3NhY3Y2TkI0ZUVfYk5ucXhpTlVLUDVwQ1JFajdiZjl3Y3MwQlczYklpTmhyM3BIckhhdVhRMUlQX0pNRlFmNUZwRHA5bjlldkwxclNxSHlXSjBlampTWVBOSTFuNUFkaUIxMlphb1JlWFVjVEtqdTlh?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "Hirnblutung",
+          "related_drugs": [
+            {
+              "slug": "amlodipinum",
+              "name": "Amlodipinum",
+              "url": "/drugs/amlodipinum/"
+            },
+            {
+              "slug": "ramiprilum",
+              "name": "Ramiprilum",
+              "url": "/drugs/ramiprilum/"
+            },
+            {
+              "slug": "telmisartanum",
+              "name": "Telmisartanum",
+              "url": "/drugs/telmisartanum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab83b61332e6",
+      "title": "Starkes Schwitzen in der Nacht: Wann kann es ein Warnzeichen für Krebs sein? - Gazeta Express",
+      "published": "2026-12-23T18:34:00+00:00",
+      "sources": [
+        {
+          "name": "Gazeta Express",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmRNdUFNZ2pHS2NUSWs5aFZBN0lTOUlSTmZzTHBuUURoNWlnbmFlZ0lMWWpOMkNWUmFBNXdPZ0t1Rjdhem15eWNWZDJiVW1aQUd4U0dNLWd2dDZKR2lUbnYwVGVCckY2bGJUR1BWekVGODJ3OGN5RGcwVzVVTWQtU3NfSVh1SXN5bFZna0Q2eFptcVg3ZHVhVHZqeXQ1RWJPRlRCTGlZNUh3dGlqV1pPUllEQXBfRkFKZjVTTGVPYkk0SlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "015f34eb990a",
+      "title": "Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden",
+      "published": "2026-12-23T15:34:40+00:00",
+      "sources": [
+        {
+          "name": "Merkur.de",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -433,76 +897,6 @@
       ]
     },
     {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "59b0dff46b4c",
       "title": "„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten",
       "published": "2026-12-27T15:30:00+00:00",
@@ -708,346 +1102,6 @@
           "name": "alzheimer disease",
           "keyword": "Demenz",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "688da25df133",
-      "title": "Nach Krebs-Diagnose: Johann Lafer kaufte Perücke für 3.500 Euro – warum er sie nie öffentlich trug",
-      "published": "2026-12-28T09:03:52+00:00",
-      "sources": [
-        {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMk53S2t6ZXJmS1NoUTExY3pGNnBMX2RJMkJUclMwNlBWWXNLenFEWlI4RC1lUW9oWTZnVThSZ0RlUHpfQ0V0S0UyUl9RZmN1Tld2Z09hbFdkeEZNUzUtTWxfVTctOGZIclhOWjNqdEphUW9TMGVScWFVQ0JTRHNNdl93N3pRamJNQ3ZldmZzNEZJTmRmX19fdkdYbXJQNTZQSTVJUTdlNUp6d0N0cktoQnlOQm56WG1RdnB0VnJGN1JOR1E0YlZ4bHktUEhlalVFdEo4elNTQkFYZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs",
-          "related_drugs": [
-            {
-              "slug": "bendamustinum",
-              "name": "Bendamustinum",
-              "url": "/drugs/bendamustinum/"
-            },
-            {
-              "slug": "cytarabinum",
-              "name": "Cytarabinum",
-              "url": "/drugs/cytarabinum/"
-            },
-            {
-              "slug": "docetaxelum",
-              "name": "Docetaxelum",
-              "url": "/drugs/docetaxelum/"
-            },
-            {
-              "slug": "everolimusum",
-              "name": "Everolimusum",
-              "url": "/drugs/everolimusum/"
-            },
-            {
-              "slug": "idelalisibum",
-              "name": "Idelalisibum",
-              "url": "/drugs/idelalisibum/"
-            },
-            {
-              "slug": "lenalidomidum",
-              "name": "Lenalidomidum",
-              "url": "/drugs/lenalidomidum/"
-            },
-            {
-              "slug": "lenvatinibum",
-              "name": "Lenvatinibum",
-              "url": "/drugs/lenvatinibum/"
-            },
-            {
-              "slug": "ofatumumabum",
-              "name": "Ofatumumabum",
-              "url": "/drugs/ofatumumabum/"
-            },
-            {
-              "slug": "oxaliplatinum",
-              "name": "Oxaliplatinum",
-              "url": "/drugs/oxaliplatinum/"
-            },
-            {
-              "slug": "panobinostatum",
-              "name": "Panobinostatum",
-              "url": "/drugs/panobinostatum/"
-            },
-            {
-              "slug": "pazopanibum",
-              "name": "Pazopanibum",
-              "url": "/drugs/pazopanibum/"
-            },
-            {
-              "slug": "regorafenibum",
-              "name": "Regorafenibum",
-              "url": "/drugs/regorafenibum/"
-            },
-            {
-              "slug": "sunitinibum",
-              "name": "Sunitinibum",
-              "url": "/drugs/sunitinibum/"
-            },
-            {
-              "slug": "vandetanibum",
-              "name": "Vandetanibum",
-              "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "da2693261045",
-      "title": "Seminarist erleidet Hirnblutung Tage nach Audienz bei Papst Leo XIV.",
-      "published": "2026-12-27T21:04:20+00:00",
-      "sources": [
-        {
-          "name": "Periskopi",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWtRaVBJRWVfeGZRZ1RGTWdSWGtvYklBWTJMUU96RjVhNW8xWjlwaC1HNG5KRXE3Rl9qX0s3Z3RVUlM5ZzBtY0VkRUU4ZmVuVWhsYy12Y2FBdDZRbV9BcFlnZmo5bEhHUXhZNGhyQ1hJenNPaTVUMzkyeXpOeWhDYzVhdUxacXR4azJLV2dFTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "Hirnblutung",
-          "related_drugs": [
-            {
-              "slug": "amlodipinum",
-              "name": "Amlodipinum",
-              "url": "/drugs/amlodipinum/"
-            },
-            {
-              "slug": "ramiprilum",
-              "name": "Ramiprilum",
-              "url": "/drugs/ramiprilum/"
-            },
-            {
-              "slug": "telmisartanum",
-              "name": "Telmisartanum",
-              "url": "/drugs/telmisartanum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "183ba7f6a794",
-      "title": "Ein Polizist aus der Polizeistation spendet Blutplättchen, um einen Patienten mit Hirnblutung in kritischem Zustand zu retten.",
-      "published": "2026-12-25T11:01:56+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0RwUWNyREo1S0F4eXVyTEVKdzhhWlh4a1Rkc1owdGNqMnFiVDJzajZpN2hZeHp4aWxTa3NhY3Y2TkI0ZUVfYk5ucXhpTlVLUDVwQ1JFajdiZjl3Y3MwQlczYklpTmhyM3BIckhhdVhRMUlQX0pNRlFmNUZwRHA5bjlldkwxclNxSHlXSjBlampTWVBOSTFuNUFkaUIxMlphb1JlWFVjVEtqdTlh?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "Hirnblutung",
-          "related_drugs": [
-            {
-              "slug": "amlodipinum",
-              "name": "Amlodipinum",
-              "url": "/drugs/amlodipinum/"
-            },
-            {
-              "slug": "ramiprilum",
-              "name": "Ramiprilum",
-              "url": "/drugs/ramiprilum/"
-            },
-            {
-              "slug": "telmisartanum",
-              "name": "Telmisartanum",
-              "url": "/drugs/telmisartanum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ab83b61332e6",
-      "title": "Starkes Schwitzen in der Nacht: Wann kann es ein Warnzeichen für Krebs sein? - Gazeta Express",
-      "published": "2026-12-23T18:34:00+00:00",
-      "sources": [
-        {
-          "name": "Gazeta Express",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmRNdUFNZ2pHS2NUSWs5aFZBN0lTOUlSTmZzTHBuUURoNWlnbmFlZ0lMWWpOMkNWUmFBNXdPZ0t1Rjdhem15eWNWZDJiVW1aQUd4U0dNLWd2dDZKR2lUbnYwVGVCckY2bGJUR1BWekVGODJ3OGN5RGcwVzVVTWQtU3NfSVh1SXN5bFZna0Q2eFptcVg3ZHVhVHZqeXQ1RWJPRlRCTGlZNUh3dGlqV1pPUllEQXBfRkFKZjVTTGVPYkk0SlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs",
-          "related_drugs": [
-            {
-              "slug": "bendamustinum",
-              "name": "Bendamustinum",
-              "url": "/drugs/bendamustinum/"
-            },
-            {
-              "slug": "cytarabinum",
-              "name": "Cytarabinum",
-              "url": "/drugs/cytarabinum/"
-            },
-            {
-              "slug": "docetaxelum",
-              "name": "Docetaxelum",
-              "url": "/drugs/docetaxelum/"
-            },
-            {
-              "slug": "everolimusum",
-              "name": "Everolimusum",
-              "url": "/drugs/everolimusum/"
-            },
-            {
-              "slug": "idelalisibum",
-              "name": "Idelalisibum",
-              "url": "/drugs/idelalisibum/"
-            },
-            {
-              "slug": "lenalidomidum",
-              "name": "Lenalidomidum",
-              "url": "/drugs/lenalidomidum/"
-            },
-            {
-              "slug": "lenvatinibum",
-              "name": "Lenvatinibum",
-              "url": "/drugs/lenvatinibum/"
-            },
-            {
-              "slug": "ofatumumabum",
-              "name": "Ofatumumabum",
-              "url": "/drugs/ofatumumabum/"
-            },
-            {
-              "slug": "oxaliplatinum",
-              "name": "Oxaliplatinum",
-              "url": "/drugs/oxaliplatinum/"
-            },
-            {
-              "slug": "panobinostatum",
-              "name": "Panobinostatum",
-              "url": "/drugs/panobinostatum/"
-            },
-            {
-              "slug": "pazopanibum",
-              "name": "Pazopanibum",
-              "url": "/drugs/pazopanibum/"
-            },
-            {
-              "slug": "regorafenibum",
-              "name": "Regorafenibum",
-              "url": "/drugs/regorafenibum/"
-            },
-            {
-              "slug": "sunitinibum",
-              "name": "Sunitinibum",
-              "url": "/drugs/sunitinibum/"
-            },
-            {
-              "slug": "vandetanibum",
-              "name": "Vandetanibum",
-              "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "015f34eb990a",
-      "title": "Den Krebs besiegt – und übers Eishockey zurück zu alter Stärke gefunden",
-      "published": "2026-12-23T15:34:40+00:00",
-      "sources": [
-        {
-          "name": "Merkur.de",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcm8ybEhQZ3ZtVW9Cc1FyM3ozY2lET3dRTWl1MDVyY1dfS0tiSHkxdnZQaW93QjV3V3lSallIWWVzOWNEaGNfdUJNeWxEV0VUUFJMT3UzbUJ2LU9tREtLRGVkTFVHNXl5cURwa0x4anQtTXFxaVRrX2cybUNpNzNDSndpa283c3VPYzJMSjVIU0VyR1BPREI3S2pDSi00bHR6S1haMXNPZm93UXB0YkxaT0x0eHZhdG10eVBYcFFqeEl3dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Krebs",
-          "related_drugs": [
-            {
-              "slug": "bendamustinum",
-              "name": "Bendamustinum",
-              "url": "/drugs/bendamustinum/"
-            },
-            {
-              "slug": "cytarabinum",
-              "name": "Cytarabinum",
-              "url": "/drugs/cytarabinum/"
-            },
-            {
-              "slug": "docetaxelum",
-              "name": "Docetaxelum",
-              "url": "/drugs/docetaxelum/"
-            },
-            {
-              "slug": "everolimusum",
-              "name": "Everolimusum",
-              "url": "/drugs/everolimusum/"
-            },
-            {
-              "slug": "idelalisibum",
-              "name": "Idelalisibum",
-              "url": "/drugs/idelalisibum/"
-            },
-            {
-              "slug": "lenalidomidum",
-              "name": "Lenalidomidum",
-              "url": "/drugs/lenalidomidum/"
-            },
-            {
-              "slug": "lenvatinibum",
-              "name": "Lenvatinibum",
-              "url": "/drugs/lenvatinibum/"
-            },
-            {
-              "slug": "ofatumumabum",
-              "name": "Ofatumumabum",
-              "url": "/drugs/ofatumumabum/"
-            },
-            {
-              "slug": "oxaliplatinum",
-              "name": "Oxaliplatinum",
-              "url": "/drugs/oxaliplatinum/"
-            },
-            {
-              "slug": "panobinostatum",
-              "name": "Panobinostatum",
-              "url": "/drugs/panobinostatum/"
-            },
-            {
-              "slug": "pazopanibum",
-              "name": "Pazopanibum",
-              "url": "/drugs/pazopanibum/"
-            },
-            {
-              "slug": "regorafenibum",
-              "name": "Regorafenibum",
-              "url": "/drugs/regorafenibum/"
-            },
-            {
-              "slug": "sunitinibum",
-              "name": "Sunitinibum",
-              "url": "/drugs/sunitinibum/"
-            },
-            {
-              "slug": "vandetanibum",
-              "name": "Vandetanibum",
-              "url": "/drugs/vandetanibum/"
-            }
-          ]
         }
       ]
     },
@@ -27189,51 +27243,6 @@
       ]
     },
     {
-      "id": "a50f079e52ce",
-      "title": "Orexo hat zulassungsrelevante Studie zu OX640 gegen Anaphylaxie gestartet - MarketScreener Deutschland",
-      "published": "2026-11-30T08:06:17+00:00",
-      "sources": [
-        {
-          "name": "MarketScreener Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzZxN0Z4Nkpnb21paFdwcmZINURTbmN2dFBDX1dxQ2JldEJVQVIzSnJUbUF2dW5lYl9JZGo3V3BidjB1R2VQZDdublFzYW9UaHp2QnYxVkNyaG1YekRERVpMWVRvbUI3Yk82THh6Ry02Vldtb1Y4VXp2UXFFbTdvT2tfYkVtTldicHExZC1YQXRWclhHdGZsNC1nZ09YMHpFdnVwc1dESUFhYVpVSDhPMzZRMlRrNmFvTjVLZU9EZjRDSl92OFJGX2xIS0pFeWVDRDFVOWtR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "Anaphylaxie",
-          "related_drugs": [
-            {
-              "slug": "indacaterolum",
-              "name": "Indacaterolum",
-              "url": "/drugs/indacaterolum/"
-            },
-            {
-              "slug": "methocarbamolum",
-              "name": "Methocarbamolum",
-              "url": "/drugs/methocarbamolum/"
-            },
-            {
-              "slug": "regadenosonum",
-              "name": "Regadenosonum",
-              "url": "/drugs/regadenosonum/"
-            },
-            {
-              "slug": "salbutamolum",
-              "name": "Salbutamolum",
-              "url": "/drugs/salbutamolum/"
-            },
-            {
-              "slug": "sulthiame",
-              "name": "Sulthiame",
-              "url": "/drugs/sulthiame/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "77c0e1d553fe",
       "title": "Bluttest für Restless Legs: Ferritin- & Eisen-Hinweise - Kantesti - AI Blood Test Analyzer",
       "published": "2026-12-01T08:00:00+00:00",
@@ -29542,31 +29551,6 @@
               "slug": "calcitriolum",
               "name": "Calcitriolum",
               "url": "/drugs/calcitriolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "db4dc819b6b7",
-      "title": "Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht",
-      "published": "2026-11-30T09:39:53+00:00",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TTVBHblhjM2FMbnR1MTR1bDNldENndHlEVVFZanV1OXh5czZxb3pmZWhtS1NNNEZTc2ZidklIMUFWNHRDdl9UbDEwaDluX09ueXMwVzIxNHF5WW5IZlFadUh3WkY2UVhjNmdrWG1TXzUzSnZWYnZscHVpVmg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vulvar neoplasm",
-          "keyword": "Vulvakarzinom",
-          "related_drugs": [
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
             }
           ]
         }

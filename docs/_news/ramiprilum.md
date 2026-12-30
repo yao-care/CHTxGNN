@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Ramiprilum. 9 vorhergesagte Indikationen."
 permalink: /news/ramiprilum/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Nachrichten zu Ramiprilum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Ramiprilum?">
-<strong>Ramiprilum</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Ramiprilum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ramiprilum mit den
 <p><a href="{{ '/drugs/ramiprilum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (11)
 
 ### [Seminarist erleidet Hirnblutung Tage nach Audienz bei Papst Leo XIV.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWtRaVBJRWVfeGZRZ1RGTWdSWGtvYklBWTJMUU96RjVhNW8xWjlwaC1HNG5KRXE3Rl9qX0s3Z3RVUlM5ZzBtY0VkRUU4ZmVuVWhsYy12Y2FBdDZRbV9BcFlnZmo5bEhHUXhZNGhyQ1hJenNPaTVUMzkyeXpOeWhDYzVhdUxacXR4azJLV2dFTQ?oc=5)
 
@@ -50,6 +50,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Ramiprilum mit den
 <span class="news-basis">Bezug: “Hirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
 
 Quelle: [Periskopi](https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWtRaVBJRWVfeGZRZ1RGTWdSWGtvYklBWTJMUU96RjVhNW8xWjlwaC1HNG5KRXE3Rl9qX0s3Z3RVUlM5ZzBtY0VkRUU4ZmVuVWhsYy12Y2FBdDZRbV9BcFlnZmo5bEhHUXhZNGhyQ1hJenNPaTVUMzkyeXpOeWhDYzVhdUxacXR4azJLV2dFTQ?oc=5)
+
+---
+
+### [Francesco Vairano wurde wegen einer Gehirnblutung ins Krankenhaus in Neapel eingeliefert](https://news.google.com/rss/articles/CBMitgFBVV95cUxPTnJwN2hBbVNjZTI3Z1ozaUZwSmQ3Wk1kNFBLRDdLVms4dkJUQlEtMmRISXpLLWZWWTJQcXY0dm84eF9YSnpqQjdtd1BzeFRubl9sbjVrSVczNkNIM3oyemJrY0JTNXJUVXRBejN6U2tZTTlURnRDeUd5WE11S0Q4TUt0c0k1bUhMSUdDdkZ0SC0zUXJmZWs4VVY3Vzdxa0FMOUpmWFFiZlo5YVl6Zl9aMy1EOEVmUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Gehirnblutung</span>
+
+<span class="news-basis">Bezug: “Gehirnblutung” → vorhergesagte Indikation „intracerebral hemorrhage“ (L5)</span>
+
+Quelle: [Notizie.it](https://news.google.com/rss/articles/CBMitgFBVV95cUxPTnJwN2hBbVNjZTI3Z1ozaUZwSmQ3Wk1kNFBLRDdLVms4dkJUQlEtMmRISXpLLWZWWTJQcXY0dm84eF9YSnpqQjdtd1BzeFRubl9sbjVrSVczNkNIM3oyemJrY0JTNXJUVXRBejN6U2tZTTlURnRDeUd5WE11S0Q4TUt0c0k1bUhMSUdDdkZ0SC0zUXJmZWs4VVY3Vzdxa0FMOUpmWFFiZlo5YVl6Zl9aMy1EOEVmUQ?oc=5)
 
 ---
 
