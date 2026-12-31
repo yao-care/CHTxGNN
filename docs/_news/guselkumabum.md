@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Guselkumabum. 8 vorhergesagte Indikationen."
 permalink: /news/guselkumabum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Guselkumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Guselkumabum?">
-<strong>Guselkumabum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Guselkumabum</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Guselkumabum mit d
 <p><a href="{{ '/drugs/guselkumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (8)
 
 ### [Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5)
 
@@ -119,16 +119,6 @@ Quelle: [Nordkurier](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUQ3Mk
 <span class="news-basis">Bezug: “Schuppenflechte” → ursprüngliche Indikation</span>
 
 Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSkdFNXRid3JrT3pDTlFTM2xkWkllUm03amJkanJ1QlU2Mi00LWFkLU9TcU0tMmlDTHdIU3g2Y2ZhMFB3U0FtNXRGRzc4SG1KQXJaRmRkMENOazN6TEN3dndPVFR6QW5BNkhUWW9mR0xKb29oMmlXSjhZS3kwUGhJdUMyNXZBblFVLW5jWUxDSFhXXzlBeDFEODlIaDJaTDRxU3B5c1hGa3VQdE9mcWk1ZDhUajN0MjVhNFU5MA?oc=5)
-
----
-
-### [Eine frühzeitige Untersuchung auf diabetische Retinopathie schützt Ihr Augenlicht.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWVFdHFtUWZyTWZOUWpwdWN5VWZZQjJDU0xQemFhY1JkWHFfMWlRMDE0TmMxRThnRFd5OU54VjJVOVE3WkNRQnhoU2o4Ny1UcG5WNjc1bl9Nc2dMRC0tX2RBb3E3ZUt6SURrOUh1VVJMa3dZT2ZLU21ydlRTZWpjbUR0NWpKZ3l4NEg0?oc=5)
-
-2026-12-01 <span class="news-indication-tag">diabetische Retinopathie</span>
-
-<span class="news-basis">Bezug: “diabetische Retinopathie” → vorhergesagte Indikation „diabetic retinopathy“ (L5)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWVFdHFtUWZyTWZOUWpwdWN5VWZZQjJDU0xQemFhY1JkWHFfMWlRMDE0TmMxRThnRFd5OU54VjJVOVE3WkNRQnhoU2o4Ny1UcG5WNjc1bl9Nc2dMRC0tX2RBb3E3ZUt6SURrOUh1VVJMa3dZT2ZLU21ydlRTZWpjbUR0NWpKZ3l4NEg0?oc=5)
 
 ---
 

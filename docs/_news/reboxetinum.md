@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Reboxetinum. 7 vorhergesagte Indikationen."
 permalink: /news/reboxetinum/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Reboxetinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Reboxetinum?">
-<strong>Reboxetinum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Reboxetinum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Reboxetinum mit de
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 Agoraphobie</span></li>
 <li>Ohdo syndrome and variants</li>
 <li>blepharophimosis - intellectual disability syndrome, Ohdo type</li>
-<li class="indication-matched">neurotic disorder<span class="indication-tag">📰 Neurose</span></li>
+<li>neurotic disorder</li>
 <li>Keppen-Lubinsky syndrome</li>
 <li>ligneous conjunctivitis</li>
 </ul></li>
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Reboxetinum mit de
 <p><a href="{{ '/drugs/reboxetinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (1)
 
 ### [Agoraphobie: Wer der Angst ausweicht, macht sie auf Dauer stärker - Apotheken Umschau](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQVZMNXNFZE5rRVJPdS1XZTFmUGJRRTZWRnhFMFZhWENBd1AwQlYwMVphaGN6SlNTdGVpRnAzVTFuR2J1aXkyNEV1TjBrSGxHLVIyeEhkUFZDMFlkLXZpdHFvQjh0MHV6b0tvYnNOR0tqODBDSTk0YVE3dWF5QUpmMU1vdjBqRUk4TWZ0TzQtQmJsZXQwTnhXMFlKNzlOZjJRVGt5T3NuZTBOVjN3MVVnSUg1WVBGWS1pcmh4dDZIN1BzYUxiNGlJcVh5RENNZzBSWGw4aHJ6UHp4Ukp1cnZCam5XOA?oc=5)
 
@@ -48,16 +48,6 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Reboxetinum mit de
 <span class="news-basis">Bezug: “Agoraphobie” → vorhergesagte Indikation „agoraphobia“ (L5)</span>
 
 Quelle: [Apotheken Umschau](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQVZMNXNFZE5rRVJPdS1XZTFmUGJRRTZWRnhFMFZhWENBd1AwQlYwMVphaGN6SlNTdGVpRnAzVTFuR2J1aXkyNEV1TjBrSGxHLVIyeEhkUFZDMFlkLXZpdHFvQjh0MHV6b0tvYnNOR0tqODBDSTk0YVE3dWF5QUpmMU1vdjBqRUk4TWZ0TzQtQmJsZXQwTnhXMFlKNzlOZjJRVGt5T3NuZTBOVjN3MVVnSUg1WVBGWS1pcmh4dDZIN1BzYUxiNGlJcVh5RENNZzBSWGw4aHJ6UHp4Ukp1cnZCam5XOA?oc=5)
-
----
-
-### [Video: Der Fall Schroeder: Anti-Rechts-Neurose im ZDF - Apollo News](https://news.google.com/rss/articles/CBMiekFVX3lxTE9zdm5xVmpRUUw0Rm9YaWhydXNtdnRoOTdOR1JWVktwelRxQjBEN3NzMkdVNFgwUkVCVXV2c2lweEt5cm9oMUVOWWx4d0FnR20wRGp4NHROQ2w0TTVLRXNWT3JlbVJQb1dheXg0Vmlfak1yczZZYW1BNEJn?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Neurose</span>
-
-<span class="news-basis">Bezug: “Neurose” → vorhergesagte Indikation „neurotic disorder“ (L5)</span>
-
-Quelle: [Apollo News](https://news.google.com/rss/articles/CBMiekFVX3lxTE9zdm5xVmpRUUw0Rm9YaWhydXNtdnRoOTdOR1JWVktwelRxQjBEN3NzMkdVNFgwUkVCVXV2c2lweEt5cm9oMUVOWWx4d0FnR20wRGp4NHROQ2w0TTVLRXNWT3JlbVJQb1dheXg0Vmlfak1yczZZYW1BNEJn?oc=5)
 
 ---
 

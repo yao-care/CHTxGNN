@@ -59,17 +59,17 @@
     {
       "url": "/news/acitretinum/",
       "title": "Nachrichten zu Acitretinum",
-      "count": 13
+      "count": 14
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Nachrichten zu Akne (acne)",
+      "count": 7
     },
     {
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
       "count": 7
-    },
-    {
-      "url": "/news/acne/",
-      "title": "Nachrichten zu Akne (acne)",
-      "count": 6
     }
   ],
   "/drugs/adalimumabum/": [
@@ -88,12 +88,12 @@
     {
       "url": "/news/adapalenum/",
       "title": "Nachrichten zu Adapalenum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/adenosinum/": [
@@ -112,16 +112,11 @@
     {
       "url": "/news/agomelatinum/",
       "title": "Nachrichten zu Agomelatinum",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/agoraphobia/",
       "title": "Nachrichten zu Agoraphobie (agoraphobia)",
-      "count": 1
-    },
-    {
-      "url": "/news/neurotic-disorder/",
-      "title": "Nachrichten zu Neurose (neurotic disorder)",
       "count": 1
     }
   ],
@@ -237,12 +232,12 @@
     {
       "url": "/news/atomoxetinum/",
       "title": "Nachrichten zu Atomoxetinum",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -266,12 +261,12 @@
     {
       "url": "/news/atosibanum/",
       "title": "Nachrichten zu Atosibanum",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/axitinibum/": [
@@ -306,7 +301,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -382,12 +377,12 @@
     {
       "url": "/news/bimatoprostum/",
       "title": "Nachrichten zu Bimatoprostum",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/hypertension/",
@@ -522,7 +517,7 @@
     {
       "url": "/news/calcipotriol/",
       "title": "Nachrichten zu Calcipotriol",
-      "count": 10
+      "count": 8
     },
     {
       "url": "/news/psoriasis/",
@@ -532,7 +527,7 @@
     {
       "url": "/news/vulvar-neoplasm/",
       "title": "Nachrichten zu Vulvakarzinom (vulvar neoplasm)",
-      "count": 3
+      "count": 1
     }
   ],
   "/drugs/calcitriolum/": [
@@ -667,19 +662,19 @@
     {
       "url": "/news/clindamycinum/",
       "title": "Nachrichten zu Clindamycinum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/clobazamum/": [
     {
       "url": "/news/clobazamum/",
       "title": "Nachrichten zu Clobazamum",
-      "count": 23
+      "count": 22
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
@@ -689,19 +684,19 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/clonazepamum/": [
     {
       "url": "/news/clonazepamum/",
       "title": "Nachrichten zu Clonazepamum",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/clopidogrelum/": [
@@ -732,12 +727,12 @@
     {
       "url": "/news/clotrimazolum/",
       "title": "Nachrichten zu Clotrimazolum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/clozapinum/": [
@@ -777,7 +772,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -879,12 +874,12 @@
     {
       "url": "/news/denosumabum/",
       "title": "Nachrichten zu Denosumabum",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/desmopressinum/": [
@@ -973,12 +968,12 @@
     {
       "url": "/news/diazoxidum/",
       "title": "Nachrichten zu Diazoxidum",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/dimenhydrinatum/": [
@@ -997,12 +992,12 @@
     {
       "url": "/news/dobutaminum/",
       "title": "Nachrichten zu Dobutaminum",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1023,7 +1018,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -1048,12 +1043,12 @@
     {
       "url": "/news/dorzolamidum/",
       "title": "Nachrichten zu Dorzolamidum",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/glaucoma/",
@@ -1215,7 +1210,7 @@
     {
       "url": "/news/entecavirum/",
       "title": "Nachrichten zu Entecavirum",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1225,7 +1220,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1247,12 +1242,12 @@
     {
       "url": "/news/erythromycinum/",
       "title": "Nachrichten zu Erythromycinum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/esketaminum/": [
@@ -1335,7 +1330,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -1401,12 +1396,12 @@
     {
       "url": "/news/finasteridum/",
       "title": "Nachrichten zu Finasteridum",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/flucloxacillinum/": [
@@ -1490,7 +1485,7 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Nachrichten zu Glecaprevir",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -1500,7 +1495,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1580,7 +1575,7 @@
     {
       "url": "/news/guanfacinum/",
       "title": "Nachrichten zu Guanfacinum",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1590,7 +1585,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1602,7 +1597,7 @@
     {
       "url": "/news/guselkumabum/",
       "title": "Nachrichten zu Guselkumabum",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/psoriasis/",
@@ -1612,7 +1607,7 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/idelalisibum/": [
@@ -1623,7 +1618,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -1754,24 +1749,24 @@
     {
       "url": "/news/isotretinoinum/",
       "title": "Nachrichten zu Isotretinoinum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/ketoconazolum/": [
     {
       "url": "/news/ketoconazolum/",
       "title": "Nachrichten zu Ketoconazolum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/lacosamidum/": [
@@ -1795,12 +1790,12 @@
     {
       "url": "/news/lamivudinum/",
       "title": "Nachrichten zu Lamivudinum",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/lanadelumabum/": [
@@ -1835,7 +1830,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -1847,7 +1842,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -1872,36 +1867,36 @@
     {
       "url": "/news/levodopa/",
       "title": "Nachrichten zu Levodopa",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/levonorgestrelum/": [
     {
       "url": "/news/levonorgestrelum/",
       "title": "Nachrichten zu Levonorgestrelum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/lifitegrastum/": [
     {
       "url": "/news/lifitegrastum/",
       "title": "Nachrichten zu Lifitegrastum",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/lithium/": [
@@ -1951,12 +1946,12 @@
     {
       "url": "/news/mebendazolum/",
       "title": "Nachrichten zu Mebendazolum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/memantinum/": [
@@ -2021,12 +2016,12 @@
     {
       "url": "/news/methioninum/",
       "title": "Nachrichten zu Methioninum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/methocarbamolum/": [
@@ -2130,12 +2125,12 @@
     {
       "url": "/news/milrinonum/",
       "title": "Nachrichten zu Milrinonum",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2147,24 +2142,24 @@
     {
       "url": "/news/minocyclinum/",
       "title": "Nachrichten zu Minocyclinum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/minoxidilum/": [
     {
       "url": "/news/minoxidilum/",
       "title": "Nachrichten zu Minoxidilum",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/moclobemidum/": [
@@ -2200,12 +2195,12 @@
     {
       "url": "/news/molsidominum/",
       "title": "Nachrichten zu Molsidominum",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -2229,17 +2224,17 @@
     {
       "url": "/news/morphinum/",
       "title": "Nachrichten zu Morphinum",
-      "count": 15
-    },
-    {
-      "url": "/news/restless-legs-syndrome/",
-      "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 6
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
+      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2251,12 +2246,12 @@
     {
       "url": "/news/moxonidinum/",
       "title": "Nachrichten zu Moxonidinum",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/natalizumabum/": [
@@ -2287,12 +2282,12 @@
     {
       "url": "/news/nicorandilum/",
       "title": "Nachrichten zu Nicorandilum",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/nintedanibum/": [
@@ -2351,7 +2346,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -2387,7 +2382,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -2407,24 +2402,24 @@
     {
       "url": "/news/oxcarbazepinum/",
       "title": "Nachrichten zu Oxcarbazepinum",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/oxybutyninum/": [
     {
       "url": "/news/oxybutyninum/",
       "title": "Nachrichten zu Oxybutyninum",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/peptic-ulcer-disease/",
@@ -2464,7 +2459,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     }
   ],
@@ -2476,7 +2471,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -2501,12 +2496,12 @@
     {
       "url": "/news/pegfilgrastimum/",
       "title": "Nachrichten zu Pegfilgrastimum",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/pembrolizumabum/": [
@@ -2525,7 +2520,7 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Nachrichten zu Pibrentasvir",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -2535,7 +2530,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -2714,17 +2709,12 @@
     {
       "url": "/news/prucalopridum/",
       "title": "Nachrichten zu Prucalopridum",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Nachrichten zu HIV-Infektion (hiv infectious disease)",
       "count": 2
-    },
-    {
-      "url": "/news/primary-amyloidosis/",
-      "title": "Nachrichten zu AL-Amyloidose (primary amyloidosis)",
-      "count": 1
     }
   ],
   "/drugs/pyrazinamidum/": [
@@ -2777,16 +2767,11 @@
     {
       "url": "/news/reboxetinum/",
       "title": "Nachrichten zu Reboxetinum",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/agoraphobia/",
       "title": "Nachrichten zu Agoraphobie (agoraphobia)",
-      "count": 1
-    },
-    {
-      "url": "/news/neurotic-disorder/",
-      "title": "Nachrichten zu Neurose (neurotic disorder)",
       "count": 1
     }
   ],
@@ -2810,7 +2795,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -2910,12 +2895,12 @@
     {
       "url": "/news/risdiplamum/",
       "title": "Nachrichten zu Risdiplamum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/rivaroxabanum/": [
@@ -3149,7 +3134,7 @@
     {
       "url": "/news/sofosbuvirum/",
       "title": "Nachrichten zu Sofosbuvirum",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -3159,7 +3144,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -3210,7 +3195,7 @@
     {
       "url": "/news/sotaterceptum/",
       "title": "Nachrichten zu Sotaterceptum",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
@@ -3220,19 +3205,19 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/sulprostonum/": [
     {
       "url": "/news/sulprostonum/",
       "title": "Nachrichten zu Sulprostonum",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/sulthiame/": [
@@ -3265,7 +3250,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -3290,12 +3275,12 @@
     {
       "url": "/news/tamsulosinum/",
       "title": "Nachrichten zu Tamsulosinum",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/tapentadolum/": [
@@ -3314,7 +3299,7 @@
     {
       "url": "/news/telbivudinum/",
       "title": "Nachrichten zu Telbivudinum",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -3324,7 +3309,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -3353,12 +3338,12 @@
     {
       "url": "/news/tenofovirum/",
       "title": "Nachrichten zu Tenofovirum",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -3370,12 +3355,12 @@
     {
       "url": "/news/tenoxicamum/",
       "title": "Nachrichten zu Tenoxicamum",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/teprotumumabum/": [
@@ -3394,12 +3379,12 @@
     {
       "url": "/news/terazosinum/",
       "title": "Nachrichten zu Terazosinum",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3416,12 +3401,12 @@
     {
       "url": "/news/tetracyclinum/",
       "title": "Nachrichten zu Tetracyclinum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/tezacaftor/": [
@@ -3484,7 +3469,7 @@
     {
       "url": "/news/tildrakizumabum/",
       "title": "Nachrichten zu Tildrakizumabum",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/psoriasis/",
@@ -3494,7 +3479,7 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Nachrichten zu diabetische Retinopathie (diabetic retinopathy)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/tizanidinum/": [
@@ -3634,12 +3619,12 @@
     {
       "url": "/news/trifarotenum/",
       "title": "Nachrichten zu Trifarotenum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "Nachrichten zu Akne (acne)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/tropicamidum/": [
@@ -3658,7 +3643,7 @@
     {
       "url": "/news/tryptophan/",
       "title": "Nachrichten zu Tryptophan",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/insomnia/",
@@ -3668,7 +3653,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/tyrosine/": [
@@ -3709,17 +3694,17 @@
     {
       "url": "/news/urofollitropinum/",
       "title": "Nachrichten zu Urofollitropinum",
-      "count": 16
-    },
-    {
-      "url": "/news/restless-legs-syndrome/",
-      "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
-      "count": 6
+      "count": 15
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nachrichten zu Migräne (migraine disorder)",
       "count": 6
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Nachrichten zu Restless-Legs-Syndrom (restless legs syndrome)",
+      "count": 5
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -3779,7 +3764,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Onkologie (cancer)",
       "count": 50
     },
     {
@@ -3792,12 +3777,12 @@
     {
       "url": "/news/vareniclinum/",
       "title": "Nachrichten zu Vareniclinum",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3809,7 +3794,7 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Nachrichten zu Velpatasvir",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -3819,7 +3804,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -3866,23 +3851,11 @@
       "count": 3
     }
   ],
-  "/drugs/vortioxetinum/": [
-    {
-      "url": "/news/vortioxetinum/",
-      "title": "Nachrichten zu Vortioxetinum",
-      "count": 1
-    },
-    {
-      "url": "/news/neurotic-disorder/",
-      "title": "Nachrichten zu Neurose (neurotic disorder)",
-      "count": 1
-    }
-  ],
   "/drugs/voxilaprevir/": [
     {
       "url": "/news/voxilaprevir/",
       "title": "Nachrichten zu Voxilaprevir",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -3892,7 +3865,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nachrichten zu Hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",

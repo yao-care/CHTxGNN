@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pibrentasvir. 10 vorhergesagte Indikationen."
 permalink: /news/pibrentasvir/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Pibrentasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Pibrentasvir?">
-<strong>Pibrentasvir</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Pibrentasvir</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pibrentasvir mit d
 <p><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (21)
+## Verwandte Nachrichten (20)
 
 ### [Hepatitis B bekämpfen, bevor es zu spät ist.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
 
@@ -241,16 +241,6 @@ Quelle: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMiogFBVV95cUxP
 <span class="news-basis">Bezug: “HIV-Infektion” → vorhergesagte Indikation „HIV-Infektionskrankheit (HIV infectious disease)“ (L5)</span>
 
 Quelle: [SWR](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
-
----
-
-### [Die Vernachlässigung einer Hepatitis B kann zur unbemerkten Entwicklung von Leberkrebs führen.](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkFWM0hEUTE5S0Y1TlRxUnFTbF9GMVBSMV82R1pxaG50amUwVkk1bGNadzB2LUhCczd4c0IzWWZMNGFqN25Jc2FBU082UnFxZDczbkdfNy1RTy1PWFlvUzFNc2JxSG1DdkRIWkZuTG5LUGJIYW1YN3J0bnc4M0tKZWlQTzdwWHM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Hepatitis B</span>
-
-<span class="news-basis">Bezug: “Hepatitis B” → vorhergesagte Indikation „Hepatitis-B-Virusinfektion (hepatitis B virus infection)“ (L5)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkFWM0hEUTE5S0Y1TlRxUnFTbF9GMVBSMV82R1pxaG50amUwVkk1bGNadzB2LUhCczd4c0IzWWZMNGFqN25Jc2FBU082UnFxZDczbkdfNy1RTy1PWFlvUzFNc2JxSG1DdkRIWkZuTG5LUGJIYW1YN3J0bnc4M0tKZWlQTzdwWHM?oc=5)
 
 ---
 

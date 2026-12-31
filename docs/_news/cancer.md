@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Krebs (cancer)"
+title: "Nachrichten zu Onkologie (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Krebs (cancer). 50 Beiträge, 18 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Onkologie (cancer). 50 Beiträge, 18 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# Nachrichten zu Krebs (cancer)
+# Nachrichten zu Onkologie (cancer)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Krebs (cancer)?">
-<strong>Krebs (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Onkologie (cancer)?">
+<strong>Onkologie (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Onkologie“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,14 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und list
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Kurteshi: Die meisten Medikamente sind jetzt in der Onkologie vorhanden, im Laufe des Jahres gab es Engpässe](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlkyeHI3Y283VDFGb0VYMl9jZVpIcjBfZ01JTncwYnFxeDZ3MFgyUF83dUFwbnlMVFI2OTZfcnZrUDk3dVZzLUVGWF9oYXdoaWNwSjFpMWZocVg4SExNZ09Sc3RoUDdyNnI2UkFCRW9jRy0zUm5vYnM0V2FzVWVpZFE?oc=5)
+
+2026-12-31
+
+Quelle: [Nacionale](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlkyeHI3Y283VDFGb0VYMl9jZVpIcjBfZ01JTncwYnFxeDZ3MFgyUF83dUFwbnlMVFI2OTZfcnZrUDk3dVZzLUVGWF9oYXdoaWNwSjFpMWZocVg4SExNZ09Sc3RoUDdyNnI2UkFCRW9jRy0zUm5vYnM0V2FzVWVpZFE?oc=5)
+
+---
 
 ### [Injektion in einen einzigen Tumor vernichtet Krebs überall - Forschung und Wissen](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZnYxbUlKNS1kblNlejgzNlFPTkxwWFoyQWN1OFZkbUJmc3Z6c212Nlgtbmh0RnJWYzFDX2VfX1lucFA1R2JiZ2dZMjd1ZFFXb1F2eHpZQWhvT1pibjJXbG9zY0NVMUNkRkJrdS1pclAzRjNSTDV3cFlpQ042Q0JPaTViQjlUTHV2eElweFdTM1dINEhvdGoxdFY5MU1QVHI0ZEtPY0lmWmpVcXRhTFdCSXEzTTFBWWZva19NQzZHYWFPZUk?oc=5)
 
@@ -434,14 +442,6 @@ Quelle: [Abendzeitung München](https://news.google.com/rss/articles/CBMi0gFBVV9
 2026-12-19
 
 Quelle: [RTL.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTjU4cV9LLUJoT1ZRTWxlYkozTHBYZGNHTVQ3aVh2TVpIaEQtV1lUdU5jSU5rcThtcVJJR0Q0ZHQ3QW03dm81U1JkYm53LThPUEtYV0VQQ0U3Rk9sVFN1N2dMYVFDREVrZER2RFNuS212REpfVHFpUmZpckpkbjIySDVMTEtqZmRobkNvX3lVdl92cUN3aGw4ZGdKYjNmaUx6bEVPLTl4YnI?oc=5)
-
----
-
-### [Johann Lafer „nur bedingt heilbar“: Star-Koch gibt Gesundheitsupdate – „Mit dem Krebs sterben“](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
-
-2026-12-19
-
-Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWFlTHhmNkhqdndDbHRQZDRxMXhpT0lSdlJNZ3ZJMVRHdlhkVmk2ZkE2Qkxmb0RMLTF5bEhmVzF5X01OdTBsUnI2azk2bUo2Z193LVd2VVE3LTVWNERfQ3p0VkhnclFZTW94X3hicXp4T1JMRUo4QVNsWDFPc09HX2NFbGVGM2FrLVpyVUdUUnR4TTJXLUxQVnpjek8?oc=5)
 
 ---
 

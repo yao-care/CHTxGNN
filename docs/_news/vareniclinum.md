@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vareniclinum. 10 vorhergesagte Indikationen."
 permalink: /news/vareniclinum/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Vareniclinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Vareniclinum?">
-<strong>Vareniclinum</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Vareniclinum</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vareniclinum mit d
 <li>congenital hypotrichosis milia</li>
 <li>hypotrichosis simplex of the scalp</li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 Haarausfall</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 Alopezie</span></li>
 <li>open-angle glaucoma</li>
 <li>primary hereditary glaucoma</li>
 <li>headache disorder</li>
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Vareniclinum mit d
 <p><a href="{{ '/drugs/vareniclinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (20)
+## Verwandte Nachrichten (19)
 
 ### [Nach Haarausfall: Lizzo gibt Einblick in Haartransplantation](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczkwN1RjakJuZkFSM0JmTlBjc1JyQnBXaTRhdFZIdGFRaVdUc1dyOC00WWVISjNRTUJZN1FBUVMyX1dvU0NoRzdXaVQ3bVJRa3Bibi1zZDZJWU4ySGFKVjJkSXR4OTNNbUJON0pld0NjY2pCQnYySTR5MFFRUmpJZFl1ek9wcmpKRS0tYlBwTUE5TUhva1Qyd216YVpNUXQ5cHBnYUVqZDFmdw?oc=5)
 
@@ -231,16 +231,6 @@ Quelle: [GRAZIA Deutschland](https://news.google.com/rss/articles/CBMipgFBVV95cU
 <span class="news-basis">Bezug: “Alopezie” → vorhergesagte Indikation „alopecia“ (L5)</span>
 
 Quelle: [SciFiScene](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5)
-
----
-
-### [Absci auf der Evercore ISI HealthCONx: KI-Offensive trifft auf Härtetest bei Haarausfall - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUy15Q0dPblR0RFl6bnh3SXEyWEV1RVVUS3IzRXZJSEVCOUNGOFFUdHFuWkRLUy1OQkcycEZfM3VnZGlzSlduWW9zaURWRFVYY2l3OEZYZkgtVWtubzJleVVoeHJ4UkR0LVNWblBTZUhpUmk1SWJvQ19oSFo4eVpEMUd4VEtWdjdIUkctREluSVY1aEQ5NEdHRXMyYjlhakkxcTlmd1YtOU4xSHl4X2E2R0x5bGcxenptSHc3dDFYMFZ3UWVMaXF4MGE2SmdUaHQ5LXI4SFhjMmg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Haarausfall</span>
-
-<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUy15Q0dPblR0RFl6bnh3SXEyWEV1RVVUS3IzRXZJSEVCOUNGOFFUdHFuWkRLUy1OQkcycEZfM3VnZGlzSlduWW9zaURWRFVYY2l3OEZYZkgtVWtubzJleVVoeHJ4UkR0LVNWblBTZUhpUmk1SWJvQ19oSFo4eVpEMUd4VEtWdjdIUkctREluSVY1aEQ5NEdHRXMyYjlhakkxcTlmd1YtOU4xSHl4X2E2R0x5bGcxenptSHc3dDFYMFZ3UWVMaXF4MGE2SmdUaHQ5LXI4SFhjMmg?oc=5)
 
 ---
 

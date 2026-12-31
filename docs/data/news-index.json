@@ -1,7 +1,347 @@
 {
-  "generated": "2026-12-31T07:22:39.118840+00:00",
-  "count": 562,
+  "generated": "2026-12-31T15:46:35.793843+00:00",
+  "count": 556,
   "news": [
+    {
+      "id": "1fb2ca351f2d",
+      "title": "Kurteshi: Die meisten Medikamente sind jetzt in der Onkologie vorhanden, im Laufe des Jahres gab es Engpässe",
+      "published": "2026-12-31T07:29:18+00:00",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjdwZlkyeHI3Y283VDFGb0VYMl9jZVpIcjBfZ01JTncwYnFxeDZ3MFgyUF83dUFwbnlMVFI2OTZfcnZrUDk3dVZzLUVGWF9oYXdoaWNwSjFpMWZocVg4SExNZ09Sc3RoUDdyNnI2UkFCRW9jRy0zUm5vYnM0V2FzVWVpZFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "76f65e998dd6",
+      "title": "Acne Studios zelebriert das Jahr der Ziege auf schwedische Art",
+      "published": "2026-12-31T04:12:22+00:00",
+      "sources": [
+        {
+          "name": "Hypebeast",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1dQaHdpVGUyMnpSYXdEbWVFWlpDWnVBbTByN3hNd1ZHUVlZSDFvbmVvMi1EbDYwZ3RNS1VIU3hyMlQ0M19MbVZxbkwtX1J3RGtYamNfOHZvSFhHUUQ2d3dmbXUzNFdUdnBvVWE3X1JpTWxBSm9qNEFwVEFzRnY0c3E0eFRoOUJ2cDAxVFNrSEgycmZ0RUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acne",
+          "related_drugs": [
+            {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
+              "slug": "clotrimazolum",
+              "name": "Clotrimazolum",
+              "url": "/drugs/clotrimazolum/"
+            },
+            {
+              "slug": "ketoconazolum",
+              "name": "Ketoconazolum",
+              "url": "/drugs/ketoconazolum/"
+            },
+            {
+              "slug": "levonorgestrelum",
+              "name": "Levonorgestrelum",
+              "url": "/drugs/levonorgestrelum/"
+            },
+            {
+              "slug": "mebendazolum",
+              "name": "Mebendazolum",
+              "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "873a39a13892",
+      "title": "ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse",
+      "published": "2026-12-29T09:18:26+00:00",
+      "sources": [
+        {
+          "name": "aponet.de",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17f588af92d5",
+      "title": "Acne Studios - Fashion Week - Modenschauen - Womenswear - Frühjahr/Sommer 2019 - Paris - FashionNetwork Deutschland",
+      "published": "2026-12-25T17:07:12+00:00",
+      "sources": [
+        {
+          "name": "FashionNetwork Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aWHNBOS0yZTNrcE5VZV8ydTJ4Z3c2cXhteGZ5OFhTbDJkUmZDa0txaEZ2b3FobjM1YjQ3OGYtWnJwQmx1RUFuNG92QjRHblg5RnRvRi1vc3l6cm9XUUo0OTlONWNtcjAxLVBVME1NRVJhMzZoMDlhNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acne",
+          "related_drugs": [
+            {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
+              "slug": "clotrimazolum",
+              "name": "Clotrimazolum",
+              "url": "/drugs/clotrimazolum/"
+            },
+            {
+              "slug": "ketoconazolum",
+              "name": "Ketoconazolum",
+              "url": "/drugs/ketoconazolum/"
+            },
+            {
+              "slug": "levonorgestrelum",
+              "name": "Levonorgestrelum",
+              "url": "/drugs/levonorgestrelum/"
+            },
+            {
+              "slug": "mebendazolum",
+              "name": "Mebendazolum",
+              "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "59a73e03f3d8",
       "title": "Long Covid in Frankreich – wie ein Fragebogen das Arztgespräch erleichtern soll",
@@ -400,76 +740,6 @@
               "slug": "metoclopramidum",
               "name": "Metoclopramidum",
               "url": "/drugs/metoclopramidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -926,76 +1196,6 @@
           "name": "alzheimer disease",
           "keyword": "Alzheimer",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "873a39a13892",
-      "title": "ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse",
-      "published": "2026-12-29T09:18:26+00:00",
-      "sources": [
-        {
-          "name": "aponet.de",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
         }
       ]
     },
@@ -25566,51 +25766,6 @@
       ]
     },
     {
-      "id": "29a443f9ec2c",
-      "title": "Die Vernachlässigung einer Hepatitis B kann zur unbemerkten Entwicklung von Leberkrebs führen.",
-      "published": "2026-12-01T12:56:06+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObkFWM0hEUTE5S0Y1TlRxUnFTbF9GMVBSMV82R1pxaG50amUwVkk1bGNadzB2LUhCczd4c0IzWWZMNGFqN25Jc2FBU082UnFxZDczbkdfNy1RTy1PWFlvUzFNc2JxSG1DdkRIWkZuTG5LUGJIYW1YN3J0bnc4M0tKZWlQTzdwWHM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "Hepatitis B",
-          "related_drugs": [
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvirum",
-              "name": "Sofosbuvirum",
-              "url": "/drugs/sofosbuvirum/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4d20a9c013fe",
       "title": "Neu im Shop: Mini-Buch \"Ella und die unruhigen Beine – Ein Mutmachbuch über Restless Legs bei Kindern\"",
       "published": "2026-12-07T05:00:00+00:00",
@@ -25869,61 +26024,6 @@
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f7a58ee17fb0",
-      "title": "Eine frühzeitige Untersuchung auf diabetische Retinopathie schützt Ihr Augenlicht.",
-      "published": "2026-12-01T07:37:41+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWVFdHFtUWZyTWZOUWpwdWN5VWZZQjJDU0xQemFhY1JkWHFfMWlRMDE0TmMxRThnRFd5OU54VjJVOVE3WkNRQnhoU2o4Ny1UcG5WNjc1bl9Nc2dMRC0tX2RBb3E3ZUt6SURrOUh1VVJMa3dZT2ZLU21ydlRTZWpjbUR0NWpKZ3l4NEg0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "diabetische Retinopathie",
-          "related_drugs": [
-            {
-              "slug": "denosumabum",
-              "name": "Denosumabum",
-              "url": "/drugs/denosumabum/"
-            },
-            {
-              "slug": "guselkumabum",
-              "name": "Guselkumabum",
-              "url": "/drugs/guselkumabum/"
-            },
-            {
-              "slug": "lifitegrastum",
-              "name": "Lifitegrastum",
-              "url": "/drugs/lifitegrastum/"
-            },
-            {
-              "slug": "pegfilgrastimum",
-              "name": "Pegfilgrastimum",
-              "url": "/drugs/pegfilgrastimum/"
-            },
-            {
-              "slug": "sotaterceptum",
-              "name": "Sotaterceptum",
-              "url": "/drugs/sotaterceptum/"
-            },
-            {
-              "slug": "sulprostonum",
-              "name": "Sulprostonum",
-              "url": "/drugs/sulprostonum/"
-            },
-            {
-              "slug": "tildrakizumabum",
-              "name": "Tildrakizumabum",
-              "url": "/drugs/tildrakizumabum/"
             }
           ]
         }
@@ -26740,86 +26840,6 @@
       ]
     },
     {
-      "id": "1f90d66befbd",
-      "title": "AL-Amyloidose: Neue Immuntherapie auf dem Prüfstand",
-      "published": "2026-12-01T13:08:38+00:00",
-      "sources": [
-        {
-          "name": "healthcare-in-europe.com",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oRHZOQk1HOVd6YnNPc2NTT2ZEWjZndEVNT25ZMGtqaXlDUXkxc2ZJTVR6VnZkU0tQZDBrbW9WUXdvZVY0TWp0SUxDM3R1TmlnelhJTTllU2ZNNmJyYURxSndzWWNxOWFmQkRKRC1MMFdEdmg3SFFtX3BidzQxQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary amyloidosis",
-          "keyword": "AL-Amyloidose",
-          "related_drugs": [
-            {
-              "slug": "prucalopridum",
-              "name": "Prucalopridum",
-              "url": "/drugs/prucalopridum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8142343d311a",
-      "title": "Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.",
-      "published": "2026-12-01T11:36:26+00:00",
-      "sources": [
-        {
-          "name": "Heute",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Akne",
-          "related_drugs": [
-            {
-              "slug": "acitretinum",
-              "name": "Acitretinum",
-              "url": "/drugs/acitretinum/"
-            },
-            {
-              "slug": "clotrimazolum",
-              "name": "Clotrimazolum",
-              "url": "/drugs/clotrimazolum/"
-            },
-            {
-              "slug": "ketoconazolum",
-              "name": "Ketoconazolum",
-              "url": "/drugs/ketoconazolum/"
-            },
-            {
-              "slug": "levonorgestrelum",
-              "name": "Levonorgestrelum",
-              "url": "/drugs/levonorgestrelum/"
-            },
-            {
-              "slug": "mebendazolum",
-              "name": "Mebendazolum",
-              "url": "/drugs/mebendazolum/"
-            },
-            {
-              "slug": "methioninum",
-              "name": "Methioninum",
-              "url": "/drugs/methioninum/"
-            },
-            {
-              "slug": "risdiplamum",
-              "name": "Risdiplamum",
-              "url": "/drugs/risdiplamum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "de33d5e5872a",
       "title": "Pankreas: Zuerst die Läsion, dann der Krebs?",
       "published": "2026-12-06T05:23:00+00:00",
@@ -27314,41 +27334,6 @@
       ]
     },
     {
-      "id": "e2ff9c45c690",
-      "title": "Video: Der Fall Schroeder: Anti-Rechts-Neurose im ZDF - Apollo News",
-      "published": "2026-12-01T11:30:00+00:00",
-      "sources": [
-        {
-          "name": "Apollo News",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zdm5xVmpRUUw0Rm9YaWhydXNtdnRoOTdOR1JWVktwelRxQjBEN3NzMkdVNFgwUkVCVXV2c2lweEt5cm9oMUVOWWx4d0FnR20wRGp4NHROQ2w0TTVLRXNWT3JlbVJQb1dheXg0Vmlfak1yczZZYW1BNEJn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neurotic disorder",
-          "keyword": "Neurose",
-          "related_drugs": [
-            {
-              "slug": "agomelatinum",
-              "name": "Agomelatinum",
-              "url": "/drugs/agomelatinum/"
-            },
-            {
-              "slug": "reboxetinum",
-              "name": "Reboxetinum",
-              "url": "/drugs/reboxetinum/"
-            },
-            {
-              "slug": "vortioxetinum",
-              "name": "Vortioxetinum",
-              "url": "/drugs/vortioxetinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "40a08c0a2a5e",
       "title": "„Angst, gesehen zu werden“: Anthony Carrigan über seine Alopezie, sein Versteckspiel und Metamorpho",
       "published": "2026-12-04T06:05:52+00:00",
@@ -27518,71 +27503,6 @@
               "slug": "vandetanibum",
               "name": "Vandetanibum",
               "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "77c0e1d553fe",
-      "title": "Bluttest für Restless Legs: Ferritin- & Eisen-Hinweise - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-01T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFKTnVlLUFxOU9mS0FRZXk0ekFiWUlDZmE4RGJwbHNCb1cwaUtKX1F1emRBeWZXNFpieFZLU1FTTUcyemN1S1pxekc0VmQwcE53Q09fR01BSFpzaFlBNWkxZzdMak9nMGlzZ3BiS0FLaGdaTXRQNTBmdHhNRmxxV25pTWJudHRDNDVKQ24wUzZ0dms?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "Restless Legs",
-          "related_drugs": [
-            {
-              "slug": "atomoxetinum",
-              "name": "Atomoxetinum",
-              "url": "/drugs/atomoxetinum/"
-            },
-            {
-              "slug": "clobazamum",
-              "name": "Clobazamum",
-              "url": "/drugs/clobazamum/"
-            },
-            {
-              "slug": "clonazepamum",
-              "name": "Clonazepamum",
-              "url": "/drugs/clonazepamum/"
-            },
-            {
-              "slug": "guanfacinum",
-              "name": "Guanfacinum",
-              "url": "/drugs/guanfacinum/"
-            },
-            {
-              "slug": "morphinum",
-              "name": "Morphinum",
-              "url": "/drugs/morphinum/"
-            },
-            {
-              "slug": "oxcarbazepinum",
-              "name": "Oxcarbazepinum",
-              "url": "/drugs/oxcarbazepinum/"
-            },
-            {
-              "slug": "oxybutyninum",
-              "name": "Oxybutyninum",
-              "url": "/drugs/oxybutyninum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            },
-            {
-              "slug": "urofollitropinum",
-              "name": "Urofollitropinum",
-              "url": "/drugs/urofollitropinum/"
             }
           ]
         }
@@ -27813,91 +27733,6 @@
               "slug": "vandetanibum",
               "name": "Vandetanibum",
               "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0e91869291b2",
-      "title": "Absci auf der Evercore ISI HealthCONx: KI-Offensive trifft auf Härtetest bei Haarausfall - Investing.com Deutsch",
-      "published": "2026-12-01T13:11:00+00:00",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUy15Q0dPblR0RFl6bnh3SXEyWEV1RVVUS3IzRXZJSEVCOUNGOFFUdHFuWkRLUy1OQkcycEZfM3VnZGlzSlduWW9zaURWRFVYY2l3OEZYZkgtVWtubzJleVVoeHJ4UkR0LVNWblBTZUhpUmk1SWJvQ19oSFo4eVpEMUd4VEtWdjdIUkctREluSVY1aEQ5NEdHRXMyYjlhakkxcTlmd1YtOU4xSHl4X2E2R0x5bGcxenptSHc3dDFYMFZ3UWVMaXF4MGE2SmdUaHQ5LXI4SFhjMmg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "Haarausfall",
-          "related_drugs": [
-            {
-              "slug": "atosibanum",
-              "name": "Atosibanum",
-              "url": "/drugs/atosibanum/"
-            },
-            {
-              "slug": "bimatoprostum",
-              "name": "Bimatoprostum",
-              "url": "/drugs/bimatoprostum/"
-            },
-            {
-              "slug": "diazoxidum",
-              "name": "Diazoxidum",
-              "url": "/drugs/diazoxidum/"
-            },
-            {
-              "slug": "dobutaminum",
-              "name": "Dobutaminum",
-              "url": "/drugs/dobutaminum/"
-            },
-            {
-              "slug": "dorzolamidum",
-              "name": "Dorzolamidum",
-              "url": "/drugs/dorzolamidum/"
-            },
-            {
-              "slug": "milrinonum",
-              "name": "Milrinonum",
-              "url": "/drugs/milrinonum/"
-            },
-            {
-              "slug": "molsidominum",
-              "name": "Molsidominum",
-              "url": "/drugs/molsidominum/"
-            },
-            {
-              "slug": "moxonidinum",
-              "name": "Moxonidinum",
-              "url": "/drugs/moxonidinum/"
-            },
-            {
-              "slug": "nicorandilum",
-              "name": "Nicorandilum",
-              "url": "/drugs/nicorandilum/"
-            },
-            {
-              "slug": "tamsulosinum",
-              "name": "Tamsulosinum",
-              "url": "/drugs/tamsulosinum/"
-            },
-            {
-              "slug": "tenoxicamum",
-              "name": "Tenoxicamum",
-              "url": "/drugs/tenoxicamum/"
-            },
-            {
-              "slug": "terazosinum",
-              "name": "Terazosinum",
-              "url": "/drugs/terazosinum/"
-            },
-            {
-              "slug": "vareniclinum",
-              "name": "Vareniclinum",
-              "url": "/drugs/vareniclinum/"
             }
           ]
         }
@@ -29757,56 +29592,6 @@
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b6a454062565",
-      "title": "Adjuvantes Giredestrant, S3-Leitlinie Vulvakarzinom, Kinder-CT",
-      "published": "2026-12-01T13:00:35+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFRLSWNVdDBZUlNBeE0zYUk0cWdyQWxyRW5qTmdKZk1jY1czQ2prUEFWdTI2M1Vta2IwY3IwWTZMQ1FHQVdESzktN1R0elgxZHFWSF91VDdZei00VWR3WHFxS0w5dzlweU9hRjI3dHhYdkdINkJyTDNwejdUei12UnU5TjN6UThyQ2hyb2tOYlhwWl9GSUVRZmhONWt6eTJCUjF1a2dzUUV0bDV0TzV0SFdB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vulvar neoplasm",
-          "keyword": "Vulvakarzinom",
-          "related_drugs": [
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4d7d6fa3ac94",
-      "title": "Erste S3-Leitlinie zum Vulvakarzinom",
-      "published": "2026-12-01T11:37:00+00:00",
-      "sources": [
-        {
-          "name": "medonline",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzNadUZtT3BiLWpIQnhPNjZhN0NWZWVMc3VlV1VNR1dsMlJsd2kzNk8xSGVtV1c5RGp1VDRQbDdGanZ4dXZzVzEzZ2c3cGZhYmZ0UTktek9FaGRnYWlLX1JjM1IyRGtfLVhwQUt0WnVFbnUycW5nZUJVY3RlNDhTVHFfTkJyZ3psU2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vulvar neoplasm",
-          "keyword": "Vulvakarzinom",
-          "related_drugs": [
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Mebendazolum. 1 vorhergesagte Indikationen."
 permalink: /news/mebendazolum/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Mebendazolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Mebendazolum?">
-<strong>Mebendazolum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Mebendazolum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Mebendazolum mit d
 <p><a href="{{ '/drugs/mebendazolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Acne Studios zelebriert das Jahr der Ziege auf schwedische Art](https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1dQaHdpVGUyMnpSYXdEbWVFWlpDWnVBbTByN3hNd1ZHUVlZSDFvbmVvMi1EbDYwZ3RNS1VIU3hyMlQ0M19MbVZxbkwtX1J3RGtYamNfOHZvSFhHUUQ2d3dmbXUzNFdUdnBvVWE3X1JpTWxBSm9qNEFwVEFzRnY0c3E0eFRoOUJ2cDAxVFNrSEgycmZ0RUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Bezug: “acne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
+
+Quelle: [Hypebeast](https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1dQaHdpVGUyMnpSYXdEbWVFWlpDWnVBbTByN3hNd1ZHUVlZSDFvbmVvMi1EbDYwZ3RNS1VIU3hyMlQ0M19MbVZxbkwtX1J3RGtYamNfOHZvSFhHUUQ2d3dmbXUzNFdUdnBvVWE3X1JpTWxBSm9qNEFwVEFzRnY0c3E0eFRoOUJ2cDAxVFNrSEgycmZ0RUE?oc=5)
+
+---
+
+### [Acne Studios - Fashion Week - Modenschauen - Womenswear - Frühjahr/Sommer 2019 - Paris - FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTE9aWHNBOS0yZTNrcE5VZV8ydTJ4Z3c2cXhteGZ5OFhTbDJkUmZDa0txaEZ2b3FobjM1YjQ3OGYtWnJwQmx1RUFuNG92QjRHblg5RnRvRi1vc3l6cm9XUUo0OTlONWNtcjAxLVBVME1NRVJhMzZoMDlhNQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">acne</span>
+
+<span class="news-basis">Bezug: “acne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
+
+Quelle: [FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTE9aWHNBOS0yZTNrcE5VZV8ydTJ4Z3c2cXhteGZ5OFhTbDJkUmZDa0txaEZ2b3FobjM1YjQ3OGYtWnJwQmx1RUFuNG92QjRHblg5RnRvRi1vc3l6cm9XUUo0OTlONWNtcjAxLVBVME1NRVJhMzZoMDlhNQ?oc=5)
+
+---
 
 ### [Acne Studios - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2023 - Paris - FashionNetwork Deutschland](https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRVRxYnZPcjVMaDVWMFRPdEM0b3RHMERjZGF3RmRGQjV5eXVYNHlYOU9fdEwyNlBkMlBJX0FzbTJSWWo1YUtsZXo1eWVUTC1rSmdYZmxsNGZ4MEs2S0tGX0U3YTM3MXRTQU9IVnlORUpSOXJDMVVLOA?oc=5)
 
@@ -82,16 +102,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPSlZraW
 <span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2ZpOTVZcllrR0xvTlZCWllTQjNqRWljT2VlM1NOb2RpNVpFX3pDU2lGMzNfYkNkUnVrYUcyU1FqakVBZUNBdGhCUWd6TGoyVTEtaXNWMk5HR3NlUmhfUFcwRVJOZzNmLXNkb3NfSm1wLXlaOWNNczZHV05DdWdHTG1NTW91QnloRzNlOGFpRWFUdw?oc=5)
-
----
-
-### [Wer Allergietabletten auf eigene Faust gegen Akne einnimmt, sollte einiges wissen.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Akne</span>
-
-<span class="news-basis">Bezug: “Akne” → vorhergesagte Indikation „Akne (acne (disease))“ (L5)</span>
-
-Quelle: [Heute](https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3BnZnpoaTBoZ3c2djhtOGNiaXYxMFI0eGZVVkN3QTBFYkhtQmlIYmtVSFNyTHQtTk9pazdOenBZS2ZBZFVNeTBCZnY3TnB6aWdUelJfWVNwa1huR1QzUEFaTFVpLWs0UlB5M3ZkTVpPbE9KbXJQcG1CZ2lSYTZiWml1QUt1MzRUWkczLThtT0RFSFczZWlPeFhSM29SVzdYcGNN?oc=5)
 
 ---
 

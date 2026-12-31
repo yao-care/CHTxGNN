@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Calcipotriol. 10 vorhergesagte Indikationen."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Calcipotriol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Calcipotriol?">
-<strong>Calcipotriol</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Calcipotriol</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Calcipotriol mit d
 <p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (8)
 
 ### [Erste S3-Leitlinie zum Vulvakarzinom veröffentlicht - mgo medizin](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUVPR3ZiUXliRFF5WVVYdTVIVDFlODE0RnV4VGNTV0hkLVVvZEI1d1RWLXRrNFBXNHl6MldRbFVYaFZCdmtNRjI5TkxsM2hONUJYRjN3TURFUWdRV3ZmOGllZUpzdFdZRTNpekhhLXlJbk9XdC1XcEhzUlpyc3pwdG9fRlo4NnNwall2X0NUNA?oc=5)
 
@@ -121,26 +121,6 @@ Quelle: [Nordkurier](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUQ3Mk
 <span class="news-basis">Bezug: “Schuppenflechte” → ursprüngliche Indikation</span>
 
 Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSkdFNXRid3JrT3pDTlFTM2xkWkllUm03amJkanJ1QlU2Mi00LWFkLU9TcU0tMmlDTHdIU3g2Y2ZhMFB3U0FtNXRGRzc4SG1KQXJaRmRkMENOazN6TEN3dndPVFR6QW5BNkhUWW9mR0xKb29oMmlXSjhZS3kwUGhJdUMyNXZBblFVLW5jWUxDSFhXXzlBeDFEODlIaDJaTDRxU3B5c1hGa3VQdE9mcWk1ZDhUajN0MjVhNFU5MA?oc=5)
-
----
-
-### [Adjuvantes Giredestrant, S3-Leitlinie Vulvakarzinom, Kinder-CT](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFRLSWNVdDBZUlNBeE0zYUk0cWdyQWxyRW5qTmdKZk1jY1czQ2prUEFWdTI2M1Vta2IwY3IwWTZMQ1FHQVdESzktN1R0elgxZHFWSF91VDdZei00VWR3WHFxS0w5dzlweU9hRjI3dHhYdkdINkJyTDNwejdUei12UnU5TjN6UThyQ2hyb2tOYlhwWl9GSUVRZmhONWt6eTJCUjF1a2dzUUV0bDV0TzV0SFdB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Vulvakarzinom</span>
-
-<span class="news-basis">Bezug: “Vulvakarzinom” → vorhergesagte Indikation „vulvar neoplasm“ (L5)</span>
-
-Quelle: [Medscape](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFRLSWNVdDBZUlNBeE0zYUk0cWdyQWxyRW5qTmdKZk1jY1czQ2prUEFWdTI2M1Vta2IwY3IwWTZMQ1FHQVdESzktN1R0elgxZHFWSF91VDdZei00VWR3WHFxS0w5dzlweU9hRjI3dHhYdkdINkJyTDNwejdUei12UnU5TjN6UThyQ2hyb2tOYlhwWl9GSUVRZmhONWt6eTJCUjF1a2dzUUV0bDV0TzV0SFdB?oc=5)
-
----
-
-### [Erste S3-Leitlinie zum Vulvakarzinom](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzNadUZtT3BiLWpIQnhPNjZhN0NWZWVMc3VlV1VNR1dsMlJsd2kzNk8xSGVtV1c5RGp1VDRQbDdGanZ4dXZzVzEzZ2c3cGZhYmZ0UTktek9FaGRnYWlLX1JjM1IyRGtfLVhwQUt0WnVFbnUycW5nZUJVY3RlNDhTVHFfTkJyZ3psU2c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Vulvakarzinom</span>
-
-<span class="news-basis">Bezug: “Vulvakarzinom” → vorhergesagte Indikation „vulvar neoplasm“ (L5)</span>
-
-Quelle: [medonline](https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzNadUZtT3BiLWpIQnhPNjZhN0NWZWVMc3VlV1VNR1dsMlJsd2kzNk8xSGVtV1c5RGp1VDRQbDdGanZ4dXZzVzEzZ2c3cGZhYmZ0UTktek9FaGRnYWlLX1JjM1IyRGtfLVhwQUt0WnVFbnUycW5nZUJVY3RlNDhTVHFfTkJyZ3psU2c?oc=5)
 
 ---
 
