@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu CISATRACURIUM. 10 vorhergesagte Indikationen."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu CISATRACURIUM
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu CISATRACURIUM?">
-<strong>CISATRACURIUM</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>CISATRACURIUM</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für CISATRACURIUM mit 
 <li>obsolete neurogenic bladder (disease)</li>
 <li>Migräne (migraine disorder)</li>
 <li>thrombotic disease</li>
-<li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 Reizdarmsyndrom</span></li>
+<li class="indication-matched">irritable bowel syndrome<span class="indication-tag">📰 Reizdarm</span></li>
 <li>migraine with brainstem aura</li>
 <li>mild pre-eclampsia</li>
 <li>severe pre-eclampsia</li>
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für CISATRACURIUM mit 
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (10)
 
 ### [Routinetest im Blut soll Risiko für Präeklampsie in früher Schwangerschaft zeigen](https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXVoQlVqZWlBcDcwbGg5c0xsNFc4Q1hocGRJUjdHbUVhYldoNmVxcl9nRXo0bDB0cmkzSGlXeHp4bHlCSUJOS0dSeGdkbi1qTm5WVlBGOU02T3R5QkVpN1dRUVBDaE9ULVFvVC1YeWtrVm1mLWF4dW9zd0VJNWljajI3dnRhSzBLS2drMTYyaTJfUGktZWNEeDJ1Y1lyUjZyVlVtV0lSSzBtNkJ3MFRJM082cUhXc1k?oc=5)
 
@@ -141,16 +141,6 @@ Quelle: [TAG24](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjR0UVlJWkQ
 <span class="news-basis">Bezug: “Reizdarm” → vorhergesagte Indikation „irritable bowel syndrome“ (L5)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDNuRFBCQnc1Y09SMkFmUVhJYmtGS2Zab0pZSUhmNGk5LXdEVnJiV3hVamh1RVdpbnBLeTJ5Vi1ScU5YSnhnSnJtVDR2U3FzS2FOU1Bsa3J1YW1jcUp3b0psdzc2R0wxYVpiT19zUnFZa2tCNW9iR05BellOdDNlYXNjSVFsdkJoSk1HaWs1M194cXZQMWl1VW8xVmF3WEJla1E?oc=5)
-
----
-
-### [Antibiotikaeinsatz in der Kindheit mit Reizdarmsyndrom in Verbindung gebracht](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTBYd2VrcjVxQ3MxSXZmY2xwYlVkam9XZWN4NjFYcF84bXktWmVDWU1YQUVJSjlVLVRlZmRSazA1eXU0cUwzdjg3dGlLRkZ5eU11d2hhYlBCcWV5cXRfSEljRWRScXQ2T1AxQ1ZwV0FjUzlMMENWdlVUV1NqdWJjdS0wb2F2cjFaSDdqNlo5b0FzM0V0VW5rS0wtTlN1WGpoaHU0THZiWDhteE80N3NKWXNZZ3haRW4yNll4NEZMNzZLTVdJMHNqNEZZdVNLUnc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Reizdarmsyndrom</span>
-
-<span class="news-basis">Bezug: “Reizdarmsyndrom” → vorhergesagte Indikation „irritable bowel syndrome“ (L5)</span>
-
-Quelle: [Kinderaerzte-im-Netz](https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTBYd2VrcjVxQ3MxSXZmY2xwYlVkam9XZWN4NjFYcF84bXktWmVDWU1YQUVJSjlVLVRlZmRSazA1eXU0cUwzdjg3dGlLRkZ5eU11d2hhYlBCcWV5cXRfSEljRWRScXQ2T1AxQ1ZwV0FjUzlMMENWdlVUV1NqdWJjdS0wb2F2cjFaSDdqNlo5b0FzM0V0VW5rS0wtTlN1WGpoaHU0THZiWDhteE80N3NKWXNZZ3haRW4yNll4NEZMNzZLTVdJMHNqNEZZdVNLUnc?oc=5)
 
 ---
 

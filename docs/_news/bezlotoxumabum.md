@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bezlotoxumabum. 10 vorhergesagte Indikationen."
 permalink: /news/bezlotoxumabum/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Bezlotoxumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bezlotoxumabum?">
-<strong>Bezlotoxumabum</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bezlotoxumabum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bezlotoxumabum mit
 <p><a href="{{ '/drugs/bezlotoxumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (10)
+## Verwandte Nachrichten (11)
 
 ### [Gollimarkt Mals 2027: jahrhundertealte Tradition im Vinschgau](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNHp6RFZfSVZDX1dPSmZvTmlRekJFT2tjWEFuVFgtTURJYWZDVHJ0Wk8xVGxCckxyZ3RXeDA0N2VXNzZ1SHdxM2hfUVVtb2p1aFJwVEVwTVp0NnZRaC1qLVZn?oc=5)
 
@@ -51,6 +51,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bezlotoxumabum mit
 <span class="news-basis">Bezug: “MALS” → vorhergesagte Indikation „celiac trunk compression syndrome“ (L5)</span>
 
 Quelle: [italien.news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNHp6RFZfSVZDX1dPSmZvTmlRekJFT2tjWEFuVFgtTURJYWZDVHJ0Wk8xVGxCckxyZ3RXeDA0N2VXNzZ1SHdxM2hfUVVtb2p1aFJwVEVwTVp0NnZRaC1qLVZn?oc=5)
+
+---
+
+### [Georgimarkt Mals: traditioneller Frühlingsmarkt 2027](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZzBZclpCMF9DM2QwSXRuZFNUUzloX1hsbWJRc3BRRVM0aVlmZE5Vc1FUYXlxZGE0OXliaW5idHV4VDcwMmgtODl0dVp6MGhtVHIxVTFfNml1cVVtbVhr?oc=5)
+
+2026-12-27 <span class="news-indication-tag">MALS</span>
+
+<span class="news-basis">Bezug: “MALS” → vorhergesagte Indikation „celiac trunk compression syndrome“ (L5)</span>
+
+Quelle: [italien.news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZzBZclpCMF9DM2QwSXRuZFNUUzloX1hsbWJRc3BRRVM0aVlmZE5Vc1FUYXlxZGE0OXliaW5idHV4VDcwMmgtODl0dVp6MGhtVHIxVTFfNml1cVVtbVhr?oc=5)
 
 ---
 

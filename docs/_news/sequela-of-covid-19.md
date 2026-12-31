@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Long Covid (sequela of covid-19)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 39 Beiträge, 2 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Long Covid (sequela of covid-19). 40 Beiträge, 2 verwandte Arzneimittel."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Long Covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Long Covid (sequela of covid-19)?">
-<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>39 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
+<strong>Long Covid (sequela of covid-19)</strong> hat derzeit <strong>40 Nachrichtenbeiträge</strong> und 2 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Long Covid“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (39)
+## Verwandte Nachrichten (40)
+
+### [Long Covid in Frankreich – wie ein Fragebogen das Arztgespräch erleichtern soll](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGNpZ2RHUE96Sm9CMmFrMTlRVU5WeG1tWG5WWHVZXzlPcjR6RHpXNW1EQ0Q3WGhscWlYb1JWcUY4d2FFSGJSdlU2bTdtN1FhUTdTYjN2NnRmSmZnU0VldUg3ZkMydWJGOWtyWEg0N3MzZnpXSnp3WGJETHdIejlpNnJaN1A0bDI0WEpHbTExTVlkM1NZVFRpd3RicWRnazJVZ3hIUA?oc=5)
+
+2026-12-30
+
+Quelle: [Nachrichten.fr](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGNpZ2RHUE96Sm9CMmFrMTlRVU5WeG1tWG5WWHVZXzlPcjR6RHpXNW1EQ0Q3WGhscWlYb1JWcUY4d2FFSGJSdlU2bTdtN1FhUTdTYjN2NnRmSmZnU0VldUg3ZkMydWJGOWtyWEg0N3MzZnpXSnp3WGJETHdIejlpNnJaN1A0bDI0WEpHbTExTVlkM1NZVFRpd3RicWRnazJVZ3hIUA?oc=5)
+
+---
 
 ### [Erfolg trotz Long Covid: Absolventin der Uni Bielefeld gehört zu den Besten bundesweit - Neue Westfälische](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbXJTRG1rQWUxcTVKRldyMVdMRE1zZzdJaHR4eDdobEZOZGlZYW1EZGQycTJja2pOcktyQmQ0WXBQX093R3Z6WGpNWkhHaHRrWW5FcFphWjM2MVoyUjNiQWhPaE5ZNWtHQ2pZb25mRlhNNl9TZ2hyY1NBUmhGcHRLZG43UWp3dTd2cF9oT0hoQWhSZTk1ak80R2NnMGRyUmx4ci0yalNUdzh4MVRXcFJDbm9pMlpWYXVZbkxwWExDcW9NbHU1VDE0dUtFYmdDdkc1d0JZTHhWdw?oc=5)
 
