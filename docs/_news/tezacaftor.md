@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tezacaftor. 3 vorhergesagte Indikationen."
 permalink: /news/tezacaftor/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Tezacaftor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tezacaftor?">
-<strong>Tezacaftor</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Tezacaftor</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tezacaftor mit den
 <p><a href="{{ '/drugs/tezacaftor/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (8)
+## Verwandte Nachrichten (7)
 
 ### [An Giang beugt dem Risiko einer HIV-Infektion proaktiv vor.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
 
@@ -104,16 +104,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTD
 <span class="news-basis">Bezug: “Lepra” → vorhergesagte Indikation „leprosy“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjZrTkpxSEJGVDNNNGNROENzYWdOeUFqMXZ4Um1PcnZIWGE5NkRxSWtwT0g1RV93TW53Q3U4REU1czk5QXFJZUY3LVdLcDhuYkpBSkdrLWs3YlNVNmlPVU9oampfZUxhTWNzdWo5c0s5bGNkOEI3c1kyY1FNX3lVbDJzbkFVdmVHOEtsQw?oc=5)
-
----
-
-### [Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
-
-2026-12-01 <span class="news-indication-tag">HIV-Infektion</span>
-
-<span class="news-basis">Bezug: “HIV-Infektion” → vorhergesagte Indikation „HIV-Infektionskrankheit (HIV infectious disease)“ (L5)</span>
-
-Quelle: [SWR](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tenofovirum?">
-<strong>Tenofovirum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Tenofovirum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tenofovirum mit de
 <p><a href="{{ '/drugs/tenofovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (6)
 
 ### [Hepatitis B bekämpfen, bevor es zu spät ist.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
 
@@ -94,16 +94,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdYdE
 <span class="news-basis">Bezug: “Hepatitis B” → ursprüngliche Indikation</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHB2TTlMUVJvYkhWQVktUFlMcjVqZDBNNHJhMWhRdHVsdjdoblJtSTJHOTNNdlVwMkRUUkpmcmsyMFBCbXpaUlJRaXR3OF81QUJUck95TTBBSng3VVNBZUhObF8weklkNGhLSUNxMkZaU3lMMW5XeHgwWG4yc3NSXzdrYkJEN1VVaTlZdDdsa184T3JwUXA1bmVmRFIxaXdYNDlJRnJESkllaDdVN1laOThSRlpiNjJaSGtmSW44bDdsSWRCdnc?oc=5)
-
----
-
-### [Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
-
-2026-12-01 <span class="news-indication-tag">HIV-Infektion</span>
-
-<span class="news-basis">Bezug: “HIV-Infektion” → ursprüngliche Indikation</span>
-
-Quelle: [SWR](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
 
 ---
 

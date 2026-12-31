@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Cabazitaxelum. 10 vorhergesagte Indikationen."
 permalink: /news/cabazitaxelum/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Cabazitaxelum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Cabazitaxelum?">
-<strong>Cabazitaxelum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Cabazitaxelum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cabazitaxelum mit 
 <p><a href="{{ '/drugs/cabazitaxelum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (5)
 
 ### [An Giang beugt dem Risiko einer HIV-Infektion proaktiv vor.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
 
@@ -91,16 +91,6 @@ Quelle: [5 Minuten](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZ
 <span class="news-basis">Bezug: “Neuroblastom” → vorhergesagte Indikation „neuroblastoma“ (L5)</span>
 
 Quelle: [News.at](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzBFbWJMYVYxZ3RfUjBGT09Xb0xvanRtMnBNTDJtMHpXRWZmaHZ0RWRIa3NOR2dma096cDd4S0N1UUVjNGhscWRHNTJLcUY0TURpSHhJalc2Y3k2dHU5X25EUVZVUUw2V2dCRnRCWW5ncVpXaW8tTDdyOV9FbWlpd1JpY0t6WTFZY0tqQjNKdGdXbnh1UWc?oc=5)
-
----
-
-### [Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
-
-2026-12-01 <span class="news-indication-tag">HIV-Infektion</span>
-
-<span class="news-basis">Bezug: “HIV-Infektion” → vorhergesagte Indikation „HIV infectious disease“ (L5)</span>
-
-Quelle: [SWR](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
 
 ---
 

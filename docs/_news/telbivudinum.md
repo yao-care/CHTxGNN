@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Telbivudinum?">
-<strong>Telbivudinum</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
+<strong>Telbivudinum</strong> hat derzeit <strong>15 Nachrichtenbeiträge</strong> und 9 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Telbivudinum mit d
 <p><a href="{{ '/drugs/telbivudinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (16)
+## Verwandte Nachrichten (15)
 
 ### [Hepatitis B bekämpfen, bevor es zu spät ist.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
 
@@ -190,16 +190,6 @@ Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQan
 <span class="news-basis">Bezug: “Hepatitis C” → vorhergesagte Indikation „hepatitis C virus infection“ (L5)</span>
 
 Quelle: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWZVU2FDM09XdjJKdHVtZVU5cW92eXhsQXI4Um9IOS1MWFA5YVlMenNCLTU5WG5yRDdBaWl3U01pMms5ZVRHbmpJM3kyZWg2QVF3emJKUExmYVhxRks5b2lEemlEanBlamdDY3VpZzRESzhBeFkwQ3FwZEgwNkRiNjFpdTdCQndITzFNT0tqNlZjYVJwSG1pR1VodGF6dWVPeFE?oc=5)
-
----
-
-### [Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
-
-2026-12-01 <span class="news-indication-tag">HIV-Infektion</span>
-
-<span class="news-basis">Bezug: “HIV-Infektion” → vorhergesagte Indikation „HIV infectious disease“ (L5)</span>
-
-Quelle: [SWR](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Cobicistat. 3 vorhergesagte Indikationen."
 permalink: /news/cobicistat/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Cobicistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Cobicistat?">
-<strong>Cobicistat</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Cobicistat</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cobicistat mit den
 <p><a href="{{ '/drugs/cobicistat/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (1)
 
 ### [An Giang beugt dem Risiko einer HIV-Infektion proaktiv vor.](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
 
@@ -44,16 +44,6 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Cobicistat mit den
 <span class="news-basis">Bezug: “HIV-Infektion” → ursprüngliche Indikation</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3U0V0I1ckUxVDFUazdqUGtXQlFyM3hJSFV3bUhacnd1TktpbjBvWXh3akdKZnM2eURYQW4tb19ab1BwcEZWT0Fnbm96ZTVxWThLUjVOOEhQNWJtaFVha2lKU2RyTklqcHpQMTNoUlZ1ajM2VTB5UFdmVURhQXlWOA?oc=5)
-
----
-
-### [Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
-
-2026-12-01 <span class="news-indication-tag">HIV-Infektion</span>
-
-<span class="news-basis">Bezug: “HIV-Infektion” → ursprüngliche Indikation</span>
-
-Quelle: [SWR](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5)
 
 ---
 

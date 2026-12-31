@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Methocarbamolum?">
-<strong>Methocarbamolum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Methocarbamolum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Methocarbamolum mi
 <li>uveitis</li>
 <li>ventricular tachycardia</li>
 <li>food-dependent exercise-induced anaphylaxis</li>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 Bindehautentzündung</span></li>
 <li class="indication-matched">obsolete bundle branch block<span class="indication-tag">📰 Linksschenkelblock</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/methocarbamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Der Arzt hielt die Erkrankung irrtümlicherweise für eine gewöhnliche Bindehautentzündung und warnte vor dem Risiko eines Hornhautgeschwürs.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeW41MEk5UDdLdmlYUkhja29yellneEhId1Z0YUx3YW0wUmJmUjJUUEpVUjlsUE9WYnN4a0ZTeHp0S1VEaWFZWUlmbkY3dTRQN1ZGeE12bVFGQVBlbE1ZSkI3bWNyeVhUZ3BRZ3ZLSGNPSUQ1NEFBTEpVQXByTDJkaV9YaWpPeHFQbmFvU2hreFlrNC15RktHUw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Bindehautentzündung</span>
+
+<span class="news-basis">Bezug: “Bindehautentzündung” → vorhergesagte Indikation „conjunctivitis“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeW41MEk5UDdLdmlYUkhja29yellneEhId1Z0YUx3YW0wUmJmUjJUUEpVUjlsUE9WYnN4a0ZTeHp0S1VEaWFZWUlmbkY3dTRQN1ZGeE12bVFGQVBlbE1ZSkI3bWNyeVhUZ3BRZ3ZLSGNPSUQ1NEFBTEpVQXByTDJkaV9YaWpPeHFQbmFvU2hreFlrNC15RktHUw?oc=5)
+
+---
 
 ### [TGA-Rückruf: Pflanzliches Erkältungsmittel kann Anaphylaxie auslösen - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
 

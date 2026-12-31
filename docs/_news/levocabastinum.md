@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/levocabastinum/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nachrichten zu Levocabastinum"
+parent: Gesundheitsnachrichten
 nav_exclude: true
+description: "Gesundheitsnachrichten zu Levocabastinum. 2 vorhergesagte Indikationen."
+permalink: /news/levocabastinum/
+last_modified_at: 2026-12-31
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/levocabastinum/">
-<meta http-equiv="refresh" content="0; url=/drugs/levocabastinum/">
-<script>location="/drugs/levocabastinum/"</script>
-<a href="/drugs/levocabastinum/">/drugs/levocabastinum/</a>
-</html>
+
+# Nachrichten zu Levocabastinum
+
+[← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Levocabastinum?">
+<strong>Levocabastinum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+</p>
+
+<div class="key-takeaway">
+Diese Seite verbindet die KI-vorhergesagten Indikationen für Levocabastinum mit den neuesten Gesundheitsnachrichten. Orange hervorgehobene Indikationen wurden kürzlich in den Nachrichten erwähnt.
+</div>
+
+<div class="drug-info-card">
+<strong>Arzneimittelinformationen</strong>
+<ul>
+<li><strong>Evidenzniveau</strong>: L5</li>
+<li><strong>Vorhergesagte Indikationen (2)</strong>:<ul>
+<li>Allergische Urtikaria (allergic urticaria)</li>
+<li>rosacea conjunctivitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/levocabastinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
+</div>
+
+## Verwandte Nachrichten (1)
+
+### [Der Arzt hielt die Erkrankung irrtümlicherweise für eine gewöhnliche Bindehautentzündung und warnte vor dem Risiko eines Hornhautgeschwürs.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeW41MEk5UDdLdmlYUkhja29yellneEhId1Z0YUx3YW0wUmJmUjJUUEpVUjlsUE9WYnN4a0ZTeHp0S1VEaWFZWUlmbkY3dTRQN1ZGeE12bVFGQVBlbE1ZSkI3bWNyeVhUZ3BRZ3ZLSGNPSUQ1NEFBTEpVQXByTDJkaV9YaWpPeHFQbmFvU2hreFlrNC15RktHUw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Bindehautentzündung</span>
+
+<span class="news-basis">Bezug: “Bindehautentzündung” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeW41MEk5UDdLdmlYUkhja29yellneEhId1Z0YUx3YW0wUmJmUjJUUEpVUjlsUE9WYnN4a0ZTeHp0S1VEaWFZWUlmbkY3dTRQN1ZGeE12bVFGQVBlbE1ZSkI3bWNyeVhUZ3BRZ3ZLSGNPSUQ1NEFBTEpVQXByTDJkaV9YaWpPeHFQbmFvU2hreFlrNC15RktHUw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Haftungsausschluss</strong>: Die Nachrichten auf dieser Seite werden automatisch gesammelt und dienen ausschließlich als Forschungsreferenz; sie stellen keine medizinische Beratung dar.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

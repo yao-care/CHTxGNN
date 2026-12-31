@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Flucloxacillinum. 10 vorhergesagte Indikationen."
 permalink: /news/flucloxacillinum/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Flucloxacillinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Flucloxacillinum?">
-<strong>Flucloxacillinum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Flucloxacillinum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Flucloxacillinum m
 <p><a href="{{ '/drugs/flucloxacillinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Der Arzt hielt die Erkrankung irrtümlicherweise für eine gewöhnliche Bindehautentzündung und warnte vor dem Risiko eines Hornhautgeschwürs.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeW41MEk5UDdLdmlYUkhja29yellneEhId1Z0YUx3YW0wUmJmUjJUUEpVUjlsUE9WYnN4a0ZTeHp0S1VEaWFZWUlmbkY3dTRQN1ZGeE12bVFGQVBlbE1ZSkI3bWNyeVhUZ3BRZ3ZLSGNPSUQ1NEFBTEpVQXByTDJkaV9YaWpPeHFQbmFvU2hreFlrNC15RktHUw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Bindehautentzündung</span>
+
+<span class="news-basis">Bezug: “Bindehautentzündung” → vorhergesagte Indikation „Bindehautentzündung (conjunctivitis)“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeW41MEk5UDdLdmlYUkhja29yellneEhId1Z0YUx3YW0wUmJmUjJUUEpVUjlsUE9WYnN4a0ZTeHp0S1VEaWFZWUlmbkY3dTRQN1ZGeE12bVFGQVBlbE1ZSkI3bWNyeVhUZ3BRZ3ZLSGNPSUQ1NEFBTEpVQXByTDJkaV9YaWpPeHFQbmFvU2hreFlrNC15RktHUw?oc=5)
+
+---
 
 ### [Lincoln: Funde an einem mittelalterlichen Lepra-Spital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdlN1JtbUY1VUEycllVY09KdzFGS3A4bUtzVjgzR3pUSXQ5R1NMMlZUWWtSbFBxeU43OUpPOFVaWWZwQUJhQzEyRjlxT19QZEFsMWFvUElmR3dOdE9fLUNTOFpzbm9WcHJ6MlliV1Y3YktmRVY4Z2Q5Tlk1WVk4SHhHWTNQdlU0N3N3MEdURFNlVU9sa0VyUHUxWkoxOXFaU3d1b3U5MklpUnNzRktGaHFzY1dSdjNKMWc?oc=5)
 

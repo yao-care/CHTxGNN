@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T15:46:35.793843+00:00",
-  "count": 556,
+  "generated": "2026-12-31T21:36:00.823154+00:00",
+  "count": 558,
   "news": [
     {
       "id": "1fb2ca351f2d",
@@ -93,55 +93,25 @@
       ]
     },
     {
-      "id": "76f65e998dd6",
-      "title": "Acne Studios zelebriert das Jahr der Ziege auf schwedische Art",
-      "published": "2026-12-31T04:12:22+00:00",
+      "id": "3bb8533a861e",
+      "title": "Was bei Blasenentzündung helfen kann",
+      "published": "2026-12-29T10:37:02+00:00",
       "sources": [
         {
-          "name": "Hypebeast",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1dQaHdpVGUyMnpSYXdEbWVFWlpDWnVBbTByN3hNd1ZHUVlZSDFvbmVvMi1EbDYwZ3RNS1VIU3hyMlQ0M19MbVZxbkwtX1J3RGtYamNfOHZvSFhHUUQ2d3dmbXUzNFdUdnBvVWE3X1JpTWxBSm9qNEFwVEFzRnY0c3E0eFRoOUJ2cDAxVFNrSEgycmZ0RUE?oc=5"
+          "name": "salzburg.ORF.at",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IT1oyQTdtc2dKM1VOdDJzVW5HdmcxTFQzbzZsRVlBaWJCVUJQX3Y0YV9XUFFqTkZPaFNlRVhyZWxUQUQzcUhIQWEwN2phRDBwVC0yZmFn?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "acne",
-          "keyword": "acne",
+          "name": "urinary tract infection",
+          "keyword": "Blasenentzündung",
           "related_drugs": [
             {
-              "slug": "acitretinum",
-              "name": "Acitretinum",
-              "url": "/drugs/acitretinum/"
-            },
-            {
-              "slug": "clotrimazolum",
-              "name": "Clotrimazolum",
-              "url": "/drugs/clotrimazolum/"
-            },
-            {
-              "slug": "ketoconazolum",
-              "name": "Ketoconazolum",
-              "url": "/drugs/ketoconazolum/"
-            },
-            {
-              "slug": "levonorgestrelum",
-              "name": "Levonorgestrelum",
-              "url": "/drugs/levonorgestrelum/"
-            },
-            {
-              "slug": "mebendazolum",
-              "name": "Mebendazolum",
-              "url": "/drugs/mebendazolum/"
-            },
-            {
-              "slug": "methioninum",
-              "name": "Methioninum",
-              "url": "/drugs/methioninum/"
-            },
-            {
-              "slug": "risdiplamum",
-              "name": "Risdiplamum",
-              "url": "/drugs/risdiplamum/"
+              "slug": "micafunginum",
+              "name": "Micafunginum",
+              "url": "/drugs/micafunginum/"
             }
           ]
         }
@@ -218,55 +188,115 @@
       ]
     },
     {
-      "id": "17f588af92d5",
-      "title": "Acne Studios - Fashion Week - Modenschauen - Womenswear - Frühjahr/Sommer 2019 - Paris - FashionNetwork Deutschland",
-      "published": "2026-12-25T17:07:12+00:00",
+      "id": "902f88d122dd",
+      "title": "Der Arzt hielt die Erkrankung irrtümlicherweise für eine gewöhnliche Bindehautentzündung und warnte vor dem Risiko eines Hornhautgeschwürs.",
+      "published": "2026-12-27T00:53:49+00:00",
       "sources": [
         {
-          "name": "FashionNetwork Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aWHNBOS0yZTNrcE5VZV8ydTJ4Z3c2cXhteGZ5OFhTbDJkUmZDa0txaEZ2b3FobjM1YjQ3OGYtWnJwQmx1RUFuNG92QjRHblg5RnRvRi1vc3l6cm9XUUo0OTlONWNtcjAxLVBVME1NRVJhMzZoMDlhNQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeW41MEk5UDdLdmlYUkhja29yellneEhId1Z0YUx3YW0wUmJmUjJUUEpVUjlsUE9WYnN4a0ZTeHp0S1VEaWFZWUlmbkY3dTRQN1ZGeE12bVFGQVBlbE1ZSkI3bWNyeVhUZ3BRZ3ZLSGNPSUQ1NEFBTEpVQXByTDJkaV9YaWpPeHFQbmFvU2hreFlrNC15RktHUw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "acne",
-          "keyword": "acne",
+          "name": "conjunctivitis",
+          "keyword": "Bindehautentzündung",
           "related_drugs": [
             {
-              "slug": "acitretinum",
-              "name": "Acitretinum",
-              "url": "/drugs/acitretinum/"
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
             },
             {
-              "slug": "clotrimazolum",
-              "name": "Clotrimazolum",
-              "url": "/drugs/clotrimazolum/"
+              "slug": "flucloxacillinum",
+              "name": "Flucloxacillinum",
+              "url": "/drugs/flucloxacillinum/"
             },
             {
-              "slug": "ketoconazolum",
-              "name": "Ketoconazolum",
-              "url": "/drugs/ketoconazolum/"
+              "slug": "granisetronum",
+              "name": "Granisetronum",
+              "url": "/drugs/granisetronum/"
             },
             {
-              "slug": "levonorgestrelum",
-              "name": "Levonorgestrelum",
-              "url": "/drugs/levonorgestrelum/"
+              "slug": "isoniazidum",
+              "name": "Isoniazidum",
+              "url": "/drugs/isoniazidum/"
             },
             {
-              "slug": "mebendazolum",
-              "name": "Mebendazolum",
-              "url": "/drugs/mebendazolum/"
+              "slug": "methocarbamolum",
+              "name": "Methocarbamolum",
+              "url": "/drugs/methocarbamolum/"
             },
             {
-              "slug": "methioninum",
-              "name": "Methioninum",
-              "url": "/drugs/methioninum/"
+              "slug": "rifabutinum",
+              "name": "Rifabutinum",
+              "url": "/drugs/rifabutinum/"
             },
             {
-              "slug": "risdiplamum",
-              "name": "Risdiplamum",
-              "url": "/drugs/risdiplamum/"
+              "slug": "rifampicinum",
+              "name": "Rifampicinum",
+              "url": "/drugs/rifampicinum/"
+            },
+            {
+              "slug": "zonisamidum",
+              "name": "Zonisamidum",
+              "url": "/drugs/zonisamidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77f4fbbd212e",
+      "title": "Blasenentzündung! Wie es dazu kommt – und was hilft - PTA IN LOVE",
+      "published": "2026-12-26T07:04:39+00:00",
+      "sources": [
+        {
+          "name": "PTA IN LOVE",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUxhTFJyVlI4ajJhT3JMc0NyaklVSFNNZkdBeTlaMnhRbXZ4R1JSV3FQZ0VHUEpZSkxPTHE3NHc3TnJkWkNyRjhqUTFJaDFUeC1aZDZ0SG83UFdwUXQzOVJWWGFsd0RTSnNIY2RqaEVsRmhKMkJuNE90c25BcXBnVlB1SQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Blasenentzündung",
+          "related_drugs": [
+            {
+              "slug": "micafunginum",
+              "name": "Micafunginum",
+              "url": "/drugs/micafunginum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6cc652381d6",
+      "title": "Kommt 2027 eine Impfung gegen Borreliose? - Oberösterreichische Nachrichten",
+      "published": "2026-12-25T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "Oberösterreichische Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "Borreliose",
+          "related_drugs": [
+            {
+              "slug": "meropenemum",
+              "name": "Meropenemum",
+              "url": "/drugs/meropenemum/"
+            },
+            {
+              "slug": "pyrazinamidum",
+              "name": "Pyrazinamidum",
+              "url": "/drugs/pyrazinamidum/"
             }
           ]
         }
@@ -337,6 +367,116 @@
               "slug": "solriamfetolum",
               "name": "Solriamfetolum",
               "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "76f65e998dd6",
+      "title": "Acne Studios zelebriert das Jahr der Ziege auf schwedische Art",
+      "published": "2026-12-31T04:12:22+00:00",
+      "sources": [
+        {
+          "name": "Hypebeast",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1dQaHdpVGUyMnpSYXdEbWVFWlpDWnVBbTByN3hNd1ZHUVlZSDFvbmVvMi1EbDYwZ3RNS1VIU3hyMlQ0M19MbVZxbkwtX1J3RGtYamNfOHZvSFhHUUQ2d3dmbXUzNFdUdnBvVWE3X1JpTWxBSm9qNEFwVEFzRnY0c3E0eFRoOUJ2cDAxVFNrSEgycmZ0RUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acne",
+          "related_drugs": [
+            {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
+              "slug": "clotrimazolum",
+              "name": "Clotrimazolum",
+              "url": "/drugs/clotrimazolum/"
+            },
+            {
+              "slug": "ketoconazolum",
+              "name": "Ketoconazolum",
+              "url": "/drugs/ketoconazolum/"
+            },
+            {
+              "slug": "levonorgestrelum",
+              "name": "Levonorgestrelum",
+              "url": "/drugs/levonorgestrelum/"
+            },
+            {
+              "slug": "mebendazolum",
+              "name": "Mebendazolum",
+              "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17f588af92d5",
+      "title": "Acne Studios - Fashion Week - Modenschauen - Womenswear - Frühjahr/Sommer 2019 - Paris - FashionNetwork Deutschland",
+      "published": "2026-12-25T17:07:12+00:00",
+      "sources": [
+        {
+          "name": "FashionNetwork Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aWHNBOS0yZTNrcE5VZV8ydTJ4Z3c2cXhteGZ5OFhTbDJkUmZDa0txaEZ2b3FobjM1YjQ3OGYtWnJwQmx1RUFuNG92QjRHblg5RnRvRi1vc3l6cm9XUUo0OTlONWNtcjAxLVBVME1NRVJhMzZoMDlhNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acne",
+          "related_drugs": [
+            {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
+              "slug": "clotrimazolum",
+              "name": "Clotrimazolum",
+              "url": "/drugs/clotrimazolum/"
+            },
+            {
+              "slug": "ketoconazolum",
+              "name": "Ketoconazolum",
+              "url": "/drugs/ketoconazolum/"
+            },
+            {
+              "slug": "levonorgestrelum",
+              "name": "Levonorgestrelum",
+              "url": "/drugs/levonorgestrelum/"
+            },
+            {
+              "slug": "mebendazolum",
+              "name": "Mebendazolum",
+              "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
             }
           ]
         }
@@ -607,36 +747,6 @@
               "slug": "bezlotoxumabum",
               "name": "Bezlotoxumabum",
               "url": "/drugs/bezlotoxumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a6cc652381d6",
-      "title": "Kommt 2027 eine Impfung gegen Borreliose? - Oberösterreichische Nachrichten",
-      "published": "2026-12-25T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "Oberösterreichische Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa052Um9vZi15VTMxSGxwT082dGdURDlablgxS1ZCWlNxeWhjR1NNMXhYQmFVMWM5cHM4RmJ1cmhzemR3UUgtVXBhT0VMa3FCb2Q1cjNoTWxnMkpaV3l5Wkp1UEMwaHFBS1o0X0V6b2RfVUlsRnJRd0Y1S3FyLWowZTZZUjZRWXRqSjR1MDU5ZmZLcy1TZ0FteDc5bUNtNDhnMENDWU8ycw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lyme disease",
-          "keyword": "Borreliose",
-          "related_drugs": [
-            {
-              "slug": "meropenemum",
-              "name": "Meropenemum",
-              "url": "/drugs/meropenemum/"
-            },
-            {
-              "slug": "pyrazinamidum",
-              "name": "Pyrazinamidum",
-              "url": "/drugs/pyrazinamidum/"
             }
           ]
         }
@@ -25622,146 +25732,6 @@
           "name": "arthritis",
           "keyword": "Arthrose",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "846913ddb285",
-      "title": "Er lebt fast 40 Jahre mit HIV-Infektion - und rät Betroffenen sich nicht zu verkriechen",
-      "published": "2026-12-01T19:47:00+00:00",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDMwWWFScmt2YjFCU0FkeTRPVmppd0VpNTZrQ3Q1d1dTTkpfTmxLcnozLXJPbmJoOENJU1A4QUdldHpMNzVXX3BwQjFJM3J0c2tYREx2V1Rna2J4MWVxTzVGdWtITFAtNWJncW9MYklWNnlmYklsTkI0NWEwbFpLRldoaktkZEhZYzdrWTZLTmFjVnVmX0VDc0Eza3NHSmljYW42aTMtUk11R25ZU1Jud014TjVYVE1M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hiv infectious disease",
-          "keyword": "HIV-Infektion",
-          "related_drugs": [
-            {
-              "slug": "atorvastatinum",
-              "name": "Atorvastatinum",
-              "url": "/drugs/atorvastatinum/"
-            },
-            {
-              "slug": "cabazitaxelum",
-              "name": "Cabazitaxelum",
-              "url": "/drugs/cabazitaxelum/"
-            },
-            {
-              "slug": "darolutamidum",
-              "name": "Darolutamidum",
-              "url": "/drugs/darolutamidum/"
-            },
-            {
-              "slug": "deferasiroxum",
-              "name": "Deferasiroxum",
-              "url": "/drugs/deferasiroxum/"
-            },
-            {
-              "slug": "eltrombopagum",
-              "name": "Eltrombopagum",
-              "url": "/drugs/eltrombopagum/"
-            },
-            {
-              "slug": "entecavirum",
-              "name": "Entecavirum",
-              "url": "/drugs/entecavirum/"
-            },
-            {
-              "slug": "fluvastatinum",
-              "name": "Fluvastatinum",
-              "url": "/drugs/fluvastatinum/"
-            },
-            {
-              "slug": "fulvestrantum",
-              "name": "Fulvestrantum",
-              "url": "/drugs/fulvestrantum/"
-            },
-            {
-              "slug": "glecaprevir",
-              "name": "Glecaprevir",
-              "url": "/drugs/glecaprevir/"
-            },
-            {
-              "slug": "lurbinectedinum",
-              "name": "Lurbinectedinum",
-              "url": "/drugs/lurbinectedinum/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "pitavastatinum",
-              "name": "Pitavastatinum",
-              "url": "/drugs/pitavastatinum/"
-            },
-            {
-              "slug": "prucalopridum",
-              "name": "Prucalopridum",
-              "url": "/drugs/prucalopridum/"
-            },
-            {
-              "slug": "remdesivirum",
-              "name": "Remdesivirum",
-              "url": "/drugs/remdesivirum/"
-            },
-            {
-              "slug": "rifabutinum",
-              "name": "Rifabutinum",
-              "url": "/drugs/rifabutinum/"
-            },
-            {
-              "slug": "rifampicinum",
-              "name": "Rifampicinum",
-              "url": "/drugs/rifampicinum/"
-            },
-            {
-              "slug": "rivaroxabanum",
-              "name": "Rivaroxabanum",
-              "url": "/drugs/rivaroxabanum/"
-            },
-            {
-              "slug": "rosuvastatinum",
-              "name": "Rosuvastatinum",
-              "url": "/drugs/rosuvastatinum/"
-            },
-            {
-              "slug": "simvastatinum",
-              "name": "Simvastatinum",
-              "url": "/drugs/simvastatinum/"
-            },
-            {
-              "slug": "sofosbuvirum",
-              "name": "Sofosbuvirum",
-              "url": "/drugs/sofosbuvirum/"
-            },
-            {
-              "slug": "telbivudinum",
-              "name": "Telbivudinum",
-              "url": "/drugs/telbivudinum/"
-            },
-            {
-              "slug": "tezacaftor",
-              "name": "Tezacaftor",
-              "url": "/drugs/tezacaftor/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            },
-            {
-              "slug": "voxilaprevir",
-              "name": "Voxilaprevir",
-              "url": "/drugs/voxilaprevir/"
-            }
-          ]
         }
       ]
     },

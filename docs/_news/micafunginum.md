@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Micafunginum. 1 vorhergesagte Indikationen."
 permalink: /news/micafunginum/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nachrichten zu Micafunginum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Micafunginum?">
-<strong>Micafunginum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Micafunginum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Micafunginum mit d
 <p><a href="{{ '/drugs/micafunginum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (6)
+
+### [Was bei Blasenentzündung helfen kann](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IT1oyQTdtc2dKM1VOdDJzVW5HdmcxTFQzbzZsRVlBaWJCVUJQX3Y0YV9XUFFqTkZPaFNlRVhyZWxUQUQzcUhIQWEwN2phRDBwVC0yZmFn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Blasenentzündung</span>
+
+<span class="news-basis">Bezug: “Blasenentzündung” → vorhergesagte Indikation „Harnwegsinfektion (urinary tract infection (disease))“ (L3)</span>
+
+Quelle: [salzburg.ORF.at](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IT1oyQTdtc2dKM1VOdDJzVW5HdmcxTFQzbzZsRVlBaWJCVUJQX3Y0YV9XUFFqTkZPaFNlRVhyZWxUQUQzcUhIQWEwN2phRDBwVC0yZmFn?oc=5)
+
+---
+
+### [Blasenentzündung! Wie es dazu kommt – und was hilft - PTA IN LOVE](https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUxhTFJyVlI4ajJhT3JMc0NyaklVSFNNZkdBeTlaMnhRbXZ4R1JSV3FQZ0VHUEpZSkxPTHE3NHc3TnJkWkNyRjhqUTFJaDFUeC1aZDZ0SG83UFdwUXQzOVJWWGFsd0RTSnNIY2RqaEVsRmhKMkJuNE90c25BcXBnVlB1SQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Blasenentzündung</span>
+
+<span class="news-basis">Bezug: “Blasenentzündung” → vorhergesagte Indikation „Harnwegsinfektion (urinary tract infection (disease))“ (L3)</span>
+
+Quelle: [PTA IN LOVE](https://news.google.com/rss/articles/CBMigwFBVV95cUxPYUxhTFJyVlI4ajJhT3JMc0NyaklVSFNNZkdBeTlaMnhRbXZ4R1JSV3FQZ0VHUEpZSkxPTHE3NHc3TnJkWkNyRjhqUTFJaDFUeC1aZDZ0SG83UFdwUXQzOVJWWGFsd0RTSnNIY2RqaEVsRmhKMkJuNE90c25BcXBnVlB1SQ?oc=5)
+
+---
 
 ### [Rezidivierender Harnwegsinfekt: Er ist wieder da - DocCheck News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnNFS2ZpMk5HUHFPb2szRTVONEl4R0hheHhtQWk2R1lFRS1ReWp6WFA5NzR5RmZnOUdPVG1LLUNjVmJWSDhIbDZUa3pUWVM2cVc5VWFJeHRsN0EtZktWSlVuSUNiMENWRGRLdnJic1pmVzI3YnZkZEUzZnBJTHRJdDhqZmtJdEswYXRTSHhkcVF0TDhoN1JvV0t3?oc=5)
 
