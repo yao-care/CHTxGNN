@@ -1,7 +1,57 @@
 {
-  "generated": "2026-12-30T18:03:15.761253+00:00",
-  "count": 560,
+  "generated": "2026-12-31T00:02:55.758311+00:00",
+  "count": 561,
   "news": [
+    {
+      "id": "b6bb351fc2a7",
+      "title": "Ein Student geriet im Vorfeld seiner Prüfungen unter enormen Stress und musste mit einem Magendurchbruch ins Krankenhaus eingeliefert werden.",
+      "published": "2026-12-29T02:50:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmd2T2xORmJaZzBkR2ZkZkk0ZG05S012WWREN0hLWmJib1pmQWNiMlpxYUFMSlljQXRIUlFnSzdMTTQ0Q1dDUGtuMFV4OUUzUGpLRm1abXVXSEIxT3FJWTdSNEpUS1YwbDRkcGhaNWh2T3pNSnYxTVFKNzY3WU5JOXhmekpMZVVCemxlaS1n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer perforation",
+          "keyword": "Magendurchbruch",
+          "related_drugs": [
+            {
+              "slug": "metoclopramidum",
+              "name": "Metoclopramidum",
+              "url": "/drugs/metoclopramidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6971e69d0d8",
+      "title": "Ein männlicher Student in Ho-Chi-Minh-Stadt ertrug Magenschmerzen beim Lernen für Prüfungen, was zu einem Magendurchbruch führte.",
+      "published": "2026-12-24T06:00:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZDF5WURpTDE1MlZfYlhvU2k1b3RxM0lxOWtDZGVpYWhTdnJtU1lhTzJSd2I4QnVhaUppaUJ2NWo4aVRJeTRkSUFrdzJGMTN1NTU3QlJEaDk0cU5yUllGNm1Oc2VmNEgxWVhtaE9TalZ6LXBaaVhoS1NicWl3RDUxQlR5THlfZmxxNmRkc2JNUjI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer perforation",
+          "keyword": "Magendurchbruch",
+          "related_drugs": [
+            {
+              "slug": "metoclopramidum",
+              "name": "Metoclopramidum",
+              "url": "/drugs/metoclopramidum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "087c6a31dd5b",
       "title": "Injektion in einen einzigen Tumor vernichtet Krebs überall - Forschung und Wissen",
@@ -4106,31 +4156,6 @@
               "slug": "risdiplamum",
               "name": "Risdiplamum",
               "url": "/drugs/risdiplamum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f6971e69d0d8",
-      "title": "Ein männlicher Student in Ho-Chi-Minh-Stadt ertrug Magenschmerzen beim Lernen für Prüfungen, was zu einem Magendurchbruch führte.",
-      "published": "2026-12-24T06:00:41+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZDF5WURpTDE1MlZfYlhvU2k1b3RxM0lxOWtDZGVpYWhTdnJtU1lhTzJSd2I4QnVhaUppaUJ2NWo4aVRJeTRkSUFrdzJGMTN1NTU3QlJEaDk0cU5yUllGNm1Oc2VmNEgxWVhtaE9TalZ6LXBaaVhoS1NicWl3RDUxQlR5THlfZmxxNmRkc2JNUjI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer perforation",
-          "keyword": "Magendurchbruch",
-          "related_drugs": [
-            {
-              "slug": "metoclopramidum",
-              "name": "Metoclopramidum",
-              "url": "/drugs/metoclopramidum/"
             }
           ]
         }
