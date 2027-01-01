@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Methocarbamolum. 10 vorhergesagte Indikationen."
 permalink: /news/methocarbamolum/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Methocarbamolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Methocarbamolum?">
-<strong>Methocarbamolum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Methocarbamolum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Methocarbamolum mi
 <p><a href="{{ '/drugs/methocarbamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Warnung vor dem Risiko einer Anaphylaxie durch ein Spezialgericht.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5aYXMxU0phaXIxWS1xWkFMVzV3Tk91LVFtNC1rak9RYVpRdjUzaXliWG5tbFJITm93ZmNmNGR0cFBMSGlxNFMxTmpoVmM5SWptT3FFQTBRWXA5NnZfSGRsVnBFZ2hOZTVSVi1rZm5qVGJRa1VMMHF3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Bezug: “Anaphylaxie” → vorhergesagte Indikation „anaphylaxis“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5aYXMxU0phaXIxWS1xWkFMVzV3Tk91LVFtNC1rak9RYVpRdjUzaXliWG5tbFJITm93ZmNmNGR0cFBMSGlxNFMxTmpoVmM5SWptT3FFQTBRWXA5NnZfSGRsVnBFZ2hOZTVSVi1rZm5qVGJRa1VMMHF3?oc=5)
+
+---
 
 ### [Der Arzt hielt die Erkrankung irrtümlicherweise für eine gewöhnliche Bindehautentzündung und warnte vor dem Risiko eines Hornhautgeschwürs.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeW41MEk5UDdLdmlYUkhja29yellneEhId1Z0YUx3YW0wUmJmUjJUUEpVUjlsUE9WYnN4a0ZTeHp0S1VEaWFZWUlmbkY3dTRQN1ZGeE12bVFGQVBlbE1ZSkI3bWNyeVhUZ3BRZ3ZLSGNPSUQ1NEFBTEpVQXByTDJkaV9YaWpPeHFQbmFvU2hreFlrNC15RktHUw?oc=5)
 

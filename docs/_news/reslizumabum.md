@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Reslizumabum. 2 vorhergesagte Indikationen."
 permalink: /news/reslizumabum/
-last_modified_at: 2026-12-13
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Reslizumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Reslizumabum?">
-<strong>Reslizumabum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Reslizumabum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Reslizumabum mit d
 <p><a href="{{ '/drugs/reslizumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (3)
+## Verwandte Nachrichten (4)
+
+### [Schwerbehinderung bei Neurodermitis: Gericht erkennt mit Asthma GdB 50 an - Bürger & Geld](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenZnZ0FzaWhhZE44S1JWc2FBM2JhSXVLS09zWjBQQktOQi1FMm9PckNXVXBYZG5ObjByQ1lSZmxRazNPOVg4SVVWZXY5aTM2elJhZjRGVmJuRzVnLWNUUXUxLWxsd3hoYWxvSHk1ZnVJdXIxWEJjVDYteG9GeFNyMUVpbW5KVFMtRENxaGFPckFVWnZXcDdhcWc0WHYySWxxV2ROSDlEeV8tbWNmWFJXTEtOZEtHVmJfdWZlSnVZbW1Pc2s?oc=5)
+
+2026-12-29 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Bezug: “asthma” → ursprüngliche Indikation</span>
+
+Quelle: [Bürger & Geld](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenZnZ0FzaWhhZE44S1JWc2FBM2JhSXVLS09zWjBQQktOQi1FMm9PckNXVXBYZG5ObjByQ1lSZmxRazNPOVg4SVVWZXY5aTM2elJhZjRGVmJuRzVnLWNUUXUxLWxsd3hoYWxvSHk1ZnVJdXIxWEJjVDYteG9GeFNyMUVpbW5KVFMtRENxaGFPckFVWnZXcDdhcWc0WHYySWxxV2ROSDlEeV8tbWNmWFJXTEtOZEtHVmJfdWZlSnVZbW1Pc2s?oc=5)
+
+---
 
 ### [Asthma: Kein Risiko durch inhalative Kortikoide in der Schwangerschaft - Ärzte Zeitung](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHBmclAzVF8yNXpIbjNOZEtnWXlCdGR5TVVXZHdvc0k0RW9QSmJIYnlWNWotckNISW5oLVQ5a1hma1RHVGVfb085OWNQMHllbXhSRGx3N05uU2Exbzlqb2ZKbHczbFpjVkNkVlVReEE3UXpVSVB6VXY1TTNzSnQxNjNWUlVWRzVibDdrVktQYnl6QzlQdnNUWlZmbVlKY3QtUXNhc2EwSFE1YzJ3aUpzZjN4bmIwanJJeEE?oc=5)
 

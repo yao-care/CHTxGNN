@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Droperidolum. 10 vorhergesagte Indikationen."
 permalink: /news/droperidolum/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Droperidolum
@@ -44,6 +44,26 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Droperidolum mit d
 
 ## Verwandte Nachrichten (50)
 
+### [Verträumt statt hibbelig - Warum sich ADHS bei Frauen oft anders äußert](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGc0TEhsdDFBWGplUGFXMHdReVJfS1NpcHlkcWJTRjZBaWVpVzl3WmRScjI3QVUxZXdGcG93NzV6aUpvMUk5dF81Tnd3d1VBNnZZUEE2Z19uUEZjYTFfdUlLYTE0WjlxcTR0UUNneG1QcXNUalVEWVFORnVJR0pjb2ZONV9LckFMTC14SEJhVXVtUGREb25VX19zWFZsTkY5QV8yd0NiOVRxWElzYXBFWlVXMDlub0xpVUc4dUZIYUI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [SWR](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGc0TEhsdDFBWGplUGFXMHdReVJfS1NpcHlkcWJTRjZBaWVpVzl3WmRScjI3QVUxZXdGcG93NzV6aUpvMUk5dF81Tnd3d1VBNnZZUEE2Z19uUEZjYTFfdUlLYTE0WjlxcTR0UUNneG1QcXNUalVEWVFORnVJR0pjb2ZONV9LckFMTC14SEJhVXVtUGREb25VX19zWFZsTkY5QV8yd0NiOVRxWElzYXBFWlVXMDlub0xpVUc4dUZIYUI?oc=5)
+
+---
+
+### [«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+---
+
 ### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
 
 2026-12-29 <span class="news-indication-tag">ADHS</span>
@@ -51,6 +71,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Droperidolum mit d
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+---
+
+### [Verordnungen in NRW: Ärzte verschreiben mehr als doppelt so viele ADHS-Medikamente - RP Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhoN1ZiemhjWTBtZlhoN1Myc2dldHZxMDBvZGFSS0JWbE50UXFQeHExbkVIOEJBNGcxejNUc3VWOERBY0ZsZjVnVkhBQ0ptaHJ4RTUzbVlkWWtBWUZ3R3FnbUExR2N2RkdSTGZPT1NSNlVidUV3OTMwMWxzNm9walR1ckwxRko0UU9LZFkwYWdpVE45ZGpQX3VGY0w4a1dTZGtz?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [RP Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhoN1ZiemhjWTBtZlhoN1Myc2dldHZxMDBvZGFSS0JWbE50UXFQeHExbkVIOEJBNGcxejNUc3VWOERBY0ZsZjVnVkhBQ0ptaHJ4RTUzbVlkWWtBWUZ3R3FnbUExR2N2RkdSTGZPT1NSNlVidUV3OTMwMWxzNm9walR1ckwxRko0UU9LZFkwYWdpVE45ZGpQX3VGY0w4a1dTZGtz?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Quelle: [StartupValley](https://news.google.com/rss/articles/CBMiYkFVX3lxTE03cXU
 <span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
 
 Quelle: [upday News](https://news.google.com/rss/articles/CBMipgFBVV95cUxNNnJuQzVrUzZKV2g0VE5TNFZNVFpUSXVSRmNvSGhiRC1JU0VmR2pXdng0Y2xzdy1kZFo5aU9pejlTajlNUFVfZVpMeDJjOHJXZTJadmp4alcxdVlmZzlrdjNwTmtQNG40LVZMbTFYZk1XUHhheWNTNERLaVBQdFZjSlQ2N3pSd2pETzYzSGp4My1yc1RIWVV5X0VzeXFFSU8waTBKWmVR?oc=5)
-
----
-
-### [Tourette-​Betroffener: Viel Er­folg mit Sau­ri­er „Ticco“ - Die Rheinpfalz](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Tourette</span>
-
-<span class="news-basis">Bezug: “Tourette” → vorhergesagte Indikation „Tourette-Syndrom (Tourette syndrome)“ (L5)</span>
-
-Quelle: [Die Rheinpfalz](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19ERXFWNGNDbWlmNS1vU3JGRXRmamczQllKSHBkeVFYaDFtVlF5Tl96RnBDN2FDRktzNzlWNGl3ZTBDMGM4RVdtaEhYNWJBcnFlOENnbEgtLUpKQUJORjE2WmpEZzZFa3RMb25xd0FUQk5Kc2hNY3l2UEMza3JSNXp1LUo2b1J4YmJ3V2lTOU4yYkZtbHFfSi1FdUZscGdEdUkwMWoySm9SdWgzUGxqUXZwTmFjVVp1?oc=5)
-
----
-
-### [Immer mehr ADHS-Medikamente: Besonders starke Zunahme bei erwachsenen Frauen](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVUFHc0pkNlJMY3h6WGhkYl85WTU2ZHJfaUZucXY5SEs4QjF6emhPN3ZTWHF3bGp1YUFJQ0pFbGVHLWVzd0hFSlZCZHNzLWJJMUZlazBMdXJ0WG5yek5mQ0hEZHFoSjQ5cHJkS044VnFyemtsSVdDX2ZoYlUwdlpIVjJBbUdjdDQ5MU5QS3hVUTA1dDlMeGp2QWV2bU82LXVQZGZncmpSYWsyMGs1WmJkQ0dQLVI0VW5RbmxXVXNjX3g3Y2VXdF9QMlVuMzdrRTZ2b18xRVZZcw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
-
-Quelle: [EU-Schwerbehinderung](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVUFHc0pkNlJMY3h6WGhkYl85WTU2ZHJfaUZucXY5SEs4QjF6emhPN3ZTWHF3bGp1YUFJQ0pFbGVHLWVzd0hFSlZCZHNzLWJJMUZlazBMdXJ0WG5yek5mQ0hEZHFoSjQ5cHJkS044VnFyemtsSVdDX2ZoYlUwdlpIVjJBbUdjdDQ5MU5QS3hVUTA1dDlMeGp2QWV2bU82LXVQZGZncmpSYWsyMGs1WmJkQ0dQLVI0VW5RbmxXVXNjX3g3Y2VXdF9QMlVuMzdrRTZ2b18xRVZZcw?oc=5)
-
----
-
-### [ADHS-Medikamente: Verordnungen verdoppelt - Apotheke Adhoc](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFpXd0pHRnQtTlowQ2VGZ2kwQ0JnU2NGcWtPZlAxLWZNRGd0VXVOLUtzMl9Kd2hqMXA4LXJwWHlZUGh0N2xrZHZrVUowR3g5SXpHcFFHRGVSWTY2ZXlwcFpxUVRXcThoUGNsaUNPYUFjRmhqN182bXRyUmFWQ0pOZW1RWDQzMkdaSFVUa1cwWmNpZjFDUUtsbU0tdk9BV0tncUE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
-
-Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFpXd0pHRnQtTlowQ2VGZ2kwQ0JnU2NGcWtPZlAxLWZNRGd0VXVOLUtzMl9Kd2hqMXA4LXJwWHlZUGh0N2xrZHZrVUowR3g5SXpHcFFHRGVSWTY2ZXlwcFpxUVRXcThoUGNsaUNPYUFjRmhqN182bXRyUmFWQ0pOZW1RWDQzMkdaSFVUa1cwWmNpZjFDUUtsbU0tdk9BV0tncUE?oc=5)
 
 ---
 

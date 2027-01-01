@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Thiopentalum?">
-<strong>Thiopentalum</strong> hat derzeit <strong>35 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Thiopentalum</strong> hat derzeit <strong>34 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Thiopentalum mit d
 <p><a href="{{ '/drugs/thiopentalum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (35)
+## Verwandte Nachrichten (34)
 
 ### [„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
 
@@ -379,16 +379,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPamIxLU
 <span class="news-basis">Bezug: “Drogenmissbrauch” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWNQcFNnRERrYlViUU5PUGN2anNubDdzRzlWN3VlTm5yMkloZVpCODZIT0xzMDRPdTZrQlRXdVo4N0NwVGVEUF8yTkFReDhYdDVrdVREM3NIS2t3Q2NqZWluTEJxc2lZU0xEX2RYVm5GazdJN0xDOW1XcF9TOXU3d0wwMWpzZ2FPTlhvZjA3YzhCZ1dGSFFCM3I4WEZib2JZMTVyNFFFQk1TSlo4X1BqSA?oc=5)
-
----
-
-### [Lasst uns zusammenarbeiten, um Drogenmissbrauch zu verhindern.](https://news.google.com/rss/articles/CBMia0FVX3lxTFBkNWlNbGJ6UnZWUWJhWTVHYVVxZGlVRzFnMDRxdU9paWYtTUY4TkpYUUMyTEo2X2lpWkVhdExiOXhYTjg2eWZzZ0p3QUtzeVoxRW0yVWVtaXB6UnRFczdaTW0xU0ZjekNSTmxz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Drogenmissbrauch</span>
-
-<span class="news-basis">Bezug: “Drogenmissbrauch” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTFBkNWlNbGJ6UnZWUWJhWTVHYVVxZGlVRzFnMDRxdU9paWYtTUY4TkpYUUMyTEo2X2lpWkVhdExiOXhYTjg2eWZzZ0p3QUtzeVoxRW0yVWVtaXB6UnRFczdaTW0xU0ZjekNSTmxz?oc=5)
 
 ---
 

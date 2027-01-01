@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 39 Beiträge, 18 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 42 Beiträge, 18 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>39 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>42 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -47,13 +47,37 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (39)
+## Verwandte Nachrichten (42)
+
+### [Verträumt statt hibbelig - Warum sich ADHS bei Frauen oft anders äußert](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGc0TEhsdDFBWGplUGFXMHdReVJfS1NpcHlkcWJTRjZBaWVpVzl3WmRScjI3QVUxZXdGcG93NzV6aUpvMUk5dF81Tnd3d1VBNnZZUEE2Z19uUEZjYTFfdUlLYTE0WjlxcTR0UUNneG1QcXNUalVEWVFORnVJR0pjb2ZONV9LckFMTC14SEJhVXVtUGREb25VX19zWFZsTkY5QV8yd0NiOVRxWElzYXBFWlVXMDlub0xpVUc4dUZIYUI?oc=5)
+
+2026-12-30
+
+Quelle: [SWR](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGc0TEhsdDFBWGplUGFXMHdReVJfS1NpcHlkcWJTRjZBaWVpVzl3WmRScjI3QVUxZXdGcG93NzV6aUpvMUk5dF81Tnd3d1VBNnZZUEE2Z19uUEZjYTFfdUlLYTE0WjlxcTR0UUNneG1QcXNUalVEWVFORnVJR0pjb2ZONV9LckFMTC14SEJhVXVtUGREb25VX19zWFZsTkY5QV8yd0NiOVRxWElzYXBFWlVXMDlub0xpVUc4dUZIYUI?oc=5)
+
+---
+
+### [«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+2026-12-30
+
+Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+---
 
 ### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
 
 2026-12-29
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+---
+
+### [Verordnungen in NRW: Ärzte verschreiben mehr als doppelt so viele ADHS-Medikamente - RP Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhoN1ZiemhjWTBtZlhoN1Myc2dldHZxMDBvZGFSS0JWbE50UXFQeHExbkVIOEJBNGcxejNUc3VWOERBY0ZsZjVnVkhBQ0ptaHJ4RTUzbVlkWWtBWUZ3R3FnbUExR2N2RkdSTGZPT1NSNlVidUV3OTMwMWxzNm9walR1ckwxRko0UU9LZFkwYWdpVE45ZGpQX3VGY0w4a1dTZGtz?oc=5)
+
+2026-12-28
+
+Quelle: [RP Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhoN1ZiemhjWTBtZlhoN1Myc2dldHZxMDBvZGFSS0JWbE50UXFQeHExbkVIOEJBNGcxejNUc3VWOERBY0ZsZjVnVkhBQ0ptaHJ4RTUzbVlkWWtBWUZ3R3FnbUExR2N2RkdSTGZPT1NSNlVidUV3OTMwMWxzNm9walR1ckwxRko0UU9LZFkwYWdpVE45ZGpQX3VGY0w4a1dTZGtz?oc=5)
 
 ---
 

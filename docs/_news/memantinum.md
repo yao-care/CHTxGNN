@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Memantinum. 4 vorhergesagte Indikationen."
 permalink: /news/memantinum/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Memantinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Memantinum?">
-<strong>Memantinum</strong> hat derzeit <strong>27 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Memantinum</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Memantinum mit den
 <p><a href="{{ '/drugs/memantinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (27)
+## Verwandte Nachrichten (26)
 
 ### [Alzheimer vor 65: Hörprobleme treten schon lange vor der Diagnose häufiger auf](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5)
 
@@ -295,16 +295,6 @@ Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V
 <span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
 
 Quelle: [STERN.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXFuTUVyNHlucWpBMmVyWTkyQ24zNjlpdDM1aGNZSkNRcEVGN2NVQnNPNVplX3c3RzdyLV9lYUhndlNNalZxMkJZaEx4MjRoc2JZYnd4cHdIVnlFanlmNkNRZHVteExBR3ZEc2RGX1ZuVGZtQTR4N1c4TG1vc0pFQ1I2cG5Ham50a3Jxc0VmZTZuM3ZRUy10R1RiRHo1MkVxMGpma0lqM2cxMV9EUEphbkdRZ1JFN3hkQy04RUJTcEJxT3M2elQwa05YUnJSOXM3NGc?oc=5)
-
----
-
-### [Alzheimer-Biomarker könnten Krankheitsverlauf bei Lewy-Körperchen-Demenz erklären - Biermann Medizin](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0NBaWpvU3J2RFJEVXI3Qm1FS18zTll3ZHVwZkhobFNidjYwWElyU0ZZNk9zYm5ZNGs2ckdrUjloU1NMNkt2em4xTGFNZV9mdjVDZjVtNVlCeWZnYk1VVXZ4M1lEdVdJNENpd3Rrc25tSUU0Vnl5U0ZBdGxlQ1VBNkZ6ekhsYk9sM1FqWFJMYnd3SUc5bXhCQzZLYjdmTTQ1YjUxWV9YT1dKeVpRYjBZLVpLbw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Alzheimer</span> <span class="news-indication-tag">Lewy-Körperchen-Demenz</span>
-
-<span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
-
-Quelle: [Biermann Medizin](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0NBaWpvU3J2RFJEVXI3Qm1FS18zTll3ZHVwZkhobFNidjYwWElyU0ZZNk9zYm5ZNGs2ckdrUjloU1NMNkt2em4xTGFNZV9mdjVDZjVtNVlCeWZnYk1VVXZ4M1lEdVdJNENpd3Rrc25tSUU0Vnl5U0ZBdGxlQ1VBNkZ6ekhsYk9sM1FqWFJMYnd3SUc5bXhCQzZLYjdmTTQ1YjUxWV9YT1dKeVpRYjBZLVpLbw?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Drogenabhängigkeit (substance abuse/dependence). 25 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Drogenabhängigkeit (substance abuse/dependence). 24 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/substance-abusedependence/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Drogenabhängigkeit (substance abuse/dependence)?">
-<strong>Drogenabhängigkeit (substance abuse/dependence)</strong> hat derzeit <strong>25 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Drogenabhängigkeit (substance abuse/dependence)</strong> hat derzeit <strong>24 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenabhängigke
 </ul>
 </div>
 
-## Verwandte Nachrichten (25)
+## Verwandte Nachrichten (24)
 
 ### [Ho-Chi-Minh-Stadt unterstützt Menschen, die sich von Drogenabhängigkeit erholen, bei der Berufsausbildung und der Jobsuche.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1VOSmw5YXd5WDhTZTRuUFQ2MUZDMzRVUHBRU1RKdGdSM2szNzZJWnBJZVFfZDdjelR5aTFaLWJsREswUDloYU1FTjNrUFpqdXV0RmZlY21RcDhteUdmSTNfNVRFYVBHM2lKMEtGbGFvX0RPTUFOcUlXWGZ4R0ppLV9HRi1vRXdBeks2WnNWZkZQWG1xUElUNDJB?oc=5)
 
@@ -221,14 +221,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPamIxLU
 2026-12-07
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWNQcFNnRERrYlViUU5PUGN2anNubDdzRzlWN3VlTm5yMkloZVpCODZIT0xzMDRPdTZrQlRXdVo4N0NwVGVEUF8yTkFReDhYdDVrdVREM3NIS2t3Q2NqZWluTEJxc2lZU0xEX2RYVm5GazdJN0xDOW1XcF9TOXU3d0wwMWpzZ2FPTlhvZjA3YzhCZ1dGSFFCM3I4WEZib2JZMTVyNFFFQk1TSlo4X1BqSA?oc=5)
-
----
-
-### [Lasst uns zusammenarbeiten, um Drogenmissbrauch zu verhindern.](https://news.google.com/rss/articles/CBMia0FVX3lxTFBkNWlNbGJ6UnZWUWJhWTVHYVVxZGlVRzFnMDRxdU9paWYtTUY4TkpYUUMyTEo2X2lpWkVhdExiOXhYTjg2eWZzZ0p3QUtzeVoxRW0yVWVtaXB6UnRFczdaTW0xU0ZjekNSTmxz?oc=5)
-
-2026-12-02
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTFBkNWlNbGJ6UnZWUWJhWTVHYVVxZGlVRzFnMDRxdU9paWYtTUY4TkpYUUMyTEo2X2lpWkVhdExiOXhYTjg2eWZzZ0p3QUtzeVoxRW0yVWVtaXB6UnRFczdaTW0xU0ZjekNSTmxz?oc=5)
 
 ---
 

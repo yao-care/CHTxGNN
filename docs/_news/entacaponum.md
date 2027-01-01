@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Entacaponum. 10 vorhergesagte Indikationen."
 permalink: /news/entacaponum/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Entacaponum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Entacaponum?">
-<strong>Entacaponum</strong> hat derzeit <strong>41 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Entacaponum</strong> hat derzeit <strong>40 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Entacaponum mit de
 <p><a href="{{ '/drugs/entacaponum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (41)
+## Verwandte Nachrichten (40)
 
 ### [Speicher ruft Polizei auf den Plan - St. Gallen 24](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2UzeG5HU1k2Y2dEQm9FTGRseEVSUnF6YTA1cTBQRE0xcHhnbUdKMU9OdzBHMW9TckFYVW0xVmp5Y2pYNFRrTWV2cU1zRmhrbmVsWW5CUkF2Um5yUTg3VXlJSndoYUtwby1BaEctNHRrUmpQLTlPbDZXVGxsd21HcTJ3?oc=5)
 
@@ -441,16 +441,6 @@ Quelle: [Aargauer Zeitung](https://news.google.com/rss/articles/CBMizgFBVV95cUxP
 <span class="news-basis">Bezug: “Rückenmarksentzündung” → vorhergesagte Indikation „myelitis“ (L5)</span>
 
 Quelle: [St. Galler Tagblatt](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEloVTVUOXc4SGRuUVJIWURBU2M2UTh5WEtnRl9BbTlsRHhtTDJMckl1SnpjM2tIaHZ4QTIzdktWaXEtTnJXWWtFRU9YaERqOVh6OVNvWEptSm41YmdZWkxwaWZGbkdBZDROd2ZJTGJ0QXpxUldHWGM1T1E4UVUxWXN2MWZ0WkI4dWxtdEZjU2Y0d3R6ZkhjdzMxd2tld2ZRME5SVmpOeXhiYTMtWDZVUFltcm5EODE2VnQzbVdtTHhpa041?oc=5)
-
----
-
-### [Alzheimer-Biomarker könnten Krankheitsverlauf bei Lewy-Körperchen-Demenz erklären - Biermann Medizin](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0NBaWpvU3J2RFJEVXI3Qm1FS18zTll3ZHVwZkhobFNidjYwWElyU0ZZNk9zYm5ZNGs2ckdrUjloU1NMNkt2em4xTGFNZV9mdjVDZjVtNVlCeWZnYk1VVXZ4M1lEdVdJNENpd3Rrc25tSUU0Vnl5U0ZBdGxlQ1VBNkZ6ekhsYk9sM1FqWFJMYnd3SUc5bXhCQzZLYjdmTTQ1YjUxWV9YT1dKeVpRYjBZLVpLbw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Alzheimer</span> <span class="news-indication-tag">Lewy-Körperchen-Demenz</span>
-
-<span class="news-basis">Bezug: “Lewy-Körperchen-Demenz” → vorhergesagte Indikation „Lewy body dementia“ (L5)</span>
-
-Quelle: [Biermann Medizin](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0NBaWpvU3J2RFJEVXI3Qm1FS18zTll3ZHVwZkhobFNidjYwWElyU0ZZNk9zYm5ZNGs2ckdrUjloU1NMNkt2em4xTGFNZV9mdjVDZjVtNVlCeWZnYk1VVXZ4M1lEdVdJNENpd3Rrc25tSUU0Vnl5U0ZBdGxlQ1VBNkZ6ekhsYk9sM1FqWFJMYnd3SUc5bXhCQzZLYjdmTTQ1YjUxWV9YT1dKeVpRYjBZLVpLbw?oc=5)
 
 ---
 

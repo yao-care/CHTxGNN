@@ -3,16 +3,16 @@
     {
       "url": "/news/abataceptum/",
       "title": "Nachrichten zu Abataceptum",
-      "count": 3
-    },
-    {
-      "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 2
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "Nachrichten zu Spondylitis ankylosans (ankylosing spondylitis)",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu arthritis",
       "count": 1
     }
   ],
@@ -76,12 +76,12 @@
     {
       "url": "/news/adalimumabum/",
       "title": "Nachrichten zu Adalimumabum",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "title": "Nachrichten zu arthritis",
+      "count": 1
     }
   ],
   "/drugs/adapalenum/": [
@@ -196,12 +196,12 @@
     {
       "url": "/news/anastrozolum/",
       "title": "Nachrichten zu Anastrozolum",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/neuroblastoma/",
       "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/apixabanum/": [
@@ -297,12 +297,12 @@
     {
       "url": "/news/baclofenum/",
       "title": "Nachrichten zu Baclofenum",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 39
+      "count": 42
     }
   ],
   "/drugs/bendamustinum/": [
@@ -331,12 +331,12 @@
     {
       "url": "/news/benralizumabum/",
       "title": "Nachrichten zu Benralizumabum",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/asthma/",
       "title": "Nachrichten zu asthma",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
@@ -450,6 +450,18 @@
       "count": 6
     }
   ],
+  "/drugs/bromfenacum/": [
+    {
+      "url": "/news/bromfenacum/",
+      "title": "Nachrichten zu Bromfenacum",
+      "count": 1
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Nachrichten zu Augenerkrankung (eye disease)",
+      "count": 1
+    }
+  ],
   "/drugs/bromocriptinum/": [
     {
       "url": "/news/bromocriptinum/",
@@ -466,12 +478,12 @@
     {
       "url": "/news/cabazitaxelum/",
       "title": "Nachrichten zu Cabazitaxelum",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/neuroblastoma/",
       "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -635,12 +647,12 @@
     {
       "url": "/news/ciclesonidum/",
       "title": "Nachrichten zu Ciclesonidum",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/asthma/",
       "title": "Nachrichten zu asthma",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/cisatracurium/": [
@@ -746,12 +758,12 @@
     {
       "url": "/news/clozapinum/",
       "title": "Nachrichten zu Clozapinum",
-      "count": 42
+      "count": 45
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -785,7 +797,7 @@
     {
       "url": "/news/neuroblastoma/",
       "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/dapoxetinum/": [
@@ -963,7 +975,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/insomnia/",
@@ -1094,12 +1106,12 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/common-cold/",
       "title": "Nachrichten zu Erkältung (common cold)",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1195,7 +1207,7 @@
     {
       "url": "/news/entacaponum/",
       "title": "Nachrichten zu Entacaponum",
-      "count": 41
+      "count": 40
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
@@ -1203,14 +1215,14 @@
       "count": 37
     },
     {
-      "url": "/news/lewy-body-dementia/",
-      "title": "Nachrichten zu Lewy-Body-Demenz (lewy body dementia)",
-      "count": 2
-    },
-    {
       "url": "/news/myelitis/",
       "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 2
+    },
+    {
+      "url": "/news/lewy-body-dementia/",
+      "title": "Nachrichten zu Lewy-Body-Demenz (lewy body dementia)",
+      "count": 1
     }
   ],
   "/drugs/entecavirum/": [
@@ -1273,12 +1285,12 @@
     {
       "url": "/news/etanerceptum/",
       "title": "Nachrichten zu Etanerceptum",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "title": "Nachrichten zu arthritis",
+      "count": 1
     }
   ],
   "/drugs/etelcalcetidum/": [
@@ -1485,12 +1497,12 @@
     {
       "url": "/news/galantaminum/",
       "title": "Nachrichten zu Galantaminum",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 21
+      "count": 20
     }
   ],
   "/drugs/glecaprevir/": [
@@ -1553,7 +1565,7 @@
     {
       "url": "/news/golimumabum/",
       "title": "Nachrichten zu Golimumabum",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/psoriasis/",
@@ -1562,8 +1574,8 @@
     },
     {
       "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "title": "Nachrichten zu arthritis",
+      "count": 1
     }
   ],
   "/drugs/granisetronum/": [
@@ -1592,12 +1604,12 @@
     {
       "url": "/news/guanfacinum/",
       "title": "Nachrichten zu Guanfacinum",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1689,12 +1701,12 @@
     {
       "url": "/news/indacaterolum/",
       "title": "Nachrichten zu Indacaterolum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/indometacinum/": [
@@ -1999,12 +2011,12 @@
     {
       "url": "/news/memantinum/",
       "title": "Nachrichten zu Memantinum",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2016,12 +2028,12 @@
     {
       "url": "/news/mepolizumabum/",
       "title": "Nachrichten zu Mepolizumabum",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/asthma/",
       "title": "Nachrichten zu asthma",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/meropenemum/": [
@@ -2069,12 +2081,17 @@
     {
       "url": "/news/methocarbamolum/",
       "title": "Nachrichten zu Methocarbamolum",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Nachrichten zu Reizdarm (irritable bowel syndrome)",
       "count": 3
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
+      "count": 2
     },
     {
       "url": "/news/conjunctivitis/",
@@ -2085,18 +2102,13 @@
       "url": "/news/obsolete-bundle-branch-block/",
       "title": "Nachrichten zu Linksschenkelblock (obsolete bundle branch block)",
       "count": 1
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 1
     }
   ],
   "/drugs/methotrexatum/": [
     {
       "url": "/news/methotrexatum/",
       "title": "Nachrichten zu Methotrexatum",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/psoriasis/",
@@ -2110,8 +2122,8 @@
     },
     {
       "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "title": "Nachrichten zu arthritis",
+      "count": 1
     }
   ],
   "/drugs/metoclopramidum/": [
@@ -2258,12 +2270,12 @@
     {
       "url": "/news/montelukastum/",
       "title": "Nachrichten zu Montelukastum",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/asthma/",
       "title": "Nachrichten zu asthma",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/morphinum/": [
@@ -2310,6 +2322,18 @@
       "url": "/news/psoriasis/",
       "title": "Nachrichten zu Schuppenflechte (psoriasis)",
       "count": 7
+    }
+  ],
+  "/drugs/nepafenacum/": [
+    {
+      "url": "/news/nepafenacum/",
+      "title": "Nachrichten zu Nepafenacum",
+      "count": 1
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Nachrichten zu Augenerkrankung (eye disease)",
+      "count": 1
     }
   ],
   "/drugs/nevirapinum/": [
@@ -2376,12 +2400,12 @@
     {
       "url": "/news/nortriptylinum/",
       "title": "Nachrichten zu Nortriptylinum",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 39
+      "count": 42
     }
   ],
   "/drugs/ofatumumabum/": [
@@ -2651,7 +2675,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/insomnia/",
@@ -2680,12 +2704,12 @@
     {
       "url": "/news/pramipexolum/",
       "title": "Nachrichten zu Pramipexolum",
-      "count": 46
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/schizophrenia/",
@@ -2738,12 +2762,12 @@
     {
       "url": "/news/procarbazinum/",
       "title": "Nachrichten zu Procarbazinum",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/neuroblastoma/",
       "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/propofolum/": [
@@ -2837,12 +2861,12 @@
     {
       "url": "/news/regadenosonum/",
       "title": "Nachrichten zu Regadenosonum",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/regorafenibum/": [
@@ -2878,12 +2902,12 @@
     {
       "url": "/news/reslizumabum/",
       "title": "Nachrichten zu Reslizumabum",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/asthma/",
       "title": "Nachrichten zu asthma",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/rifabutinum/": [
@@ -2941,7 +2965,7 @@
     {
       "url": "/news/risankizumabum/",
       "title": "Nachrichten zu Risankizumabum",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/psoriasis/",
@@ -2949,14 +2973,14 @@
       "count": 7
     },
     {
-      "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
-    },
-    {
       "url": "/news/dermatitis/",
       "title": "Nachrichten zu dermatitis",
       "count": 2
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu arthritis",
+      "count": 1
     }
   ],
   "/drugs/risdiplamum/": [
@@ -2992,12 +3016,12 @@
     {
       "url": "/news/rivastigminum/",
       "title": "Nachrichten zu Rivastigminum",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "Nachrichten zu Alzheimer (alzheimer disease)",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/glaucoma/",
@@ -3009,12 +3033,12 @@
     {
       "url": "/news/ropinirolum/",
       "title": "Nachrichten zu Ropinirolum",
-      "count": 46
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/schizophrenia/",
@@ -3050,12 +3074,12 @@
     {
       "url": "/news/rotigotinum/",
       "title": "Nachrichten zu Rotigotinum",
-      "count": 46
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/schizophrenia/",
@@ -3101,12 +3125,12 @@
     {
       "url": "/news/common-cold/",
       "title": "Nachrichten zu Erkältung (common cold)",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/selpercatinibum/": [
@@ -3234,12 +3258,12 @@
     {
       "url": "/news/solriamfetolum/",
       "title": "Nachrichten zu Solriamfetolum",
-      "count": 42
+      "count": 45
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -3292,7 +3316,7 @@
     {
       "url": "/news/sulthiame/",
       "title": "Nachrichten zu Sulthiame",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -3302,7 +3326,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Nachrichten zu Anaphylaxie (anaphylaxis)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/autonomic-nervous-system-disease/",
@@ -3498,12 +3522,12 @@
     {
       "url": "/news/thiopentalum/",
       "title": "Nachrichten zu Thiopentalum",
-      "count": 35
+      "count": 34
     },
     {
       "url": "/news/substance-abusedependence/",
       "title": "Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)",
-      "count": 25
+      "count": 24
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3571,16 +3595,16 @@
     {
       "url": "/news/tocilizumabum/",
       "title": "Nachrichten zu Tocilizumabum",
-      "count": 3
-    },
-    {
-      "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 2
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "Nachrichten zu Spondylitis ankylosans (ankylosing spondylitis)",
+      "count": 1
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu arthritis",
       "count": 1
     }
   ],
@@ -3588,7 +3612,7 @@
     {
       "url": "/news/tolcaponum/",
       "title": "Nachrichten zu Tolcaponum",
-      "count": 41
+      "count": 40
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
@@ -3596,14 +3620,14 @@
       "count": 37
     },
     {
-      "url": "/news/lewy-body-dementia/",
-      "title": "Nachrichten zu Lewy-Body-Demenz (lewy body dementia)",
-      "count": 2
-    },
-    {
       "url": "/news/myelitis/",
       "title": "Nachrichten zu Rückenmarksentzündung (myelitis)",
       "count": 2
+    },
+    {
+      "url": "/news/lewy-body-dementia/",
+      "title": "Nachrichten zu Lewy-Body-Demenz (lewy body dementia)",
+      "count": 1
     }
   ],
   "/drugs/trabectedinum/": [
@@ -3745,7 +3769,7 @@
     {
       "url": "/news/upadacitinibum/",
       "title": "Nachrichten zu Upadacitinibum",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/psoriasis/",
@@ -3754,8 +3778,8 @@
     },
     {
       "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
+      "title": "Nachrichten zu arthritis",
+      "count": 1
     }
   ],
   "/drugs/urofollitropinum/": [
@@ -3789,7 +3813,7 @@
     {
       "url": "/news/ustekinumabum/",
       "title": "Nachrichten zu Ustekinumabum",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/psoriasis/",
@@ -3797,14 +3821,14 @@
       "count": 7
     },
     {
-      "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 2
-    },
-    {
       "url": "/news/dermatitis/",
       "title": "Nachrichten zu dermatitis",
       "count": 2
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu arthritis",
+      "count": 1
     }
   ],
   "/drugs/valine/": [
@@ -3955,7 +3979,7 @@
     {
       "url": "/news/zanubrutinibum/",
       "title": "Nachrichten zu Zanubrutinibum",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/ewing-sarcoma/",
@@ -3965,7 +3989,7 @@
     {
       "url": "/news/neuroblastoma/",
       "title": "Nachrichten zu Neuroblastom (neuroblastoma)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/ziconotidum/": [

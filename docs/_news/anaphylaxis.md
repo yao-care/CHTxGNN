@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Anaphylaxie (anaphylaxis)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Anaphylaxie (anaphylaxis). 1 Beiträge, 6 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Anaphylaxie (anaphylaxis). 2 Beiträge, 6 verwandte Arzneimittel."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Anaphylaxie (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Anaphylaxie (anaphylaxis)?">
-<strong>Anaphylaxie (anaphylaxis)</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
+<strong>Anaphylaxie (anaphylaxis)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 6 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Anaphylaxie“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Warnung vor dem Risiko einer Anaphylaxie durch ein Spezialgericht.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5aYXMxU0phaXIxWS1xWkFMVzV3Tk91LVFtNC1rak9RYVpRdjUzaXliWG5tbFJITm93ZmNmNGR0cFBMSGlxNFMxTmpoVmM5SWptT3FFQTBRWXA5NnZfSGRsVnBFZ2hOZTVSVi1rZm5qVGJRa1VMMHF3?oc=5)
+
+2026-12-29
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5aYXMxU0phaXIxWS1xWkFMVzV3Tk91LVFtNC1rak9RYVpRdjUzaXliWG5tbFJITm93ZmNmNGR0cFBMSGlxNFMxTmpoVmM5SWptT3FFQTBRWXA5NnZfSGRsVnBFZ2hOZTVSVi1rZm5qVGJRa1VMMHF3?oc=5)
+
+---
 
 ### [TGA-Rückruf: Pflanzliches Erkältungsmittel kann Anaphylaxie auslösen - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
 
