@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bimatoprostum. 10 vorhergesagte Indikationen."
 permalink: /news/bimatoprostum/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Bimatoprostum
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bimatoprostum mit 
 </div>
 
 ## Verwandte Nachrichten (16)
+
+### [Nach zweiter Chemotherapie: Katy Karrenbauer zeigt fransigen Kurzhaarschnitt vor Haarausfall](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2Q5QlNyb05HcHhhYzJ0X0p3Y3BOUU5lTk1HQ2h3cEVUa052V1pGMmxRVUozV2NkdzdnNnFzTW1YeThsTHg2VjNVRjFWN2hIbWRuTmhHSlE0MVlCcjVzRXNpWW1FOUE4VFlWaFpGLTNQX2xyU2hNVlZDN0Q1Xy0yTTR0NE1MTEZ1N0FNTFVWeWh4anNmZWdWa0FvZGl6bHBSa1htd0Z6MmZZU0xJeUJmLU1tbUs0Tldk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „alopecia“ (L5)</span>
+
+Quelle: [fnp.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2Q5QlNyb05HcHhhYzJ0X0p3Y3BOUU5lTk1HQ2h3cEVUa052V1pGMmxRVUozV2NkdzdnNnFzTW1YeThsTHg2VjNVRjFWN2hIbWRuTmhHSlE0MVlCcjVzRXNpWW1FOUE4VFlWaFpGLTNQX2xyU2hNVlZDN0Q1Xy0yTTR0NE1MTEZ1N0FNTFVWeWh4anNmZWdWa0FvZGl6bHBSa1htd0Z6MmZZU0xJeUJmLU1tbUs0Tldk?oc=5)
+
+---
 
 ### [Nach Haarausfall: Lizzo gibt Einblick in Haartransplantation](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczkwN1RjakJuZkFSM0JmTlBjc1JyQnBXaTRhdFZIdGFRaVdUc1dyOC00WWVISjNRTUJZN1FBUVMyX1dvU0NoRzdXaVQ3bVJRa3Bibi1zZDZJWU4ySGFKVjJkSXR4OTNNbUJON0pld0NjY2pCQnYySTR5MFFRUmpJZFl1ek9wcmpKRS0tYlBwTUE5TUhva1Qyd216YVpNUXQ5cHBnYUVqZDFmdw?oc=5)
 
@@ -191,16 +201,6 @@ Quelle: [GRAZIA Deutschland](https://news.google.com/rss/articles/CBMipgFBVV95cU
 <span class="news-basis">Bezug: “Alopezie” → vorhergesagte Indikation „alopecia“ (L5)</span>
 
 Quelle: [SciFiScene](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5)
-
----
-
-### [Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Hypertonie</span>
-
-<span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
 
 ---
 

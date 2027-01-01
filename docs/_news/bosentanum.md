@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bosentanum. 8 vorhergesagte Indikationen."
 permalink: /news/bosentanum/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Bosentanum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bosentanum?">
-<strong>Bosentanum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Bosentanum</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bosentanum mit den
 <p><a href="{{ '/drugs/bosentanum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (12)
 
 ### [Harnsäure im Blut: Was hohe Werte bedeuten und wann Gicht infrage kommt](https://news.google.com/rss/articles/CBMifkFVX3lxTE9vNVlKbTF6R1gyTFhWd1Eyd29jSDl1ZU9ZTWFQdDhzSFZQTm5ic1RNWHBqeDN2OGFldVozdDZ4NU9VZ1ZyNjNQbnh5QVJjb1RucmxsZFNwbHk0eGQ4YmdBN2dYb3ZCb3JUeDVUTE5OLWtGdmRlRE1QaFhzdF80Zw?oc=5)
 
@@ -159,16 +159,6 @@ Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNan
 <span class="news-basis">Bezug: “Gicht” → vorhergesagte Indikation „gout“ (L5)</span>
 
 Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSFBqNUtVOXFQdnh3Mlo1UWVDQWc2QXRTUm5Rbm5CVW5mcFNIeXN0S3JrNWhyaFRXazgxbV9Na2RqSndaS0ZFSW1la2xJZlVvQVJJbEIwU1JyOUh0VGJsaXFVQU1BeHBkUTBiX1oxQ3l5VHBpZFAzNWRBWm1DVURBME9RaldQbGxkLTlvZUp2dTJiM1BBN1VxZm9XWUhTa1dacHhiU2h3RXRJbENDNXQyVmFnN1Zid3htRmFZdThMeEN3ZGxNNzVURUxWaw?oc=5)
-
----
-
-### [Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Hypertonie</span>
-
-<span class="news-basis">Bezug: “Hypertonie” → ursprüngliche Indikation</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5)
 
 ---
 

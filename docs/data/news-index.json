@@ -1,7 +1,457 @@
 {
-  "generated": "2027-01-01T02:09:27.384037+00:00",
+  "generated": "2027-01-01T10:15:30.824166+00:00",
   "count": 568,
   "news": [
+    {
+      "id": "2c9f0bbd4ed8",
+      "title": "Bei der Behandlung von Brusttumoren zu Hause mit traditionellen Heilmitteln schwoll der Tumor auf 9 kg an.",
+      "published": "2027-01-01T00:42:40+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZzdsQkptNzM3cDI4NUxTZ0VVZ01OVnV4Ui1lNGVSSm02Y1pqNE56b0xMaTJmckpHcWoyejdtSWRaV0dkU3QwTmtZNDdjUVozMHhBTkwxR1JDdVRiUVdudXBqcTg0NkhIZWdwTjJYSXJTNktXYWlybHZjbUh4azFoSUxpQmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7798dfce1f3b",
+      "title": "Seneszente Tumorzellen im PET sichtbar - JOURNAL ONKOLOGIE",
+      "published": "2027-01-01T00:07:10+00:00",
+      "sources": [
+        {
+          "name": "JOURNAL ONKOLOGIE",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWhwaUVueUVpdm5XN25Va2NLZFR1Mk8xVGN6U3dxVmVCOWdzVkZtYW5zY0xxRzhna0RncWV1eWRMMG56S3NpSE5SU05vX2RYZExyT2FsMEo1MFZobGdRR0NsbUEzUkVFZ1NQYndNTi1PZC1BUU55YmlreUdWTlZ6M0h0M2F2dUs5VnBUb0FzS0Vpb0RKNG9OLW9qbDZOenFaS1N2d3p3S1V6dlhJTDRj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Onkologie",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4faac6b98b96",
+      "title": "Nach zweiter Chemotherapie: Katy Karrenbauer zeigt fransigen Kurzhaarschnitt vor Haarausfall",
+      "published": "2026-12-31T18:48:00+00:00",
+      "sources": [
+        {
+          "name": "fnp.de",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2Q5QlNyb05HcHhhYzJ0X0p3Y3BOUU5lTk1HQ2h3cEVUa052V1pGMmxRVUozV2NkdzdnNnFzTW1YeThsTHg2VjNVRjFWN2hIbWRuTmhHSlE0MVlCcjVzRXNpWW1FOUE4VFlWaFpGLTNQX2xyU2hNVlZDN0Q1Xy0yTTR0NE1MTEZ1N0FNTFVWeWh4anNmZWdWa0FvZGl6bHBSa1htd0Z6MmZZU0xJeUJmLU1tbUs0Tldk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "Haarausfall",
+          "related_drugs": [
+            {
+              "slug": "atosibanum",
+              "name": "Atosibanum",
+              "url": "/drugs/atosibanum/"
+            },
+            {
+              "slug": "bimatoprostum",
+              "name": "Bimatoprostum",
+              "url": "/drugs/bimatoprostum/"
+            },
+            {
+              "slug": "diazoxidum",
+              "name": "Diazoxidum",
+              "url": "/drugs/diazoxidum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
+              "slug": "dorzolamidum",
+              "name": "Dorzolamidum",
+              "url": "/drugs/dorzolamidum/"
+            },
+            {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "molsidominum",
+              "name": "Molsidominum",
+              "url": "/drugs/molsidominum/"
+            },
+            {
+              "slug": "moxonidinum",
+              "name": "Moxonidinum",
+              "url": "/drugs/moxonidinum/"
+            },
+            {
+              "slug": "nicorandilum",
+              "name": "Nicorandilum",
+              "url": "/drugs/nicorandilum/"
+            },
+            {
+              "slug": "tamsulosinum",
+              "name": "Tamsulosinum",
+              "url": "/drugs/tamsulosinum/"
+            },
+            {
+              "slug": "tenoxicamum",
+              "name": "Tenoxicamum",
+              "url": "/drugs/tenoxicamum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b3730464dcd",
+      "title": "Sie kämpft sich zurück: Kasselerin hat Tumor überwunden",
+      "published": "2026-12-31T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "HNA",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGx3UTRna2g5SWRHc2xzYklTSFktblVmVzNaVkx1VEoyX3NYaEZCMVhIbHl1di03VW1GbGJEU05LNlBJMWVvQS10WjJoVkp2ZkFSNlRlUG5aam50TGpLbzgzUGRheGYzTEtnWVlfQmh6c1Z5aWVxMnZDQ2dZTmhSMy11ZnFnQVZWSkRvczBpVUlheDBaWlNPZkllOFNnZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Tumor",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "432e28c758c6",
+      "title": "Vitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind",
+      "published": "2026-12-29T23:00:00+00:00",
+      "sources": [
+        {
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0RKTUItdW1pMmt6cGRQMHFYX25TWTExZUdaRmVBbEJka1dtRnQ3M3c1ekFZS0Y2ZzBrb2tfY0NtRzJVbjVwSExPSVYzZ3FlZjdrbzVtckdfMXR0MmxjY1Y5TG9oRWpIdDZwcTFQSjMyS3dWbUxwZ0NBWFk4SkxLeVRaWWhFdWw2SmNaRG04RmsxUGxkMjBtZW9EUUJITGphdTctd3hfTmp5UE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "Vitamin-D-Mangel",
+          "related_drugs": [
+            {
+              "slug": "calcitriolum",
+              "name": "Calcitriolum",
+              "url": "/drugs/calcitriolum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d0897a0126f4",
       "title": "Horoskop Krebs 2027: Krebse können auf einen neuen Job oder mehr Gehalt hoffen",
@@ -1093,76 +1543,6 @@
       ]
     },
     {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3bb8533a861e",
       "title": "Was bei Blasenentzündung helfen kann",
       "published": "2026-12-29T10:37:02+00:00",
@@ -2190,31 +2570,6 @@
               "slug": "vandetanibum",
               "name": "Vandetanibum",
               "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "432e28c758c6",
-      "title": "Vitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind",
-      "published": "2026-12-27T23:00:00+00:00",
-      "sources": [
-        {
-          "name": "SWR",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0RKTUItdW1pMmt6cGRQMHFYX25TWTExZUdaRmVBbEJka1dtRnQ3M3c1ekFZS0Y2ZzBrb2tfY0NtRzJVbjVwSExPSVYzZ3FlZjdrbzVtckdfMXR0MmxjY1Y5TG9oRWpIdDZwcTFQSjMyS3dWbUxwZ0NBWFk4SkxLeVRaWWhFdWw2SmNaRG04RmsxUGxkMjBtZW9EUUJITGphdTctd3hfTmp5UE0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obsolete vitamin d deficiency",
-          "keyword": "Vitamin-D-Mangel",
-          "related_drugs": [
-            {
-              "slug": "calcitriolum",
-              "name": "Calcitriolum",
-              "url": "/drugs/calcitriolum/"
             }
           ]
         }
@@ -26248,25 +26603,6 @@
       ]
     },
     {
-      "id": "bae70b1f72d4",
-      "title": "Juvenile idiopathische Arthritis: Was das Leitlinien-Update enthalten wird - Ärzte Zeitung",
-      "published": "2026-12-02T03:23:00+00:00",
-      "sources": [
-        {
-          "name": "Ärzte Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNREp6S0k4M2hSWHhiMjVrQXh1SEh6anN4OENHSHpWMjZBUk1HWk84bTBaWmhrZHNlb2ZUV2tHcE1BQW1qeGNDVHprM1VDOXFacmd1WVl6RmlqbzdwWG9FaWQ1bzd4QmZmQXhqdnpCVGM1MVI1T09ITXU4YzZ3Q25waEl4a2RxRFUzUjE1YklITHM0WWZYSHZkZGl2WjFZaE5US1d3MFJSMmY2MGZNbXhIbkphdlQ0QWM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "arthritis",
-          "keyword": "arthritis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "8ab1b1ce7750",
       "title": "Gilead Sciences-Aktie: Quartalszahlen, HIV-Geschäft übertrifft Prognose, Hepatitis C-Sparte enttäuscht! - Aktienanalyse",
       "published": "2026-12-08T05:06:14+00:00",
@@ -26877,25 +27213,6 @@
               "url": "/drugs/urofollitropinum/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "9c04eea25f39",
-      "title": "Stifel stuft Alaunos Therapeutics mit „Buy“ ein – Pipeline-Potenzial bei pulmonaler Hypertonie im Fokus - Investing.com Deutsch",
-      "published": "2026-12-02T06:42:00+00:00",
-      "sources": [
-        {
-          "name": "Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZzRrT09rVUEyT25HaS04ZW5acVlYMGw5R25zWHNQZTZ0QmpfN2JfUTJlZzBKY092bnRjWEFhSHhCLW0tTmNoem5YdFBvUEI5S1M0Y0Z6d29BN1p2NW9qZ1ZKMlQ2Q1dMdVpCQWxZYkZ0WVgyQUpYdVd4LUMxSV9NcU1la0RMVkdvNktsODN0dEx0UkdvdjBzeWhJcjR6LTNNZmRWaHVJV3BJNVVpaWNwYngwOXZwSkl1N0dOOEx0UWNsNnhyWkhJV2NDYnVLNXloSTdBRWlGZ0hSWGl5d0p0Y0FsTnZBcTlRNFBWcDVNWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "Hypertonie",
-          "related_drugs": []
         }
       ]
     },
@@ -30290,133 +30607,6 @@
           "type": "indication",
           "name": "substance abuse/dependence",
           "keyword": "Drogenmissbrauch",
-          "related_drugs": [
-            {
-              "slug": "thiopentalum",
-              "name": "Thiopentalum",
-              "url": "/drugs/thiopentalum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b4e6d739228b",
-      "title": "Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.",
-      "published": "2026-12-02T08:58:05+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "Tumor",
-          "related_drugs": [
-            {
-              "slug": "bendamustinum",
-              "name": "Bendamustinum",
-              "url": "/drugs/bendamustinum/"
-            },
-            {
-              "slug": "cytarabinum",
-              "name": "Cytarabinum",
-              "url": "/drugs/cytarabinum/"
-            },
-            {
-              "slug": "docetaxelum",
-              "name": "Docetaxelum",
-              "url": "/drugs/docetaxelum/"
-            },
-            {
-              "slug": "everolimusum",
-              "name": "Everolimusum",
-              "url": "/drugs/everolimusum/"
-            },
-            {
-              "slug": "idelalisibum",
-              "name": "Idelalisibum",
-              "url": "/drugs/idelalisibum/"
-            },
-            {
-              "slug": "lenalidomidum",
-              "name": "Lenalidomidum",
-              "url": "/drugs/lenalidomidum/"
-            },
-            {
-              "slug": "lenvatinibum",
-              "name": "Lenvatinibum",
-              "url": "/drugs/lenvatinibum/"
-            },
-            {
-              "slug": "ofatumumabum",
-              "name": "Ofatumumabum",
-              "url": "/drugs/ofatumumabum/"
-            },
-            {
-              "slug": "oxaliplatinum",
-              "name": "Oxaliplatinum",
-              "url": "/drugs/oxaliplatinum/"
-            },
-            {
-              "slug": "panobinostatum",
-              "name": "Panobinostatum",
-              "url": "/drugs/panobinostatum/"
-            },
-            {
-              "slug": "pazopanibum",
-              "name": "Pazopanibum",
-              "url": "/drugs/pazopanibum/"
-            },
-            {
-              "slug": "regorafenibum",
-              "name": "Regorafenibum",
-              "url": "/drugs/regorafenibum/"
-            },
-            {
-              "slug": "sunitinibum",
-              "name": "Sunitinibum",
-              "url": "/drugs/sunitinibum/"
-            },
-            {
-              "slug": "vandetanibum",
-              "name": "Vandetanibum",
-              "url": "/drugs/vandetanibum/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "tubal pregnancy",
-          "keyword": "Eileiterschwangerschaft",
-          "related_drugs": [
-            {
-              "slug": "bezlotoxumabum",
-              "name": "Bezlotoxumabum",
-              "url": "/drugs/bezlotoxumabum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "42bfd5c3de3b",
-      "title": "Kriegstraumata im Sudan führen zu einem Anstieg der Drogenabhängigkeit.",
-      "published": "2026-12-02T07:15:00+00:00",
-      "sources": [
-        {
-          "name": "KOHA.net",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU1RjRXBxZEYzSU9OV2E2S0xlbmoxQi1kZzI3UllDZU9vWlNhanRGbzFYNlg3UVVhUUs1Yk01eXp6MHAwWHNIY09KRjFRTDJ6M2R4VUdtYjZLTU1aVWg3Wi1SVVFRdnpvaVlMUFo5NkdxNGNsUnkzS0NxdzZKZTdzR25RS3pIZ1RGTDhTSFBLZjFQbUJ0WTZ1QjcyNkNIQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "Drogenabhängigkeit",
           "related_drugs": [
             {
               "slug": "thiopentalum",

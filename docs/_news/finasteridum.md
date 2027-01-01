@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Finasteridum. 6 vorhergesagte Indikationen."
 permalink: /news/finasteridum/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Finasteridum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Finasteridum?">
-<strong>Finasteridum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
+<strong>Finasteridum</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 6 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Finasteridum mit d
 <p><a href="{{ '/drugs/finasteridum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (14)
+
+### [Nach zweiter Chemotherapie: Katy Karrenbauer zeigt fransigen Kurzhaarschnitt vor Haarausfall](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2Q5QlNyb05HcHhhYzJ0X0p3Y3BOUU5lTk1HQ2h3cEVUa052V1pGMmxRVUozV2NkdzdnNnFzTW1YeThsTHg2VjNVRjFWN2hIbWRuTmhHSlE0MVlCcjVzRXNpWW1FOUE4VFlWaFpGLTNQX2xyU2hNVlZDN0Q1Xy0yTTR0NE1MTEZ1N0FNTFVWeWh4anNmZWdWa0FvZGl6bHBSa1htd0Z6MmZZU0xJeUJmLU1tbUs0Tldk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → ursprüngliche Indikation</span>
+
+Quelle: [fnp.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2Q5QlNyb05HcHhhYzJ0X0p3Y3BOUU5lTk1HQ2h3cEVUa052V1pGMmxRVUozV2NkdzdnNnFzTW1YeThsTHg2VjNVRjFWN2hIbWRuTmhHSlE0MVlCcjVzRXNpWW1FOUE4VFlWaFpGLTNQX2xyU2hNVlZDN0Q1Xy0yTTR0NE1MTEZ1N0FNTFVWeWh4anNmZWdWa0FvZGl6bHBSa1htd0Z6MmZZU0xJeUJmLU1tbUs0Tldk?oc=5)
+
+---
 
 ### [Nach Haarausfall: Lizzo gibt Einblick in Haartransplantation](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczkwN1RjakJuZkFSM0JmTlBjc1JyQnBXaTRhdFZIdGFRaVdUc1dyOC00WWVISjNRTUJZN1FBUVMyX1dvU0NoRzdXaVQ3bVJRa3Bibi1zZDZJWU4ySGFKVjJkSXR4OTNNbUJON0pld0NjY2pCQnYySTR5MFFRUmpJZFl1ek9wcmpKRS0tYlBwTUE5TUhva1Qyd216YVpNUXQ5cHBnYUVqZDFmdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tocilizumabum. 5 vorhergesagte Indikationen."
 permalink: /news/tocilizumabum/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Tocilizumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tocilizumabum?">
-<strong>Tocilizumabum</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Tocilizumabum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tocilizumabum mit 
 <p><a href="{{ '/drugs/tocilizumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (4)
+## Verwandte Nachrichten (3)
 
 ### [Spondylitis ankylosans: Supervidiertes Training schnitt in 7 Studien besser ab - AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm5HLXlsajB5Rk9XTXE4dDdaN1BrXzJVdk9HazdYQ0Y4WXd0VnNWVUZIQVNJYjhnWm9WaGxURldNemozOXdKSnNzTS0zNjdlZFZTZE5INUIyY0g5TDNQQXotRDgwX0I1YWtKaWk2aVBsTW9SYUxtMnNSZWVKZlgyVTdXLWpVc1RhRDNVMW5tMGFCdjFqN25FbTdfMHNkUkZBYzlWVXdfYmhMYjVkZU5pREZ5WEd0a2RCSzQ5cWNjYmJnbXIy?oc=5)
 
@@ -66,16 +66,6 @@ Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmM
 <span class="news-basis">Bezug: “Arthrose” → ursprüngliche Indikation</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
-
----
-
-### [Juvenile idiopathische Arthritis: Was das Leitlinien-Update enthalten wird - Ärzte Zeitung](https://news.google.com/rss/articles/CBMitwFBVV95cUxNREp6S0k4M2hSWHhiMjVrQXh1SEh6anN4OENHSHpWMjZBUk1HWk84bTBaWmhrZHNlb2ZUV2tHcE1BQW1qeGNDVHprM1VDOXFacmd1WVl6RmlqbzdwWG9FaWQ1bzd4QmZmQXhqdnpCVGM1MVI1T09ITXU4YzZ3Q25waEl4a2RxRFUzUjE1YklITHM0WWZYSHZkZGl2WjFZaE5US1d3MFJSMmY2MGZNbXhIbkphdlQ0QWM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Bezug: “arthritis” → ursprüngliche Indikation</span>
-
-Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMitwFBVV95cUxNREp6S0k4M2hSWHhiMjVrQXh1SEh6anN4OENHSHpWMjZBUk1HWk84bTBaWmhrZHNlb2ZUV2tHcE1BQW1qeGNDVHprM1VDOXFacmd1WVl6RmlqbzdwWG9FaWQ1bzd4QmZmQXhqdnpCVGM1MVI1T09ITXU4YzZ3Q25waEl4a2RxRFUzUjE1YklITHM0WWZYSHZkZGl2WjFZaE5US1d3MFJSMmY2MGZNbXhIbkphdlQ0QWM?oc=5)
 
 ---
 

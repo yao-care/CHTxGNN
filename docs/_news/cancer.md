@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Krebs (cancer)"
+title: "Nachrichten zu Tumor (cancer)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Krebs (cancer). 50 Beiträge, 18 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Tumor (cancer). 50 Beiträge, 18 verwandte Arzneimittel."
 permalink: /news/cancer/
 last_modified_at: 2027-01-01
 ---
 
-# Nachrichten zu Krebs (cancer)
+# Nachrichten zu Tumor (cancer)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Krebs (cancer)?">
-<strong>Krebs (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Tumor (cancer)?">
+<strong>Tumor (cancer)</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Tumor“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -44,6 +44,22 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Krebs“ und list
 </div>
 
 ## Verwandte Nachrichten (50)
+
+### [Bei der Behandlung von Brusttumoren zu Hause mit traditionellen Heilmitteln schwoll der Tumor auf 9 kg an.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZzdsQkptNzM3cDI4NUxTZ0VVZ01OVnV4Ui1lNGVSSm02Y1pqNE56b0xMaTJmckpHcWoyejdtSWRaV0dkU3QwTmtZNDdjUVozMHhBTkwxR1JDdVRiUVdudXBqcTg0NkhIZWdwTjJYSXJTNktXYWlybHZjbUh4azFoSUxpQmc?oc=5)
+
+2027-01-01
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZzdsQkptNzM3cDI4NUxTZ0VVZ01OVnV4Ui1lNGVSSm02Y1pqNE56b0xMaTJmckpHcWoyejdtSWRaV0dkU3QwTmtZNDdjUVozMHhBTkwxR1JDdVRiUVdudXBqcTg0NkhIZWdwTjJYSXJTNktXYWlybHZjbUh4azFoSUxpQmc?oc=5)
+
+---
+
+### [Seneszente Tumorzellen im PET sichtbar - JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWhwaUVueUVpdm5XN25Va2NLZFR1Mk8xVGN6U3dxVmVCOWdzVkZtYW5zY0xxRzhna0RncWV1eWRMMG56S3NpSE5SU05vX2RYZExyT2FsMEo1MFZobGdRR0NsbUEzUkVFZ1NQYndNTi1PZC1BUU55YmlreUdWTlZ6M0h0M2F2dUs5VnBUb0FzS0Vpb0RKNG9OLW9qbDZOenFaS1N2d3p3S1V6dlhJTDRj?oc=5)
+
+2027-01-01
+
+Quelle: [JOURNAL ONKOLOGIE](https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWhwaUVueUVpdm5XN25Va2NLZFR1Mk8xVGN6U3dxVmVCOWdzVkZtYW5zY0xxRzhna0RncWV1eWRMMG56S3NpSE5SU05vX2RYZExyT2FsMEo1MFZobGdRR0NsbUEzUkVFZ1NQYndNTi1PZC1BUU55YmlreUdWTlZ6M0h0M2F2dUs5VnBUb0FzS0Vpb0RKNG9OLW9qbDZOenFaS1N2d3p3S1V6dlhJTDRj?oc=5)
+
+---
 
 ### [Horoskop Krebs 2027: Krebse können auf einen neuen Job oder mehr Gehalt hoffen](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUjQ0UlFsWHNIVlhkd2M5ZE5LSDV0aEVVaG41ZDN1bFprU0xJQjdNaF9fekRpYUZlSmpfZ3BLWjI4X1N1aUZqckFOYmg2RExmWWpGZmI1MVRYczRSMGlJT1FUc3F6ZlpzUmNqYzVGclg3NUJiUVhoemdSc3hXRUpaYnBhaVg0c2JHQ1gtZUYwN29DQjZfSnJGNWp6MFB1UTUyeGxWbkh4N085d3B6ODB2R0dUVEVBRTdLcGpwOFkzSGd3TktqYjFWQUxqbFdJMHpGU1R6SjY2RQ?oc=5)
 
@@ -82,6 +98,14 @@ Quelle: [Promiflash](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZXV5X1
 2026-12-31
 
 Quelle: [Promiflash](https://news.google.com/rss/articles/CBMiqwFBVV95cUxObXdFMVR5bHJGcUJnSlRfcXdNNUlsem9PMkpRWWk4Y0FKUmVGd01RZGc0aXV3MThUckxESlZEOW45LWRuMEMxd01Yb01keDhVendPTHNjZWtSMjZHYU1HZGxkVHVuNjN2aF9VOHJlRlZkcnJVMnRzWERXdnUzVkY4MThvUEVNUThnb3A5NXBWSHN2V29OMDNXenp6MnNfa2t4Um40RmJIVUtFQTA?oc=5)
+
+---
+
+### [Sie kämpft sich zurück: Kasselerin hat Tumor überwunden](https://news.google.com/rss/articles/CBMingFBVV95cUxNTGx3UTRna2g5SWRHc2xzYklTSFktblVmVzNaVkx1VEoyX3NYaEZCMVhIbHl1di03VW1GbGJEU05LNlBJMWVvQS10WjJoVkp2ZkFSNlRlUG5aam50TGpLbzgzUGRheGYzTEtnWVlfQmh6c1Z5aWVxMnZDQ2dZTmhSMy11ZnFnQVZWSkRvczBpVUlheDBaWlNPZkllOFNnZw?oc=5)
+
+2026-12-31
+
+Quelle: [HNA](https://news.google.com/rss/articles/CBMingFBVV95cUxNTGx3UTRna2g5SWRHc2xzYklTSFktblVmVzNaVkx1VEoyX3NYaEZCMVhIbHl1di03VW1GbGJEU05LNlBJMWVvQS10WjJoVkp2ZkFSNlRlUG5aam50TGpLbzgzUGRheGYzTEtnWVlfQmh6c1Z5aWVxMnZDQ2dZTmhSMy11ZnFnQVZWSkRvczBpVUlheDBaWlNPZkllOFNnZw?oc=5)
 
 ---
 
@@ -418,30 +442,6 @@ Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMijgFBVV95cUxQclE2ajN
 2026-12-22
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGdWdjVoZkZMVVdGUXRIaUVXWnlib3lBaVRYbXRYel9wT1lGMzF3ZzgwNVg3NlA0NVNlTjRGMHpUVkQxMGhfZE1YLVQ4TFJ5YmVOQWFkZHdPOW5Ddks5c2JPWXRfZHJnN2lqcGw4Z2VzZ3VIWUlxcWRpV1RwZjNUc1F0cElNTHRGQkljMUFVTHVtbGRNNC1HSVh0QVRZZkdFNkhpdFNycw?oc=5)
-
----
-
-### [🦁 Lebenstraum hilft bei schwerer Krebs-OP](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWG1IVFowck14U0N4ZWZhdmpURDBWYkM2N2FZUnZKYjlBdExNejhCWHAyVzFidndRVTA3Z2Z4UGdPdkVfUmEzWE1DQ0tVdF9NS0NQQ0pILVZvNTdkOUc3VGc4VmRMcXNBazRpc09IcjhXQ3hpcXktSW15YXVlcTNGMUlKbVZ1UE9CUjFIbUdQblBrUS1kcldtVERxT1phRFJrMEJDOEI1d1RkMExRVnVBQjQ5UWhYbnR2SXhMMklReTZNUnc?oc=5)
-
-2026-12-22
-
-Quelle: [RND.de](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWG1IVFowck14U0N4ZWZhdmpURDBWYkM2N2FZUnZKYjlBdExNejhCWHAyVzFidndRVTA3Z2Z4UGdPdkVfUmEzWE1DQ0tVdF9NS0NQQ0pILVZvNTdkOUc3VGc4VmRMcXNBazRpc09IcjhXQ3hpcXktSW15YXVlcTNGMUlKbVZ1UE9CUjFIbUdQblBrUS1kcldtVERxT1phRFJrMEJDOEI1d1RkMExRVnVBQjQ5UWhYbnR2SXhMMklReTZNUnc?oc=5)
-
----
-
-### [Krebs bei Haustieren: Tierarzt in Großrückerswalde setzt Tumore unter Strom - Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
-
-2026-12-21
-
-Quelle: [Freie Presse](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDN6M2dZVVZyVHdEQzFxUnRuTnA3YzVmSWNKZVk4SFdYOW01cXBPdGxpWm9nUnd3TmtYcnhWOVRaQ2x1dVNyanhEU3FNWTVBcjZaanBsd0Y5TUcyZDJHUmNEMUtVM2NMT3NQb1YtVW85aTNLZkVtWFFSUF9CN3J0TXpDYWlUWHhKWFJJUU13endPRGtCRFduRVZRVWlSVWRSN2d4bEtFS1kzS3Q1MUlFQVpyYVQxelVBeUVxQ0gyMVBLUE1CU1ZjclF3a3lvWU11Znkwa0RubnA?oc=5)
-
----
-
-### [Graue Haare und Krebs: Neue Studie zu einem Zusammenhang](https://news.google.com/rss/articles/CBMic0FVX3lxTE5VYzF6UUdnN1hYVWIxa0huRDJYWnhEbGhoV2xJZ2VpX0xaLVNzMG9mYnRLOG5JOVUxNEJ6NE95UUFwbkNXSTVUUVlDZ1loYlRYbWFvcXU3Y1liTm8zSW12VGxsR1pKMjNHR0p3QTJEclJjbWc?oc=5)
-
-2026-12-21
-
-Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMic0FVX3lxTE5VYzF6UUdnN1hYVWIxa0huRDJYWnhEbGhoV2xJZ2VpX0xaLVNzMG9mYnRLOG5JOVUxNEJ6NE95UUFwbkNXSTVUUVlDZ1loYlRYbWFvcXU3Y1liTm8zSW12VGxsR1pKMjNHR0p3QTJEclJjbWc?oc=5)
 
 ---
 

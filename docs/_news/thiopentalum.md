@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Thiopentalum. 8 vorhergesagte Indikationen."
 permalink: /news/thiopentalum/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Thiopentalum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Thiopentalum?">
-<strong>Thiopentalum</strong> hat derzeit <strong>36 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Thiopentalum</strong> hat derzeit <strong>35 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,14 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Thiopentalum mit d
 <li>Tourette syndrome</li>
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">obsolete bundle branch block<span class="indication-tag">📰 Linksschenkelblock</span></li>
-<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 Drogenabhängigkeit</span></li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 Drogenmissbrauch</span></li>
 <li>nephrogenic syndrome of inappropriate antidiuresis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/thiopentalum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (36)
+## Verwandte Nachrichten (35)
 
 ### [„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
 
@@ -389,16 +389,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWNQcF
 <span class="news-basis">Bezug: “Drogenmissbrauch” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTFBkNWlNbGJ6UnZWUWJhWTVHYVVxZGlVRzFnMDRxdU9paWYtTUY4TkpYUUMyTEo2X2lpWkVhdExiOXhYTjg2eWZzZ0p3QUtzeVoxRW0yVWVtaXB6UnRFczdaTW0xU0ZjekNSTmxz?oc=5)
-
----
-
-### [Kriegstraumata im Sudan führen zu einem Anstieg der Drogenabhängigkeit.](https://news.google.com/rss/articles/CBMingFBVV95cUxOU1RjRXBxZEYzSU9OV2E2S0xlbmoxQi1kZzI3UllDZU9vWlNhanRGbzFYNlg3UVVhUUs1Yk01eXp6MHAwWHNIY09KRjFRTDJ6M2R4VUdtYjZLTU1aVWg3Wi1SVVFRdnpvaVlMUFo5NkdxNGNsUnkzS0NxdzZKZTdzR25RS3pIZ1RGTDhTSFBLZjFQbUJ0WTZ1QjcyNkNIQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Drogenabhängigkeit</span>
-
-<span class="news-basis">Bezug: “Drogenabhängigkeit” → vorhergesagte Indikation „substance abuse/dependence“ (L5)</span>
-
-Quelle: [KOHA.net](https://news.google.com/rss/articles/CBMingFBVV95cUxOU1RjRXBxZEYzSU9OV2E2S0xlbmoxQi1kZzI3UllDZU9vWlNhanRGbzFYNlg3UVVhUUs1Yk01eXp6MHAwWHNIY09KRjFRTDJ6M2R4VUdtYjZLTU1aVWg3Wi1SVVFRdnpvaVlMUFo5NkdxNGNsUnkzS0NxdzZKZTdzR25RS3pIZ1RGTDhTSFBLZjFQbUJ0WTZ1QjcyNkNIQQ?oc=5)
 
 ---
 

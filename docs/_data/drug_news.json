@@ -3,12 +3,12 @@
     {
       "url": "/news/abataceptum/",
       "title": "Nachrichten zu Abataceptum",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -76,12 +76,12 @@
     {
       "url": "/news/adalimumabum/",
       "title": "Nachrichten zu Adalimumabum",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/adapalenum/": [
@@ -136,12 +136,12 @@
     {
       "url": "/news/ambrisentanum/",
       "title": "Nachrichten zu Ambrisentanum",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/amifampridinum/": [
@@ -273,12 +273,12 @@
     {
       "url": "/news/atosibanum/",
       "title": "Nachrichten zu Atosibanum",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/axitinibum/": [
@@ -313,7 +313,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -348,17 +348,12 @@
     {
       "url": "/news/bezlotoxumabum/",
       "title": "Nachrichten zu Bezlotoxumabum",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/celiac-trunk-compression-syndrome/",
       "title": "Nachrichten zu MALS (celiac trunk compression syndrome)",
       "count": 10
-    },
-    {
-      "url": "/news/tubal-pregnancy/",
-      "title": "Nachrichten zu Eileiterschwangerschaft (tubal pregnancy)",
-      "count": 1
     }
   ],
   "/drugs/bicalutamidum/": [
@@ -394,12 +389,12 @@
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/biotinum/": [
@@ -430,7 +425,7 @@
     {
       "url": "/news/bosentanum/",
       "title": "Nachrichten zu Bosentanum",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/gout/",
@@ -440,7 +435,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/bromazepamum/": [
@@ -628,12 +623,12 @@
     {
       "url": "/news/chlorthalidone/",
       "title": "Nachrichten zu Chlorthalidone",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/ciclesonidum/": [
@@ -784,7 +779,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -980,12 +975,12 @@
     {
       "url": "/news/diazoxidum/",
       "title": "Nachrichten zu Diazoxidum",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/dimenhydrinatum/": [
@@ -1004,12 +999,12 @@
     {
       "url": "/news/dobutaminum/",
       "title": "Nachrichten zu Dobutaminum",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1030,7 +1025,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -1055,12 +1050,12 @@
     {
       "url": "/news/dorzolamidum/",
       "title": "Nachrichten zu Dorzolamidum",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/glaucoma/",
@@ -1077,7 +1072,7 @@
     {
       "url": "/news/doxazosinum/",
       "title": "Nachrichten zu Doxazosinum",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1087,7 +1082,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/droperidolum/": [
@@ -1278,12 +1273,12 @@
     {
       "url": "/news/etanerceptum/",
       "title": "Nachrichten zu Etanerceptum",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/etelcalcetidum/": [
@@ -1342,7 +1337,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -1408,12 +1403,12 @@
     {
       "url": "/news/finasteridum/",
       "title": "Nachrichten zu Finasteridum",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/flucloxacillinum/": [
@@ -1558,7 +1553,7 @@
     {
       "url": "/news/golimumabum/",
       "title": "Nachrichten zu Golimumabum",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/psoriasis/",
@@ -1568,7 +1563,7 @@
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/granisetronum/": [
@@ -1640,7 +1635,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -1658,12 +1653,12 @@
     {
       "url": "/news/iloprostum/",
       "title": "Nachrichten zu Iloprostum",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/imatinibum/": [
@@ -1742,12 +1737,12 @@
     {
       "url": "/news/irbesartanum/",
       "title": "Nachrichten zu Irbesartanum",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/isofluranum/": [
@@ -1864,7 +1859,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -1876,7 +1871,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -2101,7 +2096,7 @@
     {
       "url": "/news/methotrexatum/",
       "title": "Nachrichten zu Methotrexatum",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/psoriasis/",
@@ -2109,13 +2104,13 @@
       "count": 7
     },
     {
-      "url": "/news/arthritis/",
-      "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
-    },
-    {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Nachrichten zu Hodgkin-Lymphom (hodgkins lymphoma)",
+      "count": 2
+    },
+    {
+      "url": "/news/arthritis/",
+      "title": "Nachrichten zu Arthrose (arthritis)",
       "count": 2
     }
   ],
@@ -2176,12 +2171,12 @@
     {
       "url": "/news/milrinonum/",
       "title": "Nachrichten zu Milrinonum",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2205,12 +2200,12 @@
     {
       "url": "/news/minoxidilum/",
       "title": "Nachrichten zu Minoxidilum",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/moclobemidum/": [
@@ -2246,12 +2241,12 @@
     {
       "url": "/news/molsidominum/",
       "title": "Nachrichten zu Molsidominum",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -2297,12 +2292,12 @@
     {
       "url": "/news/moxonidinum/",
       "title": "Nachrichten zu Moxonidinum",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/natalizumabum/": [
@@ -2333,12 +2328,12 @@
     {
       "url": "/news/nicorandilum/",
       "title": "Nachrichten zu Nicorandilum",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/nintedanibum/": [
@@ -2397,7 +2392,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -2445,7 +2440,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -2522,7 +2517,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     }
   ],
@@ -2534,7 +2529,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -2796,7 +2791,7 @@
     {
       "url": "/news/ramiprilum/",
       "title": "Nachrichten zu Ramiprilum",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -2806,7 +2801,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/rasagilinum/": [
@@ -2858,7 +2853,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -2946,7 +2941,7 @@
     {
       "url": "/news/risankizumabum/",
       "title": "Nachrichten zu Risankizumabum",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/psoriasis/",
@@ -2956,7 +2951,7 @@
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
@@ -3268,12 +3263,12 @@
     {
       "url": "/news/sotaterceptum/",
       "title": "Nachrichten zu Sotaterceptum",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -3323,7 +3318,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -3348,12 +3343,12 @@
     {
       "url": "/news/tamsulosinum/",
       "title": "Nachrichten zu Tamsulosinum",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/tapentadolum/": [
@@ -3394,7 +3389,7 @@
     {
       "url": "/news/telmisartanum/",
       "title": "Nachrichten zu Telmisartanum",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -3404,7 +3399,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/tenofovirum/": [
@@ -3428,12 +3423,12 @@
     {
       "url": "/news/tenoxicamum/",
       "title": "Nachrichten zu Tenoxicamum",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/teprotumumabum/": [
@@ -3452,12 +3447,12 @@
     {
       "url": "/news/terazosinum/",
       "title": "Nachrichten zu Terazosinum",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3503,12 +3498,12 @@
     {
       "url": "/news/thiopentalum/",
       "title": "Nachrichten zu Thiopentalum",
-      "count": 36
+      "count": 35
     },
     {
       "url": "/news/substance-abusedependence/",
       "title": "Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3576,12 +3571,12 @@
     {
       "url": "/news/tocilizumabum/",
       "title": "Nachrichten zu Tocilizumabum",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/ankylosing-spondylitis/",
@@ -3668,12 +3663,12 @@
     {
       "url": "/news/treprostinilum/",
       "title": "Nachrichten zu Treprostinilum",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "Nachrichten zu Hypertonie (hypertension)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/tretinoinum/": [
@@ -3750,7 +3745,7 @@
     {
       "url": "/news/upadacitinibum/",
       "title": "Nachrichten zu Upadacitinibum",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/psoriasis/",
@@ -3760,7 +3755,7 @@
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/urofollitropinum/": [
@@ -3794,7 +3789,7 @@
     {
       "url": "/news/ustekinumabum/",
       "title": "Nachrichten zu Ustekinumabum",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/psoriasis/",
@@ -3804,7 +3799,7 @@
     {
       "url": "/news/arthritis/",
       "title": "Nachrichten zu Arthrose (arthritis)",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
@@ -3837,7 +3832,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nachrichten zu Krebs (cancer)",
+      "title": "Nachrichten zu Tumor (cancer)",
       "count": 50
     },
     {
@@ -3850,12 +3845,12 @@
     {
       "url": "/news/vareniclinum/",
       "title": "Nachrichten zu Vareniclinum",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "Nachrichten zu Haarausfall (alopecia)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",

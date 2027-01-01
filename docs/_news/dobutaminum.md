@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dobutaminum. 10 vorhergesagte Indikationen."
 permalink: /news/dobutaminum/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Dobutaminum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dobutaminum?">
-<strong>Dobutaminum</strong> hat derzeit <strong>20 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Dobutaminum</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dobutaminum mit de
 <p><a href="{{ '/drugs/dobutaminum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (20)
+## Verwandte Nachrichten (21)
+
+### [Nach zweiter Chemotherapie: Katy Karrenbauer zeigt fransigen Kurzhaarschnitt vor Haarausfall](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2Q5QlNyb05HcHhhYzJ0X0p3Y3BOUU5lTk1HQ2h3cEVUa052V1pGMmxRVUozV2NkdzdnNnFzTW1YeThsTHg2VjNVRjFWN2hIbWRuTmhHSlE0MVlCcjVzRXNpWW1FOUE4VFlWaFpGLTNQX2xyU2hNVlZDN0Q1Xy0yTTR0NE1MTEZ1N0FNTFVWeWh4anNmZWdWa0FvZGl6bHBSa1htd0Z6MmZZU0xJeUJmLU1tbUs0Tldk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Haarausfall</span>
+
+<span class="news-basis">Bezug: “Haarausfall” → vorhergesagte Indikation „Alopezie (alopecia)“ (L5)</span>
+
+Quelle: [fnp.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2Q5QlNyb05HcHhhYzJ0X0p3Y3BOUU5lTk1HQ2h3cEVUa052V1pGMmxRVUozV2NkdzdnNnFzTW1YeThsTHg2VjNVRjFWN2hIbWRuTmhHSlE0MVlCcjVzRXNpWW1FOUE4VFlWaFpGLTNQX2xyU2hNVlZDN0Q1Xy0yTTR0NE1MTEZ1N0FNTFVWeWh4anNmZWdWa0FvZGl6bHBSa1htd0Z6MmZZU0xJeUJmLU1tbUs0Tldk?oc=5)
+
+---
 
 ### [Wenn sich die Hände bei Kälte violett verfärben, sollte der Verdacht auf ein Raynaud-Syndrom bestehen, das Nekrosen verursachen kann.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl8wREp2SktlOEJXQzhQWWppQkdfRWtUOVZsbzBKT2ZZM2ZaWXJlbndiWDJ5S1FNTHJOQ3dadmdnZENiNHhqLTU0ajRwUmlNRF8wUlZ1NEtBSjZYb0dLWHZBMkRiSzQwcTh5Yzc5ZTRSOHZJeFM4VWx5ZWNXeGtSZ0p5TEJ5ckZvYWtRZ0F5ck5OSy1aUXR1VjF6Q3ZkMmt4?oc=5)
 

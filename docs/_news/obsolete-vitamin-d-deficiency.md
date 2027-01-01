@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency). 3 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Vitamin-D-Mangel (obsolete vitamin d deficiency)
@@ -34,7 +34,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Vitamin-D-Mangel�
 
 ### [Vitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0RKTUItdW1pMmt6cGRQMHFYX25TWTExZUdaRmVBbEJka1dtRnQ3M3c1ekFZS0Y2ZzBrb2tfY0NtRzJVbjVwSExPSVYzZ3FlZjdrbzVtckdfMXR0MmxjY1Y5TG9oRWpIdDZwcTFQSjMyS3dWbUxwZ0NBWFk4SkxLeVRaWWhFdWw2SmNaRG04RmsxUGxkMjBtZW9EUUJITGphdTctd3hfTmp5UE0?oc=5)
 
-2026-12-27
+2026-12-29
 
 Quelle: [SWR](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0RKTUItdW1pMmt6cGRQMHFYX25TWTExZUdaRmVBbEJka1dtRnQ3M3c1ekFZS0Y2ZzBrb2tfY0NtRzJVbjVwSExPSVYzZ3FlZjdrbzVtckdfMXR0MmxjY1Y5TG9oRWpIdDZwcTFQSjMyS3dWbUxwZ0NBWFk4SkxLeVRaWWhFdWw2SmNaRG04RmsxUGxkMjBtZW9EUUJITGphdTctd3hfTmp5UE0?oc=5)
 

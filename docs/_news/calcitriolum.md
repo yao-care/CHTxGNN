@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Calcitriolum. 5 vorhergesagte Indikationen."
 permalink: /news/calcitriolum/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Calcitriolum
@@ -41,7 +41,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Calcitriolum mit d
 
 ### [Vitamin-D-Mangel: Wann Tabletten sinnvoll oder gefährlich sind](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0RKTUItdW1pMmt6cGRQMHFYX25TWTExZUdaRmVBbEJka1dtRnQ3M3c1ekFZS0Y2ZzBrb2tfY0NtRzJVbjVwSExPSVYzZ3FlZjdrbzVtckdfMXR0MmxjY1Y5TG9oRWpIdDZwcTFQSjMyS3dWbUxwZ0NBWFk4SkxLeVRaWWhFdWw2SmNaRG04RmsxUGxkMjBtZW9EUUJITGphdTctd3hfTmp5UE0?oc=5)
 
-2026-12-27 <span class="news-indication-tag">Vitamin-D-Mangel</span>
+2026-12-29 <span class="news-indication-tag">Vitamin-D-Mangel</span>
 
 <span class="news-basis">Bezug: “Vitamin-D-Mangel” → vorhergesagte Indikation „Obsoletes Vitamin-D-Mangel-Syndrom (obsolete vitamin D deficiency)“ (L5)</span>
 

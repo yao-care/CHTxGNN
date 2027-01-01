@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bezlotoxumabum. 10 vorhergesagte Indikationen."
 permalink: /news/bezlotoxumabum/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Bezlotoxumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bezlotoxumabum?">
-<strong>Bezlotoxumabum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bezlotoxumabum</strong> hat derzeit <strong>10 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bezlotoxumabum mit
 <li><strong>Vorhergesagte Indikationen (10)</strong>:<ul>
 <li>Akute weibliche Beckenperitonitis (acute female pelvic peritonitis)</li>
 <li>embryonic cyst of fallopian tube</li>
-<li class="indication-matched">tubal pregnancy<span class="indication-tag">📰 Eileiterschwangerschaft</span></li>
+<li>tubal pregnancy</li>
 <li>salpingitis isthmica nodosa</li>
 <li>disease of uterine broad ligament</li>
 <li>lumbar spinal stenosis</li>
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bezlotoxumabum mit
 <p><a href="{{ '/drugs/bezlotoxumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (11)
+## Verwandte Nachrichten (10)
 
 ### [Gollimarkt Mals 2027: jahrhundertealte Tradition im Vinschgau](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZNHp6RFZfSVZDX1dPSmZvTmlRekJFT2tjWEFuVFgtTURJYWZDVHJ0Wk8xVGxCckxyZ3RXeDA0N2VXNzZ1SHdxM2hfUVVtb2p1aFJwVEVwTVp0NnZRaC1qLVZn?oc=5)
 
@@ -141,16 +141,6 @@ Quelle: [italien.news](https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2du
 <span class="news-basis">Bezug: “MALS” → vorhergesagte Indikation „celiac trunk compression syndrome“ (L5)</span>
 
 Quelle: [Südtirol News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3FwRW1ZRkRnejFwcUpqaHpuQThETVg0ZUpvSVk2eVJMNjZ6cVF3em5sOVNoMGxpU2s5WmpTM2hpZ1dNT0pfbzhibGRxSlJUUy1wcl9qcjY1YmhRbVhvNERNVVZhSGFQVERrbDBMbXlmcTJXUWVMSDdESXZkRzlMbzRMNGdCaVFVUWtGZ0hnSE52N1cxRzVZNF9B?oc=5)
-
----
-
-### [Nachdem sie neun Jahre lang aus Angst vor einer Operation mit einem Tumor gelebt hatte, entdeckte die Frau unerwartet, dass sie eine Eileiterschwangerschaft hatte.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tumor</span> <span class="news-indication-tag">Eileiterschwangerschaft</span>
-
-<span class="news-basis">Bezug: “Eileiterschwangerschaft” → vorhergesagte Indikation „tubal pregnancy“ (L5)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcXZJX0xNc3kyQjE0QzFnNFhKTWU3V1dJRHp0V05WT0dsUkxSZDFSSmc5ZTdEc3JXWTNINUNmS2FMWDMtMk5fVVJycENPYmJ2S1JjSk1Bcml3c2E5QTliLVM3ekp3LUhfWVVveksydU12YmgwcHVZYjh3b2FmeFE3WG5ZSGdLSWs3T1M4cF9rWXlYSmNzMWZhYXF2aFBZSElQNzkyODkzS0o?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Drogenabhängigkeit (substance abuse/dependence). 26 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Drogenabhängigkeit (substance abuse/dependence). 25 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Drogenabhängigkeit (substance abuse/dependence)?">
-<strong>Drogenabhängigkeit (substance abuse/dependence)</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<strong>Drogenabhängigkeit (substance abuse/dependence)</strong> hat derzeit <strong>25 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenabhängigke
 </ul>
 </div>
 
-## Verwandte Nachrichten (26)
+## Verwandte Nachrichten (25)
 
 ### [Ho-Chi-Minh-Stadt unterstützt Menschen, die sich von Drogenabhängigkeit erholen, bei der Berufsausbildung und der Jobsuche.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1VOSmw5YXd5WDhTZTRuUFQ2MUZDMzRVUHBRU1RKdGdSM2szNzZJWnBJZVFfZDdjelR5aTFaLWJsREswUDloYU1FTjNrUFpqdXV0RmZlY21RcDhteUdmSTNfNVRFYVBHM2lKMEtGbGFvX0RPTUFOcUlXWGZ4R0ppLV9HRi1vRXdBeks2WnNWZkZQWG1xUElUNDJB?oc=5)
 
@@ -229,14 +229,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWNQcF
 2026-12-02
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTFBkNWlNbGJ6UnZWUWJhWTVHYVVxZGlVRzFnMDRxdU9paWYtTUY4TkpYUUMyTEo2X2lpWkVhdExiOXhYTjg2eWZzZ0p3QUtzeVoxRW0yVWVtaXB6UnRFczdaTW0xU0ZjekNSTmxz?oc=5)
-
----
-
-### [Kriegstraumata im Sudan führen zu einem Anstieg der Drogenabhängigkeit.](https://news.google.com/rss/articles/CBMingFBVV95cUxOU1RjRXBxZEYzSU9OV2E2S0xlbmoxQi1kZzI3UllDZU9vWlNhanRGbzFYNlg3UVVhUUs1Yk01eXp6MHAwWHNIY09KRjFRTDJ6M2R4VUdtYjZLTU1aVWg3Wi1SVVFRdnpvaVlMUFo5NkdxNGNsUnkzS0NxdzZKZTdzR25RS3pIZ1RGTDhTSFBLZjFQbUJ0WTZ1QjcyNkNIQQ?oc=5)
-
-2026-12-02
-
-Quelle: [KOHA.net](https://news.google.com/rss/articles/CBMingFBVV95cUxOU1RjRXBxZEYzSU9OV2E2S0xlbmoxQi1kZzI3UllDZU9vWlNhanRGbzFYNlg3UVVhUUs1Yk01eXp6MHAwWHNIY09KRjFRTDJ6M2R4VUdtYjZLTU1aVWg3Wi1SVVFRdnpvaVlMUFo5NkdxNGNsUnkzS0NxdzZKZTdzR25RS3pIZ1RGTDhTSFBLZjFQbUJ0WTZ1QjcyNkNIQQ?oc=5)
 
 ---
 
