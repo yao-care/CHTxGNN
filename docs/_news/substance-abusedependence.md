@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)"
+title: "Nachrichten zu Drogenmissbrauch (substance abuse/dependence)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Drogenabhängigkeit (substance abuse/dependence). 24 Beiträge, 1 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Drogenmissbrauch (substance abuse/dependence). 25 Beiträge, 1 verwandte Arzneimittel."
 permalink: /news/substance-abusedependence/
 last_modified_at: 2027-01-01
 ---
 
-# Nachrichten zu Drogenabhängigkeit (substance abuse/dependence)
+# Nachrichten zu Drogenmissbrauch (substance abuse/dependence)
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Drogenabhängigkeit (substance abuse/dependence)?">
-<strong>Drogenabhängigkeit (substance abuse/dependence)</strong> hat derzeit <strong>24 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu Drogenmissbrauch (substance abuse/dependence)?">
+<strong>Drogenmissbrauch (substance abuse/dependence)</strong> hat derzeit <strong>25 Nachrichtenbeiträge</strong> und 1 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenabhängigkeit“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenmissbrauch“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Drogenabhängigke
 </ul>
 </div>
 
-## Verwandte Nachrichten (24)
+## Verwandte Nachrichten (25)
+
+### [Die Gemeinde Ea Bung fördert proaktiv das Bewusstsein für Drogenmissbrauch und dessen Prävention.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTDc4VWZYSTVlek1ZdzJ0OE1FeExSUjFhRS02MDRKM200TlhuU0lmUXRtQk1TUGsxOWJLZk5pODR5c3Q3MGpOTXctajg2cUIweDNzTEpmalBwYllpMVRUVy1lcnZwMHdveUFzZ2E2NmNteGRKVEUyNDFOdkJXMk8zUQ?oc=5)
+
+2026-12-30
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTDc4VWZYSTVlek1ZdzJ0OE1FeExSUjFhRS02MDRKM200TlhuU0lmUXRtQk1TUGsxOWJLZk5pODR5c3Q3MGpOTXctajg2cUIweDNzTEpmalBwYllpMVRUVy1lcnZwMHdveUFzZ2E2NmNteGRKVEUyNDFOdkJXMk8zUQ?oc=5)
+
+---
 
 ### [Ho-Chi-Minh-Stadt unterstützt Menschen, die sich von Drogenabhängigkeit erholen, bei der Berufsausbildung und der Jobsuche.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1VOSmw5YXd5WDhTZTRuUFQ2MUZDMzRVUHBRU1RKdGdSM2szNzZJWnBJZVFfZDdjelR5aTFaLWJsREswUDloYU1FTjNrUFpqdXV0RmZlY21RcDhteUdmSTNfNVRFYVBHM2lKMEtGbGFvX0RPTUFOcUlXWGZ4R0ppLV9HRi1vRXdBeks2WnNWZkZQWG1xUElUNDJB?oc=5)
 

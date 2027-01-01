@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Procarbazinum?">
-<strong>Procarbazinum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Procarbazinum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Procarbazinum mit 
 <p><a href="{{ '/drugs/procarbazinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (1)
 
 ### [Vergrößerte Lymphknoten erwiesen sich als Symptom einer fortgeschrittenen Krebserkrankung. Der 2-jährige Leon kämpft gegen ein Neuroblastom im IV. Stadium - Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5)
 
@@ -46,16 +46,6 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Procarbazinum mit 
 <span class="news-basis">Bezug: “Neuroblastom” → vorhergesagte Indikation „neuroblastoma“ (L5)</span>
 
 Quelle: [Cancer Fighters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NXVRcTBtZk1DcGp0U1dIVF9FajVlVGNqOHZhVk9BWGh1ZElXMGZEcEpfVEgzcy1zNnpYb0FneWQtbFdNMG9lVWNoQ3lra05zR21uOVN0TVBadFFXdWxyTXVub2lfTmM?oc=5)
-
----
-
-### [Neuroblastom: Studie zeigt neuen Ansatz im Kampf gegen Krebs - 5 Minuten](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZqc0l4UG5kaXlrUldheTE3QV92WUIyWUVIVWtpQ3Zzd1pzZkRHbzlrUUVKVHZkQmpHYy1abkJqenhhTThOVlBIZnB4M01mNVFXbk1sNjhqSHR2amEwWjcySzJzN0NhaDdKaEx5RjJ1WWMyWXdHNDJJbjJnQVNGM18zRlVBYTExSHRReW9CMjNLZ182cER0UWRZenB3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Krebs</span> <span class="news-indication-tag">Neuroblastom</span>
-
-<span class="news-basis">Bezug: “Neuroblastom” → vorhergesagte Indikation „neuroblastoma“ (L5)</span>
-
-Quelle: [5 Minuten](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnVrNUZqc0l4UG5kaXlrUldheTE3QV92WUIyWUVIVWtpQ3Zzd1pzZkRHbzlrUUVKVHZkQmpHYy1abkJqenhhTThOVlBIZnB4M01mNVFXbk1sNjhqSHR2amEwWjcySzJzN0NhaDdKaEx5RjJ1WWMyWXdHNDJJbjJnQVNGM18zRlVBYTExSHRReW9CMjNLZ182cER0UWRZenB3?oc=5)
 
 ---
 

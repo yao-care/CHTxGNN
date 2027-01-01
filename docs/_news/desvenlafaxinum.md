@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Desvenlafaxinum. 8 vorhergesagte Indikationen."
 permalink: /news/desvenlafaxinum/
-last_modified_at: 2026-12-11
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Desvenlafaxinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Desvenlafaxinum?">
-<strong>Desvenlafaxinum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Desvenlafaxinum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Desvenlafaxinum mi
 <p><a href="{{ '/drugs/desvenlafaxinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Er kämpft um die Erwerbsminderungsrente – Gutachter sehen Kränkung statt schwerer Depression](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmVyTEVxemJ4LTR4NVFWMURMYktkVG1Hak1yUXNRc3NsU2piZVc4TnROMEVpa0ZCZEp3TjNub25jdkhtMDgxTlp1XzRmRnJyTW5GaE53TndBNGhzTHpONEJ0bjFlSzIwMlRZQ0Zfb1VBbTBiazhCeTZKM2xoczZLb0xEdks2cmVpbHNfRnRwYS1vZzNwc2ZsMXBpdklFVTdOeFdnMlJxUEVSdDVnLTJCV0gtYUs5d05hM09BNE81VWNBaXZh?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Bezug: “depression” → ursprüngliche Indikation</span>
+
+Quelle: [Buergergeld.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmVyTEVxemJ4LTR4NVFWMURMYktkVG1Hak1yUXNRc3NsU2piZVc4TnROMEVpa0ZCZEp3TjNub25jdkhtMDgxTlp1XzRmRnJyTW5GaE53TndBNGhzTHpONEJ0bjFlSzIwMlRZQ0Zfb1VBbTBiazhCeTZKM2xoczZLb0xEdks2cmVpbHNfRnRwYS1vZzNwc2ZsMXBpdklFVTdOeFdnMlJxUEVSdDVnLTJCV0gtYUs5d05hM09BNE81VWNBaXZh?oc=5)
+
+---
 
 ### [Angst und Depression: Symptomprofil beeinflusst Erfolg der Therapie](https://news.google.com/rss/articles/CBMisgFBVV95cUxQc1BIdlJVRk1MV3JQbFdTMmhTUHpTSmtmdVd5cmZpZE5nS2RGS05VeEZyTWttdkZLZlZYeWpLZU42U3NiU1Y1X1ZnX1ZuYjhuMGlnTFRlaDUyZTViOGtTNExRUVF1TlA3ZFIzOG50dnhwbGZ1SS1XT0o3STRWYlE5UFY5d2xHeEJhQ3RtUFhLcy1VM0t2eTROTHFPV0NrZ1JKZi1JbFJzWS1GZDlia3pUdDdB?oc=5)
 
