@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu ADHS (attention deficit-hyperactivity disorder)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 40 Beiträge, 18 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu ADHS (attention deficit-hyperactivity disorder). 39 Beiträge, 18 verwandte Arzneimittel."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu ADHS (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ADHS (attention deficit-hyperactivity disorder)?">
-<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>40 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
+<strong>ADHS (attention deficit-hyperactivity disorder)</strong> hat derzeit <strong>39 Nachrichtenbeiträge</strong> und 18 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „ADHS“ und liste
 </ul>
 </div>
 
-## Verwandte Nachrichten (40)
+## Verwandte Nachrichten (39)
 
 ### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
 
@@ -358,14 +358,6 @@ Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3
 2026-12-04
 
 Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5)
-
----
-
-### [ADHS-Arzneimittel in der Schwangerschaft: Einnehmen oder absetzen? - Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
-
-2026-12-02
-
-Quelle: [Deutsche Apotheker Zeitung, DAZ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXpiZ2dLVTByeVFZNEIwZkNpSUpmYjFzNGJuQlg0MnJZTFU0Tm0ycHN3LWxPd3oyVjJZdjBYV1NkQjFwTnJWTUhzQ0p5MUFUM0I1VmVLRG9wclBsVExMWHlfRXBmcWdDV0pWSWVyVTc4clE5TEN0TExVUU5PU2lGWXltSHNUVTc3WUZMNllVLURzNzRoUnJkYWdnV1k1STJuaWEtSjB3bUlxUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Teprotumumabum. 10 vorhergesagte Indikationen."
 permalink: /news/teprotumumabum/
-last_modified_at: 2026-12-15
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Teprotumumabum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Teprotumumabum?">
-<strong>Teprotumumabum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Teprotumumabum</strong> hat derzeit <strong>3 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Teprotumumabum mit
 <p><a href="{{ '/drugs/teprotumumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (3)
+
+### [Beinschmerzen und Schwellungen bei älteren Menschen: Vorsicht vor Krampfadern.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTl0U0ZKeFp4Qlg5djQ1bmFveG1lMEg0NmNfbmdlN09ac2RaV2VrYXprXy16bmZIMDJubG5vNktRQ09rMTFPOVA2YU81NUlRLVZaMzVJckQxZFR2SFZqM3dLLTRkRGh2XzhtNFRSdUJRbnNMZUF6NHQ4ek95ZU9BM3dOU1c3MmpwSm1NZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Krampfadern</span>
+
+<span class="news-basis">Bezug: “Krampfadern” → vorhergesagte Indikation „varicose disease“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTl0U0ZKeFp4Qlg5djQ1bmFveG1lMEg0NmNfbmdlN09ac2RaV2VrYXprXy16bmZIMDJubG5vNktRQ09rMTFPOVA2YU81NUlRLVZaMzVJckQxZFR2SFZqM3dLLTRkRGh2XzhtNFRSdUJRbnNMZUF6NHQ4ek95ZU9BM3dOU1c3MmpwSm1NZw?oc=5)
+
+---
 
 ### [Krampfadern, schwere und geschwollene Beine - was hilft wirklich? - AMEOS Gruppe](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY21FRW9xRWY2bE1KenVueVNaS1JOMXowM3FLSlZyU0l1T3V2dVJaQkpVRklQY2xSMWkzcGxhckJDTGpHLXc3Tl9paGZFejczQWctdGMwZS1vZFlMZEVYb2VUQzBzRDh5cWp5czd1ZV9pc1NzUUplQ0ZuSGNSaDl2ODJuX1pMSE12ZEdab0tPUDdkdmp5ZW5qTm9pR0cwLUxjOEJYZmVwVDFQbWhBd2h6WjRENXkyQ0VRYzVPcVpmdlVlc1JJMXpQQTdKUmE0Rkt3cUtzalVn?oc=5)
 
