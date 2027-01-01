@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nachrichten zu Arthrose (arthritis)"
+title: "Nachrichten zu arthritis"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Arthrose (arthritis). 2 Beiträge, 9 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu arthritis. 1 Beiträge, 9 verwandte Arzneimittel."
 permalink: /news/arthritis/
 last_modified_at: 2027-01-01
 ---
 
-# Nachrichten zu Arthrose (arthritis)
+# Nachrichten zu arthritis
 
 [← Zurück zur Nachrichtenübersicht]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Welche Nachrichten gibt es zu Arthrose (arthritis)?">
-<strong>Arthrose (arthritis)</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
+<p class="key-answer" data-question="Welche Nachrichten gibt es zu arthritis?">
+<strong>arthritis</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
-Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Arthrose“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
+Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „arthritis“ und listet getrennt die Arzneimittel aus der CHTxGNN-Datenbank auf, deren vorhergesagte Indikationen diese Krankheit umfassen, und jene, deren ursprüngliche Indikation sie nennt.
 </div>
 
 <div class="related-drugs-card">
@@ -38,21 +38,13 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Arthrose“ und l
 </ul>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (1)
 
 ### [Vorschau: aktiv und gesund • Medfluencer / Rheumatoide Arthritis / Was ist Glück? / ADHS bei Erwachsenen - ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5)
 
 2026-12-16
 
 Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5)
-
----
-
-### [Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
-
-2026-12-02
-
-Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
 
 ---
 

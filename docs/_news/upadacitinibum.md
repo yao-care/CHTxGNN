@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Upadacitinibum?">
-<strong>Upadacitinibum</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Upadacitinibum</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Upadacitinibum mit
 <p><a href="{{ '/drugs/upadacitinibum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (8)
 
 ### [Biologika und Biosimilars: Was sich beim Austausch in der Apotheke bald ändern soll](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0dHSmM2NHlLTURFbE5vbTVETHZ3Q1RnektpeE5BZzYtT0pHXzFPTzBQa0xUd0pmaGVmV0xoN1NMZkF1RU83bkJjUE93LXF5Q05UN0NDYWNQX3AwV1B4Mm5fMDVKTEk3OXkwMGtocGEzc20xT2c3RmZlclhqZFA3aVY3NEtYenZKSURNNGMzSWhaWjVwV3ZOQkNZeWZrNFdfSkg5UUY1bUdmT2MtX2ROSFZsbVhVZmJVb2d5cjlfeGVtSEFpMmhUbk5DQTRKOGlVeGJMOTBjTWd1NWptWGI2QnozMnc4eXB0SnlJZF9mYXhDU3lmU1E?oc=5)
 
@@ -113,16 +113,6 @@ Quelle: [Nordkurier](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUQ3Mk
 <span class="news-basis">Bezug: “Schuppenflechte” → ursprüngliche Indikation</span>
 
 Quelle: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSkdFNXRid3JrT3pDTlFTM2xkWkllUm03amJkanJ1QlU2Mi00LWFkLU9TcU0tMmlDTHdIU3g2Y2ZhMFB3U0FtNXRGRzc4SG1KQXJaRmRkMENOazN6TEN3dndPVFR6QW5BNkhUWW9mR0xKb29oMmlXSjhZS3kwUGhJdUMyNXZBblFVLW5jWUxDSFhXXzlBeDFEODlIaDJaTDRxU3B5c1hGa3VQdE9mcWk1ZDhUajN0MjVhNFU5MA?oc=5)
-
----
-
-### [Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Arthrose</span>
-
-<span class="news-basis">Bezug: “Arthrose” → ursprüngliche Indikation</span>
-
-Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
 
 ---
 

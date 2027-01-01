@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Indacaterolum. 10 vorhergesagte Indikationen."
 permalink: /news/indacaterolum/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Indacaterolum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Indacaterolum?">
-<strong>Indacaterolum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Indacaterolum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Indacaterolum mit 
 <p><a href="{{ '/drugs/indacaterolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Warnung vor dem Risiko einer Anaphylaxie durch ein Spezialgericht.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5aYXMxU0phaXIxWS1xWkFMVzV3Tk91LVFtNC1rak9RYVpRdjUzaXliWG5tbFJITm93ZmNmNGR0cFBMSGlxNFMxTmpoVmM5SWptT3FFQTBRWXA5NnZfSGRsVnBFZ2hOZTVSVi1rZm5qVGJRa1VMMHF3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Bezug: “Anaphylaxie” → vorhergesagte Indikation „anaphylaxis“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5aYXMxU0phaXIxWS1xWkFMVzV3Tk91LVFtNC1rak9RYVpRdjUzaXliWG5tbFJITm93ZmNmNGR0cFBMSGlxNFMxTmpoVmM5SWptT3FFQTBRWXA5NnZfSGRsVnBFZ2hOZTVSVi1rZm5qVGJRa1VMMHF3?oc=5)
+
+---
 
 ### [TGA-Rückruf: Pflanzliches Erkältungsmittel kann Anaphylaxie auslösen - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
 

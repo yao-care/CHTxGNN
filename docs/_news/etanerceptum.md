@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Etanerceptum?">
-<strong>Etanerceptum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Etanerceptum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Etanerceptum mit d
 <p><a href="{{ '/drugs/etanerceptum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (2)
+## Verwandte Nachrichten (1)
 
 ### [Vorschau: aktiv und gesund • Medfluencer / Rheumatoide Arthritis / Was ist Glück? / ADHS bei Erwachsenen - ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5)
 
@@ -44,16 +44,6 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Etanerceptum mit d
 <span class="news-basis">Bezug: “arthritis” → ursprüngliche Indikation</span>
 
 Quelle: [ARD Mediathek](https://news.google.com/rss/articles/CBMickFVX3lxTE5nWmMwMjdNcXAxNEVKYnJKTE96TndVRDBoRGlsNXpWSy00MDhuaUVHYnFlQ3VBRTNxTkM1cE5KLVVRNlNndFdqRG1SeE43NXJIekFycDdLLXlGWVdPaVNubHEwMFdiaWtUT0lfWEtNeHMxQQ?oc=5)
-
----
-
-### [Hochverarbeitete Lebensmittel: Fachleute warnen vor Unfruchtbarkeit, Brüchen und Arthrose - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Arthrose</span>
-
-<span class="news-basis">Bezug: “Arthrose” → ursprüngliche Indikation</span>
-
-Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlNhc241Y0JMSVpseGJmdnhQbmY3bUU5YjQtY2xGM2dzWjBSSDFvX2dDaFk5dEdHUmdZUUpWZmtBZHJWcFU0SWtCcFY4alZhS0txMTk1bEItVE1nRkl0TC15MTZqVEFWWk0xMFpEYUhHVzNCLWZKNDJ2NE9LTWJTdlZ6QVAtdFpXckFxZEk0UE5TcndFQU9EbkFPWDhkVFlVV2NnU2szWjJaaUlmeUJPMkdJeUJzaS02RERTRm1Vdlg2WTR2NmtXZy1R?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Diazepamum. 10 vorhergesagte Indikationen."
 permalink: /news/diazepamum/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Diazepamum
@@ -44,6 +44,26 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Diazepamum mit den
 
 ## Verwandte Nachrichten (50)
 
+### [Verträumt statt hibbelig - Warum sich ADHS bei Frauen oft anders äußert](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGc0TEhsdDFBWGplUGFXMHdReVJfS1NpcHlkcWJTRjZBaWVpVzl3WmRScjI3QVUxZXdGcG93NzV6aUpvMUk5dF81Tnd3d1VBNnZZUEE2Z19uUEZjYTFfdUlLYTE0WjlxcTR0UUNneG1QcXNUalVEWVFORnVJR0pjb2ZONV9LckFMTC14SEJhVXVtUGREb25VX19zWFZsTkY5QV8yd0NiOVRxWElzYXBFWlVXMDlub0xpVUc4dUZIYUI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [SWR](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGc0TEhsdDFBWGplUGFXMHdReVJfS1NpcHlkcWJTRjZBaWVpVzl3WmRScjI3QVUxZXdGcG93NzV6aUpvMUk5dF81Tnd3d1VBNnZZUEE2Z19uUEZjYTFfdUlLYTE0WjlxcTR0UUNneG1QcXNUalVEWVFORnVJR0pjb2ZONV9LckFMTC14SEJhVXVtUGREb25VX19zWFZsTkY5QV8yd0NiOVRxWElzYXBFWlVXMDlub0xpVUc4dUZIYUI?oc=5)
+
+---
+
+### [«Der ganze Zirkus hier oben hört auf»: Bendrit Bajra filmt sich vor und zwei Stunden nach seiner ADHS-Tablette - 20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [20 Minuten](https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2plRUJuV00tTnRwNHVOZDVFLVR2QnpQdDVvb1VqUVZ4d3pxQ05CU2JVS1pRT3VTeWp5dWNrVkVZazh6R05SdEhBUnpLdUU3RkRYWDVscjE3T2F3YmpBRVRGdlhUNXVXNjBqQ1ZCNUpMaWJtb01GQTZUcmVEaHJsSEpmR042YUozVzVzcnVVU3g0SU9uSFRXaFFrcjRNWFFqaXdmVTRB?oc=5)
+
+---
+
 ### [ADHS-Medikamente in der Schwangerschaft: Studie liefert beruhigende Ergebnisse](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
 
 2026-12-29 <span class="news-indication-tag">ADHS</span>
@@ -51,6 +71,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Diazepamum mit den
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0Q0X2xIWm13MDRPc3YxVzdFZUs2azBoWnR6UHZrUndyd2dMb3hhWWF5UUJHRFdtSk1QYURtNlNKc0tJTFY5WVFLTTRYZUpjdktvU3ZhTkxwa01penpqVTVOa0YzVTUxYmJtRjkxNXZGM2ZFSWRRQUc0RURHZjlsOUtqQUlZaE4tdnBqYUNNMkFZUnpVMEFLU2hpdzJPZ1hvWFBEeS11ZW9xUnNCUDBWZG5PZw?oc=5)
+
+---
+
+### [Verordnungen in NRW: Ärzte verschreiben mehr als doppelt so viele ADHS-Medikamente - RP Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhoN1ZiemhjWTBtZlhoN1Myc2dldHZxMDBvZGFSS0JWbE50UXFQeHExbkVIOEJBNGcxejNUc3VWOERBY0ZsZjVnVkhBQ0ptaHJ4RTUzbVlkWWtBWUZ3R3FnbUExR2N2RkdSTGZPT1NSNlVidUV3OTMwMWxzNm9walR1ckwxRko0UU9LZFkwYWdpVE45ZGpQX3VGY0w4a1dTZGtz?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHS</span>
+
+<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
+
+Quelle: [RP Online](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhoN1ZiemhjWTBtZlhoN1Myc2dldHZxMDBvZGFSS0JWbE50UXFQeHExbkVIOEJBNGcxejNUc3VWOERBY0ZsZjVnVkhBQ0ptaHJ4RTUzbVlkWWtBWUZ3R3FnbUExR2N2RkdSTGZPT1NSNlVidUV3OTMwMWxzNm9walR1ckwxRko0UU9LZFkwYWdpVE45ZGpQX3VGY0w4a1dTZGtz?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLX
 <span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
 
 Quelle: [noz.de](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGo4Z0UweUsxemowNk1CMWpobThPWTdNdDNsam0xUFhMZzZsT0YwR245dDVadXp6S0tzMnR1c1ZHOENvWjN4TzZ4REVCR2ZfQlM5TF9jekR6S0FBcmVaNk1mSDFIczRhZ1gteVg2T2lhdzR1elpGM0dsUDFGZnpWN0tKdHBMSklCMDR5VWZUR0hVWXU4cUdNVm1GNEJkcHpTbHhSdUowRVNOZjMzXzZCR2V3?oc=5)
-
----
-
-### [Seven: Sänger über ADHS, Ticks und unachtsame Eltern](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDFGeWVsVEJsVW5GQ3A4SmREUGFEamkxOWxWNG5NdF9hc2E2Mm94bFRyNDdGQkFONF92dDJZekNoRGZKSWlPejJFVTFLb1p3U1d2SEpHYXBleUdJRHlaZ2RkeEJfSmF5RWZlWWhQVUN0ZmRMRDg3RzVnTzlNZzd5al9zYUcxR1lQWVBwV1ZDMkdfS3g3RzhwOWZtUWhmdFl2?oc=5)
-
-2026-12-06 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
-
-Quelle: [Blick](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDFGeWVsVEJsVW5GQ3A4SmREUGFEamkxOWxWNG5NdF9hc2E2Mm94bFRyNDdGQkFONF92dDJZekNoRGZKSWlPejJFVTFLb1p3U1d2SEpHYXBleUdJRHlaZ2RkeEJfSmF5RWZlWWhQVUN0ZmRMRDg3RzVnTzlNZzd5al9zYUcxR1lQWVBwV1ZDMkdfS3g3RzhwOWZtUWhmdFl2?oc=5)
-
----
-
-### [Extrazeit und Pausen bringen ADHS-Betroffenen nichts](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaEdoNlI3QzR2M3Z0SHoweUtoTmhOSjMwZFFxOVR4Nzdsem5JUkFDM1paNXctNExhd21NUnVXamt4Tk5nbW9qNlEzY0xqUER0eXNlMXlFT3Q0U2tEaHNBaURKaTA4S2dRTlF4aXQ1bWE3dm42bjdoeld2NmViM3FhVGt0YzBwTzFtazBjTUk4Q1hKX1lLSmJMUWhaX1A?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
-
-Quelle: [Tages-Anzeiger](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaEdoNlI3QzR2M3Z0SHoweUtoTmhOSjMwZFFxOVR4Nzdsem5JUkFDM1paNXctNExhd21NUnVXamt4Tk5nbW9qNlEzY0xqUER0eXNlMXlFT3Q0U2tEaHNBaURKaTA4S2dRTlF4aXQ1bWE3dm42bjdoeld2NmViM3FhVGt0YzBwTzFtazBjTUk4Q1hKX1lLSmJMUWhaX1A?oc=5)
-
----
-
-### [ADHS-Syndrom: Bewährtes Stimulans mit neuer Galenik](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ADHS</span>
-
-<span class="news-basis">Bezug: “ADHS” → vorhergesagte Indikation „attention deficit-hyperactivity disorder“ (L5)</span>
-
-Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3BDajhMWjJXdjhZUHhHVDJjVFhwNElraGhBbktlYWhFbExMNlU3dkk5U0xVZ0tFcnk2S0U1bWRkTDhxdUdfOW00ejV3anVONUhzYzFZdVRVWXNkSHBEUXRqR2ZnUllpbGIzWHExT1VnUHZnY0xvRURYME1JYXNMYTB0WjE4ZnJtVVhmWmljak5YWC1rYzlTUS1ocmpHcWJyWlpjWUh5bzRfMGRqZ2FBVkx1ckhiT25Md19FcURuUQ?oc=5)
 
 ---
 

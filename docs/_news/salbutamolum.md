@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Salbutamolum. 8 vorhergesagte Indikationen."
 permalink: /news/salbutamolum/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Salbutamolum
@@ -41,6 +41,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 </div>
 
 ## Verwandte Nachrichten (23)
+
+### [Warnung vor dem Risiko einer Anaphylaxie durch ein Spezialgericht.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5aYXMxU0phaXIxWS1xWkFMVzV3Tk91LVFtNC1rak9RYVpRdjUzaXliWG5tbFJITm93ZmNmNGR0cFBMSGlxNFMxTmpoVmM5SWptT3FFQTBRWXA5NnZfSGRsVnBFZ2hOZTVSVi1rZm5qVGJRa1VMMHF3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Anaphylaxie</span>
+
+<span class="news-basis">Bezug: “Anaphylaxie” → vorhergesagte Indikation „anaphylaxis“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5aYXMxU0phaXIxWS1xWkFMVzV3Tk91LVFtNC1rak9RYVpRdjUzaXliWG5tbFJITm93ZmNmNGR0cFBMSGlxNFMxTmpoVmM5SWptT3FFQTBRWXA5NnZfSGRsVnBFZ2hOZTVSVi1rZm5qVGJRa1VMMHF3?oc=5)
+
+---
 
 ### [TGA-Rückruf: Pflanzliches Erkältungsmittel kann Anaphylaxie auslösen - AD HOC NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkJjbjVySGVxSmMyTTZyXzZQNGgwVWxUS0ZVUm1wdS1fSTY4UDRkQkZaMkdMeXJOMjZIN3dsMGRnNE5LMFZVWDZDWDV2MWxNQlk0ZHl5WnVKZGZ5VW1qX1ZodjAyTE55SkFtYzVRMFo1aktnSTMySjRaRVFKR0xhZXVYdFVGTG9wTnJiZS10UnpFaE9Bb1E2YkZwUV8xcTdPcTZsTjU0VF9LbEh6UExEdGFvVDNWOHlFRFNr?oc=5)
 
@@ -259,16 +269,6 @@ Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV9
 <span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
 
 Quelle: [weekend.at](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ09TbENhWEN1TTVJaEJzaTFBQnhsSHg0UldSVURaWlQ3aFZabUI3b0NmT3ZzMHhYNmxFVlBhZkMtbTVGQktTbXJBSDJVOFBRcHdOZjBzVmRSSjJidEtFYmJOcmFvVFRlek1BMXN0bEVaZVNiMFVIU2huMlNaNXlSV3dR?oc=5)
-
----
-
-### [Erkältung, Grippe oder COVID-19?](https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZmd5ZF9Ubmo3YkNRVEJlMGtnVzhDZnhYSEVmeG1hRWRFR3BqR2JrdzRtNjFMMk13YVJhb2wwUjJpVThzTkprYnBBNVRYMkw4MlFQQzR3UUh0NTVZdlhSTnRBUnJhMDVGLUwzb0V1ZG9jVlVLSU1SQzVON3g?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Erkältung</span>
-
-<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
-
-Quelle: [Gesundheitskasse](https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZmd5ZF9Ubmo3YkNRVEJlMGtnVzhDZnhYSEVmeG1hRWRFR3BqR2JrdzRtNjFMMk13YVJhb2wwUjJpVThzTkprYnBBNVRYMkw4MlFQQzR3UUh0NTVZdlhSTnRBUnJhMDVGLUwzb0V1ZG9jVlVLSU1SQzVON3g?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Erkältung (common cold)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Erkältung (common cold). 22 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Erkältung (common cold). 21 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nachrichten zu Erkältung (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Erkältung (common cold)?">
-<strong>Erkältung (common cold)</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Erkältung (common cold)</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Erkältung“ und
 </ul>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (21)
 
 ### [Sport nach Erkältung oder Grippe: Warum Geduld jetzt entscheidet - Dosya Haber](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHZFQWFWZm1RWGR4Y2FxaVVmN3RzZnhmUWU0Y2FRMXRDamRIdzNJbTBJYWZDRzlYZDBQQUFyckhZWXpldnNQVHV6QXlaY19OeGludHVQOUxIRk1SOXhDMjl3andvdkhVdFVKc0xjeHQ2OS15d3pZWjQ4bEd3eU4zaDU1U0JTV1dCX1NvS1JjSmFBUEdIOGRSSEQ1ZnNwMlQyeWFXVWJ4blZKVHM?oc=5)
 
@@ -198,14 +198,6 @@ Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV9
 2026-12-03
 
 Quelle: [weekend.at](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ09TbENhWEN1TTVJaEJzaTFBQnhsSHg0UldSVURaWlQ3aFZabUI3b0NmT3ZzMHhYNmxFVlBhZkMtbTVGQktTbXJBSDJVOFBRcHdOZjBzVmRSSjJidEtFYmJOcmFvVFRlek1BMXN0bEVaZVNiMFVIU2huMlNaNXlSV3dR?oc=5)
-
----
-
-### [Erkältung, Grippe oder COVID-19?](https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZmd5ZF9Ubmo3YkNRVEJlMGtnVzhDZnhYSEVmeG1hRWRFR3BqR2JrdzRtNjFMMk13YVJhb2wwUjJpVThzTkprYnBBNVRYMkw4MlFQQzR3UUh0NTVZdlhSTnRBUnJhMDVGLUwzb0V1ZG9jVlVLSU1SQzVON3g?oc=5)
-
-2026-12-02
-
-Quelle: [Gesundheitskasse](https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZmd5ZF9Ubmo3YkNRVEJlMGtnVzhDZnhYSEVmeG1hRWRFR3BqR2JrdzRtNjFMMk13YVJhb2wwUjJpVThzTkprYnBBNVRYMkw4MlFQQzR3UUh0NTVZdlhSTnRBUnJhMDVGLUwzb0V1ZG9jVlVLSU1SQzVON3g?oc=5)
 
 ---
 
