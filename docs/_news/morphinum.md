@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Morphinum. 10 vorhergesagte Indikationen."
 permalink: /news/morphinum/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Morphinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Morphinum?">
-<strong>Morphinum</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Morphinum</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Morphinum mit den 
 <p><a href="{{ '/drugs/morphinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (14)
+## Verwandte Nachrichten (18)
+
+### [Schwere Migräne: Tamara Gülpen stellt Kinderwunsch zurück](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC05Qjc2WlZvYW1NaUptT3FUVGtINi1jdFZqNW81d0tOQ1d2SERsZThpRnltNUszMUxVc0ZFaHFTa2c4UGc4TXBUNlg1MlFuQTJhaU1iVkpTbjMwVDdVZGhWTDlXLUdFdmNEOC03WXRBUWtnSTZQNEVUNWlCQjZBN3NZTFhOQnEwMTNNZkhLVFlqRnlrWm9PeFRGUmV6Ym82eGNZczY2MGlydw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [Promiflash](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC05Qjc2WlZvYW1NaUptT3FUVGtINi1jdFZqNW81d0tOQ1d2SERsZThpRnltNUszMUxVc0ZFaHFTa2c4UGc4TXBUNlg1MlFuQTJhaU1iVkpTbjMwVDdVZGhWTDlXLUdFdmNEOC03WXRBUWtnSTZQNEVUNWlCQjZBN3NZTFhOQnEwMTNNZkhLVFlqRnlrWm9PeFRGUmV6Ym82eGNZczY2MGlydw?oc=5)
+
+---
+
+### [Hilfe bei Migräne: So können Betroffene lernen, Attacken vorzubeugen](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT19DLVZVU3dCTG52ZTUtXzQtQWhUS1F2SnpHc0dCSDVXQWxwUDFJM3hiTGlYRWNpVW1wWmdlaEJBc1hqT2k4OG5Ycnl5S2FlQmJfMG5iMDI2MDA5OVRkVHVncmlLb0RDMVJfUEgyOXh5WEdLQmdEZU01UUk2NEZLLUhrRkluU0luN2ZzZnZ3UmI1dTlISTUwVHJkNkNtSlp2cWlTQ0JHSE51MU9GanlWeGZkdFdPckowMWZJTmZ6Z1E1WExIN2JqdVlPNnNsSmJIUkww?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [Spiegel](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT19DLVZVU3dCTG52ZTUtXzQtQWhUS1F2SnpHc0dCSDVXQWxwUDFJM3hiTGlYRWNpVW1wWmdlaEJBc1hqT2k4OG5Ycnl5S2FlQmJfMG5iMDI2MDA5OVRkVHVncmlLb0RDMVJfUEgyOXh5WEdLQmdEZU01UUk2NEZLLUhrRkluU0luN2ZzZnZ3UmI1dTlISTUwVHJkNkNtSlp2cWlTQ0JHSE51MU9GanlWeGZkdFdPckowMWZJTmZ6Z1E1WExIN2JqdVlPNnNsSmJIUkww?oc=5)
+
+---
+
+### [Grad der Behinderung bei Migräne: Ist das möglich und wie hoch ist er? - Allgäuer Zeitung](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlBJOW9oTjZnRUZyOFNQT25MWkV0cXFNMUZaNzJobTNlQjNGbnhCemZGWUVwQ084NkYzaE51SXZ6NV95Nl8tVEREMHRkR3FfNzFyWEhuM1A5cWJLX0VJajRhNjZwVlhBQl9sYnBKbmY0SWxTVmIzaXhFOWxERkR2Z3RBQm50NlVCdV9lbHdqR05YbTBQYkpjV3NMb3c2U2J4Q0UxSl9EaHpzbzNDSHZQYnRNVVJYM2h6RjFGWGxkNA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [Allgäuer Zeitung](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlBJOW9oTjZnRUZyOFNQT25MWkV0cXFNMUZaNzJobTNlQjNGbnhCemZGWUVwQ084NkYzaE51SXZ6NV95Nl8tVEREMHRkR3FfNzFyWEhuM1A5cWJLX0VJajRhNjZwVlhBQl9sYnBKbmY0SWxTVmIzaXhFOWxERkR2Z3RBQm50NlVCdV9lbHdqR05YbTBQYkpjV3NMb3c2U2J4Q0UxSl9EaHpzbzNDSHZQYnRNVVJYM2h6RjFGWGxkNA?oc=5)
+
+---
+
+### [„Goodbye Deutschland“-Star Tamara Gülpen leidet unter Migräne – mit Folgen für ihre Familienplanung](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZWpXQm5MRDU1V3pkdVVUZUhpZndLdnJIZTBoZjk3bjFWelJtWFFUS24xWlBHZzVoV3lkenAzdHRhdkJxSXdLRHhXbldJLVlOUEdneENaRkRTaVEzTzJrX2RZNTJLcXc3dUpnZ0t4Q2Y4Sldsck5UVk00OUE1VnV1ZjdnNmV2d1Z4Z2ZZOHdVVGc1T0lXd1h0TkE4cktkejF6VnJLOFVDRE9vM1pTMkcySlppLXZBQk5QQ2thOUlRSVBEX2hCT1BRdEZLZ1pmMHBTRVQzdXUxLUY3YW0wVUExQXB4MzNqODZ4YTF3TTJDZW53ZE5IMHc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [RTL.de](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZWpXQm5MRDU1V3pkdVVUZUhpZndLdnJIZTBoZjk3bjFWelJtWFFUS24xWlBHZzVoV3lkenAzdHRhdkJxSXdLRHhXbldJLVlOUEdneENaRkRTaVEzTzJrX2RZNTJLcXc3dUpnZ0t4Q2Y4Sldsck5UVk00OUE1VnV1ZjdnNmV2d1Z4Z2ZZOHdVVGc1T0lXd1h0TkE4cktkejF6VnJLOFVDRE9vM1pTMkcySlppLXZBQk5QQ2thOUlRSVBEX2hCT1BRdEZLZ1pmMHBTRVQzdXUxLUY3YW0wVUExQXB4MzNqODZ4YTF3TTJDZW53ZE5IMHc?oc=5)
+
+---
+
+### [„Goodbye Deutschland“-Auswanderin Tamara Gülpen kämpft mit Migräne: „So kann es ja auch nicht weitergehen“ - Mallorca Zeitung](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNk84UkgyeERSbVFTWW1xVDZpMy1iM0RaSWM0YTlSaTU2a3ZIUXBZZ213Y0VRZEZLWDdyM0lwN3paQTNvS3pPQ1JnM1BPQ2tvazFQUFI2ZnpNSFE5VGMxTnhmempJMnAxVlo4NWpQNktyd0FlZGF0NVBLaHVYTFFFR0J5VHFYNVQ0UlBLOHlKZDM0cVlNaGpoMTBrS2cyVjI4M0dJZi1BYzVzWVhpNkhVaDRKQ0c1SmZOR1k0c0VZRml6QdIBxwFBVV95cUxPb0R2ZzJHd1BfNU11WW1MREVHR2E5b2RoaWZZVHMxd3E3d2F4T2lKZmZXb1ZlTE5GcW1KeTVEZ2xwNUhselBWRFFoT3FzQnlaTnVlWDlMb1M2TVlRRXhJckN3N012OFhXNWFVVmp1OHlIZ3FMN2lmd3RRUnlQYk1XUy1KOGQ0YkpzZFZodzhhc3oxY1NYaWF6MXBLQmpUeGROVjh4MDlDTXJETXZPdFRUNWpyRjFrUU5wb3ZXdlQtQXZQc09SNWtj?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [Mallorca Zeitung](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNk84UkgyeERSbVFTWW1xVDZpMy1iM0RaSWM0YTlSaTU2a3ZIUXBZZ213Y0VRZEZLWDdyM0lwN3paQTNvS3pPQ1JnM1BPQ2tvazFQUFI2ZnpNSFE5VGMxTnhmempJMnAxVlo4NWpQNktyd0FlZGF0NVBLaHVYTFFFR0J5VHFYNVQ0UlBLOHlKZDM0cVlNaGpoMTBrS2cyVjI4M0dJZi1BYzVzWVhpNkhVaDRKQ0c1SmZOR1k0c0VZRml6QdIBxwFBVV95cUxPb0R2ZzJHd1BfNU11WW1MREVHR2E5b2RoaWZZVHMxd3E3d2F4T2lKZmZXb1ZlTE5GcW1KeTVEZ2xwNUhselBWRFFoT3FzQnlaTnVlWDlMb1M2TVlRRXhJckN3N012OFhXNWFVVmp1OHlIZ3FMN2lmd3RRUnlQYk1XUy1KOGQ0YkpzZFZodzhhc3oxY1NYaWF6MXBLQmpUeGROVjh4MDlDTXJETXZPdFRUNWpyRjFrUU5wb3ZXdlQtQXZQc09SNWtj?oc=5)
+
+---
 
 ### [„Ich kann nichts dafür“: Leonie (12) aus Werne lebt mit dem Tourette-Syndrom - Ruhr Nachrichten](https://news.google.com/rss/articles/CBMiygFBVV95cUxObWtGWDUzTERVUTMtejlrYTU1aUU5cmRidzBkOFJOQVlNRTJ5azZpVHpvQTVrUGdxQW9MVlptdmw2N2UyeGgxV0Q5VkVYcHd1U05JY2x6bE5PVWFMb3JZSHZSZk80NkxrR2pydkhtU0xZa25MWlJFNDVhT21mNzBONFltZGUwRzRxcHI2ZW8xY3dhei1ZQ3RQckxDUmhxaW9ISEVBQ1IwNnptNFBpRDRZbzRRam5Mb0FiTE40b2RvbTFrb0dnVml0VHJB?oc=5)
 
@@ -171,16 +221,6 @@ Quelle: [openPR.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ
 <span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
 
 Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5)
-
----
-
-### [Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
-
-<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
-
-Quelle: [Journalmed.de](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
 
 ---
 

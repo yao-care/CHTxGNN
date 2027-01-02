@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Guanfacinum. 7 vorhergesagte Indikationen."
 permalink: /news/guanfacinum/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Guanfacinum
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Guanfacinum?">
-<strong>Guanfacinum</strong> hat derzeit <strong>50 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Guanfacinum</strong> hat derzeit <strong>49 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Guanfacinum mit de
 <p><a href="{{ '/drugs/guanfacinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (50)
+## Verwandte Nachrichten (49)
 
 ### [Verträumt statt hibbelig - Warum sich ADHS bei Frauen oft anders äußert](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGc0TEhsdDFBWGplUGFXMHdReVJfS1NpcHlkcWJTRjZBaWVpVzl3WmRScjI3QVUxZXdGcG93NzV6aUpvMUk5dF81Tnd3d1VBNnZZUEE2Z19uUEZjYTFfdUlLYTE0WjlxcTR0UUNneG1QcXNUalVEWVFORnVJR0pjb2ZONV9LckFMTC14SEJhVXVtUGREb25VX19zWFZsTkY5QV8yd0NiOVRxWElzYXBFWlVXMDlub0xpVUc4dUZIYUI?oc=5)
 
@@ -528,16 +528,6 @@ Quelle: [Aerzteblatt.de](https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3
 <span class="news-basis">Bezug: “ADHS” → ursprüngliche Indikation</span>
 
 Quelle: [Promiflash](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkRUeVdvNFIzWFo4SEF0cUpteFRsRTlGVlNrQjVRQk9uR2VkQk4xYnZSQVdjdGVtcHpRYlA1TmxpQi1Yc09BYzNPVnZxVy1vNy04aHMwUWhnSzlDaEZoWUwtQXN3aW02dThBc2JMSXhIWW92TFRHWFA0eTJOd3h2Z29LM2p1R0s5c0FoQ0VsbHdWQmlvc0t5b1pPSXB2d0tzSWRIb2tldw?oc=5)
-
----
-
-### [Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Restless-Legs-Syndrom</span>
-
-<span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
-
-Quelle: [Journalmed.de](https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5)
 
 ---
 

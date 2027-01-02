@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tumor (cancer). 50 Beiträge, 18 verwandte Arzneimittel."
 permalink: /news/cancer/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Tumor (cancer)
@@ -165,6 +165,14 @@ Quelle: [Forschung und Wissen](https://news.google.com/rss/articles/CBMiwwFBVV95
 
 ---
 
+### [Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
+
+2026-12-30
+
+Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
+
+---
+
 ### [Furioses Comeback nach Krebs-Schock: Schandmaul zurück in den Charts - und wieder auf Tour](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSk1JZDB1cjdkQlVkVHl4ZlZHYktVMnp1NlByS0h1YlZsTVhKVWJzdUszZVMyNWgzYUN6blRjMjJrZ25OZllfejg1TzRRU3BHcnpZaURIQUxvWUc0cGtKenlqUXVfVEp2endxUU1malFIZk5HaDNkNnd0S3ZNY2Q3WmVPZkRnV25yQTBNclRlZWVJMjdLVjZ5S0dqWEtPZjBQMnV5SzF2VWRoTmRYR3VRUENOcG1HZVdaRHRmdVJDNmFzRjFORmR5Z2RiMExyU1pTb0RBNHdBMC1kUzFjbkpwa2hCV3NTZw?oc=5)
 
 2026-12-30
@@ -189,6 +197,14 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxQdHU1M0
 
 ---
 
+### [Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren - Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5)
+
+2026-12-28
+
+Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5)
+
+---
+
 ### [Ein kleines Mädchen, das einen Rucksack trägt, der größer ist als sie selbst, befindet sich im Innenhof des K-Krankenhauses, wo sie gegen Krebs behandelt wird.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDFRNWlfdjJUVEszamEzZWpVUzVYaXlWQXBtd1BJZE5oS0stSGxKM2sxdWprZ3lNZWRzd0ZLdGVfeDZua0Z5RVJ4VmlCWW55bU5MVHVVa0lhZmRSbE4tN1RSbmpSZHFKc1M5Q3g1b3JBdU1BVHNyLXZ4R3RaQUdVNHlzUGhVbE1scE1paTY4cVpiOERYUm5nRHpjVzdVWlRG?oc=5)
 
 2026-12-28
@@ -210,6 +226,22 @@ Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMk53S2t
 2026-12-27
 
 Quelle: [aktien.news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOGFkaUFIcVotNzI3djIxUDM0RDdITmc5YmpfQjNBNWgxeDI5RGxqdWh3Z2tOMVRvcmt4T3hNbk8xNER3SWtiUmlhclNCX185eGNlcGt1UWFZLUhsWGhZamtJdFQtRkR1aDF1UmQ3NzFITjlUdGUySHZBaDVPN1ppVXl1X1o?oc=5)
+
+---
+
+### [Ein Mann, der seit 10 Jahren einen dunklen Fleck an der Zehe hatte, war schockiert, als er erfuhr, dass er an Krebs erkrankt war.](https://news.google.com/rss/articles/CBMingFBVV95cUxPWDV5dmRTYXJpTy1jTVYwODZLbEZleTJKZkh1MzNXRUZjZUVDOFlpQW5FRmNpVmhNcFZzTlpRY29RZlhDNTNOaFZvU3dYM1ZJb0xBem5Nbm9pUWw5bWtkN2xaQUR4Z2VsS1RTdmVZaUdMbjNZLVNpcVRtZmpqTFprV1R0d0lmTm5nY2YzZ0t1S1FsVGlEaXdMVmpXUkJuUQ?oc=5)
+
+2026-12-27
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPWDV5dmRTYXJpTy1jTVYwODZLbEZleTJKZkh1MzNXRUZjZUVDOFlpQW5FRmNpVmhNcFZzTlpRY29RZlhDNTNOaFZvU3dYM1ZJb0xBem5Nbm9pUWw5bWtkN2xaQUR4Z2VsS1RTdmVZaUdMbjNZLVNpcVRtZmpqTFprV1R0d0lmTm5nY2YzZ0t1S1FsVGlEaXdMVmpXUkJuUQ?oc=5)
+
+---
+
+### [Mann entdeckt Krebs anhand eines schwarzen Flecks an seinem Zeh](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTR0S0FzemhJS0pEYWxwNnRpZEk4OVZqQzNnQlB6YWFjeFJCSTZicExaYk9tTGFnVUVScnVjLXBiZ0xGYjVJcERTZFJicWdEcUJkcTN6VFpWcW8zVmdMWGZTZDk0OUZHWWJRcHpnLXdaY3ZoMFVSMlNqejNDTnpoUkY3X0JZMEE?oc=5)
+
+2026-12-26
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTR0S0FzemhJS0pEYWxwNnRpZEk4OVZqQzNnQlB6YWFjeFJCSTZicExaYk9tTGFnVUVScnVjLXBiZ0xGYjVJcERTZFJicWdEcUJkcTN6VFpWcW8zVmdMWGZTZDk0OUZHWWJRcHpnLXdaY3ZoMFVSMlNqejNDTnpoUkY3X0JZMEE?oc=5)
 
 ---
 
@@ -410,38 +442,6 @@ Quelle: [Ruhr Nachrichten](https://news.google.com/rss/articles/CBMi2gFBVV95cUxN
 2026-12-22
 
 Quelle: [RegioTrends.de](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSUs2SXByXy1vc0ZDUm5ZdzJBOXNuNXNRXzZMZHBSMlBLT2tXc040THRmZlBJY0Y5RHZCTHpwNko1WXVmU0lPX1U5Rl9XQVZoT0hleWhFanl6ZEkyTDExWFFJRVBFajJhMUttOURyQjVTTHF0VWF3ZDJrVlFZWXhUb25uMlVmY1pBLXpGaTlKY0hGRDBiRzcxUVBKbjAtbUItMmE5YkVCUF85X3RMM0RyNERzRlR2bDJJNFlwcXl6Z3NxdDRVY0FRS0hVR0RDUGdCTEg4X3Y2ZHlZYmpBSTNFMmpOYUZoclM2MkRuZXRGMnUzb0hXOF9VbDFvd0lBVHRxaHFPYWtSZkMzWmxyYjZvX3RhbWNGUURhTDA3R2hiNTRJbU94RVpvZThvSktDUm80UE1Zb3dzZzBTN0dScXk4N3QzcU1sMkdReUFWS1dYZFVJZzQydVh0UGxUZ19FNWk4RGo0dUZ1QzVIUVlrVTZUTFByczRzSkVG?oc=5)
-
----
-
-### ["Wünsche werden kleiner": Was der Krebs an Thorsten Sträters Einstellung zum Leben verändert hat](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXhlSWxUZGNmNU1QNFRhdFZ1R1JfUGNvcjBaLXJZSjFqME16QU9CdXNaVzU1SWdsWHEwTVpYMjJjWGdmZkxDUU12cE0xdWR4WFlob0JPVE5KV0o3NHJMaWU2UzZIRHRuNHdMU0M5dG03dHB6SThJeTJ4NXBkNXRqeHlVY0ZlU3dweVloUktMN3NYM3JiZDZvY1BWQllwdE8ydnhSdEFZdDViR3JCOVZNbFB4SFdLal92cXFnemZ2a2tmbDExd21pRUJmcFl1OUN2b040SFJsdw?oc=5)
-
-2026-12-22
-
-Quelle: [Joyn](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXhlSWxUZGNmNU1QNFRhdFZ1R1JfUGNvcjBaLXJZSjFqME16QU9CdXNaVzU1SWdsWHEwTVpYMjJjWGdmZkxDUU12cE0xdWR4WFlob0JPVE5KV0o3NHJMaWU2UzZIRHRuNHdMU0M5dG03dHB6SThJeTJ4NXBkNXRqeHlVY0ZlU3dweVloUktMN3NYM3JiZDZvY1BWQllwdE8ydnhSdEFZdDViR3JCOVZNbFB4SFdLal92cXFnemZ2a2tmbDExd21pRUJmcFl1OUN2b040SFJsdw?oc=5)
-
----
-
-### [Zwölfjähriger aus Goßfelden kämpft gegen Krebs – Spendenaktion für Familie - Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5)
-
-2026-12-22
-
-Quelle: [Oberhessische Presse](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemtfbHlWX256Z3htdHhaVDJQcUZFWVFhMTA3aEVFT3pkTlhjLUt1SzZXcnhkakVZN2diam9IVzRSLUNYVGhFU0RfUEpackRKbHBnMUM0MTVtTnFTeEEtZEhUeXMxb1lvQjdVVExjcUVuSGRsdHlyZDZxTVIxNmQ0cThTZWNvUmZHTG5BenhRdDkwN2g3NjBTRDU4UHpBZ2EyTkw0a2s5NFdWYXVkdmFXODRfWDZjUGxPUjlVOTFlemZVY0dRS1N0NXBtMTB1QThpNDlfX3M2djM4ZUtOdENfaDdaYlhVenVKRU5xSVN4dlo1TFNoOHMyVXpyNXh5QkXSAZsCQVVfeXFMTUNzZG8yXzg4UUlnSWIyMGtNUXhrR3Zzd0NzVnFuMGF2Vy15Qmk0RHd0TmU5TElRdWFqT2Z0T0gwSUhKeUQ0Vk5QdzRtM2xVLWFvdEJFNXE4NzZ3Si1XY0ZZbGdJb2JqcnZHWnJlS1d1MTR2NHgxeDg0a2pSYVRDYzRnN1NpekdlQXREWHh2c3c5S0RPYWNGamZLbEMwQUZveHNNR2w0RElpR2hCZ20yeE4tTUZDdE5wY3ZWRERuM25pOUFfYTI4NlJlYnZSaGgxd0ZuRnQ1TkJSM203ZXpyaVIwZzNTc0dqMmJrekJuN0dNZndnY3lZNTZZR01mSXNRSVdwTGw5cVowajc3ZUJxRzdteXV0TllZWUlxMA?oc=5)
-
----
-
-### [Neues Krebs-Medikament seit 1. Dezember verfügbar: Garmischer Ärzte analysieren Daraxonrasib](https://news.google.com/rss/articles/CBMijgFBVV95cUxQclE2ajNPRFRYNmVVNW1OYm52WXpMWnY4aUhwdTgtVndMYk55TTZFeHFrclFNRjZZWTB1aTdGYjEtc0x6Vlhjelh4MVc0Y3dadjBaWVRSSTR5al9EaVUyTW1zTEZ0Mkx5bThRa0ltQVlRRDlRVk91WWtrQ0UwZ1NsOVlROTZURG14aVJxRzNn?oc=5)
-
-2026-12-22
-
-Quelle: [Merkur.de](https://news.google.com/rss/articles/CBMijgFBVV95cUxQclE2ajNPRFRYNmVVNW1OYm52WXpMWnY4aUhwdTgtVndMYk55TTZFeHFrclFNRjZZWTB1aTdGYjEtc0x6Vlhjelh4MVc0Y3dadjBaWVRSSTR5al9EaVUyTW1zTEZ0Mkx5bThRa0ltQVlRRDlRVk91WWtrQ0UwZ1NsOVlROTZURG14aVJxRzNn?oc=5)
-
----
-
-### [Die 49-jährige Frau, die ihren Tinnitus für altersbedingt hielt, entdeckte einen Tumor am achten Hirnnerv.](https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGdWdjVoZkZMVVdGUXRIaUVXWnlib3lBaVRYbXRYel9wT1lGMzF3ZzgwNVg3NlA0NVNlTjRGMHpUVkQxMGhfZE1YLVQ4TFJ5YmVOQWFkZHdPOW5Ddks5c2JPWXRfZHJnN2lqcGw4Z2VzZ3VIWUlxcWRpV1RwZjNUc1F0cElNTHRGQkljMUFVTHVtbGRNNC1HSVh0QVRZZkdFNkhpdFNycw?oc=5)
-
-2026-12-22
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGdWdjVoZkZMVVdGUXRIaUVXWnlib3lBaVRYbXRYel9wT1lGMzF3ZzgwNVg3NlA0NVNlTjRGMHpUVkQxMGhfZE1YLVQ4TFJ5YmVOQWFkZHdPOW5Ddks5c2JPWXRfZHJnN2lqcGw4Z2VzZ3VIWUlxcWRpV1RwZjNUc1F0cElNTHRGQkljMUFVTHVtbGRNNC1HSVh0QVRZZkdFNkhpdFNycw?oc=5)
 
 ---
 

@@ -1,48 +1,1444 @@
 {
-  "generated": "2027-01-01T18:33:39.608625+00:00",
-  "count": 566,
+  "generated": "2027-01-02T00:12:31.963802+00:00",
+  "count": 578,
   "news": [
     {
-      "id": "197a082fe954",
-      "title": "Die Gemeinde Ea Bung fördert proaktiv das Bewusstsein für Drogenmissbrauch und dessen Prävention.",
-      "published": "2026-12-30T04:05:54+00:00",
+      "id": "a0699a8897d9",
+      "title": "Moderna-Aktie: Melanom-Studiendaten machen Biotech-Titel zum Jahres-Überflieger im NASDAQ 100",
+      "published": "2026-12-31T21:35:00+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTDc4VWZYSTVlek1ZdzJ0OE1FeExSUjFhRS02MDRKM200TlhuU0lmUXRtQk1TUGsxOWJLZk5pODR5c3Q3MGpOTXctajg2cUIweDNzTEpmalBwYllpMVRUVy1lcnZwMHdveUFzZ2E2NmNteGRKVEUyNDFOdkJXMk8zUQ?oc=5"
+          "name": "finanzen.ch",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSHpDd1AyYTI0aXJqMGpLaVg4ZHFEUDlLdjBzZk5fbFQwNmlIU2tkeVNLTWlwUVJRTkxxM1dNUi14Z3BhWk8wWXRBMDNQa3ZvVFZmNDZmQkQzSjQtT01ENnQ5c2hKd2lzanZrQkpaMXdVZXJ6N0NIMTRSWkk4eDlNa1BFdFZKTml3ZXRRX1BaemxwMkFqcndoTXlWcEZXYnpmQU50UXZxOUhfV0FPSmhwUDZWeFJRTjdxYXdmVnNreDVzYVp5WEEtajFRMnBEc2NmQ3I2UVlWUm15U1JZMDZ5Qg?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "Drogenmissbrauch",
+          "name": "melanoma",
+          "keyword": "Melanom",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "51c4dbfe9940",
+      "title": "Schwere Migräne: Tamara Gülpen stellt Kinderwunsch zurück",
+      "published": "2026-12-31T09:18:00+00:00",
+      "sources": [
+        {
+          "name": "Promiflash",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC05Qjc2WlZvYW1NaUptT3FUVGtINi1jdFZqNW81d0tOQ1d2SERsZThpRnltNUszMUxVc0ZFaHFTa2c4UGc4TXBUNlg1MlFuQTJhaU1iVkpTbjMwVDdVZGhWTDlXLUdFdmNEOC03WXRBUWtnSTZQNEVUNWlCQjZBN3NZTFhOQnEwMTNNZkhLVFlqRnlrWm9PeFRGUmV6Ym82eGNZczY2MGlydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
           "related_drugs": [
+            {
+              "slug": "apixabanum",
+              "name": "Apixabanum",
+              "url": "/drugs/apixabanum/"
+            },
+            {
+              "slug": "bromazepamum",
+              "name": "Bromazepamum",
+              "url": "/drugs/bromazepamum/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clopidogrelum",
+              "name": "Clopidogrelum",
+              "url": "/drugs/clopidogrelum/"
+            },
+            {
+              "slug": "dapoxetinum",
+              "name": "Dapoxetinum",
+              "url": "/drugs/dapoxetinum/"
+            },
+            {
+              "slug": "dexketoprofenum",
+              "name": "Dexketoprofenum",
+              "url": "/drugs/dexketoprofenum/"
+            },
+            {
+              "slug": "dexmedetomidinum",
+              "name": "Dexmedetomidinum",
+              "url": "/drugs/dexmedetomidinum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
+              "slug": "doxazosinum",
+              "name": "Doxazosinum",
+              "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "etoricoxibum",
+              "name": "Etoricoxibum",
+              "url": "/drugs/etoricoxibum/"
+            },
+            {
+              "slug": "exemestanum",
+              "name": "Exemestanum",
+              "url": "/drugs/exemestanum/"
+            },
+            {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
+            },
+            {
+              "slug": "memantinum",
+              "name": "Memantinum",
+              "url": "/drugs/memantinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "palonosetronum",
+              "name": "Palonosetronum",
+              "url": "/drugs/palonosetronum/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "pregabalinum",
+              "name": "Pregabalinum",
+              "url": "/drugs/pregabalinum/"
+            },
+            {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "ropivacainum",
+              "name": "Ropivacainum",
+              "url": "/drugs/ropivacainum/"
+            },
+            {
+              "slug": "selpercatinibum",
+              "name": "Selpercatinibum",
+              "url": "/drugs/selpercatinibum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
+              "slug": "siponimodum",
+              "name": "Siponimodum",
+              "url": "/drugs/siponimodum/"
+            },
+            {
+              "slug": "tapentadolum",
+              "name": "Tapentadolum",
+              "url": "/drugs/tapentadolum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            },
             {
               "slug": "thiopentalum",
               "name": "Thiopentalum",
               "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tiapridum",
+              "name": "Tiapridum",
+              "url": "/drugs/tiapridum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            },
+            {
+              "slug": "ziconotidum",
+              "name": "Ziconotidum",
+              "url": "/drugs/ziconotidum/"
             }
           ]
         }
       ]
     },
     {
-      "id": "04b694d28c48",
-      "title": "Er kämpft um die Erwerbsminderungsrente – Gutachter sehen Kränkung statt schwerer Depression",
-      "published": "2026-12-28T14:37:39+00:00",
+      "id": "1fc20b726422",
+      "title": "Hilfe bei Migräne: So können Betroffene lernen, Attacken vorzubeugen",
+      "published": "2026-12-30T16:58:00+00:00",
       "sources": [
         {
-          "name": "Buergergeld.org",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmVyTEVxemJ4LTR4NVFWMURMYktkVG1Hak1yUXNRc3NsU2piZVc4TnROMEVpa0ZCZEp3TjNub25jdkhtMDgxTlp1XzRmRnJyTW5GaE53TndBNGhzTHpONEJ0bjFlSzIwMlRZQ0Zfb1VBbTBiazhCeTZKM2xoczZLb0xEdks2cmVpbHNfRnRwYS1vZzNwc2ZsMXBpdklFVTdOeFdnMlJxUEVSdDVnLTJCV0gtYUs5d05hM09BNE81VWNBaXZh?oc=5"
+          "name": "Spiegel",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT19DLVZVU3dCTG52ZTUtXzQtQWhUS1F2SnpHc0dCSDVXQWxwUDFJM3hiTGlYRWNpVW1wWmdlaEJBc1hqT2k4OG5Ycnl5S2FlQmJfMG5iMDI2MDA5OVRkVHVncmlLb0RDMVJfUEgyOXh5WEdLQmdEZU01UUk2NEZLLUhrRkluU0luN2ZzZnZ3UmI1dTlISTUwVHJkNkNtSlp2cWlTQ0JHSE51MU9GanlWeGZkdFdPckowMWZJTmZ6Z1E1WExIN2JqdVlPNnNsSmJIUkww?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "apixabanum",
+              "name": "Apixabanum",
+              "url": "/drugs/apixabanum/"
+            },
+            {
+              "slug": "bromazepamum",
+              "name": "Bromazepamum",
+              "url": "/drugs/bromazepamum/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clopidogrelum",
+              "name": "Clopidogrelum",
+              "url": "/drugs/clopidogrelum/"
+            },
+            {
+              "slug": "dapoxetinum",
+              "name": "Dapoxetinum",
+              "url": "/drugs/dapoxetinum/"
+            },
+            {
+              "slug": "dexketoprofenum",
+              "name": "Dexketoprofenum",
+              "url": "/drugs/dexketoprofenum/"
+            },
+            {
+              "slug": "dexmedetomidinum",
+              "name": "Dexmedetomidinum",
+              "url": "/drugs/dexmedetomidinum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
+              "slug": "doxazosinum",
+              "name": "Doxazosinum",
+              "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "etoricoxibum",
+              "name": "Etoricoxibum",
+              "url": "/drugs/etoricoxibum/"
+            },
+            {
+              "slug": "exemestanum",
+              "name": "Exemestanum",
+              "url": "/drugs/exemestanum/"
+            },
+            {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
+            },
+            {
+              "slug": "memantinum",
+              "name": "Memantinum",
+              "url": "/drugs/memantinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "palonosetronum",
+              "name": "Palonosetronum",
+              "url": "/drugs/palonosetronum/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "pregabalinum",
+              "name": "Pregabalinum",
+              "url": "/drugs/pregabalinum/"
+            },
+            {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "ropivacainum",
+              "name": "Ropivacainum",
+              "url": "/drugs/ropivacainum/"
+            },
+            {
+              "slug": "selpercatinibum",
+              "name": "Selpercatinibum",
+              "url": "/drugs/selpercatinibum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
+              "slug": "siponimodum",
+              "name": "Siponimodum",
+              "url": "/drugs/siponimodum/"
+            },
+            {
+              "slug": "tapentadolum",
+              "name": "Tapentadolum",
+              "url": "/drugs/tapentadolum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tiapridum",
+              "name": "Tiapridum",
+              "url": "/drugs/tiapridum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            },
+            {
+              "slug": "ziconotidum",
+              "name": "Ziconotidum",
+              "url": "/drugs/ziconotidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "999cb9991a32",
+      "title": "Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?",
+      "published": "2026-12-30T15:11:40+00:00",
+      "sources": [
+        {
+          "name": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "melanoma",
+          "related_drugs": [
+            {
+              "slug": "carfilzomibum",
+              "name": "Carfilzomibum",
+              "url": "/drugs/carfilzomibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65c60f5910d9",
+      "title": "Grad der Behinderung bei Migräne: Ist das möglich und wie hoch ist er? - Allgäuer Zeitung",
+      "published": "2026-12-30T11:37:04+00:00",
+      "sources": [
+        {
+          "name": "Allgäuer Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlBJOW9oTjZnRUZyOFNQT25MWkV0cXFNMUZaNzJobTNlQjNGbnhCemZGWUVwQ084NkYzaE51SXZ6NV95Nl8tVEREMHRkR3FfNzFyWEhuM1A5cWJLX0VJajRhNjZwVlhBQl9sYnBKbmY0SWxTVmIzaXhFOWxERkR2Z3RBQm50NlVCdV9lbHdqR05YbTBQYkpjV3NMb3c2U2J4Q0UxSl9EaHpzbzNDSHZQYnRNVVJYM2h6RjFGWGxkNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "apixabanum",
+              "name": "Apixabanum",
+              "url": "/drugs/apixabanum/"
+            },
+            {
+              "slug": "bromazepamum",
+              "name": "Bromazepamum",
+              "url": "/drugs/bromazepamum/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clopidogrelum",
+              "name": "Clopidogrelum",
+              "url": "/drugs/clopidogrelum/"
+            },
+            {
+              "slug": "dapoxetinum",
+              "name": "Dapoxetinum",
+              "url": "/drugs/dapoxetinum/"
+            },
+            {
+              "slug": "dexketoprofenum",
+              "name": "Dexketoprofenum",
+              "url": "/drugs/dexketoprofenum/"
+            },
+            {
+              "slug": "dexmedetomidinum",
+              "name": "Dexmedetomidinum",
+              "url": "/drugs/dexmedetomidinum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
+              "slug": "doxazosinum",
+              "name": "Doxazosinum",
+              "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "etoricoxibum",
+              "name": "Etoricoxibum",
+              "url": "/drugs/etoricoxibum/"
+            },
+            {
+              "slug": "exemestanum",
+              "name": "Exemestanum",
+              "url": "/drugs/exemestanum/"
+            },
+            {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
+            },
+            {
+              "slug": "memantinum",
+              "name": "Memantinum",
+              "url": "/drugs/memantinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "palonosetronum",
+              "name": "Palonosetronum",
+              "url": "/drugs/palonosetronum/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "pregabalinum",
+              "name": "Pregabalinum",
+              "url": "/drugs/pregabalinum/"
+            },
+            {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "ropivacainum",
+              "name": "Ropivacainum",
+              "url": "/drugs/ropivacainum/"
+            },
+            {
+              "slug": "selpercatinibum",
+              "name": "Selpercatinibum",
+              "url": "/drugs/selpercatinibum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
+              "slug": "siponimodum",
+              "name": "Siponimodum",
+              "url": "/drugs/siponimodum/"
+            },
+            {
+              "slug": "tapentadolum",
+              "name": "Tapentadolum",
+              "url": "/drugs/tapentadolum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tiapridum",
+              "name": "Tiapridum",
+              "url": "/drugs/tiapridum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            },
+            {
+              "slug": "ziconotidum",
+              "name": "Ziconotidum",
+              "url": "/drugs/ziconotidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c01a467c0108",
+      "title": "Moderna Aktie: FDA gibt Melanom-Antrag Vorfahrt! - Börse Global",
+      "published": "2026-12-30T08:18:19+00:00",
+      "sources": [
+        {
+          "name": "Börse Global",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT09tdWRsMTZjNzJ2VW5OLThsYlpKeVZnTGR0M290dVpxVEpCUF8zVGRFZkFhQ0xjZlZrT0xVTzZUUUZjZnlfVjNIMndNbEF2Q2M0MzVPazlpclF5ZGVDTXpnRDJ4Wm9kU1RITkZnMHE3R2w1WE1JUXdFS1NFZnNiU1JBbWJXclp0cGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "Melanom",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "603e5b4e5ca0",
+      "title": "„Goodbye Deutschland“-Star Tamara Gülpen leidet unter Migräne – mit Folgen für ihre Familienplanung",
+      "published": "2026-12-29T08:50:35+00:00",
+      "sources": [
+        {
+          "name": "RTL.de",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZWpXQm5MRDU1V3pkdVVUZUhpZndLdnJIZTBoZjk3bjFWelJtWFFUS24xWlBHZzVoV3lkenAzdHRhdkJxSXdLRHhXbldJLVlOUEdneENaRkRTaVEzTzJrX2RZNTJLcXc3dUpnZ0t4Q2Y4Sldsck5UVk00OUE1VnV1ZjdnNmV2d1Z4Z2ZZOHdVVGc1T0lXd1h0TkE4cktkejF6VnJLOFVDRE9vM1pTMkcySlppLXZBQk5QQ2thOUlRSVBEX2hCT1BRdEZLZ1pmMHBTRVQzdXUxLUY3YW0wVUExQXB4MzNqODZ4YTF3TTJDZW53ZE5IMHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "apixabanum",
+              "name": "Apixabanum",
+              "url": "/drugs/apixabanum/"
+            },
+            {
+              "slug": "bromazepamum",
+              "name": "Bromazepamum",
+              "url": "/drugs/bromazepamum/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clopidogrelum",
+              "name": "Clopidogrelum",
+              "url": "/drugs/clopidogrelum/"
+            },
+            {
+              "slug": "dapoxetinum",
+              "name": "Dapoxetinum",
+              "url": "/drugs/dapoxetinum/"
+            },
+            {
+              "slug": "dexketoprofenum",
+              "name": "Dexketoprofenum",
+              "url": "/drugs/dexketoprofenum/"
+            },
+            {
+              "slug": "dexmedetomidinum",
+              "name": "Dexmedetomidinum",
+              "url": "/drugs/dexmedetomidinum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
+              "slug": "doxazosinum",
+              "name": "Doxazosinum",
+              "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "etoricoxibum",
+              "name": "Etoricoxibum",
+              "url": "/drugs/etoricoxibum/"
+            },
+            {
+              "slug": "exemestanum",
+              "name": "Exemestanum",
+              "url": "/drugs/exemestanum/"
+            },
+            {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
+            },
+            {
+              "slug": "memantinum",
+              "name": "Memantinum",
+              "url": "/drugs/memantinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "palonosetronum",
+              "name": "Palonosetronum",
+              "url": "/drugs/palonosetronum/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "pregabalinum",
+              "name": "Pregabalinum",
+              "url": "/drugs/pregabalinum/"
+            },
+            {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "ropivacainum",
+              "name": "Ropivacainum",
+              "url": "/drugs/ropivacainum/"
+            },
+            {
+              "slug": "selpercatinibum",
+              "name": "Selpercatinibum",
+              "url": "/drugs/selpercatinibum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
+              "slug": "siponimodum",
+              "name": "Siponimodum",
+              "url": "/drugs/siponimodum/"
+            },
+            {
+              "slug": "tapentadolum",
+              "name": "Tapentadolum",
+              "url": "/drugs/tapentadolum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tiapridum",
+              "name": "Tiapridum",
+              "url": "/drugs/tiapridum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            },
+            {
+              "slug": "ziconotidum",
+              "name": "Ziconotidum",
+              "url": "/drugs/ziconotidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d659257a8108",
+      "title": "Neue Krebs-Therapie: Personalisierter mRNA-Impfstoff verringert das Rückfallrisiko bei Tumoren - Frankfurter Rundschau",
+      "published": "2026-12-28T13:20:00+00:00",
+      "sources": [
+        {
+          "name": "Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRHWTMyU0VlRW00TE1yTnUzcnBma2FtUDNUSzA3LVJEdnMzMkNyeU1yM3RUemVyZS03NzdWZ2tQOXB0bUlvYVdfT3BqU1hoR1JLR3F2VTNvQi1xUmUyUVdzeVVEc0dsdkpNbVJTS29lMEFuREYzS282MVc3RUtZcW5Vc2k4UW05THNwX1FsNGlwMW5Vek5MV1lZZVNENFFm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "935b274e374a",
+      "title": "TransThera Sciences verabreicht im Rahmen einer Studie erstmals einem Patienten ein Medikament gegen Mantelzell-Lymphom - MarketScreener Deutschland",
+      "published": "2026-12-28T13:16:20+00:00",
+      "sources": [
+        {
+          "name": "MarketScreener Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWjd2T3VRUjhpN04wdEszdU8tRmNGZTdoUTczTUdsdDF6cnlPR3pZV2xZRVdrWndRQUJ5VWs3Ty1SZVNTYnRGMmdHenBQN3NOMXdWWHpQRzB1MjZWTjRfX2c0SFBlN2xhNW02MmtaY01NeVNnM2h3VEVkOGt6ajdUVVVaLXFZWEhDb1B0aS1HVGExX1A4VkhCNmJfNU9IcjU2TzhsQ0t1aTE1UnpwQXZUQ3p6WW9HS3A2djdJTmZSdFdQaFlZVlR0ZHFHZ0RrMzVETlc1Rk1tWkRVT2xIb3V3X1VIemlmNkx0WVBfYXFGakhScy1xblBMcDF3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "mantle cell lymphoma",
+          "keyword": "Mantelzell-Lymphom",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "505ff0328752",
+      "title": "Warnung vom Gesundheitsamt: Kind mit Meningokokken-Infektion war in Indoorspielplatz in Ulm",
+      "published": "2026-12-27T23:00:00+00:00",
+      "sources": [
+        {
+          "name": "SWR",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUEU3YkFScDVicDU1OW1mX3NqTldMN1BoYy1zZXUtSGtYbXg4aTBhZHlCT19sd0FLXzNwUkNSQ0RoSEhmTWtNVUlza09mMi1tal96ZEVfWnF4QS1xNUxyQXVQa1ZSOFpNYXRlWEtmbFhJNHZXbU1Oc1dNQzlyV0cybGd4WnRZTURpVWpyaVV1RUE3ZFJHUTBJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "Meningokokken-Infektion",
+          "related_drugs": [
+            {
+              "slug": "xylitol",
+              "name": "Xylitol",
+              "url": "/drugs/xylitol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e4678e3d988",
+      "title": "„Goodbye Deutschland“-Auswanderin Tamara Gülpen kämpft mit Migräne: „So kann es ja auch nicht weitergehen“ - Mallorca Zeitung",
+      "published": "2026-12-27T16:09:31+00:00",
+      "sources": [
+        {
+          "name": "Mallorca Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNk84UkgyeERSbVFTWW1xVDZpMy1iM0RaSWM0YTlSaTU2a3ZIUXBZZ213Y0VRZEZLWDdyM0lwN3paQTNvS3pPQ1JnM1BPQ2tvazFQUFI2ZnpNSFE5VGMxTnhmempJMnAxVlo4NWpQNktyd0FlZGF0NVBLaHVYTFFFR0J5VHFYNVQ0UlBLOHlKZDM0cVlNaGpoMTBrS2cyVjI4M0dJZi1BYzVzWVhpNkhVaDRKQ0c1SmZOR1k0c0VZRml6QdIBxwFBVV95cUxPb0R2ZzJHd1BfNU11WW1MREVHR2E5b2RoaWZZVHMxd3E3d2F4T2lKZmZXb1ZlTE5GcW1KeTVEZ2xwNUhselBWRFFoT3FzQnlaTnVlWDlMb1M2TVlRRXhJckN3N012OFhXNWFVVmp1OHlIZ3FMN2lmd3RRUnlQYk1XUy1KOGQ0YkpzZFZodzhhc3oxY1NYaWF6MXBLQmpUeGROVjh4MDlDTXJETXZPdFRUNWpyRjFrUU5wb3ZXdlQtQXZQc09SNWtj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migräne",
+          "related_drugs": [
+            {
+              "slug": "apixabanum",
+              "name": "Apixabanum",
+              "url": "/drugs/apixabanum/"
+            },
+            {
+              "slug": "bromazepamum",
+              "name": "Bromazepamum",
+              "url": "/drugs/bromazepamum/"
+            },
+            {
+              "slug": "camphor",
+              "name": "Camphor",
+              "url": "/drugs/camphor/"
+            },
+            {
+              "slug": "cisatracurium",
+              "name": "CISATRACURIUM",
+              "url": "/drugs/cisatracurium/"
+            },
+            {
+              "slug": "clopidogrelum",
+              "name": "Clopidogrelum",
+              "url": "/drugs/clopidogrelum/"
+            },
+            {
+              "slug": "dapoxetinum",
+              "name": "Dapoxetinum",
+              "url": "/drugs/dapoxetinum/"
+            },
+            {
+              "slug": "dexketoprofenum",
+              "name": "Dexketoprofenum",
+              "url": "/drugs/dexketoprofenum/"
+            },
+            {
+              "slug": "dexmedetomidinum",
+              "name": "Dexmedetomidinum",
+              "url": "/drugs/dexmedetomidinum/"
+            },
+            {
+              "slug": "dobutaminum",
+              "name": "Dobutaminum",
+              "url": "/drugs/dobutaminum/"
+            },
+            {
+              "slug": "doxazosinum",
+              "name": "Doxazosinum",
+              "url": "/drugs/doxazosinum/"
+            },
+            {
+              "slug": "etoricoxibum",
+              "name": "Etoricoxibum",
+              "url": "/drugs/etoricoxibum/"
+            },
+            {
+              "slug": "exemestanum",
+              "name": "Exemestanum",
+              "url": "/drugs/exemestanum/"
+            },
+            {
+              "slug": "flunitrazepamum",
+              "name": "Flunitrazepamum",
+              "url": "/drugs/flunitrazepamum/"
+            },
+            {
+              "slug": "isofluranum",
+              "name": "Isofluranum",
+              "url": "/drugs/isofluranum/"
+            },
+            {
+              "slug": "lacosamidum",
+              "name": "Lacosamidum",
+              "url": "/drugs/lacosamidum/"
+            },
+            {
+              "slug": "memantinum",
+              "name": "Memantinum",
+              "url": "/drugs/memantinum/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "milrinonum",
+              "name": "Milrinonum",
+              "url": "/drugs/milrinonum/"
+            },
+            {
+              "slug": "morphinum",
+              "name": "Morphinum",
+              "url": "/drugs/morphinum/"
+            },
+            {
+              "slug": "palonosetronum",
+              "name": "Palonosetronum",
+              "url": "/drugs/palonosetronum/"
+            },
+            {
+              "slug": "prasugrelum",
+              "name": "Prasugrelum",
+              "url": "/drugs/prasugrelum/"
+            },
+            {
+              "slug": "pregabalinum",
+              "name": "Pregabalinum",
+              "url": "/drugs/pregabalinum/"
+            },
+            {
+              "slug": "propofolum",
+              "name": "Propofolum",
+              "url": "/drugs/propofolum/"
+            },
+            {
+              "slug": "ropivacainum",
+              "name": "Ropivacainum",
+              "url": "/drugs/ropivacainum/"
+            },
+            {
+              "slug": "selpercatinibum",
+              "name": "Selpercatinibum",
+              "url": "/drugs/selpercatinibum/"
+            },
+            {
+              "slug": "sevofluranum",
+              "name": "Sevofluranum",
+              "url": "/drugs/sevofluranum/"
+            },
+            {
+              "slug": "siponimodum",
+              "name": "Siponimodum",
+              "url": "/drugs/siponimodum/"
+            },
+            {
+              "slug": "tapentadolum",
+              "name": "Tapentadolum",
+              "url": "/drugs/tapentadolum/"
+            },
+            {
+              "slug": "terazosinum",
+              "name": "Terazosinum",
+              "url": "/drugs/terazosinum/"
+            },
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            },
+            {
+              "slug": "tiapridum",
+              "name": "Tiapridum",
+              "url": "/drugs/tiapridum/"
+            },
+            {
+              "slug": "tizanidinum",
+              "name": "Tizanidinum",
+              "url": "/drugs/tizanidinum/"
+            },
+            {
+              "slug": "urofollitropinum",
+              "name": "Urofollitropinum",
+              "url": "/drugs/urofollitropinum/"
+            },
+            {
+              "slug": "vareniclinum",
+              "name": "Vareniclinum",
+              "url": "/drugs/vareniclinum/"
+            },
+            {
+              "slug": "ziconotidum",
+              "name": "Ziconotidum",
+              "url": "/drugs/ziconotidum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d47975f93f9",
+      "title": "Ein Mann, der seit 10 Jahren einen dunklen Fleck an der Zehe hatte, war schockiert, als er erfuhr, dass er an Krebs erkrankt war.",
+      "published": "2026-12-27T06:29:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWDV5dmRTYXJpTy1jTVYwODZLbEZleTJKZkh1MzNXRUZjZUVDOFlpQW5FRmNpVmhNcFZzTlpRY29RZlhDNTNOaFZvU3dYM1ZJb0xBem5Nbm9pUWw5bWtkN2xaQUR4Z2VsS1RTdmVZaUdMbjNZLVNpcVRtZmpqTFprV1R0d0lmTm5nY2YzZ0t1S1FsVGlEaXdMVmpXUkJuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "235115bf4e92",
+      "title": "Mann entdeckt Krebs anhand eines schwarzen Flecks an seinem Zeh",
+      "published": "2026-12-26T23:54:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTR0S0FzemhJS0pEYWxwNnRpZEk4OVZqQzNnQlB6YWFjeFJCSTZicExaYk9tTGFnVUVScnVjLXBiZ0xGYjVJcERTZFJicWdEcUJkcTN6VFpWcW8zVmdMWGZTZDk0OUZHWWJRcHpnLXdaY3ZoMFVSMlNqejNDTnpoUkY3X0JZMEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "Krebs",
+          "related_drugs": [
+            {
+              "slug": "bendamustinum",
+              "name": "Bendamustinum",
+              "url": "/drugs/bendamustinum/"
+            },
+            {
+              "slug": "cytarabinum",
+              "name": "Cytarabinum",
+              "url": "/drugs/cytarabinum/"
+            },
+            {
+              "slug": "docetaxelum",
+              "name": "Docetaxelum",
+              "url": "/drugs/docetaxelum/"
+            },
+            {
+              "slug": "everolimusum",
+              "name": "Everolimusum",
+              "url": "/drugs/everolimusum/"
+            },
+            {
+              "slug": "idelalisibum",
+              "name": "Idelalisibum",
+              "url": "/drugs/idelalisibum/"
+            },
+            {
+              "slug": "lenalidomidum",
+              "name": "Lenalidomidum",
+              "url": "/drugs/lenalidomidum/"
+            },
+            {
+              "slug": "lenvatinibum",
+              "name": "Lenvatinibum",
+              "url": "/drugs/lenvatinibum/"
+            },
+            {
+              "slug": "ofatumumabum",
+              "name": "Ofatumumabum",
+              "url": "/drugs/ofatumumabum/"
+            },
+            {
+              "slug": "oxaliplatinum",
+              "name": "Oxaliplatinum",
+              "url": "/drugs/oxaliplatinum/"
+            },
+            {
+              "slug": "panobinostatum",
+              "name": "Panobinostatum",
+              "url": "/drugs/panobinostatum/"
+            },
+            {
+              "slug": "pazopanibum",
+              "name": "Pazopanibum",
+              "url": "/drugs/pazopanibum/"
+            },
+            {
+              "slug": "regorafenibum",
+              "name": "Regorafenibum",
+              "url": "/drugs/regorafenibum/"
+            },
+            {
+              "slug": "sunitinibum",
+              "name": "Sunitinibum",
+              "url": "/drugs/sunitinibum/"
+            },
+            {
+              "slug": "vandetanibum",
+              "name": "Vandetanibum",
+              "url": "/drugs/vandetanibum/"
+            }
+          ]
         }
       ]
     },
@@ -113,6 +1509,50 @@
               "url": "/drugs/solriamfetolum/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "197a082fe954",
+      "title": "Die Gemeinde Ea Bung fördert proaktiv das Bewusstsein für Drogenmissbrauch und dessen Prävention.",
+      "published": "2026-12-30T04:05:54+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTDc4VWZYSTVlek1ZdzJ0OE1FeExSUjFhRS02MDRKM200TlhuU0lmUXRtQk1TUGsxOWJLZk5pODR5c3Q3MGpOTXctajg2cUIweDNzTEpmalBwYllpMVRUVy1lcnZwMHdveUFzZ2E2NmNteGRKVEUyNDFOdkJXMk8zUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "Drogenmissbrauch",
+          "related_drugs": [
+            {
+              "slug": "thiopentalum",
+              "name": "Thiopentalum",
+              "url": "/drugs/thiopentalum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04b694d28c48",
+      "title": "Er kämpft um die Erwerbsminderungsrente – Gutachter sehen Kränkung statt schwerer Depression",
+      "published": "2026-12-28T14:37:39+00:00",
+      "sources": [
+        {
+          "name": "Buergergeld.org",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmVyTEVxemJ4LTR4NVFWMURMYktkVG1Hak1yUXNRc3NsU2piZVc4TnROMEVpa0ZCZEp3TjNub25jdkhtMDgxTlp1XzRmRnJyTW5GaE53TndBNGhzTHpONEJ0bjFlSzIwMlRZQ0Zfb1VBbTBiazhCeTZKM2xoczZLb0xEdks2cmVpbHNfRnRwYS1vZzNwc2ZsMXBpdklFVTdOeFdnMlJxUEVSdDVnLTJCV0gtYUs5d05hM09BNE81VWNBaXZh?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
         }
       ]
     },
@@ -27409,71 +28849,6 @@
               "slug": "tolcaponum",
               "name": "Tolcaponum",
               "url": "/drugs/tolcaponum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ee9db85aa047",
-      "title": "Restless-Legs-Syndrom: Diagnostik und Therapie im Überblick",
-      "published": "2026-12-03T00:06:12+00:00",
-      "sources": [
-        {
-          "name": "Journalmed.de",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQazVSUVdZR1AwLWFVOHhNSTBiOTF1ZUU5X1pIdlVUcnJFN1ZJemU3RnNRWUFCRHJnMTFHNUw4aWpjcnBsOUVNQmRNb282UDFZUVhCeXgxLVVlLV8xMlBiZjdVSDV6aVVnMUlzQ09aa0ZvalJQdU9qaF82a09jRVVaMlBCVndSRkZ1UC1iX3ZJN1N3ajZ3UkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "Restless-Legs-Syndrom",
-          "related_drugs": [
-            {
-              "slug": "atomoxetinum",
-              "name": "Atomoxetinum",
-              "url": "/drugs/atomoxetinum/"
-            },
-            {
-              "slug": "clobazamum",
-              "name": "Clobazamum",
-              "url": "/drugs/clobazamum/"
-            },
-            {
-              "slug": "clonazepamum",
-              "name": "Clonazepamum",
-              "url": "/drugs/clonazepamum/"
-            },
-            {
-              "slug": "guanfacinum",
-              "name": "Guanfacinum",
-              "url": "/drugs/guanfacinum/"
-            },
-            {
-              "slug": "morphinum",
-              "name": "Morphinum",
-              "url": "/drugs/morphinum/"
-            },
-            {
-              "slug": "oxcarbazepinum",
-              "name": "Oxcarbazepinum",
-              "url": "/drugs/oxcarbazepinum/"
-            },
-            {
-              "slug": "oxybutyninum",
-              "name": "Oxybutyninum",
-              "url": "/drugs/oxybutyninum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            },
-            {
-              "slug": "urofollitropinum",
-              "name": "Urofollitropinum",
-              "url": "/drugs/urofollitropinum/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Memantinum. 4 vorhergesagte Indikationen."
 permalink: /news/memantinum/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Memantinum
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Memantinum?">
-<strong>Memantinum</strong> hat derzeit <strong>26 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Memantinum</strong> hat derzeit <strong>31 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Memantinum mit den
 <p><a href="{{ '/drugs/memantinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (26)
+## Verwandte Nachrichten (31)
+
+### [Schwere Migräne: Tamara Gülpen stellt Kinderwunsch zurück](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC05Qjc2WlZvYW1NaUptT3FUVGtINi1jdFZqNW81d0tOQ1d2SERsZThpRnltNUszMUxVc0ZFaHFTa2c4UGc4TXBUNlg1MlFuQTJhaU1iVkpTbjMwVDdVZGhWTDlXLUdFdmNEOC03WXRBUWtnSTZQNEVUNWlCQjZBN3NZTFhOQnEwMTNNZkhLVFlqRnlrWm9PeFRGUmV6Ym82eGNZczY2MGlydw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [Promiflash](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC05Qjc2WlZvYW1NaUptT3FUVGtINi1jdFZqNW81d0tOQ1d2SERsZThpRnltNUszMUxVc0ZFaHFTa2c4UGc4TXBUNlg1MlFuQTJhaU1iVkpTbjMwVDdVZGhWTDlXLUdFdmNEOC03WXRBUWtnSTZQNEVUNWlCQjZBN3NZTFhOQnEwMTNNZkhLVFlqRnlrWm9PeFRGUmV6Ym82eGNZczY2MGlydw?oc=5)
+
+---
+
+### [Hilfe bei Migräne: So können Betroffene lernen, Attacken vorzubeugen](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT19DLVZVU3dCTG52ZTUtXzQtQWhUS1F2SnpHc0dCSDVXQWxwUDFJM3hiTGlYRWNpVW1wWmdlaEJBc1hqT2k4OG5Ycnl5S2FlQmJfMG5iMDI2MDA5OVRkVHVncmlLb0RDMVJfUEgyOXh5WEdLQmdEZU01UUk2NEZLLUhrRkluU0luN2ZzZnZ3UmI1dTlISTUwVHJkNkNtSlp2cWlTQ0JHSE51MU9GanlWeGZkdFdPckowMWZJTmZ6Z1E1WExIN2JqdVlPNnNsSmJIUkww?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [Spiegel](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT19DLVZVU3dCTG52ZTUtXzQtQWhUS1F2SnpHc0dCSDVXQWxwUDFJM3hiTGlYRWNpVW1wWmdlaEJBc1hqT2k4OG5Ycnl5S2FlQmJfMG5iMDI2MDA5OVRkVHVncmlLb0RDMVJfUEgyOXh5WEdLQmdEZU01UUk2NEZLLUhrRkluU0luN2ZzZnZ3UmI1dTlISTUwVHJkNkNtSlp2cWlTQ0JHSE51MU9GanlWeGZkdFdPckowMWZJTmZ6Z1E1WExIN2JqdVlPNnNsSmJIUkww?oc=5)
+
+---
+
+### [Grad der Behinderung bei Migräne: Ist das möglich und wie hoch ist er? - Allgäuer Zeitung](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlBJOW9oTjZnRUZyOFNQT25MWkV0cXFNMUZaNzJobTNlQjNGbnhCemZGWUVwQ084NkYzaE51SXZ6NV95Nl8tVEREMHRkR3FfNzFyWEhuM1A5cWJLX0VJajRhNjZwVlhBQl9sYnBKbmY0SWxTVmIzaXhFOWxERkR2Z3RBQm50NlVCdV9lbHdqR05YbTBQYkpjV3NMb3c2U2J4Q0UxSl9EaHpzbzNDSHZQYnRNVVJYM2h6RjFGWGxkNA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [Allgäuer Zeitung](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTlBJOW9oTjZnRUZyOFNQT25MWkV0cXFNMUZaNzJobTNlQjNGbnhCemZGWUVwQ084NkYzaE51SXZ6NV95Nl8tVEREMHRkR3FfNzFyWEhuM1A5cWJLX0VJajRhNjZwVlhBQl9sYnBKbmY0SWxTVmIzaXhFOWxERkR2Z3RBQm50NlVCdV9lbHdqR05YbTBQYkpjV3NMb3c2U2J4Q0UxSl9EaHpzbzNDSHZQYnRNVVJYM2h6RjFGWGxkNA?oc=5)
+
+---
 
 ### [Alzheimer vor 65: Hörprobleme treten schon lange vor der Diagnose häufiger auf](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5)
 
@@ -45,6 +75,26 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Memantinum mit den
 <span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5)
+
+---
+
+### [„Goodbye Deutschland“-Star Tamara Gülpen leidet unter Migräne – mit Folgen für ihre Familienplanung](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZWpXQm5MRDU1V3pkdVVUZUhpZndLdnJIZTBoZjk3bjFWelJtWFFUS24xWlBHZzVoV3lkenAzdHRhdkJxSXdLRHhXbldJLVlOUEdneENaRkRTaVEzTzJrX2RZNTJLcXc3dUpnZ0t4Q2Y4Sldsck5UVk00OUE1VnV1ZjdnNmV2d1Z4Z2ZZOHdVVGc1T0lXd1h0TkE4cktkejF6VnJLOFVDRE9vM1pTMkcySlppLXZBQk5QQ2thOUlRSVBEX2hCT1BRdEZLZ1pmMHBTRVQzdXUxLUY3YW0wVUExQXB4MzNqODZ4YTF3TTJDZW53ZE5IMHc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [RTL.de](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZWpXQm5MRDU1V3pkdVVUZUhpZndLdnJIZTBoZjk3bjFWelJtWFFUS24xWlBHZzVoV3lkenAzdHRhdkJxSXdLRHhXbldJLVlOUEdneENaRkRTaVEzTzJrX2RZNTJLcXc3dUpnZ0t4Q2Y4Sldsck5UVk00OUE1VnV1ZjdnNmV2d1Z4Z2ZZOHdVVGc1T0lXd1h0TkE4cktkejF6VnJLOFVDRE9vM1pTMkcySlppLXZBQk5QQ2thOUlRSVBEX2hCT1BRdEZLZ1pmMHBTRVQzdXUxLUY3YW0wVUExQXB4MzNqODZ4YTF3TTJDZW53ZE5IMHc?oc=5)
+
+---
+
+### [„Goodbye Deutschland“-Auswanderin Tamara Gülpen kämpft mit Migräne: „So kann es ja auch nicht weitergehen“ - Mallorca Zeitung](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNk84UkgyeERSbVFTWW1xVDZpMy1iM0RaSWM0YTlSaTU2a3ZIUXBZZ213Y0VRZEZLWDdyM0lwN3paQTNvS3pPQ1JnM1BPQ2tvazFQUFI2ZnpNSFE5VGMxTnhmempJMnAxVlo4NWpQNktyd0FlZGF0NVBLaHVYTFFFR0J5VHFYNVQ0UlBLOHlKZDM0cVlNaGpoMTBrS2cyVjI4M0dJZi1BYzVzWVhpNkhVaDRKQ0c1SmZOR1k0c0VZRml6QdIBxwFBVV95cUxPb0R2ZzJHd1BfNU11WW1MREVHR2E5b2RoaWZZVHMxd3E3d2F4T2lKZmZXb1ZlTE5GcW1KeTVEZ2xwNUhselBWRFFoT3FzQnlaTnVlWDlMb1M2TVlRRXhJckN3N012OFhXNWFVVmp1OHlIZ3FMN2lmd3RRUnlQYk1XUy1KOGQ0YkpzZFZodzhhc3oxY1NYaWF6MXBLQmpUeGROVjh4MDlDTXJETXZPdFRUNWpyRjFrUU5wb3ZXdlQtQXZQc09SNWtj?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Migräne</span>
+
+<span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
+
+Quelle: [Mallorca Zeitung](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNk84UkgyeERSbVFTWW1xVDZpMy1iM0RaSWM0YTlSaTU2a3ZIUXBZZ213Y0VRZEZLWDdyM0lwN3paQTNvS3pPQ1JnM1BPQ2tvazFQUFI2ZnpNSFE5VGMxTnhmempJMnAxVlo4NWpQNktyd0FlZGF0NVBLaHVYTFFFR0J5VHFYNVQ0UlBLOHlKZDM0cVlNaGpoMTBrS2cyVjI4M0dJZi1BYzVzWVhpNkhVaDRKQ0c1SmZOR1k0c0VZRml6QdIBxwFBVV95cUxPb0R2ZzJHd1BfNU11WW1MREVHR2E5b2RoaWZZVHMxd3E3d2F4T2lKZmZXb1ZlTE5GcW1KeTVEZ2xwNUhselBWRFFoT3FzQnlaTnVlWDlMb1M2TVlRRXhJckN3N012OFhXNWFVVmp1OHlIZ3FMN2lmd3RRUnlQYk1XUy1KOGQ0YkpzZFZodzhhc3oxY1NYaWF6MXBLQmpUeGROVjh4MDlDTXJETXZPdFRUNWpyRjFrUU5wb3ZXdlQtQXZQc09SNWtj?oc=5)
 
 ---
 

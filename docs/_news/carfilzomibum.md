@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Carfilzomibum. 5 vorhergesagte Indikationen."
 permalink: /news/carfilzomibum/
-last_modified_at: 2026-12-13
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Carfilzomibum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Carfilzomibum?">
-<strong>Carfilzomibum</strong> hat derzeit <strong>1 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Carfilzomibum</strong> hat derzeit <strong>2 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Carfilzomibum mit 
 <p><a href="{{ '/drugs/carfilzomibum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (1)
+## Verwandte Nachrichten (2)
+
+### [Moderna Soars 706% in a Year on Its Melanoma Vaccine. Is Lung Cancer “the Biggest Commercial Prize,” as Scott Gottlieb Suggests?](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Bezug: “melanoma” → vorhergesagte Indikation „melanoma“ (L5)</span>
+
+Quelle: [TIKR.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5KUjIwREk1MGlIdlBDdWRYWEZmVEkxb0p3aWYybHNmSmxoTFl0T1JuNndoZjdMaXhGNll4X3RpR2JmUHRCSk1xcm1tbjdqT3BHVlI5eFI2cS1tNGtscm9zem1TZDUxRFZtbFp6Z2hfS2RiMkczcFhUclZzbzNUenpvb0dYOUp6MUsyTkxoWlo0X3RXSWt5c3dXZEx0QUJsLUNXQVY0OUFmcC00dVZoSVA4XzdBY2d0R1J4UGZQRlFiMjBoZXoyNjdkT01ZWmNZa3REcXdOQWhNZXkxSkhydlY0ZmRYdw?oc=5)
+
+---
 
 ### [IDEAYA Biosciences gibt die FDA-Zulassung des neuen Arzneimittels Darovasertib in Kombination mit Crizotinib für Patienten mit metastasiertem Uveamelanom bekannt. - AIM at Melanoma Foundation](https://news.google.com/rss/articles/CBMirgJBVV95cUxQbzhLX0RidlJzQl9iQmZWaWRGd2ZzNm03MHl4UmNDLWs5Q2poUjlJTnJEZ2tnU2M2bTJpcVFoMmxBNmNPN0h3SFVwODhyWGNGemlGZ2Iwb1dQdkQ4dEhYc1RDWjFOQWRkNnB4VVN3ZFJKNUZBYXdOWUE3YTIyU0xISzljOHg4ZS1TSGZUVWNxUnFZX1ZBcG0tV2RESUVXWmJlYm92eG5BdkFBR0MycWZJVDZ6cmFWY1BXZk5BZTVmZ19xMWx2eXZmQm4zTnZFY2hVd2k4WDc0T1RZcGItak9PRHdmMzI1UDY0WUdqRVhSQnJDZm9Obm55alVlLVBlaXh5WDQzNEF4LXlFRVQ5YXQ1NFpFZWVEb0VNWmdLazNkdmgwWFVtd0ZBQ3g0VGhkUQ?oc=5)
 
