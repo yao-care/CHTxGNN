@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Alzheimer (alzheimer disease)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Alzheimer (alzheimer disease). 19 Beiträge, 3 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Alzheimer (alzheimer disease). 18 Beiträge, 3 verwandte Arzneimittel."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Alzheimer (alzheimer disease)?">
-<strong>Alzheimer (alzheimer disease)</strong> hat derzeit <strong>19 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
+<strong>Alzheimer (alzheimer disease)</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 3 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Alzheimer“ und 
 </ul>
 </div>
 
-## Verwandte Nachrichten (19)
+## Verwandte Nachrichten (18)
 
 ### [Alzheimer vor 65: Hörprobleme treten schon lange vor der Diagnose häufiger auf](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5)
 
@@ -175,14 +175,6 @@ Quelle: [STERN.de](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVHk2SFBr
 2026-12-09
 
 Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDNGVVZ0WUJndlhGaWlBcFdIcmdWV2hkM2xteVZqaTRheDRoZ1R0NjNyYzVQRHZJVzFwZFhTYlRSZFJLWnFOVjdYWHZWaEp0dU1IWXJNUlJFRXRLc2VpWWx4MUtuUDJ0QW15OWJ2Z0FMVXdoMG12SG5sMGl6UUtMOUdhNTljTmhRM3lvLXpyYWxYTHNpXzFjRkpyZU9fOGE0UWJNU2wxYw?oc=5)
-
----
-
-### [Alzheimer vor 65: Hörprobleme fallen schon Jahre vor der Diagnose auf](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5)
-
-2026-12-03
-
-Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5)
 
 ---
 

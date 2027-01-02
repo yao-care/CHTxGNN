@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Memantinum?">
-<strong>Memantinum</strong> hat derzeit <strong>30 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Memantinum</strong> hat derzeit <strong>29 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Memantinum mit den
 <p><a href="{{ '/drugs/memantinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (30)
+## Verwandte Nachrichten (29)
 
 ### [Schwere Migräne: Tamara Gülpen stellt Kinderwunsch zurück](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC05Qjc2WlZvYW1NaUptT3FUVGtINi1jdFZqNW81d0tOQ1d2SERsZThpRnltNUszMUxVc0ZFaHFTa2c4UGc4TXBUNlg1MlFuQTJhaU1iVkpTbjMwVDdVZGhWTDlXLUdFdmNEOC03WXRBUWtnSTZQNEVUNWlCQjZBN3NZTFhOQnEwMTNNZkhLVFlqRnlrWm9PeFRGUmV6Ym82eGNZczY2MGlydw?oc=5)
 
@@ -325,16 +325,6 @@ Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMipwFBV
 <span class="news-basis">Bezug: “Migräne” → vorhergesagte Indikation „migraine disorder“ (L5)</span>
 
 Quelle: [TAG24](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjR0UVlJWkQ5clNjZjg3WUZ2SFF4dzhrM1diN3ZPTW1ZenFncjlJZUo5LVZoMmhVVWRwUVdKOG1LMGU2QTB2SlBQSG12SzdqS3JfNk5FdmxlcVBLMS1tQWZkeE5nd2ZDWVBqM043UlJFTXFoTzFKUWU1YmpkMm1jZmhwbHBHTXVXOERvX0JnSnEtSUZaZV96RG8xQkE4S3RDZThSc2F1Zk9WOGVkeFRKOA?oc=5)
-
----
-
-### [Alzheimer vor 65: Hörprobleme fallen schon Jahre vor der Diagnose auf](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Alzheimer</span>
-
-<span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
-
-Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5)
 
 ---
 

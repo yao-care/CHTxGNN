@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Modafinilum?">
-<strong>Modafinilum</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Modafinilum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Modafinilum mit de
 <p><a href="{{ '/drugs/modafinilum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (14)
+## Verwandte Nachrichten (13)
 
 ### [Montelukast bei Kleinkindern mit Schlafstörungen verbunden](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5)
 
@@ -162,16 +162,6 @@ Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLX
 <span class="news-basis">Bezug: “Narkolepsie” → ursprüngliche Indikation</span>
 
 Quelle: [Lippische Landes-Zeitung](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHdSM2Y1TDZrMHJkdGwteHgtamRXVW5SeXExcDdMNkE0OTJfWnBwYXZFZXRvZmpNRUFReXF0bXVQbXk1U0lyajhSRHJFdEs3cG5lZ3dLOWZOcElrY2NGSDMzaGt6Wm5aNm11bVUyU1BCYm5lSUR3RVNHa19BVDI5MnZkOTZQcWw0QjFYYzNBVXBfSkJZVHlZSjBvZjI3R1VnaVZuY0JaRzZDLXhNX3NOMEY3NWZpa0RmT1FhcjNtb3B0NWc?oc=5)
-
----
-
-### [Michaela Filewa – „Insomnia“ - БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Bezug: “insomnia” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
-
-Quelle: [БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5)
 
 ---
 

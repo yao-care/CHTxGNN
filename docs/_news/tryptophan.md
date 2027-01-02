@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tryptophan?">
-<strong>Tryptophan</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Tryptophan</strong> hat derzeit <strong>16 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tryptophan mit den
 <p><a href="{{ '/drugs/tryptophan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (17)
+## Verwandte Nachrichten (16)
 
 ### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
 
@@ -199,16 +199,6 @@ Quelle: [openPR.de](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHlWUDJ
 <span class="news-basis">Bezug: “Restless-Legs-Syndrom” → vorhergesagte Indikation „restless legs syndrome“ (L5)</span>
 
 Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza3J6QTdEMFQ1UTZ5ZVZ2ODNWcFctYV9ZcFpmWUdlV0dJWElZaHo3YVZlTlJMRTlQdEJqWnNMTlpadlBaMXhVR3hrY3daWHZRdVUwdE9XaU9scG1CbGFRa0lad2VYRzB4VWNEUl9kVU9ud3ppN3QwUWFzR0wwVjRzMF9ERTVfNTdwZlZMajNINTduYWdYaGJEaUxwQzZZemNhTFVYT0R6Q3c?oc=5)
-
----
-
-### [Michaela Filewa – „Insomnia“ - БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Bezug: “insomnia” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
-
-Quelle: [БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5)
 
 ---
 

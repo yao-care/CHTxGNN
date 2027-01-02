@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Salbutamolum. 8 vorhergesagte Indikationen."
 permalink: /news/salbutamolum/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Salbutamolum
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Salbutamolum?">
-<strong>Salbutamolum</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Salbutamolum</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Salbutamolum mit d
 <p><a href="{{ '/drugs/salbutamolum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (23)
+## Verwandte Nachrichten (22)
 
 ### [Warnung vor dem Risiko einer Anaphylaxie durch ein Spezialgericht.](https://news.google.com/rss/articles/CBMid0FVX3lxTE5aYXMxU0phaXIxWS1xWkFMVzV3Tk91LVFtNC1rak9RYVpRdjUzaXliWG5tbFJITm93ZmNmNGR0cFBMSGlxNFMxTmpoVmM5SWptT3FFQTBRWXA5NnZfSGRsVnBFZ2hOZTVSVi1rZm5qVGJRa1VMMHF3?oc=5)
 
@@ -259,16 +259,6 @@ Quelle: [Hamburger Abendblatt](https://news.google.com/rss/articles/CBMizAFBVV95
 <span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
 
 Quelle: [Frankfurter Rundschau](https://news.google.com/rss/articles/CBMioAFBVV95cUxQajJqSldwUFBadzItTFNLQTM4Q19sWER6NnB0dXVtR1ZWdjJfRXhzNThGRGgxMGhseTZpZVd2THZZYXZaTGQ0MDlrRzVxZG54QWNrYlRabmNqZ016Z0pPTy1tTzJKcm1VWjUySndFbXF3a2FvRGxJZHJYbVd6anprMnpyTWdIMHAxUkExUXFCYkU1dVp4RTBPdjk3Tm5HTkNw?oc=5)
-
----
-
-### [Corona, Grippe oder Erkältung? So erkennt man die Unterschiede](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ09TbENhWEN1TTVJaEJzaTFBQnhsSHg0UldSVURaWlQ3aFZabUI3b0NmT3ZzMHhYNmxFVlBhZkMtbTVGQktTbXJBSDJVOFBRcHdOZjBzVmRSSjJidEtFYmJOcmFvVFRlek1BMXN0bEVaZVNiMFVIU2huMlNaNXlSV3dR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Erkältung</span>
-
-<span class="news-basis">Bezug: “Erkältung” → vorhergesagte Indikation „common cold“ (L5)</span>
-
-Quelle: [weekend.at](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ09TbENhWEN1TTVJaEJzaTFBQnhsSHg0UldSVURaWlQ3aFZabUI3b0NmT3ZzMHhYNmxFVlBhZkMtbTVGQktTbXJBSDJVOFBRcHdOZjBzVmRSSjJidEtFYmJOcmFvVFRlek1BMXN0bEVaZVNiMFVIU2huMlNaNXlSV3dR?oc=5)
 
 ---
 

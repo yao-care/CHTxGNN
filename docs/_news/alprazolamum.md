@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Alprazolamum?">
-<strong>Alprazolamum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Alprazolamum</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Alprazolamum mit d
 <p><a href="{{ '/drugs/alprazolamum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (13)
+## Verwandte Nachrichten (12)
 
 ### [Montelukast bei Kleinkindern mit Schlafstörungen verbunden](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5)
 
@@ -153,16 +153,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlhXbm
 <span class="news-basis">Bezug: “Schlafstörungen” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
 
 Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXVoVnZ4UUxFUWRVTjhydW9pRVJOaXJaMkp4RWJEYnR2aGFUbnFmSjhFMkVQbk1FOXltSjJ6WnQ2MnZtbHN5ZnpSQUtWd25qU3V4NE84YW1COVV0cDhOc09IZjZKWEladFhxcHpZUXc1aG1qcGU0YnllZ2t5bTFKSU1UMW0xc0ZxZTdhblA3c0VuQW8wUUo4UDl1U1JMdEdrQ3ZPT09hcTZwVVZTZnlnTkFKdms?oc=5)
-
----
-
-### [Michaela Filewa – „Insomnia“ - БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Bezug: “insomnia” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
-
-Quelle: [БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5)
 
 ---
 

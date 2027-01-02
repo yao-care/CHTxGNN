@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Acetazolamidum. 10 vorhergesagte Indikationen."
 permalink: /news/acetazolamidum/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Acetazolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Acetazolamidum?">
-<strong>Acetazolamidum</strong> hat derzeit <strong>12 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Acetazolamidum</strong> hat derzeit <strong>11 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Acetazolamidum mit
 <p><a href="{{ '/drugs/acetazolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (12)
+## Verwandte Nachrichten (11)
 
 ### [Bausch + Lomb erhält FDA-Freigabe für Glaukom-System ELIOS - Investing.com Deutsch](https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3djdm1oX2hVRnprSW9TU1RlaGNuTEM3anVkeFZwNEp6VVJZeEN6d0Y3WklLc3Q5bWZfWnJwSFI1VFQyOGRKNWFRckx3eV9VRDBaQmlFNnN6bDJ5QmNVNldHbndyZXhwWWxKOVhWRDFyaTJiOFZQVElMdGJfWXNIZnN6ZGpzVjNpMmViWVJwbEJUV3VJTXE4V0VyclU2ZWtJVnhxOTFkQm16Q0lWeEFjNg?oc=5)
 
@@ -151,16 +151,6 @@ Quelle: [esanum](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOThHVlNwVV
 <span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
 
 Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5)
-
----
-
-### [SpyGlass Pharma auf der Citi Jährlich Global Healthcare Conference 2026: Milliardenmarkt für Glaukom- und Katarakttherapie im Visier - Investing.com Deutsch](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVjNtcXJEU3RoUHdYaExCWHVCUUdkT0dSNTE3X2sxLS0xZ0didnVYalBUcDVQOEhOUlhOYUJlUG1ReFhSWFlwUjk5ZkwwWGZYRmM4TFp2RHZaYURWTTVnV3pJSk1YdVVzc3d4eUZaZnRQOGdXU0EtT0I3d0czWktEV0pBSTlPbWdEM3N6emFMdWdCNXROSUZSSDJTVzVfQUpfVVVGcUNxcEl4cUJZbGM0Rkd1RXluQTVrX1c0UEM3NTI0R0t3eXMxTlVTOEZiWWZOZlFja3pWcEVheEllTGR1Y21NQXBxaG1xdy11R1pMZ28xNzk5WjV4MmprOS05SnRQdnRaWFcySEdyTHM4bHZLcEJNQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Glaukom</span>
-
-<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVjNtcXJEU3RoUHdYaExCWHVCUUdkT0dSNTE3X2sxLS0xZ0didnVYalBUcDVQOEhOUlhOYUJlUG1ReFhSWFlwUjk5ZkwwWGZYRmM4TFp2RHZaYURWTTVnV3pJSk1YdVVzc3d4eUZaZnRQOGdXU0EtT0I3d0czWktEV0pBSTlPbWdEM3N6emFMdWdCNXROSUZSSDJTVzVfQUpfVVVGcUNxcEl4cUJZbGM0Rkd1RXluQTVrX1c0UEM3NTI0R0t3eXMxTlVTOEZiWWZOZlFja3pWcEVheEllTGR1Y21NQXBxaG1xdy11R1pMZ28xNzk5WjV4MmprOS05SnRQdnRaWFcySEdyTHM4bHZLcEJNQQ?oc=5)
 
 ---
 

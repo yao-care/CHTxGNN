@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu ECHINACEA?">
-<strong>ECHINACEA</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>ECHINACEA</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für ECHINACEA mit den 
 <p><a href="{{ '/drugs/echinacea/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (6)
 
 ### [Echinacea, Thymian, Salbei: Was gegen Husten und Halsweh hilft - Schweiz heute](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUWs5MzMtcEQ1anh6eFlka0l0c2dMOGt5NmYxNUhhMHlFTUE5M0paR1VZWlVzQjRTRUE0S3hQQVR0SFIzcV9MeDFDcXRoSzc5YUY1Zk1KUVNZUWx2S0xKOTYzbFNxaVh6LWVDNlBweS1KREc3Ylp1QkR0TkdpbThHbHhrMTN5OU9aSHpvalJIVjBaTXVjd2pOZEdTOA?oc=5)
 
@@ -94,16 +94,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2NHU2
 <span class="news-basis">Bezug: “Lepra” → vorhergesagte Indikation „leprosy“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHByeDVUUDN6MjhoVG5SQVhwbF9LX2xKZzhuZzBQX0Z1ZFB0VC1rNXhTZlBZMXRCUVhDaHVZYXhoNWhBRUg5bVRGLWt5QVVpbUlHRkhrOW5wclpmRV9uM2VteEprLWhLSzhlZmxWZHpieTgwaE5DT2NjWnUyWjhlWUkycWF6cFlha0RUZHpScE5aLTdTdnpnRjZaZDRvajdy?oc=5)
-
----
-
-### [Lepra ist nicht vollständig "verschwunden" und wird leicht mit Dermatitis verwechselt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Lepra</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Bezug: “Lepra” → vorhergesagte Indikation „leprosy“ (L5)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
 
 ---
 

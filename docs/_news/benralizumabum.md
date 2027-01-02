@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Benralizumabum. 5 vorhergesagte Indikationen."
 permalink: /news/benralizumabum/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Benralizumabum
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Benralizumabum?">
-<strong>Benralizumabum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
+<strong>Benralizumabum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 5 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Benralizumabum mit
 <p><a href="{{ '/drugs/benralizumabum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (5)
 
 ### [Schwerbehinderung bei Neurodermitis: Gericht erkennt mit Asthma GdB 50 an - Bürger & Geld](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenZnZ0FzaWhhZE44S1JWc2FBM2JhSXVLS09zWjBQQktOQi1FMm9PckNXVXBYZG5ObjByQ1lSZmxRazNPOVg4SVVWZXY5aTM2elJhZjRGVmJuRzVnLWNUUXUxLWxsd3hoYWxvSHk1ZnVJdXIxWEJjVDYteG9GeFNyMUVpbW5KVFMtRENxaGFPckFVWnZXcDdhcWc0WHYySWxxV2ROSDlEeV8tbWNmWFJXTEtOZEtHVmJfdWZlSnVZbW1Pc2s?oc=5)
 
@@ -86,16 +86,6 @@ Quelle: [Ärzte Zeitung](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcX
 <span class="news-basis">Bezug: “asthma” → ursprüngliche Indikation</span>
 
 Quelle: [Reporteri.net](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmZtZThDNVhXaENiWEFEb2V0RmphbGJIN1VucUhObWp2bzlVWll3b0x1UWpTUHRRdk42OVAyNHBadzRpOVp5NzB4MWxUaUgyNU9jWEpIMlB4c2N4MXlMdmQ2U1NaTkc3QVN3bjlVckdPRm9oUXdYYzN4ZHRac0Vtcmdn?oc=5)
-
----
-
-### [Lepra ist nicht vollständig "verschwunden" und wird leicht mit Dermatitis verwechselt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Lepra</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Bezug: “dermatitis” → vorhergesagte Indikation „dermatitis“ (L5)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
 
 ---
 

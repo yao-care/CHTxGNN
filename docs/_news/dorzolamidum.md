@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Dorzolamidum. 7 vorhergesagte Indikationen."
 permalink: /news/dorzolamidum/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Dorzolamidum
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Dorzolamidum?">
-<strong>Dorzolamidum</strong> hat derzeit <strong>22 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
+<strong>Dorzolamidum</strong> hat derzeit <strong>21 Nachrichtenbeiträge</strong> und 7 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Dorzolamidum mit d
 <p><a href="{{ '/drugs/dorzolamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (22)
+## Verwandte Nachrichten (21)
 
 ### [Nach zweiter Chemotherapie: Katy Karrenbauer zeigt fransigen Kurzhaarschnitt vor Haarausfall](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2Q5QlNyb05HcHhhYzJ0X0p3Y3BOUU5lTk1HQ2h3cEVUa052V1pGMmxRVUozV2NkdzdnNnFzTW1YeThsTHg2VjNVRjFWN2hIbWRuTmhHSlE0MVlCcjVzRXNpWW1FOUE4VFlWaFpGLTNQX2xyU2hNVlZDN0Q1Xy0yTTR0NE1MTEZ1N0FNTFVWeWh4anNmZWdWa0FvZGl6bHBSa1htd0Z6MmZZU0xJeUJmLU1tbUs0Tldk?oc=5)
 
@@ -248,16 +248,6 @@ Quelle: [GRAZIA Deutschland](https://news.google.com/rss/articles/CBMipgFBVV95cU
 <span class="news-basis">Bezug: “Alopezie” → vorhergesagte Indikation „alopecia“ (L5)</span>
 
 Quelle: [SciFiScene](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGs4Q3BUbjBoaXBRZzV3bHo5dlFicXVkYzZXQmFWQnR6a3o3UVptcC1UT3NjZFh5ZzFCRU1jN0xLb0FuNHNLSUYtRWs1Tk0wd3dSYWlBcTl1WFNGUmI2WjhKR3hQekc1NmlYamg5QkJLMk5DVFlKdTRDR19ZLU5faA?oc=5)
-
----
-
-### [SpyGlass Pharma auf der Citi Jährlich Global Healthcare Conference 2026: Milliardenmarkt für Glaukom- und Katarakttherapie im Visier - Investing.com Deutsch](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVjNtcXJEU3RoUHdYaExCWHVCUUdkT0dSNTE3X2sxLS0xZ0didnVYalBUcDVQOEhOUlhOYUJlUG1ReFhSWFlwUjk5ZkwwWGZYRmM4TFp2RHZaYURWTTVnV3pJSk1YdVVzc3d4eUZaZnRQOGdXU0EtT0I3d0czWktEV0pBSTlPbWdEM3N6emFMdWdCNXROSUZSSDJTVzVfQUpfVVVGcUNxcEl4cUJZbGM0Rkd1RXluQTVrX1c0UEM3NTI0R0t3eXMxTlVTOEZiWWZOZlFja3pWcEVheEllTGR1Y21NQXBxaG1xdy11R1pMZ28xNzk5WjV4MmprOS05SnRQdnRaWFcySEdyTHM4bHZLcEJNQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Glaukom</span>
-
-<span class="news-basis">Bezug: “Glaukom” → ursprüngliche Indikation</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVjNtcXJEU3RoUHdYaExCWHVCUUdkT0dSNTE3X2sxLS0xZ0didnVYalBUcDVQOEhOUlhOYUJlUG1ReFhSWFlwUjk5ZkwwWGZYRmM4TFp2RHZaYURWTTVnV3pJSk1YdVVzc3d4eUZaZnRQOGdXU0EtT0I3d0czWktEV0pBSTlPbWdEM3N6emFMdWdCNXROSUZSSDJTVzVfQUpfVVVGcUNxcEl4cUJZbGM0Rkd1RXluQTVrX1c0UEM3NTI0R0t3eXMxTlVTOEZiWWZOZlFja3pWcEVheEllTGR1Y21NQXBxaG1xdy11R1pMZ28xNzk5WjV4MmprOS05SnRQdnRaWFcySEdyTHM4bHZLcEJNQQ?oc=5)
 
 ---
 

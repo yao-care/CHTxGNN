@@ -3,7 +3,7 @@ layout: default
 title: "Nachrichten zu Lepra (leprosy)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Lepra (leprosy). 5 Beiträge, 10 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Lepra (leprosy). 4 Beiträge, 10 verwandte Arzneimittel."
 permalink: /news/leprosy/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Lepra (leprosy)?">
-<strong>Lepra (leprosy)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
+<strong>Lepra (leprosy)</strong> hat derzeit <strong>4 Nachrichtenbeiträge</strong> und 10 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Lepra“ und list
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (4)
 
 ### [Lincoln: Funde an einem mittelalterlichen Lepra-Spital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdlN1JtbUY1VUEycllVY09KdzFGS3A4bUtzVjgzR3pUSXQ5R1NMMlZUWWtSbFBxeU43OUpPOFVaWWZwQUJhQzEyRjlxT19QZEFsMWFvUElmR3dOdE9fLUNTOFpzbm9WcHJ6MlliV1Y3YktmRVY4Z2Q5Tlk1WVk4SHhHWTNQdlU0N3N3MEdURFNlVU9sa0VyUHUxWkoxOXFaU3d1b3U5MklpUnNzRktGaHFzY1dSdjNKMWc?oc=5)
 
@@ -69,14 +69,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2NHU2
 2026-12-04
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHByeDVUUDN6MjhoVG5SQVhwbF9LX2xKZzhuZzBQX0Z1ZFB0VC1rNXhTZlBZMXRCUVhDaHVZYXhoNWhBRUg5bVRGLWt5QVVpbUlHRkhrOW5wclpmRV9uM2VteEprLWhLSzhlZmxWZHpieTgwaE5DT2NjWnUyWjhlWUkycWF6cFlha0RUZHpScE5aLTdTdnpnRjZaZDRvajdy?oc=5)
-
----
-
-### [Lepra ist nicht vollständig "verschwunden" und wird leicht mit Dermatitis verwechselt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
-
-2026-12-03
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
 
 ---
 

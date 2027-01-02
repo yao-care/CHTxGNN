@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Rivastigminum?">
-<strong>Rivastigminum</strong> hat derzeit <strong>25 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
+<strong>Rivastigminum</strong> hat derzeit <strong>23 Nachrichtenbeiträge</strong> und 1 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Rivastigminum mit 
 <p><a href="{{ '/drugs/rivastigminum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (25)
+## Verwandte Nachrichten (23)
 
 ### [Alzheimer vor 65: Hörprobleme treten schon lange vor der Diagnose häufiger auf](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0loY3pWOC1DcUVMOXlYanRVVmF6cktTbjdwOEFtNE9TLVRQM25hMWU2T3A3aGlVQTQtYXhrdnkzSWp5Ny01QkJqcDlKWU9pVlNDMDJRMzlrQkxuT2JndjV3Q2o5dE1xVGljbjItazdXSUJScXBFY0ZKQlEyck93OFNhRHJHaTJHNUJzVGowWnRZOXdRaW55TEY1R0pvNWlDaXVFcXJ1VFk2cmV2dFBQdjduNkJRQQ?oc=5)
 
@@ -262,26 +262,6 @@ Quelle: [Pharmazeutische Zeitung](https://news.google.com/rss/articles/CBMipwFBV
 <span class="news-basis">Bezug: “Glaukom” → vorhergesagte Indikation „Glaukom (glaucoma)“ (L5)</span>
 
 Quelle: [Business Wire](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENmFFZjlzYzFVQXlTZHV3UUN1TnhKbks4VkllNmZjN2VvMkNrZnZEVF8tc1FYVm5YaEZyN09NVlMtcjc5amd6TmtVNnpQNW1tZVA4MTZaWmhIc19xUDVwcV9HS19OUHc?oc=5)
-
----
-
-### [SpyGlass Pharma auf der Citi Jährlich Global Healthcare Conference 2026: Milliardenmarkt für Glaukom- und Katarakttherapie im Visier - Investing.com Deutsch](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVjNtcXJEU3RoUHdYaExCWHVCUUdkT0dSNTE3X2sxLS0xZ0didnVYalBUcDVQOEhOUlhOYUJlUG1ReFhSWFlwUjk5ZkwwWGZYRmM4TFp2RHZaYURWTTVnV3pJSk1YdVVzc3d4eUZaZnRQOGdXU0EtT0I3d0czWktEV0pBSTlPbWdEM3N6emFMdWdCNXROSUZSSDJTVzVfQUpfVVVGcUNxcEl4cUJZbGM0Rkd1RXluQTVrX1c0UEM3NTI0R0t3eXMxTlVTOEZiWWZOZlFja3pWcEVheEllTGR1Y21NQXBxaG1xdy11R1pMZ28xNzk5WjV4MmprOS05SnRQdnRaWFcySEdyTHM4bHZLcEJNQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Glaukom</span>
-
-<span class="news-basis">Bezug: “Glaukom” → vorhergesagte Indikation „Glaukom (glaucoma)“ (L5)</span>
-
-Quelle: [Investing.com Deutsch](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVjNtcXJEU3RoUHdYaExCWHVCUUdkT0dSNTE3X2sxLS0xZ0didnVYalBUcDVQOEhOUlhOYUJlUG1ReFhSWFlwUjk5ZkwwWGZYRmM4TFp2RHZaYURWTTVnV3pJSk1YdVVzc3d4eUZaZnRQOGdXU0EtT0I3d0czWktEV0pBSTlPbWdEM3N6emFMdWdCNXROSUZSSDJTVzVfQUpfVVVGcUNxcEl4cUJZbGM0Rkd1RXluQTVrX1c0UEM3NTI0R0t3eXMxTlVTOEZiWWZOZlFja3pWcEVheEllTGR1Y21NQXBxaG1xdy11R1pMZ28xNzk5WjV4MmprOS05SnRQdnRaWFcySEdyTHM4bHZLcEJNQQ?oc=5)
-
----
-
-### [Alzheimer vor 65: Hörprobleme fallen schon Jahre vor der Diagnose auf](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Alzheimer</span>
-
-<span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
-
-Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5)
 
 ---
 
