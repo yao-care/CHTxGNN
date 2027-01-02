@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hepatitis B (hepatitis b virus infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hepatitis B (hepatitis b virus infection). 5 Beiträge, 9 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hepatitis B (hepatitis b virus infection). 6 Beiträge, 9 verwandte Arzneimittel."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Hepatitis B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis B (hepatitis b virus infection)?">
-<strong>Hepatitis B (hepatitis b virus infection)</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
+<strong>Hepatitis B (hepatitis b virus infection)</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 9 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hepatitis B“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (5)
+## Verwandte Nachrichten (6)
+
+### [Beugen Sie proaktiv den Gefahren von Leberzirrhose und Leberkrebs durch Hepatitis B vor.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzZLS1p3UjVkWVhFZ2dhcHh6SkhRX2dkcDhTZDlaRmZqVUw2ekkxeWM5STc0Y1Z3UVdlMFZsM2ZJVXNuRDMtdHJjV2dCQmdCVUptQjFXN01qODNRZ3cza09hSG1jVDFKcEVYblFQZW03cnZPcktSRWdlV2t4YnhoNWdmVXJJamUtZjl5SmxxQQ?oc=5)
+
+2027-01-01
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzZLS1p3UjVkWVhFZ2dhcHh6SkhRX2dkcDhTZDlaRmZqVUw2ekkxeWM5STc0Y1Z3UVdlMFZsM2ZJVXNuRDMtdHJjV2dCQmdCVUptQjFXN01qODNRZ3cza09hSG1jVDFKcEVYblFQZW03cnZPcktSRWdlV2t4YnhoNWdmVXJJamUtZjl5SmxxQQ?oc=5)
+
+---
 
 ### [Hepatitis B bekämpfen, bevor es zu spät ist.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
 

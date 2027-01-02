@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Pibrentasvir. 10 vorhergesagte Indikationen."
 permalink: /news/pibrentasvir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Pibrentasvir
@@ -43,6 +43,16 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Pibrentasvir mit d
 </div>
 
 ## Verwandte Nachrichten (19)
+
+### [Beugen Sie proaktiv den Gefahren von Leberzirrhose und Leberkrebs durch Hepatitis B vor.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzZLS1p3UjVkWVhFZ2dhcHh6SkhRX2dkcDhTZDlaRmZqVUw2ekkxeWM5STc0Y1Z3UVdlMFZsM2ZJVXNuRDMtdHJjV2dCQmdCVUptQjFXN01qODNRZ3cza09hSG1jVDFKcEVYblFQZW03cnZPcktSRWdlV2t4YnhoNWdmVXJJamUtZjl5SmxxQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Hepatitis B</span>
+
+<span class="news-basis">Bezug: “Hepatitis B” → vorhergesagte Indikation „Hepatitis-B-Virusinfektion (hepatitis B virus infection)“ (L5)</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzZLS1p3UjVkWVhFZ2dhcHh6SkhRX2dkcDhTZDlaRmZqVUw2ekkxeWM5STc0Y1Z3UVdlMFZsM2ZJVXNuRDMtdHJjV2dCQmdCVUptQjFXN01qODNRZ3cza09hSG1jVDFKcEVYblFQZW03cnZPcktSRWdlV2t4YnhoNWdmVXJJamUtZjl5SmxxQQ?oc=5)
+
+---
 
 ### [Hepatitis B bekämpfen, bevor es zu spät ist.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
 
@@ -221,16 +231,6 @@ Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYm
 <span class="news-basis">Bezug: “Hepatitis C” → ursprüngliche Indikation</span>
 
 Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQandBdWdpUm14cExyTDdRTjBFeEZOSDh5Zms0ekY4ZHhTYjdBWTZTdDA3dUJCVzZKWEtTLVJndjJOOWRZcXYwekNiMm5YSU1fcUJEekI5RG83WEpiakRhRUxqN3RoeFNZSWtMV0FlVnZLZ1Nfdi1jZ3pkNHNSMmk5ME5YaEhhRnA5bGlnNXBkV3AyLWVxc1VsZ1FuRmx6amhxOEpwLWJ0WlgxeWdSZUc0dmVpNHQxclljVUZ2SkdVNE4xOVIxUWgzOWFvTk1FVFc1OWJCOHlna2YzMmdrVFVRS0UyV3FJOGktR0pfbzVyOUFzNnd2NmY4WTJB?oc=5)
-
----
-
-### [Hepatitis C: Warum Therapiechancen ungenutzt bleiben](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWZVU2FDM09XdjJKdHVtZVU5cW92eXhsQXI4Um9IOS1MWFA5YVlMenNCLTU5WG5yRDdBaWl3U01pMms5ZVRHbmpJM3kyZWg2QVF3emJKUExmYVhxRks5b2lEemlEanBlamdDY3VpZzRESzhBeFkwQ3FwZEgwNkRiNjFpdTdCQndITzFNT0tqNlZjYVJwSG1pR1VodGF6dWVPeFE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Hepatitis C</span>
-
-<span class="news-basis">Bezug: “Hepatitis C” → ursprüngliche Indikation</span>
-
-Quelle: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWZVU2FDM09XdjJKdHVtZVU5cW92eXhsQXI4Um9IOS1MWFA5YVlMenNCLTU5WG5yRDdBaWl3U01pMms5ZVRHbmpJM3kyZWg2QVF3emJKUExmYVhxRks5b2lEemlEanBlamdDY3VpZzRESzhBeFkwQ3FwZEgwNkRiNjFpdTdCQndITzFNT0tqNlZjYVJwSG1pR1VodGF6dWVPeFE?oc=5)
 
 ---
 

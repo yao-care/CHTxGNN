@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Memantinum?">
-<strong>Memantinum</strong> hat derzeit <strong>31 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
+<strong>Memantinum</strong> hat derzeit <strong>30 Nachrichtenbeiträge</strong> und 4 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Memantinum mit den
 <p><a href="{{ '/drugs/memantinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (31)
+## Verwandte Nachrichten (30)
 
 ### [Schwere Migräne: Tamara Gülpen stellt Kinderwunsch zurück](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeC05Qjc2WlZvYW1NaUptT3FUVGtINi1jdFZqNW81d0tOQ1d2SERsZThpRnltNUszMUxVc0ZFaHFTa2c4UGc4TXBUNlg1MlFuQTJhaU1iVkpTbjMwVDdVZGhWTDlXLUdFdmNEOC03WXRBUWtnSTZQNEVUNWlCQjZBN3NZTFhOQnEwMTNNZkhLVFlqRnlrWm9PeFRGUmV6Ym82eGNZczY2MGlydw?oc=5)
 
@@ -335,16 +335,6 @@ Quelle: [TAG24](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjR0UVlJWkQ
 <span class="news-basis">Bezug: “Alzheimer” → ursprüngliche Indikation</span>
 
 Quelle: [aponet.de](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmNrS1V6RVItU2R3c21tM3BCLXE4YUp6Vk9KOHhXTUFxVk9rX2Z4ZjhtZW9rQ3hJRlE1Q0pudzlWcjZxRUZ5alZ3bDA1eXBpTk13Y3AydjdSdUllSXdWYzQ5NkF2amZVZXIwYmFqOXVsZDFUb196WHZpekVGNlg3anNFU09HLTlxMEtDWjBLQ2JnbkZnRFlpRFhJcDVKQ05YajVtODhmSW4?oc=5)
-
----
-
-### [Gesundheit: Landesfachstelle für Demenz soll 2027 in Regelbetrieb gehen](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXFuTUVyNHlucWpBMmVyWTkyQ24zNjlpdDM1aGNZSkNRcEVGN2NVQnNPNVplX3c3RzdyLV9lYUhndlNNalZxMkJZaEx4MjRoc2JZYnd4cHdIVnlFanlmNkNRZHVteExBR3ZEc2RGX1ZuVGZtQTR4N1c4TG1vc0pFQ1I2cG5Ham50a3Jxc0VmZTZuM3ZRUy10R1RiRHo1MkVxMGpma0lqM2cxMV9EUEphbkdRZ1JFN3hkQy04RUJTcEJxT3M2elQwa05YUnJSOXM3NGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Demenz</span>
-
-<span class="news-basis">Bezug: “Demenz” → ursprüngliche Indikation</span>
-
-Quelle: [STERN.de](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXFuTUVyNHlucWpBMmVyWTkyQ24zNjlpdDM1aGNZSkNRcEVGN2NVQnNPNVplX3c3RzdyLV9lYUhndlNNalZxMkJZaEx4MjRoc2JZYnd4cHdIVnlFanlmNkNRZHVteExBR3ZEc2RGX1ZuVGZtQTR4N1c4TG1vc0pFQ1I2cG5Ham50a3Jxc0VmZTZuM3ZRUy10R1RiRHo1MkVxMGpma0lqM2cxMV9EUEphbkdRZ1JFN3hkQy04RUJTcEJxT3M2elQwa05YUnJSOXM3NGc?oc=5)
 
 ---
 

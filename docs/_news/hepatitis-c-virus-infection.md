@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Hepatitis C (hepatitis c virus infection)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Hepatitis C (hepatitis c virus infection). 9 Beiträge, 7 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Hepatitis C (hepatitis c virus infection). 8 Beiträge, 7 verwandte Arzneimittel."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Hepatitis C (hepatitis c virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Hepatitis C (hepatitis c virus infection)?">
-<strong>Hepatitis C (hepatitis c virus infection)</strong> hat derzeit <strong>9 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
+<strong>Hepatitis C (hepatitis c virus infection)</strong> hat derzeit <strong>8 Nachrichtenbeiträge</strong> und 7 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Hepatitis C“ un
 </ul>
 </div>
 
-## Verwandte Nachrichten (9)
+## Verwandte Nachrichten (8)
 
 ### [Hepatitis C: Erstattungsbetrag für Harvoni vereinbart - Deutsches Ärzteblatt](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWl9Ta055S2M3VFhsRURyS1MwNEZlRUgzQVlIXzBOQWRndGF0RHdvNTc2ejk2OWNYOHh5UHpUalVhbmlIa0lfU1BGYkNqUVRjNDFoam8zNDQ5c3MyQms5Z0pVUWlSWElPNkNvaHBLUFNXT0FuSGVCODhBUGZIZFlYeG1wcEphT3lubzdta3BOSzRIRW53ZFdvMllxdEZLQW1SVDJfa1kyeUE5SGVmWVB6aGZhNzdUUzhucGNOY0V4eTRLQQ?oc=5)
 
@@ -106,14 +106,6 @@ Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYm
 2026-12-05
 
 Quelle: [AktienCheck.de](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQandBdWdpUm14cExyTDdRTjBFeEZOSDh5Zms0ekY4ZHhTYjdBWTZTdDA3dUJCVzZKWEtTLVJndjJOOWRZcXYwekNiMm5YSU1fcUJEekI5RG83WEpiakRhRUxqN3RoeFNZSWtMV0FlVnZLZ1Nfdi1jZ3pkNHNSMmk5ME5YaEhhRnA5bGlnNXBkV3AyLWVxc1VsZ1FuRmx6amhxOEpwLWJ0WlgxeWdSZUc0dmVpNHQxclljVUZ2SkdVNE4xOVIxUWgzOWFvTk1FVFc1OWJCOHlna2YzMmdrVFVRS0UyV3FJOGktR0pfbzVyOUFzNnd2NmY4WTJB?oc=5)
-
----
-
-### [Hepatitis C: Warum Therapiechancen ungenutzt bleiben](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWZVU2FDM09XdjJKdHVtZVU5cW92eXhsQXI4Um9IOS1MWFA5YVlMenNCLTU5WG5yRDdBaWl3U01pMms5ZVRHbmpJM3kyZWg2QVF3emJKUExmYVhxRks5b2lEemlEanBlamdDY3VpZzRESzhBeFkwQ3FwZEgwNkRiNjFpdTdCQndITzFNT0tqNlZjYVJwSG1pR1VodGF6dWVPeFE?oc=5)
-
-2026-12-03
-
-Quelle: [AerzteZeitung.de](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWZVU2FDM09XdjJKdHVtZVU5cW92eXhsQXI4Um9IOS1MWFA5YVlMenNCLTU5WG5yRDdBaWl3U01pMms5ZVRHbmpJM3kyZWg2QVF3emJKUExmYVhxRks5b2lEemlEanBlamdDY3VpZzRESzhBeFkwQ3FwZEgwNkRiNjFpdTdCQndITzFNT0tqNlZjYVJwSG1pR1VodGF6dWVPeFE?oc=5)
 
 ---
 

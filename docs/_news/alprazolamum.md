@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Alprazolamum. 2 vorhergesagte Indikationen."
 permalink: /news/alprazolamum/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Alprazolamum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Alprazolamum?">
-<strong>Alprazolamum</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
+<strong>Alprazolamum</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 2 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Alprazolamum mit d
 <p><a href="{{ '/drugs/alprazolamum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (14)
+## Verwandte Nachrichten (13)
 
 ### [Montelukast bei Kleinkindern mit Schlafstörungen verbunden](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5)
 
@@ -163,16 +163,6 @@ Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLX
 <span class="news-basis">Bezug: “insomnia” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
 
 Quelle: [БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5)
-
----
-
-### [Schlaflose Maus: „Tikus Insomnia“ von Naga Kirana](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ21sT3JuYmZXQnBkS0xNYkdFT2NSb19CSTZ1QkZUZnAyU2t2ZVZiSGtTZktvRC0tQnpOdUF3dDYtZU1ZRlF1M0ZnOWdrTXpXTURsdXFLWmZCYWloSWxibGtvaXIwcUpYeXg4dUZlWExXQllEZExKNTlBaVVQV2xVeS1B?oc=5)
-
-2026-12-03 <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Bezug: “insomnia” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
-
-Quelle: [ByteFM](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ21sT3JuYmZXQnBkS0xNYkdFT2NSb19CSTZ1QkZUZnAyU2t2ZVZiSGtTZktvRC0tQnpOdUF3dDYtZU1ZRlF1M0ZnOWdrTXpXTURsdXFLWmZCYWloSWxibGtvaXIwcUpYeXg4dUZlWExXQllEZExKNTlBaVVQV2xVeS1B?oc=5)
 
 ---
 

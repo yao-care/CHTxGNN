@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tryptophan?">
-<strong>Tryptophan</strong> hat derzeit <strong>18 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
+<strong>Tryptophan</strong> hat derzeit <strong>17 Nachrichtenbeiträge</strong> und 8 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tryptophan mit den
 <p><a href="{{ '/drugs/tryptophan/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (18)
+## Verwandte Nachrichten (17)
 
 ### [Restless-Legs-Syndrom: Betroffene fühlen sich erschöpft, aber ihre Beine wollen trotzdem "laufen", selbst wenn sie Ruhe bräuchten.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3hYM3B5Q1NTTks5NGpQd0FkM2x5ZFpHcV9ISEVHZVZncllPdnhCWDE2X2JDcUVwY1ExWXVmWVZaZUhuenF5UFAwcFFmTTAyR1VpMmdGNU1BM1lXVlg5bWxRdlZIeXAyMVJ6bUNQcXZtMmNuWkctQXBwR1RTcGNRVmV3SnRfMVd0bzEwcUpIWlFTaDFkTExCbU5NeWxQREg4MUZSZTZianNTV1hpSzBYOGRLdw?oc=5)
 
@@ -209,16 +209,6 @@ Quelle: [n-tv.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZiNURza
 <span class="news-basis">Bezug: “insomnia” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
 
 Quelle: [БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5)
-
----
-
-### [Schlaflose Maus: „Tikus Insomnia“ von Naga Kirana](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ21sT3JuYmZXQnBkS0xNYkdFT2NSb19CSTZ1QkZUZnAyU2t2ZVZiSGtTZktvRC0tQnpOdUF3dDYtZU1ZRlF1M0ZnOWdrTXpXTURsdXFLWmZCYWloSWxibGtvaXIwcUpYeXg4dUZlWExXQllEZExKNTlBaVVQV2xVeS1B?oc=5)
-
-2026-12-03 <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Bezug: “insomnia” → vorhergesagte Indikation „Schlaflosigkeit (insomnia (disease))“ (L5)</span>
-
-Quelle: [ByteFM](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ21sT3JuYmZXQnBkS0xNYkdFT2NSb19CSTZ1QkZUZnAyU2t2ZVZiSGtTZktvRC0tQnpOdUF3dDYtZU1ZRlF1M0ZnOWdrTXpXTURsdXFLWmZCYWloSWxibGtvaXIwcUpYeXg4dUZlWExXQllEZExKNTlBaVVQV2xVeS1B?oc=5)
 
 ---
 

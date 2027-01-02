@@ -3,9 +3,9 @@ layout: default
 title: "Nachrichten zu Schlafstörungen (insomnia)"
 parent: Gesundheitsnachrichten
 nav_exclude: true
-description: "Gesundheitsnachrichten zu Schlafstörungen (insomnia). 14 Beiträge, 12 verwandte Arzneimittel."
+description: "Gesundheitsnachrichten zu Schlafstörungen (insomnia). 13 Beiträge, 12 verwandte Arzneimittel."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Schlafstörungen (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Schlafstörungen (insomnia)?">
-<strong>Schlafstörungen (insomnia)</strong> hat derzeit <strong>14 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
+<strong>Schlafstörungen (insomnia)</strong> hat derzeit <strong>13 Nachrichtenbeiträge</strong> und 12 verwandte Arzneimittel.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Diese Seite bündelt die neuesten Gesundheitsnachrichten zu „Schlafstörungen�
 </ul>
 </div>
 
-## Verwandte Nachrichten (14)
+## Verwandte Nachrichten (13)
 
 ### [Montelukast bei Kleinkindern mit Schlafstörungen verbunden](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2NmSU9wcnZ3eTVmVUhKamY4dGR6THdsR0poY0tXeUotQUZGYTJhTHNiWTFsNmZ2SS1Gc1p4MlVGTDhWOWdtUFdpUkIyY1pJVzkxYVZlQjJXdlpEUXNaVHJKSTB4MXlvTUxwSGJTZEhwNmFTQXRyWTJoMENaa0Zjbm5vUURWZkE?oc=5)
 
@@ -143,14 +143,6 @@ Quelle: [Apotheke Adhoc](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLX
 2026-12-03
 
 Quelle: [БНР Новини](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YZFBzYmZ5enplbUllYklwUHREcnVfVlRRdzFFSzJDbnZlZ2lwaWttSEdHSlRScXVEalpyZEpUUzFTMGdfdVRhcnRtLUhrejRyWUZPUWx4TGNXYUhNMEc3ZjNZZ1dxazNSQWc?oc=5)
-
----
-
-### [Schlaflose Maus: „Tikus Insomnia“ von Naga Kirana](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ21sT3JuYmZXQnBkS0xNYkdFT2NSb19CSTZ1QkZUZnAyU2t2ZVZiSGtTZktvRC0tQnpOdUF3dDYtZU1ZRlF1M0ZnOWdrTXpXTURsdXFLWmZCYWloSWxibGtvaXIwcUpYeXg4dUZlWExXQllEZExKNTlBaVVQV2xVeS1B?oc=5)
-
-2026-12-03
-
-Quelle: [ByteFM](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ21sT3JuYmZXQnBkS0xNYkdFT2NSb19CSTZ1QkZUZnAyU2t2ZVZiSGtTZktvRC0tQnpOdUF3dDYtZU1ZRlF1M0ZnOWdrTXpXTURsdXFLWmZCYWloSWxibGtvaXIwcUpYeXg4dUZlWExXQllEZExKNTlBaVVQV2xVeS1B?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Tenofovirum. 3 vorhergesagte Indikationen."
 permalink: /news/tenofovirum/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Tenofovirum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Tenofovirum?">
-<strong>Tenofovirum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
+<strong>Tenofovirum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 3 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Tenofovirum mit de
 <p><a href="{{ '/drugs/tenofovirum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (7)
+
+### [Beugen Sie proaktiv den Gefahren von Leberzirrhose und Leberkrebs durch Hepatitis B vor.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzZLS1p3UjVkWVhFZ2dhcHh6SkhRX2dkcDhTZDlaRmZqVUw2ekkxeWM5STc0Y1Z3UVdlMFZsM2ZJVXNuRDMtdHJjV2dCQmdCVUptQjFXN01qODNRZ3cza09hSG1jVDFKcEVYblFQZW03cnZPcktSRWdlV2t4YnhoNWdmVXJJamUtZjl5SmxxQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Hepatitis B</span>
+
+<span class="news-basis">Bezug: “Hepatitis B” → ursprüngliche Indikation</span>
+
+Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzZLS1p3UjVkWVhFZ2dhcHh6SkhRX2dkcDhTZDlaRmZqVUw2ekkxeWM5STc0Y1Z3UVdlMFZsM2ZJVXNuRDMtdHJjV2dCQmdCVUptQjFXN01qODNRZ3cza09hSG1jVDFKcEVYblFQZW03cnZPcktSRWdlV2t4YnhoNWdmVXJJamUtZjl5SmxxQQ?oc=5)
+
+---
 
 ### [Hepatitis B bekämpfen, bevor es zu spät ist.](https://news.google.com/rss/articles/CBMic0FVX3lxTFBnalhuOHRjYjA4YTFSUTlaYnZKc1dCdWhscDJiN2c0TlRCempmaFFsUVdzWnJrRlg2SVJrX2M3RFp6djNBY0MwWjl5UGVSaE9kVDF3ZW5wTUVnazNrU1ZPMF8zcGRRdlhZenNiRFktaERVTnc?oc=5)
 

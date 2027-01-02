@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Bicalutamidum. 10 vorhergesagte Indikationen."
 permalink: /news/bicalutamidum/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Bicalutamidum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Bicalutamidum?">
-<strong>Bicalutamidum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Bicalutamidum</strong> hat derzeit <strong>5 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Bicalutamidum mit 
 <p><a href="{{ '/drugs/bicalutamidum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (6)
+## Verwandte Nachrichten (5)
 
 ### [Lincoln: Funde an einem mittelalterlichen Lepra-Spital](https://news.google.com/rss/articles/CBMiugFBVV95cUxNeDdlN1JtbUY1VUEycllVY09KdzFGS3A4bUtzVjgzR3pUSXQ5R1NMMlZUWWtSbFBxeU43OUpPOFVaWWZwQUJhQzEyRjlxT19QZEFsMWFvUElmR3dOdE9fLUNTOFpzbm9WcHJ6MlliV1Y3YktmRVY4Z2Q5Tlk1WVk4SHhHWTNQdlU0N3N3MEdURFNlVU9sa0VyUHUxWkoxOXFaU3d1b3U5MklpUnNzRktGaHFzY1dSdjNKMWc?oc=5)
 
@@ -91,16 +91,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHByeD
 <span class="news-basis">Bezug: “Lepra” → vorhergesagte Indikation „leprosy“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
-
----
-
-### [Die Lepra wurde zwei Jahre nach dem Auftreten roter Flecken auf der Haut diagnostiziert.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjZrTkpxSEJGVDNNNGNROENzYWdOeUFqMXZ4Um1PcnZIWGE5NkRxSWtwT0g1RV93TW53Q3U4REU1czk5QXFJZUY3LVdLcDhuYkpBSkdrLWs3YlNVNmlPVU9oampfZUxhTWNzdWo5c0s5bGNkOEI3c1kyY1FNX3lVbDJzbkFVdmVHOEtsQw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Lepra</span>
-
-<span class="news-basis">Bezug: “Lepra” → vorhergesagte Indikation „leprosy“ (L5)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjZrTkpxSEJGVDNNNGNROENzYWdOeUFqMXZ4Um1PcnZIWGE5NkRxSWtwT0g1RV93TW53Q3U4REU1czk5QXFJZUY3LVdLcDhuYkpBSkdrLWs3YlNVNmlPVU9oampfZUxhTWNzdWo5c0s5bGNkOEI3c1kyY1FNX3lVbDJzbkFVdmVHOEtsQw?oc=5)
 
 ---
 

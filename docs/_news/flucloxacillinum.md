@@ -5,7 +5,7 @@ parent: Gesundheitsnachrichten
 nav_exclude: true
 description: "Gesundheitsnachrichten zu Flucloxacillinum. 10 vorhergesagte Indikationen."
 permalink: /news/flucloxacillinum/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nachrichten zu Flucloxacillinum
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Welche Nachrichten gibt es zu Flucloxacillinum?">
-<strong>Flucloxacillinum</strong> hat derzeit <strong>7 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
+<strong>Flucloxacillinum</strong> hat derzeit <strong>6 Nachrichtenbeiträge</strong> und 10 vorhergesagte Indikationen.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Diese Seite verbindet die KI-vorhergesagten Indikationen für Flucloxacillinum m
 <p><a href="{{ '/drugs/flucloxacillinum/' | relative_url }}">Vollständigen Arzneimittelbericht ansehen →</a></p>
 </div>
 
-## Verwandte Nachrichten (7)
+## Verwandte Nachrichten (6)
 
 ### [Der Arzt hielt die Erkrankung irrtümlicherweise für eine gewöhnliche Bindehautentzündung und warnte vor dem Risiko eines Hornhautgeschwürs.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeW41MEk5UDdLdmlYUkhja29yellneEhId1Z0YUx3YW0wUmJmUjJUUEpVUjlsUE9WYnN4a0ZTeHp0S1VEaWFZWUlmbkY3dTRQN1ZGeE12bVFGQVBlbE1ZSkI3bWNyeVhUZ3BRZ3ZLSGNPSUQ1NEFBTEpVQXByTDJkaV9YaWpPeHFQbmFvU2hreFlrNC15RktHUw?oc=5)
 
@@ -101,16 +101,6 @@ Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHByeD
 <span class="news-basis">Bezug: “Lepra” → vorhergesagte Indikation „leprosy“ (L5)</span>
 
 Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajZQTDZhakdsMng0VHJYd2MybHRFTERLcEpYWklUTHh2TlZpWmpNTzdndTNobllzUTdPcV84TzJ6T0FIdjRqTlBXMVZQMlFZdGIwWVVURHdEb3BiUzRVSHMyMkcybGFldTVyOWZxcjJucVZmM1JUYjdJMm5NQTY3SkNKSEhiSFk?oc=5)
-
----
-
-### [Die Lepra wurde zwei Jahre nach dem Auftreten roter Flecken auf der Haut diagnostiziert.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjZrTkpxSEJGVDNNNGNROENzYWdOeUFqMXZ4Um1PcnZIWGE5NkRxSWtwT0g1RV93TW53Q3U4REU1czk5QXFJZUY3LVdLcDhuYkpBSkdrLWs3YlNVNmlPVU9oampfZUxhTWNzdWo5c0s5bGNkOEI3c1kyY1FNX3lVbDJzbkFVdmVHOEtsQw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Lepra</span>
-
-<span class="news-basis">Bezug: “Lepra” → vorhergesagte Indikation „leprosy“ (L5)</span>
-
-Quelle: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjZrTkpxSEJGVDNNNGNROENzYWdOeUFqMXZ4Um1PcnZIWGE5NkRxSWtwT0g1RV93TW53Q3U4REU1czk5QXFJZUY3LVdLcDhuYkpBSkdrLWs3YlNVNmlPVU9oampfZUxhTWNzdWo5c0s5bGNkOEI3c1kyY1FNX3lVbDJzbkFVdmVHOEtsQw?oc=5)
 
 ---
 

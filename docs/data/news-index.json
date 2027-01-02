@@ -1,7 +1,177 @@
 {
-  "generated": "2027-01-02T00:12:31.963802+00:00",
-  "count": 578,
+  "generated": "2027-01-02T07:03:20.363591+00:00",
+  "count": 574,
   "news": [
+    {
+      "id": "2ff3ef16c931",
+      "title": "Beugen Sie proaktiv den Gefahren von Leberzirrhose und Leberkrebs durch Hepatitis B vor.",
+      "published": "2027-01-01T04:44:37+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzZLS1p3UjVkWVhFZ2dhcHh6SkhRX2dkcDhTZDlaRmZqVUw2ekkxeWM5STc0Y1Z3UVdlMFZsM2ZJVXNuRDMtdHJjV2dCQmdCVUptQjFXN01qODNRZ3cza09hSG1jVDFKcEVYblFQZW03cnZPcktSRWdlV2t4YnhoNWdmVXJJamUtZjl5SmxxQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "Hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvirum",
+              "name": "Sofosbuvirum",
+              "url": "/drugs/sofosbuvirum/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "76f65e998dd6",
+      "title": "Acne Studios zelebriert das Jahr der Ziege auf schwedische Art",
+      "published": "2026-12-31T04:21:51+00:00",
+      "sources": [
+        {
+          "name": "Hypebeast",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1dQaHdpVGUyMnpSYXdEbWVFWlpDWnVBbTByN3hNd1ZHUVlZSDFvbmVvMi1EbDYwZ3RNS1VIU3hyMlQ0M19MbVZxbkwtX1J3RGtYamNfOHZvSFhHUUQ2d3dmbXUzNFdUdnBvVWE3X1JpTWxBSm9qNEFwVEFzRnY0c3E0eFRoOUJ2cDAxVFNrSEgycmZ0RUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "acne",
+          "related_drugs": [
+            {
+              "slug": "acitretinum",
+              "name": "Acitretinum",
+              "url": "/drugs/acitretinum/"
+            },
+            {
+              "slug": "clotrimazolum",
+              "name": "Clotrimazolum",
+              "url": "/drugs/clotrimazolum/"
+            },
+            {
+              "slug": "ketoconazolum",
+              "name": "Ketoconazolum",
+              "url": "/drugs/ketoconazolum/"
+            },
+            {
+              "slug": "levonorgestrelum",
+              "name": "Levonorgestrelum",
+              "url": "/drugs/levonorgestrelum/"
+            },
+            {
+              "slug": "mebendazolum",
+              "name": "Mebendazolum",
+              "url": "/drugs/mebendazolum/"
+            },
+            {
+              "slug": "methioninum",
+              "name": "Methioninum",
+              "url": "/drugs/methioninum/"
+            },
+            {
+              "slug": "risdiplamum",
+              "name": "Risdiplamum",
+              "url": "/drugs/risdiplamum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb76babd75a",
+      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHS",
+          "related_drugs": [
+            {
+              "slug": "baclofenum",
+              "name": "Baclofenum",
+              "url": "/drugs/baclofenum/"
+            },
+            {
+              "slug": "clozapinum",
+              "name": "Clozapinum",
+              "url": "/drugs/clozapinum/"
+            },
+            {
+              "slug": "diazepamum",
+              "name": "Diazepamum",
+              "url": "/drugs/diazepamum/"
+            },
+            {
+              "slug": "droperidolum",
+              "name": "Droperidolum",
+              "url": "/drugs/droperidolum/"
+            },
+            {
+              "slug": "nortriptylinum",
+              "name": "Nortriptylinum",
+              "url": "/drugs/nortriptylinum/"
+            },
+            {
+              "slug": "pitolisantum",
+              "name": "Pitolisantum",
+              "url": "/drugs/pitolisantum/"
+            },
+            {
+              "slug": "pramipexolum",
+              "name": "Pramipexolum",
+              "url": "/drugs/pramipexolum/"
+            },
+            {
+              "slug": "ropinirolum",
+              "name": "Ropinirolum",
+              "url": "/drugs/ropinirolum/"
+            },
+            {
+              "slug": "rotigotinum",
+              "name": "Rotigotinum",
+              "url": "/drugs/rotigotinum/"
+            },
+            {
+              "slug": "solriamfetolum",
+              "name": "Solriamfetolum",
+              "url": "/drugs/solriamfetolum/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a0699a8897d9",
       "title": "Moderna-Aktie: Melanom-Studiendaten machen Biotech-Titel zum Jahres-Überflieger im NASDAQ 100",
@@ -1437,76 +1607,6 @@
               "slug": "vandetanibum",
               "name": "Vandetanibum",
               "url": "/drugs/vandetanibum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fb76babd75a",
-      "title": "ADHS: Verschreibung von ADHS-Medikamenten seit 2020 mehr als verdoppelt - DIE ZEIT",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1FDYmNKWFhvZjlXLWctRWJZQzFJTmVBeThFOE5KLU9pdVllTmw3bWh6ZjljVlU0NTRrSkJzZU04NTduMW5Id2VhOEJNVVBUcGF0T3R3aDY0bElGZk9OR0gwREdxVHlkMkQtekpCZjd4aHhJakluclNObTRHclA3dWw1c3FzT1J0ZGNxMWVBbE93N3VCWUNmcXV4LTI1M0w5ZUNXZ01rMVhtQ2pCd1pYVGV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHS",
-          "related_drugs": [
-            {
-              "slug": "baclofenum",
-              "name": "Baclofenum",
-              "url": "/drugs/baclofenum/"
-            },
-            {
-              "slug": "clozapinum",
-              "name": "Clozapinum",
-              "url": "/drugs/clozapinum/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "droperidolum",
-              "name": "Droperidolum",
-              "url": "/drugs/droperidolum/"
-            },
-            {
-              "slug": "nortriptylinum",
-              "name": "Nortriptylinum",
-              "url": "/drugs/nortriptylinum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pramipexolum",
-              "name": "Pramipexolum",
-              "url": "/drugs/pramipexolum/"
-            },
-            {
-              "slug": "ropinirolum",
-              "name": "Ropinirolum",
-              "url": "/drugs/ropinirolum/"
-            },
-            {
-              "slug": "rotigotinum",
-              "name": "Rotigotinum",
-              "url": "/drugs/rotigotinum/"
-            },
-            {
-              "slug": "solriamfetolum",
-              "name": "Solriamfetolum",
-              "url": "/drugs/solriamfetolum/"
             }
           ]
         }
@@ -3465,61 +3565,6 @@
               "slug": "pyrazinamidum",
               "name": "Pyrazinamidum",
               "url": "/drugs/pyrazinamidum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "76f65e998dd6",
-      "title": "Acne Studios zelebriert das Jahr der Ziege auf schwedische Art",
-      "published": "2026-12-31T04:12:22+00:00",
-      "sources": [
-        {
-          "name": "Hypebeast",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1dQaHdpVGUyMnpSYXdEbWVFWlpDWnVBbTByN3hNd1ZHUVlZSDFvbmVvMi1EbDYwZ3RNS1VIU3hyMlQ0M19MbVZxbkwtX1J3RGtYamNfOHZvSFhHUUQ2d3dmbXUzNFdUdnBvVWE3X1JpTWxBSm9qNEFwVEFzRnY0c3E0eFRoOUJ2cDAxVFNrSEgycmZ0RUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "acne",
-          "related_drugs": [
-            {
-              "slug": "acitretinum",
-              "name": "Acitretinum",
-              "url": "/drugs/acitretinum/"
-            },
-            {
-              "slug": "clotrimazolum",
-              "name": "Clotrimazolum",
-              "url": "/drugs/clotrimazolum/"
-            },
-            {
-              "slug": "ketoconazolum",
-              "name": "Ketoconazolum",
-              "url": "/drugs/ketoconazolum/"
-            },
-            {
-              "slug": "levonorgestrelum",
-              "name": "Levonorgestrelum",
-              "url": "/drugs/levonorgestrelum/"
-            },
-            {
-              "slug": "mebendazolum",
-              "name": "Mebendazolum",
-              "url": "/drugs/mebendazolum/"
-            },
-            {
-              "slug": "methioninum",
-              "name": "Methioninum",
-              "url": "/drugs/methioninum/"
-            },
-            {
-              "slug": "risdiplamum",
-              "name": "Risdiplamum",
-              "url": "/drugs/risdiplamum/"
             }
           ]
         }
@@ -28141,25 +28186,6 @@
       ]
     },
     {
-      "id": "38eac381422f",
-      "title": "Gesundheit: Landesfachstelle für Demenz soll 2027 in Regelbetrieb gehen",
-      "published": "2026-12-03T03:00:08+00:00",
-      "sources": [
-        {
-          "name": "STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXFuTUVyNHlucWpBMmVyWTkyQ24zNjlpdDM1aGNZSkNRcEVGN2NVQnNPNVplX3c3RzdyLV9lYUhndlNNalZxMkJZaEx4MjRoc2JZYnd4cHdIVnlFanlmNkNRZHVteExBR3ZEc2RGX1ZuVGZtQTR4N1c4TG1vc0pFQ1I2cG5Ham50a3Jxc0VmZTZuM3ZRUy10R1RiRHo1MkVxMGpma0lqM2cxMV9EUEphbkdRZ1JFN3hkQy04RUJTcEJxT3M2elQwa05YUnJSOXM3NGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Demenz",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "be836c379248",
       "title": "Fließschnupfen bei Erkältung oder Allergie bekämpfen: Tipps für eine freie Nase",
       "published": "2026-12-08T06:18:00+00:00",
@@ -28244,81 +28270,6 @@
               "slug": "salbutamolum",
               "name": "Salbutamolum",
               "url": "/drugs/salbutamolum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6e9c59e0b09c",
-      "title": "Schlaflose Maus: „Tikus Insomnia“ von Naga Kirana",
-      "published": "2026-12-03T06:06:44+00:00",
-      "sources": [
-        {
-          "name": "ByteFM",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ21sT3JuYmZXQnBkS0xNYkdFT2NSb19CSTZ1QkZUZnAyU2t2ZVZiSGtTZktvRC0tQnpOdUF3dDYtZU1ZRlF1M0ZnOWdrTXpXTURsdXFLWmZCYWloSWxibGtvaXIwcUpYeXg4dUZlWExXQllEZExKNTlBaVVQV2xVeS1B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "insomnia",
-          "related_drugs": [
-            {
-              "slug": "alprazolamum",
-              "name": "Alprazolamum",
-              "url": "/drugs/alprazolamum/"
-            },
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "clothiapine",
-              "name": "Clothiapine",
-              "url": "/drugs/clothiapine/"
-            },
-            {
-              "slug": "diazepamum",
-              "name": "Diazepamum",
-              "url": "/drugs/diazepamum/"
-            },
-            {
-              "slug": "lormetazepamum",
-              "name": "Lormetazepamum",
-              "url": "/drugs/lormetazepamum/"
-            },
-            {
-              "slug": "midazolamum",
-              "name": "Midazolamum",
-              "url": "/drugs/midazolamum/"
-            },
-            {
-              "slug": "modafinilum",
-              "name": "Modafinilum",
-              "url": "/drugs/modafinilum/"
-            },
-            {
-              "slug": "oxazepamum",
-              "name": "Oxazepamum",
-              "url": "/drugs/oxazepamum/"
-            },
-            {
-              "slug": "pitolisantum",
-              "name": "Pitolisantum",
-              "url": "/drugs/pitolisantum/"
-            },
-            {
-              "slug": "pridinolum",
-              "name": "Pridinolum",
-              "url": "/drugs/pridinolum/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
             }
           ]
         }
@@ -28669,36 +28620,6 @@
               "slug": "vareniclinum",
               "name": "Vareniclinum",
               "url": "/drugs/vareniclinum/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e403ef53c88e",
-      "title": "Hepatitis C: Warum Therapiechancen ungenutzt bleiben",
-      "published": "2026-12-03T03:20:00+00:00",
-      "sources": [
-        {
-          "name": "AerzteZeitung.de",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWZVU2FDM09XdjJKdHVtZVU5cW92eXhsQXI4Um9IOS1MWFA5YVlMenNCLTU5WG5yRDdBaWl3U01pMms5ZVRHbmpJM3kyZWg2QVF3emJKUExmYVhxRks5b2lEemlEanBlamdDY3VpZzRESzhBeFkwQ3FwZEgwNkRiNjFpdTdCQndITzFNT0tqNlZjYVJwSG1pR1VodGF6dWVPeFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis c virus infection",
-          "keyword": "Hepatitis C",
-          "related_drugs": [
-            {
-              "slug": "entecavirum",
-              "name": "Entecavirum",
-              "url": "/drugs/entecavirum/"
-            },
-            {
-              "slug": "telbivudinum",
-              "name": "Telbivudinum",
-              "url": "/drugs/telbivudinum/"
             }
           ]
         }
@@ -30043,26 +29964,6 @@
               "url": "/drugs/rivastigminum/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "98d10899ce9f",
-      "title": "Lithium: Das vergessene Medikament, das als Hype zurückkommt",
-      "published": "2026-12-03T04:25:00+00:00",
-      "sources": [
-        {
-          "name": "NZZ",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2JTblRSTWRxWFRTX1JPaUpCVTBXT196NG1icUp4OFp3c0ZtMUczc1lkQ0JrYnNXdlFsZWgzNFZweTdGOEo2ZV8yQUNxcElCLUVJa0VqVFI0X2NFUE4wRE9VZHdIeXlGYzVpeG8xTlZPSmRFcEVaQkJKYUM3SjhKOGt1WXBFbnNnS3g5b0RKSzVMZEFWTmlJcC05dTk1b2R3WHFPQ0tOQnJlVUxqVGNzOGkyUC1CWkFjN2pXUk5WQ2dnSmd4ZlpCaWZtSjUzLWFkWFdv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "lithium",
-          "name": "LITHIUM",
-          "slug": "lithium",
-          "url": "/drugs/lithium/"
         }
       ]
     },
@@ -31562,71 +31463,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHByeDVUUDN6MjhoVG5SQVhwbF9LX2xKZzhuZzBQX0Z1ZFB0VC1rNXhTZlBZMXRCUVhDaHVZYXhoNWhBRUg5bVRGLWt5QVVpbUlHRkhrOW5wclpmRV9uM2VteEprLWhLSzhlZmxWZHpieTgwaE5DT2NjWnUyWjhlWUkycWF6cFlha0RUZHpScE5aLTdTdnpnRjZaZDRvajdy?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Lepra",
-          "related_drugs": [
-            {
-              "slug": "aprepitantum",
-              "name": "Aprepitantum",
-              "url": "/drugs/aprepitantum/"
-            },
-            {
-              "slug": "bicalutamidum",
-              "name": "Bicalutamidum",
-              "url": "/drugs/bicalutamidum/"
-            },
-            {
-              "slug": "echinacea",
-              "name": "ECHINACEA",
-              "url": "/drugs/echinacea/"
-            },
-            {
-              "slug": "flucloxacillinum",
-              "name": "Flucloxacillinum",
-              "url": "/drugs/flucloxacillinum/"
-            },
-            {
-              "slug": "fosaprepitantum",
-              "name": "Fosaprepitantum",
-              "url": "/drugs/fosaprepitantum/"
-            },
-            {
-              "slug": "lumacaftor",
-              "name": "Lumacaftor",
-              "url": "/drugs/lumacaftor/"
-            },
-            {
-              "slug": "prasugrelum",
-              "name": "Prasugrelum",
-              "url": "/drugs/prasugrelum/"
-            },
-            {
-              "slug": "rifabutinum",
-              "name": "Rifabutinum",
-              "url": "/drugs/rifabutinum/"
-            },
-            {
-              "slug": "tezacaftor",
-              "name": "Tezacaftor",
-              "url": "/drugs/tezacaftor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3ec037333433",
-      "title": "Die Lepra wurde zwei Jahre nach dem Auftreten roter Flecken auf der Haut diagnostiziert.",
-      "published": "2026-12-03T02:45:13+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjZrTkpxSEJGVDNNNGNROENzYWdOeUFqMXZ4Um1PcnZIWGE5NkRxSWtwT0g1RV93TW53Q3U4REU1czk5QXFJZUY3LVdLcDhuYkpBSkdrLWs3YlNVNmlPVU9oampfZUxhTWNzdWo5c0s5bGNkOEI3c1kyY1FNX3lVbDJzbkFVdmVHOEtsQw?oc=5"
         }
       ],
       "keywords": [
